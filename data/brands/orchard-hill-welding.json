@@ -1,0 +1,13 @@
+{
+  "id": 2484,
+  "name": "ORCHARD HILL WELDING",
+  "slug": "orchard-hill-welding",
+  "logo": "logos/orchard-hill-welding.svg",
+  "models": [
+    {
+      "id": 6296,
+      "name": "Orchard Hill",
+      "slug": "orchard-hill"
+    }
+  ]
+}

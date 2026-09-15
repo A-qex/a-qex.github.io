@@ -1,0 +1,13 @@
+{
+  "id": 6523,
+  "name": "WILDCAT MOTORCYCLES",
+  "slug": "wildcat-motorcycles",
+  "logo": "logos/wildcat-motorcycles.svg",
+  "models": [
+    {
+      "id": 17845,
+      "name": "WILDCAT MOTORCYCLES",
+      "slug": "wildcat-motorcycles"
+    }
+  ]
+}

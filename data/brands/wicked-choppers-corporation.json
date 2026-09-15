@@ -1,0 +1,13 @@
+{
+  "id": 4437,
+  "name": "WICKED CHOPPERS CORPORATION",
+  "slug": "wicked-choppers-corporation",
+  "logo": "logos/wicked-choppers-corporation.svg",
+  "models": [
+    {
+      "id": 9265,
+      "name": "Wicked Choppers Corporation",
+      "slug": "wicked-choppers-corporation"
+    }
+  ]
+}

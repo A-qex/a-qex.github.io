@@ -1,0 +1,13 @@
+{
+  "id": 4443,
+  "name": "WORK HORSE MANUFACTURING",
+  "slug": "work-horse-manufacturing",
+  "logo": "logos/work-horse-manufacturing.svg",
+  "models": [
+    {
+      "id": 9277,
+      "name": "Work Horse Manufacturing, LLC",
+      "slug": "work-horse-manufacturing-llc"
+    }
+  ]
+}

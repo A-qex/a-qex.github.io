@@ -1,0 +1,13 @@
+{
+  "id": 13448,
+  "name": "POWERBASE SOLAR",
+  "slug": "powerbase-solar",
+  "logo": "logos/powerbase-solar.svg",
+  "models": [
+    {
+      "id": 35681,
+      "name": "Powerbase Solar",
+      "slug": "powerbase-solar"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7944,
+  "name": "AGA GAS CENTRAL, INC",
+  "slug": "aga-gas-central-inc",
+  "logo": "logos/aga-gas-central-inc.svg",
+  "models": [
+    {
+      "id": 21228,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    }
+  ]
+}

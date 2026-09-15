@@ -1,0 +1,13 @@
+{
+  "id": 6588,
+  "name": "ATSATV",
+  "slug": "atsatv",
+  "logo": "logos/atsatv.svg",
+  "models": [
+    {
+      "id": 17919,
+      "name": "ATSATV Trailer",
+      "slug": "atsatv-trailer"
+    }
+  ]
+}

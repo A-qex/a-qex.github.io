@@ -1,0 +1,13 @@
+{
+  "id": 8907,
+  "name": "C-C ENTERPRISE",
+  "slug": "c-c-enterprise",
+  "logo": "logos/c-c-enterprise.svg",
+  "models": [
+    {
+      "id": 23016,
+      "name": "C-C Enterprise",
+      "slug": "c-c-enterprise"
+    }
+  ]
+}

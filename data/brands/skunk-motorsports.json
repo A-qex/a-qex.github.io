@@ -1,0 +1,13 @@
+{
+  "id": 3686,
+  "name": "SKUNK MOTORSPORTS",
+  "slug": "skunk-motorsports",
+  "logo": "logos/skunk-motorsports.svg",
+  "models": [
+    {
+      "id": 8095,
+      "name": "SKUNK MOTORSPORTS",
+      "slug": "skunk-motorsports"
+    }
+  ]
+}

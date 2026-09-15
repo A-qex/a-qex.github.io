@@ -1,0 +1,13 @@
+{
+  "id": 3173,
+  "name": "ROCK ISLAND MANUFACTURING",
+  "slug": "rock-island-manufacturing",
+  "logo": "logos/rock-island-manufacturing.svg",
+  "models": [
+    {
+      "id": 7274,
+      "name": "Rock Island Manufacturing, LLC",
+      "slug": "rock-island-manufacturing-llc"
+    }
+  ]
+}

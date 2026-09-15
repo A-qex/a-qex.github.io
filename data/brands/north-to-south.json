@@ -1,0 +1,13 @@
+{
+  "id": 9058,
+  "name": "NORTH TO SOUTH",
+  "slug": "north-to-south",
+  "logo": "logos/north-to-south.svg",
+  "models": [
+    {
+      "id": 23284,
+      "name": "North to South",
+      "slug": "north-to-south"
+    }
+  ]
+}

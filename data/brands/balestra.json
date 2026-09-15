@@ -1,0 +1,13 @@
+{
+  "id": 5998,
+  "name": "BALESTRA",
+  "slug": "balestra",
+  "logo": "logos/balestra.svg",
+  "models": [
+    {
+      "id": 15745,
+      "name": "Balestra Construction Inc Trailer",
+      "slug": "balestra-construction-inc-trailer"
+    }
+  ]
+}

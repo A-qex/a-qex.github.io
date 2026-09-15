@@ -1,0 +1,68 @@
+{
+  "id": 14073,
+  "name": "ARIES EV",
+  "slug": "aries-ev",
+  "logo": "logos/aries-ev.svg",
+  "models": [
+    {
+      "id": 37906,
+      "name": "C2",
+      "slug": "c2"
+    },
+    {
+      "id": 37907,
+      "name": "C4",
+      "slug": "c4"
+    },
+    {
+      "id": 37908,
+      "name": "C6",
+      "slug": "c6"
+    },
+    {
+      "id": 37909,
+      "name": "C8",
+      "slug": "c8"
+    },
+    {
+      "id": 37910,
+      "name": "C2XL",
+      "slug": "c2xl"
+    },
+    {
+      "id": 37911,
+      "name": "C4XL",
+      "slug": "c4xl"
+    },
+    {
+      "id": 37912,
+      "name": "C4FXL",
+      "slug": "c4fxl"
+    },
+    {
+      "id": 37913,
+      "name": "C6XL",
+      "slug": "c6xl"
+    },
+    {
+      "id": 37914,
+      "name": "C6FXL",
+      "slug": "c6fxl"
+    },
+    {
+      "id": 37915,
+      "name": "C4F",
+      "slug": "c4f"
+    },
+    {
+      "id": 37916,
+      "name": "C6F",
+      "slug": "c6f"
+    },
+    {
+      "id": 37999,
+      "name": "S4",
+      "slug": "s4"
+    }
+  ]
+}

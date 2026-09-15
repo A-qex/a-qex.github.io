@@ -1,0 +1,13 @@
+{
+  "id": 9742,
+  "name": "BONAPARTE USA",
+  "slug": "bonaparte-usa",
+  "logo": "logos/bonaparte-usa.svg",
+  "models": [
+    {
+      "id": 24951,
+      "name": "Bonaparte USA",
+      "slug": "bonaparte-usa"
+    }
+  ]
+}

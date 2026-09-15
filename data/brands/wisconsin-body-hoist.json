@@ -1,0 +1,13 @@
+{
+  "id": 6866,
+  "name": "WISCONSIN BODY & HOIST",
+  "slug": "wisconsin-body-hoist",
+  "logo": "logos/wisconsin-body-hoist.svg",
+  "models": [
+    {
+      "id": 18364,
+      "name": "Wisconsin Body & Hoist",
+      "slug": "wisconsin-body-hoist"
+    }
+  ]
+}

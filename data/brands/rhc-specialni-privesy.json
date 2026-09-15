@@ -1,0 +1,13 @@
+{
+  "id": 2806,
+  "name": "RHC SPECIALNI PRIVESY",
+  "slug": "rhc-specialni-privesy",
+  "logo": "logos/rhc-specialni-privesy.svg",
+  "models": [
+    {
+      "id": 6747,
+      "name": "RHC Specialni Privesy",
+      "slug": "rhc-specialni-privesy"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13903,
+  "name": "BEELINE",
+  "slug": "beeline",
+  "logo": "logos/beeline.svg",
+  "models": [
+    {
+      "id": 37300,
+      "name": "BeeLine",
+      "slug": "beeline"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8874,
+  "name": "BEST CARTS USA",
+  "slug": "best-carts-usa",
+  "logo": "logos/best-carts-usa.svg",
+  "models": [
+    {
+      "id": 22980,
+      "name": "House of Metal LLC",
+      "slug": "house-of-metal-llc"
+    }
+  ]
+}

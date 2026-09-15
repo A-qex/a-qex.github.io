@@ -1,0 +1,13 @@
+{
+  "id": 6942,
+  "name": "C & S CHOPPERS",
+  "slug": "c-s-choppers",
+  "logo": "logos/c-s-choppers.svg",
+  "models": [
+    {
+      "id": 18507,
+      "name": "C & S CHOPPERS INC",
+      "slug": "c-s-choppers-inc"
+    }
+  ]
+}

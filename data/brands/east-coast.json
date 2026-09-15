@@ -1,0 +1,38 @@
+{
+  "id": 10893,
+  "name": "EAST COAST",
+  "slug": "east-coast",
+  "logo": "logos/east-coast.svg",
+  "models": [
+    {
+      "id": 4675,
+      "name": "East Coast Trailers",
+      "slug": "east-coast-trailers"
+    },
+    {
+      "id": 13014,
+      "name": "East Coast Manufacturing & Design",
+      "slug": "east-coast-manufacturing-design"
+    },
+    {
+      "id": 18353,
+      "name": "EAST COAST RACE CARS, INC.",
+      "slug": "east-coast-race-cars-inc"
+    },
+    {
+      "id": 25526,
+      "name": "East Coast Oven and Pizza Co.",
+      "slug": "east-coast-oven-and-pizza-co"
+    },
+    {
+      "id": 28486,
+      "name": "EAST COAST",
+      "slug": "east-coast"
+    },
+    {
+      "id": 34057,
+      "name": "EAST COAST",
+      "slug": "east-coast"
+    }
+  ]
+}

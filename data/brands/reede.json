@@ -1,0 +1,13 @@
+{
+  "id": 11280,
+  "name": "REEDE",
+  "slug": "reede",
+  "logo": "logos/reede.svg",
+  "models": [
+    {
+      "id": 29327,
+      "name": "Winner",
+      "slug": "winner"
+    }
+  ]
+}

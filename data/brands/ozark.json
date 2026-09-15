@@ -1,0 +1,28 @@
+{
+  "id": 2504,
+  "name": "OZARK",
+  "slug": "ozark",
+  "logo": "logos/ozark.svg",
+  "models": [
+    {
+      "id": 6328,
+      "name": "Ozark",
+      "slug": "ozark"
+    },
+    {
+      "id": 22388,
+      "name": "Lake of the Ozarks Custom Cycle",
+      "slug": "lake-of-the-ozarks-custom-cycle"
+    },
+    {
+      "id": 23128,
+      "name": "Ozark Sales and Service, Inc.",
+      "slug": "ozark-sales-and-service-inc"
+    },
+    {
+      "id": 25370,
+      "name": "Ozark",
+      "slug": "ozark"
+    }
+  ]
+}

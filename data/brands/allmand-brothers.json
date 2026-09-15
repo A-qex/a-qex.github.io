@@ -1,0 +1,78 @@
+{
+  "id": 5268,
+  "name": "ALLMAND BROTHERS",
+  "slug": "allmand-brothers",
+  "logo": "logos/allmand-brothers.svg",
+  "models": [
+    {
+      "id": 18207,
+      "name": "NL PRO II",
+      "slug": "nl-pro-ii"
+    },
+    {
+      "id": 18208,
+      "name": "NLV",
+      "slug": "nlv"
+    },
+    {
+      "id": 18209,
+      "name": "FLAMELESS HEATER",
+      "slug": "flameless-heater"
+    },
+    {
+      "id": 18210,
+      "name": "ML II",
+      "slug": "ml-ii"
+    },
+    {
+      "id": 18211,
+      "name": "MAXI-AIR",
+      "slug": "maxi-air"
+    },
+    {
+      "id": 18212,
+      "name": "MAXI-POWER",
+      "slug": "maxi-power"
+    },
+    {
+      "id": 18213,
+      "name": "EC Portable Arrow Board",
+      "slug": "ec-portable-arrow-board"
+    },
+    {
+      "id": 18214,
+      "name": "INDIRECT FIRED HEATER",
+      "slug": "indirect-fired-heater"
+    },
+    {
+      "id": 19850,
+      "name": "NL PRO Portable Light Tower",
+      "slug": "nl-pro-portable-light-tower"
+    },
+    {
+      "id": 19851,
+      "name": "NL 1000 Portable Light Tower",
+      "slug": "nl-1000-portable-light-tower"
+    },
+    {
+      "id": 19852,
+      "name": "ML 1000 Portable Light Tower",
+      "slug": "ml-1000-portable-light-tower"
+    },
+    {
+      "id": 19853,
+      "name": "ML 695 Portable Light Tower",
+      "slug": "ml-695-portable-light-tower"
+    },
+    {
+      "id": 19854,
+      "name": "ML 4 Portable Light Tower",
+      "slug": "ml-4-portable-light-tower"
+    },
+    {
+      "id": 19855,
+      "name": "MH Portable Heater",
+      "slug": "mh-portable-heater"
+    }
+  ]
+}

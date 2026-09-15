@@ -1,0 +1,13 @@
+{
+  "id": 7154,
+  "name": "ALVAREZ",
+  "slug": "alvarez",
+  "logo": "logos/alvarez.svg",
+  "models": [
+    {
+      "id": 19079,
+      "name": "ALVAREZ  REMOLQUE (TRAILER)",
+      "slug": "alvarez-remolque-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8958,
+  "name": "RAINBOW INDUSTRIES",
+  "slug": "rainbow-industries",
+  "logo": "logos/rainbow-industries.svg",
+  "models": [
+    {
+      "id": 23085,
+      "name": "Rainbow Industries",
+      "slug": "rainbow-industries"
+    }
+  ]
+}

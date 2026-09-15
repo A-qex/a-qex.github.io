@@ -1,0 +1,13 @@
+{
+  "id": 11816,
+  "name": "ASPEN CUSTOM TRAILERS",
+  "slug": "aspen-custom-trailers",
+  "logo": "logos/aspen-custom-trailers.svg",
+  "models": [
+    {
+      "id": 30544,
+      "name": "ASPEN CUSTOM TRAILERS",
+      "slug": "aspen-custom-trailers"
+    }
+  ]
+}

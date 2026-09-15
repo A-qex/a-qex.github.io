@@ -1,0 +1,13 @@
+{
+  "id": 9488,
+  "name": "ATF MFG, LLC",
+  "slug": "atf-mfg-llc",
+  "logo": "logos/atf-mfg-llc.svg",
+  "models": [
+    {
+      "id": 23752,
+      "name": "ATF Mfg, LLC",
+      "slug": "atf-mfg-llc"
+    }
+  ]
+}

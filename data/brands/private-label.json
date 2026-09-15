@@ -1,0 +1,13 @@
+{
+  "id": 13236,
+  "name": "PRIVATE LABEL",
+  "slug": "private-label",
+  "logo": "logos/private-label.svg",
+  "models": [
+    {
+      "id": 35135,
+      "name": "PRIVATE LABEL",
+      "slug": "private-label"
+    }
+  ]
+}

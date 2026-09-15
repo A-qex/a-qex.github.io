@@ -1,0 +1,13 @@
+{
+  "id": 1285,
+  "name": "EQUI-TREK",
+  "slug": "equi-trek",
+  "logo": "logos/equi-trek.svg",
+  "models": [
+    {
+      "id": 4610,
+      "name": "EQUI-TREK",
+      "slug": "equi-trek"
+    }
+  ]
+}

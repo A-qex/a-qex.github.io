@@ -1,0 +1,13 @@
+{
+  "id": 2924,
+  "name": "RB TRAILER MANUFACTURING",
+  "slug": "rb-trailer-manufacturing",
+  "logo": "logos/rb-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 6877,
+      "name": "RB Trailer Manufacturing",
+      "slug": "rb-trailer-manufacturing"
+    }
+  ]
+}

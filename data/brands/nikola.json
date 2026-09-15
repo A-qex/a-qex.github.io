@@ -1,0 +1,23 @@
+{
+  "id": 10697,
+  "name": "NIKOLA",
+  "slug": "nikola",
+  "logo": "logos/nikola.svg",
+  "models": [
+    {
+      "id": 28127,
+      "name": "TRE",
+      "slug": "tre"
+    },
+    {
+      "id": 28128,
+      "name": "ONE",
+      "slug": "one"
+    },
+    {
+      "id": 29307,
+      "name": "TWO",
+      "slug": "two"
+    }
+  ]
+}

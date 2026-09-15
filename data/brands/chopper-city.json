@@ -1,0 +1,13 @@
+{
+  "id": 1505,
+  "name": "CHOPPER CITY",
+  "slug": "chopper-city",
+  "logo": "logos/chopper-city.svg",
+  "models": [
+    {
+      "id": 5016,
+      "name": "CHOPPER CITY CUSTOMS",
+      "slug": "chopper-city-customs"
+    }
+  ]
+}

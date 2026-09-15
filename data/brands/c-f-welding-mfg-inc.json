@@ -1,0 +1,13 @@
+{
+  "id": 6113,
+  "name": "C F WELDING & MFG INC",
+  "slug": "c-f-welding-mfg-inc",
+  "logo": "logos/c-f-welding-mfg-inc.svg",
+  "models": [
+    {
+      "id": 16221,
+      "name": "C F Welding & Mfg Inc",
+      "slug": "c-f-welding-mfg-inc"
+    }
+  ]
+}

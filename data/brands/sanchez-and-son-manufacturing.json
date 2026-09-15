@@ -1,0 +1,13 @@
+{
+  "id": 7710,
+  "name": "SANCHEZ AND SON MANUFACTURING",
+  "slug": "sanchez-and-son-manufacturing",
+  "logo": "logos/sanchez-and-son-manufacturing.svg",
+  "models": [
+    {
+      "id": 20714,
+      "name": "Sanchez and Son Manufacturing",
+      "slug": "sanchez-and-son-manufacturing"
+    }
+  ]
+}

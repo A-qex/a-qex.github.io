@@ -1,0 +1,13 @@
+{
+  "id": 10433,
+  "name": "XT16 HR EAST WEST",
+  "slug": "xt16-hr-east-west",
+  "logo": "logos/xt16-hr-east-west.svg",
+  "models": [
+    {
+      "id": 27536,
+      "name": "XT16 HR East West",
+      "slug": "xt16-hr-east-west"
+    }
+  ]
+}

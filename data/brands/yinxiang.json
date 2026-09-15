@@ -1,0 +1,33 @@
+{
+  "id": 1429,
+  "name": "YINXIANG",
+  "slug": "yinxiang",
+  "logo": "logos/yinxiang.svg",
+  "models": [
+    {
+      "id": 4849,
+      "name": "YX110CF/YX120CF/YX127CF",
+      "slug": "yx110cf-yx120cf-yx127cf"
+    },
+    {
+      "id": 4852,
+      "name": "YX200-CK/YX150-CK",
+      "slug": "yx200-ck-yx150-ck"
+    },
+    {
+      "id": 4854,
+      "name": "YX200-CS/YX150-CS",
+      "slug": "yx200-cs-yx150-cs"
+    },
+    {
+      "id": 4856,
+      "name": "YX110-CN/YX125-CN",
+      "slug": "yx110-cn-yx125-cn"
+    },
+    {
+      "id": 14954,
+      "name": "YINXIANG",
+      "slug": "yinxiang"
+    }
+  ]
+}

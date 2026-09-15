@@ -1,0 +1,13 @@
+{
+  "id": 3523,
+  "name": "RIDGE & VALLEY METALCRAFT",
+  "slug": "ridge-valley-metalcraft",
+  "logo": "logos/ridge-valley-metalcraft.svg",
+  "models": [
+    {
+      "id": 7871,
+      "name": "TREAD WAREHOUSE, INC",
+      "slug": "tread-warehouse-inc"
+    }
+  ]
+}

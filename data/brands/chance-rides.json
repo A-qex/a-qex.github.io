@@ -1,0 +1,13 @@
+{
+  "id": 10222,
+  "name": "CHANCE RIDES",
+  "slug": "chance-rides",
+  "logo": "logos/chance-rides.svg",
+  "models": [
+    {
+      "id": 26790,
+      "name": "Tram Trailing Unit",
+      "slug": "tram-trailing-unit"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 10983,
+  "name": "TGC",
+  "slug": "tgc",
+  "logo": "logos/tgc.svg",
+  "models": [
+    {
+      "id": 28346,
+      "name": "DTGC",
+      "slug": "dtgc"
+    },
+    {
+      "id": 28742,
+      "name": "TGC",
+      "slug": "tgc"
+    }
+  ]
+}

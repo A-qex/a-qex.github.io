@@ -1,0 +1,13 @@
+{
+  "id": 13150,
+  "name": "TELO",
+  "slug": "telo",
+  "logo": "logos/telo.svg",
+  "models": [
+    {
+      "id": 34861,
+      "name": "Mini Truck",
+      "slug": "mini-truck"
+    }
+  ]
+}

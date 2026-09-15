@@ -1,0 +1,13 @@
+{
+  "id": 13298,
+  "name": "RED RUNNER PROCESSORS",
+  "slug": "red-runner-processors",
+  "logo": "logos/red-runner-processors.svg",
+  "models": [
+    {
+      "id": 35261,
+      "name": "Red Runner Processors",
+      "slug": "red-runner-processors"
+    }
+  ]
+}

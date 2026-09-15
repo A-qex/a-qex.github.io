@@ -1,0 +1,13 @@
+{
+  "id": 8124,
+  "name": "NORTH - EAST STEEL FABRICATION",
+  "slug": "north-east-steel-fabrication",
+  "logo": "logos/north-east-steel-fabrication.svg",
+  "models": [
+    {
+      "id": 21665,
+      "name": "NORTH - EAST STEEL FABRICATION",
+      "slug": "north-east-steel-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 513,
+  "name": "PRECISION CART",
+  "slug": "precision-cart",
+  "logo": "logos/precision-cart.svg",
+  "models": [
+    {
+      "id": 2162,
+      "name": "Precision Cart",
+      "slug": "precision-cart"
+    }
+  ]
+}

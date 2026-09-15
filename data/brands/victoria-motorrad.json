@@ -1,0 +1,38 @@
+{
+  "id": 12589,
+  "name": "VICTORIA MOTORRAD",
+  "slug": "victoria-motorrad",
+  "logo": "logos/victoria-motorrad.svg",
+  "models": [
+    {
+      "id": 33014,
+      "name": "Formula",
+      "slug": "formula"
+    },
+    {
+      "id": 33017,
+      "name": "Buccaneer",
+      "slug": "buccaneer"
+    },
+    {
+      "id": 33023,
+      "name": "V-Bob",
+      "slug": "v-bob"
+    },
+    {
+      "id": 33029,
+      "name": "Sixties",
+      "slug": "sixties"
+    },
+    {
+      "id": 33035,
+      "name": "Vieste (VMaxie)",
+      "slug": "vieste-vmaxie"
+    },
+    {
+      "id": 33041,
+      "name": "Vieste XDV",
+      "slug": "vieste-xdv"
+    }
+  ]
+}

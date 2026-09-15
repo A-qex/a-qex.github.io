@@ -1,0 +1,13 @@
+{
+  "id": 1282,
+  "name": "DRILLERS MUD SYSTEMS",
+  "slug": "drillers-mud-systems",
+  "logo": "logos/drillers-mud-systems.svg",
+  "models": [
+    {
+      "id": 5647,
+      "name": "Drillers Mud Systems",
+      "slug": "drillers-mud-systems"
+    }
+  ]
+}

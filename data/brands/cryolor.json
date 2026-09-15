@@ -1,0 +1,13 @@
+{
+  "id": 13581,
+  "name": "CRYOLOR",
+  "slug": "cryolor",
+  "logo": "logos/cryolor.svg",
+  "models": [
+    {
+      "id": 36125,
+      "name": "Cryolor",
+      "slug": "cryolor"
+    }
+  ]
+}

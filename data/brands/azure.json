@@ -1,0 +1,43 @@
+{
+  "id": 13442,
+  "name": "AZURE",
+  "slug": "azure",
+  "logo": "logos/azure.svg",
+  "models": [
+    {
+      "id": 4923,
+      "name": "Transit Connect Electric",
+      "slug": "transit-connect-electric"
+    },
+    {
+      "id": 4948,
+      "name": "Series Hybrid",
+      "slug": "series-hybrid"
+    },
+    {
+      "id": 4949,
+      "name": "Parallel hybrid",
+      "slug": "parallel-hybrid"
+    },
+    {
+      "id": 35670,
+      "name": "X-120",
+      "slug": "x-120"
+    },
+    {
+      "id": 35671,
+      "name": "X-180",
+      "slug": "x-180"
+    },
+    {
+      "id": 35672,
+      "name": "X-270",
+      "slug": "x-270"
+    },
+    {
+      "id": 35673,
+      "name": "X-360",
+      "slug": "x-360"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 3295,
+  "name": "TEREX USA LLC",
+  "slug": "terex-usa-llc",
+  "logo": "logos/terex-usa-llc.svg",
+  "models": [
+    {
+      "id": 7440,
+      "name": "RL4",
+      "slug": "rl4"
+    },
+    {
+      "id": 7441,
+      "name": "AL4",
+      "slug": "al4"
+    },
+    {
+      "id": 7442,
+      "name": "AL5",
+      "slug": "al5"
+    },
+    {
+      "id": 7443,
+      "name": "AL5HT",
+      "slug": "al5ht"
+    },
+    {
+      "id": 7444,
+      "name": "AL4L",
+      "slug": "al4l"
+    },
+    {
+      "id": 7445,
+      "name": "AL5L",
+      "slug": "al5l"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7323,
+  "name": "TRAILRITE",
+  "slug": "trailrite",
+  "logo": "logos/trailrite.svg",
+  "models": [
+    {
+      "id": 19659,
+      "name": "TrailRite",
+      "slug": "trailrite"
+    }
+  ]
+}

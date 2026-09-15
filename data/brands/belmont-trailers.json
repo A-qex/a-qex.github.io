@@ -1,0 +1,13 @@
+{
+  "id": 4696,
+  "name": "BELMONT TRAILERS",
+  "slug": "belmont-trailers",
+  "logo": "logos/belmont-trailers.svg",
+  "models": [
+    {
+      "id": 9961,
+      "name": "Belmont Trailers LLC",
+      "slug": "belmont-trailers-llc"
+    }
+  ]
+}

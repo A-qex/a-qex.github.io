@@ -1,0 +1,13 @@
+{
+  "id": 3660,
+  "name": "UNIVERSAL CYCLE",
+  "slug": "universal-cycle",
+  "logo": "logos/universal-cycle.svg",
+  "models": [
+    {
+      "id": 8049,
+      "name": "Universal Cycle",
+      "slug": "universal-cycle"
+    }
+  ]
+}

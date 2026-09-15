@@ -1,0 +1,13 @@
+{
+  "id": 5274,
+  "name": "CENTURY BUILT",
+  "slug": "century-built",
+  "logo": "logos/century-built.svg",
+  "models": [
+    {
+      "id": 13361,
+      "name": "Century Built",
+      "slug": "century-built"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9645,
+  "name": "ECONO-TRAILER",
+  "slug": "econo-trailer",
+  "logo": "logos/econo-trailer.svg",
+  "models": [
+    {
+      "id": 24317,
+      "name": "Econo-Trailer",
+      "slug": "econo-trailer"
+    }
+  ]
+}

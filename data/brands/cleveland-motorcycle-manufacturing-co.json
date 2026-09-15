@@ -1,0 +1,23 @@
+{
+  "id": 6394,
+  "name": "CLEVELAND MOTORCYCLE MANUFACTURING CO",
+  "slug": "cleveland-motorcycle-manufacturing-co",
+  "logo": "logos/cleveland-motorcycle-manufacturing-co.svg",
+  "models": [
+    {
+      "id": 17641,
+      "name": "Cleveland",
+      "slug": "cleveland"
+    },
+    {
+      "id": 17642,
+      "name": "Tornado",
+      "slug": "tornado"
+    },
+    {
+      "id": 17643,
+      "name": "Century",
+      "slug": "century"
+    }
+  ]
+}

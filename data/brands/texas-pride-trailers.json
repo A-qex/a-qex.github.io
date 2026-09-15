@@ -1,0 +1,13 @@
+{
+  "id": 10148,
+  "name": "TEXAS PRIDE TRAILERS",
+  "slug": "texas-pride-trailers",
+  "logo": "logos/texas-pride-trailers.svg",
+  "models": [
+    {
+      "id": 26245,
+      "name": "Texas Pride Trailers",
+      "slug": "texas-pride-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8893,
+  "name": "EAST RIVER MACHINE CORPORATION",
+  "slug": "east-river-machine-corporation",
+  "logo": "logos/east-river-machine-corporation.svg",
+  "models": [
+    {
+      "id": 23000,
+      "name": "East River Machine Corporation",
+      "slug": "east-river-machine-corporation"
+    }
+  ]
+}

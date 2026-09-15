@@ -1,0 +1,13 @@
+{
+  "id": 11070,
+  "name": "DVELE OMEGA CORPORATION",
+  "slug": "dvele-omega-corporation",
+  "logo": "logos/dvele-omega-corporation.svg",
+  "models": [
+    {
+      "id": 28965,
+      "name": "Others",
+      "slug": "others"
+    }
+  ]
+}

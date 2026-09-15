@@ -1,0 +1,13 @@
+{
+  "id": 10912,
+  "name": "QUANTUM-XE",
+  "slug": "quantum-xe",
+  "logo": "logos/quantum-xe.svg",
+  "models": [
+    {
+      "id": 28570,
+      "name": "QUANTUM-XE",
+      "slug": "quantum-xe"
+    }
+  ]
+}

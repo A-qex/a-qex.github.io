@@ -1,0 +1,13 @@
+{
+  "id": 10399,
+  "name": "SAFE ROOM DESIGNS",
+  "slug": "safe-room-designs",
+  "logo": "logos/safe-room-designs.svg",
+  "models": [
+    {
+      "id": 27447,
+      "name": "Safe Room Designs",
+      "slug": "safe-room-designs"
+    }
+  ]
+}

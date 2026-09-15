@@ -1,0 +1,13 @@
+{
+  "id": 8814,
+  "name": "PREDATOR MOTORCYCLE COMPANY",
+  "slug": "predator-motorcycle-company",
+  "logo": "logos/predator-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 22912,
+      "name": "Predator Motorcycle Company",
+      "slug": "predator-motorcycle-company"
+    }
+  ]
+}

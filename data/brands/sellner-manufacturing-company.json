@@ -1,0 +1,13 @@
+{
+  "id": 3051,
+  "name": "SELLNER MANUFACTURING COMPANY",
+  "slug": "sellner-manufacturing-company",
+  "logo": "logos/sellner-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 7074,
+      "name": "SELLNER MANUFACTURING COMPANY",
+      "slug": "sellner-manufacturing-company"
+    }
+  ]
+}

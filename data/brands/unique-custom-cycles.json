@@ -1,0 +1,13 @@
+{
+  "id": 3643,
+  "name": "UNIQUE CUSTOM CYCLES",
+  "slug": "unique-custom-cycles",
+  "logo": "logos/unique-custom-cycles.svg",
+  "models": [
+    {
+      "id": 8027,
+      "name": "Unique Custom Cycles",
+      "slug": "unique-custom-cycles"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": 11558,
+  "name": "NORTH TRAIL",
+  "slug": "north-trail",
+  "logo": "logos/north-trail.svg",
+  "models": [
+    {
+      "id": 13569,
+      "name": "Mallard, North Trail, & Wilderness",
+      "slug": "mallard-north-trail-wilderness"
+    },
+    {
+      "id": 36239,
+      "name": "210 MB",
+      "slug": "210-mb"
+    },
+    {
+      "id": 36240,
+      "name": "190 MB",
+      "slug": "190-mb"
+    },
+    {
+      "id": 36241,
+      "name": "260 CK",
+      "slug": "260-ck"
+    },
+    {
+      "id": 36242,
+      "name": "260 MK",
+      "slug": "260-mk"
+    },
+    {
+      "id": 36243,
+      "name": "240 RK",
+      "slug": "240-rk"
+    },
+    {
+      "id": 36244,
+      "name": "220 MB",
+      "slug": "220-mb"
+    },
+    {
+      "id": 36245,
+      "name": "260 DB",
+      "slug": "260-db"
+    },
+    {
+      "id": 36246,
+      "name": "270 CK",
+      "slug": "270-ck"
+    },
+    {
+      "id": 37510,
+      "name": "280 FK",
+      "slug": "280-fk"
+    },
+    {
+      "id": 37511,
+      "name": "240 FB",
+      "slug": "240-fb"
+    },
+    {
+      "id": 37512,
+      "name": "230 LK",
+      "slug": "230-lk"
+    },
+    {
+      "id": 37513,
+      "name": "250 BH",
+      "slug": "250-bh"
+    },
+    {
+      "id": 37514,
+      "name": "14 UL",
+      "slug": "14-ul"
+    }
+  ]
+}

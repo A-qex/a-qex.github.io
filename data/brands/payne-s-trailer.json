@@ -1,0 +1,13 @@
+{
+  "id": 7105,
+  "name": "PAYNE'S TRAILER",
+  "slug": "payne-s-trailer",
+  "logo": "logos/payne-s-trailer.svg",
+  "models": [
+    {
+      "id": 18936,
+      "name": "PAYNE'S TRAILER",
+      "slug": "payne-s-trailer"
+    }
+  ]
+}

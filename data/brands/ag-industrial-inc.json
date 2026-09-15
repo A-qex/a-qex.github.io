@@ -1,0 +1,13 @@
+{
+  "id": 7377,
+  "name": "AG INDUSTRIAL, INC",
+  "slug": "ag-industrial-inc",
+  "logo": "logos/ag-industrial-inc.svg",
+  "models": [
+    {
+      "id": 19740,
+      "name": "AG Industrial, Inc",
+      "slug": "ag-industrial-inc"
+    }
+  ]
+}

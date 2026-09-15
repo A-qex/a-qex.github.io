@@ -1,0 +1,218 @@
+{
+  "id": 13492,
+  "name": "RAIN",
+  "slug": "rain",
+  "logo": "logos/rain.svg",
+  "models": [
+    {
+      "id": 3939,
+      "name": "Academi Training Center",
+      "slug": "academi-training-center"
+    },
+    {
+      "id": 6765,
+      "name": "Rainbow Trailers inc",
+      "slug": "rainbow-trailers-inc"
+    },
+    {
+      "id": 6771,
+      "name": "RT - 3300",
+      "slug": "rt-3300"
+    },
+    {
+      "id": 6772,
+      "name": "RT - 2600",
+      "slug": "rt-2600"
+    },
+    {
+      "id": 6773,
+      "name": "RT - 1950",
+      "slug": "rt-1950"
+    },
+    {
+      "id": 6774,
+      "name": "RT - 1600",
+      "slug": "rt-1600"
+    },
+    {
+      "id": 7275,
+      "name": "Rockandrod LLC dba Terrain Campers",
+      "slug": "rockandrod-llc-dba-terrain-campers"
+    },
+    {
+      "id": 15838,
+      "name": "Brainard Kilman Drill Company",
+      "slug": "brainard-kilman-drill-company"
+    },
+    {
+      "id": 16106,
+      "name": "Agri-Drain Corp",
+      "slug": "agri-drain-corp"
+    },
+    {
+      "id": 21550,
+      "name": "Rainier Enterprises Trailer",
+      "slug": "rainier-enterprises-trailer"
+    },
+    {
+      "id": 22505,
+      "name": "Rainier Hydraulics, Inc.",
+      "slug": "rainier-hydraulics-inc"
+    },
+    {
+      "id": 23085,
+      "name": "Rainbow Industries",
+      "slug": "rainbow-industries"
+    },
+    {
+      "id": 24779,
+      "name": "PD6000 EV Medium-Duty",
+      "slug": "pd6000-ev-medium-duty"
+    },
+    {
+      "id": 24780,
+      "name": "PD6000 PHEV Medium-Duty",
+      "slug": "pd6000-phev-medium-duty"
+    },
+    {
+      "id": 24781,
+      "name": "PD6000 EV Heavy-Duty",
+      "slug": "pd6000-ev-heavy-duty"
+    },
+    {
+      "id": 24782,
+      "name": "PD6000 PHEV Heavy-Duty",
+      "slug": "pd6000-phev-heavy-duty"
+    },
+    {
+      "id": 25136,
+      "name": "Grainger Enterprises Inc. dba Cargo Deck LLC",
+      "slug": "grainger-enterprises-inc-dba-cargo-deck-llc"
+    },
+    {
+      "id": 26735,
+      "name": "Multipurpose Passenger Vehicle",
+      "slug": "multipurpose-passenger-vehicle"
+    },
+    {
+      "id": 26736,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 27936,
+      "name": "Grain hopper",
+      "slug": "grain-hopper"
+    },
+    {
+      "id": 29684,
+      "name": "Open Model",
+      "slug": "open-model"
+    },
+    {
+      "id": 30818,
+      "name": "Train View",
+      "slug": "train-view"
+    },
+    {
+      "id": 35864,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 35871,
+      "name": "EM02",
+      "slug": "em02"
+    },
+    {
+      "id": 35878,
+      "name": "EM03",
+      "slug": "em03"
+    },
+    {
+      "id": 35885,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 35892,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 35899,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 35906,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 35913,
+      "name": "EM08",
+      "slug": "em08"
+    },
+    {
+      "id": 35920,
+      "name": "EM09",
+      "slug": "em09"
+    },
+    {
+      "id": 35927,
+      "name": "EM10",
+      "slug": "em10"
+    },
+    {
+      "id": 35934,
+      "name": "EM11",
+      "slug": "em11"
+    },
+    {
+      "id": 35941,
+      "name": "EM12",
+      "slug": "em12"
+    },
+    {
+      "id": 35948,
+      "name": "EM13",
+      "slug": "em13"
+    },
+    {
+      "id": 35955,
+      "name": "EM14",
+      "slug": "em14"
+    },
+    {
+      "id": 35962,
+      "name": "EM15",
+      "slug": "em15"
+    },
+    {
+      "id": 35969,
+      "name": "EM16",
+      "slug": "em16"
+    },
+    {
+      "id": 35976,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 35983,
+      "name": "EM18",
+      "slug": "em18"
+    },
+    {
+      "id": 35990,
+      "name": "EM19",
+      "slug": "em19"
+    },
+    {
+      "id": 35997,
+      "name": "EM20",
+      "slug": "em20"
+    }
+  ]
+}

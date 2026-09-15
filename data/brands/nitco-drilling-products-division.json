@@ -1,0 +1,13 @@
+{
+  "id": 9537,
+  "name": "NITCO DRILLING PRODUCTS DIVISION",
+  "slug": "nitco-drilling-products-division",
+  "logo": "logos/nitco-drilling-products-division.svg",
+  "models": [
+    {
+      "id": 23835,
+      "name": "Nitco Drilling Products Division",
+      "slug": "nitco-drilling-products-division"
+    }
+  ]
+}

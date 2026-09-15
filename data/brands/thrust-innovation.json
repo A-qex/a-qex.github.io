@@ -1,0 +1,13 @@
+{
+  "id": 13571,
+  "name": "THRUST INNOVATION",
+  "slug": "thrust-innovation",
+  "logo": "logos/thrust-innovation.svg",
+  "models": [
+    {
+      "id": 36116,
+      "name": "Thrust Innovation",
+      "slug": "thrust-innovation"
+    }
+  ]
+}

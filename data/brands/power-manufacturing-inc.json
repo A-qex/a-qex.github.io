@@ -1,0 +1,13 @@
+{
+  "id": 8170,
+  "name": "POWER MANUFACTURING INC",
+  "slug": "power-manufacturing-inc",
+  "logo": "logos/power-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 21813,
+      "name": "Power Manufacturing Inc Trailer",
+      "slug": "power-manufacturing-inc-trailer"
+    }
+  ]
+}

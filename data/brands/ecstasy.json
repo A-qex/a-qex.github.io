@@ -1,0 +1,33 @@
+{
+  "id": 7993,
+  "name": "ECSTASY",
+  "slug": "ecstasy",
+  "logo": "logos/ecstasy.svg",
+  "models": [
+    {
+      "id": 16186,
+      "name": "ROADSTER",
+      "slug": "roadster"
+    },
+    {
+      "id": 16187,
+      "name": "HARD TOP",
+      "slug": "hard-top"
+    },
+    {
+      "id": 16188,
+      "name": "ROADSTER PICK-UP",
+      "slug": "roadster-pick-up"
+    },
+    {
+      "id": 16189,
+      "name": "HARD TOP PICK-UP",
+      "slug": "hard-top-pick-up"
+    },
+    {
+      "id": 21389,
+      "name": "Ecstasy Motorcycle",
+      "slug": "ecstasy-motorcycle"
+    }
+  ]
+}

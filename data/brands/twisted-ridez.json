@@ -1,0 +1,13 @@
+{
+  "id": 3495,
+  "name": "TWISTED RIDEZ",
+  "slug": "twisted-ridez",
+  "logo": "logos/twisted-ridez.svg",
+  "models": [
+    {
+      "id": 7803,
+      "name": "Twisted Ridez",
+      "slug": "twisted-ridez"
+    }
+  ]
+}

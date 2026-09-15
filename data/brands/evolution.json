@@ -1,0 +1,48 @@
+{
+  "id": 12285,
+  "name": "EVOLUTION",
+  "slug": "evolution",
+  "logo": "logos/evolution.svg",
+  "models": [
+    {
+      "id": 20619,
+      "name": "Revolution Cycle Company",
+      "slug": "revolution-cycle-company"
+    },
+    {
+      "id": 26251,
+      "name": "Evolution Trailer Technologies Inc.",
+      "slug": "evolution-trailer-technologies-inc"
+    },
+    {
+      "id": 32016,
+      "name": "Evolution",
+      "slug": "evolution"
+    },
+    {
+      "id": 32533,
+      "name": "REVOLUTION BUILT",
+      "slug": "revolution-built"
+    },
+    {
+      "id": 33742,
+      "name": "Evolution (EVOLUTION WELDING & FABRICATION LLC)",
+      "slug": "evolution-evolution-welding-fabrication-llc"
+    },
+    {
+      "id": 37314,
+      "name": "Evolution",
+      "slug": "evolution"
+    },
+    {
+      "id": 37404,
+      "name": "Thunderbird",
+      "slug": "thunderbird"
+    },
+    {
+      "id": 37405,
+      "name": "SuperLow",
+      "slug": "superlow"
+    }
+  ]
+}

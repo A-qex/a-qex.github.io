@@ -1,0 +1,13 @@
+{
+  "id": 13817,
+  "name": "RUDE BOY",
+  "slug": "rude-boy",
+  "logo": "logos/rude-boy.svg",
+  "models": [
+    {
+      "id": 37124,
+      "name": "Rude Boy",
+      "slug": "rude-boy"
+    }
+  ]
+}

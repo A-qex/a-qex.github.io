@@ -1,0 +1,33 @@
+{
+  "id": 5064,
+  "name": "SPUDNIK EQUIPMENT COMPANY LLC",
+  "slug": "spudnik-equipment-company-llc",
+  "logo": "logos/spudnik-equipment-company-llc.svg",
+  "models": [
+    {
+      "id": 12467,
+      "name": "Spudnik Trailer",
+      "slug": "spudnik-trailer"
+    },
+    {
+      "id": 20298,
+      "name": "Belt Bulk Bed Trailer",
+      "slug": "belt-bulk-bed-trailer"
+    },
+    {
+      "id": 20299,
+      "name": "Chain Bulk Bed Trailer",
+      "slug": "chain-bulk-bed-trailer"
+    },
+    {
+      "id": 20300,
+      "name": "Belly Dump Trailer",
+      "slug": "belly-dump-trailer"
+    },
+    {
+      "id": 27052,
+      "name": "Spudnik Equipment Company LLC",
+      "slug": "spudnik-equipment-company-llc"
+    }
+  ]
+}

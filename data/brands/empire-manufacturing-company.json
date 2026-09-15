@@ -1,0 +1,13 @@
+{
+  "id": 8020,
+  "name": "EMPIRE MANUFACTURING COMPANY",
+  "slug": "empire-manufacturing-company",
+  "logo": "logos/empire-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 21464,
+      "name": "Empire Manufacturing Company",
+      "slug": "empire-manufacturing-company"
+    }
+  ]
+}

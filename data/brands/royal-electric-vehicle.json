@@ -1,0 +1,13 @@
+{
+  "id": 10700,
+  "name": "ROYAL ELECTRIC VEHICLE",
+  "slug": "royal-electric-vehicle",
+  "logo": "logos/royal-electric-vehicle.svg",
+  "models": [
+    {
+      "id": 28136,
+      "name": "ROYAL ELECTRIC VEHICLE",
+      "slug": "royal-electric-vehicle"
+    }
+  ]
+}

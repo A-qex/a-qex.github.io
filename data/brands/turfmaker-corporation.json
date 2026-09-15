@@ -1,0 +1,13 @@
+{
+  "id": 8650,
+  "name": "TURFMAKER CORPORATION",
+  "slug": "turfmaker-corporation",
+  "logo": "logos/turfmaker-corporation.svg",
+  "models": [
+    {
+      "id": 22701,
+      "name": "TurfMaker Corporation",
+      "slug": "turfmaker-corporation"
+    }
+  ]
+}

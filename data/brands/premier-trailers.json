@@ -1,0 +1,18 @@
+{
+  "id": 7971,
+  "name": "PREMIER TRAILERS",
+  "slug": "premier-trailers",
+  "logo": "logos/premier-trailers.svg",
+  "models": [
+    {
+      "id": 21315,
+      "name": "Premier Trailers",
+      "slug": "premier-trailers"
+    },
+    {
+      "id": 29169,
+      "name": "PREMIER",
+      "slug": "premier"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4692,
+  "name": "BLACK SCORPION OFF ROAD",
+  "slug": "black-scorpion-off-road",
+  "logo": "logos/black-scorpion-off-road.svg",
+  "models": [
+    {
+      "id": 9958,
+      "name": "Black Scorpion Off Road",
+      "slug": "black-scorpion-off-road"
+    }
+  ]
+}

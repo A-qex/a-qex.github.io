@@ -1,0 +1,23 @@
+{
+  "id": 7817,
+  "name": "DASH",
+  "slug": "dash",
+  "logo": "logos/dash.svg",
+  "models": [
+    {
+      "id": 20983,
+      "name": "DASH",
+      "slug": "dash"
+    },
+    {
+      "id": 31165,
+      "name": "Dash EV",
+      "slug": "dash-ev"
+    },
+    {
+      "id": 34884,
+      "name": "Dash",
+      "slug": "dash"
+    }
+  ]
+}

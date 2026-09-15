@@ -1,0 +1,13 @@
+{
+  "id": 1162,
+  "name": "EMK",
+  "slug": "emk",
+  "logo": "logos/emk.svg",
+  "models": [
+    {
+      "id": 4471,
+      "name": "EMK",
+      "slug": "emk"
+    }
+  ]
+}

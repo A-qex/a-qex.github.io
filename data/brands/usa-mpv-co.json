@@ -1,0 +1,13 @@
+{
+  "id": 12329,
+  "name": "USA MPV CO",
+  "slug": "usa-mpv-co",
+  "logo": "logos/usa-mpv-co.svg",
+  "models": [
+    {
+      "id": 32128,
+      "name": "Craggy",
+      "slug": "craggy"
+    }
+  ]
+}

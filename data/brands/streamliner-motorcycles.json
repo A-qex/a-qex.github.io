@@ -1,0 +1,13 @@
+{
+  "id": 4340,
+  "name": "STREAMLINER MOTORCYCLES",
+  "slug": "streamliner-motorcycles",
+  "logo": "logos/streamliner-motorcycles.svg",
+  "models": [
+    {
+      "id": 9142,
+      "name": "Streamliner Motorcycles",
+      "slug": "streamliner-motorcycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 814,
+  "name": "DETROIT CUSTOM CHASSIS",
+  "slug": "detroit-custom-chassis",
+  "logo": "logos/detroit-custom-chassis.svg",
+  "models": [
+    {
+      "id": 3981,
+      "name": "Z Frame",
+      "slug": "z-frame"
+    }
+  ]
+}

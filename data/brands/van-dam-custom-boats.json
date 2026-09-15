@@ -1,0 +1,13 @@
+{
+  "id": 10357,
+  "name": "VAN DAM CUSTOM BOATS",
+  "slug": "van-dam-custom-boats",
+  "logo": "logos/van-dam-custom-boats.svg",
+  "models": [
+    {
+      "id": 27359,
+      "name": "Van Dam Custom Boats",
+      "slug": "van-dam-custom-boats"
+    }
+  ]
+}

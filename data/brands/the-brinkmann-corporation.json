@@ -1,0 +1,13 @@
+{
+  "id": 3328,
+  "name": "THE BRINKMANN CORPORATION",
+  "slug": "the-brinkmann-corporation",
+  "logo": "logos/the-brinkmann-corporation.svg",
+  "models": [
+    {
+      "id": 7511,
+      "name": "The Brinkmann Corporation",
+      "slug": "the-brinkmann-corporation"
+    }
+  ]
+}

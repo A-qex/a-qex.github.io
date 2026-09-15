@@ -1,0 +1,13 @@
+{
+  "id": 1274,
+  "name": "BISON COACH",
+  "slug": "bison-coach",
+  "logo": "logos/bison-coach.svg",
+  "models": [
+    {
+      "id": 5642,
+      "name": "Bison Coach",
+      "slug": "bison-coach"
+    }
+  ]
+}

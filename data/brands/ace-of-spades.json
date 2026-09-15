@@ -1,0 +1,13 @@
+{
+  "id": 775,
+  "name": "ACE OF SPADES",
+  "slug": "ace-of-spades",
+  "logo": "logos/ace-of-spades.svg",
+  "models": [
+    {
+      "id": 3942,
+      "name": "Ace of Spades",
+      "slug": "ace-of-spades"
+    }
+  ]
+}

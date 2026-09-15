@@ -1,0 +1,13 @@
+{
+  "id": 11991,
+  "name": "AUDETTE",
+  "slug": "audette",
+  "logo": "logos/audette.svg",
+  "models": [
+    {
+      "id": 31098,
+      "name": "Audette",
+      "slug": "audette"
+    }
+  ]
+}

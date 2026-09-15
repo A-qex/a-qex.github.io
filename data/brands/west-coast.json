@@ -1,0 +1,23 @@
+{
+  "id": 10831,
+  "name": "WEST COAST",
+  "slug": "west-coast",
+  "logo": "logos/west-coast.svg",
+  "models": [
+    {
+      "id": 8213,
+      "name": "West Coast Trailer, MFG",
+      "slug": "west-coast-trailer-mfg"
+    },
+    {
+      "id": 22020,
+      "name": "West Coast Carriage Trailer",
+      "slug": "west-coast-carriage-trailer"
+    },
+    {
+      "id": 28368,
+      "name": "West Coast",
+      "slug": "west-coast"
+    }
+  ]
+}

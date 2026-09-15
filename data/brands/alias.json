@@ -1,0 +1,28 @@
+{
+  "id": 13885,
+  "name": "ALIAS",
+  "slug": "alias",
+  "logo": "logos/alias.svg",
+  "models": [
+    {
+      "id": 37271,
+      "name": "IE5",
+      "slug": "ie5"
+    },
+    {
+      "id": 37272,
+      "name": "IE7",
+      "slug": "ie7"
+    },
+    {
+      "id": 37273,
+      "name": "Utilias",
+      "slug": "utilias"
+    },
+    {
+      "id": 37274,
+      "name": "XWD",
+      "slug": "xwd"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13296,
+  "name": "ROGUE TRUCK BODY",
+  "slug": "rogue-truck-body",
+  "logo": "logos/rogue-truck-body.svg",
+  "models": [
+    {
+      "id": 35259,
+      "name": "Rogue",
+      "slug": "rogue"
+    }
+  ]
+}

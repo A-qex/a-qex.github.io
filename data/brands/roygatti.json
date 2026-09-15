@@ -1,0 +1,13 @@
+{
+  "id": 2911,
+  "name": "ROYGATTI",
+  "slug": "roygatti",
+  "logo": "logos/roygatti.svg",
+  "models": [
+    {
+      "id": 6863,
+      "name": "Roygatti",
+      "slug": "roygatti"
+    }
+  ]
+}

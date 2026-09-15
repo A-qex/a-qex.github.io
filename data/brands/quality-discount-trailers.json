@@ -1,0 +1,13 @@
+{
+  "id": 8008,
+  "name": "QUALITY DISCOUNT TRAILERS",
+  "slug": "quality-discount-trailers",
+  "logo": "logos/quality-discount-trailers.svg",
+  "models": [
+    {
+      "id": 21437,
+      "name": "Standard Trailer",
+      "slug": "standard-trailer"
+    }
+  ]
+}

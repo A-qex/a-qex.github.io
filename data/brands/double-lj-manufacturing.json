@@ -1,0 +1,13 @@
+{
+  "id": 8538,
+  "name": "DOUBLE LJ MANUFACTURING",
+  "slug": "double-lj-manufacturing",
+  "logo": "logos/double-lj-manufacturing.svg",
+  "models": [
+    {
+      "id": 22499,
+      "name": "Double LJ Manufacturing",
+      "slug": "double-lj-manufacturing"
+    }
+  ]
+}

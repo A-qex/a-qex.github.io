@@ -1,0 +1,13 @@
+{
+  "id": 795,
+  "name": "ADVANCE LIFTS",
+  "slug": "advance-lifts",
+  "logo": "logos/advance-lifts.svg",
+  "models": [
+    {
+      "id": 3956,
+      "name": "Advance Lifts",
+      "slug": "advance-lifts"
+    }
+  ]
+}

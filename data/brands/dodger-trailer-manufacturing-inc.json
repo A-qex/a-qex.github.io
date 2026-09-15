@@ -1,0 +1,18 @@
+{
+  "id": 8047,
+  "name": "DODGER TRAILER MANUFACTURING INC",
+  "slug": "dodger-trailer-manufacturing-inc",
+  "logo": "logos/dodger-trailer-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 21501,
+      "name": "580 Series",
+      "slug": "580-series"
+    },
+    {
+      "id": 21502,
+      "name": "480 Series",
+      "slug": "480-series"
+    }
+  ]
+}

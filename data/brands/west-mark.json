@@ -1,0 +1,13 @@
+{
+  "id": 1771,
+  "name": "WEST-MARK",
+  "slug": "west-mark",
+  "logo": "logos/west-mark.svg",
+  "models": [
+    {
+      "id": 5206,
+      "name": "Certified Stainless Services, Inc dba West-Mark",
+      "slug": "certified-stainless-services-inc-dba-west-mark"
+    }
+  ]
+}

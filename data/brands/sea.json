@@ -1,0 +1,198 @@
+{
+  "id": 11456,
+  "name": "SEA",
+  "slug": "sea",
+  "logo": "logos/sea.svg",
+  "models": [
+    {
+      "id": 4019,
+      "name": "Applied Research/Vertek",
+      "slug": "applied-research-vertek"
+    },
+    {
+      "id": 5481,
+      "name": "LIBERTY SEAMLESS ENTERPRISES",
+      "slug": "liberty-seamless-enterprises"
+    },
+    {
+      "id": 5870,
+      "name": "Land & Sea",
+      "slug": "land-sea"
+    },
+    {
+      "id": 5884,
+      "name": "Land and Sea Trailer Shoppe",
+      "slug": "land-and-sea-trailer-shoppe"
+    },
+    {
+      "id": 7069,
+      "name": "SEALION METAL FABRICATORS",
+      "slug": "sealion-metal-fabricators"
+    },
+    {
+      "id": 7071,
+      "name": "SEATTLE TINY HOMES",
+      "slug": "seattle-tiny-homes"
+    },
+    {
+      "id": 8485,
+      "name": "All Seasons Manufacturing",
+      "slug": "all-seasons-manufacturing"
+    },
+    {
+      "id": 17920,
+      "name": "SEALCOATERS DEPOT , INC.",
+      "slug": "sealcoaters-depot-inc"
+    },
+    {
+      "id": 19271,
+      "name": "M & T RESEARCH AND DEVELOPMENT",
+      "slug": "m-t-research-and-development"
+    },
+    {
+      "id": 19771,
+      "name": "Seahorse Trailer",
+      "slug": "seahorse-trailer"
+    },
+    {
+      "id": 21628,
+      "name": "Southeastern Seating",
+      "slug": "southeastern-seating"
+    },
+    {
+      "id": 22090,
+      "name": "Sea-Bow International Inc.",
+      "slug": "sea-bow-international-inc"
+    },
+    {
+      "id": 23297,
+      "name": "Land And Sea RV, Inc",
+      "slug": "land-and-sea-rv-inc"
+    },
+    {
+      "id": 27979,
+      "name": "7 Seas Trailers",
+      "slug": "7-seas-trailers"
+    },
+    {
+      "id": 28601,
+      "name": "Highway Maintenance",
+      "slug": "highway-maintenance"
+    },
+    {
+      "id": 28603,
+      "name": "Construction",
+      "slug": "construction"
+    },
+    {
+      "id": 28605,
+      "name": "Crane Carrier",
+      "slug": "crane-carrier"
+    },
+    {
+      "id": 28607,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 28609,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 28611,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 28613,
+      "name": "Truck Tractor",
+      "slug": "truck-tractor"
+    },
+    {
+      "id": 28615,
+      "name": "Chassis Only",
+      "slug": "chassis-only"
+    },
+    {
+      "id": 28617,
+      "name": "Refuse",
+      "slug": "refuse"
+    },
+    {
+      "id": 29641,
+      "name": "SEA",
+      "slug": "sea"
+    },
+    {
+      "id": 30236,
+      "name": "ALASKA SEA KING",
+      "slug": "alaska-sea-king"
+    },
+    {
+      "id": 30518,
+      "name": "Angel Wings",
+      "slug": "angel-wings"
+    },
+    {
+      "id": 30519,
+      "name": "XTL",
+      "slug": "xtl"
+    },
+    {
+      "id": 30520,
+      "name": "Transformer",
+      "slug": "transformer"
+    },
+    {
+      "id": 30521,
+      "name": "LY T1",
+      "slug": "ly-t1"
+    },
+    {
+      "id": 30522,
+      "name": "Airstream",
+      "slug": "airstream"
+    },
+    {
+      "id": 30523,
+      "name": "Big Box",
+      "slug": "big-box"
+    },
+    {
+      "id": 30524,
+      "name": "Step Van",
+      "slug": "step-van"
+    },
+    {
+      "id": 30525,
+      "name": "Roman",
+      "slug": "roman"
+    },
+    {
+      "id": 30526,
+      "name": "Jazz",
+      "slug": "jazz"
+    },
+    {
+      "id": 30527,
+      "name": "Rolls-Royce",
+      "slug": "rolls-royce"
+    },
+    {
+      "id": 31891,
+      "name": "Ladder",
+      "slug": "ladder"
+    },
+    {
+      "id": 31894,
+      "name": "Glider",
+      "slug": "glider"
+    },
+    {
+      "id": 37462,
+      "name": "Seangles",
+      "slug": "seangles"
+    }
+  ]
+}

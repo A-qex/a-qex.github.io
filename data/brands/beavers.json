@@ -1,0 +1,13 @@
+{
+  "id": 12288,
+  "name": "BEAVERS",
+  "slug": "beavers",
+  "logo": "logos/beavers.svg",
+  "models": [
+    {
+      "id": 32025,
+      "name": "BEAVERS",
+      "slug": "beavers"
+    }
+  ]
+}

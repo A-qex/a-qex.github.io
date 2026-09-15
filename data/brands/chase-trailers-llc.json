@@ -1,0 +1,13 @@
+{
+  "id": 2044,
+  "name": "CHASE TRAILERS, LLC",
+  "slug": "chase-trailers-llc",
+  "logo": "logos/chase-trailers-llc.svg",
+  "models": [
+    {
+      "id": 5795,
+      "name": "Chase Trailers, LLC",
+      "slug": "chase-trailers-llc"
+    }
+  ]
+}

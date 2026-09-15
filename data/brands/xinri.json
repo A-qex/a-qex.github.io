@@ -1,0 +1,253 @@
+{
+  "id": 4842,
+  "name": "XINRI",
+  "slug": "xinri",
+  "logo": "logos/xinri.svg",
+  "models": [
+    {
+      "id": 9447,
+      "name": "Xinri E-Veh Hongkong Co., Limited dba Jiangsu Xinn International Trading",
+      "slug": "xinri-e-veh-hongkong-co-limited-dba-jiangsu-xinn-international-trading"
+    },
+    {
+      "id": 10825,
+      "name": "EB02",
+      "slug": "eb02"
+    },
+    {
+      "id": 10826,
+      "name": "EM37",
+      "slug": "em37"
+    },
+    {
+      "id": 10827,
+      "name": "EM44",
+      "slug": "em44"
+    },
+    {
+      "id": 10828,
+      "name": "EM48",
+      "slug": "em48"
+    },
+    {
+      "id": 10829,
+      "name": "EM39",
+      "slug": "em39"
+    },
+    {
+      "id": 10830,
+      "name": "EM36",
+      "slug": "em36"
+    },
+    {
+      "id": 10831,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 10833,
+      "name": "EM55",
+      "slug": "em55"
+    },
+    {
+      "id": 10834,
+      "name": "EM56",
+      "slug": "em56"
+    },
+    {
+      "id": 10835,
+      "name": "EM54",
+      "slug": "em54"
+    },
+    {
+      "id": 10836,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 10837,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 10838,
+      "name": "EM50",
+      "slug": "em50"
+    },
+    {
+      "id": 10839,
+      "name": "EM53",
+      "slug": "em53"
+    },
+    {
+      "id": 10840,
+      "name": "EM59",
+      "slug": "em59"
+    },
+    {
+      "id": 10841,
+      "name": "EM45",
+      "slug": "em45"
+    },
+    {
+      "id": 10842,
+      "name": "NGY-1",
+      "slug": "ngy-1"
+    },
+    {
+      "id": 10843,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 10844,
+      "name": "NC12",
+      "slug": "nc12"
+    },
+    {
+      "id": 10845,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 10846,
+      "name": "FB",
+      "slug": "fb"
+    },
+    {
+      "id": 10847,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 10848,
+      "name": "LS",
+      "slug": "ls"
+    },
+    {
+      "id": 10849,
+      "name": "EM31",
+      "slug": "em31"
+    },
+    {
+      "id": 10850,
+      "name": "SMZY",
+      "slug": "smzy"
+    },
+    {
+      "id": 10851,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 10852,
+      "name": "DLY",
+      "slug": "dly"
+    },
+    {
+      "id": 10853,
+      "name": "SD",
+      "slug": "sd"
+    },
+    {
+      "id": 10854,
+      "name": "XDGW",
+      "slug": "xdgw"
+    },
+    {
+      "id": 10887,
+      "name": "BQ",
+      "slug": "bq"
+    },
+    {
+      "id": 10891,
+      "name": "GS3000",
+      "slug": "gs3000"
+    },
+    {
+      "id": 19395,
+      "name": "HAWK A",
+      "slug": "hawk-a"
+    },
+    {
+      "id": 19397,
+      "name": "HAWK B",
+      "slug": "hawk-b"
+    },
+    {
+      "id": 19399,
+      "name": "GRACE",
+      "slug": "grace"
+    },
+    {
+      "id": 19400,
+      "name": "XJZS",
+      "slug": "xjzs"
+    },
+    {
+      "id": 19402,
+      "name": "LION",
+      "slug": "lion"
+    },
+    {
+      "id": 19403,
+      "name": "D01",
+      "slug": "d01"
+    },
+    {
+      "id": 19405,
+      "name": "C6",
+      "slug": "c6"
+    },
+    {
+      "id": 19406,
+      "name": "V5",
+      "slug": "v5"
+    },
+    {
+      "id": 19407,
+      "name": "DPX",
+      "slug": "dpx"
+    },
+    {
+      "id": 19408,
+      "name": "CRYSTAL",
+      "slug": "crystal"
+    },
+    {
+      "id": 19409,
+      "name": "JAN11",
+      "slug": "jan11"
+    },
+    {
+      "id": 19410,
+      "name": "LMJR",
+      "slug": "lmjr"
+    },
+    {
+      "id": 19411,
+      "name": "T9",
+      "slug": "t9"
+    },
+    {
+      "id": 19412,
+      "name": "HB",
+      "slug": "hb"
+    },
+    {
+      "id": 19413,
+      "name": "GRACE-G",
+      "slug": "grace-g"
+    },
+    {
+      "id": 25646,
+      "name": "HAWK",
+      "slug": "hawk"
+    },
+    {
+      "id": 25647,
+      "name": "CAGOO",
+      "slug": "cagoo"
+    }
+  ]
+}

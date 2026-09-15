@@ -1,0 +1,13 @@
+{
+  "id": 9241,
+  "name": "CONTAINER ENTERPRISE",
+  "slug": "container-enterprise",
+  "logo": "logos/container-enterprise.svg",
+  "models": [
+    {
+      "id": 23477,
+      "name": "Container Enterprise",
+      "slug": "container-enterprise"
+    }
+  ]
+}

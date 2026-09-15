@@ -1,0 +1,13 @@
+{
+  "id": 3141,
+  "name": "RULLO CUSTOM CYCLES",
+  "slug": "rullo-custom-cycles",
+  "logo": "logos/rullo-custom-cycles.svg",
+  "models": [
+    {
+      "id": 7239,
+      "name": "Rullo Custom Cycles",
+      "slug": "rullo-custom-cycles"
+    }
+  ]
+}

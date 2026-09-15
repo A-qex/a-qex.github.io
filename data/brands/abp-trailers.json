@@ -1,0 +1,13 @@
+{
+  "id": 13508,
+  "name": "ABP TRAILERS",
+  "slug": "abp-trailers",
+  "logo": "logos/abp-trailers.svg",
+  "models": [
+    {
+      "id": 36013,
+      "name": "ABP Trailers",
+      "slug": "abp-trailers"
+    }
+  ]
+}

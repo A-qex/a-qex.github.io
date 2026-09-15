@@ -1,0 +1,13 @@
+{
+  "id": 13871,
+  "name": "BARRERA",
+  "slug": "barrera",
+  "logo": "logos/barrera.svg",
+  "models": [
+    {
+      "id": 37241,
+      "name": "Barrera",
+      "slug": "barrera"
+    }
+  ]
+}

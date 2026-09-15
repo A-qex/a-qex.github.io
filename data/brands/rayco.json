@@ -1,0 +1,78 @@
+{
+  "id": 7050,
+  "name": "RAYCO",
+  "slug": "rayco",
+  "logo": "logos/rayco.svg",
+  "models": [
+    {
+      "id": 18794,
+      "name": "JR TRAILER",
+      "slug": "jr-trailer"
+    },
+    {
+      "id": 18795,
+      "name": "RG-1635/ASA",
+      "slug": "rg-1635-asa"
+    },
+    {
+      "id": 18796,
+      "name": "RG-1665-AC",
+      "slug": "rg-1665-ac"
+    },
+    {
+      "id": 18797,
+      "name": "RG-1670-DC",
+      "slug": "rg-1670-dc"
+    },
+    {
+      "id": 18798,
+      "name": "RG-1620-SJR",
+      "slug": "rg-1620-sjr"
+    },
+    {
+      "id": 18799,
+      "name": "RG-1635-A/D",
+      "slug": "rg-1635-a-d"
+    },
+    {
+      "id": 18800,
+      "name": "RG-1665-AC/D",
+      "slug": "rg-1665-ac-d"
+    },
+    {
+      "id": 18801,
+      "name": "RG-1670-DC/H",
+      "slug": "rg-1670-dc-h"
+    },
+    {
+      "id": 18802,
+      "name": "RG-1675-DXH",
+      "slug": "rg-1675-dxh"
+    },
+    {
+      "id": 18803,
+      "name": "RG-1635-A",
+      "slug": "rg-1635-a"
+    },
+    {
+      "id": 18804,
+      "name": "RG-1635-ASA/D",
+      "slug": "rg-1635-asa-d"
+    },
+    {
+      "id": 18805,
+      "name": "RG-1665-A",
+      "slug": "rg-1665-a"
+    },
+    {
+      "id": 18806,
+      "name": "RG-1675-A",
+      "slug": "rg-1675-a"
+    },
+    {
+      "id": 29513,
+      "name": "RAYCO TRAILERS",
+      "slug": "rayco-trailers"
+    }
+  ]
+}

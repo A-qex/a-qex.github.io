@@ -1,0 +1,13 @@
+{
+  "id": 12688,
+  "name": "TRAILERMAX",
+  "slug": "trailermax",
+  "logo": "logos/trailermax.svg",
+  "models": [
+    {
+      "id": 33255,
+      "name": "TrailerMax",
+      "slug": "trailermax"
+    }
+  ]
+}

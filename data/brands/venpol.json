@@ -1,0 +1,13 @@
+{
+  "id": 12732,
+  "name": "VENPOL",
+  "slug": "venpol",
+  "logo": "logos/venpol.svg",
+  "models": [
+    {
+      "id": 33530,
+      "name": "VENPOL",
+      "slug": "venpol"
+    }
+  ]
+}

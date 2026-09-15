@@ -1,0 +1,13 @@
+{
+  "id": 12119,
+  "name": "DAYI MOTOR",
+  "slug": "dayi-motor",
+  "logo": "logos/dayi-motor.svg",
+  "models": [
+    {
+      "id": 31503,
+      "name": "Dayi Motor",
+      "slug": "dayi-motor"
+    }
+  ]
+}

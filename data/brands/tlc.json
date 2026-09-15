@@ -1,0 +1,18 @@
+{
+  "id": 14011,
+  "name": "TLC",
+  "slug": "tlc",
+  "logo": "logos/tlc.svg",
+  "models": [
+    {
+      "id": 22854,
+      "name": "TLC of Tx. Inc.",
+      "slug": "tlc-of-tx-inc"
+    },
+    {
+      "id": 37601,
+      "name": "TLC",
+      "slug": "tlc"
+    }
+  ]
+}

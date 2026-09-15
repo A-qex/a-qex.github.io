@@ -1,0 +1,13 @@
+{
+  "id": 12305,
+  "name": "RIIT",
+  "slug": "riit",
+  "logo": "logos/riit.svg",
+  "models": [
+    {
+      "id": 32054,
+      "name": "Intrepid",
+      "slug": "intrepid"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 694,
+  "name": "COUNTRY PRIDE TRAILERS",
+  "slug": "country-pride-trailers",
+  "logo": "logos/country-pride-trailers.svg",
+  "models": [
+    {
+      "id": 3823,
+      "name": "Country Pride Trailers",
+      "slug": "country-pride-trailers"
+    }
+  ]
+}

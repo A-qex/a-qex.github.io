@@ -1,0 +1,13 @@
+{
+  "id": 9254,
+  "name": "P & P MANUFACTURING",
+  "slug": "p-p-manufacturing",
+  "logo": "logos/p-p-manufacturing.svg",
+  "models": [
+    {
+      "id": 23490,
+      "name": "P & P Manufacturing",
+      "slug": "p-p-manufacturing"
+    }
+  ]
+}

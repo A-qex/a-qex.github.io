@@ -1,0 +1,13 @@
+{
+  "id": 11373,
+  "name": "CHILTON TRAILERS",
+  "slug": "chilton-trailers",
+  "logo": "logos/chilton-trailers.svg",
+  "models": [
+    {
+      "id": 29478,
+      "name": "Chilton Trailers",
+      "slug": "chilton-trailers"
+    }
+  ]
+}

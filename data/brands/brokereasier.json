@@ -1,0 +1,13 @@
+{
+  "id": 13300,
+  "name": "BROKEREASIER",
+  "slug": "brokereasier",
+  "logo": "logos/brokereasier.svg",
+  "models": [
+    {
+      "id": 35266,
+      "name": "Brokereasier",
+      "slug": "brokereasier"
+    }
+  ]
+}

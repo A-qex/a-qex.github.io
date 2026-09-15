@@ -1,0 +1,13 @@
+{
+  "id": 1233,
+  "name": "AFAB PETROLEUM EQUIPMENT & STEEL FABRICATION",
+  "slug": "afab-petroleum-equipment-steel-fabrication",
+  "logo": "logos/afab-petroleum-equipment-steel-fabrication.svg",
+  "models": [
+    {
+      "id": 4559,
+      "name": "AFAB Petroleum Equipment & Steel Fabrication",
+      "slug": "afab-petroleum-equipment-steel-fabrication"
+    }
+  ]
+}

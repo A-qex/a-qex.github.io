@@ -1,0 +1,38 @@
+{
+  "id": 3481,
+  "name": "TIFFIN MOTORHOMES, INC",
+  "slug": "tiffin-motorhomes-inc",
+  "logo": "logos/tiffin-motorhomes-inc.svg",
+  "models": [
+    {
+      "id": 7774,
+      "name": "Allegro Bay",
+      "slug": "allegro-bay"
+    },
+    {
+      "id": 7775,
+      "name": "Phaeton",
+      "slug": "phaeton"
+    },
+    {
+      "id": 7776,
+      "name": "Allegro Bus",
+      "slug": "allegro-bus"
+    },
+    {
+      "id": 7777,
+      "name": "Zephyr",
+      "slug": "zephyr"
+    },
+    {
+      "id": 7783,
+      "name": "Breeze",
+      "slug": "breeze"
+    },
+    {
+      "id": 7784,
+      "name": "Allegro Red",
+      "slug": "allegro-red"
+    }
+  ]
+}

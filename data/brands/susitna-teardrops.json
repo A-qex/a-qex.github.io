@@ -1,0 +1,13 @@
+{
+  "id": 9966,
+  "name": "SUSITNA TEARDROPS",
+  "slug": "susitna-teardrops",
+  "logo": "logos/susitna-teardrops.svg",
+  "models": [
+    {
+      "id": 25767,
+      "name": "Susitna Teardrops",
+      "slug": "susitna-teardrops"
+    }
+  ]
+}

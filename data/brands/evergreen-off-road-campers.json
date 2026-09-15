@@ -1,0 +1,13 @@
+{
+  "id": 4061,
+  "name": "EVERGREEN OFF ROAD CAMPERS",
+  "slug": "evergreen-off-road-campers",
+  "logo": "logos/evergreen-off-road-campers.svg",
+  "models": [
+    {
+      "id": 8738,
+      "name": "Evergreen Off Road Campers, LLC",
+      "slug": "evergreen-off-road-campers-llc"
+    }
+  ]
+}

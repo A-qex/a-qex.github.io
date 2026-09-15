@@ -1,0 +1,13 @@
+{
+  "id": 12303,
+  "name": "CORNELL",
+  "slug": "cornell",
+  "logo": "logos/cornell.svg",
+  "models": [
+    {
+      "id": 32042,
+      "name": "Cornell",
+      "slug": "cornell"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": 12588,
+  "name": "VICTORIA",
+  "slug": "victoria",
+  "logo": "logos/victoria.svg",
+  "models": [
+    {
+      "id": 33013,
+      "name": "Formula",
+      "slug": "formula"
+    },
+    {
+      "id": 33014,
+      "name": "Formula",
+      "slug": "formula"
+    },
+    {
+      "id": 33016,
+      "name": "Buccaneer",
+      "slug": "buccaneer"
+    },
+    {
+      "id": 33017,
+      "name": "Buccaneer",
+      "slug": "buccaneer"
+    },
+    {
+      "id": 33022,
+      "name": "V-Bob",
+      "slug": "v-bob"
+    },
+    {
+      "id": 33023,
+      "name": "V-Bob",
+      "slug": "v-bob"
+    },
+    {
+      "id": 33028,
+      "name": "Sixties",
+      "slug": "sixties"
+    },
+    {
+      "id": 33029,
+      "name": "Sixties",
+      "slug": "sixties"
+    },
+    {
+      "id": 33034,
+      "name": "Vieste (VMaxie)",
+      "slug": "vieste-vmaxie"
+    },
+    {
+      "id": 33035,
+      "name": "Vieste (VMaxie)",
+      "slug": "vieste-vmaxie"
+    },
+    {
+      "id": 33040,
+      "name": "Vieste XDV",
+      "slug": "vieste-xdv"
+    },
+    {
+      "id": 33041,
+      "name": "Vieste XDV",
+      "slug": "vieste-xdv"
+    }
+  ]
+}

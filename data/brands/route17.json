@@ -1,0 +1,13 @@
+{
+  "id": 13856,
+  "name": "ROUTE17",
+  "slug": "route17",
+  "logo": "logos/route17.svg",
+  "models": [
+    {
+      "id": 37200,
+      "name": "Dash",
+      "slug": "dash"
+    }
+  ]
+}

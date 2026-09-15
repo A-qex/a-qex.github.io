@@ -1,0 +1,13 @@
+{
+  "id": 2369,
+  "name": "SPECIALTY VEHICLES & EQUIPMENT",
+  "slug": "specialty-vehicles-equipment",
+  "logo": "logos/specialty-vehicles-equipment.svg",
+  "models": [
+    {
+      "id": 6147,
+      "name": "Specialty Vehicles & Equipment",
+      "slug": "specialty-vehicles-equipment"
+    }
+  ]
+}

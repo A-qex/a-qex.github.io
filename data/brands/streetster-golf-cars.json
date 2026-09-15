@@ -1,0 +1,13 @@
+{
+  "id": 2535,
+  "name": "STREETSTER GOLF CARS",
+  "slug": "streetster-golf-cars",
+  "logo": "logos/streetster-golf-cars.svg",
+  "models": [
+    {
+      "id": 6364,
+      "name": "Streetster Golf Cars",
+      "slug": "streetster-golf-cars"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5345,
+  "name": "CLASSIC TOWS",
+  "slug": "classic-tows",
+  "logo": "logos/classic-tows.svg",
+  "models": [
+    {
+      "id": 13674,
+      "name": "Classic Tows",
+      "slug": "classic-tows"
+    }
+  ]
+}

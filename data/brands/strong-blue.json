@@ -1,0 +1,18 @@
+{
+  "id": 13669,
+  "name": "STRONG BLUE",
+  "slug": "strong-blue",
+  "logo": "logos/strong-blue.svg",
+  "models": [
+    {
+      "id": 36479,
+      "name": "Strong Blue",
+      "slug": "strong-blue"
+    },
+    {
+      "id": 38537,
+      "name": "Valvia",
+      "slug": "valvia"
+    }
+  ]
+}

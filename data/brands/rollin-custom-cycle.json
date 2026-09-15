@@ -1,0 +1,13 @@
+{
+  "id": 8852,
+  "name": "ROLLIN' CUSTOM CYCLE",
+  "slug": "rollin-custom-cycle",
+  "logo": "logos/rollin-custom-cycle.svg",
+  "models": [
+    {
+      "id": 22956,
+      "name": "Rollin' Custom Cycle",
+      "slug": "rollin-custom-cycle"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8189,
+  "name": "C & H QUALITY TRAILER SALES",
+  "slug": "c-h-quality-trailer-sales",
+  "logo": "logos/c-h-quality-trailer-sales.svg",
+  "models": [
+    {
+      "id": 35392,
+      "name": "C & H Quality Trailer Sales",
+      "slug": "c-h-quality-trailer-sales"
+    }
+  ]
+}

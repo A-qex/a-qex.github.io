@@ -1,0 +1,28 @@
+{
+  "id": 3790,
+  "name": "WILBERT FUNERAL SERVICES",
+  "slug": "wilbert-funeral-services",
+  "logo": "logos/wilbert-funeral-services.svg",
+  "models": [
+    {
+      "id": 8315,
+      "name": "H2001 Telescoping",
+      "slug": "h2001-telescoping"
+    },
+    {
+      "id": 20265,
+      "name": "H2000 Std Unit",
+      "slug": "h2000-std-unit"
+    },
+    {
+      "id": 20266,
+      "name": "H2002 Tilting",
+      "slug": "h2002-tilting"
+    },
+    {
+      "id": 20267,
+      "name": "H2003 Tilt/Telescoping",
+      "slug": "h2003-tilt-telescoping"
+    }
+  ]
+}

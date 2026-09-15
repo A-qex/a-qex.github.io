@@ -1,0 +1,13 @@
+{
+  "id": 7736,
+  "name": "ALUMAX TRAILERS",
+  "slug": "alumax-trailers",
+  "logo": "logos/alumax-trailers.svg",
+  "models": [
+    {
+      "id": 20784,
+      "name": "Alumax Trailers",
+      "slug": "alumax-trailers"
+    }
+  ]
+}

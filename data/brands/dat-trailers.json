@@ -1,0 +1,18 @@
+{
+  "id": 5598,
+  "name": "DAT TRAILERS",
+  "slug": "dat-trailers",
+  "logo": "logos/dat-trailers.svg",
+  "models": [
+    {
+      "id": 14512,
+      "name": "Dat Trailers",
+      "slug": "dat-trailers"
+    },
+    {
+      "id": 27938,
+      "name": "WhoDat Trailers",
+      "slug": "whodat-trailers"
+    }
+  ]
+}

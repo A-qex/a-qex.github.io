@@ -1,0 +1,13 @@
+{
+  "id": 4317,
+  "name": "PRO X TRAILERS",
+  "slug": "pro-x-trailers",
+  "logo": "logos/pro-x-trailers.svg",
+  "models": [
+    {
+      "id": 9110,
+      "name": "PRO X TRAILERS",
+      "slug": "pro-x-trailers"
+    }
+  ]
+}

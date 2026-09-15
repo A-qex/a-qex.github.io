@@ -1,0 +1,33 @@
+{
+  "id": 8621,
+  "name": "CAPSTONE",
+  "slug": "capstone",
+  "logo": "logos/capstone.svg",
+  "models": [
+    {
+      "id": 4148,
+      "name": "Capstone Commerce",
+      "slug": "capstone-commerce"
+    },
+    {
+      "id": 22628,
+      "name": "Capstone",
+      "slug": "capstone"
+    },
+    {
+      "id": 37267,
+      "name": "ATM/Mobile Trailer",
+      "slug": "atm-mobile-trailer"
+    },
+    {
+      "id": 37268,
+      "name": "Secure Transport Trailer",
+      "slug": "secure-transport-trailer"
+    },
+    {
+      "id": 37269,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    }
+  ]
+}

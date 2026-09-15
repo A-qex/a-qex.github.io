@@ -1,0 +1,13 @@
+{
+  "id": 774,
+  "name": "ACCUSTOMX",
+  "slug": "accustomx",
+  "logo": "logos/accustomx.svg",
+  "models": [
+    {
+      "id": 3941,
+      "name": "ACcustomX",
+      "slug": "accustomx"
+    }
+  ]
+}

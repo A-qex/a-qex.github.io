@@ -1,0 +1,13 @@
+{
+  "id": 6273,
+  "name": "PELTZER ENTERPRISES",
+  "slug": "peltzer-enterprises",
+  "logo": "logos/peltzer-enterprises.svg",
+  "models": [
+    {
+      "id": 35318,
+      "name": "Peltzer Enterprises",
+      "slug": "peltzer-enterprises"
+    }
+  ]
+}

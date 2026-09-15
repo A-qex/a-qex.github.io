@@ -1,0 +1,13 @@
+{
+  "id": 2798,
+  "name": "REMOLQUES DI-KAR",
+  "slug": "remolques-di-kar",
+  "logo": "logos/remolques-di-kar.svg",
+  "models": [
+    {
+      "id": 6739,
+      "name": "Remolques Di-Kar",
+      "slug": "remolques-di-kar"
+    }
+  ]
+}

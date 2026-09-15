@@ -1,0 +1,13 @@
+{
+  "id": 13181,
+  "name": "ZACK SHACK",
+  "slug": "zack-shack",
+  "logo": "logos/zack-shack.svg",
+  "models": [
+    {
+      "id": 34905,
+      "name": "Zack Shack",
+      "slug": "zack-shack"
+    }
+  ]
+}

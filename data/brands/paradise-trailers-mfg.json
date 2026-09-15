@@ -1,0 +1,13 @@
+{
+  "id": 7531,
+  "name": "PARADISE TRAILERS MFG",
+  "slug": "paradise-trailers-mfg",
+  "logo": "logos/paradise-trailers-mfg.svg",
+  "models": [
+    {
+      "id": 20423,
+      "name": "Paradise Trailers Mfg",
+      "slug": "paradise-trailers-mfg"
+    }
+  ]
+}

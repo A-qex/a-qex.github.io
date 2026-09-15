@@ -1,0 +1,13 @@
+{
+  "id": 10335,
+  "name": "DRE CUSTOM TRAILERS",
+  "slug": "dre-custom-trailers",
+  "logo": "logos/dre-custom-trailers.svg",
+  "models": [
+    {
+      "id": 27552,
+      "name": "DRE CUSTOM TRAILERS",
+      "slug": "dre-custom-trailers"
+    }
+  ]
+}

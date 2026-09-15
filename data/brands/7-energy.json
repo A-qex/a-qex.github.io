@@ -1,0 +1,13 @@
+{
+  "id": 12888,
+  "name": "7 ENERGY",
+  "slug": "7-energy",
+  "logo": "logos/7-energy.svg",
+  "models": [
+    {
+      "id": 33863,
+      "name": "7 ENERGY",
+      "slug": "7-energy"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3836,
+  "name": "AA SCREEN SUPPLY",
+  "slug": "aa-screen-supply",
+  "logo": "logos/aa-screen-supply.svg",
+  "models": [
+    {
+      "id": 8379,
+      "name": "AA Screen Supply",
+      "slug": "aa-screen-supply"
+    }
+  ]
+}

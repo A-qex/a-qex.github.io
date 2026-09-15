@@ -1,0 +1,13 @@
+{
+  "id": 820,
+  "name": "DHM TRAILERS",
+  "slug": "dhm-trailers",
+  "logo": "logos/dhm-trailers.svg",
+  "models": [
+    {
+      "id": 3988,
+      "name": "DHM Trailers",
+      "slug": "dhm-trailers"
+    }
+  ]
+}

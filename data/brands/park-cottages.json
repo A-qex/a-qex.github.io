@@ -1,0 +1,13 @@
+{
+  "id": 12848,
+  "name": "PARK COTTAGES",
+  "slug": "park-cottages",
+  "logo": "logos/park-cottages.svg",
+  "models": [
+    {
+      "id": 33788,
+      "name": "PARK COTTAGES",
+      "slug": "park-cottages"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1246,
+  "name": "COLUMBIA BASIN TRAILERS",
+  "slug": "columbia-basin-trailers",
+  "logo": "logos/columbia-basin-trailers.svg",
+  "models": [
+    {
+      "id": 4571,
+      "name": "Columbia Basin Trailers",
+      "slug": "columbia-basin-trailers"
+    }
+  ]
+}

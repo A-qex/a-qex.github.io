@@ -1,0 +1,13 @@
+{
+  "id": 8580,
+  "name": "OP4 LLC",
+  "slug": "op4-llc",
+  "logo": "logos/op4-llc.svg",
+  "models": [
+    {
+      "id": 22553,
+      "name": "Op4 LLC",
+      "slug": "op4-llc"
+    }
+  ]
+}

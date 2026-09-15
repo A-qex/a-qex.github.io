@@ -1,0 +1,38 @@
+{
+  "id": 7502,
+  "name": "ALEXANDER DENNIS LIMITED",
+  "slug": "alexander-dennis-limited",
+  "logo": "logos/alexander-dennis-limited.svg",
+  "models": [
+    {
+      "id": 20367,
+      "name": "Enviro 500",
+      "slug": "enviro-500"
+    },
+    {
+      "id": 26891,
+      "name": "Enviro 200",
+      "slug": "enviro-200"
+    },
+    {
+      "id": 26892,
+      "name": "Enviro 400",
+      "slug": "enviro-400"
+    },
+    {
+      "id": 26893,
+      "name": "Enviro 500 Superlo",
+      "slug": "enviro-500-superlo"
+    },
+    {
+      "id": 26894,
+      "name": "Enviro 500 EV",
+      "slug": "enviro-500-ev"
+    },
+    {
+      "id": 26895,
+      "name": "Enviro 500 Superlo EV",
+      "slug": "enviro-500-superlo-ev"
+    }
+  ]
+}

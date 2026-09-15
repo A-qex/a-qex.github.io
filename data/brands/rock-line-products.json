@@ -1,0 +1,13 @@
+{
+  "id": 4308,
+  "name": "ROCK LINE PRODUCTS",
+  "slug": "rock-line-products",
+  "logo": "logos/rock-line-products.svg",
+  "models": [
+    {
+      "id": 9103,
+      "name": "Rock Line Products Inc.",
+      "slug": "rock-line-products-inc"
+    }
+  ]
+}

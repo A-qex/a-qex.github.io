@@ -1,0 +1,23 @@
+{
+  "id": 11832,
+  "name": "SHELBY",
+  "slug": "shelby",
+  "logo": "logos/shelby.svg",
+  "models": [
+    {
+      "id": 30569,
+      "name": "Cobra",
+      "slug": "cobra"
+    },
+    {
+      "id": 33560,
+      "name": "GT",
+      "slug": "gt"
+    },
+    {
+      "id": 34732,
+      "name": "Shelby",
+      "slug": "shelby"
+    }
+  ]
+}

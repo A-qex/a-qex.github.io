@@ -1,0 +1,13 @@
+{
+  "id": 12044,
+  "name": "BONACASSIO LIGHTING",
+  "slug": "bonacassio-lighting",
+  "logo": "logos/bonacassio-lighting.svg",
+  "models": [
+    {
+      "id": 31233,
+      "name": "Bonacassio Lighting",
+      "slug": "bonacassio-lighting"
+    }
+  ]
+}

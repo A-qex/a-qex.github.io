@@ -1,0 +1,38 @@
+{
+  "id": 948,
+  "name": "E-TUK",
+  "slug": "e-tuk",
+  "logo": "logos/e-tuk.svg",
+  "models": [
+    {
+      "id": 4162,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 4163,
+      "name": "Limo",
+      "slug": "limo"
+    },
+    {
+      "id": 4164,
+      "name": "Vendor",
+      "slug": "vendor"
+    },
+    {
+      "id": 14681,
+      "name": "Pickup20MPH",
+      "slug": "pickup20mph"
+    },
+    {
+      "id": 14684,
+      "name": "Pickup",
+      "slug": "pickup"
+    },
+    {
+      "id": 14685,
+      "name": "Raw",
+      "slug": "raw"
+    }
+  ]
+}

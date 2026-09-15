@@ -1,0 +1,18 @@
+{
+  "id": 3424,
+  "name": "THREE TWO CHOPPERS",
+  "slug": "three-two-choppers",
+  "logo": "logos/three-two-choppers.svg",
+  "models": [
+    {
+      "id": 7710,
+      "name": "Regular",
+      "slug": "regular"
+    },
+    {
+      "id": 7711,
+      "name": "Wide Body",
+      "slug": "wide-body"
+    }
+  ]
+}

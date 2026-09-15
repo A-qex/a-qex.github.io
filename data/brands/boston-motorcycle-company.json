@@ -1,0 +1,13 @@
+{
+  "id": 8530,
+  "name": "BOSTON MOTORCYCLE COMPANY",
+  "slug": "boston-motorcycle-company",
+  "logo": "logos/boston-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 22473,
+      "name": "Boston Motorcycle Company",
+      "slug": "boston-motorcycle-company"
+    }
+  ]
+}

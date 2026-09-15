@@ -1,0 +1,18 @@
+{
+  "id": 8365,
+  "name": "CHANJE",
+  "slug": "chanje",
+  "logo": "logos/chanje.svg",
+  "models": [
+    {
+      "id": 22208,
+      "name": "Chanje Truck",
+      "slug": "chanje-truck"
+    },
+    {
+      "id": 25379,
+      "name": "Chanje MPV",
+      "slug": "chanje-mpv"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9092,
+  "name": "WIRE WAGON",
+  "slug": "wire-wagon",
+  "logo": "logos/wire-wagon.svg",
+  "models": [
+    {
+      "id": 23325,
+      "name": "Wire Wagon",
+      "slug": "wire-wagon"
+    }
+  ]
+}

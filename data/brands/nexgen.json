@@ -1,0 +1,23 @@
+{
+  "id": 13658,
+  "name": "NEXGEN",
+  "slug": "nexgen",
+  "logo": "logos/nexgen.svg",
+  "models": [
+    {
+      "id": 6056,
+      "name": "NEXGEN FRAMING SYSTEM, LLC",
+      "slug": "nexgen-framing-system-llc"
+    },
+    {
+      "id": 6060,
+      "name": "Nexgen Innovations LLC",
+      "slug": "nexgen-innovations-llc"
+    },
+    {
+      "id": 36465,
+      "name": "NexGen",
+      "slug": "nexgen"
+    }
+  ]
+}

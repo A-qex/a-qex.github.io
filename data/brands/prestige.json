@@ -1,0 +1,73 @@
+{
+  "id": 11047,
+  "name": "PRESTIGE",
+  "slug": "prestige",
+  "logo": "logos/prestige.svg",
+  "models": [
+    {
+      "id": 28283,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    },
+    {
+      "id": 28284,
+      "name": "Step Deck",
+      "slug": "step-deck"
+    },
+    {
+      "id": 28285,
+      "name": "Dry Bulk Hopper in Steel",
+      "slug": "dry-bulk-hopper-in-steel"
+    },
+    {
+      "id": 28835,
+      "name": "Prestige",
+      "slug": "prestige"
+    },
+    {
+      "id": 30212,
+      "name": "Dream",
+      "slug": "dream"
+    },
+    {
+      "id": 30213,
+      "name": "Discovery",
+      "slug": "discovery"
+    },
+    {
+      "id": 30214,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 30215,
+      "name": "Illusion",
+      "slug": "illusion"
+    },
+    {
+      "id": 30216,
+      "name": "Vision",
+      "slug": "vision"
+    },
+    {
+      "id": 30217,
+      "name": "Agave",
+      "slug": "agave"
+    },
+    {
+      "id": 30218,
+      "name": "Horizon",
+      "slug": "horizon"
+    },
+    {
+      "id": 30219,
+      "name": "Encanto",
+      "slug": "encanto"
+    },
+    {
+      "id": 30220,
+      "name": "Prestige",
+      "slug": "prestige"
+    }
+  ]
+}

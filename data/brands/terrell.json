@@ -1,0 +1,13 @@
+{
+  "id": 5936,
+  "name": "TERRELL",
+  "slug": "terrell",
+  "logo": "logos/terrell.svg",
+  "models": [
+    {
+      "id": 15607,
+      "name": "Terrell Industries Ltd Trailer",
+      "slug": "terrell-industries-ltd-trailer"
+    }
+  ]
+}

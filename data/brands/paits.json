@@ -1,0 +1,168 @@
+{
+  "id": 12716,
+  "name": "PAITS",
+  "slug": "paits",
+  "logo": "logos/paits.svg",
+  "models": [
+    {
+      "id": 33344,
+      "name": "HAWK/HAWK PRO",
+      "slug": "hawk-hawk-pro"
+    },
+    {
+      "id": 33348,
+      "name": "GB100/GB200",
+      "slug": "gb100-gb200"
+    },
+    {
+      "id": 33352,
+      "name": "V80 PRO/V80 PLUS",
+      "slug": "v80-pro-v80-plus"
+    },
+    {
+      "id": 33356,
+      "name": "ROMA PRO/ROMA MAX",
+      "slug": "roma-pro-roma-max"
+    },
+    {
+      "id": 33360,
+      "name": "WAVE",
+      "slug": "wave"
+    },
+    {
+      "id": 33364,
+      "name": "V11/V15",
+      "slug": "v11-v15"
+    },
+    {
+      "id": 33368,
+      "name": "S80",
+      "slug": "s80"
+    },
+    {
+      "id": 33372,
+      "name": "Z60",
+      "slug": "z60"
+    },
+    {
+      "id": 33376,
+      "name": "XIAOLILING",
+      "slug": "xiaoliling"
+    },
+    {
+      "id": 33380,
+      "name": "C06/C07/C08/C10/C12/C24",
+      "slug": "c06-c07-c08-c10-c12-c24"
+    },
+    {
+      "id": 33384,
+      "name": "A13/A21/A22/A23/A24/A26/A27",
+      "slug": "a13-a21-a22-a23-a24-a26-a27"
+    },
+    {
+      "id": 33388,
+      "name": "S600/S700",
+      "slug": "s600-s700"
+    },
+    {
+      "id": 33392,
+      "name": "G600/G700",
+      "slug": "g600-g700"
+    },
+    {
+      "id": 33396,
+      "name": "JINYING/KAIYING/SAIYING/JUNYING",
+      "slug": "jinying-kaiying-saiying-junying"
+    },
+    {
+      "id": 33400,
+      "name": "TS1/TS2/TS3/TS5",
+      "slug": "ts1-ts2-ts3-ts5"
+    },
+    {
+      "id": 33404,
+      "name": "DM1/DM2/DM3/DM5/DM6",
+      "slug": "dm1-dm2-dm3-dm5-dm6"
+    },
+    {
+      "id": 33408,
+      "name": "MITANG/MIYOU/MIXIN/MIQI/MINI/MIWEI/MISU/MIKU",
+      "slug": "mitang-miyou-mixin-miqi-mini-miwei-misu-miku"
+    },
+    {
+      "id": 33412,
+      "name": "RONGSHI/XINSHI/RUISH/HONGSHII",
+      "slug": "rongshi-xinshi-ruish-hongshii"
+    },
+    {
+      "id": 33416,
+      "name": "EV80",
+      "slug": "ev80"
+    },
+    {
+      "id": 33420,
+      "name": "TUYUAN/TUJUN/TUJIE/TUXING/TUANG",
+      "slug": "tuyuan-tujun-tujie-tuxing-tuang"
+    },
+    {
+      "id": 33424,
+      "name": "QINTIANZHU",
+      "slug": "qintianzhu"
+    },
+    {
+      "id": 33428,
+      "name": "BAWANGLONG",
+      "slug": "bawanglong"
+    },
+    {
+      "id": 33432,
+      "name": "DAHUANGFENG",
+      "slug": "dahuangfeng"
+    },
+    {
+      "id": 33436,
+      "name": "YUTIANDI",
+      "slug": "yutiandi"
+    },
+    {
+      "id": 33440,
+      "name": "LEDIAN/LECHUN/LETIAN/LETANG/LETA/LEQING/LEBAO",
+      "slug": "ledian-lechun-letian-letang-leta-leqing-lebao"
+    },
+    {
+      "id": 33444,
+      "name": "MIYOU/MITAO/MIDOU",
+      "slug": "miyou-mitao-midou"
+    },
+    {
+      "id": 33448,
+      "name": "WEIDA/WEIXUN/WEIQI/WEIYUE/WEIYU/WEITING/WE IWUDI/WEIQING/WEIJUN/WEIQI",
+      "slug": "weida-weixun-weiqi-weiyue-weiyu-weiting-we-iwudi-weiqing-weijun-weiqi"
+    },
+    {
+      "id": 33452,
+      "name": "SUYUN/SULANG/SUKE/SUYING",
+      "slug": "suyun-sulang-suke-suying"
+    },
+    {
+      "id": 33456,
+      "name": "T3/T6/T007/TK/TTL",
+      "slug": "t3-t6-t007-tk-ttl"
+    },
+    {
+      "id": 33460,
+      "name": "XIAODIKA",
+      "slug": "xiaodika"
+    },
+    {
+      "id": 33464,
+      "name": "XINGTU/ZHENGTU",
+      "slug": "xingtu-zhengtu"
+    },
+    {
+      "id": 33468,
+      "name": "DIDONG",
+      "slug": "didong"
+    }
+  ]
+}

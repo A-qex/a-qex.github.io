@@ -1,0 +1,33 @@
+{
+  "id": 10918,
+  "name": "BREMACH",
+  "slug": "bremach",
+  "logo": "logos/bremach.svg",
+  "models": [
+    {
+      "id": 28588,
+      "name": "BRIO",
+      "slug": "brio"
+    },
+    {
+      "id": 28589,
+      "name": "TAOS",
+      "slug": "taos"
+    },
+    {
+      "id": 28590,
+      "name": "BERTAN",
+      "slug": "bertan"
+    },
+    {
+      "id": 28591,
+      "name": "PROFI",
+      "slug": "profi"
+    },
+    {
+      "id": 28592,
+      "name": "Other",
+      "slug": "other"
+    }
+  ]
+}

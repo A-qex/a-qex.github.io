@@ -1,0 +1,18 @@
+{
+  "id": 7420,
+  "name": "SUNTERA (THE SOLAR ELECTRIC CHARIOT COMPANY)",
+  "slug": "suntera-the-solar-electric-chariot-company",
+  "logo": "logos/suntera-the-solar-electric-chariot-company.svg",
+  "models": [
+    {
+      "id": 19800,
+      "name": "Sunray",
+      "slug": "sunray"
+    },
+    {
+      "id": 19801,
+      "name": "Utility  Service Vehicle (USV)",
+      "slug": "utility-service-vehicle-usv"
+    }
+  ]
+}

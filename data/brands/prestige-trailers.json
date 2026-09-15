@@ -1,0 +1,23 @@
+{
+  "id": 10786,
+  "name": "PRESTIGE TRAILERS",
+  "slug": "prestige-trailers",
+  "logo": "logos/prestige-trailers.svg",
+  "models": [
+    {
+      "id": 28283,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    },
+    {
+      "id": 28284,
+      "name": "Step Deck",
+      "slug": "step-deck"
+    },
+    {
+      "id": 28285,
+      "name": "Dry Bulk Hopper in Steel",
+      "slug": "dry-bulk-hopper-in-steel"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6930,
+  "name": "WIDOWMAKERS",
+  "slug": "widowmakers",
+  "logo": "logos/widowmakers.svg",
+  "models": [
+    {
+      "id": 18485,
+      "name": "WIDOWMAKERS",
+      "slug": "widowmakers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6293,
+  "name": "COMET",
+  "slug": "comet",
+  "logo": "logos/comet.svg",
+  "models": [
+    {
+      "id": 29820,
+      "name": "Reliance, Alloy, Comet, Sturdyweld",
+      "slug": "reliance-alloy-comet-sturdyweld"
+    }
+  ]
+}

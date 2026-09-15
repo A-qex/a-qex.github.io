@@ -1,0 +1,28 @@
+{
+  "id": 3821,
+  "name": "STREET CARS BY VOLLA'S CARTS & SERVICE",
+  "slug": "street-cars-by-volla-s-carts-service",
+  "logo": "logos/street-cars-by-volla-s-carts-service.svg",
+  "models": [
+    {
+      "id": 8345,
+      "name": "Custom Body",
+      "slug": "custom-body"
+    },
+    {
+      "id": 8346,
+      "name": "EZ-GO Body",
+      "slug": "ez-go-body"
+    },
+    {
+      "id": 8347,
+      "name": "Club Car Body",
+      "slug": "club-car-body"
+    },
+    {
+      "id": 8348,
+      "name": "Yamaha Body",
+      "slug": "yamaha-body"
+    }
+  ]
+}

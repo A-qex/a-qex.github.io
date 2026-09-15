@@ -1,0 +1,13 @@
+{
+  "id": 9827,
+  "name": "UPSTATE TRAILER MANUFACTURING",
+  "slug": "upstate-trailer-manufacturing",
+  "logo": "logos/upstate-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 25207,
+      "name": "Upstate Trailer Manufacturing",
+      "slug": "upstate-trailer-manufacturing"
+    }
+  ]
+}

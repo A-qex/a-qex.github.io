@@ -1,0 +1,13 @@
+{
+  "id": 11444,
+  "name": "D&S EQUIPMENT",
+  "slug": "d-s-equipment",
+  "logo": "logos/d-s-equipment.svg",
+  "models": [
+    {
+      "id": 29593,
+      "name": "D&S EQUIPMENT",
+      "slug": "d-s-equipment"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 11551,
+  "name": "CENNTRO",
+  "slug": "cenntro",
+  "logo": "logos/cenntro.svg",
+  "models": [
+    {
+      "id": 29840,
+      "name": "NEIBOR",
+      "slug": "neibor"
+    },
+    {
+      "id": 29841,
+      "name": "METRO",
+      "slug": "metro"
+    },
+    {
+      "id": 29842,
+      "name": "Logistar",
+      "slug": "logistar"
+    },
+    {
+      "id": 34856,
+      "name": "Deepstar",
+      "slug": "deepstar"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12923,
+  "name": "RHINO BUILDING",
+  "slug": "rhino-building",
+  "logo": "logos/rhino-building.svg",
+  "models": [
+    {
+      "id": 33965,
+      "name": "Rhino Building",
+      "slug": "rhino-building"
+    }
+  ]
+}

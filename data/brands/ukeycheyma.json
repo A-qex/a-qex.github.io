@@ -1,0 +1,93 @@
+{
+  "id": 3583,
+  "name": "UKEYCHEYMA",
+  "slug": "ukeycheyma",
+  "logo": "logos/ukeycheyma.svg",
+  "models": [
+    {
+      "id": 7955,
+      "name": "Ukeycheyma",
+      "slug": "ukeycheyma"
+    },
+    {
+      "id": 7956,
+      "name": "Ukeymawa",
+      "slug": "ukeymawa"
+    },
+    {
+      "id": 7957,
+      "name": "Koda",
+      "slug": "koda"
+    },
+    {
+      "id": 7958,
+      "name": "cityo",
+      "slug": "cityo"
+    },
+    {
+      "id": 7959,
+      "name": "Mowa",
+      "slug": "mowa"
+    },
+    {
+      "id": 7960,
+      "name": "Gambler",
+      "slug": "gambler"
+    },
+    {
+      "id": 7961,
+      "name": "Neptune",
+      "slug": "neptune"
+    },
+    {
+      "id": 8384,
+      "name": "ONO",
+      "slug": "ono"
+    },
+    {
+      "id": 8385,
+      "name": "MONOM",
+      "slug": "monom"
+    },
+    {
+      "id": 8386,
+      "name": "Jopi",
+      "slug": "jopi"
+    },
+    {
+      "id": 8453,
+      "name": "U-1500 Single Rear Wheels",
+      "slug": "u-1500-single-rear-wheels"
+    },
+    {
+      "id": 8454,
+      "name": "U-2500 Single Rear Wheels",
+      "slug": "u-2500-single-rear-wheels"
+    },
+    {
+      "id": 8455,
+      "name": "U-3500 Single Rear Wheels",
+      "slug": "u-3500-single-rear-wheels"
+    },
+    {
+      "id": 8456,
+      "name": "U-4500 Single Rear Wheels",
+      "slug": "u-4500-single-rear-wheels"
+    },
+    {
+      "id": 8457,
+      "name": "U-3500 Dual Rear Wheels",
+      "slug": "u-3500-dual-rear-wheels"
+    },
+    {
+      "id": 8458,
+      "name": "U-4500 Dual Rear Wheels",
+      "slug": "u-4500-dual-rear-wheels"
+    },
+    {
+      "id": 8462,
+      "name": "Jupiter",
+      "slug": "jupiter"
+    }
+  ]
+}

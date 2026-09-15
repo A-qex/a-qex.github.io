@@ -1,0 +1,23 @@
+{
+  "id": 1530,
+  "name": "BOSS HOSS",
+  "slug": "boss-hoss",
+  "logo": "logos/boss-hoss.svg",
+  "models": [
+    {
+      "id": 21436,
+      "name": "Boss Hoss",
+      "slug": "boss-hoss"
+    },
+    {
+      "id": 26732,
+      "name": "Super Sport",
+      "slug": "super-sport"
+    },
+    {
+      "id": 26733,
+      "name": "LS Sport",
+      "slug": "ls-sport"
+    }
+  ]
+}

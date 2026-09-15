@@ -1,0 +1,13 @@
+{
+  "id": 11722,
+  "name": "ZEEHO",
+  "slug": "zeeho",
+  "logo": "logos/zeeho.svg",
+  "models": [
+    {
+      "id": 30318,
+      "name": "ZH5000DT",
+      "slug": "zh5000dt"
+    }
+  ]
+}

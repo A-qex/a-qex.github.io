@@ -1,0 +1,13 @@
+{
+  "id": 1573,
+  "name": "BOULDER ELECTRORIDE",
+  "slug": "boulder-electroride",
+  "logo": "logos/boulder-electroride.svg",
+  "models": [
+    {
+      "id": 26734,
+      "name": "Boulder Electroride",
+      "slug": "boulder-electroride"
+    }
+  ]
+}

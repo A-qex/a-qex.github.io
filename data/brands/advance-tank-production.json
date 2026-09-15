@@ -1,0 +1,13 @@
+{
+  "id": 14147,
+  "name": "ADVANCE TANK PRODUCTION",
+  "slug": "advance-tank-production",
+  "logo": "logos/advance-tank-production.svg",
+  "models": [
+    {
+      "id": 38158,
+      "name": "Advance",
+      "slug": "advance"
+    }
+  ]
+}

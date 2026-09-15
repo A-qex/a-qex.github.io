@@ -1,0 +1,23 @@
+{
+  "id": 9049,
+  "name": "CUSTOM WELDED FRAME",
+  "slug": "custom-welded-frame",
+  "logo": "logos/custom-welded-frame.svg",
+  "models": [
+    {
+      "id": 23261,
+      "name": "CP90B",
+      "slug": "cp90b"
+    },
+    {
+      "id": 23262,
+      "name": "CP102B",
+      "slug": "cp102b"
+    },
+    {
+      "id": 23263,
+      "name": "CP80B",
+      "slug": "cp80b"
+    }
+  ]
+}

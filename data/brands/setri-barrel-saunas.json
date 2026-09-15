@@ -1,0 +1,13 @@
+{
+  "id": 14078,
+  "name": "SETRI BARREL SAUNAS",
+  "slug": "setri-barrel-saunas",
+  "logo": "logos/setri-barrel-saunas.svg",
+  "models": [
+    {
+      "id": 37934,
+      "name": "Setri Barrel Saunas",
+      "slug": "setri-barrel-saunas"
+    }
+  ]
+}

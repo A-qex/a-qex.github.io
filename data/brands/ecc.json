@@ -1,0 +1,23 @@
+{
+  "id": 4110,
+  "name": "ECC",
+  "slug": "ecc",
+  "logo": "logos/ecc.svg",
+  "models": [
+    {
+      "id": 5791,
+      "name": "LiVecchi Cycle",
+      "slug": "livecchi-cycle"
+    },
+    {
+      "id": 8819,
+      "name": "ECC",
+      "slug": "ecc"
+    },
+    {
+      "id": 20572,
+      "name": "SOLO",
+      "slug": "solo"
+    }
+  ]
+}

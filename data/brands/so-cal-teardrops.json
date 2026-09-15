@@ -1,0 +1,13 @@
+{
+  "id": 2835,
+  "name": "SO-CAL TEARDROPS",
+  "slug": "so-cal-teardrops",
+  "logo": "logos/so-cal-teardrops.svg",
+  "models": [
+    {
+      "id": 6779,
+      "name": "So-Cal Teardrops",
+      "slug": "so-cal-teardrops"
+    }
+  ]
+}

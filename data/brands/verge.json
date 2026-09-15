@@ -1,0 +1,13 @@
+{
+  "id": 12956,
+  "name": "VERGE",
+  "slug": "verge",
+  "logo": "logos/verge.svg",
+  "models": [
+    {
+      "id": 34046,
+      "name": "TS",
+      "slug": "ts"
+    }
+  ]
+}

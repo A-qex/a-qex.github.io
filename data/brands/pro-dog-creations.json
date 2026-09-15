@@ -1,0 +1,13 @@
+{
+  "id": 3104,
+  "name": "PRO DOG CREATIONS",
+  "slug": "pro-dog-creations",
+  "logo": "logos/pro-dog-creations.svg",
+  "models": [
+    {
+      "id": 7130,
+      "name": "Bull Dog 1",
+      "slug": "bull-dog-1"
+    }
+  ]
+}

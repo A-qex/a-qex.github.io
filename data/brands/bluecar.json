@@ -1,0 +1,13 @@
+{
+  "id": 4644,
+  "name": "BLUECAR",
+  "slug": "bluecar",
+  "logo": "logos/bluecar.svg",
+  "models": [
+    {
+      "id": 9841,
+      "name": "Bluecar, SAS",
+      "slug": "bluecar-sas"
+    }
+  ]
+}

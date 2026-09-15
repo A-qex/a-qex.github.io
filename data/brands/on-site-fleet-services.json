@@ -1,0 +1,13 @@
+{
+  "id": 2451,
+  "name": "ON-SITE FLEET SERVICES",
+  "slug": "on-site-fleet-services",
+  "logo": "logos/on-site-fleet-services.svg",
+  "models": [
+    {
+      "id": 6262,
+      "name": "On-Site Fleet Services Mondel",
+      "slug": "on-site-fleet-services-mondel"
+    }
+  ]
+}

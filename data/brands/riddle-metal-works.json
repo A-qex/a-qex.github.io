@@ -1,0 +1,13 @@
+{
+  "id": 12659,
+  "name": "RIDDLE METAL WORKS",
+  "slug": "riddle-metal-works",
+  "logo": "logos/riddle-metal-works.svg",
+  "models": [
+    {
+      "id": 33205,
+      "name": "RIDDLE METAL WORKS",
+      "slug": "riddle-metal-works"
+    }
+  ]
+}

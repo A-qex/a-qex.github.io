@@ -1,0 +1,13 @@
+{
+  "id": 9536,
+  "name": "WILD BOAR MANUFACTURING",
+  "slug": "wild-boar-manufacturing",
+  "logo": "logos/wild-boar-manufacturing.svg",
+  "models": [
+    {
+      "id": 23833,
+      "name": "Wild Boar Manufacturing",
+      "slug": "wild-boar-manufacturing"
+    }
+  ]
+}

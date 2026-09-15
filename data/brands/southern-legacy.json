@@ -1,0 +1,13 @@
+{
+  "id": 5928,
+  "name": "SOUTHERN LEGACY",
+  "slug": "southern-legacy",
+  "logo": "logos/southern-legacy.svg",
+  "models": [
+    {
+      "id": 15596,
+      "name": "Southern Legacy",
+      "slug": "southern-legacy"
+    }
+  ]
+}

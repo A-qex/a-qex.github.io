@@ -1,0 +1,48 @@
+{
+  "id": 643,
+  "name": "CUSTOM DESIGN",
+  "slug": "custom-design",
+  "logo": "logos/custom-design.svg",
+  "models": [
+    {
+      "id": 3718,
+      "name": "Custom Design",
+      "slug": "custom-design"
+    },
+    {
+      "id": 5269,
+      "name": "Be Seen Advertising and Custom Designs",
+      "slug": "be-seen-advertising-and-custom-designs"
+    },
+    {
+      "id": 8970,
+      "name": "Judgement Custom Design",
+      "slug": "judgement-custom-design"
+    },
+    {
+      "id": 10965,
+      "name": "Transport Custom Designs",
+      "slug": "transport-custom-designs"
+    },
+    {
+      "id": 17533,
+      "name": "Retzer Custom Design Trailers",
+      "slug": "retzer-custom-design-trailers"
+    },
+    {
+      "id": 23184,
+      "name": "Custom Designed, Inc.",
+      "slug": "custom-designed-inc"
+    },
+    {
+      "id": 28448,
+      "name": "Trailer King Custom Design and Build",
+      "slug": "trailer-king-custom-design-and-build"
+    },
+    {
+      "id": 28489,
+      "name": "Custom Design Park Model Homes",
+      "slug": "custom-design-park-model-homes"
+    }
+  ]
+}

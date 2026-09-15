@@ -1,0 +1,13 @@
+{
+  "id": 13804,
+  "name": "ORANGE X",
+  "slug": "orange-x",
+  "logo": "logos/orange-x.svg",
+  "models": [
+    {
+      "id": 36982,
+      "name": "Orange X",
+      "slug": "orange-x"
+    }
+  ]
+}

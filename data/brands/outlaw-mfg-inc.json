@@ -1,0 +1,13 @@
+{
+  "id": 7798,
+  "name": "OUTLAW MFG INC",
+  "slug": "outlaw-mfg-inc",
+  "logo": "logos/outlaw-mfg-inc.svg",
+  "models": [
+    {
+      "id": 20953,
+      "name": "Outlaw Mfg Inc Trailer",
+      "slug": "outlaw-mfg-inc-trailer"
+    }
+  ]
+}

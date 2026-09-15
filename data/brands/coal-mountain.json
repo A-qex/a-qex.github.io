@@ -1,0 +1,13 @@
+{
+  "id": 10015,
+  "name": "COAL MOUNTAIN",
+  "slug": "coal-mountain",
+  "logo": "logos/coal-mountain.svg",
+  "models": [
+    {
+      "id": 25876,
+      "name": "Coal Mountain",
+      "slug": "coal-mountain"
+    }
+  ]
+}

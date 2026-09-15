@@ -1,0 +1,13 @@
+{
+  "id": 3233,
+  "name": "VAC KING TRAILERS",
+  "slug": "vac-king-trailers",
+  "logo": "logos/vac-king-trailers.svg",
+  "models": [
+    {
+      "id": 7367,
+      "name": "Vac King Trailers",
+      "slug": "vac-king-trailers"
+    }
+  ]
+}

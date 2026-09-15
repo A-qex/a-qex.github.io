@@ -1,0 +1,13 @@
+{
+  "id": 9745,
+  "name": "ERC TRADING",
+  "slug": "erc-trading",
+  "logo": "logos/erc-trading.svg",
+  "models": [
+    {
+      "id": 24953,
+      "name": "ERC TRADING",
+      "slug": "erc-trading"
+    }
+  ]
+}

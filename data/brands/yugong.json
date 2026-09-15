@@ -1,0 +1,13 @@
+{
+  "id": 14079,
+  "name": "YUGONG",
+  "slug": "yugong",
+  "logo": "logos/yugong.svg",
+  "models": [
+    {
+      "id": 37939,
+      "name": "YJ-Series",
+      "slug": "yj-series"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10178,
+  "name": "ALFA CARGO LLC",
+  "slug": "alfa-cargo-llc",
+  "logo": "logos/alfa-cargo-llc.svg",
+  "models": [
+    {
+      "id": 26495,
+      "name": "Alfa Cargo LLC",
+      "slug": "alfa-cargo-llc"
+    }
+  ]
+}

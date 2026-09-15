@@ -1,0 +1,13 @@
+{
+  "id": 10502,
+  "name": "SWAP-N-DUMP",
+  "slug": "swap-n-dump",
+  "logo": "logos/swap-n-dump.svg",
+  "models": [
+    {
+      "id": 27636,
+      "name": "Swap-N-Dump",
+      "slug": "swap-n-dump"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": 12951,
+  "name": "Z TRAILERS",
+  "slug": "z-trailers",
+  "logo": "logos/z-trailers.svg",
+  "models": [
+    {
+      "id": 4076,
+      "name": "EZ Trailers",
+      "slug": "ez-trailers"
+    },
+    {
+      "id": 5951,
+      "name": "Halsey Z Trailers",
+      "slug": "halsey-z-trailers"
+    },
+    {
+      "id": 6691,
+      "name": "SANCHEZ TRAILERS",
+      "slug": "sanchez-trailers"
+    },
+    {
+      "id": 10710,
+      "name": "Eretz Trailer Manufacturer",
+      "slug": "eretz-trailer-manufacturer"
+    },
+    {
+      "id": 22308,
+      "name": "Legacy",
+      "slug": "legacy"
+    },
+    {
+      "id": 22309,
+      "name": "Winger",
+      "slug": "winger"
+    },
+    {
+      "id": 22310,
+      "name": "Escalade",
+      "slug": "escalade"
+    },
+    {
+      "id": 22311,
+      "name": "Timber Wolf",
+      "slug": "timber-wolf"
+    },
+    {
+      "id": 22621,
+      "name": "Reel EZ Trailers",
+      "slug": "reel-ez-trailers"
+    },
+    {
+      "id": 29399,
+      "name": "MZ Trailers / Remolques MZ",
+      "slug": "mz-trailers-remolques-mz"
+    },
+    {
+      "id": 34031,
+      "name": "Z TRAILERS",
+      "slug": "z-trailers"
+    },
+    {
+      "id": 34294,
+      "name": "XYZ Trailers",
+      "slug": "xyz-trailers"
+    },
+    {
+      "id": 34624,
+      "name": "CINCO ESTRELLAS MARQUEZ TRAILERS",
+      "slug": "cinco-estrellas-marquez-trailers"
+    },
+    {
+      "id": 37488,
+      "name": "NELSON RUIZ TRAILERS",
+      "slug": "nelson-ruiz-trailers"
+    }
+  ]
+}

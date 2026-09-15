@@ -1,0 +1,43 @@
+{
+  "id": 9020,
+  "name": "TRANSMARK",
+  "slug": "transmark",
+  "logo": "logos/transmark.svg",
+  "models": [
+    {
+      "id": 23147,
+      "name": "26 Ft. - Low Floor",
+      "slug": "26-ft-low-floor"
+    },
+    {
+      "id": 23149,
+      "name": "28 Ft. - Low Floor",
+      "slug": "28-ft-low-floor"
+    },
+    {
+      "id": 23151,
+      "name": "31 Ft. - Low Floor",
+      "slug": "31-ft-low-floor"
+    },
+    {
+      "id": 23153,
+      "name": "33 Ft. - Low Floor",
+      "slug": "33-ft-low-floor"
+    },
+    {
+      "id": 23155,
+      "name": "36 Ft. - Low Floor",
+      "slug": "36-ft-low-floor"
+    },
+    {
+      "id": 23157,
+      "name": "31 Ft. - Raised Floor",
+      "slug": "31-ft-raised-floor"
+    },
+    {
+      "id": 23159,
+      "name": "36 Ft. - Raised Floor",
+      "slug": "36-ft-raised-floor"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 10184,
+  "name": "AMW",
+  "slug": "amw",
+  "logo": "logos/amw.svg",
+  "models": [
+    {
+      "id": 26503,
+      "name": "AMW",
+      "slug": "amw"
+    },
+    {
+      "id": 35421,
+      "name": "Arc",
+      "slug": "arc"
+    }
+  ]
+}

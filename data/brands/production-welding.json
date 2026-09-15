@@ -1,0 +1,13 @@
+{
+  "id": 6864,
+  "name": "PRODUCTION WELDING",
+  "slug": "production-welding",
+  "logo": "logos/production-welding.svg",
+  "models": [
+    {
+      "id": 18362,
+      "name": "PRODUCTION WELDING",
+      "slug": "production-welding"
+    }
+  ]
+}

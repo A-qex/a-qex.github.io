@@ -1,0 +1,238 @@
+{
+  "id": 10805,
+  "name": "AIRSTREAM",
+  "slug": "airstream",
+  "logo": "logos/airstream.svg",
+  "models": [
+    {
+      "id": 5773,
+      "name": "Argosy Travel Trailer",
+      "slug": "argosy-travel-trailer"
+    },
+    {
+      "id": 5776,
+      "name": "Land Yacht Travel Trailer",
+      "slug": "land-yacht-travel-trailer"
+    },
+    {
+      "id": 5777,
+      "name": "Integrity 5th Wheel",
+      "slug": "integrity-5th-wheel"
+    },
+    {
+      "id": 28338,
+      "name": "Base Camp",
+      "slug": "base-camp"
+    },
+    {
+      "id": 30085,
+      "name": "Argosy",
+      "slug": "argosy"
+    },
+    {
+      "id": 30086,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 30087,
+      "name": "China Export",
+      "slug": "china-export"
+    },
+    {
+      "id": 30088,
+      "name": "Soveriegn",
+      "slug": "soveriegn"
+    },
+    {
+      "id": 30089,
+      "name": "Excella",
+      "slug": "excella"
+    },
+    {
+      "id": 30090,
+      "name": "International",
+      "slug": "international"
+    },
+    {
+      "id": 30091,
+      "name": "Australian Export",
+      "slug": "australian-export"
+    },
+    {
+      "id": 30092,
+      "name": "Korean Export",
+      "slug": "korean-export"
+    },
+    {
+      "id": 30093,
+      "name": "Limited",
+      "slug": "limited"
+    },
+    {
+      "id": 30094,
+      "name": "Bambi / Caravel",
+      "slug": "bambi-caravel"
+    },
+    {
+      "id": 30095,
+      "name": "Globetrotter",
+      "slug": "globetrotter"
+    },
+    {
+      "id": 30096,
+      "name": "Safari",
+      "slug": "safari"
+    },
+    {
+      "id": 30097,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30098,
+      "name": "Commercial",
+      "slug": "commercial"
+    },
+    {
+      "id": 30099,
+      "name": "Euro Bambi",
+      "slug": "euro-bambi"
+    },
+    {
+      "id": 30100,
+      "name": "Land Yacht",
+      "slug": "land-yacht"
+    },
+    {
+      "id": 30101,
+      "name": "Integrity 5th Wheel",
+      "slug": "integrity-5th-wheel"
+    },
+    {
+      "id": 30102,
+      "name": "Lightweight Concept",
+      "slug": "lightweight-concept"
+    },
+    {
+      "id": 30103,
+      "name": "International Export",
+      "slug": "international-export"
+    },
+    {
+      "id": 30104,
+      "name": "Parkway",
+      "slug": "parkway"
+    },
+    {
+      "id": 30105,
+      "name": "75th Anniversary Model",
+      "slug": "75th-anniversary-model"
+    },
+    {
+      "id": 30106,
+      "name": "Nest",
+      "slug": "nest"
+    },
+    {
+      "id": 30107,
+      "name": "Safari Sport",
+      "slug": "safari-sport"
+    },
+    {
+      "id": 30108,
+      "name": "Pan America",
+      "slug": "pan-america"
+    },
+    {
+      "id": 30109,
+      "name": "Flying Cloud",
+      "slug": "flying-cloud"
+    },
+    {
+      "id": 30111,
+      "name": "Bambi",
+      "slug": "bambi"
+    },
+    {
+      "id": 30112,
+      "name": "Safari Export",
+      "slug": "safari-export"
+    },
+    {
+      "id": 30113,
+      "name": "B-Van",
+      "slug": "b-van"
+    },
+    {
+      "id": 30114,
+      "name": "Motorhome, Front Diesel Engine",
+      "slug": "motorhome-front-diesel-engine"
+    },
+    {
+      "id": 30115,
+      "name": "Bus Type Motorhome",
+      "slug": "bus-type-motorhome"
+    },
+    {
+      "id": 30116,
+      "name": "Interstate Van",
+      "slug": "interstate-van"
+    },
+    {
+      "id": 30117,
+      "name": "Motorhome",
+      "slug": "motorhome"
+    },
+    {
+      "id": 30123,
+      "name": "70th Anniversary Model",
+      "slug": "70th-anniversary-model"
+    },
+    {
+      "id": 30124,
+      "name": "Westfalia",
+      "slug": "westfalia"
+    },
+    {
+      "id": 30125,
+      "name": "C-Body",
+      "slug": "c-body"
+    },
+    {
+      "id": 30127,
+      "name": "Audiometric Unit",
+      "slug": "audiometric-unit"
+    },
+    {
+      "id": 30128,
+      "name": "Caravelle",
+      "slug": "caravelle"
+    },
+    {
+      "id": 30129,
+      "name": "Funeral Coach",
+      "slug": "funeral-coach"
+    },
+    {
+      "id": 30130,
+      "name": "Minuet",
+      "slug": "minuet"
+    },
+    {
+      "id": 30131,
+      "name": "Transporter",
+      "slug": "transporter"
+    },
+    {
+      "id": 32991,
+      "name": "HY-VL888",
+      "slug": "hy-vl888"
+    },
+    {
+      "id": 33332,
+      "name": "Tradewind",
+      "slug": "tradewind"
+    }
+  ]
+}

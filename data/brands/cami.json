@@ -1,0 +1,53 @@
+{
+  "id": 1885,
+  "name": "CAMI",
+  "slug": "cami",
+  "logo": "logos/cami.svg",
+  "models": [
+    {
+      "id": 5398,
+      "name": "Hydra Spyder",
+      "slug": "hydra-spyder"
+    },
+    {
+      "id": 5399,
+      "name": "Hydra Gator",
+      "slug": "hydra-gator"
+    },
+    {
+      "id": 5401,
+      "name": "Motorcycle Diesel/Bio Diesel Trikes",
+      "slug": "motorcycle-diesel-bio-diesel-trikes"
+    },
+    {
+      "id": 23593,
+      "name": "Camits Industries, Inc.",
+      "slug": "camits-industries-inc"
+    },
+    {
+      "id": 26988,
+      "name": "Amphibious Responder",
+      "slug": "amphibious-responder"
+    },
+    {
+      "id": 26989,
+      "name": "Terra Wind",
+      "slug": "terra-wind"
+    },
+    {
+      "id": 26990,
+      "name": "Hydra-Terra",
+      "slug": "hydra-terra"
+    },
+    {
+      "id": 29254,
+      "name": "TRACTOCAMIONES Y CARROCERIAS \"REMADA\"",
+      "slug": "tractocamiones-y-carrocerias-remada"
+    },
+    {
+      "id": 35730,
+      "name": "Amphiquest",
+      "slug": "amphiquest"
+    }
+  ]
+}

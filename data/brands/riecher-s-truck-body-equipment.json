@@ -1,0 +1,13 @@
+{
+  "id": 2816,
+  "name": "RIECHER'S TRUCK BODY & EQUIPMENT",
+  "slug": "riecher-s-truck-body-equipment",
+  "logo": "logos/riecher-s-truck-body-equipment.svg",
+  "models": [
+    {
+      "id": 6757,
+      "name": "Riecher's Truck Body & Equipment Co.",
+      "slug": "riecher-s-truck-body-equipment-co"
+    }
+  ]
+}

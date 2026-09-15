@@ -1,0 +1,13 @@
+{
+  "id": 3149,
+  "name": "SYNERGY TRAILER",
+  "slug": "synergy-trailer",
+  "logo": "logos/synergy-trailer.svg",
+  "models": [
+    {
+      "id": 7251,
+      "name": "Synergy Trailer",
+      "slug": "synergy-trailer"
+    }
+  ]
+}

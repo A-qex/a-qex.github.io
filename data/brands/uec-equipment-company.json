@@ -1,0 +1,13 @@
+{
+  "id": 9538,
+  "name": "UEC EQUIPMENT COMPANY",
+  "slug": "uec-equipment-company",
+  "logo": "logos/uec-equipment-company.svg",
+  "models": [
+    {
+      "id": 23846,
+      "name": "UEC Equipment Company",
+      "slug": "uec-equipment-company"
+    }
+  ]
+}

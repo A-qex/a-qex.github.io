@@ -1,0 +1,18 @@
+{
+  "id": 12644,
+  "name": "TUFFY",
+  "slug": "tuffy",
+  "logo": "logos/tuffy.svg",
+  "models": [
+    {
+      "id": 26877,
+      "name": "Tuffy Tilt Tables",
+      "slug": "tuffy-tilt-tables"
+    },
+    {
+      "id": 33173,
+      "name": "Tuffy",
+      "slug": "tuffy"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6939,
+  "name": "SAN CLEMENTE GOLF CARTS",
+  "slug": "san-clemente-golf-carts",
+  "logo": "logos/san-clemente-golf-carts.svg",
+  "models": [
+    {
+      "id": 18499,
+      "name": "Roadster",
+      "slug": "roadster"
+    }
+  ]
+}

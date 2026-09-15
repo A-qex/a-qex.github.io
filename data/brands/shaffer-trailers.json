@@ -1,0 +1,13 @@
+{
+  "id": 12006,
+  "name": "SHAFFER TRAILERS",
+  "slug": "shaffer-trailers",
+  "logo": "logos/shaffer-trailers.svg",
+  "models": [
+    {
+      "id": 31118,
+      "name": "Shaffer Trailers",
+      "slug": "shaffer-trailers"
+    }
+  ]
+}

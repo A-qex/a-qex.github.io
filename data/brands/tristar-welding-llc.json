@@ -1,0 +1,13 @@
+{
+  "id": 10069,
+  "name": "TRISTAR WELDING LLC",
+  "slug": "tristar-welding-llc",
+  "logo": "logos/tristar-welding-llc.svg",
+  "models": [
+    {
+      "id": 26020,
+      "name": "TriStar Welding LLC",
+      "slug": "tristar-welding-llc"
+    }
+  ]
+}

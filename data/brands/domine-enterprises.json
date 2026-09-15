@@ -1,0 +1,13 @@
+{
+  "id": 1479,
+  "name": "DOMINE ENTERPRISES",
+  "slug": "domine-enterprises",
+  "logo": "logos/domine-enterprises.svg",
+  "models": [
+    {
+      "id": 4816,
+      "name": "Domine Enterprises",
+      "slug": "domine-enterprises"
+    }
+  ]
+}

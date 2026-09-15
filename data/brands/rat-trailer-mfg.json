@@ -1,0 +1,13 @@
+{
+  "id": 6204,
+  "name": "RAT TRAILER MFG",
+  "slug": "rat-trailer-mfg",
+  "logo": "logos/rat-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 17215,
+      "name": "RAT Trailer Mfg",
+      "slug": "rat-trailer-mfg"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11785,
+  "name": "BIVOUAC OVERLAND",
+  "slug": "bivouac-overland",
+  "logo": "logos/bivouac-overland.svg",
+  "models": [
+    {
+      "id": 30430,
+      "name": "BIVOUAC OVERLAND",
+      "slug": "bivouac-overland"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5425,
+  "name": "SHIVERS UTILITY TRAILER",
+  "slug": "shivers-utility-trailer",
+  "logo": "logos/shivers-utility-trailer.svg",
+  "models": [
+    {
+      "id": 14046,
+      "name": "Shivers Utility Trailer",
+      "slug": "shivers-utility-trailer"
+    }
+  ]
+}

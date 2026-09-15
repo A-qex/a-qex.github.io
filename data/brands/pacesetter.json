@@ -1,0 +1,18 @@
+{
+  "id": 6457,
+  "name": "PACESETTER",
+  "slug": "pacesetter",
+  "logo": "logos/pacesetter.svg",
+  "models": [
+    {
+      "id": 9134,
+      "name": "Pacesetter Boat",
+      "slug": "pacesetter-boat"
+    },
+    {
+      "id": 17758,
+      "name": "Pacesetter",
+      "slug": "pacesetter"
+    }
+  ]
+}

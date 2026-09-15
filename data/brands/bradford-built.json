@@ -1,0 +1,13 @@
+{
+  "id": 6674,
+  "name": "BRADFORD BUILT",
+  "slug": "bradford-built",
+  "logo": "logos/bradford-built.svg",
+  "models": [
+    {
+      "id": 18064,
+      "name": "Bradford Built",
+      "slug": "bradford-built"
+    }
+  ]
+}

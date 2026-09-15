@@ -1,0 +1,48 @@
+{
+  "id": 12187,
+  "name": "RUNHORSE",
+  "slug": "runhorse",
+  "logo": "logos/runhorse.svg",
+  "models": [
+    {
+      "id": 31705,
+      "name": "J1",
+      "slug": "j1"
+    },
+    {
+      "id": 31706,
+      "name": "J1-C",
+      "slug": "j1-c"
+    },
+    {
+      "id": 31707,
+      "name": "J1-D",
+      "slug": "j1-d"
+    },
+    {
+      "id": 31717,
+      "name": "J2",
+      "slug": "j2"
+    },
+    {
+      "id": 31718,
+      "name": "J2-C",
+      "slug": "j2-c"
+    },
+    {
+      "id": 31719,
+      "name": "J2-D",
+      "slug": "j2-d"
+    },
+    {
+      "id": 31720,
+      "name": "J2-P",
+      "slug": "j2-p"
+    },
+    {
+      "id": 31721,
+      "name": "TEV",
+      "slug": "tev"
+    }
+  ]
+}

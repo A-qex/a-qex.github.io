@@ -1,0 +1,13 @@
+{
+  "id": 12497,
+  "name": "BNECOZONE",
+  "slug": "bnecozone",
+  "logo": "logos/bnecozone.svg",
+  "models": [
+    {
+      "id": 32597,
+      "name": "BN Series",
+      "slug": "bn-series"
+    }
+  ]
+}

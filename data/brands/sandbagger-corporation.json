@@ -1,0 +1,13 @@
+{
+  "id": 7745,
+  "name": "SANDBAGGER CORPORATION",
+  "slug": "sandbagger-corporation",
+  "logo": "logos/sandbagger-corporation.svg",
+  "models": [
+    {
+      "id": 20796,
+      "name": "Sandbagger Corporation Trailer",
+      "slug": "sandbagger-corporation-trailer"
+    }
+  ]
+}

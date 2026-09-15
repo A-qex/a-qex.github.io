@@ -1,0 +1,13 @@
+{
+  "id": 3506,
+  "name": "SHENZHEN GREENWHEEL ELECTRIC VEHICLE",
+  "slug": "shenzhen-greenwheel-electric-vehicle",
+  "logo": "logos/shenzhen-greenwheel-electric-vehicle.svg",
+  "models": [
+    {
+      "id": 7837,
+      "name": "AC60- V2D",
+      "slug": "ac60-v2d"
+    }
+  ]
+}

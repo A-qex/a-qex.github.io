@@ -1,0 +1,13 @@
+{
+  "id": 1839,
+  "name": "COMPASS NORTH",
+  "slug": "compass-north",
+  "logo": "logos/compass-north.svg",
+  "models": [
+    {
+      "id": 5326,
+      "name": "COMPASS NORTH",
+      "slug": "compass-north"
+    }
+  ]
+}

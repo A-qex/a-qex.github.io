@@ -1,0 +1,13 @@
+{
+  "id": 13109,
+  "name": "NORTHWEST TOWERS",
+  "slug": "northwest-towers",
+  "logo": "logos/northwest-towers.svg",
+  "models": [
+    {
+      "id": 34753,
+      "name": "Northwest Towers",
+      "slug": "northwest-towers"
+    }
+  ]
+}

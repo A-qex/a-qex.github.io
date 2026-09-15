@@ -1,0 +1,13 @@
+{
+  "id": 1292,
+  "name": "EQUUS AUTOMOTIVE",
+  "slug": "equus-automotive",
+  "logo": "logos/equus-automotive.svg",
+  "models": [
+    {
+      "id": 4623,
+      "name": "Equus Passenger Car",
+      "slug": "equus-passenger-car"
+    }
+  ]
+}

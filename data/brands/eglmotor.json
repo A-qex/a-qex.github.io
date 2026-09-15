@@ -1,0 +1,288 @@
+{
+  "id": 13057,
+  "name": "EGLMOTOR",
+  "slug": "eglmotor",
+  "logo": "logos/eglmotor.svg",
+  "models": [
+    {
+      "id": 34589,
+      "name": "ROSSI RS",
+      "slug": "rossi-rs"
+    },
+    {
+      "id": 34590,
+      "name": "JIGGER",
+      "slug": "jigger"
+    },
+    {
+      "id": 34591,
+      "name": "ROMA",
+      "slug": "roma"
+    },
+    {
+      "id": 34592,
+      "name": "CROSS",
+      "slug": "cross"
+    },
+    {
+      "id": 34593,
+      "name": "BWS PLUS",
+      "slug": "bws-plus"
+    },
+    {
+      "id": 34594,
+      "name": "ADVENTURE",
+      "slug": "adventure"
+    },
+    {
+      "id": 34595,
+      "name": "F1",
+      "slug": "f1"
+    },
+    {
+      "id": 34596,
+      "name": "DEVELERY",
+      "slug": "develery"
+    },
+    {
+      "id": 34597,
+      "name": "WARRIOR",
+      "slug": "warrior"
+    },
+    {
+      "id": 34598,
+      "name": "MARAUDER",
+      "slug": "marauder"
+    },
+    {
+      "id": 34599,
+      "name": "VALIANT",
+      "slug": "valiant"
+    },
+    {
+      "id": 34600,
+      "name": "AREA",
+      "slug": "area"
+    },
+    {
+      "id": 34601,
+      "name": "SNOW",
+      "slug": "snow"
+    },
+    {
+      "id": 34602,
+      "name": "BOOMER",
+      "slug": "boomer"
+    },
+    {
+      "id": 34603,
+      "name": "WILLY",
+      "slug": "willy"
+    },
+    {
+      "id": 34604,
+      "name": "X-TREMOR",
+      "slug": "x-tremor"
+    },
+    {
+      "id": 34605,
+      "name": "REVENGE",
+      "slug": "revenge"
+    },
+    {
+      "id": 34606,
+      "name": "GRILLO",
+      "slug": "grillo"
+    },
+    {
+      "id": 34607,
+      "name": "TORNADO",
+      "slug": "tornado"
+    },
+    {
+      "id": 34608,
+      "name": "MINI TANK",
+      "slug": "mini-tank"
+    },
+    {
+      "id": 34609,
+      "name": "MAVERICK",
+      "slug": "maverick"
+    },
+    {
+      "id": 34610,
+      "name": "HRX",
+      "slug": "hrx"
+    },
+    {
+      "id": 34611,
+      "name": "HRC",
+      "slug": "hrc"
+    },
+    {
+      "id": 34612,
+      "name": "HRE",
+      "slug": "hre"
+    },
+    {
+      "id": 34613,
+      "name": "HRA",
+      "slug": "hra"
+    },
+    {
+      "id": 34614,
+      "name": "HAND",
+      "slug": "hand"
+    },
+    {
+      "id": 34615,
+      "name": "RAMMER",
+      "slug": "rammer"
+    },
+    {
+      "id": 37794,
+      "name": "EGL6000D",
+      "slug": "egl6000d"
+    },
+    {
+      "id": 37795,
+      "name": "EGL5000D",
+      "slug": "egl5000d"
+    },
+    {
+      "id": 37796,
+      "name": "EGL3000D",
+      "slug": "egl3000d"
+    },
+    {
+      "id": 37797,
+      "name": "EGL2000D",
+      "slug": "egl2000d"
+    },
+    {
+      "id": 37798,
+      "name": "EGL1500D",
+      "slug": "egl1500d"
+    },
+    {
+      "id": 37799,
+      "name": "EGL1200D",
+      "slug": "egl1200d"
+    },
+    {
+      "id": 37800,
+      "name": "EGL1000D",
+      "slug": "egl1000d"
+    },
+    {
+      "id": 37801,
+      "name": "EGL800D",
+      "slug": "egl800d"
+    },
+    {
+      "id": 37802,
+      "name": "EGL500D",
+      "slug": "egl500d"
+    },
+    {
+      "id": 37803,
+      "name": "EGL350D",
+      "slug": "egl350d"
+    },
+    {
+      "id": 37804,
+      "name": "EGL800YS",
+      "slug": "egl800ys"
+    },
+    {
+      "id": 37805,
+      "name": "EGL700YS",
+      "slug": "egl700ys"
+    },
+    {
+      "id": 37806,
+      "name": "EGL600YS",
+      "slug": "egl600ys"
+    },
+    {
+      "id": 37807,
+      "name": "EGL500YS",
+      "slug": "egl500ys"
+    },
+    {
+      "id": 37808,
+      "name": "EGL350YS",
+      "slug": "egl350ys"
+    },
+    {
+      "id": 37809,
+      "name": "EGL300YS",
+      "slug": "egl300ys"
+    },
+    {
+      "id": 37810,
+      "name": "EGL250YS",
+      "slug": "egl250ys"
+    },
+    {
+      "id": 37811,
+      "name": "EGL200YS",
+      "slug": "egl200ys"
+    },
+    {
+      "id": 37812,
+      "name": "EGL150YS",
+      "slug": "egl150ys"
+    },
+    {
+      "id": 37813,
+      "name": "EGL125YS",
+      "slug": "egl125ys"
+    },
+    {
+      "id": 37814,
+      "name": "EGL800GY",
+      "slug": "egl800gy"
+    },
+    {
+      "id": 37815,
+      "name": "EGL700GY",
+      "slug": "egl700gy"
+    },
+    {
+      "id": 37816,
+      "name": "EGL500GY",
+      "slug": "egl500gy"
+    },
+    {
+      "id": 37817,
+      "name": "EGL350GY",
+      "slug": "egl350gy"
+    },
+    {
+      "id": 37818,
+      "name": "EGL300GY",
+      "slug": "egl300gy"
+    },
+    {
+      "id": 37819,
+      "name": "EGL250GY",
+      "slug": "egl250gy"
+    },
+    {
+      "id": 37820,
+      "name": "EGL200GY",
+      "slug": "egl200gy"
+    },
+    {
+      "id": 37821,
+      "name": "EGL150GY",
+      "slug": "egl150gy"
+    },
+    {
+      "id": 37822,
+      "name": "EGL125GY",
+      "slug": "egl125gy"
+    }
+  ]
+}

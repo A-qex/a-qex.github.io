@@ -1,0 +1,13 @@
+{
+  "id": 2528,
+  "name": "ORTEQ ENERGY SERVICES",
+  "slug": "orteq-energy-services",
+  "logo": "logos/orteq-energy-services.svg",
+  "models": [
+    {
+      "id": 6352,
+      "name": "Orteq Energy",
+      "slug": "orteq-energy"
+    }
+  ]
+}

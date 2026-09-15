@@ -1,0 +1,28 @@
+{
+  "id": 3813,
+  "name": "ZAP",
+  "slug": "zap",
+  "logo": "logos/zap.svg",
+  "models": [
+    {
+      "id": 8319,
+      "name": "First Edition",
+      "slug": "first-edition"
+    },
+    {
+      "id": 27035,
+      "name": "2 Passenger",
+      "slug": "2-passenger"
+    },
+    {
+      "id": 27036,
+      "name": "4 Passenger",
+      "slug": "4-passenger"
+    },
+    {
+      "id": 27037,
+      "name": "6 Passenger",
+      "slug": "6-passenger"
+    }
+  ]
+}

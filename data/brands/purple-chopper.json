@@ -1,0 +1,13 @@
+{
+  "id": 2677,
+  "name": "PURPLE CHOPPER",
+  "slug": "purple-chopper",
+  "logo": "logos/purple-chopper.svg",
+  "models": [
+    {
+      "id": 6563,
+      "name": "Purple Chopper",
+      "slug": "purple-chopper"
+    }
+  ]
+}

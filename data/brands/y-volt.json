@@ -1,0 +1,18 @@
+{
+  "id": 14061,
+  "name": "Y-VOLT",
+  "slug": "y-volt",
+  "logo": "logos/y-volt.svg",
+  "models": [
+    {
+      "id": 37870,
+      "name": "Surge V",
+      "slug": "surge-v"
+    },
+    {
+      "id": 37871,
+      "name": "Surge Spark",
+      "slug": "surge-spark"
+    }
+  ]
+}

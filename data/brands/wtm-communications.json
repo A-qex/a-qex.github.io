@@ -1,0 +1,13 @@
+{
+  "id": 8946,
+  "name": "WTM COMMUNICATIONS",
+  "slug": "wtm-communications",
+  "logo": "logos/wtm-communications.svg",
+  "models": [
+    {
+      "id": 23073,
+      "name": "WTM Communications",
+      "slug": "wtm-communications"
+    }
+  ]
+}

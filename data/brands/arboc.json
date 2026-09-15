@@ -1,0 +1,38 @@
+{
+  "id": 10315,
+  "name": "ARBOC",
+  "slug": "arboc",
+  "logo": "logos/arboc.svg",
+  "models": [
+    {
+      "id": 27298,
+      "name": "Spirit of Equess",
+      "slug": "spirit-of-equess"
+    },
+    {
+      "id": 38117,
+      "name": "Spirit of Mobility",
+      "slug": "spirit-of-mobility"
+    },
+    {
+      "id": 38118,
+      "name": "Spirit of Freedom",
+      "slug": "spirit-of-freedom"
+    },
+    {
+      "id": 38119,
+      "name": "Spirit of Liberty",
+      "slug": "spirit-of-liberty"
+    },
+    {
+      "id": 38120,
+      "name": "Spirit of America",
+      "slug": "spirit-of-america"
+    },
+    {
+      "id": 38121,
+      "name": "Spirit of Independence",
+      "slug": "spirit-of-independence"
+    }
+  ]
+}

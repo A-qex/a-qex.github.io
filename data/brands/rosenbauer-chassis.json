@@ -1,0 +1,13 @@
+{
+  "id": 9894,
+  "name": "ROSENBAUER CHASSIS",
+  "slug": "rosenbauer-chassis",
+  "logo": "logos/rosenbauer-chassis.svg",
+  "models": [
+    {
+      "id": 25423,
+      "name": "Rosenbauer Chassis",
+      "slug": "rosenbauer-chassis"
+    }
+  ]
+}

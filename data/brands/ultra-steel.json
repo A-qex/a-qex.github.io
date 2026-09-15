@@ -1,0 +1,13 @@
+{
+  "id": 12398,
+  "name": "ULTRA STEEL",
+  "slug": "ultra-steel",
+  "logo": "logos/ultra-steel.svg",
+  "models": [
+    {
+      "id": 32335,
+      "name": "Ultra Steel",
+      "slug": "ultra-steel"
+    }
+  ]
+}

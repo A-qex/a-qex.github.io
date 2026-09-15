@@ -1,0 +1,13 @@
+{
+  "id": 3333,
+  "name": "SABRE TRAILERS",
+  "slug": "sabre-trailers",
+  "logo": "logos/sabre-trailers.svg",
+  "models": [
+    {
+      "id": 7525,
+      "name": "Sabre Trailers",
+      "slug": "sabre-trailers"
+    }
+  ]
+}

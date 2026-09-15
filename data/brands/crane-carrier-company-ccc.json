@@ -1,0 +1,98 @@
+{
+  "id": 4454,
+  "name": "CRANE CARRIER COMPANY (CCC)",
+  "slug": "crane-carrier-company-ccc",
+  "logo": "logos/crane-carrier-company-ccc.svg",
+  "models": [
+    {
+      "id": 26303,
+      "name": "LET2",
+      "slug": "let2"
+    },
+    {
+      "id": 26304,
+      "name": "LET2CC",
+      "slug": "let2cc"
+    },
+    {
+      "id": 26305,
+      "name": "LDT2",
+      "slug": "ldt2"
+    },
+    {
+      "id": 26306,
+      "name": "LDT2CC",
+      "slug": "ldt2cc"
+    },
+    {
+      "id": 26307,
+      "name": "COE2",
+      "slug": "coe2"
+    },
+    {
+      "id": 26308,
+      "name": "COE3",
+      "slug": "coe3"
+    },
+    {
+      "id": 26309,
+      "name": "DR",
+      "slug": "dr"
+    },
+    {
+      "id": 26310,
+      "name": "WS",
+      "slug": "ws"
+    },
+    {
+      "id": 26311,
+      "name": "AG",
+      "slug": "ag"
+    },
+    {
+      "id": 26312,
+      "name": "C3100",
+      "slug": "c3100"
+    },
+    {
+      "id": 26313,
+      "name": "KF3200C",
+      "slug": "kf3200c"
+    },
+    {
+      "id": 26314,
+      "name": "C3300",
+      "slug": "c3300"
+    },
+    {
+      "id": 26315,
+      "name": "C6000",
+      "slug": "c6000"
+    },
+    {
+      "id": 26317,
+      "name": "Crane Carrier Company",
+      "slug": "crane-carrier-company"
+    },
+    {
+      "id": 28055,
+      "name": "OEM",
+      "slug": "oem"
+    },
+    {
+      "id": 28056,
+      "name": "LNT",
+      "slug": "lnt"
+    },
+    {
+      "id": 28057,
+      "name": "LETOE",
+      "slug": "letoe"
+    },
+    {
+      "id": 29589,
+      "name": "COE4",
+      "slug": "coe4"
+    }
+  ]
+}

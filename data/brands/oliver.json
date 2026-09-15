@@ -1,0 +1,18 @@
+{
+  "id": 2377,
+  "name": "OLIVER",
+  "slug": "oliver",
+  "logo": "logos/oliver.svg",
+  "models": [
+    {
+      "id": 6154,
+      "name": "OLIVER FIBERGLASS",
+      "slug": "oliver-fiberglass"
+    },
+    {
+      "id": 17194,
+      "name": "Oliver Travel Trailer",
+      "slug": "oliver-travel-trailer"
+    }
+  ]
+}

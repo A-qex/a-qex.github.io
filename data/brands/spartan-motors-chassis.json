@@ -1,0 +1,263 @@
+{
+  "id": 3758,
+  "name": "SPARTAN MOTORS CHASSIS",
+  "slug": "spartan-motors-chassis",
+  "logo": "logos/spartan-motors-chassis.svg",
+  "models": [
+    {
+      "id": 8226,
+      "name": "K2",
+      "slug": "k2"
+    },
+    {
+      "id": 8227,
+      "name": "Mountain Master (MM)",
+      "slug": "mountain-master-mm"
+    },
+    {
+      "id": 8229,
+      "name": "Transit Bus",
+      "slug": "transit-bus"
+    },
+    {
+      "id": 8230,
+      "name": "School Bus",
+      "slug": "school-bus"
+    },
+    {
+      "id": 8231,
+      "name": "Specialty Vehicle",
+      "slug": "specialty-vehicle"
+    },
+    {
+      "id": 8232,
+      "name": "K3",
+      "slug": "k3"
+    },
+    {
+      "id": 8233,
+      "name": "Gladiator",
+      "slug": "gladiator"
+    },
+    {
+      "id": 8234,
+      "name": "Metro Star",
+      "slug": "metro-star"
+    },
+    {
+      "id": 8235,
+      "name": "Furion - RT",
+      "slug": "furion-rt"
+    },
+    {
+      "id": 8236,
+      "name": "Metro Star - RT",
+      "slug": "metro-star-rt"
+    },
+    {
+      "id": 8237,
+      "name": "Furion",
+      "slug": "furion"
+    },
+    {
+      "id": 8238,
+      "name": "Work Truck",
+      "slug": "work-truck"
+    },
+    {
+      "id": 8240,
+      "name": "Military",
+      "slug": "military"
+    },
+    {
+      "id": 10051,
+      "name": "Highlander",
+      "slug": "highlander"
+    },
+    {
+      "id": 10052,
+      "name": "Alpine",
+      "slug": "alpine"
+    },
+    {
+      "id": 10053,
+      "name": "EXP - 2001",
+      "slug": "exp-2001"
+    },
+    {
+      "id": 10054,
+      "name": "P6-S BUS",
+      "slug": "p6-s-bus"
+    },
+    {
+      "id": 10055,
+      "name": "Tour Bus",
+      "slug": "tour-bus"
+    },
+    {
+      "id": 10056,
+      "name": "Shuttle Bus",
+      "slug": "shuttle-bus"
+    },
+    {
+      "id": 10057,
+      "name": "Forward Control",
+      "slug": "forward-control"
+    },
+    {
+      "id": 10058,
+      "name": "Low Floor",
+      "slug": "low-floor"
+    },
+    {
+      "id": 10059,
+      "name": "Front Wheel Drive",
+      "slug": "front-wheel-drive"
+    },
+    {
+      "id": 10060,
+      "name": "Z2",
+      "slug": "z2"
+    },
+    {
+      "id": 10061,
+      "name": "BC",
+      "slug": "bc"
+    },
+    {
+      "id": 10062,
+      "name": "AV",
+      "slug": "av"
+    },
+    {
+      "id": 10063,
+      "name": "BV",
+      "slug": "bv"
+    },
+    {
+      "id": 10064,
+      "name": "CV",
+      "slug": "cv"
+    },
+    {
+      "id": 10065,
+      "name": "TB",
+      "slug": "tb"
+    },
+    {
+      "id": 10066,
+      "name": "Vector 4x4",
+      "slug": "vector-4x4"
+    },
+    {
+      "id": 10067,
+      "name": "CFR 4x4",
+      "slug": "cfr-4x4"
+    },
+    {
+      "id": 10068,
+      "name": "CFR 6x6",
+      "slug": "cfr-6x6"
+    },
+    {
+      "id": 10069,
+      "name": "Charger",
+      "slug": "charger"
+    },
+    {
+      "id": 10070,
+      "name": "Rangemaster",
+      "slug": "rangemaster"
+    },
+    {
+      "id": 10071,
+      "name": "Summit (SU)/K1",
+      "slug": "summit-su-k1"
+    },
+    {
+      "id": 10072,
+      "name": "Diamond Series",
+      "slug": "diamond-series"
+    },
+    {
+      "id": 10073,
+      "name": "Baron",
+      "slug": "baron"
+    },
+    {
+      "id": 10074,
+      "name": "Silent Knight",
+      "slug": "silent-knight"
+    },
+    {
+      "id": 10075,
+      "name": "Advantage",
+      "slug": "advantage"
+    },
+    {
+      "id": 10076,
+      "name": "Low Profile",
+      "slug": "low-profile"
+    },
+    {
+      "id": 10077,
+      "name": "GT-ONE",
+      "slug": "gt-one"
+    },
+    {
+      "id": 10078,
+      "name": "Kicker",
+      "slug": "kicker"
+    },
+    {
+      "id": 10079,
+      "name": "Concrete Mixer",
+      "slug": "concrete-mixer"
+    },
+    {
+      "id": 10080,
+      "name": "Sweeper",
+      "slug": "sweeper"
+    },
+    {
+      "id": 10081,
+      "name": "Refueler",
+      "slug": "refueler"
+    },
+    {
+      "id": 10082,
+      "name": "TR-1",
+      "slug": "tr-1"
+    },
+    {
+      "id": 15599,
+      "name": "RESCUE/UTILITY",
+      "slug": "rescue-utility"
+    },
+    {
+      "id": 15602,
+      "name": "MOTOR HOME",
+      "slug": "motor-home"
+    },
+    {
+      "id": 15630,
+      "name": "MONARCH",
+      "slug": "monarch"
+    },
+    {
+      "id": 15651,
+      "name": "K4",
+      "slug": "k4"
+    },
+    {
+      "id": 15652,
+      "name": "Metro Star X",
+      "slug": "metro-star-x"
+    },
+    {
+      "id": 25319,
+      "name": "Travel Ride III",
+      "slug": "travel-ride-iii"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 7147,
+  "name": "WEN C",
+  "slug": "wen-c",
+  "logo": "logos/wen-c.svg",
+  "models": [
+    {
+      "id": 17672,
+      "name": "M.B. BOWEN COMPANY LLC",
+      "slug": "m-b-bowen-company-llc"
+    },
+    {
+      "id": 19013,
+      "name": "WEN C TRAILER",
+      "slug": "wen-c-trailer"
+    }
+  ]
+}

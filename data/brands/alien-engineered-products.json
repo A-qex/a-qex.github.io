@@ -1,0 +1,13 @@
+{
+  "id": 4671,
+  "name": "ALIEN ENGINEERED PRODUCTS",
+  "slug": "alien-engineered-products",
+  "logo": "logos/alien-engineered-products.svg",
+  "models": [
+    {
+      "id": 9921,
+      "name": "Alien Engineered Products LLC",
+      "slug": "alien-engineered-products-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10578,
+  "name": "TERRY'S SOUTHERN AUTOMOTIVE",
+  "slug": "terry-s-southern-automotive",
+  "logo": "logos/terry-s-southern-automotive.svg",
+  "models": [
+    {
+      "id": 27788,
+      "name": "Terry's Southern Automotive",
+      "slug": "terry-s-southern-automotive"
+    }
+  ]
+}

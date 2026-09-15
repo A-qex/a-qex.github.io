@@ -1,0 +1,18 @@
+{
+  "id": 5411,
+  "name": "BWI",
+  "slug": "bwi",
+  "logo": "logos/bwi.svg",
+  "models": [
+    {
+      "id": 10040,
+      "name": "Bwise Manufacturing LLC",
+      "slug": "bwise-manufacturing-llc"
+    },
+    {
+      "id": 13969,
+      "name": "BWI",
+      "slug": "bwi"
+    }
+  ]
+}

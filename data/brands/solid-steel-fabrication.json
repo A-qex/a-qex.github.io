@@ -1,0 +1,13 @@
+{
+  "id": 5233,
+  "name": "SOLID STEEL FABRICATION",
+  "slug": "solid-steel-fabrication",
+  "logo": "logos/solid-steel-fabrication.svg",
+  "models": [
+    {
+      "id": 13228,
+      "name": "Solid Steel Fabrication",
+      "slug": "solid-steel-fabrication"
+    }
+  ]
+}

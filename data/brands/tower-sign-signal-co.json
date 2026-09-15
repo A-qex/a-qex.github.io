@@ -1,0 +1,13 @@
+{
+  "id": 8255,
+  "name": "TOWER SIGN & SIGNAL CO",
+  "slug": "tower-sign-signal-co",
+  "logo": "logos/tower-sign-signal-co.svg",
+  "models": [
+    {
+      "id": 21965,
+      "name": "Tower Sign & Signal Co",
+      "slug": "tower-sign-signal-co"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 13149,
+  "name": "SPROUT",
+  "slug": "sprout",
+  "logo": "logos/sprout.svg",
+  "models": [
+    {
+      "id": 30027,
+      "name": "SPROUT MOTOR CO.",
+      "slug": "sprout-motor-co"
+    },
+    {
+      "id": 34860,
+      "name": "Sprout",
+      "slug": "sprout"
+    },
+    {
+      "id": 37374,
+      "name": "SPROUT MOTORS INC",
+      "slug": "sprout-motors-inc"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 11488,
+  "name": "DOFERN",
+  "slug": "dofern",
+  "logo": "logos/dofern.svg",
+  "models": [
+    {
+      "id": 29699,
+      "name": "F1",
+      "slug": "f1"
+    },
+    {
+      "id": 29700,
+      "name": "F2",
+      "slug": "f2"
+    },
+    {
+      "id": 29701,
+      "name": "F3",
+      "slug": "f3"
+    },
+    {
+      "id": 29702,
+      "name": "F4",
+      "slug": "f4"
+    },
+    {
+      "id": 29703,
+      "name": "F5",
+      "slug": "f5"
+    },
+    {
+      "id": 29704,
+      "name": "F6",
+      "slug": "f6"
+    },
+    {
+      "id": 29705,
+      "name": "F7",
+      "slug": "f7"
+    },
+    {
+      "id": 29706,
+      "name": "F8",
+      "slug": "f8"
+    },
+    {
+      "id": 29707,
+      "name": "F9",
+      "slug": "f9"
+    }
+  ]
+}

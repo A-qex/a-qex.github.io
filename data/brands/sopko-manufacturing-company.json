@@ -1,0 +1,13 @@
+{
+  "id": 9234,
+  "name": "SOPKO MANUFACTURING COMPANY",
+  "slug": "sopko-manufacturing-company",
+  "logo": "logos/sopko-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 23471,
+      "name": "Sopko Manufacturing Company",
+      "slug": "sopko-manufacturing-company"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4653,
+  "name": "NORTH AMERICAN MOTORCYCLES",
+  "slug": "north-american-motorcycles",
+  "logo": "logos/north-american-motorcycles.svg",
+  "models": [
+    {
+      "id": 9865,
+      "name": "North American Motorcycles",
+      "slug": "north-american-motorcycles"
+    }
+  ]
+}

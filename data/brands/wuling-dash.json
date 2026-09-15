@@ -1,0 +1,13 @@
+{
+  "id": 13166,
+  "name": "WULING DASH",
+  "slug": "wuling-dash",
+  "logo": "logos/wuling-dash.svg",
+  "models": [
+    {
+      "id": 34884,
+      "name": "Dash",
+      "slug": "dash"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 13647,
+  "name": "RENAULT",
+  "slug": "renault",
+  "logo": "logos/renault.svg",
+  "models": [
+    {
+      "id": 36427,
+      "name": "LeCar",
+      "slug": "lecar"
+    },
+    {
+      "id": 36428,
+      "name": "18i",
+      "slug": "18i"
+    },
+    {
+      "id": 36429,
+      "name": "Fuego",
+      "slug": "fuego"
+    },
+    {
+      "id": 36430,
+      "name": "Alliance",
+      "slug": "alliance"
+    },
+    {
+      "id": 36434,
+      "name": "Encore",
+      "slug": "encore"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1723,
+  "name": "CENTRAL STAR MANUFACTURING",
+  "slug": "central-star-manufacturing",
+  "logo": "logos/central-star-manufacturing.svg",
+  "models": [
+    {
+      "id": 5171,
+      "name": "Central Star Manufacturing",
+      "slug": "central-star-manufacturing"
+    }
+  ]
+}

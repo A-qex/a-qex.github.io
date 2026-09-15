@@ -1,0 +1,13 @@
+{
+  "id": 1103,
+  "name": "BYC",
+  "slug": "byc",
+  "logo": "logos/byc.svg",
+  "models": [
+    {
+      "id": 4392,
+      "name": "BYC",
+      "slug": "byc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1131,
+  "name": "TEX HILL AUTO AND TRAILER SALES",
+  "slug": "tex-hill-auto-and-trailer-sales",
+  "logo": "logos/tex-hill-auto-and-trailer-sales.svg",
+  "models": [
+    {
+      "id": 4419,
+      "name": "Tex Hill Auto and Trailer Sales",
+      "slug": "tex-hill-auto-and-trailer-sales"
+    }
+  ]
+}

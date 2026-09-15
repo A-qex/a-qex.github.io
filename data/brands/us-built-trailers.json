@@ -1,0 +1,13 @@
+{
+  "id": 3718,
+  "name": "US BUILT TRAILERS",
+  "slug": "us-built-trailers",
+  "logo": "logos/us-built-trailers.svg",
+  "models": [
+    {
+      "id": 8158,
+      "name": "US Built Trailers",
+      "slug": "us-built-trailers"
+    }
+  ]
+}

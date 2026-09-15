@@ -1,0 +1,13 @@
+{
+  "id": 3516,
+  "name": "TITAN HAUL USA",
+  "slug": "titan-haul-usa",
+  "logo": "logos/titan-haul-usa.svg",
+  "models": [
+    {
+      "id": 7862,
+      "name": "Titan Haul USA",
+      "slug": "titan-haul-usa"
+    }
+  ]
+}

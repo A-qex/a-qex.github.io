@@ -1,0 +1,13 @@
+{
+  "id": 8616,
+  "name": "TRIDENT TRAILERS",
+  "slug": "trident-trailers",
+  "logo": "logos/trident-trailers.svg",
+  "models": [
+    {
+      "id": 22623,
+      "name": "Trident Trailers",
+      "slug": "trident-trailers"
+    }
+  ]
+}

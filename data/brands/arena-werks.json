@@ -1,0 +1,13 @@
+{
+  "id": 6065,
+  "name": "ARENA WERKS",
+  "slug": "arena-werks",
+  "logo": "logos/arena-werks.svg",
+  "models": [
+    {
+      "id": 15864,
+      "name": "Arena Werks",
+      "slug": "arena-werks"
+    }
+  ]
+}

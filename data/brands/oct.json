@@ -1,0 +1,28 @@
+{
+  "id": 12922,
+  "name": "OCT",
+  "slug": "oct",
+  "logo": "logos/oct.svg",
+  "models": [
+    {
+      "id": 7534,
+      "name": "Dock Doctors",
+      "slug": "dock-doctors"
+    },
+    {
+      "id": 17891,
+      "name": "CHOCTAW TRAILERS",
+      "slug": "choctaw-trailers"
+    },
+    {
+      "id": 20585,
+      "name": "Octane Trailers",
+      "slug": "octane-trailers"
+    },
+    {
+      "id": 33963,
+      "name": "OCT",
+      "slug": "oct"
+    }
+  ]
+}

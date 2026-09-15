@@ -1,0 +1,13 @@
+{
+  "id": 2385,
+  "name": "OSHKOSH TRAILER",
+  "slug": "oshkosh-trailer",
+  "logo": "logos/oshkosh-trailer.svg",
+  "models": [
+    {
+      "id": 6164,
+      "name": "Oshkosh Trailer",
+      "slug": "oshkosh-trailer"
+    }
+  ]
+}

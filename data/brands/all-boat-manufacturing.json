@@ -1,0 +1,13 @@
+{
+  "id": 1437,
+  "name": "ALL BOAT MANUFACTURING",
+  "slug": "all-boat-manufacturing",
+  "logo": "logos/all-boat-manufacturing.svg",
+  "models": [
+    {
+      "id": 4786,
+      "name": "All Boat Manufacturing",
+      "slug": "all-boat-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10863,
+  "name": "TRAVALUM",
+  "slug": "travalum",
+  "logo": "logos/travalum.svg",
+  "models": [
+    {
+      "id": 28414,
+      "name": "Travalum",
+      "slug": "travalum"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 7473,
+  "name": "CLASSIC GOLF CART COMPANY, INC",
+  "slug": "classic-golf-cart-company-inc",
+  "logo": "logos/classic-golf-cart-company-inc.svg",
+  "models": [
+    {
+      "id": 20291,
+      "name": "'34 Landau",
+      "slug": "34-landau"
+    },
+    {
+      "id": 20292,
+      "name": "'32 Phaeton",
+      "slug": "32-phaeton"
+    },
+    {
+      "id": 20293,
+      "name": "'32 Roadster",
+      "slug": "32-roadster"
+    },
+    {
+      "id": 20294,
+      "name": "'36 Stepside Pickup",
+      "slug": "36-stepside-pickup"
+    },
+    {
+      "id": 20295,
+      "name": "'32 Roadster Wide Body",
+      "slug": "32-roadster-wide-body"
+    },
+    {
+      "id": 20296,
+      "name": "'35 Cabriolet",
+      "slug": "35-cabriolet"
+    }
+  ]
+}

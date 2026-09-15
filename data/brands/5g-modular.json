@@ -1,0 +1,13 @@
+{
+  "id": 13240,
+  "name": "5G MODULAR",
+  "slug": "5g-modular",
+  "logo": "logos/5g-modular.svg",
+  "models": [
+    {
+      "id": 35140,
+      "name": "5G Modular",
+      "slug": "5g-modular"
+    }
+  ]
+}

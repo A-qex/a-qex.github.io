@@ -1,0 +1,13 @@
+{
+  "id": 5700,
+  "name": "ACE CUSTOM TRAILERS",
+  "slug": "ace-custom-trailers",
+  "logo": "logos/ace-custom-trailers.svg",
+  "models": [
+    {
+      "id": 14919,
+      "name": "Ace Custom Trailers",
+      "slug": "ace-custom-trailers"
+    }
+  ]
+}

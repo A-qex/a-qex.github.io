@@ -1,0 +1,13 @@
+{
+  "id": 12475,
+  "name": "SWARTZ MFG",
+  "slug": "swartz-mfg",
+  "logo": "logos/swartz-mfg.svg",
+  "models": [
+    {
+      "id": 32534,
+      "name": "SWARTZ MFG",
+      "slug": "swartz-mfg"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "id": 448,
+  "name": "TOYOTA",
+  "slug": "toyota",
+  "logo": "logos/toyota.svg",
+  "models": [
+    {
+      "id": 2206,
+      "name": "Scion xA",
+      "slug": "scion-xa"
+    },
+    {
+      "id": 2207,
+      "name": "Scion tC",
+      "slug": "scion-tc"
+    },
+    {
+      "id": 2208,
+      "name": "Corolla",
+      "slug": "corolla"
+    },
+    {
+      "id": 2209,
+      "name": "Prius",
+      "slug": "prius"
+    },
+    {
+      "id": 2210,
+      "name": "Scion xB",
+      "slug": "scion-xb"
+    },
+    {
+      "id": 2211,
+      "name": "Land Cruiser",
+      "slug": "land-cruiser"
+    },
+    {
+      "id": 2213,
+      "name": "Highlander",
+      "slug": "highlander"
+    },
+    {
+      "id": 2216,
+      "name": "4Runner",
+      "slug": "4runner"
+    },
+    {
+      "id": 2217,
+      "name": "RAV4",
+      "slug": "rav4"
+    },
+    {
+      "id": 2223,
+      "name": "Tacoma",
+      "slug": "tacoma"
+    },
+    {
+      "id": 2315,
+      "name": "Scion FR-S",
+      "slug": "scion-fr-s"
+    },
+    {
+      "id": 2463,
+      "name": "FJ Cruiser",
+      "slug": "fj-cruiser"
+    },
+    {
+      "id": 2464,
+      "name": "Yaris",
+      "slug": "yaris"
+    },
+    {
+      "id": 2465,
+      "name": "Avalon",
+      "slug": "avalon"
+    },
+    {
+      "id": 2466,
+      "name": "Corolla Matrix",
+      "slug": "corolla-matrix"
+    },
+    {
+      "id": 2467,
+      "name": "Tundra",
+      "slug": "tundra"
+    },
+    {
+      "id": 2468,
+      "name": "Sienna",
+      "slug": "sienna"
+    },
+    {
+      "id": 2469,
+      "name": "Camry",
+      "slug": "camry"
+    },
+    {
+      "id": 2803,
+      "name": "Camry Solara",
+      "slug": "camry-solara"
+    },
+    {
+      "id": 2827,
+      "name": "Sequoia",
+      "slug": "sequoia"
+    },
+    {
+      "id": 2933,
+      "name": "Scion xD",
+      "slug": "scion-xd"
+    },
+    {
+      "id": 3005,
+      "name": "Venza",
+      "slug": "venza"
+    },
+    {
+      "id": 3155,
+      "name": "FCHV-adv",
+      "slug": "fchv-adv"
+    },
+    {
+      "id": 3644,
+      "name": "Tercel",
+      "slug": "tercel"
+    },
+    {
+      "id": 3645,
+      "name": "Celica",
+      "slug": "celica"
+    },
+    {
+      "id": 3647,
+      "name": "Supra",
+      "slug": "supra"
+    },
+    {
+      "id": 3648,
+      "name": "MR2",
+      "slug": "mr2"
+    },
+    {
+      "id": 3649,
+      "name": "Paseo",
+      "slug": "paseo"
+    },
+    {
+      "id": 3650,
+      "name": "Echo",
+      "slug": "echo"
+    },
+    {
+      "id": 3655,
+      "name": "Cressida",
+      "slug": "cressida"
+    },
+    {
+      "id": 3660,
+      "name": "Cargo Van",
+      "slug": "cargo-van"
+    },
+    {
+      "id": 9373,
+      "name": "Previa",
+      "slug": "previa"
+    },
+    {
+      "id": 9374,
+      "name": "T100",
+      "slug": "t100"
+    },
+    {
+      "id": 10198,
+      "name": "Mirai",
+      "slug": "mirai"
+    },
+    {
+      "id": 10241,
+      "name": "Scion iQ",
+      "slug": "scion-iq"
+    },
+    {
+      "id": 11501,
+      "name": "Scion iM",
+      "slug": "scion-im"
+    },
+    {
+      "id": 13602,
+      "name": "86",
+      "slug": "86"
+    },
+    {
+      "id": 13603,
+      "name": "Scion iA",
+      "slug": "scion-ia"
+    },
+    {
+      "id": 13822,
+      "name": "Prius V",
+      "slug": "prius-v"
+    },
+    {
+      "id": 13823,
+      "name": "Prius C",
+      "slug": "prius-c"
+    },
+    {
+      "id": 14263,
+      "name": "Pick-Up",
+      "slug": "pick-up"
+    },
+    {
+      "id": 14264,
+      "name": "Van",
+      "slug": "van"
+    },
+    {
+      "id": 14510,
+      "name": "Starlet",
+      "slug": "starlet"
+    },
+    {
+      "id": 14551,
+      "name": "Corona",
+      "slug": "corona"
+    },
+    {
+      "id": 15800,
+      "name": "COROLLA iM",
+      "slug": "corolla-im"
+    },
+    {
+      "id": 17213,
+      "name": "C-HR",
+      "slug": "c-hr"
+    },
+    {
+      "id": 21950,
+      "name": "Prius Prime (PHEV)",
+      "slug": "prius-prime-phev"
+    },
+    {
+      "id": 24949,
+      "name": "Yaris iA",
+      "slug": "yaris-ia"
+    },
+    {
+      "id": 28070,
+      "name": "RAV4 Prime (PHEV)",
+      "slug": "rav4-prime-phev"
+    },
+    {
+      "id": 29274,
+      "name": "Corolla Cross",
+      "slug": "corolla-cross"
+    },
+    {
+      "id": 29364,
+      "name": "GR86",
+      "slug": "gr86"
+    },
+    {
+      "id": 30041,
+      "name": "bZ4X",
+      "slug": "bz4x"
+    },
+    {
+      "id": 31077,
+      "name": "Crown",
+      "slug": "crown"
+    },
+    {
+      "id": 31079,
+      "name": "GR Corolla",
+      "slug": "gr-corolla"
+    },
+    {
+      "id": 32304,
+      "name": "Grand Highlander",
+      "slug": "grand-highlander"
+    },
+    {
+      "id": 34866,
+      "name": "Crown Signia",
+      "slug": "crown-signia"
+    },
+    {
+      "id": 37150,
+      "name": "bZ",
+      "slug": "bz"
+    },
+    {
+      "id": 37355,
+      "name": "bZ Woodland",
+      "slug": "bz-woodland"
+    }
+  ]
+}

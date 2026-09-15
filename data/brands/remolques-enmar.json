@@ -1,0 +1,13 @@
+{
+  "id": 2799,
+  "name": "REMOLQUES ENMAR",
+  "slug": "remolques-enmar",
+  "logo": "logos/remolques-enmar.svg",
+  "models": [
+    {
+      "id": 6740,
+      "name": "Remolques Enmar",
+      "slug": "remolques-enmar"
+    }
+  ]
+}

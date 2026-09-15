@@ -1,0 +1,153 @@
+{
+  "id": 1480,
+  "name": "ALPHA PRODUCTS INTERNATIONAL",
+  "slug": "alpha-products-international",
+  "logo": "logos/alpha-products-international.svg",
+  "models": [
+    {
+      "id": 4817,
+      "name": "XLSV 3000",
+      "slug": "xlsv-3000"
+    },
+    {
+      "id": 4818,
+      "name": "XLSV 3500",
+      "slug": "xlsv-3500"
+    },
+    {
+      "id": 4819,
+      "name": "XLSV 4000",
+      "slug": "xlsv-4000"
+    },
+    {
+      "id": 4820,
+      "name": "XLSV 4100",
+      "slug": "xlsv-4100"
+    },
+    {
+      "id": 4821,
+      "name": "XLSV 4200",
+      "slug": "xlsv-4200"
+    },
+    {
+      "id": 4822,
+      "name": "XLSV 4300",
+      "slug": "xlsv-4300"
+    },
+    {
+      "id": 4823,
+      "name": "XLSV 4400",
+      "slug": "xlsv-4400"
+    },
+    {
+      "id": 4824,
+      "name": "XLSV 4500",
+      "slug": "xlsv-4500"
+    },
+    {
+      "id": 4825,
+      "name": "XLSV 5000",
+      "slug": "xlsv-5000"
+    },
+    {
+      "id": 4826,
+      "name": "XLSV 5500",
+      "slug": "xlsv-5500"
+    },
+    {
+      "id": 4827,
+      "name": "XLSV 6000",
+      "slug": "xlsv-6000"
+    },
+    {
+      "id": 4828,
+      "name": "XLSV 6500",
+      "slug": "xlsv-6500"
+    },
+    {
+      "id": 4829,
+      "name": "XU3000",
+      "slug": "xu3000"
+    },
+    {
+      "id": 4831,
+      "name": "XM2100",
+      "slug": "xm2100"
+    },
+    {
+      "id": 4832,
+      "name": "XM2200",
+      "slug": "xm2200"
+    },
+    {
+      "id": 4833,
+      "name": "XM2300",
+      "slug": "xm2300"
+    },
+    {
+      "id": 4834,
+      "name": "XM2400",
+      "slug": "xm2400"
+    },
+    {
+      "id": 4835,
+      "name": "XM2500",
+      "slug": "xm2500"
+    },
+    {
+      "id": 4836,
+      "name": "XM2600",
+      "slug": "xm2600"
+    },
+    {
+      "id": 4837,
+      "name": "XM3000",
+      "slug": "xm3000"
+    },
+    {
+      "id": 4838,
+      "name": "XM3100",
+      "slug": "xm3100"
+    },
+    {
+      "id": 4839,
+      "name": "XM3200",
+      "slug": "xm3200"
+    },
+    {
+      "id": 4840,
+      "name": "XM3300",
+      "slug": "xm3300"
+    },
+    {
+      "id": 4841,
+      "name": "XM3500",
+      "slug": "xm3500"
+    },
+    {
+      "id": 4842,
+      "name": "XM3600",
+      "slug": "xm3600"
+    },
+    {
+      "id": 4843,
+      "name": "XM4000",
+      "slug": "xm4000"
+    },
+    {
+      "id": 4844,
+      "name": "XM4500",
+      "slug": "xm4500"
+    },
+    {
+      "id": 4845,
+      "name": "XM5000",
+      "slug": "xm5000"
+    },
+    {
+      "id": 4846,
+      "name": "XM3150",
+      "slug": "xm3150"
+    }
+  ]
+}

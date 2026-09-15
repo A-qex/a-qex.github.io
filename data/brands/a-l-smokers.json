@@ -1,0 +1,13 @@
+{
+  "id": 11466,
+  "name": "A & L SMOKERS",
+  "slug": "a-l-smokers",
+  "logo": "logos/a-l-smokers.svg",
+  "models": [
+    {
+      "id": 29661,
+      "name": "A & L Smokers",
+      "slug": "a-l-smokers"
+    }
+  ]
+}

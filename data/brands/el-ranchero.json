@@ -1,0 +1,13 @@
+{
+  "id": 11276,
+  "name": "EL RANCHERO",
+  "slug": "el-ranchero",
+  "logo": "logos/el-ranchero.svg",
+  "models": [
+    {
+      "id": 29319,
+      "name": "El Ranchero",
+      "slug": "el-ranchero"
+    }
+  ]
+}

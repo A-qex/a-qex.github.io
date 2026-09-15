@@ -1,0 +1,13 @@
+{
+  "id": 9909,
+  "name": "CHURCHILL MANUFACTURING",
+  "slug": "churchill-manufacturing",
+  "logo": "logos/churchill-manufacturing.svg",
+  "models": [
+    {
+      "id": 25533,
+      "name": "Churchill Manufacturing",
+      "slug": "churchill-manufacturing"
+    }
+  ]
+}

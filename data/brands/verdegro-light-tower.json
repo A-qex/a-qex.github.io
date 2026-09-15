@@ -1,0 +1,13 @@
+{
+  "id": 11862,
+  "name": "VERDEGRO LIGHT TOWER",
+  "slug": "verdegro-light-tower",
+  "logo": "logos/verdegro-light-tower.svg",
+  "models": [
+    {
+      "id": 30621,
+      "name": "Verdegro Light Tower",
+      "slug": "verdegro-light-tower"
+    }
+  ]
+}

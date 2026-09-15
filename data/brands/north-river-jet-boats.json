@@ -1,0 +1,13 @@
+{
+  "id": 6452,
+  "name": "NORTH RIVER JET BOATS",
+  "slug": "north-river-jet-boats",
+  "logo": "logos/north-river-jet-boats.svg",
+  "models": [
+    {
+      "id": 17719,
+      "name": "NORTH RIVER JET BOATS",
+      "slug": "north-river-jet-boats"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5688,
+  "name": "VIKING TRAILER",
+  "slug": "viking-trailer",
+  "logo": "logos/viking-trailer.svg",
+  "models": [
+    {
+      "id": 14907,
+      "name": "Viking Trailer",
+      "slug": "viking-trailer"
+    }
+  ]
+}

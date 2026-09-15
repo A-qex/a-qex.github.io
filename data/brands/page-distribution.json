@@ -1,0 +1,13 @@
+{
+  "id": 11077,
+  "name": "PAGE DISTRIBUTION",
+  "slug": "page-distribution",
+  "logo": "logos/page-distribution.svg",
+  "models": [
+    {
+      "id": 28988,
+      "name": "PAGE DISTRIBUTION",
+      "slug": "page-distribution"
+    }
+  ]
+}

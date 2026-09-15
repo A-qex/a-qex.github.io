@@ -1,0 +1,13 @@
+{
+  "id": 5686,
+  "name": "BURKETT'S AUTORAMA",
+  "slug": "burkett-s-autorama",
+  "logo": "logos/burkett-s-autorama.svg",
+  "models": [
+    {
+      "id": 14901,
+      "name": "Burkett's Autorama",
+      "slug": "burkett-s-autorama"
+    }
+  ]
+}

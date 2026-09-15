@@ -1,0 +1,13 @@
+{
+  "id": 7190,
+  "name": "VAN KAM TRUCK & TRAILER",
+  "slug": "van-kam-truck-trailer",
+  "logo": "logos/van-kam-truck-trailer.svg",
+  "models": [
+    {
+      "id": 19285,
+      "name": "VAN KAM TRUCK & TRAILER",
+      "slug": "van-kam-truck-trailer"
+    }
+  ]
+}

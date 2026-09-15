@@ -1,0 +1,13 @@
+{
+  "id": 7391,
+  "name": "WAGUESPACK WELDING & MANUFACTURING INC",
+  "slug": "waguespack-welding-manufacturing-inc",
+  "logo": "logos/waguespack-welding-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 19761,
+      "name": "Waguespack Welding & Manufacturing Inc Trailer",
+      "slug": "waguespack-welding-manufacturing-inc-trailer"
+    }
+  ]
+}

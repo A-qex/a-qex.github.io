@@ -1,0 +1,13 @@
+{
+  "id": 3960,
+  "name": "B & W MANTRAD",
+  "slug": "b-w-mantrad",
+  "logo": "logos/b-w-mantrad.svg",
+  "models": [
+    {
+      "id": 8617,
+      "name": "B & W Mantrad",
+      "slug": "b-w-mantrad"
+    }
+  ]
+}

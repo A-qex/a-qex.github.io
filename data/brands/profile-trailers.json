@@ -1,0 +1,13 @@
+{
+  "id": 6868,
+  "name": "PROFILE TRAILERS",
+  "slug": "profile-trailers",
+  "logo": "logos/profile-trailers.svg",
+  "models": [
+    {
+      "id": 18366,
+      "name": "PROFILE TRAILERS",
+      "slug": "profile-trailers"
+    }
+  ]
+}

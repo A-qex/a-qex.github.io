@@ -1,0 +1,178 @@
+{
+  "id": 8037,
+  "name": "ABI",
+  "slug": "abi",
+  "logo": "logos/abi.svg",
+  "models": [
+    {
+      "id": 3782,
+      "name": "Ability Metals",
+      "slug": "ability-metals"
+    },
+    {
+      "id": 4257,
+      "name": "Enclosed Trailer",
+      "slug": "enclosed-trailer"
+    },
+    {
+      "id": 6756,
+      "name": "Ridgestone Cabins Inc.",
+      "slug": "ridgestone-cabins-inc"
+    },
+    {
+      "id": 6804,
+      "name": "Grabill RV Manufacturing",
+      "slug": "grabill-rv-manufacturing"
+    },
+    {
+      "id": 9582,
+      "name": "Adirondack White Pine Cabins",
+      "slug": "adirondack-white-pine-cabins"
+    },
+    {
+      "id": 9951,
+      "name": "Keystone Kabins",
+      "slug": "keystone-kabins"
+    },
+    {
+      "id": 13522,
+      "name": "LIBERTY CABINS",
+      "slug": "liberty-cabins"
+    },
+    {
+      "id": 13753,
+      "name": "LFW",
+      "slug": "lfw"
+    },
+    {
+      "id": 13754,
+      "name": "BRT",
+      "slug": "brt"
+    },
+    {
+      "id": 13755,
+      "name": "CLFW",
+      "slug": "clfw"
+    },
+    {
+      "id": 13756,
+      "name": "416",
+      "slug": "416"
+    },
+    {
+      "id": 14405,
+      "name": "CUERO TRAILER MFG. INC",
+      "slug": "cuero-trailer-mfg-inc"
+    },
+    {
+      "id": 15711,
+      "name": "ABI Caravans Ltd",
+      "slug": "abi-caravans-ltd"
+    },
+    {
+      "id": 17768,
+      "name": "Texas Trailer Cabin",
+      "slug": "texas-trailer-cabin"
+    },
+    {
+      "id": 17787,
+      "name": "ADIRONDACK KABINS, LLC",
+      "slug": "adirondack-kabins-llc"
+    },
+    {
+      "id": 21199,
+      "name": "Mountain Creek Cabins LLC",
+      "slug": "mountain-creek-cabins-llc"
+    },
+    {
+      "id": 21270,
+      "name": "U.S. Abilities, Inc.",
+      "slug": "u-s-abilities-inc"
+    },
+    {
+      "id": 21484,
+      "name": "Recreational Vehicle",
+      "slug": "recreational-vehicle"
+    },
+    {
+      "id": 21491,
+      "name": "Transit bus",
+      "slug": "transit-bus"
+    },
+    {
+      "id": 22491,
+      "name": "Cabins in the Mountains",
+      "slug": "cabins-in-the-mountains"
+    },
+    {
+      "id": 25413,
+      "name": "Timber Ridge Country Cabins",
+      "slug": "timber-ridge-country-cabins"
+    },
+    {
+      "id": 25665,
+      "name": "Rolling Acres Cabins",
+      "slug": "rolling-acres-cabins"
+    },
+    {
+      "id": 26025,
+      "name": "Foothills Custom Cabin, LLC",
+      "slug": "foothills-custom-cabin-llc"
+    },
+    {
+      "id": 28189,
+      "name": "SFW",
+      "slug": "sfw"
+    },
+    {
+      "id": 30636,
+      "name": "LANCASTER LOG CABIN TRAILER",
+      "slug": "lancaster-log-cabin-trailer"
+    },
+    {
+      "id": 31231,
+      "name": "PORTABLE CEDAR CABINS",
+      "slug": "portable-cedar-cabins"
+    },
+    {
+      "id": 31448,
+      "name": "Unique Cabin Collection Trailer",
+      "slug": "unique-cabin-collection-trailer"
+    },
+    {
+      "id": 31484,
+      "name": "MILLER’S CABINS AND DECKS",
+      "slug": "miller-s-cabins-and-decks"
+    },
+    {
+      "id": 32658,
+      "name": "DAKOTA CABINS OF TEXAS",
+      "slug": "dakota-cabins-of-texas"
+    },
+    {
+      "id": 33004,
+      "name": "ARABIAN METAL INDUSTRIES LTD.",
+      "slug": "arabian-metal-industries-ltd"
+    },
+    {
+      "id": 35134,
+      "name": "ABI ATTACHMENTS, INC",
+      "slug": "abi-attachments-inc"
+    },
+    {
+      "id": 35430,
+      "name": "Green River Cabins",
+      "slug": "green-river-cabins"
+    },
+    {
+      "id": 37341,
+      "name": "CABINPRO CONSTRUCTION LLC",
+      "slug": "cabinpro-construction-llc"
+    },
+    {
+      "id": 38253,
+      "name": "Park Model RV",
+      "slug": "park-model-rv"
+    }
+  ]
+}

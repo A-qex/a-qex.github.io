@@ -1,0 +1,13 @@
+{
+  "id": 6611,
+  "name": "BC TRAILERS",
+  "slug": "bc-trailers",
+  "logo": "logos/bc-trailers.svg",
+  "models": [
+    {
+      "id": 17975,
+      "name": "BC Trailers",
+      "slug": "bc-trailers"
+    }
+  ]
+}

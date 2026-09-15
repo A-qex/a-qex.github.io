@@ -1,0 +1,13 @@
+{
+  "id": 9842,
+  "name": "ELEVATE TRAILERS",
+  "slug": "elevate-trailers",
+  "logo": "logos/elevate-trailers.svg",
+  "models": [
+    {
+      "id": 25258,
+      "name": "Elevate Trailers",
+      "slug": "elevate-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3521,
+  "name": "TRAX MANUFACTURING",
+  "slug": "trax-manufacturing",
+  "logo": "logos/trax-manufacturing.svg",
+  "models": [
+    {
+      "id": 7869,
+      "name": "Trax",
+      "slug": "trax"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 848,
+  "name": "ARCADE IRON MOTORCYCLE COMPANY",
+  "slug": "arcade-iron-motorcycle-company",
+  "logo": "logos/arcade-iron-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 4032,
+      "name": "Arcade Iron Motorcycle Company",
+      "slug": "arcade-iron-motorcycle-company"
+    }
+  ]
+}

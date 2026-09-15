@@ -1,0 +1,13 @@
+{
+  "id": 3630,
+  "name": "WELD-TEK CUSTOM FABRICATION",
+  "slug": "weld-tek-custom-fabrication",
+  "logo": "logos/weld-tek-custom-fabrication.svg",
+  "models": [
+    {
+      "id": 8012,
+      "name": "Weld-Tek Custom Fabrication",
+      "slug": "weld-tek-custom-fabrication"
+    }
+  ]
+}

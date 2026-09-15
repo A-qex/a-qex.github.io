@@ -1,0 +1,13 @@
+{
+  "id": 3445,
+  "name": "VOODOO CHOPPERS",
+  "slug": "voodoo-choppers",
+  "logo": "logos/voodoo-choppers.svg",
+  "models": [
+    {
+      "id": 7732,
+      "name": "Voodoo Choppers",
+      "slug": "voodoo-choppers"
+    }
+  ]
+}

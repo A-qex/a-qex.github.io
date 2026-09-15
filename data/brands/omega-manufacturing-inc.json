@@ -1,0 +1,13 @@
+{
+  "id": 7960,
+  "name": "OMEGA MANUFACTURING INC",
+  "slug": "omega-manufacturing-inc",
+  "logo": "logos/omega-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 21265,
+      "name": "Transporter",
+      "slug": "transporter"
+    }
+  ]
+}

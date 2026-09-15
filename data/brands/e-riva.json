@@ -1,0 +1,13 @@
+{
+  "id": 10076,
+  "name": "E-RIVA",
+  "slug": "e-riva",
+  "logo": "logos/e-riva.svg",
+  "models": [
+    {
+      "id": 26029,
+      "name": "E-Riva",
+      "slug": "e-riva"
+    }
+  ]
+}

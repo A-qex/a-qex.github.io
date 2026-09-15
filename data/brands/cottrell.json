@@ -1,0 +1,138 @@
+{
+  "id": 12482,
+  "name": "COTTRELL",
+  "slug": "cottrell",
+  "logo": "logos/cottrell.svg",
+  "models": [
+    {
+      "id": 32552,
+      "name": "C-10, CS-12M3",
+      "slug": "c-10-cs-12m3"
+    },
+    {
+      "id": 32553,
+      "name": "C-7512",
+      "slug": "c-7512"
+    },
+    {
+      "id": 32554,
+      "name": "CS-12",
+      "slug": "cs-12"
+    },
+    {
+      "id": 32555,
+      "name": "CS-11",
+      "slug": "cs-11"
+    },
+    {
+      "id": 32556,
+      "name": "C-14",
+      "slug": "c-14"
+    },
+    {
+      "id": 32557,
+      "name": "CS-13",
+      "slug": "cs-13"
+    },
+    {
+      "id": 32558,
+      "name": "5307",
+      "slug": "5307"
+    },
+    {
+      "id": 32559,
+      "name": "CS-10L/4806",
+      "slug": "cs-10l-4806"
+    },
+    {
+      "id": 32560,
+      "name": "CS-QL/4807",
+      "slug": "cs-ql-4807"
+    },
+    {
+      "id": 32561,
+      "name": "5309",
+      "slug": "5309"
+    },
+    {
+      "id": 32562,
+      "name": "4808",
+      "slug": "4808"
+    },
+    {
+      "id": 32563,
+      "name": "7509",
+      "slug": "7509"
+    },
+    {
+      "id": 32564,
+      "name": "Enclosed Car Hauler",
+      "slug": "enclosed-car-hauler"
+    },
+    {
+      "id": 32565,
+      "name": "CTMH1002, CTMS1004",
+      "slug": "ctmh1002-ctms1004"
+    },
+    {
+      "id": 32566,
+      "name": "EZ-4807",
+      "slug": "ez-4807"
+    },
+    {
+      "id": 32567,
+      "name": "C-09, C-11, CS-10, CS-12M3, CX-09, CX-5LSCH, CX-AK7, CX-LSFA-TRI",
+      "slug": "c-09-c-11-cs-10-cs-12m3-cx-09-cx-5lsch-cx-ak7-cx-lsfa-tri"
+    },
+    {
+      "id": 32568,
+      "name": "C-10, C-11, C-12, C-14, C-5008, C-5307, C-5309, C-7510, C-7512, C-8ENC, CS-12, CS-5304, CS-6SD, CS-8504, CX-5304, CX-6, CX-7, EZ-5307, 31M",
+      "slug": "c-10-c-11-c-12-c-14-c-5008-c-5307-c-5309-c-7510-c-7512-c-8enc-cs-12-cs-5304-cs-6sd-cs-8504-cx-5304-cx-6-cx-7-ez-5307-31m"
+    },
+    {
+      "id": 32569,
+      "name": "CS-12M3, CTMX, DOLLY, 31M",
+      "slug": "cs-12m3-ctmx-dolly-31m"
+    },
+    {
+      "id": 32570,
+      "name": "C-12L",
+      "slug": "c-12l"
+    },
+    {
+      "id": 32571,
+      "name": "C-09, c-10, C-11, CX-09, CX-10, CX-11",
+      "slug": "c-09-c-10-c-11-cx-09-cx-10-cx-11"
+    },
+    {
+      "id": 32572,
+      "name": "C-10, C-7510, C-7512",
+      "slug": "c-10-c-7510-c-7512"
+    },
+    {
+      "id": 32573,
+      "name": "Lowboy",
+      "slug": "lowboy"
+    },
+    {
+      "id": 32574,
+      "name": "C-14L",
+      "slug": "c-14l"
+    },
+    {
+      "id": 32575,
+      "name": "CS-6SD, CX-AK7",
+      "slug": "cs-6sd-cx-ak7"
+    },
+    {
+      "id": 32576,
+      "name": "CX-5307",
+      "slug": "cx-5307"
+    },
+    {
+      "id": 32577,
+      "name": "CX-5303, CX-5304, CX-5308, C-5309",
+      "slug": "cx-5303-cx-5304-cx-5308-c-5309"
+    }
+  ]
+}

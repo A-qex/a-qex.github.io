@@ -1,0 +1,13 @@
+{
+  "id": 1365,
+  "name": "CURRAHEE TRAILERS",
+  "slug": "currahee-trailers",
+  "logo": "logos/currahee-trailers.svg",
+  "models": [
+    {
+      "id": 5659,
+      "name": "Currahee Trailers",
+      "slug": "currahee-trailers"
+    }
+  ]
+}

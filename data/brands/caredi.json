@@ -1,0 +1,13 @@
+{
+  "id": 12258,
+  "name": "CAREDI",
+  "slug": "caredi",
+  "logo": "logos/caredi.svg",
+  "models": [
+    {
+      "id": 31957,
+      "name": "Caredi",
+      "slug": "caredi"
+    }
+  ]
+}

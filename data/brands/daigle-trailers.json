@@ -1,0 +1,13 @@
+{
+  "id": 7494,
+  "name": "DAIGLE TRAILERS",
+  "slug": "daigle-trailers",
+  "logo": "logos/daigle-trailers.svg",
+  "models": [
+    {
+      "id": 20341,
+      "name": "Daigle Trailers",
+      "slug": "daigle-trailers"
+    }
+  ]
+}

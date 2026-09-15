@@ -1,0 +1,13 @@
+{
+  "id": 7349,
+  "name": "4M FARM & TRAILER SALES",
+  "slug": "4m-farm-trailer-sales",
+  "logo": "logos/4m-farm-trailer-sales.svg",
+  "models": [
+    {
+      "id": 19696,
+      "name": "4M Farm & Trailer Sales",
+      "slug": "4m-farm-trailer-sales"
+    }
+  ]
+}

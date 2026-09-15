@@ -1,0 +1,13 @@
+{
+  "id": 5433,
+  "name": "BRIAB",
+  "slug": "briab",
+  "logo": "logos/briab.svg",
+  "models": [
+    {
+      "id": 14136,
+      "name": "Briab Trailers",
+      "slug": "briab-trailers"
+    }
+  ]
+}

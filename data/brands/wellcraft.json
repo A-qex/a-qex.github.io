@@ -1,0 +1,48 @@
+{
+  "id": 10131,
+  "name": "WELLCRAFT",
+  "slug": "wellcraft",
+  "logo": "logos/wellcraft.svg",
+  "models": [
+    {
+      "id": 26189,
+      "name": "DOW221WAT",
+      "slug": "dow221wat"
+    },
+    {
+      "id": 26190,
+      "name": "DOW241WBT",
+      "slug": "dow241wbt"
+    },
+    {
+      "id": 26191,
+      "name": "DOW242WET",
+      "slug": "dow242wet"
+    },
+    {
+      "id": 26192,
+      "name": "DOW222WDT",
+      "slug": "dow222wdt"
+    },
+    {
+      "id": 26193,
+      "name": "DOW182WNS",
+      "slug": "dow182wns"
+    },
+    {
+      "id": 26194,
+      "name": "DOW202WLT",
+      "slug": "dow202wlt"
+    },
+    {
+      "id": 26195,
+      "name": "DOW162SNB",
+      "slug": "dow162snb"
+    },
+    {
+      "id": 26196,
+      "name": "DOW162SWB",
+      "slug": "dow162swb"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 7233,
+  "name": "BECK'S MOBILE HOME AND RV CENTER",
+  "slug": "beck-s-mobile-home-and-rv-center",
+  "logo": "logos/beck-s-mobile-home-and-rv-center.svg",
+  "models": [
+    {
+      "id": 19553,
+      "name": "Beck's Mobile Home and RV Center",
+      "slug": "beck-s-mobile-home-and-rv-center"
+    },
+    {
+      "id": 19848,
+      "name": "Bunkhouse",
+      "slug": "bunkhouse"
+    },
+    {
+      "id": 19849,
+      "name": "Cargo",
+      "slug": "cargo"
+    }
+  ]
+}

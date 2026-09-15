@@ -1,0 +1,13 @@
+{
+  "id": 8320,
+  "name": "BLACKHAWK BIKES",
+  "slug": "blackhawk-bikes",
+  "logo": "logos/blackhawk-bikes.svg",
+  "models": [
+    {
+      "id": 22112,
+      "name": "Blackhawk Bikes",
+      "slug": "blackhawk-bikes"
+    }
+  ]
+}

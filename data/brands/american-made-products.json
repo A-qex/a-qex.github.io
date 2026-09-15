@@ -1,0 +1,13 @@
+{
+  "id": 13533,
+  "name": "AMERICAN MADE PRODUCTS",
+  "slug": "american-made-products",
+  "logo": "logos/american-made-products.svg",
+  "models": [
+    {
+      "id": 36056,
+      "name": "American Made Products",
+      "slug": "american-made-products"
+    }
+  ]
+}

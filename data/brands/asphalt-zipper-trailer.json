@@ -1,0 +1,13 @@
+{
+  "id": 1511,
+  "name": "ASPHALT ZIPPER TRAILER",
+  "slug": "asphalt-zipper-trailer",
+  "logo": "logos/asphalt-zipper-trailer.svg",
+  "models": [
+    {
+      "id": 4904,
+      "name": "Asphalt Zipper Trailer",
+      "slug": "asphalt-zipper-trailer"
+    }
+  ]
+}

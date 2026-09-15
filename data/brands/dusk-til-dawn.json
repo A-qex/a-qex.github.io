@@ -1,0 +1,13 @@
+{
+  "id": 11000,
+  "name": "DUSK TIL DAWN",
+  "slug": "dusk-til-dawn",
+  "logo": "logos/dusk-til-dawn.svg",
+  "models": [
+    {
+      "id": 28769,
+      "name": "DUSK TIL DAWN",
+      "slug": "dusk-til-dawn"
+    }
+  ]
+}

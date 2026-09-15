@@ -1,0 +1,13 @@
+{
+  "id": 10235,
+  "name": "OVO",
+  "slug": "ovo",
+  "logo": "logos/ovo.svg",
+  "models": [
+    {
+      "id": 26902,
+      "name": "OVO",
+      "slug": "ovo"
+    }
+  ]
+}

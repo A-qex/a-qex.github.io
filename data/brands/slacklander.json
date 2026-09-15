@@ -1,0 +1,13 @@
+{
+  "id": 11717,
+  "name": "SLACKLANDER",
+  "slug": "slacklander",
+  "logo": "logos/slacklander.svg",
+  "models": [
+    {
+      "id": 30297,
+      "name": "Slacklander",
+      "slug": "slacklander"
+    }
+  ]
+}

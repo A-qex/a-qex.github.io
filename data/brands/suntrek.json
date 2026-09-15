@@ -1,0 +1,13 @@
+{
+  "id": 14090,
+  "name": "SUNTREK",
+  "slug": "suntrek",
+  "logo": "logos/suntrek.svg",
+  "models": [
+    {
+      "id": 37947,
+      "name": "Suntrek",
+      "slug": "suntrek"
+    }
+  ]
+}

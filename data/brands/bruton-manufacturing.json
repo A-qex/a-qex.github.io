@@ -1,0 +1,13 @@
+{
+  "id": 1080,
+  "name": "BRUTON MANUFACTURING",
+  "slug": "bruton-manufacturing",
+  "logo": "logos/bruton-manufacturing.svg",
+  "models": [
+    {
+      "id": 4359,
+      "name": "Bruton Manufacturing",
+      "slug": "bruton-manufacturing"
+    }
+  ]
+}

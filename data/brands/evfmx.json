@@ -1,0 +1,33 @@
+{
+  "id": 13899,
+  "name": "EVFMX",
+  "slug": "evfmx",
+  "logo": "logos/evfmx.svg",
+  "models": [
+    {
+      "id": 37292,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 37293,
+      "name": "RV",
+      "slug": "rv"
+    },
+    {
+      "id": 37296,
+      "name": "SV",
+      "slug": "sv"
+    },
+    {
+      "id": 37297,
+      "name": "MG",
+      "slug": "mg"
+    },
+    {
+      "id": 37298,
+      "name": "FT",
+      "slug": "ft"
+    }
+  ]
+}

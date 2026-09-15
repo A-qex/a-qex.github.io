@@ -1,0 +1,13 @@
+{
+  "id": 610,
+  "name": "A-1 CUSTOM TRAILER AKA TOW MASTER",
+  "slug": "a-1-custom-trailer-aka-tow-master",
+  "logo": "logos/a-1-custom-trailer-aka-tow-master.svg",
+  "models": [
+    {
+      "id": 3709,
+      "name": "A-1 Custom Trailer aka Tow Master",
+      "slug": "a-1-custom-trailer-aka-tow-master"
+    }
+  ]
+}

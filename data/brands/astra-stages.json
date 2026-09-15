@@ -1,0 +1,13 @@
+{
+  "id": 12983,
+  "name": "ASTRA STAGES",
+  "slug": "astra-stages",
+  "logo": "logos/astra-stages.svg",
+  "models": [
+    {
+      "id": 34096,
+      "name": "ASTRA STAGES",
+      "slug": "astra-stages"
+    }
+  ]
+}

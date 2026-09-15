@@ -1,0 +1,13 @@
+{
+  "id": 9057,
+  "name": "EAST TO WEST",
+  "slug": "east-to-west",
+  "logo": "logos/east-to-west.svg",
+  "models": [
+    {
+      "id": 23283,
+      "name": "East to West",
+      "slug": "east-to-west"
+    }
+  ]
+}

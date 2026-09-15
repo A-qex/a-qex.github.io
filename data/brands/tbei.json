@@ -1,0 +1,13 @@
+{
+  "id": 3264,
+  "name": "TBEI",
+  "slug": "tbei",
+  "logo": "logos/tbei.svg",
+  "models": [
+    {
+      "id": 7402,
+      "name": "TBEI",
+      "slug": "tbei"
+    }
+  ]
+}

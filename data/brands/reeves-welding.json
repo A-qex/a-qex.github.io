@@ -1,0 +1,13 @@
+{
+  "id": 10372,
+  "name": "REEVES WELDING",
+  "slug": "reeves-welding",
+  "logo": "logos/reeves-welding.svg",
+  "models": [
+    {
+      "id": 27387,
+      "name": "REEVES WELDING",
+      "slug": "reeves-welding"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 575,
+  "name": "VICTORY SWEEPERS",
+  "slug": "victory-sweepers",
+  "logo": "logos/victory-sweepers.svg",
+  "models": [
+    {
+      "id": 3001,
+      "name": "Victory Sweepers",
+      "slug": "victory-sweepers"
+    }
+  ]
+}

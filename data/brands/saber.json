@@ -1,0 +1,118 @@
+{
+  "id": 11860,
+  "name": "SABER",
+  "slug": "saber",
+  "logo": "logos/saber.svg",
+  "models": [
+    {
+      "id": 3548,
+      "name": "Two-stroke",
+      "slug": "two-stroke"
+    },
+    {
+      "id": 3549,
+      "name": "Four-stroke",
+      "slug": "four-stroke"
+    },
+    {
+      "id": 7481,
+      "name": "Sabers Specialties",
+      "slug": "sabers-specialties"
+    },
+    {
+      "id": 7508,
+      "name": "Sabertooth",
+      "slug": "sabertooth"
+    },
+    {
+      "id": 7517,
+      "name": "BobCat",
+      "slug": "bobcat"
+    },
+    {
+      "id": 7518,
+      "name": "WildCat",
+      "slug": "wildcat"
+    },
+    {
+      "id": 7519,
+      "name": "Midnight WildCat",
+      "slug": "midnight-wildcat"
+    },
+    {
+      "id": 7520,
+      "name": "TurboCat",
+      "slug": "turbocat"
+    },
+    {
+      "id": 7521,
+      "name": "StreetCat",
+      "slug": "streetcat"
+    },
+    {
+      "id": 7522,
+      "name": "Midnight StreetCat",
+      "slug": "midnight-streetcat"
+    },
+    {
+      "id": 7523,
+      "name": "CatRod",
+      "slug": "catrod"
+    },
+    {
+      "id": 7602,
+      "name": "Lion",
+      "slug": "lion"
+    },
+    {
+      "id": 7603,
+      "name": "Road Lion",
+      "slug": "road-lion"
+    },
+    {
+      "id": 7605,
+      "name": "Bengal",
+      "slug": "bengal"
+    },
+    {
+      "id": 7606,
+      "name": "Royal Bengal",
+      "slug": "royal-bengal"
+    },
+    {
+      "id": 7607,
+      "name": "Leopard",
+      "slug": "leopard"
+    },
+    {
+      "id": 7608,
+      "name": "Snow Leopard",
+      "slug": "snow-leopard"
+    },
+    {
+      "id": 7610,
+      "name": "Ocelot",
+      "slug": "ocelot"
+    },
+    {
+      "id": 26852,
+      "name": "FE550",
+      "slug": "fe550"
+    },
+    {
+      "id": 29413,
+      "name": "Closed course competition",
+      "slug": "closed-course-competition"
+    },
+    {
+      "id": 29414,
+      "name": "Street Legal Enduro or EPA off-road / CARB Green Sticker",
+      "slug": "street-legal-enduro-or-epa-off-road-carb-green-sticker"
+    },
+    {
+      "id": 30618,
+      "name": "Saber",
+      "slug": "saber"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 1280,
+  "name": "DREWES ENGINEERING",
+  "slug": "drewes-engineering",
+  "logo": "logos/drewes-engineering.svg",
+  "models": [
+    {
+      "id": 21120,
+      "name": "Electric Passenger Car",
+      "slug": "electric-passenger-car"
+    },
+    {
+      "id": 21121,
+      "name": "Low Speed Electric Vehicle",
+      "slug": "low-speed-electric-vehicle"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5660,
+  "name": "TOP HAT INDUSTRIES",
+  "slug": "top-hat-industries",
+  "logo": "logos/top-hat-industries.svg",
+  "models": [
+    {
+      "id": 14641,
+      "name": "Top Hat Industries",
+      "slug": "top-hat-industries"
+    }
+  ]
+}

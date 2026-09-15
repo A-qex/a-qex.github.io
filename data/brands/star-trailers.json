@@ -1,0 +1,93 @@
+{
+  "id": 10758,
+  "name": "STAR TRAILERS",
+  "slug": "star-trailers",
+  "logo": "logos/star-trailers.svg",
+  "models": [
+    {
+      "id": 4280,
+      "name": "Five Star Trailers",
+      "slug": "five-star-trailers"
+    },
+    {
+      "id": 4796,
+      "name": "All Star Trailers",
+      "slug": "all-star-trailers"
+    },
+    {
+      "id": 5235,
+      "name": "Bazooka Farmstar Trailers",
+      "slug": "bazooka-farmstar-trailers"
+    },
+    {
+      "id": 7982,
+      "name": "SILVER STAR TRAILERS",
+      "slug": "silver-star-trailers"
+    },
+    {
+      "id": 9743,
+      "name": "Norstar Trailers",
+      "slug": "norstar-trailers"
+    },
+    {
+      "id": 14788,
+      "name": "4-Star Trailers Inc.",
+      "slug": "4-star-trailers-inc"
+    },
+    {
+      "id": 18401,
+      "name": "TRI-STAR TRAILERS",
+      "slug": "tri-star-trailers"
+    },
+    {
+      "id": 19673,
+      "name": "Fourstar Trailers",
+      "slug": "fourstar-trailers"
+    },
+    {
+      "id": 20525,
+      "name": "DMC Five Star Trailers",
+      "slug": "dmc-five-star-trailers"
+    },
+    {
+      "id": 22280,
+      "name": "Rising Star Trailers",
+      "slug": "rising-star-trailers"
+    },
+    {
+      "id": 22527,
+      "name": "Southern Star Trailers, Inc.",
+      "slug": "southern-star-trailers-inc"
+    },
+    {
+      "id": 28165,
+      "name": "Polestar Trailers, Inc.",
+      "slug": "polestar-trailers-inc"
+    },
+    {
+      "id": 28213,
+      "name": "STAR TRAILERS",
+      "slug": "star-trailers"
+    },
+    {
+      "id": 29205,
+      "name": "ALL STAR TRAILERS FABRICATION",
+      "slug": "all-star-trailers-fabrication"
+    },
+    {
+      "id": 31583,
+      "name": "NORSTAR TRAILERS MEXICO S DE RL DE CV",
+      "slug": "norstar-trailers-mexico-s-de-rl-de-cv"
+    },
+    {
+      "id": 33003,
+      "name": "LONE STAR TRAILERS LLC",
+      "slug": "lone-star-trailers-llc"
+    },
+    {
+      "id": 35027,
+      "name": "X-STAR TRAILERS LLC",
+      "slug": "x-star-trailers-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5904,
+  "name": "BETTER-BILT",
+  "slug": "better-bilt",
+  "logo": "logos/better-bilt.svg",
+  "models": [
+    {
+      "id": 15380,
+      "name": "Better-Bilt",
+      "slug": "better-bilt"
+    }
+  ]
+}

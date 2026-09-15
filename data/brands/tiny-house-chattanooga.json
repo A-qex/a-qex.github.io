@@ -1,0 +1,13 @@
+{
+  "id": 5448,
+  "name": "TINY HOUSE CHATTANOOGA",
+  "slug": "tiny-house-chattanooga",
+  "logo": "logos/tiny-house-chattanooga.svg",
+  "models": [
+    {
+      "id": 14171,
+      "name": "Tiny House",
+      "slug": "tiny-house"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12654,
+  "name": "ADU 200",
+  "slug": "adu-200",
+  "logo": "logos/adu-200.svg",
+  "models": [
+    {
+      "id": 33191,
+      "name": "ADU 200",
+      "slug": "adu-200"
+    }
+  ]
+}

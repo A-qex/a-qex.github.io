@@ -1,0 +1,13 @@
+{
+  "id": 13791,
+  "name": "BOOMERANG MARINE TRAILERS",
+  "slug": "boomerang-marine-trailers",
+  "logo": "logos/boomerang-marine-trailers.svg",
+  "models": [
+    {
+      "id": 36956,
+      "name": "Boomerang Marine Trailers",
+      "slug": "boomerang-marine-trailers"
+    }
+  ]
+}

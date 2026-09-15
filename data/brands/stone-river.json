@@ -1,0 +1,13 @@
+{
+  "id": 8095,
+  "name": "STONE RIVER",
+  "slug": "stone-river",
+  "logo": "logos/stone-river.svg",
+  "models": [
+    {
+      "id": 21626,
+      "name": "Stone River",
+      "slug": "stone-river"
+    }
+  ]
+}

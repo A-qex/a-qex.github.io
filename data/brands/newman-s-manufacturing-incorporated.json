@@ -1,0 +1,178 @@
+{
+  "id": 6262,
+  "name": "NEWMAN'S MANUFACTURING INCORPORATED",
+  "slug": "newman-s-manufacturing-incorporated",
+  "logo": "logos/newman-s-manufacturing-incorporated.svg",
+  "models": [
+    {
+      "id": 17342,
+      "name": "1STAV810-161I",
+      "slug": "1stav810-161i"
+    },
+    {
+      "id": 17343,
+      "name": "1STA810-161I",
+      "slug": "1sta810-161i"
+    },
+    {
+      "id": 17344,
+      "name": "1STA812-181I",
+      "slug": "1sta812-181i"
+    },
+    {
+      "id": 17345,
+      "name": "1STG810-161I",
+      "slug": "1stg810-161i"
+    },
+    {
+      "id": 17346,
+      "name": "1STS810-161I",
+      "slug": "1sts810-161i"
+    },
+    {
+      "id": 17347,
+      "name": "1STA814-181I",
+      "slug": "1sta814-181i"
+    },
+    {
+      "id": 17348,
+      "name": "1STA814-321E1I",
+      "slug": "1sta814-321e1i"
+    },
+    {
+      "id": 17349,
+      "name": "1STA814-321H1I",
+      "slug": "1sta814-321h1i"
+    },
+    {
+      "id": 17350,
+      "name": "1STA814-322E",
+      "slug": "1sta814-322e"
+    },
+    {
+      "id": 17351,
+      "name": "1STA814-322H",
+      "slug": "1sta814-322h"
+    },
+    {
+      "id": 17352,
+      "name": "1STA814-292I",
+      "slug": "1sta814-292i"
+    },
+    {
+      "id": 17353,
+      "name": "1STA816-292I",
+      "slug": "1sta816-292i"
+    },
+    {
+      "id": 17354,
+      "name": "1STA816-321H1I",
+      "slug": "1sta816-321h1i"
+    },
+    {
+      "id": 17355,
+      "name": "1STG88-151I",
+      "slug": "1stg88-151i"
+    },
+    {
+      "id": 17356,
+      "name": "1STA818-321H1I",
+      "slug": "1sta818-321h1i"
+    },
+    {
+      "id": 17357,
+      "name": "1STA818-322H",
+      "slug": "1sta818-322h"
+    },
+    {
+      "id": 17358,
+      "name": "1STA820-321E1I",
+      "slug": "1sta820-321e1i"
+    },
+    {
+      "id": 17359,
+      "name": "1STA820-321H1I",
+      "slug": "1sta820-321h1i"
+    },
+    {
+      "id": 17360,
+      "name": "1STA820-322E",
+      "slug": "1sta820-322e"
+    },
+    {
+      "id": 17361,
+      "name": "1STA820-322H",
+      "slug": "1sta820-322h"
+    },
+    {
+      "id": 17362,
+      "name": "1STA826-452H1I",
+      "slug": "1sta826-452h1i"
+    },
+    {
+      "id": 17363,
+      "name": "1STA828-452H1I",
+      "slug": "1sta828-452h1i"
+    },
+    {
+      "id": 17364,
+      "name": "1STA826-452E1I",
+      "slug": "1sta826-452e1i"
+    },
+    {
+      "id": 17365,
+      "name": "1STA88-151I",
+      "slug": "1sta88-151i"
+    },
+    {
+      "id": 17366,
+      "name": "1STA812S-181I",
+      "slug": "1sta812s-181i"
+    },
+    {
+      "id": 17367,
+      "name": "1STA812-321H1I",
+      "slug": "1sta812-321h1i"
+    },
+    {
+      "id": 17368,
+      "name": "1STS48-111I",
+      "slug": "1sts48-111i"
+    },
+    {
+      "id": 17369,
+      "name": "1STS812-181I",
+      "slug": "1sts812-181i"
+    },
+    {
+      "id": 17370,
+      "name": "1STS812-321H1",
+      "slug": "1sts812-321h1"
+    },
+    {
+      "id": 17371,
+      "name": "1STS812-322H",
+      "slug": "1sts812-322h"
+    },
+    {
+      "id": 17372,
+      "name": "1STS812-292I",
+      "slug": "1sts812-292i"
+    },
+    {
+      "id": 17373,
+      "name": "1STA828-452E1I",
+      "slug": "1sta828-452e1i"
+    },
+    {
+      "id": 17607,
+      "name": "1STA816-322H",
+      "slug": "1sta816-322h"
+    },
+    {
+      "id": 17608,
+      "name": "1STA48-111I",
+      "slug": "1sta48-111i"
+    }
+  ]
+}

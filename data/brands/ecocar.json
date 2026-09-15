@@ -1,0 +1,18 @@
+{
+  "id": 12074,
+  "name": "ECOCAR",
+  "slug": "ecocar",
+  "logo": "logos/ecocar.svg",
+  "models": [
+    {
+      "id": 31417,
+      "name": "X",
+      "slug": "x"
+    },
+    {
+      "id": 31483,
+      "name": "X2",
+      "slug": "x2"
+    }
+  ]
+}

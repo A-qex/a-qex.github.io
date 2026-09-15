@@ -1,0 +1,13 @@
+{
+  "id": 13297,
+  "name": "VALLEE SAWMILLS",
+  "slug": "vallee-sawmills",
+  "logo": "logos/vallee-sawmills.svg",
+  "models": [
+    {
+      "id": 35260,
+      "name": "Vallee Sawmills",
+      "slug": "vallee-sawmills"
+    }
+  ]
+}

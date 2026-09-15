@@ -1,0 +1,13 @@
+{
+  "id": 13624,
+  "name": "AAA TINY HOME",
+  "slug": "aaa-tiny-home",
+  "logo": "logos/aaa-tiny-home.svg",
+  "models": [
+    {
+      "id": 36353,
+      "name": "AAA Tiny Home",
+      "slug": "aaa-tiny-home"
+    }
+  ]
+}

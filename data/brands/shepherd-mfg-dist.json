@@ -1,0 +1,13 @@
+{
+  "id": 6823,
+  "name": "SHEPHERD MFG & DIST",
+  "slug": "shepherd-mfg-dist",
+  "logo": "logos/shepherd-mfg-dist.svg",
+  "models": [
+    {
+      "id": 18285,
+      "name": "SHEPHERD MFG & DIST",
+      "slug": "shepherd-mfg-dist"
+    }
+  ]
+}

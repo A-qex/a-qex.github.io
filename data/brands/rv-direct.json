@@ -1,0 +1,13 @@
+{
+  "id": 3150,
+  "name": "RV DIRECT",
+  "slug": "rv-direct",
+  "logo": "logos/rv-direct.svg",
+  "models": [
+    {
+      "id": 7252,
+      "name": "RV Direct",
+      "slug": "rv-direct"
+    }
+  ]
+}

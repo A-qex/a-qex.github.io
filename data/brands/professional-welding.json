@@ -1,0 +1,13 @@
+{
+  "id": 3120,
+  "name": "PROFESSIONAL WELDING",
+  "slug": "professional-welding",
+  "logo": "logos/professional-welding.svg",
+  "models": [
+    {
+      "id": 7204,
+      "name": "Professional Welding",
+      "slug": "professional-welding"
+    }
+  ]
+}

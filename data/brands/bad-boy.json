@@ -1,0 +1,63 @@
+{
+  "id": 12571,
+  "name": "BAD BOY",
+  "slug": "bad-boy",
+  "logo": "logos/bad-boy.svg",
+  "models": [
+    {
+      "id": 5027,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 5031,
+      "name": "Bad Boy Trailers",
+      "slug": "bad-boy-trailers"
+    },
+    {
+      "id": 5043,
+      "name": "Bad Boys Choppers",
+      "slug": "bad-boys-choppers"
+    },
+    {
+      "id": 5048,
+      "name": "Bad Boyz Toyz",
+      "slug": "bad-boyz-toyz"
+    },
+    {
+      "id": 8635,
+      "name": "2 Person Street",
+      "slug": "2-person-street"
+    },
+    {
+      "id": 8636,
+      "name": "4 Person Street",
+      "slug": "4-person-street"
+    },
+    {
+      "id": 17843,
+      "name": "BERGEI'S BAD BOYZ BIKES",
+      "slug": "bergei-s-bad-boyz-bikes"
+    },
+    {
+      "id": 26638,
+      "name": "Stretch",
+      "slug": "stretch"
+    },
+    {
+      "id": 26639,
+      "name": "XT",
+      "slug": "xt"
+    },
+    {
+      "id": 26640,
+      "name": "LT",
+      "slug": "lt"
+    },
+    {
+      "id": 32997,
+      "name": "Bad Boy",
+      "slug": "bad-boy"
+    }
+  ]
+}

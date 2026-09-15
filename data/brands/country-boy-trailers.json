@@ -1,0 +1,13 @@
+{
+  "id": 7387,
+  "name": "COUNTRY BOY TRAILERS",
+  "slug": "country-boy-trailers",
+  "logo": "logos/country-boy-trailers.svg",
+  "models": [
+    {
+      "id": 35303,
+      "name": "Country Boy Trailers",
+      "slug": "country-boy-trailers"
+    }
+  ]
+}

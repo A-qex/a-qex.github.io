@@ -1,0 +1,13 @@
+{
+  "id": 13692,
+  "name": "ROADRUNNER TEARDROPS",
+  "slug": "roadrunner-teardrops",
+  "logo": "logos/roadrunner-teardrops.svg",
+  "models": [
+    {
+      "id": 36572,
+      "name": "Roadrunner Teardrops",
+      "slug": "roadrunner-teardrops"
+    }
+  ]
+}

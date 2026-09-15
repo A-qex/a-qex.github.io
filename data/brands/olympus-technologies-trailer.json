@@ -1,0 +1,13 @@
+{
+  "id": 2415,
+  "name": "OLYMPUS TECHNOLOGIES TRAILER",
+  "slug": "olympus-technologies-trailer",
+  "logo": "logos/olympus-technologies-trailer.svg",
+  "models": [
+    {
+      "id": 6202,
+      "name": "Olympus Technologies Trailer",
+      "slug": "olympus-technologies-trailer"
+    }
+  ]
+}

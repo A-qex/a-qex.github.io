@@ -1,0 +1,18 @@
+{
+  "id": 11607,
+  "name": "PACE TRAILERS",
+  "slug": "pace-trailers",
+  "logo": "logos/pace-trailers.svg",
+  "models": [
+    {
+      "id": 28343,
+      "name": "Space Trailers",
+      "slug": "space-trailers"
+    },
+    {
+      "id": 30030,
+      "name": "Pace Trailers",
+      "slug": "pace-trailers"
+    }
+  ]
+}

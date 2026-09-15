@@ -1,0 +1,13 @@
+{
+  "id": 4772,
+  "name": "DRC TRAILER AND SPORT",
+  "slug": "drc-trailer-and-sport",
+  "logo": "logos/drc-trailer-and-sport.svg",
+  "models": [
+    {
+      "id": 10469,
+      "name": "DRC Trailer and Sport",
+      "slug": "drc-trailer-and-sport"
+    }
+  ]
+}

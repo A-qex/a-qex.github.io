@@ -1,0 +1,13 @@
+{
+  "id": 9125,
+  "name": "TRIGGER TECHNICS BV",
+  "slug": "trigger-technics-bv",
+  "logo": "logos/trigger-technics-bv.svg",
+  "models": [
+    {
+      "id": 23358,
+      "name": "Trigger Technics BV",
+      "slug": "trigger-technics-bv"
+    }
+  ]
+}

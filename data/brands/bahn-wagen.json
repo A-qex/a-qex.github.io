@@ -1,0 +1,13 @@
+{
+  "id": 1670,
+  "name": "BAHN WAGEN",
+  "slug": "bahn-wagen",
+  "logo": "logos/bahn-wagen.svg",
+  "models": [
+    {
+      "id": 5080,
+      "name": "Bahn Wagen",
+      "slug": "bahn-wagen"
+    }
+  ]
+}

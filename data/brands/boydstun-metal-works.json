@@ -1,0 +1,13 @@
+{
+  "id": 1579,
+  "name": "BOYDSTUN METAL WORKS",
+  "slug": "boydstun-metal-works",
+  "logo": "logos/boydstun-metal-works.svg",
+  "models": [
+    {
+      "id": 5681,
+      "name": "Boydstun Metal Works",
+      "slug": "boydstun-metal-works"
+    }
+  ]
+}

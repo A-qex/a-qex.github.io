@@ -1,0 +1,108 @@
+{
+  "id": 12503,
+  "name": "THOR",
+  "slug": "thor",
+  "logo": "logos/thor.svg",
+  "models": [
+    {
+      "id": 2838,
+      "name": "Tahoe/Fury",
+      "slug": "tahoe-fury"
+    },
+    {
+      "id": 2839,
+      "name": "Wanderer/Sonoma",
+      "slug": "wanderer-sonoma"
+    },
+    {
+      "id": 2840,
+      "name": "Mirage",
+      "slug": "mirage"
+    },
+    {
+      "id": 2841,
+      "name": "Jazz",
+      "slug": "jazz"
+    },
+    {
+      "id": 2842,
+      "name": "Vortex",
+      "slug": "vortex"
+    },
+    {
+      "id": 2843,
+      "name": "Wave",
+      "slug": "wave"
+    },
+    {
+      "id": 2844,
+      "name": "Summit",
+      "slug": "summit"
+    },
+    {
+      "id": 2845,
+      "name": "Thor Manufacturing LLC",
+      "slug": "thor-manufacturing-llc"
+    },
+    {
+      "id": 6097,
+      "name": "LED Authority",
+      "slug": "led-authority"
+    },
+    {
+      "id": 6450,
+      "name": "MVP RV INC. (THOR CALIFORNIA)",
+      "slug": "mvp-rv-inc-thor-california"
+    },
+    {
+      "id": 7698,
+      "name": "Stallion",
+      "slug": "stallion"
+    },
+    {
+      "id": 7699,
+      "name": "Thoroughbred Trailer",
+      "slug": "thoroughbred-trailer"
+    },
+    {
+      "id": 9278,
+      "name": "World Transport Authority",
+      "slug": "world-transport-authority"
+    },
+    {
+      "id": 9626,
+      "name": "Thunder/Tahoe",
+      "slug": "thunder-tahoe"
+    },
+    {
+      "id": 9654,
+      "name": "THOR INDUSTRIES WEST",
+      "slug": "thor-industries-west"
+    },
+    {
+      "id": 13317,
+      "name": "Thorp Equipment, Inc",
+      "slug": "thorp-equipment-inc"
+    },
+    {
+      "id": 21184,
+      "name": "THOR TRAILERS, INC",
+      "slug": "thor-trailers-inc"
+    },
+    {
+      "id": 28375,
+      "name": "Thor Built",
+      "slug": "thor-built"
+    },
+    {
+      "id": 32603,
+      "name": "BN Series",
+      "slug": "bn-series"
+    },
+    {
+      "id": 35674,
+      "name": "Thor Indiana, Inc.",
+      "slug": "thor-indiana-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5766,
+  "name": "ROSEWOOD",
+  "slug": "rosewood",
+  "logo": "logos/rosewood.svg",
+  "models": [
+    {
+      "id": 15078,
+      "name": "ROSEWOOD ENTERPRISES TRAILER",
+      "slug": "rosewood-enterprises-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13339,
+  "name": "DUKE'S",
+  "slug": "duke-s",
+  "logo": "logos/duke-s.svg",
+  "models": [
+    {
+      "id": 35365,
+      "name": "Duke's",
+      "slug": "duke-s"
+    }
+  ]
+}

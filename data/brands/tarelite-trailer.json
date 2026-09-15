@@ -1,0 +1,13 @@
+{
+  "id": 3255,
+  "name": "TARELITE TRAILER",
+  "slug": "tarelite-trailer",
+  "logo": "logos/tarelite-trailer.svg",
+  "models": [
+    {
+      "id": 7392,
+      "name": "TareLite Trailer",
+      "slug": "tarelite-trailer"
+    }
+  ]
+}

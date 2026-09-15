@@ -1,0 +1,13 @@
+{
+  "id": 3551,
+  "name": "SHETRON MANUFACTURING",
+  "slug": "shetron-manufacturing",
+  "logo": "logos/shetron-manufacturing.svg",
+  "models": [
+    {
+      "id": 7902,
+      "name": "SHETRON MANUFACTURING",
+      "slug": "shetron-manufacturing"
+    }
+  ]
+}

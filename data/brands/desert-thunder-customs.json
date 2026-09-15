@@ -1,0 +1,13 @@
+{
+  "id": 937,
+  "name": "DESERT THUNDER CUSTOMS",
+  "slug": "desert-thunder-customs",
+  "logo": "logos/desert-thunder-customs.svg",
+  "models": [
+    {
+      "id": 4136,
+      "name": "Desert Thunder Customs",
+      "slug": "desert-thunder-customs"
+    }
+  ]
+}

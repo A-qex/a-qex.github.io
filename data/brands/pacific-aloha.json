@@ -1,0 +1,13 @@
+{
+  "id": 2549,
+  "name": "PACIFIC ALOHA",
+  "slug": "pacific-aloha",
+  "logo": "logos/pacific-aloha.svg",
+  "models": [
+    {
+      "id": 6381,
+      "name": "Pacific Aloha Motorcycles",
+      "slug": "pacific-aloha-motorcycles"
+    }
+  ]
+}

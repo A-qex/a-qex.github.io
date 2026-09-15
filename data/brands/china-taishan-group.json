@@ -1,0 +1,18 @@
+{
+  "id": 8571,
+  "name": "CHINA TAISHAN GROUP",
+  "slug": "china-taishan-group",
+  "logo": "logos/china-taishan-group.svg",
+  "models": [
+    {
+      "id": 22542,
+      "name": "TS50QT-4",
+      "slug": "ts50qt-4"
+    },
+    {
+      "id": 22543,
+      "name": "TS50QT-8",
+      "slug": "ts50qt-8"
+    }
+  ]
+}

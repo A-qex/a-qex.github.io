@@ -1,0 +1,13 @@
+{
+  "id": 2854,
+  "name": "PLATINUM COTTAGES",
+  "slug": "platinum-cottages",
+  "logo": "logos/platinum-cottages.svg",
+  "models": [
+    {
+      "id": 6798,
+      "name": "Platinum Cottages",
+      "slug": "platinum-cottages"
+    }
+  ]
+}

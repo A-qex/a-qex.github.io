@@ -1,0 +1,13 @@
+{
+  "id": 5891,
+  "name": "ROCK RAPIDS REPAIR",
+  "slug": "rock-rapids-repair",
+  "logo": "logos/rock-rapids-repair.svg",
+  "models": [
+    {
+      "id": 20741,
+      "name": "Rock Rapids Repair Trailer",
+      "slug": "rock-rapids-repair-trailer"
+    }
+  ]
+}

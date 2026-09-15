@@ -1,0 +1,18 @@
+{
+  "id": 14024,
+  "name": "ZF-KY",
+  "slug": "zf-ky",
+  "logo": "logos/zf-ky.svg",
+  "models": [
+    {
+      "id": 37627,
+      "name": "ZF3000DGY",
+      "slug": "zf3000dgy"
+    },
+    {
+      "id": 37628,
+      "name": "ZF4000DGY",
+      "slug": "zf4000dgy"
+    }
+  ]
+}

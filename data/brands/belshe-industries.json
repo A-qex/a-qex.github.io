@@ -1,0 +1,13 @@
+{
+  "id": 801,
+  "name": "BELSHE INDUSTRIES",
+  "slug": "belshe-industries",
+  "logo": "logos/belshe-industries.svg",
+  "models": [
+    {
+      "id": 5603,
+      "name": "Belshe Industries",
+      "slug": "belshe-industries"
+    }
+  ]
+}

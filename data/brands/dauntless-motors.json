@@ -1,0 +1,13 @@
+{
+  "id": 4047,
+  "name": "DAUNTLESS MOTORS",
+  "slug": "dauntless-motors",
+  "logo": "logos/dauntless-motors.svg",
+  "models": [
+    {
+      "id": 8716,
+      "name": "Dauntless Motors",
+      "slug": "dauntless-motors"
+    }
+  ]
+}

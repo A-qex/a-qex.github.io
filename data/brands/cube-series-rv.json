@@ -1,0 +1,13 @@
+{
+  "id": 11772,
+  "name": "CUBE SERIES RV",
+  "slug": "cube-series-rv",
+  "logo": "logos/cube-series-rv.svg",
+  "models": [
+    {
+      "id": 30415,
+      "name": "CUBE SERIES RV",
+      "slug": "cube-series-rv"
+    }
+  ]
+}

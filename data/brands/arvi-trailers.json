@@ -1,0 +1,13 @@
+{
+  "id": 12820,
+  "name": "ARVI TRAILERS",
+  "slug": "arvi-trailers",
+  "logo": "logos/arvi-trailers.svg",
+  "models": [
+    {
+      "id": 33735,
+      "name": "Arvi Trailers",
+      "slug": "arvi-trailers"
+    }
+  ]
+}

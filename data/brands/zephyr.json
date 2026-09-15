@@ -1,0 +1,13 @@
+{
+  "id": 13978,
+  "name": "ZEPHYR",
+  "slug": "zephyr",
+  "logo": "logos/zephyr.svg",
+  "models": [
+    {
+      "id": 37430,
+      "name": "Zephyr",
+      "slug": "zephyr"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1124,
+  "name": "AMERICAN MOTORS",
+  "slug": "american-motors",
+  "logo": "logos/american-motors.svg",
+  "models": [
+    {
+      "id": 17403,
+      "name": "Eagle 30",
+      "slug": "eagle-30"
+    },
+    {
+      "id": 17404,
+      "name": "Eagle 50",
+      "slug": "eagle-50"
+    },
+    {
+      "id": 17406,
+      "name": "Concord",
+      "slug": "concord"
+    },
+    {
+      "id": 17407,
+      "name": "Spirit",
+      "slug": "spirit"
+    },
+    {
+      "id": 22918,
+      "name": "Delaware American Motors LLC",
+      "slug": "delaware-american-motors-llc"
+    }
+  ]
+}

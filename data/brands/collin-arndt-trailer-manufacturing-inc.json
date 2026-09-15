@@ -1,0 +1,38 @@
+{
+  "id": 7871,
+  "name": "COLLIN-ARNDT TRAILER MANUFACTURING INC",
+  "slug": "collin-arndt-trailer-manufacturing-inc",
+  "logo": "logos/collin-arndt-trailer-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 21093,
+      "name": "All American",
+      "slug": "all-american"
+    },
+    {
+      "id": 21094,
+      "name": "Silverbrook",
+      "slug": "silverbrook"
+    },
+    {
+      "id": 21095,
+      "name": "Landscape",
+      "slug": "landscape"
+    },
+    {
+      "id": 21096,
+      "name": "Stockman",
+      "slug": "stockman"
+    },
+    {
+      "id": 21097,
+      "name": "Triple Crown",
+      "slug": "triple-crown"
+    },
+    {
+      "id": 21098,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    }
+  ]
+}

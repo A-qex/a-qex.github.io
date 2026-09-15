@@ -1,0 +1,13 @@
+{
+  "id": 5537,
+  "name": "SIERRA WELDING & FABRICATING",
+  "slug": "sierra-welding-fabricating",
+  "logo": "logos/sierra-welding-fabricating.svg",
+  "models": [
+    {
+      "id": 14307,
+      "name": "Sierra Welding & Fabricating",
+      "slug": "sierra-welding-fabricating"
+    }
+  ]
+}

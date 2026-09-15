@@ -1,0 +1,18 @@
+{
+  "id": 5875,
+  "name": "PMI",
+  "slug": "pmi",
+  "logo": "logos/pmi.svg",
+  "models": [
+    {
+      "id": 15319,
+      "name": "Pioneer Machinery Inc. Trailer",
+      "slug": "pioneer-machinery-inc-trailer"
+    },
+    {
+      "id": 29695,
+      "name": "PMI",
+      "slug": "pmi"
+    }
+  ]
+}

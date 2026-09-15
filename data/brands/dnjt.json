@@ -1,0 +1,13 @@
+{
+  "id": 13815,
+  "name": "DNJT",
+  "slug": "dnjt",
+  "logo": "logos/dnjt.svg",
+  "models": [
+    {
+      "id": 37012,
+      "name": "DNJT",
+      "slug": "dnjt"
+    }
+  ]
+}

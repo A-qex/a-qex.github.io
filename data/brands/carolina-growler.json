@@ -1,0 +1,13 @@
+{
+  "id": 998,
+  "name": "CAROLINA GROWLER",
+  "slug": "carolina-growler",
+  "logo": "logos/carolina-growler.svg",
+  "models": [
+    {
+      "id": 4227,
+      "name": "Carolina Growler",
+      "slug": "carolina-growler"
+    }
+  ]
+}

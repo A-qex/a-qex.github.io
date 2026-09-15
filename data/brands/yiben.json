@@ -1,0 +1,103 @@
+{
+  "id": 5679,
+  "name": "YIBEN",
+  "slug": "yiben",
+  "logo": "logos/yiben.svg",
+  "models": [
+    {
+      "id": 14847,
+      "name": "1 series",
+      "slug": "1-series"
+    },
+    {
+      "id": 14848,
+      "name": "2 series",
+      "slug": "2-series"
+    },
+    {
+      "id": 14849,
+      "name": "3 series",
+      "slug": "3-series"
+    },
+    {
+      "id": 14850,
+      "name": "4 series",
+      "slug": "4-series"
+    },
+    {
+      "id": 14851,
+      "name": "5 series",
+      "slug": "5-series"
+    },
+    {
+      "id": 14852,
+      "name": "6 series",
+      "slug": "6-series"
+    },
+    {
+      "id": 14853,
+      "name": "7 series",
+      "slug": "7-series"
+    },
+    {
+      "id": 14854,
+      "name": "8 series",
+      "slug": "8-series"
+    },
+    {
+      "id": 14855,
+      "name": "9 series",
+      "slug": "9-series"
+    },
+    {
+      "id": 14856,
+      "name": "10 series",
+      "slug": "10-series"
+    },
+    {
+      "id": 14857,
+      "name": "11 series",
+      "slug": "11-series"
+    },
+    {
+      "id": 14858,
+      "name": "12 series",
+      "slug": "12-series"
+    },
+    {
+      "id": 14859,
+      "name": "13 series",
+      "slug": "13-series"
+    },
+    {
+      "id": 14860,
+      "name": "14 series",
+      "slug": "14-series"
+    },
+    {
+      "id": 27804,
+      "name": "Electric Motorcycle",
+      "slug": "electric-motorcycle"
+    },
+    {
+      "id": 29261,
+      "name": "Two-Wheel Motor driven cycle",
+      "slug": "two-wheel-motor-driven-cycle"
+    },
+    {
+      "id": 29262,
+      "name": "Straddle two-wheeled motorcycle",
+      "slug": "straddle-two-wheeled-motorcycle"
+    },
+    {
+      "id": 29263,
+      "name": "Pedal two-wheeled motorcycle",
+      "slug": "pedal-two-wheeled-motorcycle"
+    },
+    {
+      "id": 33775,
+      "name": "YB50QT, YB150T, YB200T",
+      "slug": "yb50qt-yb150t-yb200t"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6758,
+  "name": "EHW",
+  "slug": "ehw",
+  "logo": "logos/ehw.svg",
+  "models": [
+    {
+      "id": 18176,
+      "name": "EHW",
+      "slug": "ehw"
+    }
+  ]
+}

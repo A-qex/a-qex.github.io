@@ -1,0 +1,13 @@
+{
+  "id": 2482,
+  "name": "NORTH COUNTRY TRAILERS",
+  "slug": "north-country-trailers",
+  "logo": "logos/north-country-trailers.svg",
+  "models": [
+    {
+      "id": 6294,
+      "name": "North Country Trailers",
+      "slug": "north-country-trailers"
+    }
+  ]
+}

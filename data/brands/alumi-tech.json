@@ -1,0 +1,13 @@
+{
+  "id": 10650,
+  "name": "ALUMI TECH",
+  "slug": "alumi-tech",
+  "logo": "logos/alumi-tech.svg",
+  "models": [
+    {
+      "id": 28010,
+      "name": "Alumi Tech",
+      "slug": "alumi-tech"
+    }
+  ]
+}

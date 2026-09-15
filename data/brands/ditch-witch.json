@@ -1,0 +1,243 @@
+{
+  "id": 1527,
+  "name": "DITCH WITCH",
+  "slug": "ditch-witch",
+  "logo": "logos/ditch-witch.svg",
+  "models": [
+    {
+      "id": 4925,
+      "name": "S1A",
+      "slug": "s1a"
+    },
+    {
+      "id": 4926,
+      "name": "S2A",
+      "slug": "s2a"
+    },
+    {
+      "id": 4927,
+      "name": "S6B",
+      "slug": "s6b"
+    },
+    {
+      "id": 4928,
+      "name": "S7B",
+      "slug": "s7b"
+    },
+    {
+      "id": 4929,
+      "name": "S8B",
+      "slug": "s8b"
+    },
+    {
+      "id": 4930,
+      "name": "T7B",
+      "slug": "t7b"
+    },
+    {
+      "id": 4931,
+      "name": "T9B",
+      "slug": "t9b"
+    },
+    {
+      "id": 4932,
+      "name": "T9C",
+      "slug": "t9c"
+    },
+    {
+      "id": 4933,
+      "name": "T9S",
+      "slug": "t9s"
+    },
+    {
+      "id": 4937,
+      "name": "T18B",
+      "slug": "t18b"
+    },
+    {
+      "id": 4938,
+      "name": "T18S",
+      "slug": "t18s"
+    },
+    {
+      "id": 4939,
+      "name": "BT20",
+      "slug": "bt20"
+    },
+    {
+      "id": 4940,
+      "name": "BT26",
+      "slug": "bt26"
+    },
+    {
+      "id": 4941,
+      "name": "T26S",
+      "slug": "t26s"
+    },
+    {
+      "id": 4942,
+      "name": "T12S",
+      "slug": "t12s"
+    },
+    {
+      "id": 4943,
+      "name": "S4S",
+      "slug": "s4s"
+    },
+    {
+      "id": 15125,
+      "name": "TP5J",
+      "slug": "tp5j"
+    },
+    {
+      "id": 15126,
+      "name": "TP20J",
+      "slug": "tp20j"
+    },
+    {
+      "id": 15127,
+      "name": "TP15",
+      "slug": "tp15"
+    },
+    {
+      "id": 15128,
+      "name": "T18A",
+      "slug": "t18a"
+    },
+    {
+      "id": 17685,
+      "name": "T12A",
+      "slug": "t12a"
+    },
+    {
+      "id": 17686,
+      "name": "T14A",
+      "slug": "t14a"
+    },
+    {
+      "id": 17687,
+      "name": "T16B",
+      "slug": "t16b"
+    },
+    {
+      "id": 24787,
+      "name": "S2B",
+      "slug": "s2b"
+    },
+    {
+      "id": 24788,
+      "name": "T14R",
+      "slug": "t14r"
+    },
+    {
+      "id": 24789,
+      "name": "T14MV",
+      "slug": "t14mv"
+    },
+    {
+      "id": 24790,
+      "name": "T22S",
+      "slug": "t22s"
+    },
+    {
+      "id": 24791,
+      "name": "T24R",
+      "slug": "t24r"
+    },
+    {
+      "id": 24792,
+      "name": "VT9",
+      "slug": "vt9"
+    },
+    {
+      "id": 24793,
+      "name": "VT9H",
+      "slug": "vt9h"
+    },
+    {
+      "id": 24794,
+      "name": "VT14",
+      "slug": "vt14"
+    },
+    {
+      "id": 24795,
+      "name": "VT16",
+      "slug": "vt16"
+    },
+    {
+      "id": 24796,
+      "name": "VT12",
+      "slug": "vt12"
+    },
+    {
+      "id": 24797,
+      "name": "VT20",
+      "slug": "vt20"
+    },
+    {
+      "id": 24798,
+      "name": "VT24",
+      "slug": "vt24"
+    },
+    {
+      "id": 25122,
+      "name": "VT17",
+      "slug": "vt17"
+    },
+    {
+      "id": 25123,
+      "name": "S3C",
+      "slug": "s3c"
+    },
+    {
+      "id": 27793,
+      "name": "VT26",
+      "slug": "vt26"
+    },
+    {
+      "id": 27794,
+      "name": "VT30",
+      "slug": "vt30"
+    },
+    {
+      "id": 27795,
+      "name": "VT14MV",
+      "slug": "vt14mv"
+    },
+    {
+      "id": 27796,
+      "name": "VT20MV",
+      "slug": "vt20mv"
+    },
+    {
+      "id": 29217,
+      "name": "VT12MV",
+      "slug": "vt12mv"
+    },
+    {
+      "id": 29218,
+      "name": "S3CHD",
+      "slug": "s3chd"
+    },
+    {
+      "id": 32477,
+      "name": "VT6",
+      "slug": "vt6"
+    },
+    {
+      "id": 34880,
+      "name": "VT7",
+      "slug": "vt7"
+    },
+    {
+      "id": 34881,
+      "name": "VT20MVG",
+      "slug": "vt20mvg"
+    },
+    {
+      "id": 36688,
+      "name": "VT10",
+      "slug": "vt10"
+    }
+  ]
+}

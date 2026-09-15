@@ -1,0 +1,13 @@
+{
+  "id": 9388,
+  "name": "TRAILS WEST MANUFACTURING",
+  "slug": "trails-west-manufacturing",
+  "logo": "logos/trails-west-manufacturing.svg",
+  "models": [
+    {
+      "id": 23650,
+      "name": "Trails West Manufacturing",
+      "slug": "trails-west-manufacturing"
+    }
+  ]
+}

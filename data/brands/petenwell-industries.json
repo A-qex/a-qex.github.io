@@ -1,0 +1,13 @@
+{
+  "id": 8147,
+  "name": "PETENWELL INDUSTRIES",
+  "slug": "petenwell-industries",
+  "logo": "logos/petenwell-industries.svg",
+  "models": [
+    {
+      "id": 21785,
+      "name": "Teardrop",
+      "slug": "teardrop"
+    }
+  ]
+}

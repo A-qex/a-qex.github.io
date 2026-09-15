@@ -1,0 +1,13 @@
+{
+  "id": 3969,
+  "name": "BURKE'S WELDING",
+  "slug": "burke-s-welding",
+  "logo": "logos/burke-s-welding.svg",
+  "models": [
+    {
+      "id": 8626,
+      "name": "Burke's Welding, Inc.",
+      "slug": "burke-s-welding-inc"
+    }
+  ]
+}

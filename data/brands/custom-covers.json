@@ -1,0 +1,13 @@
+{
+  "id": 9029,
+  "name": "CUSTOM COVERS",
+  "slug": "custom-covers",
+  "logo": "logos/custom-covers.svg",
+  "models": [
+    {
+      "id": 23172,
+      "name": "Custom Covers",
+      "slug": "custom-covers"
+    }
+  ]
+}

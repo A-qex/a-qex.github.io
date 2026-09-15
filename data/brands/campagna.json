@@ -1,0 +1,43 @@
+{
+  "id": 5301,
+  "name": "CAMPAGNA",
+  "slug": "campagna",
+  "logo": "logos/campagna.svg",
+  "models": [
+    {
+      "id": 13539,
+      "name": "T-Rex RR",
+      "slug": "t-rex-rr"
+    },
+    {
+      "id": 13540,
+      "name": "V13R",
+      "slug": "v13r"
+    },
+    {
+      "id": 38407,
+      "name": "T-Rex Evo",
+      "slug": "t-rex-evo"
+    },
+    {
+      "id": 38408,
+      "name": "T-Rex 16S",
+      "slug": "t-rex-16s"
+    },
+    {
+      "id": 38409,
+      "name": "T-Rex 14R",
+      "slug": "t-rex-14r"
+    },
+    {
+      "id": 38410,
+      "name": "T-Rex Electric",
+      "slug": "t-rex-electric"
+    },
+    {
+      "id": 38411,
+      "name": "T-Rex 16X",
+      "slug": "t-rex-16x"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6378,
+  "name": "SEBASTO WELDING",
+  "slug": "sebasto-welding",
+  "logo": "logos/sebasto-welding.svg",
+  "models": [
+    {
+      "id": 17623,
+      "name": "SEBASTO WELDING",
+      "slug": "sebasto-welding"
+    }
+  ]
+}

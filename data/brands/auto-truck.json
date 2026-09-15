@@ -1,0 +1,13 @@
+{
+  "id": 4602,
+  "name": "AUTO TRUCK",
+  "slug": "auto-truck",
+  "logo": "logos/auto-truck.svg",
+  "models": [
+    {
+      "id": 9775,
+      "name": "Auto Truck",
+      "slug": "auto-truck"
+    }
+  ]
+}

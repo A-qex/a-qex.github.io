@@ -1,0 +1,13 @@
+{
+  "id": 6219,
+  "name": "NORTH BAY TRUCKWORKS",
+  "slug": "north-bay-truckworks",
+  "logo": "logos/north-bay-truckworks.svg",
+  "models": [
+    {
+      "id": 17235,
+      "name": "North Bay Truckworks",
+      "slug": "north-bay-truckworks"
+    }
+  ]
+}

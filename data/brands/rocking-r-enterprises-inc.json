@@ -1,0 +1,53 @@
+{
+  "id": 6814,
+  "name": "ROCKING R ENTERPRISES INC",
+  "slug": "rocking-r-enterprises-inc",
+  "logo": "logos/rocking-r-enterprises-inc.svg",
+  "models": [
+    {
+      "id": 18265,
+      "name": "Express",
+      "slug": "express"
+    },
+    {
+      "id": 18266,
+      "name": "Freedom II",
+      "slug": "freedom-ii"
+    },
+    {
+      "id": 18267,
+      "name": "Freedom III",
+      "slug": "freedom-iii"
+    },
+    {
+      "id": 18268,
+      "name": "Freedom IV",
+      "slug": "freedom-iv"
+    },
+    {
+      "id": 18269,
+      "name": "Elite II",
+      "slug": "elite-ii"
+    },
+    {
+      "id": 18270,
+      "name": "Elite III",
+      "slug": "elite-iii"
+    },
+    {
+      "id": 18271,
+      "name": "Elite IV",
+      "slug": "elite-iv"
+    },
+    {
+      "id": 18272,
+      "name": "Elite V",
+      "slug": "elite-v"
+    },
+    {
+      "id": 18273,
+      "name": "Elite VI",
+      "slug": "elite-vi"
+    }
+  ]
+}

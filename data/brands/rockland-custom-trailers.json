@@ -1,0 +1,13 @@
+{
+  "id": 3177,
+  "name": "ROCKLAND CUSTOM TRAILERS",
+  "slug": "rockland-custom-trailers",
+  "logo": "logos/rockland-custom-trailers.svg",
+  "models": [
+    {
+      "id": 7278,
+      "name": "Rockland Custom Trailers, LLC",
+      "slug": "rockland-custom-trailers-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10042,
+  "name": "P&C TRAILER & REPAIR, LLC",
+  "slug": "p-c-trailer-repair-llc",
+  "logo": "logos/p-c-trailer-repair-llc.svg",
+  "models": [
+    {
+      "id": 25931,
+      "name": "P&C Trailer & Repair, LLC",
+      "slug": "p-c-trailer-repair-llc"
+    }
+  ]
+}

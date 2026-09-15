@@ -1,0 +1,13 @@
+{
+  "id": 6217,
+  "name": "NORDSKOG MARKETEER",
+  "slug": "nordskog-marketeer",
+  "logo": "logos/nordskog-marketeer.svg",
+  "models": [
+    {
+      "id": 17230,
+      "name": "Electric Shuttle",
+      "slug": "electric-shuttle"
+    }
+  ]
+}

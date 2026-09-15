@@ -1,0 +1,63 @@
+{
+  "id": 13858,
+  "name": "SRPNT",
+  "slug": "srpnt",
+  "logo": "logos/srpnt.svg",
+  "models": [
+    {
+      "id": 37213,
+      "name": "ET3",
+      "slug": "et3"
+    },
+    {
+      "id": 37214,
+      "name": "ET7",
+      "slug": "et7"
+    },
+    {
+      "id": 37215,
+      "name": "ES11",
+      "slug": "es11"
+    },
+    {
+      "id": 37216,
+      "name": "ER8",
+      "slug": "er8"
+    },
+    {
+      "id": 37217,
+      "name": "ER3",
+      "slug": "er3"
+    },
+    {
+      "id": 37218,
+      "name": "KXA",
+      "slug": "kxa"
+    },
+    {
+      "id": 37219,
+      "name": "KXP",
+      "slug": "kxp"
+    },
+    {
+      "id": 37220,
+      "name": "KXB",
+      "slug": "kxb"
+    },
+    {
+      "id": 37221,
+      "name": "KXU",
+      "slug": "kxu"
+    },
+    {
+      "id": 37222,
+      "name": "KXE",
+      "slug": "kxe"
+    },
+    {
+      "id": 37223,
+      "name": "KXG",
+      "slug": "kxg"
+    }
+  ]
+}

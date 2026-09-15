@@ -1,0 +1,603 @@
+{
+  "id": 7279,
+  "name": "EAM",
+  "slug": "eam",
+  "logo": "logos/eam.svg",
+  "models": [
+    {
+      "id": 3729,
+      "name": "CycleStream",
+      "slug": "cyclestream"
+    },
+    {
+      "id": 5271,
+      "name": "Beamco",
+      "slug": "beamco"
+    },
+    {
+      "id": 5481,
+      "name": "LIBERTY SEAMLESS ENTERPRISES",
+      "slug": "liberty-seamless-enterprises"
+    },
+    {
+      "id": 5620,
+      "name": "Dream Coach Trailers",
+      "slug": "dream-coach-trailers"
+    },
+    {
+      "id": 5621,
+      "name": "Dream Design and Fabrication",
+      "slug": "dream-design-and-fabrication"
+    },
+    {
+      "id": 5622,
+      "name": "Dream Ridge Development Corporation",
+      "slug": "dream-ridge-development-corporation"
+    },
+    {
+      "id": 5773,
+      "name": "Argosy Travel Trailer",
+      "slug": "argosy-travel-trailer"
+    },
+    {
+      "id": 5776,
+      "name": "Land Yacht Travel Trailer",
+      "slug": "land-yacht-travel-trailer"
+    },
+    {
+      "id": 5777,
+      "name": "Integrity 5th Wheel",
+      "slug": "integrity-5th-wheel"
+    },
+    {
+      "id": 6623,
+      "name": "Montana Dreams",
+      "slug": "montana-dreams"
+    },
+    {
+      "id": 7077,
+      "name": "Jetstream LLC",
+      "slug": "jetstream-llc"
+    },
+    {
+      "id": 7106,
+      "name": "Sunbeam Motorsports",
+      "slug": "sunbeam-motorsports"
+    },
+    {
+      "id": 7108,
+      "name": "SolarLite Trailer",
+      "slug": "solarlite-trailer"
+    },
+    {
+      "id": 7109,
+      "name": "APU Trailer",
+      "slug": "apu-trailer"
+    },
+    {
+      "id": 7110,
+      "name": "Hybrid Solar/APU Trailer",
+      "slug": "hybrid-solar-apu-trailer"
+    },
+    {
+      "id": 7111,
+      "name": "UrbanLite Trailer",
+      "slug": "urbanlite-trailer"
+    },
+    {
+      "id": 7650,
+      "name": "Team Fenex",
+      "slug": "team-fenex"
+    },
+    {
+      "id": 7768,
+      "name": "Steamroller Motorcycle Company LLC",
+      "slug": "steamroller-motorcycle-company-llc"
+    },
+    {
+      "id": 8342,
+      "name": "Streamline Designs",
+      "slug": "streamline-designs"
+    },
+    {
+      "id": 8343,
+      "name": "Streamline Precision",
+      "slug": "streamline-precision"
+    },
+    {
+      "id": 9141,
+      "name": "Stream Industries",
+      "slug": "stream-industries"
+    },
+    {
+      "id": 9142,
+      "name": "Streamliner Motorcycles",
+      "slug": "streamliner-motorcycles"
+    },
+    {
+      "id": 16215,
+      "name": "Dreamline",
+      "slug": "dreamline"
+    },
+    {
+      "id": 17395,
+      "name": "Li'l Ice Cream Shop Ltd",
+      "slug": "li-l-ice-cream-shop-ltd"
+    },
+    {
+      "id": 18542,
+      "name": "WASTE STREAM INC.",
+      "slug": "waste-stream-inc"
+    },
+    {
+      "id": 19603,
+      "name": "Cross Country",
+      "slug": "cross-country"
+    },
+    {
+      "id": 19604,
+      "name": "Motocross",
+      "slug": "motocross"
+    },
+    {
+      "id": 19605,
+      "name": "Dual Purpose",
+      "slug": "dual-purpose"
+    },
+    {
+      "id": 19632,
+      "name": "Shadow",
+      "slug": "shadow"
+    },
+    {
+      "id": 19633,
+      "name": "Silhouette",
+      "slug": "silhouette"
+    },
+    {
+      "id": 19634,
+      "name": "Mirage",
+      "slug": "mirage"
+    },
+    {
+      "id": 19635,
+      "name": "Leading Edge",
+      "slug": "leading-edge"
+    },
+    {
+      "id": 20574,
+      "name": "Gulf Stream Coach, Inc.",
+      "slug": "gulf-stream-coach-inc"
+    },
+    {
+      "id": 21467,
+      "name": "Enclosed",
+      "slug": "enclosed"
+    },
+    {
+      "id": 22954,
+      "name": "Streamline International",
+      "slug": "streamline-international"
+    },
+    {
+      "id": 23375,
+      "name": "Sioux Steam Cleaner Corporation",
+      "slug": "sioux-steam-cleaner-corporation"
+    },
+    {
+      "id": 23530,
+      "name": "A Team Trailers, Ltd.",
+      "slug": "a-team-trailers-ltd"
+    },
+    {
+      "id": 23542,
+      "name": "Woodstream Mfg.",
+      "slug": "woodstream-mfg"
+    },
+    {
+      "id": 23896,
+      "name": "Glasstream Trailers, Inc.",
+      "slug": "glasstream-trailers-inc"
+    },
+    {
+      "id": 27719,
+      "name": "ST50-11/ST125-11",
+      "slug": "st50-11-st125-11"
+    },
+    {
+      "id": 27731,
+      "name": "ST50-6/ST50-6B/ST125-6/ST125-6B",
+      "slug": "st50-6-st50-6b-st125-6-st125-6b"
+    },
+    {
+      "id": 28338,
+      "name": "Base Camp",
+      "slug": "base-camp"
+    },
+    {
+      "id": 28423,
+      "name": "ST50-8/ST50-8A/ST125-8/ST125-8A",
+      "slug": "st50-8-st50-8a-st125-8-st125-8a"
+    },
+    {
+      "id": 28431,
+      "name": "ST50-1/ST125-1",
+      "slug": "st50-1-st125-1"
+    },
+    {
+      "id": 28432,
+      "name": "ST50-15/ST125-15",
+      "slug": "st50-15-st125-15"
+    },
+    {
+      "id": 28433,
+      "name": "ST50-18/ST125-18",
+      "slug": "st50-18-st125-18"
+    },
+    {
+      "id": 28434,
+      "name": "ST50-19/ST125-19",
+      "slug": "st50-19-st125-19"
+    },
+    {
+      "id": 28435,
+      "name": "ST50-A/ST125-A",
+      "slug": "st50-a-st125-a"
+    },
+    {
+      "id": 29162,
+      "name": "AMT #1",
+      "slug": "amt-1"
+    },
+    {
+      "id": 29163,
+      "name": "AMT #2",
+      "slug": "amt-2"
+    },
+    {
+      "id": 29164,
+      "name": "AMT #3",
+      "slug": "amt-3"
+    },
+    {
+      "id": 29165,
+      "name": "AMT #5",
+      "slug": "amt-5"
+    },
+    {
+      "id": 29166,
+      "name": "AMT #4",
+      "slug": "amt-4"
+    },
+    {
+      "id": 29440,
+      "name": "STEAMBOAT",
+      "slug": "steamboat"
+    },
+    {
+      "id": 30085,
+      "name": "Argosy",
+      "slug": "argosy"
+    },
+    {
+      "id": 30086,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 30087,
+      "name": "China Export",
+      "slug": "china-export"
+    },
+    {
+      "id": 30088,
+      "name": "Soveriegn",
+      "slug": "soveriegn"
+    },
+    {
+      "id": 30089,
+      "name": "Excella",
+      "slug": "excella"
+    },
+    {
+      "id": 30090,
+      "name": "International",
+      "slug": "international"
+    },
+    {
+      "id": 30091,
+      "name": "Australian Export",
+      "slug": "australian-export"
+    },
+    {
+      "id": 30092,
+      "name": "Korean Export",
+      "slug": "korean-export"
+    },
+    {
+      "id": 30093,
+      "name": "Limited",
+      "slug": "limited"
+    },
+    {
+      "id": 30094,
+      "name": "Bambi / Caravel",
+      "slug": "bambi-caravel"
+    },
+    {
+      "id": 30095,
+      "name": "Globetrotter",
+      "slug": "globetrotter"
+    },
+    {
+      "id": 30096,
+      "name": "Safari",
+      "slug": "safari"
+    },
+    {
+      "id": 30097,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30098,
+      "name": "Commercial",
+      "slug": "commercial"
+    },
+    {
+      "id": 30099,
+      "name": "Euro Bambi",
+      "slug": "euro-bambi"
+    },
+    {
+      "id": 30100,
+      "name": "Land Yacht",
+      "slug": "land-yacht"
+    },
+    {
+      "id": 30101,
+      "name": "Integrity 5th Wheel",
+      "slug": "integrity-5th-wheel"
+    },
+    {
+      "id": 30102,
+      "name": "Lightweight Concept",
+      "slug": "lightweight-concept"
+    },
+    {
+      "id": 30103,
+      "name": "International Export",
+      "slug": "international-export"
+    },
+    {
+      "id": 30104,
+      "name": "Parkway",
+      "slug": "parkway"
+    },
+    {
+      "id": 30105,
+      "name": "75th Anniversary Model",
+      "slug": "75th-anniversary-model"
+    },
+    {
+      "id": 30106,
+      "name": "Nest",
+      "slug": "nest"
+    },
+    {
+      "id": 30107,
+      "name": "Safari Sport",
+      "slug": "safari-sport"
+    },
+    {
+      "id": 30108,
+      "name": "Pan America",
+      "slug": "pan-america"
+    },
+    {
+      "id": 30109,
+      "name": "Flying Cloud",
+      "slug": "flying-cloud"
+    },
+    {
+      "id": 30111,
+      "name": "Bambi",
+      "slug": "bambi"
+    },
+    {
+      "id": 30112,
+      "name": "Safari Export",
+      "slug": "safari-export"
+    },
+    {
+      "id": 30113,
+      "name": "B-Van",
+      "slug": "b-van"
+    },
+    {
+      "id": 30114,
+      "name": "Motorhome, Front Diesel Engine",
+      "slug": "motorhome-front-diesel-engine"
+    },
+    {
+      "id": 30115,
+      "name": "Bus Type Motorhome",
+      "slug": "bus-type-motorhome"
+    },
+    {
+      "id": 30116,
+      "name": "Interstate Van",
+      "slug": "interstate-van"
+    },
+    {
+      "id": 30117,
+      "name": "Motorhome",
+      "slug": "motorhome"
+    },
+    {
+      "id": 30123,
+      "name": "70th Anniversary Model",
+      "slug": "70th-anniversary-model"
+    },
+    {
+      "id": 30124,
+      "name": "Westfalia",
+      "slug": "westfalia"
+    },
+    {
+      "id": 30125,
+      "name": "C-Body",
+      "slug": "c-body"
+    },
+    {
+      "id": 30127,
+      "name": "Audiometric Unit",
+      "slug": "audiometric-unit"
+    },
+    {
+      "id": 30128,
+      "name": "Caravelle",
+      "slug": "caravelle"
+    },
+    {
+      "id": 30129,
+      "name": "Funeral Coach",
+      "slug": "funeral-coach"
+    },
+    {
+      "id": 30130,
+      "name": "Minuet",
+      "slug": "minuet"
+    },
+    {
+      "id": 30131,
+      "name": "Transporter",
+      "slug": "transporter"
+    },
+    {
+      "id": 30733,
+      "name": "Waterblaster",
+      "slug": "waterblaster"
+    },
+    {
+      "id": 30734,
+      "name": "Blaster-Electric",
+      "slug": "blaster-electric"
+    },
+    {
+      "id": 30735,
+      "name": "Hydrostatic Test",
+      "slug": "hydrostatic-test"
+    },
+    {
+      "id": 30736,
+      "name": "Concrete Demo",
+      "slug": "concrete-demo"
+    },
+    {
+      "id": 30737,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 32130,
+      "name": "Self Propelled Electric Trailer",
+      "slug": "self-propelled-electric-trailer"
+    },
+    {
+      "id": 32991,
+      "name": "HY-VL888",
+      "slug": "hy-vl888"
+    },
+    {
+      "id": 32993,
+      "name": "HY-VL111",
+      "slug": "hy-vl111"
+    },
+    {
+      "id": 33332,
+      "name": "Tradewind",
+      "slug": "tradewind"
+    },
+    {
+      "id": 33582,
+      "name": "Dream Haven",
+      "slug": "dream-haven"
+    },
+    {
+      "id": 33600,
+      "name": "TEAM",
+      "slug": "team"
+    },
+    {
+      "id": 35075,
+      "name": "FN-210A, FN-210AS, FN-210AA, FN-210AC, FN-210AM",
+      "slug": "fn-210a-fn-210as-fn-210aa-fn-210ac-fn-210am"
+    },
+    {
+      "id": 35076,
+      "name": "FN-200S, FN-165SM, FN-200SA, FN-200SP, FN-200SC",
+      "slug": "fn-200s-fn-165sm-fn-200sa-fn-200sp-fn-200sc"
+    },
+    {
+      "id": 35077,
+      "name": "FN-190DZ, FN-190DM, FN-190DH, FN-190DL",
+      "slug": "fn-190dz-fn-190dm-fn-190dh-fn-190dl"
+    },
+    {
+      "id": 35078,
+      "name": "FN-190CT, FN-190CS, FN-190WHL",
+      "slug": "fn-190ct-fn-190cs-fn-190whl"
+    },
+    {
+      "id": 35079,
+      "name": "FN-200DT",
+      "slug": "fn-200dt"
+    },
+    {
+      "id": 35080,
+      "name": "FN-165HT, FN-165HR, FN-180HT, FN-200HT",
+      "slug": "fn-165ht-fn-165hr-fn-180ht-fn-200ht"
+    },
+    {
+      "id": 35081,
+      "name": "FN-165TW, FN-400PG, FN-500PG",
+      "slug": "fn-165tw-fn-400pg-fn-500pg"
+    },
+    {
+      "id": 35082,
+      "name": "FN-160TT, FN-200TT, FN-180TT",
+      "slug": "fn-160tt-fn-200tt-fn-180tt"
+    },
+    {
+      "id": 35083,
+      "name": "FLAT",
+      "slug": "flat"
+    },
+    {
+      "id": 35084,
+      "name": "FN-RV1, FN-RV2, FN-RV10",
+      "slug": "fn-rv1-fn-rv2-fn-rv10"
+    },
+    {
+      "id": 35085,
+      "name": "FN-DD, FN-AT, FN-BT, FN-PT, FN-BOX, FNCAR, FN-HTT, FN-MT, FN-FT, FN-FTT, FN-CT",
+      "slug": "fn-dd-fn-at-fn-bt-fn-pt-fn-box-fncar-fn-htt-fn-mt-fn-ft-fn-ftt-fn-ct"
+    },
+    {
+      "id": 35519,
+      "name": "Urdream",
+      "slug": "urdream"
+    },
+    {
+      "id": 36383,
+      "name": "DREAM PROJECTS BUILDERS LLC",
+      "slug": "dream-projects-builders-llc"
+    },
+    {
+      "id": 37283,
+      "name": "300CT, 350CT, 400CT, 450CT, 500CT, 550CT, 600CT, CFT",
+      "slug": "300ct-350ct-400ct-450ct-500ct-550ct-600ct-cft"
+    }
+  ]
+}

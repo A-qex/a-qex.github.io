@@ -1,0 +1,13 @@
+{
+  "id": 3711,
+  "name": "TOTE 'EM TRAILERS",
+  "slug": "tote-em-trailers",
+  "logo": "logos/tote-em-trailers.svg",
+  "models": [
+    {
+      "id": 8150,
+      "name": "Tote 'em Trailers",
+      "slug": "tote-em-trailers"
+    }
+  ]
+}

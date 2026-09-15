@@ -1,0 +1,13 @@
+{
+  "id": 4496,
+  "name": "X-TREME FABRICATING",
+  "slug": "x-treme-fabricating",
+  "logo": "logos/x-treme-fabricating.svg",
+  "models": [
+    {
+      "id": 9460,
+      "name": "X-Treme Fabricating Inc.",
+      "slug": "x-treme-fabricating-inc"
+    }
+  ]
+}

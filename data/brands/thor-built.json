@@ -1,0 +1,13 @@
+{
+  "id": 10836,
+  "name": "THOR BUILT",
+  "slug": "thor-built",
+  "logo": "logos/thor-built.svg",
+  "models": [
+    {
+      "id": 28375,
+      "name": "Thor Built",
+      "slug": "thor-built"
+    }
+  ]
+}

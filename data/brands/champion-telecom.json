@@ -1,0 +1,13 @@
+{
+  "id": 556,
+  "name": "CHAMPION TELECOM",
+  "slug": "champion-telecom",
+  "logo": "logos/champion-telecom.svg",
+  "models": [
+    {
+      "id": 2869,
+      "name": "Champion Telecom",
+      "slug": "champion-telecom"
+    }
+  ]
+}

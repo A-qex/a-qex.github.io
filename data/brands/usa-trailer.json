@@ -1,0 +1,48 @@
+{
+  "id": 11698,
+  "name": "USA TRAILER",
+  "slug": "usa-trailer",
+  "logo": "logos/usa-trailer.svg",
+  "models": [
+    {
+      "id": 11990,
+      "name": "USA Trailer Co.",
+      "slug": "usa-trailer-co"
+    },
+    {
+      "id": 13752,
+      "name": "Highway Bleacher",
+      "slug": "highway-bleacher"
+    },
+    {
+      "id": 26753,
+      "name": "USA Trailers",
+      "slug": "usa-trailers"
+    },
+    {
+      "id": 27553,
+      "name": "FINISHLINE MOTORSPORTS",
+      "slug": "finishline-motorsports"
+    },
+    {
+      "id": 27578,
+      "name": "Karry USA Trailers",
+      "slug": "karry-usa-trailers"
+    },
+    {
+      "id": 27619,
+      "name": "USA Trailer Company",
+      "slug": "usa-trailer-company"
+    },
+    {
+      "id": 30247,
+      "name": "USA Trailer",
+      "slug": "usa-trailer"
+    },
+    {
+      "id": 32430,
+      "name": "USA TRAILERS",
+      "slug": "usa-trailers"
+    }
+  ]
+}

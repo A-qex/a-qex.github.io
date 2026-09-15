@@ -1,0 +1,13 @@
+{
+  "id": 4309,
+  "name": "ROCKEM & SOCKEM MOTORCYCLE",
+  "slug": "rockem-sockem-motorcycle",
+  "logo": "logos/rockem-sockem-motorcycle.svg",
+  "models": [
+    {
+      "id": 9104,
+      "name": "Rockem & Sockem Motorcycle Co.",
+      "slug": "rockem-sockem-motorcycle-co"
+    }
+  ]
+}

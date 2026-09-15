@@ -1,0 +1,13 @@
+{
+  "id": 12173,
+  "name": "VULCAN TRAILERS",
+  "slug": "vulcan-trailers",
+  "logo": "logos/vulcan-trailers.svg",
+  "models": [
+    {
+      "id": 31664,
+      "name": "VULCAN TRAILERS",
+      "slug": "vulcan-trailers"
+    }
+  ]
+}

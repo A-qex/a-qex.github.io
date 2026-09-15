@@ -1,0 +1,13 @@
+{
+  "id": 1257,
+  "name": "AUSTIN WELDING SERVICE",
+  "slug": "austin-welding-service",
+  "logo": "logos/austin-welding-service.svg",
+  "models": [
+    {
+      "id": 4581,
+      "name": "Austin Welding Service",
+      "slug": "austin-welding-service"
+    }
+  ]
+}

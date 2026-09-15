@@ -1,0 +1,13 @@
+{
+  "id": 3379,
+  "name": "THE RIVERMAN BOATWORKS",
+  "slug": "the-riverman-boatworks",
+  "logo": "logos/the-riverman-boatworks.svg",
+  "models": [
+    {
+      "id": 7645,
+      "name": "The Riverman Boatworks",
+      "slug": "the-riverman-boatworks"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 9047,
+  "name": "SMOKERCRAFT",
+  "slug": "smokercraft",
+  "logo": "logos/smokercraft.svg",
+  "models": [
+    {
+      "id": 23237,
+      "name": "EZTSC",
+      "slug": "eztsc"
+    },
+    {
+      "id": 23238,
+      "name": "EZLSC80",
+      "slug": "ezlsc80"
+    },
+    {
+      "id": 23239,
+      "name": "EZLSC90",
+      "slug": "ezlsc90"
+    },
+    {
+      "id": 23240,
+      "name": "EZLSC96",
+      "slug": "ezlsc96"
+    },
+    {
+      "id": 23241,
+      "name": "SMK",
+      "slug": "smk"
+    },
+    {
+      "id": 23242,
+      "name": "EZSC",
+      "slug": "ezsc"
+    },
+    {
+      "id": 23243,
+      "name": "EZLSC102",
+      "slug": "ezlsc102"
+    },
+    {
+      "id": 23244,
+      "name": "TEZLSC102",
+      "slug": "tezlsc102"
+    },
+    {
+      "id": 23245,
+      "name": "TEZSC",
+      "slug": "tezsc"
+    }
+  ]
+}

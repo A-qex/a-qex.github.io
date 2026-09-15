@@ -1,0 +1,13 @@
+{
+  "id": 8263,
+  "name": "BILL'S TRAILER SALES",
+  "slug": "bill-s-trailer-sales",
+  "logo": "logos/bill-s-trailer-sales.svg",
+  "models": [
+    {
+      "id": 22006,
+      "name": "Stowaway( Folding)",
+      "slug": "stowaway-folding"
+    }
+  ]
+}

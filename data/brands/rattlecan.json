@@ -1,0 +1,13 @@
+{
+  "id": 10439,
+  "name": "RATTLECAN",
+  "slug": "rattlecan",
+  "logo": "logos/rattlecan.svg",
+  "models": [
+    {
+      "id": 27547,
+      "name": "Rattlecan",
+      "slug": "rattlecan"
+    }
+  ]
+}

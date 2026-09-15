@@ -1,0 +1,13 @@
+{
+  "id": 5077,
+  "name": "DURALITE TRUCK BODY & CONTAINER",
+  "slug": "duralite-truck-body-container",
+  "logo": "logos/duralite-truck-body-container.svg",
+  "models": [
+    {
+      "id": 12526,
+      "name": "Duralite Truck Body & Container",
+      "slug": "duralite-truck-body-container"
+    }
+  ]
+}

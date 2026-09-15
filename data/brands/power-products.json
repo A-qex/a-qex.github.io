@@ -1,0 +1,13 @@
+{
+  "id": 2992,
+  "name": "POWER PRODUCTS",
+  "slug": "power-products",
+  "logo": "logos/power-products.svg",
+  "models": [
+    {
+      "id": 6997,
+      "name": "Power Products",
+      "slug": "power-products"
+    }
+  ]
+}

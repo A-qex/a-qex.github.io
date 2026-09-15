@@ -1,0 +1,13 @@
+{
+  "id": 6055,
+  "name": "BRAINARD KILMAN DRILL COMPANY",
+  "slug": "brainard-kilman-drill-company",
+  "logo": "logos/brainard-kilman-drill-company.svg",
+  "models": [
+    {
+      "id": 15838,
+      "name": "Brainard Kilman Drill Company",
+      "slug": "brainard-kilman-drill-company"
+    }
+  ]
+}

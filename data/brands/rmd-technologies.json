@@ -1,0 +1,13 @@
+{
+  "id": 2948,
+  "name": "RMD TECHNOLOGIES",
+  "slug": "rmd-technologies",
+  "logo": "logos/rmd-technologies.svg",
+  "models": [
+    {
+      "id": 6900,
+      "name": "Street and Terrain",
+      "slug": "street-and-terrain"
+    }
+  ]
+}

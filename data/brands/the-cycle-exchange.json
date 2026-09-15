@@ -1,0 +1,13 @@
+{
+  "id": 7579,
+  "name": "THE CYCLE EXCHANGE",
+  "slug": "the-cycle-exchange",
+  "logo": "logos/the-cycle-exchange.svg",
+  "models": [
+    {
+      "id": 20515,
+      "name": "The Cycle Exchange",
+      "slug": "the-cycle-exchange"
+    }
+  ]
+}

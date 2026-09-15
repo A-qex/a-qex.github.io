@@ -1,0 +1,13 @@
+{
+  "id": 3305,
+  "name": "SPINDLETOP",
+  "slug": "spindletop",
+  "logo": "logos/spindletop.svg",
+  "models": [
+    {
+      "id": 7455,
+      "name": "Spindletop",
+      "slug": "spindletop"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9851,
+  "name": "SILVER STREAK",
+  "slug": "silver-streak",
+  "logo": "logos/silver-streak.svg",
+  "models": [
+    {
+      "id": 25363,
+      "name": "Silver Streak",
+      "slug": "silver-streak"
+    }
+  ]
+}

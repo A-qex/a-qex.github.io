@@ -1,0 +1,13 @@
+{
+  "id": 14143,
+  "name": "WHITE ROCK",
+  "slug": "white-rock",
+  "logo": "logos/white-rock.svg",
+  "models": [
+    {
+      "id": 38122,
+      "name": "White Rock",
+      "slug": "white-rock"
+    }
+  ]
+}

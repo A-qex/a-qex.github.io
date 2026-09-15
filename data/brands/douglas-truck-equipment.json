@@ -1,0 +1,13 @@
+{
+  "id": 9098,
+  "name": "DOUGLAS TRUCK & EQUIPMENT",
+  "slug": "douglas-truck-equipment",
+  "logo": "logos/douglas-truck-equipment.svg",
+  "models": [
+    {
+      "id": 23331,
+      "name": "Douglas Truck & Equipment",
+      "slug": "douglas-truck-equipment"
+    }
+  ]
+}

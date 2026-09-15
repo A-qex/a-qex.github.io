@@ -1,0 +1,13 @@
+{
+  "id": 14158,
+  "name": "CHARGEHIVES",
+  "slug": "chargehives",
+  "logo": "logos/chargehives.svg",
+  "models": [
+    {
+      "id": 38227,
+      "name": "ChargeHives",
+      "slug": "chargehives"
+    }
+  ]
+}

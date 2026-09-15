@@ -1,0 +1,13 @@
+{
+  "id": 3369,
+  "name": "VENOM TRAILERS",
+  "slug": "venom-trailers",
+  "logo": "logos/venom-trailers.svg",
+  "models": [
+    {
+      "id": 7628,
+      "name": "Venom Trailers, LLC",
+      "slug": "venom-trailers-llc"
+    }
+  ]
+}

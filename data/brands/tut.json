@@ -1,0 +1,13 @@
+{
+  "id": 12435,
+  "name": "TUT",
+  "slug": "tut",
+  "logo": "logos/tut.svg",
+  "models": [
+    {
+      "id": 32396,
+      "name": "T-444",
+      "slug": "t-444"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3661,
+  "name": "UNIVERSAL HOVERCRAFT",
+  "slug": "universal-hovercraft",
+  "logo": "logos/universal-hovercraft.svg",
+  "models": [
+    {
+      "id": 8050,
+      "name": "Universal Hovercraft",
+      "slug": "universal-hovercraft"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5751,
+  "name": "WESTLINE",
+  "slug": "westline",
+  "logo": "logos/westline.svg",
+  "models": [
+    {
+      "id": 14999,
+      "name": "Westline Trailers",
+      "slug": "westline-trailers"
+    }
+  ]
+}

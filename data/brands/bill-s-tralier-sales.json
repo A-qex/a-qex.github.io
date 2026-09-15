@@ -1,0 +1,13 @@
+{
+  "id": 1191,
+  "name": "BILL'S TRALIER SALES",
+  "slug": "bill-s-tralier-sales",
+  "logo": "logos/bill-s-tralier-sales.svg",
+  "models": [
+    {
+      "id": 5631,
+      "name": "Bill's Tralier Sales",
+      "slug": "bill-s-tralier-sales"
+    }
+  ]
+}

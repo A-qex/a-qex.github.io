@@ -1,0 +1,13 @@
+{
+  "id": 13580,
+  "name": "S OUTDOORS",
+  "slug": "s-outdoors",
+  "logo": "logos/s-outdoors.svg",
+  "models": [
+    {
+      "id": 36124,
+      "name": "S Outdoors",
+      "slug": "s-outdoors"
+    }
+  ]
+}

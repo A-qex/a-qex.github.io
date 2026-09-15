@@ -1,0 +1,13 @@
+{
+  "id": 7398,
+  "name": "SEAHORSE",
+  "slug": "seahorse",
+  "logo": "logos/seahorse.svg",
+  "models": [
+    {
+      "id": 19771,
+      "name": "Seahorse Trailer",
+      "slug": "seahorse-trailer"
+    }
+  ]
+}

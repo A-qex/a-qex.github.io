@@ -1,0 +1,13 @@
+{
+  "id": 9662,
+  "name": "ADVANTAGE TRAILERS",
+  "slug": "advantage-trailers",
+  "logo": "logos/advantage-trailers.svg",
+  "models": [
+    {
+      "id": 24481,
+      "name": "Advantage Trailers",
+      "slug": "advantage-trailers"
+    }
+  ]
+}

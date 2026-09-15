@@ -1,0 +1,13 @@
+{
+  "id": 5877,
+  "name": "PLEASANT VIEW MFG",
+  "slug": "pleasant-view-mfg",
+  "logo": "logos/pleasant-view-mfg.svg",
+  "models": [
+    {
+      "id": 15321,
+      "name": "Pleasant View Mfg Trailer",
+      "slug": "pleasant-view-mfg-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4934,
+  "name": "CONQUEST TRIKES",
+  "slug": "conquest-trikes",
+  "logo": "logos/conquest-trikes.svg",
+  "models": [
+    {
+      "id": 12046,
+      "name": "Conquest Trikes",
+      "slug": "conquest-trikes"
+    }
+  ]
+}

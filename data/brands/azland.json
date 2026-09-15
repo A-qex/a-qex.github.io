@@ -1,0 +1,13 @@
+{
+  "id": 1522,
+  "name": "AZLAND",
+  "slug": "azland",
+  "logo": "logos/azland.svg",
+  "models": [
+    {
+      "id": 4914,
+      "name": "AZLand",
+      "slug": "azland"
+    }
+  ]
+}

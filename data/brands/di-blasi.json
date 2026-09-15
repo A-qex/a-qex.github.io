@@ -1,0 +1,23 @@
+{
+  "id": 1313,
+  "name": "DI BLASI",
+  "slug": "di-blasi",
+  "logo": "logos/di-blasi.svg",
+  "models": [
+    {
+      "id": 4662,
+      "name": "Di Blasi",
+      "slug": "di-blasi"
+    },
+    {
+      "id": 22348,
+      "name": "Collapsible",
+      "slug": "collapsible"
+    },
+    {
+      "id": 27046,
+      "name": "Mod. R70",
+      "slug": "mod-r70"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3677,
+  "name": "SILVER WRAITH CHOPPERS",
+  "slug": "silver-wraith-choppers",
+  "logo": "logos/silver-wraith-choppers.svg",
+  "models": [
+    {
+      "id": 8086,
+      "name": "SILVER WRAITH CHOPPERS",
+      "slug": "silver-wraith-choppers"
+    }
+  ]
+}

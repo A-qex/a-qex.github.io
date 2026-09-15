@@ -1,0 +1,13 @@
+{
+  "id": 13347,
+  "name": "REMOLQUES FTM DE MONCLOVA",
+  "slug": "remolques-ftm-de-monclova",
+  "logo": "logos/remolques-ftm-de-monclova.svg",
+  "models": [
+    {
+      "id": 35393,
+      "name": "Remolques FTM de Monclova",
+      "slug": "remolques-ftm-de-monclova"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 761,
+  "name": "DELTA WASECA MINI",
+  "slug": "delta-waseca-mini",
+  "logo": "logos/delta-waseca-mini.svg",
+  "models": [
+    {
+      "id": 3929,
+      "name": "Delta Waseca Mini",
+      "slug": "delta-waseca-mini"
+    }
+  ]
+}

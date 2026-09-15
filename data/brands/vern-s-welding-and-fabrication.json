@@ -1,0 +1,13 @@
+{
+  "id": 9382,
+  "name": "VERN'S WELDING AND FABRICATION",
+  "slug": "vern-s-welding-and-fabrication",
+  "logo": "logos/vern-s-welding-and-fabrication.svg",
+  "models": [
+    {
+      "id": 23644,
+      "name": "Vern's Welding and Fabrication",
+      "slug": "vern-s-welding-and-fabrication"
+    }
+  ]
+}

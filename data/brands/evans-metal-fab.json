@@ -1,0 +1,13 @@
+{
+  "id": 9771,
+  "name": "EVANS METAL FAB",
+  "slug": "evans-metal-fab",
+  "logo": "logos/evans-metal-fab.svg",
+  "models": [
+    {
+      "id": 25013,
+      "name": "Evans Metal Fab",
+      "slug": "evans-metal-fab"
+    }
+  ]
+}

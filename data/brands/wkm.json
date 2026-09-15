@@ -1,0 +1,13 @@
+{
+  "id": 3453,
+  "name": "WKM",
+  "slug": "wkm",
+  "logo": "logos/wkm.svg",
+  "models": [
+    {
+      "id": 7724,
+      "name": "WKM",
+      "slug": "wkm"
+    }
+  ]
+}

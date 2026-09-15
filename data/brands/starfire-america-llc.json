@@ -1,0 +1,13 @@
+{
+  "id": 13224,
+  "name": "STARFIRE AMERICA LLC",
+  "slug": "starfire-america-llc",
+  "logo": "logos/starfire-america-llc.svg",
+  "models": [
+    {
+      "id": 35110,
+      "name": "Starfire",
+      "slug": "starfire"
+    }
+  ]
+}

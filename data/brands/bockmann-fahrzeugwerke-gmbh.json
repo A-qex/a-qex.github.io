@@ -1,0 +1,13 @@
+{
+  "id": 8539,
+  "name": "BOCKMANN FAHRZEUGWERKE GMBH",
+  "slug": "bockmann-fahrzeugwerke-gmbh",
+  "logo": "logos/bockmann-fahrzeugwerke-gmbh.svg",
+  "models": [
+    {
+      "id": 22500,
+      "name": "Bockmann Fahrzeugwerke GmbH",
+      "slug": "bockmann-fahrzeugwerke-gmbh"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14017,
+  "name": "WORLDWIDE TRAILERS USA",
+  "slug": "worldwide-trailers-usa",
+  "logo": "logos/worldwide-trailers-usa.svg",
+  "models": [
+    {
+      "id": 37620,
+      "name": "Worldwide Trailers USA",
+      "slug": "worldwide-trailers-usa"
+    }
+  ]
+}

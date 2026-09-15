@@ -1,0 +1,13 @@
+{
+  "id": 3254,
+  "name": "TYRSOL",
+  "slug": "tyrsol",
+  "logo": "logos/tyrsol.svg",
+  "models": [
+    {
+      "id": 7391,
+      "name": "TYRSOL",
+      "slug": "tyrsol"
+    }
+  ]
+}

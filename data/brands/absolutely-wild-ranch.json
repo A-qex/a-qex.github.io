@@ -1,0 +1,13 @@
+{
+  "id": 769,
+  "name": "ABSOLUTELY WILD RANCH",
+  "slug": "absolutely-wild-ranch",
+  "logo": "logos/absolutely-wild-ranch.svg",
+  "models": [
+    {
+      "id": 3990,
+      "name": "Absolutely Wild Ranch",
+      "slug": "absolutely-wild-ranch"
+    }
+  ]
+}

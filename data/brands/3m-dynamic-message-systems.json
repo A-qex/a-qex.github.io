@@ -1,0 +1,13 @@
+{
+  "id": 4800,
+  "name": "3M DYNAMIC MESSAGE SYSTEMS",
+  "slug": "3m-dynamic-message-systems",
+  "logo": "logos/3m-dynamic-message-systems.svg",
+  "models": [
+    {
+      "id": 10581,
+      "name": "3M Dynamic Message Systems",
+      "slug": "3m-dynamic-message-systems"
+    }
+  ]
+}

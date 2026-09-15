@@ -1,0 +1,18 @@
+{
+  "id": 7905,
+  "name": "COMMODORE HOMES OF INDIANA",
+  "slug": "commodore-homes-of-indiana",
+  "logo": "logos/commodore-homes-of-indiana.svg",
+  "models": [
+    {
+      "id": 21165,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 21166,
+      "name": "Special",
+      "slug": "special"
+    }
+  ]
+}

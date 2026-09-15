@@ -1,0 +1,18 @@
+{
+  "id": 13662,
+  "name": "SOUTHEASTERN STEEL",
+  "slug": "southeastern-steel",
+  "logo": "logos/southeastern-steel.svg",
+  "models": [
+    {
+      "id": 6838,
+      "name": "Southeastern Steel Choppers, Inc.",
+      "slug": "southeastern-steel-choppers-inc"
+    },
+    {
+      "id": 36472,
+      "name": "Southeastern Steel",
+      "slug": "southeastern-steel"
+    }
+  ]
+}

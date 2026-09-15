@@ -1,0 +1,13 @@
+{
+  "id": 3102,
+  "name": "SURE TECH ENGINEERING",
+  "slug": "sure-tech-engineering",
+  "logo": "logos/sure-tech-engineering.svg",
+  "models": [
+    {
+      "id": 7127,
+      "name": "Sure Tech Engineering",
+      "slug": "sure-tech-engineering"
+    }
+  ]
+}

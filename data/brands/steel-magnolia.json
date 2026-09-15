@@ -1,0 +1,13 @@
+{
+  "id": 14086,
+  "name": "STEEL MAGNOLIA",
+  "slug": "steel-magnolia",
+  "logo": "logos/steel-magnolia.svg",
+  "models": [
+    {
+      "id": 37944,
+      "name": "Steel Magnolia",
+      "slug": "steel-magnolia"
+    }
+  ]
+}

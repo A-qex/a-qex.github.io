@@ -1,0 +1,43 @@
+{
+  "id": 13484,
+  "name": "VELI",
+  "slug": "veli",
+  "logo": "logos/veli.svg",
+  "models": [
+    {
+      "id": 35804,
+      "name": "Havocker",
+      "slug": "havocker"
+    },
+    {
+      "id": 35805,
+      "name": "VMX",
+      "slug": "vmx"
+    },
+    {
+      "id": 35806,
+      "name": "Havoc",
+      "slug": "havoc"
+    },
+    {
+      "id": 35807,
+      "name": "Havock",
+      "slug": "havock"
+    },
+    {
+      "id": 35808,
+      "name": "VGX",
+      "slug": "vgx"
+    },
+    {
+      "id": 35809,
+      "name": "VUX",
+      "slug": "vux"
+    },
+    {
+      "id": 35810,
+      "name": "VAX",
+      "slug": "vax"
+    }
+  ]
+}

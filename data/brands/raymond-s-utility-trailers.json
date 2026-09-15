@@ -1,0 +1,13 @@
+{
+  "id": 2887,
+  "name": "RAYMOND'S UTILITY TRAILERS",
+  "slug": "raymond-s-utility-trailers",
+  "logo": "logos/raymond-s-utility-trailers.svg",
+  "models": [
+    {
+      "id": 6837,
+      "name": "Raymond's Utility Trailers",
+      "slug": "raymond-s-utility-trailers"
+    }
+  ]
+}

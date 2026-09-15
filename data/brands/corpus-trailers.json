@@ -1,0 +1,13 @@
+{
+  "id": 11513,
+  "name": "CORPUS TRAILERS",
+  "slug": "corpus-trailers",
+  "logo": "logos/corpus-trailers.svg",
+  "models": [
+    {
+      "id": 29743,
+      "name": "CORPUS TRAILERS",
+      "slug": "corpus-trailers"
+    }
+  ]
+}

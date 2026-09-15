@@ -1,0 +1,13 @@
+{
+  "id": 3383,
+  "name": "TEAM FENEX",
+  "slug": "team-fenex",
+  "logo": "logos/team-fenex.svg",
+  "models": [
+    {
+      "id": 7650,
+      "name": "Team Fenex",
+      "slug": "team-fenex"
+    }
+  ]
+}

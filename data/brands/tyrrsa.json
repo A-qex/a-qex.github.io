@@ -1,0 +1,13 @@
+{
+  "id": 4836,
+  "name": "TYRRSA",
+  "slug": "tyrrsa",
+  "logo": "logos/tyrrsa.svg",
+  "models": [
+    {
+      "id": 10784,
+      "name": "Ricco Trailers S.A de C.V.",
+      "slug": "ricco-trailers-s-a-de-c-v"
+    }
+  ]
+}

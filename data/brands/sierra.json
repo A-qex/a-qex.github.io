@@ -1,0 +1,33 @@
+{
+  "id": 10346,
+  "name": "SIERRA",
+  "slug": "sierra",
+  "logo": "logos/sierra.svg",
+  "models": [
+    {
+      "id": 7971,
+      "name": "SIERRA MOTOR CORPORATION",
+      "slug": "sierra-motor-corporation"
+    },
+    {
+      "id": 14307,
+      "name": "Sierra Welding & Fabricating",
+      "slug": "sierra-welding-fabricating"
+    },
+    {
+      "id": 19642,
+      "name": "FLATBED",
+      "slug": "flatbed"
+    },
+    {
+      "id": 27339,
+      "name": "Sierra",
+      "slug": "sierra"
+    },
+    {
+      "id": 33682,
+      "name": "Sierra LSV",
+      "slug": "sierra-lsv"
+    }
+  ]
+}

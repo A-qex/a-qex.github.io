@@ -1,0 +1,13 @@
+{
+  "id": 13833,
+  "name": "WEST ALABAMA",
+  "slug": "west-alabama",
+  "logo": "logos/west-alabama.svg",
+  "models": [
+    {
+      "id": 37155,
+      "name": "West Alabama",
+      "slug": "west-alabama"
+    }
+  ]
+}

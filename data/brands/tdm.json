@@ -1,0 +1,13 @@
+{
+  "id": 8033,
+  "name": "TDM",
+  "slug": "tdm",
+  "logo": "logos/tdm.svg",
+  "models": [
+    {
+      "id": 21488,
+      "name": "TDM",
+      "slug": "tdm"
+    }
+  ]
+}

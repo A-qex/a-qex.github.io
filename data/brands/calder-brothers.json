@@ -1,0 +1,13 @@
+{
+  "id": 1021,
+  "name": "CALDER BROTHERS",
+  "slug": "calder-brothers",
+  "logo": "logos/calder-brothers.svg",
+  "models": [
+    {
+      "id": 4253,
+      "name": "Calder Brothers",
+      "slug": "calder-brothers"
+    }
+  ]
+}

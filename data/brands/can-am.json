@@ -1,0 +1,103 @@
+{
+  "id": 591,
+  "name": "CAN-AM",
+  "slug": "can-am",
+  "logo": "logos/can-am.svg",
+  "models": [
+    {
+      "id": 3472,
+      "name": "Spyder",
+      "slug": "spyder"
+    },
+    {
+      "id": 3485,
+      "name": "Electric Commander",
+      "slug": "electric-commander"
+    },
+    {
+      "id": 25213,
+      "name": "Ryker",
+      "slug": "ryker"
+    },
+    {
+      "id": 25214,
+      "name": "Ryker Rally Edition",
+      "slug": "ryker-rally-edition"
+    },
+    {
+      "id": 26469,
+      "name": "Maverick Trail/Maverick Sport",
+      "slug": "maverick-trail-maverick-sport"
+    },
+    {
+      "id": 27245,
+      "name": "Defender",
+      "slug": "defender"
+    },
+    {
+      "id": 27746,
+      "name": "Spyder RT",
+      "slug": "spyder-rt"
+    },
+    {
+      "id": 27747,
+      "name": "Spyder F3",
+      "slug": "spyder-f3"
+    },
+    {
+      "id": 30475,
+      "name": "DS",
+      "slug": "ds"
+    },
+    {
+      "id": 30476,
+      "name": "Outlander",
+      "slug": "outlander"
+    },
+    {
+      "id": 30477,
+      "name": "Renegade",
+      "slug": "renegade"
+    },
+    {
+      "id": 30483,
+      "name": "Commander",
+      "slug": "commander"
+    },
+    {
+      "id": 30484,
+      "name": "Maverick",
+      "slug": "maverick"
+    },
+    {
+      "id": 30485,
+      "name": "Defender/Traxter",
+      "slug": "defender-traxter"
+    },
+    {
+      "id": 31869,
+      "name": "Maverick X3",
+      "slug": "maverick-x3"
+    },
+    {
+      "id": 34870,
+      "name": "Maverick R",
+      "slug": "maverick-r"
+    },
+    {
+      "id": 35302,
+      "name": "Canyon",
+      "slug": "canyon"
+    },
+    {
+      "id": 35312,
+      "name": "Origin",
+      "slug": "origin"
+    },
+    {
+      "id": 35313,
+      "name": "Pulse",
+      "slug": "pulse"
+    }
+  ]
+}

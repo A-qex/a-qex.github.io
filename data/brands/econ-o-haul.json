@@ -1,0 +1,13 @@
+{
+  "id": 5909,
+  "name": "ECON-O-HAUL",
+  "slug": "econ-o-haul",
+  "logo": "logos/econ-o-haul.svg",
+  "models": [
+    {
+      "id": 15385,
+      "name": "Snapper Equipment Distributors Inc",
+      "slug": "snapper-equipment-distributors-inc"
+    }
+  ]
+}

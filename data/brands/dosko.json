@@ -1,0 +1,18 @@
+{
+  "id": 2554,
+  "name": "DOSKO",
+  "slug": "dosko",
+  "logo": "logos/dosko.svg",
+  "models": [
+    {
+      "id": 14190,
+      "name": "Great Northern Equipment Distributing, Inc.",
+      "slug": "great-northern-equipment-distributing-inc"
+    },
+    {
+      "id": 18239,
+      "name": "Dosko Industries, Incorporated",
+      "slug": "dosko-industries-incorporated"
+    }
+  ]
+}

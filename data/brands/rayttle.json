@@ -1,0 +1,43 @@
+{
+  "id": 5379,
+  "name": "RAYTTLE",
+  "slug": "rayttle",
+  "logo": "logos/rayttle.svg",
+  "models": [
+    {
+      "id": 13857,
+      "name": "E28",
+      "slug": "e28"
+    },
+    {
+      "id": 13858,
+      "name": "E28max",
+      "slug": "e28max"
+    },
+    {
+      "id": 13859,
+      "name": "E28New pro",
+      "slug": "e28new-pro"
+    },
+    {
+      "id": 13860,
+      "name": "E88",
+      "slug": "e88"
+    },
+    {
+      "id": 13861,
+      "name": "E28pro",
+      "slug": "e28pro"
+    },
+    {
+      "id": 13862,
+      "name": "E18",
+      "slug": "e18"
+    },
+    {
+      "id": 13863,
+      "name": "E28s",
+      "slug": "e28s"
+    }
+  ]
+}

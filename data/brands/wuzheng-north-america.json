@@ -1,0 +1,13 @@
+{
+  "id": 4485,
+  "name": "WUZHENG NORTH AMERICA",
+  "slug": "wuzheng-north-america",
+  "logo": "logos/wuzheng-north-america.svg",
+  "models": [
+    {
+      "id": 9438,
+      "name": "Wuzheng North America, Ltd",
+      "slug": "wuzheng-north-america-ltd"
+    }
+  ]
+}

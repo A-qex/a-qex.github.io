@@ -1,0 +1,43 @@
+{
+  "id": 10362,
+  "name": "RAPTOR",
+  "slug": "raptor",
+  "logo": "logos/raptor.svg",
+  "models": [
+    {
+      "id": 27364,
+      "name": "Raptor",
+      "slug": "raptor"
+    },
+    {
+      "id": 28750,
+      "name": "RAPTOR DESIGN & ENGINEERING LLC",
+      "slug": "raptor-design-engineering-llc"
+    },
+    {
+      "id": 28938,
+      "name": "Raptor",
+      "slug": "raptor"
+    },
+    {
+      "id": 33128,
+      "name": "Raptor",
+      "slug": "raptor"
+    },
+    {
+      "id": 33877,
+      "name": "RAPTOR MFG.",
+      "slug": "raptor-mfg"
+    },
+    {
+      "id": 35218,
+      "name": "REGAL RAPTOR",
+      "slug": "regal-raptor"
+    },
+    {
+      "id": 38157,
+      "name": "Raptor Trailers",
+      "slug": "raptor-trailers"
+    }
+  ]
+}

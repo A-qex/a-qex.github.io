@@ -1,0 +1,18 @@
+{
+  "id": 3029,
+  "name": "PRECISION CUSTOM TRAILERS",
+  "slug": "precision-custom-trailers",
+  "logo": "logos/precision-custom-trailers.svg",
+  "models": [
+    {
+      "id": 7052,
+      "name": "Precision Custom Trailers",
+      "slug": "precision-custom-trailers"
+    },
+    {
+      "id": 7057,
+      "name": "Precision Custom Trailers LLC",
+      "slug": "precision-custom-trailers-llc"
+    }
+  ]
+}

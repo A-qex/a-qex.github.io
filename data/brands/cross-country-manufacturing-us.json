@@ -1,0 +1,13 @@
+{
+  "id": 14123,
+  "name": "CROSS COUNTRY MANUFACTURING (US)",
+  "slug": "cross-country-manufacturing-us",
+  "logo": "logos/cross-country-manufacturing-us.svg",
+  "models": [
+    {
+      "id": 38039,
+      "name": "Cross Country",
+      "slug": "cross-country"
+    }
+  ]
+}

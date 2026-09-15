@@ -1,0 +1,13 @@
+{
+  "id": 7403,
+  "name": "SLAGEL",
+  "slug": "slagel",
+  "logo": "logos/slagel.svg",
+  "models": [
+    {
+      "id": 19777,
+      "name": "Slagel Trailers",
+      "slug": "slagel-trailers"
+    }
+  ]
+}

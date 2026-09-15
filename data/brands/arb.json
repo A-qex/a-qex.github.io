@@ -1,0 +1,138 @@
+{
+  "id": 13879,
+  "name": "ARB",
+  "slug": "arb",
+  "logo": "logos/arb.svg",
+  "models": [
+    {
+      "id": 5974,
+      "name": "Harborview Choppers",
+      "slug": "harborview-choppers"
+    },
+    {
+      "id": 7387,
+      "name": "600 WCSG",
+      "slug": "600-wcsg"
+    },
+    {
+      "id": 7388,
+      "name": "700 WCSG",
+      "slug": "700-wcsg"
+    },
+    {
+      "id": 7389,
+      "name": "1200 WCSG",
+      "slug": "1200-wcsg"
+    },
+    {
+      "id": 8247,
+      "name": "SMOKIN' BARBEQUE",
+      "slug": "smokin-barbeque"
+    },
+    {
+      "id": 8888,
+      "name": "H. Barber & Sons",
+      "slug": "h-barber-sons"
+    },
+    {
+      "id": 17323,
+      "name": "Starboard Trailer",
+      "slug": "starboard-trailer"
+    },
+    {
+      "id": 21685,
+      "name": "Combo Body",
+      "slug": "combo-body"
+    },
+    {
+      "id": 21686,
+      "name": "Portable",
+      "slug": "portable"
+    },
+    {
+      "id": 21687,
+      "name": "Transport",
+      "slug": "transport"
+    },
+    {
+      "id": 23563,
+      "name": "London Taxi",
+      "slug": "london-taxi"
+    },
+    {
+      "id": 23743,
+      "name": "Marble Propulsion",
+      "slug": "marble-propulsion"
+    },
+    {
+      "id": 24786,
+      "name": "Harbeck",
+      "slug": "harbeck"
+    },
+    {
+      "id": 26444,
+      "name": "Harbor Master Ltd.",
+      "slug": "harbor-master-ltd"
+    },
+    {
+      "id": 27298,
+      "name": "Spirit of Equess",
+      "slug": "spirit-of-equess"
+    },
+    {
+      "id": 27400,
+      "name": "Clearblast",
+      "slug": "clearblast"
+    },
+    {
+      "id": 28924,
+      "name": "Carbon",
+      "slug": "carbon"
+    },
+    {
+      "id": 31941,
+      "name": "Arbuckle's Homes To Go Inc",
+      "slug": "arbuckle-s-homes-to-go-inc"
+    },
+    {
+      "id": 33493,
+      "name": "Harbinger",
+      "slug": "harbinger"
+    },
+    {
+      "id": 34720,
+      "name": "Harbinger",
+      "slug": "harbinger"
+    },
+    {
+      "id": 37251,
+      "name": "ARB",
+      "slug": "arb"
+    },
+    {
+      "id": 38117,
+      "name": "Spirit of Mobility",
+      "slug": "spirit-of-mobility"
+    },
+    {
+      "id": 38118,
+      "name": "Spirit of Freedom",
+      "slug": "spirit-of-freedom"
+    },
+    {
+      "id": 38119,
+      "name": "Spirit of Liberty",
+      "slug": "spirit-of-liberty"
+    },
+    {
+      "id": 38120,
+      "name": "Spirit of America",
+      "slug": "spirit-of-america"
+    },
+    {
+      "id": 38121,
+      "name": "Spirit of Independence",
+      "slug": "spirit-of-independence"
+    }
+  ]
+}

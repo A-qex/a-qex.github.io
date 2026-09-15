@@ -1,0 +1,18 @@
+{
+  "id": 11735,
+  "name": "CM TRAILERS",
+  "slug": "cm-trailers",
+  "logo": "logos/cm-trailers.svg",
+  "models": [
+    {
+      "id": 30369,
+      "name": "CM TRAILERS",
+      "slug": "cm-trailers"
+    },
+    {
+      "id": 36981,
+      "name": "WCM Trailers",
+      "slug": "wcm-trailers"
+    }
+  ]
+}

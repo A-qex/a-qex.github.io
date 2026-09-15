@@ -1,0 +1,13 @@
+{
+  "id": 1904,
+  "name": "PAVMASTER",
+  "slug": "pavmaster",
+  "logo": "logos/pavmaster.svg",
+  "models": [
+    {
+      "id": 5435,
+      "name": "PavMaster",
+      "slug": "pavmaster"
+    }
+  ]
+}

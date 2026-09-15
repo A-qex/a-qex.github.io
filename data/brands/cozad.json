@@ -1,0 +1,18 @@
+{
+  "id": 1519,
+  "name": "COZAD",
+  "slug": "cozad",
+  "logo": "logos/cozad.svg",
+  "models": [
+    {
+      "id": 4911,
+      "name": "Cozad",
+      "slug": "cozad"
+    },
+    {
+      "id": 8976,
+      "name": "COZAD TRAILER SALES",
+      "slug": "cozad-trailer-sales"
+    }
+  ]
+}

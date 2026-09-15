@@ -1,0 +1,78 @@
+{
+  "id": 8007,
+  "name": "BEDARD TANKERS INC",
+  "slug": "bedard-tankers-inc",
+  "logo": "logos/bedard-tankers-inc.svg",
+  "models": [
+    {
+      "id": 21421,
+      "name": "Dry Bulk",
+      "slug": "dry-bulk"
+    },
+    {
+      "id": 21422,
+      "name": "Liquid(Non-Code)",
+      "slug": "liquid-non-code"
+    },
+    {
+      "id": 21423,
+      "name": "Liquid MC-306",
+      "slug": "liquid-mc-306"
+    },
+    {
+      "id": 21424,
+      "name": "Liquid MC-306M",
+      "slug": "liquid-mc-306m"
+    },
+    {
+      "id": 21425,
+      "name": "Liquid MC-307",
+      "slug": "liquid-mc-307"
+    },
+    {
+      "id": 21426,
+      "name": "Liquid MC-312",
+      "slug": "liquid-mc-312"
+    },
+    {
+      "id": 21428,
+      "name": "Tube Trailer",
+      "slug": "tube-trailer"
+    },
+    {
+      "id": 21429,
+      "name": "Bottom Dump",
+      "slug": "bottom-dump"
+    },
+    {
+      "id": 21430,
+      "name": "Rear Dump",
+      "slug": "rear-dump"
+    },
+    {
+      "id": 21431,
+      "name": "Side Dump",
+      "slug": "side-dump"
+    },
+    {
+      "id": 21432,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    },
+    {
+      "id": 21433,
+      "name": "Float",
+      "slug": "float"
+    },
+    {
+      "id": 21434,
+      "name": "Frame",
+      "slug": "frame"
+    },
+    {
+      "id": 21435,
+      "name": "Dolly",
+      "slug": "dolly"
+    }
+  ]
+}

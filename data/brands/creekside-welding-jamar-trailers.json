@@ -1,0 +1,13 @@
+{
+  "id": 8723,
+  "name": "CREEKSIDE WELDING & JAMAR TRAILERS",
+  "slug": "creekside-welding-jamar-trailers",
+  "logo": "logos/creekside-welding-jamar-trailers.svg",
+  "models": [
+    {
+      "id": 22788,
+      "name": "Creekside Welding & Jamar Trailers",
+      "slug": "creekside-welding-jamar-trailers"
+    }
+  ]
+}

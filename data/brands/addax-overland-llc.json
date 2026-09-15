@@ -1,0 +1,18 @@
+{
+  "id": 12127,
+  "name": "ADDAX OVERLAND LLC",
+  "slug": "addax-overland-llc",
+  "logo": "logos/addax-overland-llc.svg",
+  "models": [
+    {
+      "id": 31533,
+      "name": "ADDAX Overland LLC",
+      "slug": "addax-overland-llc"
+    },
+    {
+      "id": 37276,
+      "name": "The Basecamp",
+      "slug": "the-basecamp"
+    }
+  ]
+}

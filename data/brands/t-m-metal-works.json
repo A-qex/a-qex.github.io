@@ -1,0 +1,13 @@
+{
+  "id": 13161,
+  "name": "T&M METAL WORKS",
+  "slug": "t-m-metal-works",
+  "logo": "logos/t-m-metal-works.svg",
+  "models": [
+    {
+      "id": 34877,
+      "name": "T&M METAL WORKS",
+      "slug": "t-m-metal-works"
+    }
+  ]
+}

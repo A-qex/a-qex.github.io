@@ -1,0 +1,13 @@
+{
+  "id": 3437,
+  "name": "VILLAGE TRAILER SALES AND PARTS",
+  "slug": "village-trailer-sales-and-parts",
+  "logo": "logos/village-trailer-sales-and-parts.svg",
+  "models": [
+    {
+      "id": 7740,
+      "name": "Village Trailers Sales and Parts",
+      "slug": "village-trailers-sales-and-parts"
+    }
+  ]
+}

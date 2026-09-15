@@ -1,0 +1,13 @@
+{
+  "id": 1724,
+  "name": "CENTRALIA MACHINE & FAB",
+  "slug": "centralia-machine-fab",
+  "logo": "logos/centralia-machine-fab.svg",
+  "models": [
+    {
+      "id": 5172,
+      "name": "Centralia Machine & Fab",
+      "slug": "centralia-machine-fab"
+    }
+  ]
+}

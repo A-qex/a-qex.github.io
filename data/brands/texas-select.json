@@ -1,0 +1,13 @@
+{
+  "id": 9806,
+  "name": "TEXAS SELECT",
+  "slug": "texas-select",
+  "logo": "logos/texas-select.svg",
+  "models": [
+    {
+      "id": 25182,
+      "name": "Texas Select",
+      "slug": "texas-select"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 625,
+  "name": "CRC CEMETERY SERVICES",
+  "slug": "crc-cemetery-services",
+  "logo": "logos/crc-cemetery-services.svg",
+  "models": [
+    {
+      "id": 5594,
+      "name": "CRC Cemetery Services",
+      "slug": "crc-cemetery-services"
+    }
+  ]
+}

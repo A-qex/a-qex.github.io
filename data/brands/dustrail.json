@@ -1,0 +1,13 @@
+{
+  "id": 13920,
+  "name": "DUSTRAIL",
+  "slug": "dustrail",
+  "logo": "logos/dustrail.svg",
+  "models": [
+    {
+      "id": 37316,
+      "name": "DUSTRAIL",
+      "slug": "dustrail"
+    }
+  ]
+}

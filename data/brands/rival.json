@@ -1,0 +1,13 @@
+{
+  "id": 13926,
+  "name": "RIVAL",
+  "slug": "rival",
+  "logo": "logos/rival.svg",
+  "models": [
+    {
+      "id": 37325,
+      "name": "Rival",
+      "slug": "rival"
+    }
+  ]
+}

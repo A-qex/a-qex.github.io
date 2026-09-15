@@ -1,0 +1,18 @@
+{
+  "id": 10764,
+  "name": "NEW GENERATION",
+  "slug": "new-generation",
+  "logo": "logos/new-generation.svg",
+  "models": [
+    {
+      "id": 17914,
+      "name": "New Generation Park Model Inc",
+      "slug": "new-generation-park-model-inc"
+    },
+    {
+      "id": 28254,
+      "name": "NEW GENERATION",
+      "slug": "new-generation"
+    }
+  ]
+}

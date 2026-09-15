@@ -1,0 +1,13 @@
+{
+  "id": 8493,
+  "name": "COONYZ CUSTOMZ",
+  "slug": "coonyz-customz",
+  "logo": "logos/coonyz-customz.svg",
+  "models": [
+    {
+      "id": 22425,
+      "name": "Coonyz Customz Motorcycle",
+      "slug": "coonyz-customz-motorcycle"
+    }
+  ]
+}

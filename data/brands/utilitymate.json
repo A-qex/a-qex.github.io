@@ -1,0 +1,13 @@
+{
+  "id": 3728,
+  "name": "UTILITYMATE",
+  "slug": "utilitymate",
+  "logo": "logos/utilitymate.svg",
+  "models": [
+    {
+      "id": 8169,
+      "name": "UtilityMate",
+      "slug": "utilitymate"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1316,
+  "name": "BRUDER TRAILERS",
+  "slug": "bruder-trailers",
+  "logo": "logos/bruder-trailers.svg",
+  "models": [
+    {
+      "id": 4665,
+      "name": "Bruder Trailers",
+      "slug": "bruder-trailers"
+    }
+  ]
+}

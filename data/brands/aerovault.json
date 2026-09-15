@@ -1,0 +1,23 @@
+{
+  "id": 1231,
+  "name": "AEROVAULT",
+  "slug": "aerovault",
+  "logo": "logos/aerovault.svg",
+  "models": [
+    {
+      "id": 4556,
+      "name": "Aerovault",
+      "slug": "aerovault"
+    },
+    {
+      "id": 25256,
+      "name": "RPM Aerovault",
+      "slug": "rpm-aerovault"
+    },
+    {
+      "id": 27784,
+      "name": "FM Aerovault",
+      "slug": "fm-aerovault"
+    }
+  ]
+}

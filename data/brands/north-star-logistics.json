@@ -1,0 +1,13 @@
+{
+  "id": 11570,
+  "name": "NORTH STAR LOGISTICS",
+  "slug": "north-star-logistics",
+  "logo": "logos/north-star-logistics.svg",
+  "models": [
+    {
+      "id": 29870,
+      "name": "NORTH STAR LOGISTICS",
+      "slug": "north-star-logistics"
+    }
+  ]
+}

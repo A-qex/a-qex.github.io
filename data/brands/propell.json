@@ -1,0 +1,13 @@
+{
+  "id": 12522,
+  "name": "PROPELL",
+  "slug": "propell",
+  "logo": "logos/propell.svg",
+  "models": [
+    {
+      "id": 32641,
+      "name": "Propell",
+      "slug": "propell"
+    }
+  ]
+}

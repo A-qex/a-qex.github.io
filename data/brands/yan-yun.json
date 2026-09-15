@@ -1,0 +1,13 @@
+{
+  "id": 12095,
+  "name": "YAN YUN",
+  "slug": "yan-yun",
+  "logo": "logos/yan-yun.svg",
+  "models": [
+    {
+      "id": 31447,
+      "name": "Yan Yun",
+      "slug": "yan-yun"
+    }
+  ]
+}

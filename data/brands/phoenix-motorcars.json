@@ -1,0 +1,13 @@
+{
+  "id": 2745,
+  "name": "PHOENIX MOTORCARS",
+  "slug": "phoenix-motorcars",
+  "logo": "logos/phoenix-motorcars.svg",
+  "models": [
+    {
+      "id": 6663,
+      "name": "Phoenix Motorcars",
+      "slug": "phoenix-motorcars"
+    }
+  ]
+}

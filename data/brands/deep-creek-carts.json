@@ -1,0 +1,13 @@
+{
+  "id": 10151,
+  "name": "DEEP CREEK CARTS",
+  "slug": "deep-creek-carts",
+  "logo": "logos/deep-creek-carts.svg",
+  "models": [
+    {
+      "id": 26248,
+      "name": "Deep Creek Carts",
+      "slug": "deep-creek-carts"
+    }
+  ]
+}

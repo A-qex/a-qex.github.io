@@ -1,0 +1,23 @@
+{
+  "id": 9287,
+  "name": "TOP TRAILERS",
+  "slug": "top-trailers",
+  "logo": "logos/top-trailers.svg",
+  "models": [
+    {
+      "id": 11886,
+      "name": "FlexTop Trailers LLC",
+      "slug": "flextop-trailers-llc"
+    },
+    {
+      "id": 21138,
+      "name": "Rocky Top Trailers",
+      "slug": "rocky-top-trailers"
+    },
+    {
+      "id": 23520,
+      "name": "Top Trailers",
+      "slug": "top-trailers"
+    }
+  ]
+}

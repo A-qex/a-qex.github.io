@@ -1,0 +1,13 @@
+{
+  "id": 1174,
+  "name": "EMPIRE TANKER",
+  "slug": "empire-tanker",
+  "logo": "logos/empire-tanker.svg",
+  "models": [
+    {
+      "id": 4482,
+      "name": "Empire Tanker",
+      "slug": "empire-tanker"
+    }
+  ]
+}

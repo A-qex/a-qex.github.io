@@ -1,0 +1,53 @@
+{
+  "id": 11819,
+  "name": "SMARDA",
+  "slug": "smarda",
+  "logo": "logos/smarda.svg",
+  "models": [
+    {
+      "id": 30547,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30548,
+      "name": "SMD",
+      "slug": "smd"
+    },
+    {
+      "id": 30555,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30556,
+      "name": "SMD",
+      "slug": "smd"
+    },
+    {
+      "id": 30557,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30558,
+      "name": "SMD",
+      "slug": "smd"
+    },
+    {
+      "id": 30559,
+      "name": "H1",
+      "slug": "h1"
+    },
+    {
+      "id": 30563,
+      "name": "H1",
+      "slug": "h1"
+    },
+    {
+      "id": 30564,
+      "name": "H1",
+      "slug": "h1"
+    }
+  ]
+}

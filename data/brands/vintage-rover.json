@@ -1,0 +1,18 @@
+{
+  "id": 10031,
+  "name": "VINTAGE ROVER",
+  "slug": "vintage-rover",
+  "logo": "logos/vintage-rover.svg",
+  "models": [
+    {
+      "id": 25900,
+      "name": "LRD110-R",
+      "slug": "lrd110-r"
+    },
+    {
+      "id": 25901,
+      "name": "LRD90-R",
+      "slug": "lrd90-r"
+    }
+  ]
+}

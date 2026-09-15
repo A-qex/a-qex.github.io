@@ -1,0 +1,13 @@
+{
+  "id": 1483,
+  "name": "AUTOKAD",
+  "slug": "autokad",
+  "logo": "logos/autokad.svg",
+  "models": [
+    {
+      "id": 4848,
+      "name": "Kombat",
+      "slug": "kombat"
+    }
+  ]
+}

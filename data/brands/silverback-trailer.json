@@ -1,0 +1,13 @@
+{
+  "id": 12843,
+  "name": "SILVERBACK TRAILER",
+  "slug": "silverback-trailer",
+  "logo": "logos/silverback-trailer.svg",
+  "models": [
+    {
+      "id": 33773,
+      "name": "SILVERBACK",
+      "slug": "silverback"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9398,
+  "name": "TESH & SONS",
+  "slug": "tesh-sons",
+  "logo": "logos/tesh-sons.svg",
+  "models": [
+    {
+      "id": 23660,
+      "name": "Tesh & Sons",
+      "slug": "tesh-sons"
+    }
+  ]
+}

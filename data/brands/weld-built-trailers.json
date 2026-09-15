@@ -1,0 +1,13 @@
+{
+  "id": 1132,
+  "name": "WELD BUILT TRAILERS",
+  "slug": "weld-built-trailers",
+  "logo": "logos/weld-built-trailers.svg",
+  "models": [
+    {
+      "id": 4420,
+      "name": "Weld Built Trailers",
+      "slug": "weld-built-trailers"
+    }
+  ]
+}

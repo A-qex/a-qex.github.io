@@ -1,0 +1,13 @@
+{
+  "id": 14182,
+  "name": "TRKT",
+  "slug": "trkt",
+  "logo": "logos/trkt.svg",
+  "models": [
+    {
+      "id": 38360,
+      "name": "TRKT",
+      "slug": "trkt"
+    }
+  ]
+}

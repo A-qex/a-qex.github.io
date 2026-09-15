@@ -1,0 +1,13 @@
+{
+  "id": 1346,
+  "name": "BLACKSTONE TRAILER COMPANY",
+  "slug": "blackstone-trailer-company",
+  "logo": "logos/blackstone-trailer-company.svg",
+  "models": [
+    {
+      "id": 5656,
+      "name": "Blackstone Trailer Company",
+      "slug": "blackstone-trailer-company"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13176,
+  "name": "AHS TRAILERS",
+  "slug": "ahs-trailers",
+  "logo": "logos/ahs-trailers.svg",
+  "models": [
+    {
+      "id": 34901,
+      "name": "AHS Trailers",
+      "slug": "ahs-trailers"
+    }
+  ]
+}

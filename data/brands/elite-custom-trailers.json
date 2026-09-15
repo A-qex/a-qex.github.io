@@ -1,0 +1,13 @@
+{
+  "id": 4111,
+  "name": "ELITE CUSTOM TRAILERS",
+  "slug": "elite-custom-trailers",
+  "logo": "logos/elite-custom-trailers.svg",
+  "models": [
+    {
+      "id": 8820,
+      "name": "Elite Custom Trailers",
+      "slug": "elite-custom-trailers"
+    }
+  ]
+}

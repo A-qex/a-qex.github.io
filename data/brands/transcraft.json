@@ -1,0 +1,33 @@
+{
+  "id": 10511,
+  "name": "TRANSCRAFT",
+  "slug": "transcraft",
+  "logo": "logos/transcraft.svg",
+  "models": [
+    {
+      "id": 27662,
+      "name": "Steel Flatbed",
+      "slug": "steel-flatbed"
+    },
+    {
+      "id": 27663,
+      "name": "Combo Steel/Alum Flatbed",
+      "slug": "combo-steel-alum-flatbed"
+    },
+    {
+      "id": 27668,
+      "name": "Full Trailer",
+      "slug": "full-trailer"
+    },
+    {
+      "id": 27669,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 28401,
+      "name": "Transcraft",
+      "slug": "transcraft"
+    }
+  ]
+}

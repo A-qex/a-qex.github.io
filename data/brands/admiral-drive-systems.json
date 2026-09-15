@@ -1,0 +1,13 @@
+{
+  "id": 3840,
+  "name": "ADMIRAL DRIVE SYSTEMS",
+  "slug": "admiral-drive-systems",
+  "logo": "logos/admiral-drive-systems.svg",
+  "models": [
+    {
+      "id": 8382,
+      "name": "Admiral Drive Systems",
+      "slug": "admiral-drive-systems"
+    }
+  ]
+}

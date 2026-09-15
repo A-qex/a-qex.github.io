@@ -1,0 +1,13 @@
+{
+  "id": 2997,
+  "name": "REDLAND MANUFACTURING COMPANY",
+  "slug": "redland-manufacturing-company",
+  "logo": "logos/redland-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 7003,
+      "name": "Redland Manufacturing Company",
+      "slug": "redland-manufacturing-company"
+    }
+  ]
+}

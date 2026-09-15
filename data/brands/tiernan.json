@@ -1,0 +1,13 @@
+{
+  "id": 10642,
+  "name": "TIERNAN",
+  "slug": "tiernan",
+  "logo": "logos/tiernan.svg",
+  "models": [
+    {
+      "id": 27989,
+      "name": "Tiernan",
+      "slug": "tiernan"
+    }
+  ]
+}

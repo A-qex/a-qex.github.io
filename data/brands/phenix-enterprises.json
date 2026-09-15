@@ -1,0 +1,13 @@
+{
+  "id": 14076,
+  "name": "PHENIX ENTERPRISES",
+  "slug": "phenix-enterprises",
+  "logo": "logos/phenix-enterprises.svg",
+  "models": [
+    {
+      "id": 37926,
+      "name": "Phenix Enterprises",
+      "slug": "phenix-enterprises"
+    }
+  ]
+}

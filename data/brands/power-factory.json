@@ -1,0 +1,13 @@
+{
+  "id": 2987,
+  "name": "POWER FACTORY",
+  "slug": "power-factory",
+  "logo": "logos/power-factory.svg",
+  "models": [
+    {
+      "id": 6993,
+      "name": "Power Factory",
+      "slug": "power-factory"
+    }
+  ]
+}

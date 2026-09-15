@@ -1,0 +1,13 @@
+{
+  "id": 8235,
+  "name": "ADVANCED DIRECTIONAL DRILLING SERVICES",
+  "slug": "advanced-directional-drilling-services",
+  "logo": "logos/advanced-directional-drilling-services.svg",
+  "models": [
+    {
+      "id": 21922,
+      "name": "Advanced Directional Drilling Services Trailer",
+      "slug": "advanced-directional-drilling-services-trailer"
+    }
+  ]
+}

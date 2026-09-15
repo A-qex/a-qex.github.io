@@ -1,0 +1,13 @@
+{
+  "id": 8585,
+  "name": "TK TRAILERS",
+  "slug": "tk-trailers",
+  "logo": "logos/tk-trailers.svg",
+  "models": [
+    {
+      "id": 22558,
+      "name": "TK Trailers",
+      "slug": "tk-trailers"
+    }
+  ]
+}

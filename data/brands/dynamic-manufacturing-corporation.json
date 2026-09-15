@@ -1,0 +1,13 @@
+{
+  "id": 5170,
+  "name": "DYNAMIC MANUFACTURING CORPORATION",
+  "slug": "dynamic-manufacturing-corporation",
+  "logo": "logos/dynamic-manufacturing-corporation.svg",
+  "models": [
+    {
+      "id": 13007,
+      "name": "Dynamic Manufacturing Corporation",
+      "slug": "dynamic-manufacturing-corporation"
+    }
+  ]
+}

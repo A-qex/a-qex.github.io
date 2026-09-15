@@ -1,0 +1,13 @@
+{
+  "id": 12222,
+  "name": "SILVER OX",
+  "slug": "silver-ox",
+  "logo": "logos/silver-ox.svg",
+  "models": [
+    {
+      "id": 31859,
+      "name": "Silver Ox",
+      "slug": "silver-ox"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7549,
+  "name": "SPIKA WELDING & MANUFACTURING",
+  "slug": "spika-welding-manufacturing",
+  "logo": "logos/spika-welding-manufacturing.svg",
+  "models": [
+    {
+      "id": 20447,
+      "name": "Spika Welding & Manufacturing Trailer",
+      "slug": "spika-welding-manufacturing-trailer"
+    }
+  ]
+}

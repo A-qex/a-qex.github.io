@@ -1,0 +1,13 @@
+{
+  "id": 4406,
+  "name": "STEEL PONIES",
+  "slug": "steel-ponies",
+  "logo": "logos/steel-ponies.svg",
+  "models": [
+    {
+      "id": 9210,
+      "name": "Steel Ponies LLC",
+      "slug": "steel-ponies-llc"
+    }
+  ]
+}

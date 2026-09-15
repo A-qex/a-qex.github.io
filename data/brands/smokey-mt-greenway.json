@@ -1,0 +1,13 @@
+{
+  "id": 12551,
+  "name": "SMOKEY MT GREENWAY",
+  "slug": "smokey-mt-greenway",
+  "logo": "logos/smokey-mt-greenway.svg",
+  "models": [
+    {
+      "id": 32846,
+      "name": "SMOKEY MT GREENWAY",
+      "slug": "smokey-mt-greenway"
+    }
+  ]
+}

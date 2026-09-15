@@ -1,0 +1,13 @@
+{
+  "id": 8979,
+  "name": "OREGON WOODCHUCK",
+  "slug": "oregon-woodchuck",
+  "logo": "logos/oregon-woodchuck.svg",
+  "models": [
+    {
+      "id": 23106,
+      "name": "Oregon Woodchuck",
+      "slug": "oregon-woodchuck"
+    }
+  ]
+}

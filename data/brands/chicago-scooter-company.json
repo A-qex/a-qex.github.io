@@ -1,0 +1,48 @@
+{
+  "id": 4889,
+  "name": "CHICAGO SCOOTER COMPANY",
+  "slug": "chicago-scooter-company",
+  "logo": "logos/chicago-scooter-company.svg",
+  "models": [
+    {
+      "id": 11894,
+      "name": "go., Digita, go. maxx",
+      "slug": "go-digita-go-maxx"
+    },
+    {
+      "id": 27809,
+      "name": "Pug",
+      "slug": "pug"
+    },
+    {
+      "id": 27810,
+      "name": "Nitro Sport",
+      "slug": "nitro-sport"
+    },
+    {
+      "id": 27811,
+      "name": "Bella Classic",
+      "slug": "bella-classic"
+    },
+    {
+      "id": 27812,
+      "name": "Tune",
+      "slug": "tune"
+    },
+    {
+      "id": 27813,
+      "name": "go., go. Max",
+      "slug": "go-go-max"
+    },
+    {
+      "id": 27814,
+      "name": "Piper",
+      "slug": "piper"
+    },
+    {
+      "id": 27815,
+      "name": "Lift",
+      "slug": "lift"
+    }
+  ]
+}

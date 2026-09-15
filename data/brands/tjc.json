@@ -1,0 +1,13 @@
+{
+  "id": 5532,
+  "name": "TJC",
+  "slug": "tjc",
+  "logo": "logos/tjc.svg",
+  "models": [
+    {
+      "id": 14303,
+      "name": "TJC Associates Inc",
+      "slug": "tjc-associates-inc"
+    }
+  ]
+}

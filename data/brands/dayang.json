@@ -1,0 +1,43 @@
+{
+  "id": 6301,
+  "name": "DAYANG",
+  "slug": "dayang",
+  "logo": "logos/dayang.svg",
+  "models": [
+    {
+      "id": 17421,
+      "name": "Dayang",
+      "slug": "dayang"
+    },
+    {
+      "id": 22358,
+      "name": "Ordinary",
+      "slug": "ordinary"
+    },
+    {
+      "id": 22359,
+      "name": "Downward Sloping Frame",
+      "slug": "downward-sloping-frame"
+    },
+    {
+      "id": 22360,
+      "name": "Floor Panel Frame",
+      "slug": "floor-panel-frame"
+    },
+    {
+      "id": 30948,
+      "name": "ET",
+      "slug": "et"
+    },
+    {
+      "id": 30950,
+      "name": "E",
+      "slug": "e"
+    },
+    {
+      "id": 30952,
+      "name": "EH",
+      "slug": "eh"
+    }
+  ]
+}

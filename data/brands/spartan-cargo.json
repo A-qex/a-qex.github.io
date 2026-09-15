@@ -1,0 +1,13 @@
+{
+  "id": 4768,
+  "name": "SPARTAN CARGO",
+  "slug": "spartan-cargo",
+  "logo": "logos/spartan-cargo.svg",
+  "models": [
+    {
+      "id": 10465,
+      "name": "Spartan Crago Trailers",
+      "slug": "spartan-crago-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2567,
+  "name": "PULLMAN MODULAR",
+  "slug": "pullman-modular",
+  "logo": "logos/pullman-modular.svg",
+  "models": [
+    {
+      "id": 6396,
+      "name": "Pullman Modular",
+      "slug": "pullman-modular"
+    }
+  ]
+}

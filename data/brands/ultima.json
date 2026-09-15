@@ -1,0 +1,38 @@
+{
+  "id": 3639,
+  "name": "ULTIMA",
+  "slug": "ultima",
+  "logo": "logos/ultima.svg",
+  "models": [
+    {
+      "id": 7964,
+      "name": "Ultimate Trailers",
+      "slug": "ultimate-trailers"
+    },
+    {
+      "id": 8023,
+      "name": "Ultima",
+      "slug": "ultima"
+    },
+    {
+      "id": 9584,
+      "name": "Ultimate Manufacturing LLC",
+      "slug": "ultimate-manufacturing-llc"
+    },
+    {
+      "id": 17613,
+      "name": "ULTIMATE CUSTOM CYCLES",
+      "slug": "ultimate-custom-cycles"
+    },
+    {
+      "id": 22670,
+      "name": "Ultima",
+      "slug": "ultima"
+    },
+    {
+      "id": 35396,
+      "name": "Ultimate Trailer",
+      "slug": "ultimate-trailer"
+    }
+  ]
+}

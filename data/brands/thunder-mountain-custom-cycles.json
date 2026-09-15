@@ -1,0 +1,83 @@
+{
+  "id": 4656,
+  "name": "THUNDER MOUNTAIN CUSTOM CYCLES",
+  "slug": "thunder-mountain-custom-cycles",
+  "logo": "logos/thunder-mountain-custom-cycles.svg",
+  "models": [
+    {
+      "id": 9867,
+      "name": "Baditude",
+      "slug": "baditude"
+    },
+    {
+      "id": 9868,
+      "name": "Blackhawk",
+      "slug": "blackhawk"
+    },
+    {
+      "id": 9869,
+      "name": "Frisco",
+      "slug": "frisco"
+    },
+    {
+      "id": 9870,
+      "name": "Telluride",
+      "slug": "telluride"
+    },
+    {
+      "id": 9871,
+      "name": "Gunnison",
+      "slug": "gunnison"
+    },
+    {
+      "id": 9872,
+      "name": "Breckenridge",
+      "slug": "breckenridge"
+    },
+    {
+      "id": 9873,
+      "name": "Rustic",
+      "slug": "rustic"
+    },
+    {
+      "id": 9875,
+      "name": "Granite 240",
+      "slug": "granite-240"
+    },
+    {
+      "id": 9876,
+      "name": "Keystone",
+      "slug": "keystone"
+    },
+    {
+      "id": 9877,
+      "name": "Sterling",
+      "slug": "sterling"
+    },
+    {
+      "id": 9878,
+      "name": "Frontier",
+      "slug": "frontier"
+    },
+    {
+      "id": 9879,
+      "name": "Firestone",
+      "slug": "firestone"
+    },
+    {
+      "id": 9880,
+      "name": "Durango",
+      "slug": "durango"
+    },
+    {
+      "id": 9881,
+      "name": "Switchback",
+      "slug": "switchback"
+    },
+    {
+      "id": 9882,
+      "name": "Spitfire",
+      "slug": "spitfire"
+    }
+  ]
+}

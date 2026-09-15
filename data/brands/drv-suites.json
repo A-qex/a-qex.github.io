@@ -1,0 +1,28 @@
+{
+  "id": 545,
+  "name": "DRV SUITES",
+  "slug": "drv-suites",
+  "logo": "logos/drv-suites.svg",
+  "models": [
+    {
+      "id": 3665,
+      "name": "DRV",
+      "slug": "drv"
+    },
+    {
+      "id": 12291,
+      "name": "Travel Suites",
+      "slug": "travel-suites"
+    },
+    {
+      "id": 32370,
+      "name": "All Aluminum Structure",
+      "slug": "all-aluminum-structure"
+    },
+    {
+      "id": 32371,
+      "name": "Tradition",
+      "slug": "tradition"
+    }
+  ]
+}

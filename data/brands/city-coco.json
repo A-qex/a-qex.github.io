@@ -1,0 +1,123 @@
+{
+  "id": 12543,
+  "name": "CITY COCO",
+  "slug": "city-coco",
+  "logo": "logos/city-coco.svg",
+  "models": [
+    {
+      "id": 32680,
+      "name": "HB1",
+      "slug": "hb1"
+    },
+    {
+      "id": 32693,
+      "name": "C06",
+      "slug": "c06"
+    },
+    {
+      "id": 32700,
+      "name": "NC05",
+      "slug": "nc05"
+    },
+    {
+      "id": 32707,
+      "name": "NC09",
+      "slug": "nc09"
+    },
+    {
+      "id": 32714,
+      "name": "HR7",
+      "slug": "hr7"
+    },
+    {
+      "id": 32721,
+      "name": "HS1",
+      "slug": "hs1"
+    },
+    {
+      "id": 32728,
+      "name": "Q01",
+      "slug": "q01"
+    },
+    {
+      "id": 32735,
+      "name": "Q05",
+      "slug": "q05"
+    },
+    {
+      "id": 32742,
+      "name": "KH01",
+      "slug": "kh01"
+    },
+    {
+      "id": 32749,
+      "name": "HS6",
+      "slug": "hs6"
+    },
+    {
+      "id": 32756,
+      "name": "MH3",
+      "slug": "mh3"
+    },
+    {
+      "id": 32763,
+      "name": "HR4",
+      "slug": "hr4"
+    },
+    {
+      "id": 32770,
+      "name": "HR2",
+      "slug": "hr2"
+    },
+    {
+      "id": 32777,
+      "name": "HR9",
+      "slug": "hr9"
+    },
+    {
+      "id": 32784,
+      "name": "HS2",
+      "slug": "hs2"
+    },
+    {
+      "id": 32791,
+      "name": "HT5",
+      "slug": "ht5"
+    },
+    {
+      "id": 32798,
+      "name": "HR8",
+      "slug": "hr8"
+    },
+    {
+      "id": 32805,
+      "name": "HR10",
+      "slug": "hr10"
+    },
+    {
+      "id": 32812,
+      "name": "MH6",
+      "slug": "mh6"
+    },
+    {
+      "id": 32819,
+      "name": "MX06",
+      "slug": "mx06"
+    },
+    {
+      "id": 32826,
+      "name": "MX09",
+      "slug": "mx09"
+    },
+    {
+      "id": 32833,
+      "name": "MX10",
+      "slug": "mx10"
+    },
+    {
+      "id": 32836,
+      "name": "B01",
+      "slug": "b01"
+    }
+  ]
+}

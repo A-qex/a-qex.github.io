@@ -1,0 +1,13 @@
+{
+  "id": 3012,
+  "name": "PRATT & WHITNEY POWER SYSTEMS",
+  "slug": "pratt-whitney-power-systems",
+  "logo": "logos/pratt-whitney-power-systems.svg",
+  "models": [
+    {
+      "id": 7024,
+      "name": "Pratt & Whitney Power Systems",
+      "slug": "pratt-whitney-power-systems"
+    }
+  ]
+}

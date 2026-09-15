@@ -1,0 +1,23 @@
+{
+  "id": 4773,
+  "name": "TRP MOTORS",
+  "slug": "trp-motors",
+  "logo": "logos/trp-motors.svg",
+  "models": [
+    {
+      "id": 10470,
+      "name": "OG-1",
+      "slug": "og-1"
+    },
+    {
+      "id": 10471,
+      "name": "REAPER",
+      "slug": "reaper"
+    },
+    {
+      "id": 10472,
+      "name": "AERO",
+      "slug": "aero"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2527,
+  "name": "ORLANDO METAL FABRICATION",
+  "slug": "orlando-metal-fabrication",
+  "logo": "logos/orlando-metal-fabrication.svg",
+  "models": [
+    {
+      "id": 6351,
+      "name": "Orlando Metal",
+      "slug": "orlando-metal"
+    }
+  ]
+}

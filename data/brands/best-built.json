@@ -1,0 +1,23 @@
+{
+  "id": 5278,
+  "name": "BEST BUILT",
+  "slug": "best-built",
+  "logo": "logos/best-built.svg",
+  "models": [
+    {
+      "id": 12490,
+      "name": "Best Built Manufacturing Inc.",
+      "slug": "best-built-manufacturing-inc"
+    },
+    {
+      "id": 13467,
+      "name": "CL WHIGHAM",
+      "slug": "cl-whigham"
+    },
+    {
+      "id": 31670,
+      "name": "Best Built Trailers",
+      "slug": "best-built-trailers"
+    }
+  ]
+}

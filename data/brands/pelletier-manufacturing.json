@@ -1,0 +1,13 @@
+{
+  "id": 2697,
+  "name": "PELLETIER MANUFACTURING",
+  "slug": "pelletier-manufacturing",
+  "logo": "logos/pelletier-manufacturing.svg",
+  "models": [
+    {
+      "id": 6605,
+      "name": "Pelletier Manufacturing",
+      "slug": "pelletier-manufacturing"
+    }
+  ]
+}

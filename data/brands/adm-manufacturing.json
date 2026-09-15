@@ -1,0 +1,13 @@
+{
+  "id": 11141,
+  "name": "ADM MANUFACTURING",
+  "slug": "adm-manufacturing",
+  "logo": "logos/adm-manufacturing.svg",
+  "models": [
+    {
+      "id": 29075,
+      "name": "ADM MANUFACTURING",
+      "slug": "adm-manufacturing"
+    }
+  ]
+}

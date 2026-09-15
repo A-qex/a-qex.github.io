@@ -1,0 +1,38 @@
+{
+  "id": 13765,
+  "name": "SANTANA",
+  "slug": "santana",
+  "logo": "logos/santana.svg",
+  "models": [
+    {
+      "id": 36863,
+      "name": "110\" WB",
+      "slug": "110-wb"
+    },
+    {
+      "id": 36864,
+      "name": "110\" WB",
+      "slug": "110-wb"
+    },
+    {
+      "id": 36865,
+      "name": "90\" WB",
+      "slug": "90-wb"
+    },
+    {
+      "id": 36866,
+      "name": "90\" WB",
+      "slug": "90-wb"
+    },
+    {
+      "id": 37551,
+      "name": "88” WB",
+      "slug": "88-wb"
+    },
+    {
+      "id": 37552,
+      "name": "88” WB",
+      "slug": "88-wb"
+    }
+  ]
+}

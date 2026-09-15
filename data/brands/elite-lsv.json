@@ -1,0 +1,13 @@
+{
+  "id": 10762,
+  "name": "ELITE LSV",
+  "slug": "elite-lsv",
+  "logo": "logos/elite-lsv.svg",
+  "models": [
+    {
+      "id": 28222,
+      "name": "Elite LSV",
+      "slug": "elite-lsv"
+    }
+  ]
+}

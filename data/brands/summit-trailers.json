@@ -1,0 +1,13 @@
+{
+  "id": 12905,
+  "name": "SUMMIT TRAILERS",
+  "slug": "summit-trailers",
+  "logo": "logos/summit-trailers.svg",
+  "models": [
+    {
+      "id": 33938,
+      "name": "SUMMIT TRAILERS",
+      "slug": "summit-trailers"
+    }
+  ]
+}

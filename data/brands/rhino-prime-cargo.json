@@ -1,0 +1,13 @@
+{
+  "id": 10637,
+  "name": "RHINO, PRIME CARGO",
+  "slug": "rhino-prime-cargo",
+  "logo": "logos/rhino-prime-cargo.svg",
+  "models": [
+    {
+      "id": 27980,
+      "name": "Rhino, Prime Cargo",
+      "slug": "rhino-prime-cargo"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5862,
+  "name": "ODOM'S MANUFACTURERS",
+  "slug": "odom-s-manufacturers",
+  "logo": "logos/odom-s-manufacturers.svg",
+  "models": [
+    {
+      "id": 15300,
+      "name": "Odom's Manufacturers",
+      "slug": "odom-s-manufacturers"
+    }
+  ]
+}

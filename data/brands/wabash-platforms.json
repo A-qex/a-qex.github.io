@@ -1,0 +1,23 @@
+{
+  "id": 12320,
+  "name": "WABASH PLATFORMS",
+  "slug": "wabash-platforms",
+  "logo": "logos/wabash-platforms.svg",
+  "models": [
+    {
+      "id": 31156,
+      "name": "Steel Platform",
+      "slug": "steel-platform"
+    },
+    {
+      "id": 31157,
+      "name": "Combo Steel / Alum Platform",
+      "slug": "combo-steel-alum-platform"
+    },
+    {
+      "id": 31158,
+      "name": "Aluminum Platform",
+      "slug": "aluminum-platform"
+    }
+  ]
+}

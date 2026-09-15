@@ -1,0 +1,23 @@
+{
+  "id": 13713,
+  "name": "UNITED MACHINE CORPORATION",
+  "slug": "united-machine-corporation",
+  "logo": "logos/united-machine-corporation.svg",
+  "models": [
+    {
+      "id": 36618,
+      "name": "Panther",
+      "slug": "panther"
+    },
+    {
+      "id": 36619,
+      "name": "Jaguarundi",
+      "slug": "jaguarundi"
+    },
+    {
+      "id": 36620,
+      "name": "XT50",
+      "slug": "xt50"
+    }
+  ]
+}

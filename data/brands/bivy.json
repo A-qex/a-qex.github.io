@@ -1,0 +1,13 @@
+{
+  "id": 8204,
+  "name": "BIVY",
+  "slug": "bivy",
+  "logo": "logos/bivy.svg",
+  "models": [
+    {
+      "id": 21880,
+      "name": "Bivy",
+      "slug": "bivy"
+    }
+  ]
+}

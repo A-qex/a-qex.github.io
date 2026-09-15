@@ -1,0 +1,13 @@
+{
+  "id": 3652,
+  "name": "TOMAHAWK CUSTOM CHOPPERS",
+  "slug": "tomahawk-custom-choppers",
+  "logo": "logos/tomahawk-custom-choppers.svg",
+  "models": [
+    {
+      "id": 8041,
+      "name": "Tomahawk Custom Choppers",
+      "slug": "tomahawk-custom-choppers"
+    }
+  ]
+}

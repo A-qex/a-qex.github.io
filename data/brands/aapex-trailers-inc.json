@@ -1,0 +1,13 @@
+{
+  "id": 7490,
+  "name": "AAPEX TRAILERS INC",
+  "slug": "aapex-trailers-inc",
+  "logo": "logos/aapex-trailers-inc.svg",
+  "models": [
+    {
+      "id": 20331,
+      "name": "Aapex Trailers Inc",
+      "slug": "aapex-trailers-inc"
+    }
+  ]
+}

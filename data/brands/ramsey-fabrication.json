@@ -1,0 +1,13 @@
+{
+  "id": 2837,
+  "name": "RAMSEY FABRICATION",
+  "slug": "ramsey-fabrication",
+  "logo": "logos/ramsey-fabrication.svg",
+  "models": [
+    {
+      "id": 6781,
+      "name": "Ramsey Fabrication",
+      "slug": "ramsey-fabrication"
+    }
+  ]
+}

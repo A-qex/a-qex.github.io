@@ -1,0 +1,28 @@
+{
+  "id": 10512,
+  "name": "BENSON",
+  "slug": "benson",
+  "logo": "logos/benson.svg",
+  "models": [
+    {
+      "id": 27664,
+      "name": "Aluminium Flatbed",
+      "slug": "aluminium-flatbed"
+    },
+    {
+      "id": 27665,
+      "name": "Frame Type Dump",
+      "slug": "frame-type-dump"
+    },
+    {
+      "id": 27666,
+      "name": "Frameless Dump",
+      "slug": "frameless-dump"
+    },
+    {
+      "id": 27667,
+      "name": "Quarter Frame Dump",
+      "slug": "quarter-frame-dump"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 1051,
+  "name": "EPV CORPORATION",
+  "slug": "epv-corporation",
+  "logo": "logos/epv-corporation.svg",
+  "models": [
+    {
+      "id": 4314,
+      "name": "ECOCoach",
+      "slug": "ecocoach"
+    },
+    {
+      "id": 4315,
+      "name": "ECOSaver",
+      "slug": "ecosaver"
+    },
+    {
+      "id": 4316,
+      "name": "ECOSmart",
+      "slug": "ecosmart"
+    }
+  ]
+}

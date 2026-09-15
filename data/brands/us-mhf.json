@@ -1,0 +1,13 @@
+{
+  "id": 12611,
+  "name": "US MHF",
+  "slug": "us-mhf",
+  "logo": "logos/us-mhf.svg",
+  "models": [
+    {
+      "id": 33118,
+      "name": "US MHF",
+      "slug": "us-mhf"
+    }
+  ]
+}

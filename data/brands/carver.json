@@ -1,0 +1,28 @@
+{
+  "id": 14140,
+  "name": "CARVER",
+  "slug": "carver",
+  "logo": "logos/carver.svg",
+  "models": [
+    {
+      "id": 38107,
+      "name": "Cruiser 45",
+      "slug": "cruiser-45"
+    },
+    {
+      "id": 38108,
+      "name": "Cargo 45",
+      "slug": "cargo-45"
+    },
+    {
+      "id": 38109,
+      "name": "Cruiser 80",
+      "slug": "cruiser-80"
+    },
+    {
+      "id": 38110,
+      "name": "Cargo 80",
+      "slug": "cargo-80"
+    }
+  ]
+}

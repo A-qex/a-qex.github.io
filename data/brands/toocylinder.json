@@ -1,0 +1,13 @@
+{
+  "id": 3670,
+  "name": "TOOCYLINDER",
+  "slug": "toocylinder",
+  "logo": "logos/toocylinder.svg",
+  "models": [
+    {
+      "id": 8069,
+      "name": "Custom Motorcycle",
+      "slug": "custom-motorcycle"
+    }
+  ]
+}

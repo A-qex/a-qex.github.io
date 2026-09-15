@@ -1,0 +1,28 @@
+{
+  "id": 6661,
+  "name": "STRETCH CHASSIS INTERNATIONAL",
+  "slug": "stretch-chassis-international",
+  "logo": "logos/stretch-chassis-international.svg",
+  "models": [
+    {
+      "id": 18042,
+      "name": "ACE",
+      "slug": "ace"
+    },
+    {
+      "id": 18043,
+      "name": "GIANT",
+      "slug": "giant"
+    },
+    {
+      "id": 18044,
+      "name": "KING",
+      "slug": "king"
+    },
+    {
+      "id": 18045,
+      "name": "STRETCH",
+      "slug": "stretch"
+    }
+  ]
+}

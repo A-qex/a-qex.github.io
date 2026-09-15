@@ -1,0 +1,13 @@
+{
+  "id": 11634,
+  "name": "R VENTURE",
+  "slug": "r-venture",
+  "logo": "logos/r-venture.svg",
+  "models": [
+    {
+      "id": 30141,
+      "name": "R Venture",
+      "slug": "r-venture"
+    }
+  ]
+}

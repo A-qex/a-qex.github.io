@@ -1,0 +1,13 @@
+{
+  "id": 7892,
+  "name": "C&P TRAILER SALES",
+  "slug": "c-p-trailer-sales",
+  "logo": "logos/c-p-trailer-sales.svg",
+  "models": [
+    {
+      "id": 21145,
+      "name": "C&P Trailer Sales",
+      "slug": "c-p-trailer-sales"
+    }
+  ]
+}

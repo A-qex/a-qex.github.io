@@ -1,0 +1,13 @@
+{
+  "id": 5107,
+  "name": "SCANIA",
+  "slug": "scania",
+  "logo": "logos/scania.svg",
+  "models": [
+    {
+      "id": 12745,
+      "name": "CN112",
+      "slug": "cn112"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7682,
+  "name": "RED RHINO MANUFACTURING",
+  "slug": "red-rhino-manufacturing",
+  "logo": "logos/red-rhino-manufacturing.svg",
+  "models": [
+    {
+      "id": 20679,
+      "name": "Red Rhino Manufacturing",
+      "slug": "red-rhino-manufacturing"
+    }
+  ]
+}

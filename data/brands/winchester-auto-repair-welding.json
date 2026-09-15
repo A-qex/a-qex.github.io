@@ -1,0 +1,13 @@
+{
+  "id": 4445,
+  "name": "WINCHESTER AUTO REPAIR & WELDING",
+  "slug": "winchester-auto-repair-welding",
+  "logo": "logos/winchester-auto-repair-welding.svg",
+  "models": [
+    {
+      "id": 9275,
+      "name": "Winchester Auto Repair & Welding",
+      "slug": "winchester-auto-repair-welding"
+    }
+  ]
+}

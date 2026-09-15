@@ -1,0 +1,13 @@
+{
+  "id": 11942,
+  "name": "BIG DADDY",
+  "slug": "big-daddy",
+  "logo": "logos/big-daddy.svg",
+  "models": [
+    {
+      "id": 30880,
+      "name": "Big Daddy",
+      "slug": "big-daddy"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7573,
+  "name": "DEX UNLIMITED INC",
+  "slug": "dex-unlimited-inc",
+  "logo": "logos/dex-unlimited-inc.svg",
+  "models": [
+    {
+      "id": 20497,
+      "name": "Dex Unlimited Inc Trailer",
+      "slug": "dex-unlimited-inc-trailer"
+    }
+  ]
+}

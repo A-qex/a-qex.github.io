@@ -1,0 +1,13 @@
+{
+  "id": 12613,
+  "name": "WONDER CAMPER",
+  "slug": "wonder-camper",
+  "logo": "logos/wonder-camper.svg",
+  "models": [
+    {
+      "id": 33120,
+      "name": "Wonder Camper",
+      "slug": "wonder-camper"
+    }
+  ]
+}

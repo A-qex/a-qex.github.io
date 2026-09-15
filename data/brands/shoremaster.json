@@ -1,0 +1,13 @@
+{
+  "id": 7412,
+  "name": "SHOREMASTER",
+  "slug": "shoremaster",
+  "logo": "logos/shoremaster.svg",
+  "models": [
+    {
+      "id": 35000,
+      "name": "ShoreMaster",
+      "slug": "shoremaster"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 4448,
+  "name": "XOTIC CYCLE & MOTOR WERX",
+  "slug": "xotic-cycle-motor-werx",
+  "logo": "logos/xotic-cycle-motor-werx.svg",
+  "models": [
+    {
+      "id": 11251,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 11253,
+      "name": "Spectre",
+      "slug": "spectre"
+    },
+    {
+      "id": 11254,
+      "name": "Illusion",
+      "slug": "illusion"
+    },
+    {
+      "id": 11255,
+      "name": "Vision",
+      "slug": "vision"
+    }
+  ]
+}

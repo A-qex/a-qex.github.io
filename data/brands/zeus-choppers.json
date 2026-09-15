@@ -1,0 +1,28 @@
+{
+  "id": 1553,
+  "name": "ZEUS CHOPPERS",
+  "slug": "zeus-choppers",
+  "logo": "logos/zeus-choppers.svg",
+  "models": [
+    {
+      "id": 4968,
+      "name": "ZC-PS1",
+      "slug": "zc-ps1"
+    },
+    {
+      "id": 4969,
+      "name": "ZC-PS2",
+      "slug": "zc-ps2"
+    },
+    {
+      "id": 4970,
+      "name": "ZC-B",
+      "slug": "zc-b"
+    },
+    {
+      "id": 4972,
+      "name": "ZC-C",
+      "slug": "zc-c"
+    }
+  ]
+}

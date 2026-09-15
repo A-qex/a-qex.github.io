@@ -1,0 +1,13 @@
+{
+  "id": 1254,
+  "name": "AURORA TRAILERS",
+  "slug": "aurora-trailers",
+  "logo": "logos/aurora-trailers.svg",
+  "models": [
+    {
+      "id": 4577,
+      "name": "Aurora Trailers",
+      "slug": "aurora-trailers"
+    }
+  ]
+}

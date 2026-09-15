@@ -1,0 +1,13 @@
+{
+  "id": 8583,
+  "name": "QUALITY ELECTRIC SYSTEMS",
+  "slug": "quality-electric-systems",
+  "logo": "logos/quality-electric-systems.svg",
+  "models": [
+    {
+      "id": 22556,
+      "name": "Quality Electric Systems",
+      "slug": "quality-electric-systems"
+    }
+  ]
+}

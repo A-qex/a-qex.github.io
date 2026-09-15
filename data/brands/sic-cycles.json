@@ -1,0 +1,13 @@
+{
+  "id": 3562,
+  "name": "SIC CYCLES",
+  "slug": "sic-cycles",
+  "logo": "logos/sic-cycles.svg",
+  "models": [
+    {
+      "id": 27146,
+      "name": "Softail",
+      "slug": "softail"
+    }
+  ]
+}

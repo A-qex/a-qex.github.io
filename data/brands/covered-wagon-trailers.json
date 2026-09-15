@@ -1,0 +1,13 @@
+{
+  "id": 6356,
+  "name": "COVERED WAGON TRAILERS",
+  "slug": "covered-wagon-trailers",
+  "logo": "logos/covered-wagon-trailers.svg",
+  "models": [
+    {
+      "id": 17587,
+      "name": "Covered Wagon Trailers",
+      "slug": "covered-wagon-trailers"
+    }
+  ]
+}

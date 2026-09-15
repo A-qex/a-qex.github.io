@@ -1,0 +1,13 @@
+{
+  "id": 12253,
+  "name": "EXPRESS CONCESSION TRAILERS",
+  "slug": "express-concession-trailers",
+  "logo": "logos/express-concession-trailers.svg",
+  "models": [
+    {
+      "id": 31943,
+      "name": "Express Concession Trailers",
+      "slug": "express-concession-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7962,
+  "name": "NORTHEAST FABRICATORS, LLC",
+  "slug": "northeast-fabricators-llc",
+  "logo": "logos/northeast-fabricators-llc.svg",
+  "models": [
+    {
+      "id": 21267,
+      "name": "Northeast Fabricators, LLC Trailer",
+      "slug": "northeast-fabricators-llc-trailer"
+    }
+  ]
+}

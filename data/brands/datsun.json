@@ -1,0 +1,28 @@
+{
+  "id": 5657,
+  "name": "DATSUN",
+  "slug": "datsun",
+  "logo": "logos/datsun.svg",
+  "models": [
+    {
+      "id": 14563,
+      "name": "210",
+      "slug": "210"
+    },
+    {
+      "id": 14564,
+      "name": "310",
+      "slug": "310"
+    },
+    {
+      "id": 14565,
+      "name": "510",
+      "slug": "510"
+    },
+    {
+      "id": 14567,
+      "name": "280ZX",
+      "slug": "280zx"
+    }
+  ]
+}

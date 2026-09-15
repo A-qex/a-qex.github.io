@@ -1,0 +1,13 @@
+{
+  "id": 12124,
+  "name": "RANCH LAND SOLUTIONS",
+  "slug": "ranch-land-solutions",
+  "logo": "logos/ranch-land-solutions.svg",
+  "models": [
+    {
+      "id": 31510,
+      "name": "Ranch Land Solutions",
+      "slug": "ranch-land-solutions"
+    }
+  ]
+}

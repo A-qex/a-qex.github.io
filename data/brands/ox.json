@@ -1,0 +1,458 @@
+{
+  "id": 3514,
+  "name": "OX",
+  "slug": "ox",
+  "logo": "logos/ox.svg",
+  "models": [
+    {
+      "id": 4487,
+      "name": "Fox Hollow Mfg.",
+      "slug": "fox-hollow-mfg"
+    },
+    {
+      "id": 4496,
+      "name": "Fox Trailers",
+      "slug": "fox-trailers"
+    },
+    {
+      "id": 5643,
+      "name": "Bittercreek Hunting Blinds & Dog Boxes, Inc.",
+      "slug": "bittercreek-hunting-blinds-dog-boxes-inc"
+    },
+    {
+      "id": 5649,
+      "name": "Dub Box USA",
+      "slug": "dub-box-usa"
+    },
+    {
+      "id": 5680,
+      "name": "Boxes Creek Fabricating & Welding",
+      "slug": "boxes-creek-fabricating-welding"
+    },
+    {
+      "id": 5782,
+      "name": "Little Fox Campers",
+      "slug": "little-fox-campers"
+    },
+    {
+      "id": 6350,
+      "name": "OX Industrial",
+      "slug": "ox-industrial"
+    },
+    {
+      "id": 6353,
+      "name": "CargoScooter S",
+      "slug": "cargoscooter-s"
+    },
+    {
+      "id": 6354,
+      "name": "PostScooter",
+      "slug": "postscooter"
+    },
+    {
+      "id": 7322,
+      "name": "Toxic Cycles LLC",
+      "slug": "toxic-cycles-llc"
+    },
+    {
+      "id": 7860,
+      "name": "Tishomingo Acquisition",
+      "slug": "tishomingo-acquisition"
+    },
+    {
+      "id": 8850,
+      "name": "Foxworth Enterprises Inc.",
+      "slug": "foxworth-enterprises-inc"
+    },
+    {
+      "id": 10596,
+      "name": "Cox Fabrication, Inc.",
+      "slug": "cox-fabrication-inc"
+    },
+    {
+      "id": 13788,
+      "name": "Oxbo International",
+      "slug": "oxbo-international"
+    },
+    {
+      "id": 15337,
+      "name": "CargoScooter",
+      "slug": "cargoscooter"
+    },
+    {
+      "id": 18062,
+      "name": "BOXED UTILITY TRAILER TECHNOLOGIES",
+      "slug": "boxed-utility-trailer-technologies"
+    },
+    {
+      "id": 18656,
+      "name": "FOX BETTER BUILT TRAILERS",
+      "slug": "fox-better-built-trailers"
+    },
+    {
+      "id": 18988,
+      "name": "OKA City",
+      "slug": "oka-city"
+    },
+    {
+      "id": 18989,
+      "name": "OKA Box Van",
+      "slug": "oka-box-van"
+    },
+    {
+      "id": 18990,
+      "name": "OKA Cargo",
+      "slug": "oka-cargo"
+    },
+    {
+      "id": 18991,
+      "name": "MOKE",
+      "slug": "moke"
+    },
+    {
+      "id": 18992,
+      "name": "OKA Pick Up",
+      "slug": "oka-pick-up"
+    },
+    {
+      "id": 18993,
+      "name": "OKA Cabrio",
+      "slug": "oka-cabrio"
+    },
+    {
+      "id": 18994,
+      "name": "Other (Custom Vehicle Made to Customer Order)",
+      "slug": "other-custom-vehicle-made-to-customer-order"
+    },
+    {
+      "id": 19595,
+      "name": "MATTOX TRAILERS",
+      "slug": "mattox-trailers"
+    },
+    {
+      "id": 20388,
+      "name": "Troxell Company",
+      "slug": "troxell-company"
+    },
+    {
+      "id": 21553,
+      "name": "Red Ox",
+      "slug": "red-ox"
+    },
+    {
+      "id": 21833,
+      "name": "Fox Valley Metal Tech, Inc  Trailer",
+      "slug": "fox-valley-metal-tech-inc-trailer"
+    },
+    {
+      "id": 22380,
+      "name": "Fox Fabrication Inc.",
+      "slug": "fox-fabrication-inc"
+    },
+    {
+      "id": 23702,
+      "name": "R.J. Cox Co.",
+      "slug": "r-j-cox-co"
+    },
+    {
+      "id": 24052,
+      "name": "Fox Teardrop",
+      "slug": "fox-teardrop"
+    },
+    {
+      "id": 24318,
+      "name": "GASBOX",
+      "slug": "gasbox"
+    },
+    {
+      "id": 26240,
+      "name": "Metbox",
+      "slug": "metbox"
+    },
+    {
+      "id": 27393,
+      "name": "Utility, SS, CF, Xtreme, EZ Loader, MSS, Lil Woody, Rally Sport",
+      "slug": "utility-ss-cf-xtreme-ez-loader-mss-lil-woody-rally-sport"
+    },
+    {
+      "id": 27394,
+      "name": "Cargo, Bullitt",
+      "slug": "cargo-bullitt"
+    },
+    {
+      "id": 27395,
+      "name": "Deck Over, BruteForce",
+      "slug": "deck-over-bruteforce"
+    },
+    {
+      "id": 27396,
+      "name": "Master Dump",
+      "slug": "master-dump"
+    },
+    {
+      "id": 27397,
+      "name": "Parkhome Frame",
+      "slug": "parkhome-frame"
+    },
+    {
+      "id": 27469,
+      "name": "Trailers of Knoxville",
+      "slug": "trailers-of-knoxville"
+    },
+    {
+      "id": 27532,
+      "name": "Mod Box",
+      "slug": "mod-box"
+    },
+    {
+      "id": 27850,
+      "name": "Trailer Specialists Of Knoxville LLC",
+      "slug": "trailer-specialists-of-knoxville-llc"
+    },
+    {
+      "id": 28103,
+      "name": "The Boxenstopp Inc.",
+      "slug": "the-boxenstopp-inc"
+    },
+    {
+      "id": 28783,
+      "name": "FOX VALLEY",
+      "slug": "fox-valley"
+    },
+    {
+      "id": 29288,
+      "name": "Boonedox",
+      "slug": "boonedox"
+    },
+    {
+      "id": 30752,
+      "name": "CRATEBOX",
+      "slug": "cratebox"
+    },
+    {
+      "id": 30837,
+      "name": "Zoox",
+      "slug": "zoox"
+    },
+    {
+      "id": 31658,
+      "name": "POLAR FOX",
+      "slug": "polar-fox"
+    },
+    {
+      "id": 31859,
+      "name": "Silver Ox",
+      "slug": "silver-ox"
+    },
+    {
+      "id": 31924,
+      "name": "Lox",
+      "slug": "lox"
+    },
+    {
+      "id": 32007,
+      "name": "BOXABL INC.",
+      "slug": "boxabl-inc"
+    },
+    {
+      "id": 33598,
+      "name": "TROXUS",
+      "slug": "troxus"
+    },
+    {
+      "id": 34347,
+      "name": "RZ",
+      "slug": "rz"
+    },
+    {
+      "id": 34354,
+      "name": "JL",
+      "slug": "jl"
+    },
+    {
+      "id": 34361,
+      "name": "HY",
+      "slug": "hy"
+    },
+    {
+      "id": 34368,
+      "name": "R1M",
+      "slug": "r1m"
+    },
+    {
+      "id": 34375,
+      "name": "BM",
+      "slug": "bm"
+    },
+    {
+      "id": 34382,
+      "name": "V8",
+      "slug": "v8"
+    },
+    {
+      "id": 34389,
+      "name": "SJ",
+      "slug": "sj"
+    },
+    {
+      "id": 34396,
+      "name": "MY",
+      "slug": "my"
+    },
+    {
+      "id": 34403,
+      "name": "JF",
+      "slug": "jf"
+    },
+    {
+      "id": 34410,
+      "name": "N19",
+      "slug": "n19"
+    },
+    {
+      "id": 34417,
+      "name": "T5",
+      "slug": "t5"
+    },
+    {
+      "id": 34424,
+      "name": "T8",
+      "slug": "t8"
+    },
+    {
+      "id": 34431,
+      "name": "T9",
+      "slug": "t9"
+    },
+    {
+      "id": 34438,
+      "name": "TG",
+      "slug": "tg"
+    },
+    {
+      "id": 34445,
+      "name": "ZP",
+      "slug": "zp"
+    },
+    {
+      "id": 34452,
+      "name": "GH",
+      "slug": "gh"
+    },
+    {
+      "id": 34459,
+      "name": "SD",
+      "slug": "sd"
+    },
+    {
+      "id": 34466,
+      "name": "QG",
+      "slug": "qg"
+    },
+    {
+      "id": 34473,
+      "name": "YN",
+      "slug": "yn"
+    },
+    {
+      "id": 34480,
+      "name": "CG",
+      "slug": "cg"
+    },
+    {
+      "id": 34487,
+      "name": "LX",
+      "slug": "lx"
+    },
+    {
+      "id": 34494,
+      "name": "RSZ",
+      "slug": "rsz"
+    },
+    {
+      "id": 34501,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 34508,
+      "name": "ADV",
+      "slug": "adv"
+    },
+    {
+      "id": 34515,
+      "name": "TZ",
+      "slug": "tz"
+    },
+    {
+      "id": 34522,
+      "name": "LH",
+      "slug": "lh"
+    },
+    {
+      "id": 34529,
+      "name": "TTX",
+      "slug": "ttx"
+    },
+    {
+      "id": 34536,
+      "name": "TK",
+      "slug": "tk"
+    },
+    {
+      "id": 34543,
+      "name": "JCH",
+      "slug": "jch"
+    },
+    {
+      "id": 34550,
+      "name": "V11",
+      "slug": "v11"
+    },
+    {
+      "id": 34557,
+      "name": "WLA",
+      "slug": "wla"
+    },
+    {
+      "id": 34564,
+      "name": "SH",
+      "slug": "sh"
+    },
+    {
+      "id": 34571,
+      "name": "M1",
+      "slug": "m1"
+    },
+    {
+      "id": 34890,
+      "name": "INOXCVA",
+      "slug": "inoxcva"
+    },
+    {
+      "id": 35137,
+      "name": "ZROX EV, INC.",
+      "slug": "zrox-ev-inc"
+    },
+    {
+      "id": 36074,
+      "name": "BoxHouse",
+      "slug": "boxhouse"
+    },
+    {
+      "id": 36676,
+      "name": "Calinox",
+      "slug": "calinox"
+    },
+    {
+      "id": 38004,
+      "name": "Foxlink",
+      "slug": "foxlink"
+    },
+    {
+      "id": 38171,
+      "name": "KnoxDrops",
+      "slug": "knoxdrops"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3253,
+  "name": "S&S CYCLE",
+  "slug": "s-s-cycle",
+  "logo": "logos/s-s-cycle.svg",
+  "models": [
+    {
+      "id": 7390,
+      "name": "S&S Cycle",
+      "slug": "s-s-cycle"
+    }
+  ]
+}

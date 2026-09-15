@@ -1,0 +1,13 @@
+{
+  "id": 11462,
+  "name": "ELEVATION PARK",
+  "slug": "elevation-park",
+  "logo": "logos/elevation-park.svg",
+  "models": [
+    {
+      "id": 29647,
+      "name": "ELEVATION PARK",
+      "slug": "elevation-park"
+    }
+  ]
+}

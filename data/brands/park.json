@@ -1,0 +1,203 @@
+{
+  "id": 11714,
+  "name": "PARK",
+  "slug": "park",
+  "logo": "logos/park.svg",
+  "models": [
+    {
+      "id": 4042,
+      "name": "Dutch Park Homes",
+      "slug": "dutch-park-homes"
+    },
+    {
+      "id": 5300,
+      "name": "Enclosed Trailer",
+      "slug": "enclosed-trailer"
+    },
+    {
+      "id": 6313,
+      "name": "North park Manufacturing",
+      "slug": "north-park-manufacturing"
+    },
+    {
+      "id": 6380,
+      "name": "Park City Chopper",
+      "slug": "park-city-chopper"
+    },
+    {
+      "id": 6382,
+      "name": "Park Liner",
+      "slug": "park-liner"
+    },
+    {
+      "id": 6390,
+      "name": "Parker Brothers Chopper",
+      "slug": "parker-brothers-chopper"
+    },
+    {
+      "id": 6394,
+      "name": "Parker Trailers",
+      "slug": "parker-trailers"
+    },
+    {
+      "id": 6397,
+      "name": "Parker Utility Trailer",
+      "slug": "parker-utility-trailer"
+    },
+    {
+      "id": 8093,
+      "name": "SJ PARK MODELS",
+      "slug": "sj-park-models"
+    },
+    {
+      "id": 8140,
+      "name": "Woodland Park Inc Trailer",
+      "slug": "woodland-park-inc-trailer"
+    },
+    {
+      "id": 15312,
+      "name": "Parkview Mansions",
+      "slug": "parkview-mansions"
+    },
+    {
+      "id": 17715,
+      "name": "Park Models Manufacturing Inc",
+      "slug": "park-models-manufacturing-inc"
+    },
+    {
+      "id": 17914,
+      "name": "New Generation Park Model Inc",
+      "slug": "new-generation-park-model-inc"
+    },
+    {
+      "id": 19572,
+      "name": "ParkWest Industries, Inc.",
+      "slug": "parkwest-industries-inc"
+    },
+    {
+      "id": 20451,
+      "name": "Recreational Vehicle",
+      "slug": "recreational-vehicle"
+    },
+    {
+      "id": 21049,
+      "name": "Duca",
+      "slug": "duca"
+    },
+    {
+      "id": 21256,
+      "name": "Parklane Enterprises Inc Trailer",
+      "slug": "parklane-enterprises-inc-trailer"
+    },
+    {
+      "id": 21620,
+      "name": "Grimes-Parker IND Inc.",
+      "slug": "grimes-parker-ind-inc"
+    },
+    {
+      "id": 21676,
+      "name": "Cedar Crest Park Homes Inc",
+      "slug": "cedar-crest-park-homes-inc"
+    },
+    {
+      "id": 22264,
+      "name": "Highlander Park Homes",
+      "slug": "highlander-park-homes"
+    },
+    {
+      "id": 22966,
+      "name": "Park N' Ride Trailers",
+      "slug": "park-n-ride-trailers"
+    },
+    {
+      "id": 23162,
+      "name": "Parkwood Homes, Inc.",
+      "slug": "parkwood-homes-inc"
+    },
+    {
+      "id": 24477,
+      "name": "Fleetwood Enterprises, Inc. (Park Models)",
+      "slug": "fleetwood-enterprises-inc-park-models"
+    },
+    {
+      "id": 25744,
+      "name": "Spark Intermodal Equipment Inc.",
+      "slug": "spark-intermodal-equipment-inc"
+    },
+    {
+      "id": 27100,
+      "name": "SPARK",
+      "slug": "spark"
+    },
+    {
+      "id": 27362,
+      "name": "Heritage Park Models",
+      "slug": "heritage-park-models"
+    },
+    {
+      "id": 28318,
+      "name": "FRUITLAND PARK TRAILERS",
+      "slug": "fruitland-park-trailers"
+    },
+    {
+      "id": 28489,
+      "name": "Custom Design Park Model Homes",
+      "slug": "custom-design-park-model-homes"
+    },
+    {
+      "id": 29209,
+      "name": "ECLIPSE PARK MODEL",
+      "slug": "eclipse-park-model"
+    },
+    {
+      "id": 29647,
+      "name": "ELEVATION PARK",
+      "slug": "elevation-park"
+    },
+    {
+      "id": 30290,
+      "name": "PARK",
+      "slug": "park"
+    },
+    {
+      "id": 32013,
+      "name": "Parker County Trailer Co.",
+      "slug": "parker-county-trailer-co"
+    },
+    {
+      "id": 32256,
+      "name": "Park Model RV",
+      "slug": "park-model-rv"
+    },
+    {
+      "id": 33788,
+      "name": "PARK COTTAGES",
+      "slug": "park-cottages"
+    },
+    {
+      "id": 34013,
+      "name": "SPARK SHOP LLC",
+      "slug": "spark-shop-llc"
+    },
+    {
+      "id": 34273,
+      "name": "Park Made/RV Trailer",
+      "slug": "park-made-rv-trailer"
+    },
+    {
+      "id": 35235,
+      "name": "Dutch Park",
+      "slug": "dutch-park"
+    },
+    {
+      "id": 35249,
+      "name": "PARKER",
+      "slug": "parker"
+    },
+    {
+      "id": 38029,
+      "name": "Sparks Trailer",
+      "slug": "sparks-trailer"
+    }
+  ]
+}

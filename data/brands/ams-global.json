@@ -1,0 +1,13 @@
+{
+  "id": 822,
+  "name": "AMS GLOBAL",
+  "slug": "ams-global",
+  "logo": "logos/ams-global.svg",
+  "models": [
+    {
+      "id": 3992,
+      "name": "AMS Global",
+      "slug": "ams-global"
+    }
+  ]
+}

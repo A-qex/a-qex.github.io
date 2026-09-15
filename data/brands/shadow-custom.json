@@ -1,0 +1,13 @@
+{
+  "id": 6027,
+  "name": "SHADOW CUSTOM",
+  "slug": "shadow-custom",
+  "logo": "logos/shadow-custom.svg",
+  "models": [
+    {
+      "id": 15799,
+      "name": "Shadow Custom Trailer",
+      "slug": "shadow-custom-trailer"
+    }
+  ]
+}

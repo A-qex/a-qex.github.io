@@ -1,0 +1,18 @@
+{
+  "id": 8267,
+  "name": "D HART DESIGNS INC",
+  "slug": "d-hart-designs-inc",
+  "logo": "logos/d-hart-designs-inc.svg",
+  "models": [
+    {
+      "id": 22010,
+      "name": "Canoe Trailer",
+      "slug": "canoe-trailer"
+    },
+    {
+      "id": 22011,
+      "name": "Kayak Trailer",
+      "slug": "kayak-trailer"
+    }
+  ]
+}

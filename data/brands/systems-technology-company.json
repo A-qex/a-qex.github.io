@@ -1,0 +1,13 @@
+{
+  "id": 5930,
+  "name": "SYSTEMS TECHNOLOGY COMPANY",
+  "slug": "systems-technology-company",
+  "logo": "logos/systems-technology-company.svg",
+  "models": [
+    {
+      "id": 15600,
+      "name": "Systems Technology Company",
+      "slug": "systems-technology-company"
+    }
+  ]
+}

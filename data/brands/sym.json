@@ -1,0 +1,163 @@
+{
+  "id": 3122,
+  "name": "SYM",
+  "slug": "sym",
+  "logo": "logos/sym.svg",
+  "models": [
+    {
+      "id": 7206,
+      "name": "SANYANG",
+      "slug": "sanyang"
+    },
+    {
+      "id": 10379,
+      "name": "Base",
+      "slug": "base"
+    },
+    {
+      "id": 10380,
+      "name": "Tour",
+      "slug": "tour"
+    },
+    {
+      "id": 10446,
+      "name": "MIO 50",
+      "slug": "mio-50"
+    },
+    {
+      "id": 10447,
+      "name": "JET 50",
+      "slug": "jet-50"
+    },
+    {
+      "id": 10449,
+      "name": "SYMBA",
+      "slug": "symba"
+    },
+    {
+      "id": 10450,
+      "name": "RV 200",
+      "slug": "rv-200"
+    },
+    {
+      "id": 10451,
+      "name": "HD200",
+      "slug": "hd200"
+    },
+    {
+      "id": 10452,
+      "name": "CITYCOM 300i",
+      "slug": "citycom-300i"
+    },
+    {
+      "id": 10453,
+      "name": "WOLF CLASSIC 150",
+      "slug": "wolf-classic-150"
+    },
+    {
+      "id": 10454,
+      "name": "T2 250i (SYMFIGHTER)",
+      "slug": "t2-250i-symfighter"
+    },
+    {
+      "id": 10456,
+      "name": "LANCE CALI CLASSIC/LANCE HAVANA CLASSIC/LANCE PCH/LANCE CABO/LANCE SOHO 50",
+      "slug": "lance-cali-classic-lance-havana-classic-lance-pch-lance-cabo-lance-soho-50"
+    },
+    {
+      "id": 10457,
+      "name": "FIDDLE II / LANCE CALI CLASSIC/LANCE HAVANA CLASSIC/LANCE PCH/LANCE CABO 125",
+      "slug": "fiddle-ii-lance-cali-classic-lance-havana-classic-lance-pch-lance-cabo-125"
+    },
+    {
+      "id": 10458,
+      "name": "LANCE CALI CLASSIC/LANCE HAVANA CLASSIC/LANCE PCH/LANCE CABO 150",
+      "slug": "lance-cali-classic-lance-havana-classic-lance-pch-lance-cabo-150"
+    },
+    {
+      "id": 13973,
+      "name": "FIDDLE III 200i/ LANCE CALI CLASSIC 200i/ LANCE HAVANA CLASSIC 200i/ LANCE PCH 200i/ LANCE CABO 200i",
+      "slug": "fiddle-iii-200i-lance-cali-classic-200i-lance-havana-classic-200i-lance-pch-200i-lance-cabo-200i"
+    },
+    {
+      "id": 13974,
+      "name": "CITYCOM S 300i",
+      "slug": "citycom-s-300i"
+    },
+    {
+      "id": 26451,
+      "name": "AE series",
+      "slug": "ae-series"
+    },
+    {
+      "id": 27416,
+      "name": "Symmetry Trailers",
+      "slug": "symmetry-trailers"
+    },
+    {
+      "id": 28528,
+      "name": "AJ series",
+      "slug": "aj-series"
+    },
+    {
+      "id": 28530,
+      "name": "AV series",
+      "slug": "av-series"
+    },
+    {
+      "id": 28532,
+      "name": "AY series",
+      "slug": "ay-series"
+    },
+    {
+      "id": 28534,
+      "name": "BC series",
+      "slug": "bc-series"
+    },
+    {
+      "id": 28536,
+      "name": "FS series",
+      "slug": "fs-series"
+    },
+    {
+      "id": 28538,
+      "name": "XA series",
+      "slug": "xa-series"
+    },
+    {
+      "id": 28540,
+      "name": "LL series",
+      "slug": "ll-series"
+    },
+    {
+      "id": 28542,
+      "name": "PF series",
+      "slug": "pf-series"
+    },
+    {
+      "id": 30502,
+      "name": "DS",
+      "slug": "ds"
+    },
+    {
+      "id": 31172,
+      "name": "CITYCOM",
+      "slug": "citycom"
+    },
+    {
+      "id": 31173,
+      "name": "FIDDLE",
+      "slug": "fiddle"
+    },
+    {
+      "id": 31174,
+      "name": "JET",
+      "slug": "jet"
+    },
+    {
+      "id": 31175,
+      "name": "MIO",
+      "slug": "mio"
+    }
+  ]
+}

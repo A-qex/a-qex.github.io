@@ -1,0 +1,13 @@
+{
+  "id": 3970,
+  "name": "C&B QUALITY TRAILER WORKS",
+  "slug": "c-b-quality-trailer-works",
+  "logo": "logos/c-b-quality-trailer-works.svg",
+  "models": [
+    {
+      "id": 4417,
+      "name": "CBQT",
+      "slug": "cbqt"
+    }
+  ]
+}

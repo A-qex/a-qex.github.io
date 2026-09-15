@@ -1,0 +1,13 @@
+{
+  "id": 12136,
+  "name": "STREET LIFE",
+  "slug": "street-life",
+  "logo": "logos/street-life.svg",
+  "models": [
+    {
+      "id": 31547,
+      "name": "STREET LIFE",
+      "slug": "street-life"
+    }
+  ]
+}

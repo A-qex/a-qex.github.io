@@ -1,0 +1,23 @@
+{
+  "id": 12932,
+  "name": "PSC",
+  "slug": "psc",
+  "logo": "logos/psc.svg",
+  "models": [
+    {
+      "id": 33999,
+      "name": "DOT/TC SPECIFICATION",
+      "slug": "dot-tc-specification"
+    },
+    {
+      "id": 34000,
+      "name": "NON-DOT/TC SPECIFICATION",
+      "slug": "non-dot-tc-specification"
+    },
+    {
+      "id": 34001,
+      "name": "OTHER",
+      "slug": "other"
+    }
+  ]
+}

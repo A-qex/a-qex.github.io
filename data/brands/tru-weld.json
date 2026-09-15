@@ -1,0 +1,13 @@
+{
+  "id": 5589,
+  "name": "TRU-WELD",
+  "slug": "tru-weld",
+  "logo": "logos/tru-weld.svg",
+  "models": [
+    {
+      "id": 14488,
+      "name": "Tru-Weld Trailers",
+      "slug": "tru-weld-trailers"
+    }
+  ]
+}

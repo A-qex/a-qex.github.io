@@ -1,0 +1,43 @@
+{
+  "id": 12190,
+  "name": "ENVIROTECH VEHICLES",
+  "slug": "envirotech-vehicles",
+  "logo": "logos/envirotech-vehicles.svg",
+  "models": [
+    {
+      "id": 31714,
+      "name": "J1",
+      "slug": "j1"
+    },
+    {
+      "id": 31715,
+      "name": "J1-C",
+      "slug": "j1-c"
+    },
+    {
+      "id": 31716,
+      "name": "J1-D",
+      "slug": "j1-d"
+    },
+    {
+      "id": 31727,
+      "name": "J2",
+      "slug": "j2"
+    },
+    {
+      "id": 31728,
+      "name": "J2-C",
+      "slug": "j2-c"
+    },
+    {
+      "id": 31729,
+      "name": "J2-D",
+      "slug": "j2-d"
+    },
+    {
+      "id": 31730,
+      "name": "J2-P",
+      "slug": "j2-p"
+    }
+  ]
+}

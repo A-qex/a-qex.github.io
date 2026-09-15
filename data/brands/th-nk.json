@@ -1,0 +1,18 @@
+{
+  "id": 1755,
+  "name": "TH!NK",
+  "slug": "th-nk",
+  "logo": "logos/th-nk.svg",
+  "models": [
+    {
+      "id": 5179,
+      "name": "Neighbor",
+      "slug": "neighbor"
+    },
+    {
+      "id": 5180,
+      "name": "City",
+      "slug": "city"
+    }
+  ]
+}

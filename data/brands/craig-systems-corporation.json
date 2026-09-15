@@ -1,0 +1,13 @@
+{
+  "id": 6010,
+  "name": "CRAIG SYSTEMS CORPORATION",
+  "slug": "craig-systems-corporation",
+  "logo": "logos/craig-systems-corporation.svg",
+  "models": [
+    {
+      "id": 15776,
+      "name": "AH64A Test Van",
+      "slug": "ah64a-test-van"
+    }
+  ]
+}

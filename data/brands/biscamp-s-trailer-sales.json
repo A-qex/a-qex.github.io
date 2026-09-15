@@ -1,0 +1,13 @@
+{
+  "id": 7312,
+  "name": "BISCAMP'S TRAILER SALES",
+  "slug": "biscamp-s-trailer-sales",
+  "logo": "logos/biscamp-s-trailer-sales.svg",
+  "models": [
+    {
+      "id": 19648,
+      "name": "Biscamp's Trailer Sales",
+      "slug": "biscamp-s-trailer-sales"
+    }
+  ]
+}

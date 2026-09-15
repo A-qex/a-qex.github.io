@@ -1,0 +1,38 @@
+{
+  "id": 4643,
+  "name": "YULE",
+  "slug": "yule",
+  "logo": "logos/yule.svg",
+  "models": [
+    {
+      "id": 9842,
+      "name": "2 Passenger",
+      "slug": "2-passenger"
+    },
+    {
+      "id": 27033,
+      "name": "4 Passenger",
+      "slug": "4-passenger"
+    },
+    {
+      "id": 27034,
+      "name": "6 Passenger",
+      "slug": "6-passenger"
+    },
+    {
+      "id": 32449,
+      "name": "YLS50EG",
+      "slug": "yls50eg"
+    },
+    {
+      "id": 32450,
+      "name": "YLR50EG",
+      "slug": "ylr50eg"
+    },
+    {
+      "id": 32451,
+      "name": "YLR40ELG",
+      "slug": "ylr40elg"
+    }
+  ]
+}

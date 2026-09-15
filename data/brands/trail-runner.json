@@ -1,0 +1,13 @@
+{
+  "id": 11556,
+  "name": "TRAIL RUNNER",
+  "slug": "trail-runner",
+  "logo": "logos/trail-runner.svg",
+  "models": [
+    {
+      "id": 29852,
+      "name": "Trail Runner",
+      "slug": "trail-runner"
+    }
+  ]
+}

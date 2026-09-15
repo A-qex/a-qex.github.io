@@ -1,0 +1,43 @@
+{
+  "id": 2879,
+  "name": "PLOT USA INC (ZERO ENGINEERING)",
+  "slug": "plot-usa-inc-zero-engineering",
+  "logo": "logos/plot-usa-inc-zero-engineering.svg",
+  "models": [
+    {
+      "id": 6823,
+      "name": "T5",
+      "slug": "t5"
+    },
+    {
+      "id": 6824,
+      "name": "T6",
+      "slug": "t6"
+    },
+    {
+      "id": 6826,
+      "name": "T7",
+      "slug": "t7"
+    },
+    {
+      "id": 6827,
+      "name": "T8",
+      "slug": "t8"
+    },
+    {
+      "id": 6828,
+      "name": "T5A",
+      "slug": "t5a"
+    },
+    {
+      "id": 6829,
+      "name": "T6A",
+      "slug": "t6a"
+    },
+    {
+      "id": 23361,
+      "name": "Plot USA Inc.",
+      "slug": "plot-usa-inc"
+    }
+  ]
+}

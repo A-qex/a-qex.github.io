@@ -1,0 +1,13 @@
+{
+  "id": 6144,
+  "name": "DUNCAN SUPPLY COMPANY",
+  "slug": "duncan-supply-company",
+  "logo": "logos/duncan-supply-company.svg",
+  "models": [
+    {
+      "id": 16271,
+      "name": "Duncan Supply Company",
+      "slug": "duncan-supply-company"
+    }
+  ]
+}

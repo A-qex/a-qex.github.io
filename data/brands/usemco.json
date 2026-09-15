@@ -1,0 +1,13 @@
+{
+  "id": 9070,
+  "name": "USEMCO",
+  "slug": "usemco",
+  "logo": "logos/usemco.svg",
+  "models": [
+    {
+      "id": 23299,
+      "name": "USEMCO",
+      "slug": "usemco"
+    }
+  ]
+}

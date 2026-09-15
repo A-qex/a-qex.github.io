@@ -1,0 +1,13 @@
+{
+  "id": 10459,
+  "name": "ROVING PONY CAMPERS",
+  "slug": "roving-pony-campers",
+  "logo": "logos/roving-pony-campers.svg",
+  "models": [
+    {
+      "id": 27568,
+      "name": "Roving Pony Campers",
+      "slug": "roving-pony-campers"
+    }
+  ]
+}

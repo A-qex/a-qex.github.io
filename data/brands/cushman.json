@@ -1,0 +1,28 @@
+{
+  "id": 7079,
+  "name": "CUSHMAN",
+  "slug": "cushman",
+  "logo": "logos/cushman.svg",
+  "models": [
+    {
+      "id": 23635,
+      "name": "Haulster",
+      "slug": "haulster"
+    },
+    {
+      "id": 26512,
+      "name": "Cushman",
+      "slug": "cushman"
+    },
+    {
+      "id": 38448,
+      "name": "Hauler Pro",
+      "slug": "hauler-pro"
+    },
+    {
+      "id": 38449,
+      "name": "Hauler XL",
+      "slug": "hauler-xl"
+    }
+  ]
+}

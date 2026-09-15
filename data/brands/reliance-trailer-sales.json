@@ -1,0 +1,13 @@
+{
+  "id": 2797,
+  "name": "RELIANCE TRAILER SALES",
+  "slug": "reliance-trailer-sales",
+  "logo": "logos/reliance-trailer-sales.svg",
+  "models": [
+    {
+      "id": 6738,
+      "name": "Reliance Trailer Sales, LLC",
+      "slug": "reliance-trailer-sales-llc"
+    }
+  ]
+}

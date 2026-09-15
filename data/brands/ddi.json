@@ -1,0 +1,63 @@
+{
+  "id": 4046,
+  "name": "DDI",
+  "slug": "ddi",
+  "logo": "logos/ddi.svg",
+  "models": [
+    {
+      "id": 4188,
+      "name": "Fast Eddie's Customs and Classics",
+      "slug": "fast-eddie-s-customs-and-classics"
+    },
+    {
+      "id": 4811,
+      "name": "EDDIE ENGLISH COMPANY, INC.",
+      "slug": "eddie-english-company-inc"
+    },
+    {
+      "id": 8715,
+      "name": "DDI",
+      "slug": "ddi"
+    },
+    {
+      "id": 16190,
+      "name": "EDDIE INC",
+      "slug": "eddie-inc"
+    },
+    {
+      "id": 17893,
+      "name": "EDDIE TROTTA CUSTOM BIKES",
+      "slug": "eddie-trotta-custom-bikes"
+    },
+    {
+      "id": 18115,
+      "name": "GIDDINGS MACHINE COMPANY, INC.",
+      "slug": "giddings-machine-company-inc"
+    },
+    {
+      "id": 18220,
+      "name": "Dandy Dump, Inc. Trailer",
+      "slug": "dandy-dump-inc-trailer"
+    },
+    {
+      "id": 21220,
+      "name": "ODDI CYCLES",
+      "slug": "oddi-cycles"
+    },
+    {
+      "id": 21907,
+      "name": "60 Series",
+      "slug": "60-series"
+    },
+    {
+      "id": 31132,
+      "name": "Eddie Bauer",
+      "slug": "eddie-bauer"
+    },
+    {
+      "id": 32041,
+      "name": "Eddie Bauer",
+      "slug": "eddie-bauer"
+    }
+  ]
+}

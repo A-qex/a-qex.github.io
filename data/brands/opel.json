@@ -1,0 +1,48 @@
+{
+  "id": 471,
+  "name": "OPEL",
+  "slug": "opel",
+  "logo": "logos/opel.svg",
+  "models": [
+    {
+      "id": 1840,
+      "name": "Ampera",
+      "slug": "ampera"
+    },
+    {
+      "id": 4784,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 8719,
+      "name": "Opel",
+      "slug": "opel"
+    },
+    {
+      "id": 11486,
+      "name": "Sintra",
+      "slug": "sintra"
+    },
+    {
+      "id": 13975,
+      "name": "Ampera-e",
+      "slug": "ampera-e"
+    },
+    {
+      "id": 18979,
+      "name": "Ampera-e EV",
+      "slug": "ampera-e-ev"
+    },
+    {
+      "id": 28596,
+      "name": "PROPEL",
+      "slug": "propel"
+    },
+    {
+      "id": 32641,
+      "name": "Propell",
+      "slug": "propell"
+    }
+  ]
+}

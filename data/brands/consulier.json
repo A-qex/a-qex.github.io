@@ -1,0 +1,18 @@
+{
+  "id": 10249,
+  "name": "CONSULIER",
+  "slug": "consulier",
+  "logo": "logos/consulier.svg",
+  "models": [
+    {
+      "id": 14356,
+      "name": "GTP",
+      "slug": "gtp"
+    },
+    {
+      "id": 16249,
+      "name": "Vango",
+      "slug": "vango"
+    }
+  ]
+}

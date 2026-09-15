@@ -1,0 +1,13 @@
+{
+  "id": 6181,
+  "name": "ACRO TRAILER COMPANY",
+  "slug": "acro-trailer-company",
+  "logo": "logos/acro-trailer-company.svg",
+  "models": [
+    {
+      "id": 16451,
+      "name": "Acro Trailer Company",
+      "slug": "acro-trailer-company"
+    }
+  ]
+}

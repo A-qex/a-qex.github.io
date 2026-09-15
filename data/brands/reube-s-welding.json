@@ -1,0 +1,13 @@
+{
+  "id": 9601,
+  "name": "REUBE'S WELDING",
+  "slug": "reube-s-welding",
+  "logo": "logos/reube-s-welding.svg",
+  "models": [
+    {
+      "id": 24050,
+      "name": "Reube's Welding",
+      "slug": "reube-s-welding"
+    }
+  ]
+}

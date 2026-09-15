@@ -1,0 +1,13 @@
+{
+  "id": 7567,
+  "name": "BARCO INDUSTRIAL SUPPLY",
+  "slug": "barco-industrial-supply",
+  "logo": "logos/barco-industrial-supply.svg",
+  "models": [
+    {
+      "id": 20492,
+      "name": "BARCO Industrial Supply",
+      "slug": "barco-industrial-supply"
+    }
+  ]
+}

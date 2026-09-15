@@ -1,0 +1,13 @@
+{
+  "id": 6034,
+  "name": "WILLIAM CLARK",
+  "slug": "william-clark",
+  "logo": "logos/william-clark.svg",
+  "models": [
+    {
+      "id": 15809,
+      "name": "William Clark",
+      "slug": "william-clark"
+    }
+  ]
+}

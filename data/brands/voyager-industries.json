@@ -1,0 +1,13 @@
+{
+  "id": 4649,
+  "name": "VOYAGER INDUSTRIES",
+  "slug": "voyager-industries",
+  "logo": "logos/voyager-industries.svg",
+  "models": [
+    {
+      "id": 9862,
+      "name": "Voyager Industries",
+      "slug": "voyager-industries"
+    }
+  ]
+}

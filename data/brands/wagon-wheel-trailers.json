@@ -1,0 +1,13 @@
+{
+  "id": 5262,
+  "name": "WAGON WHEEL TRAILERS",
+  "slug": "wagon-wheel-trailers",
+  "logo": "logos/wagon-wheel-trailers.svg",
+  "models": [
+    {
+      "id": 13336,
+      "name": "Wagon Wheel Trailers",
+      "slug": "wagon-wheel-trailers"
+    }
+  ]
+}

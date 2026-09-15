@@ -1,0 +1,13 @@
+{
+  "id": 12647,
+  "name": "BUILTWARE",
+  "slug": "builtware",
+  "logo": "logos/builtware.svg",
+  "models": [
+    {
+      "id": 33182,
+      "name": "Builtware",
+      "slug": "builtware"
+    }
+  ]
+}

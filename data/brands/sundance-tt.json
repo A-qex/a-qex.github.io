@@ -1,0 +1,13 @@
+{
+  "id": 11565,
+  "name": "SUNDANCE TT",
+  "slug": "sundance-tt",
+  "logo": "logos/sundance-tt.svg",
+  "models": [
+    {
+      "id": 6072,
+      "name": "Sundance TT",
+      "slug": "sundance-tt"
+    }
+  ]
+}

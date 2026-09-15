@@ -1,0 +1,18 @@
+{
+  "id": 4709,
+  "name": "AMD",
+  "slug": "amd",
+  "logo": "logos/amd.svg",
+  "models": [
+    {
+      "id": 9977,
+      "name": "Ranger X",
+      "slug": "ranger-x"
+    },
+    {
+      "id": 26567,
+      "name": "F350A",
+      "slug": "f350a"
+    }
+  ]
+}

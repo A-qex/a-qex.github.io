@@ -1,0 +1,103 @@
+{
+  "id": 5911,
+  "name": "OVERLAND",
+  "slug": "overland",
+  "logo": "logos/overland.svg",
+  "models": [
+    {
+      "id": 6314,
+      "name": "Overland Tank",
+      "slug": "overland-tank"
+    },
+    {
+      "id": 9843,
+      "name": "Vintage Overland LLC",
+      "slug": "vintage-overland-llc"
+    },
+    {
+      "id": 15387,
+      "name": "Spray Force Mfg. Inc",
+      "slug": "spray-force-mfg-inc"
+    },
+    {
+      "id": 23620,
+      "name": "Overland R.V. Depot",
+      "slug": "overland-r-v-depot"
+    },
+    {
+      "id": 28844,
+      "name": "Summit",
+      "slug": "summit"
+    },
+    {
+      "id": 28912,
+      "name": "OVERLAND NORTH AMERICA",
+      "slug": "overland-north-america"
+    },
+    {
+      "id": 29197,
+      "name": "RUPP OVERLAND CAMPERS, LLC",
+      "slug": "rupp-overland-campers-llc"
+    },
+    {
+      "id": 29715,
+      "name": "Porter Overland LLC",
+      "slug": "porter-overland-llc"
+    },
+    {
+      "id": 30430,
+      "name": "BIVOUAC OVERLAND",
+      "slug": "bivouac-overland"
+    },
+    {
+      "id": 30614,
+      "name": "TERRAROVER OVERLAND COMPANY",
+      "slug": "terrarover-overland-company"
+    },
+    {
+      "id": 31533,
+      "name": "ADDAX Overland LLC",
+      "slug": "addax-overland-llc"
+    },
+    {
+      "id": 32454,
+      "name": "Athens Overland",
+      "slug": "athens-overland"
+    },
+    {
+      "id": 33825,
+      "name": "PIKE OVERLAND LLC",
+      "slug": "pike-overland-llc"
+    },
+    {
+      "id": 34810,
+      "name": "OVERLAND VEHICLE SYSTEMS",
+      "slug": "overland-vehicle-systems"
+    },
+    {
+      "id": 34899,
+      "name": "WARHORSE OVERLAND",
+      "slug": "warhorse-overland"
+    },
+    {
+      "id": 35290,
+      "name": "Overland",
+      "slug": "overland"
+    },
+    {
+      "id": 36061,
+      "name": "Lyford Overland",
+      "slug": "lyford-overland"
+    },
+    {
+      "id": 36097,
+      "name": "Approach",
+      "slug": "approach"
+    },
+    {
+      "id": 37276,
+      "name": "The Basecamp",
+      "slug": "the-basecamp"
+    }
+  ]
+}

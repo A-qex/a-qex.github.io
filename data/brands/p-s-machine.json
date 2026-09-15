@@ -1,0 +1,13 @@
+{
+  "id": 2506,
+  "name": "P & S MACHINE",
+  "slug": "p-s-machine",
+  "logo": "logos/p-s-machine.svg",
+  "models": [
+    {
+      "id": 6330,
+      "name": "P & S Machine",
+      "slug": "p-s-machine"
+    }
+  ]
+}

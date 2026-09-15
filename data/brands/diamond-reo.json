@@ -1,0 +1,58 @@
+{
+  "id": 7459,
+  "name": "DIAMOND REO",
+  "slug": "diamond-reo",
+  "logo": "logos/diamond-reo.svg",
+  "models": [
+    {
+      "id": 19859,
+      "name": "C11664DB",
+      "slug": "c11664db"
+    },
+    {
+      "id": 19860,
+      "name": "C11664DBT",
+      "slug": "c11664dbt"
+    },
+    {
+      "id": 19861,
+      "name": "C11664DFT",
+      "slug": "c11664dft"
+    },
+    {
+      "id": 19862,
+      "name": "C11664DF",
+      "slug": "c11664df"
+    },
+    {
+      "id": 19863,
+      "name": "C11666DB",
+      "slug": "c11666db"
+    },
+    {
+      "id": 19864,
+      "name": "C12064DB",
+      "slug": "c12064db"
+    },
+    {
+      "id": 19865,
+      "name": "C12064DBT",
+      "slug": "c12064dbt"
+    },
+    {
+      "id": 19866,
+      "name": "C12066DB",
+      "slug": "c12066db"
+    },
+    {
+      "id": 19867,
+      "name": "C12042DB",
+      "slug": "c12042db"
+    },
+    {
+      "id": 19868,
+      "name": "C11642DB",
+      "slug": "c11642db"
+    }
+  ]
+}

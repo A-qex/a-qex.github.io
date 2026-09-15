@@ -1,0 +1,13 @@
+{
+  "id": 1081,
+  "name": "BRYANT TRAILERS",
+  "slug": "bryant-trailers",
+  "logo": "logos/bryant-trailers.svg",
+  "models": [
+    {
+      "id": 4360,
+      "name": "Bryant Trailers",
+      "slug": "bryant-trailers"
+    }
+  ]
+}

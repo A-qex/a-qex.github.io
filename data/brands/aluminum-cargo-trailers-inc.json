@@ -1,0 +1,13 @@
+{
+  "id": 6467,
+  "name": "ALUMINUM CARGO TRAILERS INC",
+  "slug": "aluminum-cargo-trailers-inc",
+  "logo": "logos/aluminum-cargo-trailers-inc.svg",
+  "models": [
+    {
+      "id": 17770,
+      "name": "Aluminum Cargo Trailers Inc",
+      "slug": "aluminum-cargo-trailers-inc"
+    }
+  ]
+}

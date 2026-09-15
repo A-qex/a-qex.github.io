@@ -1,0 +1,13 @@
+{
+  "id": 7582,
+  "name": "CHOPPERS ONLY",
+  "slug": "choppers-only",
+  "logo": "logos/choppers-only.svg",
+  "models": [
+    {
+      "id": 20517,
+      "name": "Choppers Only",
+      "slug": "choppers-only"
+    }
+  ]
+}

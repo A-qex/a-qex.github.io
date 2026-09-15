@@ -1,0 +1,13 @@
+{
+  "id": 13732,
+  "name": "SPARTAN MANUFACTURING",
+  "slug": "spartan-manufacturing",
+  "logo": "logos/spartan-manufacturing.svg",
+  "models": [
+    {
+      "id": 36698,
+      "name": "Spartan Manufacturing",
+      "slug": "spartan-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6572,
+  "name": "AERO FLITE",
+  "slug": "aero-flite",
+  "logo": "logos/aero-flite.svg",
+  "models": [
+    {
+      "id": 17901,
+      "name": "Aero Flite",
+      "slug": "aero-flite"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14022,
+  "name": "DELHI 15 CONCESSION",
+  "slug": "delhi-15-concession",
+  "logo": "logos/delhi-15-concession.svg",
+  "models": [
+    {
+      "id": 37623,
+      "name": "Delhi 15 Concession",
+      "slug": "delhi-15-concession"
+    }
+  ]
+}

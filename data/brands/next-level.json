@@ -1,0 +1,18 @@
+{
+  "id": 12461,
+  "name": "NEXT LEVEL",
+  "slug": "next-level",
+  "logo": "logos/next-level.svg",
+  "models": [
+    {
+      "id": 32455,
+      "name": "Next Level",
+      "slug": "next-level"
+    },
+    {
+      "id": 34006,
+      "name": "NEXT LEVEL",
+      "slug": "next-level"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 670,
+  "name": "D & D REPAIR AND FABRICATION",
+  "slug": "d-d-repair-and-fabrication",
+  "logo": "logos/d-d-repair-and-fabrication.svg",
+  "models": [
+    {
+      "id": 3746,
+      "name": "D & D Repair and Fabrication",
+      "slug": "d-d-repair-and-fabrication"
+    }
+  ]
+}

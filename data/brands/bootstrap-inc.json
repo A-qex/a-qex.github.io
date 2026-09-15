@@ -1,0 +1,13 @@
+{
+  "id": 7400,
+  "name": "BOOTSTRAP INC",
+  "slug": "bootstrap-inc",
+  "logo": "logos/bootstrap-inc.svg",
+  "models": [
+    {
+      "id": 35550,
+      "name": "Bootstrap",
+      "slug": "bootstrap"
+    }
+  ]
+}

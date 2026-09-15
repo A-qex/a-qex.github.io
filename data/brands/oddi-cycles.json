@@ -1,0 +1,13 @@
+{
+  "id": 7935,
+  "name": "ODDI CYCLES",
+  "slug": "oddi-cycles",
+  "logo": "logos/oddi-cycles.svg",
+  "models": [
+    {
+      "id": 21220,
+      "name": "ODDI CYCLES",
+      "slug": "oddi-cycles"
+    }
+  ]
+}

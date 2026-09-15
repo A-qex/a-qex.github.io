@@ -1,0 +1,23 @@
+{
+  "id": 8479,
+  "name": "T-TRIKE",
+  "slug": "t-trike",
+  "logo": "logos/t-trike.svg",
+  "models": [
+    {
+      "id": 17986,
+      "name": "CLEVELAND T-TRIKE MANUFACTURING, INC.",
+      "slug": "cleveland-t-trike-manufacturing-inc"
+    },
+    {
+      "id": 22412,
+      "name": "T-Bucket",
+      "slug": "t-bucket"
+    },
+    {
+      "id": 26985,
+      "name": "T-Bucket",
+      "slug": "t-bucket"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 781,
+  "name": "ACTION SIGNS AND BILLBOARDS",
+  "slug": "action-signs-and-billboards",
+  "logo": "logos/action-signs-and-billboards.svg",
+  "models": [
+    {
+      "id": 3948,
+      "name": "Action Signs and Billboards",
+      "slug": "action-signs-and-billboards"
+    }
+  ]
+}

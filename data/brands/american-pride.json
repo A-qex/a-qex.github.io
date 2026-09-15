@@ -1,0 +1,18 @@
+{
+  "id": 7191,
+  "name": "AMERICAN PRIDE",
+  "slug": "american-pride",
+  "logo": "logos/american-pride.svg",
+  "models": [
+    {
+      "id": 19286,
+      "name": "American Pride",
+      "slug": "american-pride"
+    },
+    {
+      "id": 29621,
+      "name": "American Pride Trailers",
+      "slug": "american-pride-trailers"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 4324,
+  "name": "NUKO INDUSTRIES",
+  "slug": "nuko-industries",
+  "logo": "logos/nuko-industries.svg",
+  "models": [
+    {
+      "id": 9125,
+      "name": "Alpine",
+      "slug": "alpine"
+    },
+    {
+      "id": 17383,
+      "name": "Aspen",
+      "slug": "aspen"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10817,
+  "name": "SYNER-G",
+  "slug": "syner-g",
+  "logo": "logos/syner-g.svg",
+  "models": [
+    {
+      "id": 28351,
+      "name": "SYNER-G",
+      "slug": "syner-g"
+    }
+  ]
+}

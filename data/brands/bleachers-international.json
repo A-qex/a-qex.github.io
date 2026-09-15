@@ -1,0 +1,13 @@
+{
+  "id": 10053,
+  "name": "BLEACHERS INTERNATIONAL",
+  "slug": "bleachers-international",
+  "logo": "logos/bleachers-international.svg",
+  "models": [
+    {
+      "id": 25991,
+      "name": "Bleachers International",
+      "slug": "bleachers-international"
+    }
+  ]
+}

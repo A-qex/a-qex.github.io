@@ -1,0 +1,13 @@
+{
+  "id": 10723,
+  "name": "PFS TRAILERS",
+  "slug": "pfs-trailers",
+  "logo": "logos/pfs-trailers.svg",
+  "models": [
+    {
+      "id": 28167,
+      "name": "PFS TRAILERS",
+      "slug": "pfs-trailers"
+    }
+  ]
+}

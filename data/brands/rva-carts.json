@@ -1,0 +1,13 @@
+{
+  "id": 11036,
+  "name": "RVA CARTS",
+  "slug": "rva-carts",
+  "logo": "logos/rva-carts.svg",
+  "models": [
+    {
+      "id": 28815,
+      "name": "RVA CARTS",
+      "slug": "rva-carts"
+    }
+  ]
+}

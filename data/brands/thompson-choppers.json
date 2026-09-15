@@ -1,0 +1,18 @@
+{
+  "id": 3411,
+  "name": "THOMPSON CHOPPERS",
+  "slug": "thompson-choppers",
+  "logo": "logos/thompson-choppers.svg",
+  "models": [
+    {
+      "id": 7696,
+      "name": "Thompson Choppers",
+      "slug": "thompson-choppers"
+    },
+    {
+      "id": 17759,
+      "name": "THOMPSON CHOPPERS INC",
+      "slug": "thompson-choppers-inc"
+    }
+  ]
+}

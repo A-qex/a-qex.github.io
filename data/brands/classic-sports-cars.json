@@ -1,0 +1,23 @@
+{
+  "id": 9572,
+  "name": "CLASSIC SPORTS CARS",
+  "slug": "classic-sports-cars",
+  "logo": "logos/classic-sports-cars.svg",
+  "models": [
+    {
+      "id": 23880,
+      "name": "XC-53",
+      "slug": "xc-53"
+    },
+    {
+      "id": 23881,
+      "name": "MIGI",
+      "slug": "migi"
+    },
+    {
+      "id": 23882,
+      "name": "OTHER",
+      "slug": "other"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3213,
+  "name": "SFC INDUSTRIES",
+  "slug": "sfc-industries",
+  "logo": "logos/sfc-industries.svg",
+  "models": [
+    {
+      "id": 7317,
+      "name": "SFC Industries",
+      "slug": "sfc-industries"
+    }
+  ]
+}

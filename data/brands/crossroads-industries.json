@@ -1,0 +1,13 @@
+{
+  "id": 9552,
+  "name": "CROSSROADS INDUSTRIES",
+  "slug": "crossroads-industries",
+  "logo": "logos/crossroads-industries.svg",
+  "models": [
+    {
+      "id": 23860,
+      "name": "Crossroads Industries",
+      "slug": "crossroads-industries"
+    }
+  ]
+}

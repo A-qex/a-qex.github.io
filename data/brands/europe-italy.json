@@ -1,0 +1,48 @@
+{
+  "id": 10407,
+  "name": "EUROPE - ITALY",
+  "slug": "europe-italy",
+  "logo": "logos/europe-italy.svg",
+  "models": [
+    {
+      "id": 27459,
+      "name": "RS500R",
+      "slug": "rs500r"
+    },
+    {
+      "id": 27460,
+      "name": "SD650T",
+      "slug": "sd650t"
+    },
+    {
+      "id": 27461,
+      "name": "SD650X",
+      "slug": "sd650x"
+    },
+    {
+      "id": 27462,
+      "name": "RS300R",
+      "slug": "rs300r"
+    },
+    {
+      "id": 27463,
+      "name": "GRAN MILANO",
+      "slug": "gran-milano"
+    },
+    {
+      "id": 27464,
+      "name": "SM500R",
+      "slug": "sm500r"
+    },
+    {
+      "id": 27465,
+      "name": "SIX DAYS",
+      "slug": "six-days"
+    },
+    {
+      "id": 27466,
+      "name": "GRAN MILANO  OUTLAW",
+      "slug": "gran-milano-outlaw"
+    }
+  ]
+}

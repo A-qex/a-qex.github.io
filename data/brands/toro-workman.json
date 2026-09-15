@@ -1,0 +1,13 @@
+{
+  "id": 13702,
+  "name": "TORO WORKMAN",
+  "slug": "toro-workman",
+  "logo": "logos/toro-workman.svg",
+  "models": [
+    {
+      "id": 36582,
+      "name": "UTX",
+      "slug": "utx"
+    }
+  ]
+}

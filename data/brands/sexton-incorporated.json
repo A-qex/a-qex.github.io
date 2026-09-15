@@ -1,0 +1,53 @@
+{
+  "id": 9515,
+  "name": "SEXTON INCORPORATED",
+  "slug": "sexton-incorporated",
+  "logo": "logos/sexton-incorporated.svg",
+  "models": [
+    {
+      "id": 23782,
+      "name": "Exciter",
+      "slug": "exciter"
+    },
+    {
+      "id": 23783,
+      "name": "Mutilator",
+      "slug": "mutilator"
+    },
+    {
+      "id": 23784,
+      "name": "Predator",
+      "slug": "predator"
+    },
+    {
+      "id": 23785,
+      "name": "Devastator",
+      "slug": "devastator"
+    },
+    {
+      "id": 23786,
+      "name": "Liberator",
+      "slug": "liberator"
+    },
+    {
+      "id": 23787,
+      "name": "Violator",
+      "slug": "violator"
+    },
+    {
+      "id": 23788,
+      "name": "Ravager",
+      "slug": "ravager"
+    },
+    {
+      "id": 23789,
+      "name": "Prohibitor",
+      "slug": "prohibitor"
+    },
+    {
+      "id": 23790,
+      "name": "Ripper",
+      "slug": "ripper"
+    }
+  ]
+}

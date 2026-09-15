@@ -1,0 +1,43 @@
+{
+  "id": 4658,
+  "name": "TETON INTERNATIONAL",
+  "slug": "teton-international",
+  "logo": "logos/teton-international.svg",
+  "models": [
+    {
+      "id": 9903,
+      "name": "Royal",
+      "slug": "royal"
+    },
+    {
+      "id": 9904,
+      "name": "Summit Executive",
+      "slug": "summit-executive"
+    },
+    {
+      "id": 9905,
+      "name": "Grand",
+      "slug": "grand"
+    },
+    {
+      "id": 9906,
+      "name": "Prestige",
+      "slug": "prestige"
+    },
+    {
+      "id": 9907,
+      "name": "Summit Supreme",
+      "slug": "summit-supreme"
+    },
+    {
+      "id": 9908,
+      "name": "Tradition",
+      "slug": "tradition"
+    },
+    {
+      "id": 9909,
+      "name": "Experience",
+      "slug": "experience"
+    }
+  ]
+}

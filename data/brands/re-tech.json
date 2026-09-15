@@ -1,0 +1,33 @@
+{
+  "id": 7192,
+  "name": "RE-TECH",
+  "slug": "re-tech",
+  "logo": "logos/re-tech.svg",
+  "models": [
+    {
+      "id": 19288,
+      "name": "Eliminator",
+      "slug": "eliminator"
+    },
+    {
+      "id": 19289,
+      "name": "Re- Tech Trailer",
+      "slug": "re-tech-trailer"
+    },
+    {
+      "id": 19722,
+      "name": "Magnum",
+      "slug": "magnum"
+    },
+    {
+      "id": 19723,
+      "name": "Olympian",
+      "slug": "olympian"
+    },
+    {
+      "id": 23579,
+      "name": "Fibre-Tech, Inc.",
+      "slug": "fibre-tech-inc"
+    }
+  ]
+}

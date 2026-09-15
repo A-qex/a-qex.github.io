@@ -1,0 +1,68 @@
+{
+  "id": 13070,
+  "name": "YASHIXIN",
+  "slug": "yashixin",
+  "logo": "logos/yashixin.svg",
+  "models": [
+    {
+      "id": 34633,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 34636,
+      "name": "V6",
+      "slug": "v6"
+    },
+    {
+      "id": 34642,
+      "name": "CP",
+      "slug": "cp"
+    },
+    {
+      "id": 34651,
+      "name": "Yale",
+      "slug": "yale"
+    },
+    {
+      "id": 34657,
+      "name": "Swagger",
+      "slug": "swagger"
+    },
+    {
+      "id": 34663,
+      "name": "Bumblebee",
+      "slug": "bumblebee"
+    },
+    {
+      "id": 34669,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 34675,
+      "name": "TSL",
+      "slug": "tsl"
+    },
+    {
+      "id": 34681,
+      "name": "CP4P MAX2",
+      "slug": "cp4p-max2"
+    },
+    {
+      "id": 34687,
+      "name": "HM",
+      "slug": "hm"
+    },
+    {
+      "id": 34693,
+      "name": "V8",
+      "slug": "v8"
+    },
+    {
+      "id": 34699,
+      "name": "JSQ1",
+      "slug": "jsq1"
+    }
+  ]
+}

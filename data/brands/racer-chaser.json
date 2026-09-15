@@ -1,0 +1,13 @@
+{
+  "id": 11936,
+  "name": "RACER CHASER",
+  "slug": "racer-chaser",
+  "logo": "logos/racer-chaser.svg",
+  "models": [
+    {
+      "id": 30835,
+      "name": "Racer Chaser",
+      "slug": "racer-chaser"
+    }
+  ]
+}

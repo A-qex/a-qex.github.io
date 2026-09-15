@@ -1,0 +1,13 @@
+{
+  "id": 11228,
+  "name": "TXP",
+  "slug": "txp",
+  "logo": "logos/txp.svg",
+  "models": [
+    {
+      "id": 29243,
+      "name": "TXP",
+      "slug": "txp"
+    }
+  ]
+}

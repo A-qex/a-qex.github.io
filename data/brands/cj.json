@@ -1,0 +1,48 @@
+{
+  "id": 9204,
+  "name": "CJ",
+  "slug": "cj",
+  "logo": "logos/cj.svg",
+  "models": [
+    {
+      "id": 8885,
+      "name": "CJAY TRAILERS INC.",
+      "slug": "cjay-trailers-inc"
+    },
+    {
+      "id": 18675,
+      "name": "CJ CARGO INC",
+      "slug": "cj-cargo-inc"
+    },
+    {
+      "id": 19586,
+      "name": "CJ'S TRAILERS",
+      "slug": "cj-s-trailers"
+    },
+    {
+      "id": 21926,
+      "name": "GCJ",
+      "slug": "gcj"
+    },
+    {
+      "id": 21927,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 23439,
+      "name": "CJ",
+      "slug": "cj"
+    },
+    {
+      "id": 32635,
+      "name": "CJC CUSTOMS",
+      "slug": "cjc-customs"
+    },
+    {
+      "id": 34009,
+      "name": "CJZ Custom",
+      "slug": "cjz-custom"
+    }
+  ]
+}

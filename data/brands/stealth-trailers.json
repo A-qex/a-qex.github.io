@@ -1,0 +1,13 @@
+{
+  "id": 3467,
+  "name": "STEALTH TRAILERS",
+  "slug": "stealth-trailers",
+  "logo": "logos/stealth-trailers.svg",
+  "models": [
+    {
+      "id": 7759,
+      "name": "Stealth Trailers",
+      "slug": "stealth-trailers"
+    }
+  ]
+}

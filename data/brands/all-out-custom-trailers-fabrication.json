@@ -1,0 +1,13 @@
+{
+  "id": 12452,
+  "name": "ALL OUT CUSTOM TRAILERS & FABRICATION",
+  "slug": "all-out-custom-trailers-fabrication",
+  "logo": "logos/all-out-custom-trailers-fabrication.svg",
+  "models": [
+    {
+      "id": 32434,
+      "name": "All Out Custom Trailers & Fabrication",
+      "slug": "all-out-custom-trailers-fabrication"
+    }
+  ]
+}

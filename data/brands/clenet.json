@@ -1,0 +1,28 @@
+{
+  "id": 9401,
+  "name": "CLENET",
+  "slug": "clenet",
+  "logo": "logos/clenet.svg",
+  "models": [
+    {
+      "id": 23663,
+      "name": "Chrysler Base",
+      "slug": "chrysler-base"
+    },
+    {
+      "id": 26983,
+      "name": "Ford Base",
+      "slug": "ford-base"
+    },
+    {
+      "id": 26984,
+      "name": "General Motors Base",
+      "slug": "general-motors-base"
+    },
+    {
+      "id": 34311,
+      "name": "Asher Series",
+      "slug": "asher-series"
+    }
+  ]
+}

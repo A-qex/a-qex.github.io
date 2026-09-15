@@ -1,0 +1,13 @@
+{
+  "id": 5768,
+  "name": "SNOWCO",
+  "slug": "snowco",
+  "logo": "logos/snowco.svg",
+  "models": [
+    {
+      "id": 15080,
+      "name": "Snowco Trailer",
+      "slug": "snowco-trailer"
+    }
+  ]
+}

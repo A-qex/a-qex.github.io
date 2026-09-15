@@ -1,0 +1,13 @@
+{
+  "id": 6249,
+  "name": "PARAGON ENVIROMENTAL SYSTEM",
+  "slug": "paragon-enviromental-system",
+  "logo": "logos/paragon-enviromental-system.svg",
+  "models": [
+    {
+      "id": 17325,
+      "name": "Paragon Enviromental System",
+      "slug": "paragon-enviromental-system"
+    }
+  ]
+}

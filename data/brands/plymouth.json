@@ -1,0 +1,108 @@
+{
+  "id": 2409,
+  "name": "PLYMOUTH",
+  "slug": "plymouth",
+  "logo": "logos/plymouth.svg",
+  "models": [
+    {
+      "id": 6495,
+      "name": "Neon",
+      "slug": "neon"
+    },
+    {
+      "id": 6496,
+      "name": "Breeze",
+      "slug": "breeze"
+    },
+    {
+      "id": 6673,
+      "name": "Prowler",
+      "slug": "prowler"
+    },
+    {
+      "id": 14352,
+      "name": "Acclaim",
+      "slug": "acclaim"
+    },
+    {
+      "id": 14353,
+      "name": "Colt",
+      "slug": "colt"
+    },
+    {
+      "id": 14358,
+      "name": "Sundance",
+      "slug": "sundance"
+    },
+    {
+      "id": 14359,
+      "name": "Laser",
+      "slug": "laser"
+    },
+    {
+      "id": 14398,
+      "name": "HORIZON",
+      "slug": "horizon"
+    },
+    {
+      "id": 14406,
+      "name": "TURISMO",
+      "slug": "turismo"
+    },
+    {
+      "id": 14407,
+      "name": "Reliant",
+      "slug": "reliant"
+    },
+    {
+      "id": 14408,
+      "name": "CARAVELLE",
+      "slug": "caravelle"
+    },
+    {
+      "id": 14409,
+      "name": "GRAN FURY",
+      "slug": "gran-fury"
+    },
+    {
+      "id": 14410,
+      "name": "Conquest",
+      "slug": "conquest"
+    },
+    {
+      "id": 14716,
+      "name": "Sapporo",
+      "slug": "sapporo"
+    },
+    {
+      "id": 14761,
+      "name": "Champ",
+      "slug": "champ"
+    },
+    {
+      "id": 14861,
+      "name": "Voyager",
+      "slug": "voyager"
+    },
+    {
+      "id": 14862,
+      "name": "Grand Voyager",
+      "slug": "grand-voyager"
+    },
+    {
+      "id": 15088,
+      "name": "Scamp",
+      "slug": "scamp"
+    },
+    {
+      "id": 15089,
+      "name": "Arrow",
+      "slug": "arrow"
+    },
+    {
+      "id": 15123,
+      "name": "Trailduster",
+      "slug": "trailduster"
+    }
+  ]
+}

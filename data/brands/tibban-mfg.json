@@ -1,0 +1,13 @@
+{
+  "id": 3469,
+  "name": "TIBBAN MFG",
+  "slug": "tibban-mfg",
+  "logo": "logos/tibban-mfg.svg",
+  "models": [
+    {
+      "id": 7761,
+      "name": "Tibban MFG",
+      "slug": "tibban-mfg"
+    }
+  ]
+}

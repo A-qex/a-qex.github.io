@@ -1,0 +1,23 @@
+{
+  "id": 11701,
+  "name": "ELITE ELECTRIC VEHICLE",
+  "slug": "elite-electric-vehicle",
+  "logo": "logos/elite-electric-vehicle.svg",
+  "models": [
+    {
+      "id": 30261,
+      "name": "EV2",
+      "slug": "ev2"
+    },
+    {
+      "id": 30262,
+      "name": "EV4",
+      "slug": "ev4"
+    },
+    {
+      "id": 30263,
+      "name": "EV6",
+      "slug": "ev6"
+    }
+  ]
+}

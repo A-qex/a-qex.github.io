@@ -1,0 +1,13 @@
+{
+  "id": 11544,
+  "name": "TIMEN",
+  "slug": "timen",
+  "logo": "logos/timen.svg",
+  "models": [
+    {
+      "id": 29818,
+      "name": "TIMEN",
+      "slug": "timen"
+    }
+  ]
+}

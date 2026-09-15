@@ -1,0 +1,223 @@
+{
+  "id": 10134,
+  "name": "TEYIN",
+  "slug": "teyin",
+  "logo": "logos/teyin.svg",
+  "models": [
+    {
+      "id": 26199,
+      "name": "Wasp",
+      "slug": "wasp"
+    },
+    {
+      "id": 26200,
+      "name": "Adonis",
+      "slug": "adonis"
+    },
+    {
+      "id": 26201,
+      "name": "Vestalian",
+      "slug": "vestalian"
+    },
+    {
+      "id": 26202,
+      "name": "Falcon",
+      "slug": "falcon"
+    },
+    {
+      "id": 26203,
+      "name": "TY50QT-5",
+      "slug": "ty50qt-5"
+    },
+    {
+      "id": 26204,
+      "name": "TY50QT-6",
+      "slug": "ty50qt-6"
+    },
+    {
+      "id": 26205,
+      "name": "TY50QT-7",
+      "slug": "ty50qt-7"
+    },
+    {
+      "id": 26206,
+      "name": "TY50QT-8",
+      "slug": "ty50qt-8"
+    },
+    {
+      "id": 26207,
+      "name": "TY50QT-9",
+      "slug": "ty50qt-9"
+    },
+    {
+      "id": 26208,
+      "name": "TY50QT-A",
+      "slug": "ty50qt-a"
+    },
+    {
+      "id": 26209,
+      "name": "TY50QT-B",
+      "slug": "ty50qt-b"
+    },
+    {
+      "id": 26210,
+      "name": "TY50QT-C",
+      "slug": "ty50qt-c"
+    },
+    {
+      "id": 26211,
+      "name": "TY50QT-D",
+      "slug": "ty50qt-d"
+    },
+    {
+      "id": 26212,
+      "name": "TY50QT-E",
+      "slug": "ty50qt-e"
+    },
+    {
+      "id": 26213,
+      "name": "TY50QT-F",
+      "slug": "ty50qt-f"
+    },
+    {
+      "id": 26214,
+      "name": "TY50QT-H",
+      "slug": "ty50qt-h"
+    },
+    {
+      "id": 26215,
+      "name": "TY50QT-G",
+      "slug": "ty50qt-g"
+    },
+    {
+      "id": 26435,
+      "name": "TY50QT-K",
+      "slug": "ty50qt-k"
+    },
+    {
+      "id": 26436,
+      "name": "TY50QT-L",
+      "slug": "ty50qt-l"
+    },
+    {
+      "id": 26437,
+      "name": "Excursion",
+      "slug": "excursion"
+    },
+    {
+      "id": 26438,
+      "name": "Discovery",
+      "slug": "discovery"
+    },
+    {
+      "id": 26439,
+      "name": "Defender",
+      "slug": "defender"
+    },
+    {
+      "id": 26440,
+      "name": "Super",
+      "slug": "super"
+    },
+    {
+      "id": 26981,
+      "name": "Motor-Scooter",
+      "slug": "motor-scooter"
+    },
+    {
+      "id": 26982,
+      "name": "Motorcycle with two wheels",
+      "slug": "motorcycle-with-two-wheels"
+    },
+    {
+      "id": 27806,
+      "name": "TY2000DT-U",
+      "slug": "ty2000dt-u"
+    },
+    {
+      "id": 28362,
+      "name": "ROMEO",
+      "slug": "romeo"
+    },
+    {
+      "id": 28363,
+      "name": "RAZOR",
+      "slug": "razor"
+    },
+    {
+      "id": 28364,
+      "name": "EXPRESS",
+      "slug": "express"
+    },
+    {
+      "id": 28913,
+      "name": "TY50STT",
+      "slug": "ty50stt"
+    },
+    {
+      "id": 28914,
+      "name": "TY50SVT",
+      "slug": "ty50svt"
+    },
+    {
+      "id": 28915,
+      "name": "TY50SRT",
+      "slug": "ty50srt"
+    },
+    {
+      "id": 30134,
+      "name": "TY200SRT",
+      "slug": "ty200srt"
+    },
+    {
+      "id": 30135,
+      "name": "TY200SVT",
+      "slug": "ty200svt"
+    },
+    {
+      "id": 30136,
+      "name": "TY200STT",
+      "slug": "ty200stt"
+    },
+    {
+      "id": 30137,
+      "name": "TY2000DT",
+      "slug": "ty2000dt"
+    },
+    {
+      "id": 30138,
+      "name": "TY2000DT-S",
+      "slug": "ty2000dt-s"
+    },
+    {
+      "id": 30139,
+      "name": "TY2000DT-T",
+      "slug": "ty2000dt-t"
+    },
+    {
+      "id": 30140,
+      "name": "TY2000DT-Z",
+      "slug": "ty2000dt-z"
+    },
+    {
+      "id": 30143,
+      "name": "TY2000DT-V",
+      "slug": "ty2000dt-v"
+    },
+    {
+      "id": 30724,
+      "name": "GO-ONE",
+      "slug": "go-one"
+    },
+    {
+      "id": 36674,
+      "name": "TY200T",
+      "slug": "ty200t"
+    },
+    {
+      "id": 36675,
+      "name": "TY250T",
+      "slug": "ty250t"
+    }
+  ]
+}

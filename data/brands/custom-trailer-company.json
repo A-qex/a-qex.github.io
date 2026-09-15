@@ -1,0 +1,13 @@
+{
+  "id": 7450,
+  "name": "CUSTOM TRAILER COMPANY",
+  "slug": "custom-trailer-company",
+  "logo": "logos/custom-trailer-company.svg",
+  "models": [
+    {
+      "id": 19843,
+      "name": "Custom Trailer Company",
+      "slug": "custom-trailer-company"
+    }
+  ]
+}

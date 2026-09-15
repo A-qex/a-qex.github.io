@@ -1,0 +1,18 @@
+{
+  "id": 12499,
+  "name": "RDB",
+  "slug": "rdb",
+  "logo": "logos/rdb.svg",
+  "models": [
+    {
+      "id": 20280,
+      "name": "Rederick Metal Industries Corp.",
+      "slug": "rederick-metal-industries-corp"
+    },
+    {
+      "id": 32599,
+      "name": "BN Series",
+      "slug": "bn-series"
+    }
+  ]
+}

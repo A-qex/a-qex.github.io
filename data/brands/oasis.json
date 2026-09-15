@@ -1,0 +1,18 @@
+{
+  "id": 13092,
+  "name": "OASIS",
+  "slug": "oasis",
+  "logo": "logos/oasis.svg",
+  "models": [
+    {
+      "id": 30883,
+      "name": "Oasis Trailer Manufacturing LTD",
+      "slug": "oasis-trailer-manufacturing-ltd"
+    },
+    {
+      "id": 34731,
+      "name": "Oasis",
+      "slug": "oasis"
+    }
+  ]
+}

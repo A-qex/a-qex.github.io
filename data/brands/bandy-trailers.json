@@ -1,0 +1,13 @@
+{
+  "id": 7978,
+  "name": "BANDY TRAILERS",
+  "slug": "bandy-trailers",
+  "logo": "logos/bandy-trailers.svg",
+  "models": [
+    {
+      "id": 21357,
+      "name": "Special Model",
+      "slug": "special-model"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1000,
+  "name": "CAROLINA SERVICES",
+  "slug": "carolina-services",
+  "logo": "logos/carolina-services.svg",
+  "models": [
+    {
+      "id": 4229,
+      "name": "Carolina Services",
+      "slug": "carolina-services"
+    }
+  ]
+}

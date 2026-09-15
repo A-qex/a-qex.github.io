@@ -1,0 +1,13 @@
+{
+  "id": 3792,
+  "name": "WIDESIDE CUSTOMS",
+  "slug": "wideside-customs",
+  "logo": "logos/wideside-customs.svg",
+  "models": [
+    {
+      "id": 8312,
+      "name": "Wideside Customs LLC",
+      "slug": "wideside-customs-llc"
+    }
+  ]
+}

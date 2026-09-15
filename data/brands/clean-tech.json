@@ -1,0 +1,13 @@
+{
+  "id": 1738,
+  "name": "CLEAN - TECH",
+  "slug": "clean-tech",
+  "logo": "logos/clean-tech.svg",
+  "models": [
+    {
+      "id": 5152,
+      "name": "CLEAN - TECH",
+      "slug": "clean-tech"
+    }
+  ]
+}

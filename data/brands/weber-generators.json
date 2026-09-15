@@ -1,0 +1,13 @@
+{
+  "id": 6917,
+  "name": "WEBER GENERATORS",
+  "slug": "weber-generators",
+  "logo": "logos/weber-generators.svg",
+  "models": [
+    {
+      "id": 18458,
+      "name": "Weber Generators",
+      "slug": "weber-generators"
+    }
+  ]
+}

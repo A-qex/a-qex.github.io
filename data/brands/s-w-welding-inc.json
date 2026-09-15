@@ -1,0 +1,13 @@
+{
+  "id": 6210,
+  "name": "S & W WELDING INC",
+  "slug": "s-w-welding-inc",
+  "logo": "logos/s-w-welding-inc.svg",
+  "models": [
+    {
+      "id": 34772,
+      "name": "S & W Welding Inc",
+      "slug": "s-w-welding-inc"
+    }
+  ]
+}

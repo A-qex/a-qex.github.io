@@ -1,0 +1,18 @@
+{
+  "id": 7305,
+  "name": "SPS",
+  "slug": "sps",
+  "logo": "logos/sps.svg",
+  "models": [
+    {
+      "id": 19640,
+      "name": "TAG A LONG",
+      "slug": "tag-a-long"
+    },
+    {
+      "id": 19641,
+      "name": "SEMI TRAILER",
+      "slug": "semi-trailer"
+    }
+  ]
+}

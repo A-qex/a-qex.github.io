@@ -1,0 +1,13 @@
+{
+  "id": 7684,
+  "name": "ELGIN SWEEPER CO",
+  "slug": "elgin-sweeper-co",
+  "logo": "logos/elgin-sweeper-co.svg",
+  "models": [
+    {
+      "id": 20681,
+      "name": "Elgin Sweeper Co",
+      "slug": "elgin-sweeper-co"
+    }
+  ]
+}

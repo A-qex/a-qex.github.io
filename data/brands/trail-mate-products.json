@@ -1,0 +1,13 @@
+{
+  "id": 4464,
+  "name": "TRAIL MATE PRODUCTS",
+  "slug": "trail-mate-products",
+  "logo": "logos/trail-mate-products.svg",
+  "models": [
+    {
+      "id": 9324,
+      "name": "Trail Mate Products, Inc.",
+      "slug": "trail-mate-products-inc"
+    }
+  ]
+}

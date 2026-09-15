@@ -1,0 +1,13 @@
+{
+  "id": 11636,
+  "name": "ROCKET MARINE",
+  "slug": "rocket-marine",
+  "logo": "logos/rocket-marine.svg",
+  "models": [
+    {
+      "id": 30144,
+      "name": "Rocket Marine",
+      "slug": "rocket-marine"
+    }
+  ]
+}

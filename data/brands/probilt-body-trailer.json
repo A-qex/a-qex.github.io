@@ -1,0 +1,13 @@
+{
+  "id": 3114,
+  "name": "PROBILT BODY & TRAILER",
+  "slug": "probilt-body-trailer",
+  "logo": "logos/probilt-body-trailer.svg",
+  "models": [
+    {
+      "id": 7192,
+      "name": "Probilt Body & Trailer",
+      "slug": "probilt-body-trailer"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 5554,
+  "name": "PEUGEOT",
+  "slug": "peugeot",
+  "logo": "logos/peugeot.svg",
+  "models": [
+    {
+      "id": 14339,
+      "name": "505",
+      "slug": "505"
+    },
+    {
+      "id": 14340,
+      "name": "405",
+      "slug": "405"
+    },
+    {
+      "id": 14624,
+      "name": "604",
+      "slug": "604"
+    },
+    {
+      "id": 14625,
+      "name": "504",
+      "slug": "504"
+    },
+    {
+      "id": 22458,
+      "name": "Speedfight2",
+      "slug": "speedfight2"
+    },
+    {
+      "id": 22459,
+      "name": "Vivacity",
+      "slug": "vivacity"
+    },
+    {
+      "id": 22460,
+      "name": "Looxor",
+      "slug": "looxor"
+    },
+    {
+      "id": 22461,
+      "name": "Trekker",
+      "slug": "trekker"
+    }
+  ]
+}

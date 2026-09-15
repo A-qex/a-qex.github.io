@@ -1,0 +1,28 @@
+{
+  "id": 2619,
+  "name": "QUANTYA SA",
+  "slug": "quantya-sa",
+  "logo": "logos/quantya-sa.svg",
+  "models": [
+    {
+      "id": 6455,
+      "name": "Strada",
+      "slug": "strada"
+    },
+    {
+      "id": 6456,
+      "name": "Track",
+      "slug": "track"
+    },
+    {
+      "id": 6457,
+      "name": "Supermoto",
+      "slug": "supermoto"
+    },
+    {
+      "id": 6458,
+      "name": "Scooter",
+      "slug": "scooter"
+    }
+  ]
+}

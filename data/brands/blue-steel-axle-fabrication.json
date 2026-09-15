@@ -1,0 +1,13 @@
+{
+  "id": 1434,
+  "name": "BLUE STEEL AXLE & FABRICATION",
+  "slug": "blue-steel-axle-fabrication",
+  "logo": "logos/blue-steel-axle-fabrication.svg",
+  "models": [
+    {
+      "id": 5663,
+      "name": "Blue Steel Axle & Fabrication",
+      "slug": "blue-steel-axle-fabrication"
+    }
+  ]
+}

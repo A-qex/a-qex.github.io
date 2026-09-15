@@ -1,0 +1,13 @@
+{
+  "id": 1197,
+  "name": "ASHCROFT ENTERPRISES",
+  "slug": "ashcroft-enterprises",
+  "logo": "logos/ashcroft-enterprises.svg",
+  "models": [
+    {
+      "id": 4506,
+      "name": "Ashcroft Enterprises",
+      "slug": "ashcroft-enterprises"
+    }
+  ]
+}

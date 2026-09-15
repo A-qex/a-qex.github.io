@@ -1,0 +1,28 @@
+{
+  "id": 5926,
+  "name": "ZIMMER",
+  "slug": "zimmer",
+  "logo": "logos/zimmer.svg",
+  "models": [
+    {
+      "id": 8471,
+      "name": "ZIMMERMAN TRAILER",
+      "slug": "zimmerman-trailer"
+    },
+    {
+      "id": 12426,
+      "name": "Zimmerman Manufacturing Corp.",
+      "slug": "zimmerman-manufacturing-corp"
+    },
+    {
+      "id": 15415,
+      "name": "Merchandiser",
+      "slug": "merchandiser"
+    },
+    {
+      "id": 15416,
+      "name": "Chief Executive",
+      "slug": "chief-executive"
+    }
+  ]
+}

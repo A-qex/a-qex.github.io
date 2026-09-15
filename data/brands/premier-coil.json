@@ -1,0 +1,13 @@
+{
+  "id": 8347,
+  "name": "PREMIER COIL",
+  "slug": "premier-coil",
+  "logo": "logos/premier-coil.svg",
+  "models": [
+    {
+      "id": 22171,
+      "name": "Premier Coil",
+      "slug": "premier-coil"
+    }
+  ]
+}

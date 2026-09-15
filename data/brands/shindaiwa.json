@@ -1,0 +1,13 @@
+{
+  "id": 4945,
+  "name": "SHINDAIWA",
+  "slug": "shindaiwa",
+  "logo": "logos/shindaiwa.svg",
+  "models": [
+    {
+      "id": 12066,
+      "name": "Shindaiwa",
+      "slug": "shindaiwa"
+    }
+  ]
+}

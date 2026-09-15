@@ -1,0 +1,18 @@
+{
+  "id": 7061,
+  "name": "SUPERBUS",
+  "slug": "superbus",
+  "logo": "logos/superbus.svg",
+  "models": [
+    {
+      "id": 18816,
+      "name": "Passenger Module",
+      "slug": "passenger-module"
+    },
+    {
+      "id": 20834,
+      "name": "5th Wheel",
+      "slug": "5th-wheel"
+    }
+  ]
+}

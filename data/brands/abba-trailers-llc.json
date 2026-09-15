@@ -1,0 +1,13 @@
+{
+  "id": 11919,
+  "name": "ABBA TRAILERS LLC",
+  "slug": "abba-trailers-llc",
+  "logo": "logos/abba-trailers-llc.svg",
+  "models": [
+    {
+      "id": 30768,
+      "name": "Abba Trailers LLC",
+      "slug": "abba-trailers-llc"
+    }
+  ]
+}

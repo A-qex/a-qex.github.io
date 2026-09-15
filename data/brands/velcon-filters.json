@@ -1,0 +1,13 @@
+{
+  "id": 9432,
+  "name": "VELCON FILTERS",
+  "slug": "velcon-filters",
+  "logo": "logos/velcon-filters.svg",
+  "models": [
+    {
+      "id": 23693,
+      "name": "Velcon Filters",
+      "slug": "velcon-filters"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11057,
+  "name": "THE TORCH CHARIOT",
+  "slug": "the-torch-chariot",
+  "logo": "logos/the-torch-chariot.svg",
+  "models": [
+    {
+      "id": 28849,
+      "name": "The Torch Chariot",
+      "slug": "the-torch-chariot"
+    }
+  ]
+}

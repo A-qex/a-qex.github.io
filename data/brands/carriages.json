@@ -1,0 +1,13 @@
+{
+  "id": 13036,
+  "name": "CARRIAGES",
+  "slug": "carriages",
+  "logo": "logos/carriages.svg",
+  "models": [
+    {
+      "id": 34330,
+      "name": "Carriages",
+      "slug": "carriages"
+    }
+  ]
+}

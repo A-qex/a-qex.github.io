@@ -1,0 +1,13 @@
+{
+  "id": 5973,
+  "name": "WELLCO",
+  "slug": "wellco",
+  "logo": "logos/wellco.svg",
+  "models": [
+    {
+      "id": 15682,
+      "name": "Wellco Trailer",
+      "slug": "wellco-trailer"
+    }
+  ]
+}

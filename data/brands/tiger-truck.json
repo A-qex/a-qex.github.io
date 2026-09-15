@@ -1,0 +1,33 @@
+{
+  "id": 3492,
+  "name": "TIGER TRUCK",
+  "slug": "tiger-truck",
+  "logo": "logos/tiger-truck.svg",
+  "models": [
+    {
+      "id": 7793,
+      "name": "Star",
+      "slug": "star"
+    },
+    {
+      "id": 7794,
+      "name": "Champ",
+      "slug": "champ"
+    },
+    {
+      "id": 7795,
+      "name": "Medium Duty",
+      "slug": "medium-duty"
+    },
+    {
+      "id": 7796,
+      "name": "Heavy Duty",
+      "slug": "heavy-duty"
+    },
+    {
+      "id": 22723,
+      "name": "Tiger Truck LLC",
+      "slug": "tiger-truck-llc"
+    }
+  ]
+}

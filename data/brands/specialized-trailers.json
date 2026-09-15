@@ -1,0 +1,33 @@
+{
+  "id": 7656,
+  "name": "SPECIALIZED TRAILERS",
+  "slug": "specialized-trailers",
+  "logo": "logos/specialized-trailers.svg",
+  "models": [
+    {
+      "id": 3691,
+      "name": "Matrixx Specialized Trailers",
+      "slug": "matrixx-specialized-trailers"
+    },
+    {
+      "id": 8042,
+      "name": "United Specialized Trailers",
+      "slug": "united-specialized-trailers"
+    },
+    {
+      "id": 18367,
+      "name": "X-L SPECIALIZED TRAILERS INC",
+      "slug": "x-l-specialized-trailers-inc"
+    },
+    {
+      "id": 20621,
+      "name": "Specialized Trailers",
+      "slug": "specialized-trailers"
+    },
+    {
+      "id": 30918,
+      "name": "SPECIALIZED TRAILERS",
+      "slug": "specialized-trailers"
+    }
+  ]
+}

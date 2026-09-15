@@ -1,0 +1,13 @@
+{
+  "id": 4446,
+  "name": "WILMER'S WELDING",
+  "slug": "wilmer-s-welding",
+  "logo": "logos/wilmer-s-welding.svg",
+  "models": [
+    {
+      "id": 9274,
+      "name": "Wilmer's Welding",
+      "slug": "wilmer-s-welding"
+    }
+  ]
+}

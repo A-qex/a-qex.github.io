@@ -1,0 +1,13 @@
+{
+  "id": 6621,
+  "name": "PORTABOARDS",
+  "slug": "portaboards",
+  "logo": "logos/portaboards.svg",
+  "models": [
+    {
+      "id": 17984,
+      "name": "Portaboards",
+      "slug": "portaboards"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7259,
+  "name": "WEIMER MANUFACTURING",
+  "slug": "weimer-manufacturing",
+  "logo": "logos/weimer-manufacturing.svg",
+  "models": [
+    {
+      "id": 19580,
+      "name": "Weimer Manufacturing",
+      "slug": "weimer-manufacturing"
+    }
+  ]
+}

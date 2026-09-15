@@ -1,0 +1,13 @@
+{
+  "id": 788,
+  "name": "BEAR STEEL",
+  "slug": "bear-steel",
+  "logo": "logos/bear-steel.svg",
+  "models": [
+    {
+      "id": 5597,
+      "name": "Bear Steel",
+      "slug": "bear-steel"
+    }
+  ]
+}

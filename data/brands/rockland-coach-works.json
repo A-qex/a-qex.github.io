@@ -1,0 +1,73 @@
+{
+  "id": 4310,
+  "name": "ROCKLAND COACH WORKS",
+  "slug": "rockland-coach-works",
+  "logo": "logos/rockland-coach-works.svg",
+  "models": [
+    {
+      "id": 9105,
+      "name": "Coach/Handicap Accessible",
+      "slug": "coach-handicap-accessible"
+    },
+    {
+      "id": 20637,
+      "name": "Coach/Spec",
+      "slug": "coach-spec"
+    },
+    {
+      "id": 20638,
+      "name": "Coach/Custom",
+      "slug": "coach-custom"
+    },
+    {
+      "id": 20639,
+      "name": "Coach/Dealer",
+      "slug": "coach-dealer"
+    },
+    {
+      "id": 20640,
+      "name": "Exec/Handicap Accessible",
+      "slug": "exec-handicap-accessible"
+    },
+    {
+      "id": 20641,
+      "name": "Exec/Spec",
+      "slug": "exec-spec"
+    },
+    {
+      "id": 20642,
+      "name": "Exec/Custom",
+      "slug": "exec-custom"
+    },
+    {
+      "id": 20643,
+      "name": "Exec/Dealer",
+      "slug": "exec-dealer"
+    },
+    {
+      "id": 20644,
+      "name": "Tour/Handicap Accessible",
+      "slug": "tour-handicap-accessible"
+    },
+    {
+      "id": 20645,
+      "name": "Tour/Spec",
+      "slug": "tour-spec"
+    },
+    {
+      "id": 20646,
+      "name": "Tour/Custom",
+      "slug": "tour-custom"
+    },
+    {
+      "id": 20647,
+      "name": "Tour/Dealer",
+      "slug": "tour-dealer"
+    },
+    {
+      "id": 20648,
+      "name": "Other",
+      "slug": "other"
+    }
+  ]
+}

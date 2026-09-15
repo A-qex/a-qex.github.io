@@ -1,0 +1,13 @@
+{
+  "id": 7236,
+  "name": "CHALET RV MANUFACTURING",
+  "slug": "chalet-rv-manufacturing",
+  "logo": "logos/chalet-rv-manufacturing.svg",
+  "models": [
+    {
+      "id": 19556,
+      "name": "Chalet RV Manufacturing",
+      "slug": "chalet-rv-manufacturing"
+    }
+  ]
+}

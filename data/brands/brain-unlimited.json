@@ -1,0 +1,18 @@
+{
+  "id": 1583,
+  "name": "BRAIN UNLIMITED",
+  "slug": "brain-unlimited",
+  "logo": "logos/brain-unlimited.svg",
+  "models": [
+    {
+      "id": 26735,
+      "name": "Multipurpose Passenger Vehicle",
+      "slug": "multipurpose-passenger-vehicle"
+    },
+    {
+      "id": 26736,
+      "name": "Truck",
+      "slug": "truck"
+    }
+  ]
+}

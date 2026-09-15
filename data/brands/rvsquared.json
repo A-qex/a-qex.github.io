@@ -1,0 +1,13 @@
+{
+  "id": 4349,
+  "name": "RVSQUARED",
+  "slug": "rvsquared",
+  "logo": "logos/rvsquared.svg",
+  "models": [
+    {
+      "id": 9166,
+      "name": "RVSQUARED Inc.",
+      "slug": "rvsquared-inc"
+    }
+  ]
+}

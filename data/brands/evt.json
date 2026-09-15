@@ -1,0 +1,73 @@
+{
+  "id": 8858,
+  "name": "EVT",
+  "slug": "evt",
+  "logo": "logos/evt.svg",
+  "models": [
+    {
+      "id": 20626,
+      "name": "Race Trailers",
+      "slug": "race-trailers"
+    },
+    {
+      "id": 20627,
+      "name": "Utility Trailers",
+      "slug": "utility-trailers"
+    },
+    {
+      "id": 20628,
+      "name": "Recreational Trailers",
+      "slug": "recreational-trailers"
+    },
+    {
+      "id": 20629,
+      "name": "Race Stacker Trailers",
+      "slug": "race-stacker-trailers"
+    },
+    {
+      "id": 22962,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 25009,
+      "name": "Urban",
+      "slug": "urban"
+    },
+    {
+      "id": 25010,
+      "name": "Logistic",
+      "slug": "logistic"
+    },
+    {
+      "id": 26978,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 26979,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 30532,
+      "name": "E Go",
+      "slug": "e-go"
+    },
+    {
+      "id": 30533,
+      "name": "Bumble Bee",
+      "slug": "bumble-bee"
+    },
+    {
+      "id": 30534,
+      "name": "E 1000",
+      "slug": "e-1000"
+    },
+    {
+      "id": 30535,
+      "name": "E 2000",
+      "slug": "e-2000"
+    }
+  ]
+}

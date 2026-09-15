@@ -1,0 +1,13 @@
+{
+  "id": 14177,
+  "name": "ROOTS NAVEO LSV",
+  "slug": "roots-naveo-lsv",
+  "logo": "logos/roots-naveo-lsv.svg",
+  "models": [
+    {
+      "id": 38351,
+      "name": "Roots Naveo LSV",
+      "slug": "roots-naveo-lsv"
+    }
+  ]
+}

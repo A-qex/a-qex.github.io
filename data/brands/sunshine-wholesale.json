@@ -1,0 +1,13 @@
+{
+  "id": 9207,
+  "name": "SUNSHINE WHOLESALE",
+  "slug": "sunshine-wholesale",
+  "logo": "logos/sunshine-wholesale.svg",
+  "models": [
+    {
+      "id": 23442,
+      "name": "Sunshine Wholesale",
+      "slug": "sunshine-wholesale"
+    }
+  ]
+}

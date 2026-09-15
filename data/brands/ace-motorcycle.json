@@ -1,0 +1,13 @@
+{
+  "id": 7360,
+  "name": "ACE MOTORCYCLE",
+  "slug": "ace-motorcycle",
+  "logo": "logos/ace-motorcycle.svg",
+  "models": [
+    {
+      "id": 19714,
+      "name": "Ace Motorcycle",
+      "slug": "ace-motorcycle"
+    }
+  ]
+}

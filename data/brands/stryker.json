@@ -1,0 +1,13 @@
+{
+  "id": 13459,
+  "name": "STRYKER",
+  "slug": "stryker",
+  "logo": "logos/stryker.svg",
+  "models": [
+    {
+      "id": 35739,
+      "name": "Stryker",
+      "slug": "stryker"
+    }
+  ]
+}

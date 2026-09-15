@@ -1,0 +1,18 @@
+{
+  "id": 11695,
+  "name": "TAURO",
+  "slug": "tauro",
+  "logo": "logos/tauro.svg",
+  "models": [
+    {
+      "id": 7532,
+      "name": "Centauro",
+      "slug": "centauro"
+    },
+    {
+      "id": 30242,
+      "name": "Tauro",
+      "slug": "tauro"
+    }
+  ]
+}

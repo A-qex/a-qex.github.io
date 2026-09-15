@@ -1,0 +1,13 @@
+{
+  "id": 12561,
+  "name": "RECTANGLE",
+  "slug": "rectangle",
+  "logo": "logos/rectangle.svg",
+  "models": [
+    {
+      "id": 32990,
+      "name": "HY-VL666",
+      "slug": "hy-vl666"
+    }
+  ]
+}

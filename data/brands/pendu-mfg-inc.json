@@ -1,0 +1,13 @@
+{
+  "id": 8540,
+  "name": "PENDU MFG INC",
+  "slug": "pendu-mfg-inc",
+  "logo": "logos/pendu-mfg-inc.svg",
+  "models": [
+    {
+      "id": 22501,
+      "name": "Pendu Mfg Inc",
+      "slug": "pendu-mfg-inc"
+    }
+  ]
+}

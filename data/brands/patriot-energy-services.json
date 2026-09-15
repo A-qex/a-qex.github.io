@@ -1,0 +1,13 @@
+{
+  "id": 2570,
+  "name": "PATRIOT ENERGY SERVICES",
+  "slug": "patriot-energy-services",
+  "logo": "logos/patriot-energy-services.svg",
+  "models": [
+    {
+      "id": 6399,
+      "name": "FF",
+      "slug": "ff"
+    }
+  ]
+}

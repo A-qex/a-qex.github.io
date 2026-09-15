@@ -1,0 +1,13 @@
+{
+  "id": 14145,
+  "name": "TITANIUM CARAVANS",
+  "slug": "titanium-caravans",
+  "logo": "logos/titanium-caravans.svg",
+  "models": [
+    {
+      "id": 38156,
+      "name": "Titanium Caravans",
+      "slug": "titanium-caravans"
+    }
+  ]
+}

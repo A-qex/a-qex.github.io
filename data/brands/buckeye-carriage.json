@@ -1,0 +1,13 @@
+{
+  "id": 8895,
+  "name": "BUCKEYE CARRIAGE",
+  "slug": "buckeye-carriage",
+  "logo": "logos/buckeye-carriage.svg",
+  "models": [
+    {
+      "id": 23002,
+      "name": "Buckeye Carriage",
+      "slug": "buckeye-carriage"
+    }
+  ]
+}

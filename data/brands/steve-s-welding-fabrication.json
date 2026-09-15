@@ -1,0 +1,13 @@
+{
+  "id": 8980,
+  "name": "STEVE'S WELDING & FABRICATION",
+  "slug": "steve-s-welding-fabrication",
+  "logo": "logos/steve-s-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 23107,
+      "name": "Steve's Welding & Fabrication",
+      "slug": "steve-s-welding-fabrication"
+    }
+  ]
+}

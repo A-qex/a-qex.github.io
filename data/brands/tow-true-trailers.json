@@ -1,0 +1,13 @@
+{
+  "id": 6825,
+  "name": "TOW TRUE TRAILERS",
+  "slug": "tow-true-trailers",
+  "logo": "logos/tow-true-trailers.svg",
+  "models": [
+    {
+      "id": 18287,
+      "name": "TOW TRUE TRAILERS",
+      "slug": "tow-true-trailers"
+    }
+  ]
+}

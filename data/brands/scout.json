@@ -1,0 +1,28 @@
+{
+  "id": 12642,
+  "name": "SCOUT",
+  "slug": "scout",
+  "logo": "logos/scout.svg",
+  "models": [
+    {
+      "id": 33166,
+      "name": "Scout1",
+      "slug": "scout1"
+    },
+    {
+      "id": 33167,
+      "name": "Scout2",
+      "slug": "scout2"
+    },
+    {
+      "id": 33168,
+      "name": "ScoutA",
+      "slug": "scouta"
+    },
+    {
+      "id": 33169,
+      "name": "ScoutB",
+      "slug": "scoutb"
+    }
+  ]
+}

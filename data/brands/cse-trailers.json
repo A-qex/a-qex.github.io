@@ -1,0 +1,13 @@
+{
+  "id": 11981,
+  "name": "CSE TRAILERS",
+  "slug": "cse-trailers",
+  "logo": "logos/cse-trailers.svg",
+  "models": [
+    {
+      "id": 31076,
+      "name": "CSE Trailers",
+      "slug": "cse-trailers"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 10671,
+  "name": "DART",
+  "slug": "dart",
+  "logo": "logos/dart.svg",
+  "models": [
+    {
+      "id": 18223,
+      "name": "DARTRON INDUSTRIES INC.",
+      "slug": "dartron-industries-inc"
+    },
+    {
+      "id": 28060,
+      "name": "Dart",
+      "slug": "dart"
+    }
+  ]
+}

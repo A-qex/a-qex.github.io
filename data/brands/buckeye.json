@@ -1,0 +1,33 @@
+{
+  "id": 11585,
+  "name": "BUCKEYE",
+  "slug": "buckeye",
+  "logo": "logos/buckeye.svg",
+  "models": [
+    {
+      "id": 4368,
+      "name": "Buckeye Fire",
+      "slug": "buckeye-fire"
+    },
+    {
+      "id": 21511,
+      "name": "Buckeye Trailer Mfg. Co.",
+      "slug": "buckeye-trailer-mfg-co"
+    },
+    {
+      "id": 23002,
+      "name": "Buckeye Carriage",
+      "slug": "buckeye-carriage"
+    },
+    {
+      "id": 26515,
+      "name": "Buckeye Truck Equipment Inc.",
+      "slug": "buckeye-truck-equipment-inc"
+    },
+    {
+      "id": 29990,
+      "name": "Buckeye",
+      "slug": "buckeye"
+    }
+  ]
+}

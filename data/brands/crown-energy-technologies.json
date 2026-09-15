@@ -1,0 +1,33 @@
+{
+  "id": 4017,
+  "name": "CROWN ENERGY TECHNOLOGIES",
+  "slug": "crown-energy-technologies",
+  "logo": "logos/crown-energy-technologies.svg",
+  "models": [
+    {
+      "id": 8689,
+      "name": "Crown Energy Technologies",
+      "slug": "crown-energy-technologies"
+    },
+    {
+      "id": 20521,
+      "name": "PTP (Pump Truck)",
+      "slug": "ptp-pump-truck"
+    },
+    {
+      "id": 20522,
+      "name": "WTD (Workover Rig Carrier",
+      "slug": "wtd-workover-rig-carrier"
+    },
+    {
+      "id": 20523,
+      "name": "RTT (Transport 5 Ton)",
+      "slug": "rtt-transport-5-ton"
+    },
+    {
+      "id": 20524,
+      "name": "Special",
+      "slug": "special"
+    }
+  ]
+}

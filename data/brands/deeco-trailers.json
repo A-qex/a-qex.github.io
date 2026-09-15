@@ -1,0 +1,13 @@
+{
+  "id": 13770,
+  "name": "DEECO TRAILERS",
+  "slug": "deeco-trailers",
+  "logo": "logos/deeco-trailers.svg",
+  "models": [
+    {
+      "id": 36893,
+      "name": "DeeCo Trailers",
+      "slug": "deeco-trailers"
+    }
+  ]
+}

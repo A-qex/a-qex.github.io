@@ -1,0 +1,13 @@
+{
+  "id": 3647,
+  "name": "TWI TRAILERS",
+  "slug": "twi-trailers",
+  "logo": "logos/twi-trailers.svg",
+  "models": [
+    {
+      "id": 8033,
+      "name": "Todd's Welding inc TWI",
+      "slug": "todd-s-welding-inc-twi"
+    }
+  ]
+}

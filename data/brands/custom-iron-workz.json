@@ -1,0 +1,13 @@
+{
+  "id": 7636,
+  "name": "CUSTOM IRON WORKZ",
+  "slug": "custom-iron-workz",
+  "logo": "logos/custom-iron-workz.svg",
+  "models": [
+    {
+      "id": 20576,
+      "name": "Custom Iron Workz",
+      "slug": "custom-iron-workz"
+    }
+  ]
+}

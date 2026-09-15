@@ -1,0 +1,13 @@
+{
+  "id": 9559,
+  "name": "ACCELERATED MEDIA TECHNOLOGIES",
+  "slug": "accelerated-media-technologies",
+  "logo": "logos/accelerated-media-technologies.svg",
+  "models": [
+    {
+      "id": 23866,
+      "name": "Accelerated Media Technologies",
+      "slug": "accelerated-media-technologies"
+    }
+  ]
+}

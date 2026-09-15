@@ -1,0 +1,13 @@
+{
+  "id": 8181,
+  "name": "COVERED BODY",
+  "slug": "covered-body",
+  "logo": "logos/covered-body.svg",
+  "models": [
+    {
+      "id": 21832,
+      "name": "Applied Concepts Inc Trailer",
+      "slug": "applied-concepts-inc-trailer"
+    }
+  ]
+}

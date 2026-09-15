@@ -1,0 +1,13 @@
+{
+  "id": 4642,
+  "name": "VINTAGE OVERLAND",
+  "slug": "vintage-overland",
+  "logo": "logos/vintage-overland.svg",
+  "models": [
+    {
+      "id": 9843,
+      "name": "Vintage Overland LLC",
+      "slug": "vintage-overland-llc"
+    }
+  ]
+}

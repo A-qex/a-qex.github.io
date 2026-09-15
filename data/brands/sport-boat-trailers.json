@@ -1,0 +1,13 @@
+{
+  "id": 3390,
+  "name": "SPORT BOAT TRAILERS",
+  "slug": "sport-boat-trailers",
+  "logo": "logos/sport-boat-trailers.svg",
+  "models": [
+    {
+      "id": 7677,
+      "name": "Sport Boat Trailers",
+      "slug": "sport-boat-trailers"
+    }
+  ]
+}

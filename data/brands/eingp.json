@@ -1,0 +1,13 @@
+{
+  "id": 13073,
+  "name": "EINGP",
+  "slug": "eingp",
+  "logo": "logos/eingp.svg",
+  "models": [
+    {
+      "id": 34702,
+      "name": "EINGP",
+      "slug": "eingp"
+    }
+  ]
+}

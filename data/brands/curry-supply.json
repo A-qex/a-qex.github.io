@@ -1,0 +1,13 @@
+{
+  "id": 1384,
+  "name": "CURRY SUPPLY",
+  "slug": "curry-supply",
+  "logo": "logos/curry-supply.svg",
+  "models": [
+    {
+      "id": 5660,
+      "name": "Curry Supply",
+      "slug": "curry-supply"
+    }
+  ]
+}

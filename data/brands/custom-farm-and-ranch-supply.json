@@ -1,0 +1,13 @@
+{
+  "id": 649,
+  "name": "CUSTOM FARM AND RANCH SUPPLY",
+  "slug": "custom-farm-and-ranch-supply",
+  "logo": "logos/custom-farm-and-ranch-supply.svg",
+  "models": [
+    {
+      "id": 3723,
+      "name": "Custom Farm and Ranch Supply",
+      "slug": "custom-farm-and-ranch-supply"
+    }
+  ]
+}

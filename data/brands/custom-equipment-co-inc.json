@@ -1,0 +1,13 @@
+{
+  "id": 6012,
+  "name": "CUSTOM EQUIPMENT CO INC",
+  "slug": "custom-equipment-co-inc",
+  "logo": "logos/custom-equipment-co-inc.svg",
+  "models": [
+    {
+      "id": 15778,
+      "name": "Custom Equipment Co Inc",
+      "slug": "custom-equipment-co-inc"
+    }
+  ]
+}

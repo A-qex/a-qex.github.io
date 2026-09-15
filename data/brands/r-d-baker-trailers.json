@@ -1,0 +1,33 @@
+{
+  "id": 2642,
+  "name": "R & D BAKER TRAILERS",
+  "slug": "r-d-baker-trailers",
+  "logo": "logos/r-d-baker-trailers.svg",
+  "models": [
+    {
+      "id": 6490,
+      "name": "Drift Boat",
+      "slug": "drift-boat"
+    },
+    {
+      "id": 6491,
+      "name": "Flat Bottom",
+      "slug": "flat-bottom"
+    },
+    {
+      "id": 6492,
+      "name": "V Bottom",
+      "slug": "v-bottom"
+    },
+    {
+      "id": 6493,
+      "name": "Motor Cycle",
+      "slug": "motor-cycle"
+    },
+    {
+      "id": 6680,
+      "name": "Kayak",
+      "slug": "kayak"
+    }
+  ]
+}

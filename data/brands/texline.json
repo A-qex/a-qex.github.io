@@ -1,0 +1,13 @@
+{
+  "id": 7276,
+  "name": "TEXLINE",
+  "slug": "texline",
+  "logo": "logos/texline.svg",
+  "models": [
+    {
+      "id": 19599,
+      "name": "Texline",
+      "slug": "texline"
+    }
+  ]
+}

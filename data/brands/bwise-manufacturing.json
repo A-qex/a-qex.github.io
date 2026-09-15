@@ -1,0 +1,13 @@
+{
+  "id": 4746,
+  "name": "BWISE MANUFACTURING",
+  "slug": "bwise-manufacturing",
+  "logo": "logos/bwise-manufacturing.svg",
+  "models": [
+    {
+      "id": 10040,
+      "name": "Bwise Manufacturing LLC",
+      "slug": "bwise-manufacturing-llc"
+    }
+  ]
+}

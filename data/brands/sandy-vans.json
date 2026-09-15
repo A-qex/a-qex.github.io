@@ -1,0 +1,13 @@
+{
+  "id": 14220,
+  "name": "SANDY VANS",
+  "slug": "sandy-vans",
+  "logo": "logos/sandy-vans.svg",
+  "models": [
+    {
+      "id": 38520,
+      "name": "Sandy Vans",
+      "slug": "sandy-vans"
+    }
+  ]
+}

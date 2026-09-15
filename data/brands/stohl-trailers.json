@@ -1,0 +1,13 @@
+{
+  "id": 8230,
+  "name": "STOHL TRAILERS",
+  "slug": "stohl-trailers",
+  "logo": "logos/stohl-trailers.svg",
+  "models": [
+    {
+      "id": 21915,
+      "name": "Stohl Trailers",
+      "slug": "stohl-trailers"
+    }
+  ]
+}

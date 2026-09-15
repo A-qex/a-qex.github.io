@@ -1,0 +1,198 @@
+{
+  "id": 590,
+  "name": "BUELL",
+  "slug": "buell",
+  "logo": "logos/buell.svg",
+  "models": [
+    {
+      "id": 1692,
+      "name": "R series",
+      "slug": "r-series"
+    },
+    {
+      "id": 1693,
+      "name": "S Series",
+      "slug": "s-series"
+    },
+    {
+      "id": 1694,
+      "name": "A Series",
+      "slug": "a-series"
+    },
+    {
+      "id": 3450,
+      "name": "BLAST",
+      "slug": "blast"
+    },
+    {
+      "id": 3451,
+      "name": "XB9R",
+      "slug": "xb9r"
+    },
+    {
+      "id": 3452,
+      "name": "Lightning CityX",
+      "slug": "lightning-cityx"
+    },
+    {
+      "id": 3453,
+      "name": "XB12R",
+      "slug": "xb12r"
+    },
+    {
+      "id": 3454,
+      "name": "XB12S",
+      "slug": "xb12s"
+    },
+    {
+      "id": 3455,
+      "name": "XB12Scg",
+      "slug": "xb12scg"
+    },
+    {
+      "id": 3456,
+      "name": "Lightning Long",
+      "slug": "lightning-long"
+    },
+    {
+      "id": 3457,
+      "name": "XB12X",
+      "slug": "xb12x"
+    },
+    {
+      "id": 3458,
+      "name": "Lightning Super TT",
+      "slug": "lightning-super-tt"
+    },
+    {
+      "id": 3460,
+      "name": "Ulysses",
+      "slug": "ulysses"
+    },
+    {
+      "id": 3461,
+      "name": "1125R",
+      "slug": "1125r"
+    },
+    {
+      "id": 3467,
+      "name": "1125R 105",
+      "slug": "1125r-105"
+    },
+    {
+      "id": 3468,
+      "name": "1125CR",
+      "slug": "1125cr"
+    },
+    {
+      "id": 3469,
+      "name": "1125CR 105",
+      "slug": "1125cr-105"
+    },
+    {
+      "id": 3470,
+      "name": "XB12SX",
+      "slug": "xb12sx"
+    },
+    {
+      "id": 3471,
+      "name": "Ulysses Police",
+      "slug": "ulysses-police"
+    },
+    {
+      "id": 11527,
+      "name": "Firebolt",
+      "slug": "firebolt"
+    },
+    {
+      "id": 13325,
+      "name": "Lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 13326,
+      "name": "Lightning Low",
+      "slug": "lightning-low"
+    },
+    {
+      "id": 13330,
+      "name": "M2 Cyclone",
+      "slug": "m2-cyclone"
+    },
+    {
+      "id": 13331,
+      "name": "S1 WHITE LIGHTNING",
+      "slug": "s1-white-lightning"
+    },
+    {
+      "id": 29747,
+      "name": "Hammerhead",
+      "slug": "hammerhead"
+    },
+    {
+      "id": 29748,
+      "name": "1190SX",
+      "slug": "1190sx"
+    },
+    {
+      "id": 29989,
+      "name": "XB",
+      "slug": "xb"
+    },
+    {
+      "id": 30577,
+      "name": "CX",
+      "slug": "cx"
+    },
+    {
+      "id": 31895,
+      "name": "RR-1000",
+      "slug": "rr-1000"
+    },
+    {
+      "id": 31896,
+      "name": "S2 THUNDERBOLT",
+      "slug": "s2-thunderbolt"
+    },
+    {
+      "id": 31897,
+      "name": "S1 LIGHTNING",
+      "slug": "s1-lightning"
+    },
+    {
+      "id": 31902,
+      "name": "S3 THUNDERBOLT",
+      "slug": "s3-thunderbolt"
+    },
+    {
+      "id": 31904,
+      "name": "S2-T THUNDERBOLT",
+      "slug": "s2-t-thunderbolt"
+    },
+    {
+      "id": 31905,
+      "name": "S3-T THUNDERBOLT",
+      "slug": "s3-t-thunderbolt"
+    },
+    {
+      "id": 31906,
+      "name": "X1 LIGHTNING",
+      "slug": "x1-lightning"
+    },
+    {
+      "id": 36389,
+      "name": "AX",
+      "slug": "ax"
+    },
+    {
+      "id": 36390,
+      "name": "1190 SuperTouring",
+      "slug": "1190-supertouring"
+    },
+    {
+      "id": 36391,
+      "name": "Super Cruiser",
+      "slug": "super-cruiser"
+    }
+  ]
+}

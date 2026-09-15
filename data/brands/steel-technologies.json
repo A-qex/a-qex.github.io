@@ -1,0 +1,33 @@
+{
+  "id": 8198,
+  "name": "STEEL TECHNOLOGIES",
+  "slug": "steel-technologies",
+  "logo": "logos/steel-technologies.svg",
+  "models": [
+    {
+      "id": 21863,
+      "name": "Climb and Dangle (CND)",
+      "slug": "climb-and-dangle-cnd"
+    },
+    {
+      "id": 21864,
+      "name": "CND Extreme (CNX)",
+      "slug": "cnd-extreme-cnx"
+    },
+    {
+      "id": 21865,
+      "name": "RRX 20' (RRX)",
+      "slug": "rrx-20-rrx"
+    },
+    {
+      "id": 21866,
+      "name": "RRX 24' (X24)",
+      "slug": "rrx-24-x24"
+    },
+    {
+      "id": 21867,
+      "name": "RRX Drop Off (XDO)",
+      "slug": "rrx-drop-off-xdo"
+    }
+  ]
+}

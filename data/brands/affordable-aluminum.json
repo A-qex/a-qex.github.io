@@ -1,0 +1,13 @@
+{
+  "id": 1237,
+  "name": "AFFORDABLE ALUMINUM",
+  "slug": "affordable-aluminum",
+  "logo": "logos/affordable-aluminum.svg",
+  "models": [
+    {
+      "id": 4563,
+      "name": "Affordable Aluminum",
+      "slug": "affordable-aluminum"
+    }
+  ]
+}

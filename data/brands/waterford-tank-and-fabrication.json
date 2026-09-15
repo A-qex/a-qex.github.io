@@ -1,0 +1,13 @@
+{
+  "id": 3609,
+  "name": "WATERFORD TANK AND FABRICATION",
+  "slug": "waterford-tank-and-fabrication",
+  "logo": "logos/waterford-tank-and-fabrication.svg",
+  "models": [
+    {
+      "id": 7985,
+      "name": "Waterford Tank and Fabrication, LTD",
+      "slug": "waterford-tank-and-fabrication-ltd"
+    }
+  ]
+}

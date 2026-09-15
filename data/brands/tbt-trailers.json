@@ -1,0 +1,13 @@
+{
+  "id": 13275,
+  "name": "TBT TRAILERS",
+  "slug": "tbt-trailers",
+  "logo": "logos/tbt-trailers.svg",
+  "models": [
+    {
+      "id": 35227,
+      "name": "TBT Trailers",
+      "slug": "tbt-trailers"
+    }
+  ]
+}

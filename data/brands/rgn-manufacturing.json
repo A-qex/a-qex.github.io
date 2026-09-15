@@ -1,0 +1,13 @@
+{
+  "id": 11893,
+  "name": "RGN MANUFACTURING",
+  "slug": "rgn-manufacturing",
+  "logo": "logos/rgn-manufacturing.svg",
+  "models": [
+    {
+      "id": 30708,
+      "name": "RGN MANUFACTURING",
+      "slug": "rgn-manufacturing"
+    }
+  ]
+}

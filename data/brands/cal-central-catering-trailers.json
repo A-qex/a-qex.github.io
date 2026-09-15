@@ -1,0 +1,13 @@
+{
+  "id": 6497,
+  "name": "CAL CENTRAL CATERING TRAILERS",
+  "slug": "cal-central-catering-trailers",
+  "logo": "logos/cal-central-catering-trailers.svg",
+  "models": [
+    {
+      "id": 17816,
+      "name": "CAL CENTRAL CATERING TRAILERS",
+      "slug": "cal-central-catering-trailers"
+    }
+  ]
+}

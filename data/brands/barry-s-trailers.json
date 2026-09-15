@@ -1,0 +1,13 @@
+{
+  "id": 1747,
+  "name": "BARRY'S TRAILERS",
+  "slug": "barry-s-trailers",
+  "logo": "logos/barry-s-trailers.svg",
+  "models": [
+    {
+      "id": 5167,
+      "name": "Barry's Trailers",
+      "slug": "barry-s-trailers"
+    }
+  ]
+}

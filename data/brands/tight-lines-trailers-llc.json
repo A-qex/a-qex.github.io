@@ -1,0 +1,13 @@
+{
+  "id": 3494,
+  "name": "TIGHT LINES TRAILERS LLC",
+  "slug": "tight-lines-trailers-llc",
+  "logo": "logos/tight-lines-trailers-llc.svg",
+  "models": [
+    {
+      "id": 7802,
+      "name": "Tight Lines Trailers",
+      "slug": "tight-lines-trailers"
+    }
+  ]
+}

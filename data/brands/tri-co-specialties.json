@@ -1,0 +1,13 @@
+{
+  "id": 8994,
+  "name": "TRI-CO SPECIALTIES",
+  "slug": "tri-co-specialties",
+  "logo": "logos/tri-co-specialties.svg",
+  "models": [
+    {
+      "id": 23121,
+      "name": "Tri-Co Specialties",
+      "slug": "tri-co-specialties"
+    }
+  ]
+}

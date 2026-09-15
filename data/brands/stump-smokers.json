@@ -1,0 +1,13 @@
+{
+  "id": 3038,
+  "name": "STUMP SMOKERS",
+  "slug": "stump-smokers",
+  "logo": "logos/stump-smokers.svg",
+  "models": [
+    {
+      "id": 7058,
+      "name": "Stump Smokers",
+      "slug": "stump-smokers"
+    }
+  ]
+}

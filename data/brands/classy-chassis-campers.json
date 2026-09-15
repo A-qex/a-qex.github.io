@@ -1,0 +1,13 @@
+{
+  "id": 5499,
+  "name": "CLASSY CHASSIS CAMPERS",
+  "slug": "classy-chassis-campers",
+  "logo": "logos/classy-chassis-campers.svg",
+  "models": [
+    {
+      "id": 14251,
+      "name": "Classy Chassis Campers",
+      "slug": "classy-chassis-campers"
+    }
+  ]
+}

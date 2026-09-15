@@ -1,0 +1,13 @@
+{
+  "id": 8882,
+  "name": "ELGIN TRAILERS",
+  "slug": "elgin-trailers",
+  "logo": "logos/elgin-trailers.svg",
+  "models": [
+    {
+      "id": 22988,
+      "name": "Elgin Trailers",
+      "slug": "elgin-trailers"
+    }
+  ]
+}

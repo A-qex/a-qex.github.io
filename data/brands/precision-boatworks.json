@@ -1,0 +1,13 @@
+{
+  "id": 3026,
+  "name": "PRECISION BOATWORKS",
+  "slug": "precision-boatworks",
+  "logo": "logos/precision-boatworks.svg",
+  "models": [
+    {
+      "id": 7049,
+      "name": "Precision Boatworks",
+      "slug": "precision-boatworks"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 613,
+  "name": "COUNTRY STONES",
+  "slug": "country-stones",
+  "logo": "logos/country-stones.svg",
+  "models": [
+    {
+      "id": 3681,
+      "name": "Country Stones",
+      "slug": "country-stones"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13270,
+  "name": "SOUTH COAST TRAILERS",
+  "slug": "south-coast-trailers",
+  "logo": "logos/south-coast-trailers.svg",
+  "models": [
+    {
+      "id": 35221,
+      "name": "SOUTH COAST TRAILERS",
+      "slug": "south-coast-trailers"
+    }
+  ]
+}

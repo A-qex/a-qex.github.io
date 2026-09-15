@@ -1,0 +1,43 @@
+{
+  "id": 12193,
+  "name": "PINGANDAYUN",
+  "slug": "pingandayun",
+  "logo": "logos/pingandayun.svg",
+  "models": [
+    {
+      "id": 31737,
+      "name": "DY",
+      "slug": "dy"
+    },
+    {
+      "id": 31739,
+      "name": "K50",
+      "slug": "k50"
+    },
+    {
+      "id": 31741,
+      "name": "K60",
+      "slug": "k60"
+    },
+    {
+      "id": 31743,
+      "name": "K80",
+      "slug": "k80"
+    },
+    {
+      "id": 31745,
+      "name": "JIAOLONG",
+      "slug": "jiaolong"
+    },
+    {
+      "id": 31747,
+      "name": "K70",
+      "slug": "k70"
+    },
+    {
+      "id": 31749,
+      "name": "BOM",
+      "slug": "bom"
+    }
+  ]
+}

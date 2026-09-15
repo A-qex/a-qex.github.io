@@ -1,0 +1,63 @@
+{
+  "id": 11554,
+  "name": "BIGHORN",
+  "slug": "bighorn",
+  "logo": "logos/bighorn.svg",
+  "models": [
+    {
+      "id": 13565,
+      "name": "Bighorn, Bighorn Traveler, Big Country, & Landmark",
+      "slug": "bighorn-bighorn-traveler-big-country-landmark"
+    },
+    {
+      "id": 25766,
+      "name": "Bighorn Manufacturing LLC",
+      "slug": "bighorn-manufacturing-llc"
+    },
+    {
+      "id": 31914,
+      "name": "Cruise LSV",
+      "slug": "cruise-lsv"
+    },
+    {
+      "id": 36268,
+      "name": "B31 RL",
+      "slug": "b31-rl"
+    },
+    {
+      "id": 36269,
+      "name": "B39 FL",
+      "slug": "b39-fl"
+    },
+    {
+      "id": 36270,
+      "name": "B37 MD",
+      "slug": "b37-md"
+    },
+    {
+      "id": 36271,
+      "name": "B40 DB",
+      "slug": "b40-db"
+    },
+    {
+      "id": 36272,
+      "name": "B38 RE",
+      "slug": "b38-re"
+    },
+    {
+      "id": 36273,
+      "name": "B36 RK",
+      "slug": "b36-rk"
+    },
+    {
+      "id": 36577,
+      "name": "39 RK",
+      "slug": "39-rk"
+    },
+    {
+      "id": 37532,
+      "name": "38 DS",
+      "slug": "38-ds"
+    }
+  ]
+}

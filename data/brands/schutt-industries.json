@@ -1,0 +1,13 @@
+{
+  "id": 3011,
+  "name": "SCHUTT INDUSTRIES",
+  "slug": "schutt-industries",
+  "logo": "logos/schutt-industries.svg",
+  "models": [
+    {
+      "id": 7023,
+      "name": "Schutt Industries",
+      "slug": "schutt-industries"
+    }
+  ]
+}

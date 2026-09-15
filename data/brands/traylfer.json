@@ -1,0 +1,13 @@
+{
+  "id": 12215,
+  "name": "TRAYLFER",
+  "slug": "traylfer",
+  "logo": "logos/traylfer.svg",
+  "models": [
+    {
+      "id": 31847,
+      "name": "TRAYLFER",
+      "slug": "traylfer"
+    }
+  ]
+}

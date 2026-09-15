@@ -1,0 +1,13 @@
+{
+  "id": 12400,
+  "name": "SUPERCAR SYSTEM",
+  "slug": "supercar-system",
+  "logo": "logos/supercar-system.svg",
+  "models": [
+    {
+      "id": 32342,
+      "name": "B2",
+      "slug": "b2"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5386,
+  "name": "ANDROS ENGINEERING",
+  "slug": "andros-engineering",
+  "logo": "logos/andros-engineering.svg",
+  "models": [
+    {
+      "id": 13902,
+      "name": "Andros Engineering",
+      "slug": "andros-engineering"
+    }
+  ]
+}

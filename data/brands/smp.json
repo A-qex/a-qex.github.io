@@ -1,0 +1,173 @@
+{
+  "id": 6188,
+  "name": "SMP",
+  "slug": "smp",
+  "logo": "logos/smp.svg",
+  "models": [
+    {
+      "id": 16750,
+      "name": "TL-15",
+      "slug": "tl-15"
+    },
+    {
+      "id": 16751,
+      "name": "TL-17",
+      "slug": "tl-17"
+    },
+    {
+      "id": 16752,
+      "name": "TL-19",
+      "slug": "tl-19"
+    },
+    {
+      "id": 16754,
+      "name": "TL-T15",
+      "slug": "tl-t15"
+    },
+    {
+      "id": 16755,
+      "name": "TL-T17",
+      "slug": "tl-t17"
+    },
+    {
+      "id": 16756,
+      "name": "TL-T19",
+      "slug": "tl-t19"
+    },
+    {
+      "id": 16757,
+      "name": "TL-T21",
+      "slug": "tl-t21"
+    },
+    {
+      "id": 16758,
+      "name": "CMC-15",
+      "slug": "cmc-15"
+    },
+    {
+      "id": 16759,
+      "name": "VOL-15",
+      "slug": "vol-15"
+    },
+    {
+      "id": 16760,
+      "name": "TL-16",
+      "slug": "tl-16"
+    },
+    {
+      "id": 16761,
+      "name": "TL-18",
+      "slug": "tl-18"
+    },
+    {
+      "id": 16762,
+      "name": "TL-20",
+      "slug": "tl-20"
+    },
+    {
+      "id": 16763,
+      "name": "TL-22",
+      "slug": "tl-22"
+    },
+    {
+      "id": 16764,
+      "name": "TL-T16",
+      "slug": "tl-t16"
+    },
+    {
+      "id": 16765,
+      "name": "TL-T18",
+      "slug": "tl-t18"
+    },
+    {
+      "id": 16766,
+      "name": "TL-T20",
+      "slug": "tl-t20"
+    },
+    {
+      "id": 16767,
+      "name": "TL-T22",
+      "slug": "tl-t22"
+    },
+    {
+      "id": 16768,
+      "name": "CMC-16",
+      "slug": "cmc-16"
+    },
+    {
+      "id": 16769,
+      "name": "VOL-16",
+      "slug": "vol-16"
+    },
+    {
+      "id": 16770,
+      "name": "VOL-18",
+      "slug": "vol-18"
+    },
+    {
+      "id": 16771,
+      "name": "VOL-17",
+      "slug": "vol-17"
+    },
+    {
+      "id": 16772,
+      "name": "VOL-19",
+      "slug": "vol-19"
+    },
+    {
+      "id": 16773,
+      "name": "TL-ST23",
+      "slug": "tl-st23"
+    },
+    {
+      "id": 16774,
+      "name": "TL-ST25",
+      "slug": "tl-st25"
+    },
+    {
+      "id": 16775,
+      "name": "TL-ST29",
+      "slug": "tl-st29"
+    },
+    {
+      "id": 16776,
+      "name": "TL-ST31",
+      "slug": "tl-st31"
+    },
+    {
+      "id": 16777,
+      "name": "TL-ST22",
+      "slug": "tl-st22"
+    },
+    {
+      "id": 16778,
+      "name": "TL-ST24",
+      "slug": "tl-st24"
+    },
+    {
+      "id": 16779,
+      "name": "TL-ST26",
+      "slug": "tl-st26"
+    },
+    {
+      "id": 16780,
+      "name": "TL-ST28",
+      "slug": "tl-st28"
+    },
+    {
+      "id": 16781,
+      "name": "TL-ST30",
+      "slug": "tl-st30"
+    },
+    {
+      "id": 16782,
+      "name": "TL-ST32",
+      "slug": "tl-st32"
+    },
+    {
+      "id": 16784,
+      "name": "TL-ST27",
+      "slug": "tl-st27"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10384,
+  "name": "SYMMETRY TRAILERS",
+  "slug": "symmetry-trailers",
+  "logo": "logos/symmetry-trailers.svg",
+  "models": [
+    {
+      "id": 27416,
+      "name": "Symmetry Trailers",
+      "slug": "symmetry-trailers"
+    }
+  ]
+}

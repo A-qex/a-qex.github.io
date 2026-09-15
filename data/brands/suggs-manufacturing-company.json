@@ -1,0 +1,13 @@
+{
+  "id": 7062,
+  "name": "SUGGS MANUFACTURING COMPANY",
+  "slug": "suggs-manufacturing-company",
+  "logo": "logos/suggs-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 18817,
+      "name": "SUGGS MANUFACTURING COMPANY",
+      "slug": "suggs-manufacturing-company"
+    }
+  ]
+}

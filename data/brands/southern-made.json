@@ -1,0 +1,13 @@
+{
+  "id": 11806,
+  "name": "SOUTHERN MADE",
+  "slug": "southern-made",
+  "logo": "logos/southern-made.svg",
+  "models": [
+    {
+      "id": 30514,
+      "name": "Southern Made",
+      "slug": "southern-made"
+    }
+  ]
+}

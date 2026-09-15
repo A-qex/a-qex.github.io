@@ -1,0 +1,13 @@
+{
+  "id": 2944,
+  "name": "RIVERSIDE CRUISER",
+  "slug": "riverside-cruiser",
+  "logo": "logos/riverside-cruiser.svg",
+  "models": [
+    {
+      "id": 6904,
+      "name": "Riverside Cruiser",
+      "slug": "riverside-cruiser"
+    }
+  ]
+}

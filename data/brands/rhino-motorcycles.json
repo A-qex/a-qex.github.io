@@ -1,0 +1,13 @@
+{
+  "id": 2807,
+  "name": "RHINO MOTORCYCLES",
+  "slug": "rhino-motorcycles",
+  "logo": "logos/rhino-motorcycles.svg",
+  "models": [
+    {
+      "id": 6748,
+      "name": "Rhino Motorcycles",
+      "slug": "rhino-motorcycles"
+    }
+  ]
+}

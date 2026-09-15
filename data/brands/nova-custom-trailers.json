@@ -1,0 +1,13 @@
+{
+  "id": 13836,
+  "name": "NOVA CUSTOM TRAILERS",
+  "slug": "nova-custom-trailers",
+  "logo": "logos/nova-custom-trailers.svg",
+  "models": [
+    {
+      "id": 37159,
+      "name": "Nova Custom Trailers",
+      "slug": "nova-custom-trailers"
+    }
+  ]
+}

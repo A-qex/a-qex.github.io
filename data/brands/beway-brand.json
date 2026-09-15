@@ -1,0 +1,13 @@
+{
+  "id": 11389,
+  "name": "BEWAY BRAND",
+  "slug": "beway-brand",
+  "logo": "logos/beway-brand.svg",
+  "models": [
+    {
+      "id": 29507,
+      "name": "Beway Brand",
+      "slug": "beway-brand"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1502,
+  "name": "DISASTER POWER & EQUIPMENT",
+  "slug": "disaster-power-equipment",
+  "logo": "logos/disaster-power-equipment.svg",
+  "models": [
+    {
+      "id": 4890,
+      "name": "Disaster Power & Equipment",
+      "slug": "disaster-power-equipment"
+    }
+  ]
+}

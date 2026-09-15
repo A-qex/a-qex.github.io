@@ -1,0 +1,13 @@
+{
+  "id": 12389,
+  "name": "TERRA BIKES",
+  "slug": "terra-bikes",
+  "logo": "logos/terra-bikes.svg",
+  "models": [
+    {
+      "id": 32309,
+      "name": "Prime",
+      "slug": "prime"
+    }
+  ]
+}

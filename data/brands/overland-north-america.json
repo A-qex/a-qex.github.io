@@ -1,0 +1,13 @@
+{
+  "id": 11061,
+  "name": "OVERLAND NORTH AMERICA",
+  "slug": "overland-north-america",
+  "logo": "logos/overland-north-america.svg",
+  "models": [
+    {
+      "id": 28912,
+      "name": "OVERLAND NORTH AMERICA",
+      "slug": "overland-north-america"
+    }
+  ]
+}

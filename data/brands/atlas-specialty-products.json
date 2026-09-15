@@ -1,0 +1,13 @@
+{
+  "id": 8243,
+  "name": "ATLAS SPECIALTY PRODUCTS",
+  "slug": "atlas-specialty-products",
+  "logo": "logos/atlas-specialty-products.svg",
+  "models": [
+    {
+      "id": 21939,
+      "name": "Atlas Specialty Products",
+      "slug": "atlas-specialty-products"
+    }
+  ]
+}

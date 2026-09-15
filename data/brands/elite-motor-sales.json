@@ -1,0 +1,18 @@
+{
+  "id": 4675,
+  "name": "ELITE MOTOR SALES",
+  "slug": "elite-motor-sales",
+  "logo": "logos/elite-motor-sales.svg",
+  "models": [
+    {
+      "id": 9937,
+      "name": "Elite Cart",
+      "slug": "elite-cart"
+    },
+    {
+      "id": 29649,
+      "name": "Elite",
+      "slug": "elite"
+    }
+  ]
+}

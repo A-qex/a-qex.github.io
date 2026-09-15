@@ -1,0 +1,13 @@
+{
+  "id": 5517,
+  "name": "BLAIR TRAILERS",
+  "slug": "blair-trailers",
+  "logo": "logos/blair-trailers.svg",
+  "models": [
+    {
+      "id": 14285,
+      "name": "Blair",
+      "slug": "blair"
+    }
+  ]
+}

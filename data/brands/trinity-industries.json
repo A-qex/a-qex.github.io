@@ -1,0 +1,13 @@
+{
+  "id": 3588,
+  "name": "TRINITY INDUSTRIES",
+  "slug": "trinity-industries",
+  "logo": "logos/trinity-industries.svg",
+  "models": [
+    {
+      "id": 7970,
+      "name": "Trinity Industries",
+      "slug": "trinity-industries"
+    }
+  ]
+}

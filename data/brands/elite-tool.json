@@ -1,0 +1,13 @@
+{
+  "id": 1076,
+  "name": "ELITE TOOL",
+  "slug": "elite-tool",
+  "logo": "logos/elite-tool.svg",
+  "models": [
+    {
+      "id": 4356,
+      "name": "Elite Tool",
+      "slug": "elite-tool"
+    }
+  ]
+}

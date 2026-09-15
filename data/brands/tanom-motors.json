@@ -1,0 +1,33 @@
+{
+  "id": 3330,
+  "name": "TANOM MOTORS",
+  "slug": "tanom-motors",
+  "logo": "logos/tanom-motors.svg",
+  "models": [
+    {
+      "id": 7513,
+      "name": "Invader TC-3 Coupe",
+      "slug": "invader-tc-3-coupe"
+    },
+    {
+      "id": 7514,
+      "name": "Invader Roadster",
+      "slug": "invader-roadster"
+    },
+    {
+      "id": 13896,
+      "name": "Invader R- Model Stage 2",
+      "slug": "invader-r-model-stage-2"
+    },
+    {
+      "id": 13897,
+      "name": "Invader R- Model Stage 1",
+      "slug": "invader-r-model-stage-1"
+    },
+    {
+      "id": 22550,
+      "name": "Invader TR-3 Roadster",
+      "slug": "invader-tr-3-roadster"
+    }
+  ]
+}

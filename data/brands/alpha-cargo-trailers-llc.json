@@ -1,0 +1,13 @@
+{
+  "id": 11906,
+  "name": "ALPHA CARGO TRAILERS LLC",
+  "slug": "alpha-cargo-trailers-llc",
+  "logo": "logos/alpha-cargo-trailers-llc.svg",
+  "models": [
+    {
+      "id": 30746,
+      "name": "Alpha Cargo Trailers LLC",
+      "slug": "alpha-cargo-trailers-llc"
+    }
+  ]
+}

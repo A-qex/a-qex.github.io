@@ -1,0 +1,13 @@
+{
+  "id": 8133,
+  "name": "SWINGLIFT USA INC",
+  "slug": "swinglift-usa-inc",
+  "logo": "logos/swinglift-usa-inc.svg",
+  "models": [
+    {
+      "id": 21680,
+      "name": "Swinglift USA Inc",
+      "slug": "swinglift-usa-inc"
+    }
+  ]
+}

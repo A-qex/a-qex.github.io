@@ -1,0 +1,13 @@
+{
+  "id": 5924,
+  "name": "AEROTEK",
+  "slug": "aerotek",
+  "logo": "logos/aerotek.svg",
+  "models": [
+    {
+      "id": 15409,
+      "name": "RAINBOW",
+      "slug": "rainbow"
+    }
+  ]
+}

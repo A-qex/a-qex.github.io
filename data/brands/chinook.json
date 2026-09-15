@@ -1,0 +1,13 @@
+{
+  "id": 13247,
+  "name": "CHINOOK",
+  "slug": "chinook",
+  "logo": "logos/chinook.svg",
+  "models": [
+    {
+      "id": 35164,
+      "name": "Chinook",
+      "slug": "chinook"
+    }
+  ]
+}

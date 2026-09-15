@@ -1,0 +1,13 @@
+{
+  "id": 1308,
+  "name": "ALL ABOUT TRAILERS",
+  "slug": "all-about-trailers",
+  "logo": "logos/all-about-trailers.svg",
+  "models": [
+    {
+      "id": 4656,
+      "name": "All About Trailers",
+      "slug": "all-about-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1592,
+  "name": "AWESOME REBUILD",
+  "slug": "awesome-rebuild",
+  "logo": "logos/awesome-rebuild.svg",
+  "models": [
+    {
+      "id": 4995,
+      "name": "Awesome Rebuild",
+      "slug": "awesome-rebuild"
+    }
+  ]
+}

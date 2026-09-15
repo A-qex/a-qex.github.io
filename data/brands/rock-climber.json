@@ -1,0 +1,13 @@
+{
+  "id": 13218,
+  "name": "ROCK CLIMBER",
+  "slug": "rock-climber",
+  "logo": "logos/rock-climber.svg",
+  "models": [
+    {
+      "id": 35102,
+      "name": "Rock Climber",
+      "slug": "rock-climber"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7425,
+  "name": "BUG MOTORS",
+  "slug": "bug-motors",
+  "logo": "logos/bug-motors.svg",
+  "models": [
+    {
+      "id": 19812,
+      "name": "Bug",
+      "slug": "bug"
+    }
+  ]
+}

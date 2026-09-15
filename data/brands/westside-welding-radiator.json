@@ -1,0 +1,13 @@
+{
+  "id": 8950,
+  "name": "WESTSIDE WELDING & RADIATOR",
+  "slug": "westside-welding-radiator",
+  "logo": "logos/westside-welding-radiator.svg",
+  "models": [
+    {
+      "id": 23077,
+      "name": "Westside Welding & Radiator",
+      "slug": "westside-welding-radiator"
+    }
+  ]
+}

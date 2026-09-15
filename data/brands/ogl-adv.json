@@ -1,0 +1,13 @@
+{
+  "id": 13627,
+  "name": "OGL ADV",
+  "slug": "ogl-adv",
+  "logo": "logos/ogl-adv.svg",
+  "models": [
+    {
+      "id": 36363,
+      "name": "OGL ADV",
+      "slug": "ogl-adv"
+    }
+  ]
+}

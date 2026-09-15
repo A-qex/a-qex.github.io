@@ -1,0 +1,13 @@
+{
+  "id": 12577,
+  "name": "VEQOR",
+  "slug": "veqor",
+  "logo": "logos/veqor.svg",
+  "models": [
+    {
+      "id": 33002,
+      "name": "VEQOR",
+      "slug": "veqor"
+    }
+  ]
+}

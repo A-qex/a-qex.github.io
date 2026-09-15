@@ -1,0 +1,13 @@
+{
+  "id": 5369,
+  "name": "TRANSI-CORP",
+  "slug": "transi-corp",
+  "logo": "logos/transi-corp.svg",
+  "models": [
+    {
+      "id": 13789,
+      "name": "Transi-Corp",
+      "slug": "transi-corp"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 654,
+  "name": "CUSTOM PITS AND FABRICATION",
+  "slug": "custom-pits-and-fabrication",
+  "logo": "logos/custom-pits-and-fabrication.svg",
+  "models": [
+    {
+      "id": 3728,
+      "name": "Custom Pits and Fabrication",
+      "slug": "custom-pits-and-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13356,
+  "name": "POWERLINK ENERGY, INC",
+  "slug": "powerlink-energy-inc",
+  "logo": "logos/powerlink-energy-inc.svg",
+  "models": [
+    {
+      "id": 35403,
+      "name": "PowerLink",
+      "slug": "powerlink"
+    }
+  ]
+}

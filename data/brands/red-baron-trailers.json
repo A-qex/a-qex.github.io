@@ -1,0 +1,13 @@
+{
+  "id": 2981,
+  "name": "RED BARON TRAILERS",
+  "slug": "red-baron-trailers",
+  "logo": "logos/red-baron-trailers.svg",
+  "models": [
+    {
+      "id": 6987,
+      "name": "Red Baron Trailers",
+      "slug": "red-baron-trailers"
+    }
+  ]
+}

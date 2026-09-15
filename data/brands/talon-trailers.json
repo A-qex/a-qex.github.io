@@ -1,0 +1,13 @@
+{
+  "id": 6933,
+  "name": "TALON TRAILERS",
+  "slug": "talon-trailers",
+  "logo": "logos/talon-trailers.svg",
+  "models": [
+    {
+      "id": 18492,
+      "name": "TALON TRAILERS",
+      "slug": "talon-trailers"
+    }
+  ]
+}

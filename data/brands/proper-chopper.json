@@ -1,0 +1,13 @@
+{
+  "id": 2545,
+  "name": "PROPER CHOPPER",
+  "slug": "proper-chopper",
+  "logo": "logos/proper-chopper.svg",
+  "models": [
+    {
+      "id": 6377,
+      "name": "Proper Chopper",
+      "slug": "proper-chopper"
+    }
+  ]
+}

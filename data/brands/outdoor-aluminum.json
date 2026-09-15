@@ -1,0 +1,18 @@
+{
+  "id": 7795,
+  "name": "OUTDOOR ALUMINUM",
+  "slug": "outdoor-aluminum",
+  "logo": "logos/outdoor-aluminum.svg",
+  "models": [
+    {
+      "id": 20948,
+      "name": "Grandstand",
+      "slug": "grandstand"
+    },
+    {
+      "id": 20949,
+      "name": "Stage",
+      "slug": "stage"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12936,
+  "name": "CROSSHAIR",
+  "slug": "crosshair",
+  "logo": "logos/crosshair.svg",
+  "models": [
+    {
+      "id": 34008,
+      "name": "CROSSHAIR",
+      "slug": "crosshair"
+    }
+  ]
+}

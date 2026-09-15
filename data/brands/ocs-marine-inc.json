@@ -1,0 +1,13 @@
+{
+  "id": 7179,
+  "name": "OCS MARINE INC",
+  "slug": "ocs-marine-inc",
+  "logo": "logos/ocs-marine-inc.svg",
+  "models": [
+    {
+      "id": 19269,
+      "name": "OCS Marine Inc",
+      "slug": "ocs-marine-inc"
+    }
+  ]
+}

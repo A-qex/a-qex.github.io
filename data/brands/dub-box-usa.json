@@ -1,0 +1,13 @@
+{
+  "id": 1302,
+  "name": "DUB BOX USA",
+  "slug": "dub-box-usa",
+  "logo": "logos/dub-box-usa.svg",
+  "models": [
+    {
+      "id": 5649,
+      "name": "Dub Box USA",
+      "slug": "dub-box-usa"
+    }
+  ]
+}

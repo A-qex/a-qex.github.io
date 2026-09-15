@@ -1,0 +1,633 @@
+{
+  "id": 5778,
+  "name": "CAMP",
+  "slug": "camp",
+  "logo": "logos/camp.svg",
+  "models": [
+    {
+      "id": 4409,
+      "name": "Campa International",
+      "slug": "campa-international"
+    },
+    {
+      "id": 4451,
+      "name": "Campbell Supply Co.",
+      "slug": "campbell-supply-co"
+    },
+    {
+      "id": 4472,
+      "name": "Campers Choice",
+      "slug": "campers-choice"
+    },
+    {
+      "id": 4749,
+      "name": "Teardrop Camper",
+      "slug": "teardrop-camper"
+    },
+    {
+      "id": 4808,
+      "name": "Ecotrek Camper",
+      "slug": "ecotrek-camper"
+    },
+    {
+      "id": 5214,
+      "name": "Twin Peaks",
+      "slug": "twin-peaks"
+    },
+    {
+      "id": 5215,
+      "name": "Silver Creek",
+      "slug": "silver-creek"
+    },
+    {
+      "id": 5216,
+      "name": "Front Range",
+      "slug": "front-range"
+    },
+    {
+      "id": 5268,
+      "name": "COMFORT CAMPER",
+      "slug": "comfort-camper"
+    },
+    {
+      "id": 5515,
+      "name": "Jubilee Motor Company, LLC",
+      "slug": "jubilee-motor-company-llc"
+    },
+    {
+      "id": 5782,
+      "name": "Little Fox Campers",
+      "slug": "little-fox-campers"
+    },
+    {
+      "id": 5866,
+      "name": "Lance Camper",
+      "slug": "lance-camper"
+    },
+    {
+      "id": 5898,
+      "name": "MADVENTURE CAMPING",
+      "slug": "madventure-camping"
+    },
+    {
+      "id": 6981,
+      "name": "Portland Vintage",
+      "slug": "portland-vintage"
+    },
+    {
+      "id": 7084,
+      "name": "Roadman Campers",
+      "slug": "roadman-campers"
+    },
+    {
+      "id": 7207,
+      "name": "Suwanee Camper",
+      "slug": "suwanee-camper"
+    },
+    {
+      "id": 7275,
+      "name": "Rockandrod LLC dba Terrain Campers",
+      "slug": "rockandrod-llc-dba-terrain-campers"
+    },
+    {
+      "id": 8738,
+      "name": "Evergreen Off Road Campers, LLC",
+      "slug": "evergreen-off-road-campers-llc"
+    },
+    {
+      "id": 9665,
+      "name": "Armadillo Camper Kits, Inc.",
+      "slug": "armadillo-camper-kits-inc"
+    },
+    {
+      "id": 9931,
+      "name": "EZ Life Campers LLC",
+      "slug": "ez-life-campers-llc"
+    },
+    {
+      "id": 10559,
+      "name": "SignaTour Campers, LLC",
+      "slug": "signatour-campers-llc"
+    },
+    {
+      "id": 10612,
+      "name": "Happy Valley Campers",
+      "slug": "happy-valley-campers"
+    },
+    {
+      "id": 12171,
+      "name": "Camp365",
+      "slug": "camp365"
+    },
+    {
+      "id": 13345,
+      "name": "Windward Campers Inc",
+      "slug": "windward-campers-inc"
+    },
+    {
+      "id": 13539,
+      "name": "T-Rex RR",
+      "slug": "t-rex-rr"
+    },
+    {
+      "id": 13540,
+      "name": "V13R",
+      "slug": "v13r"
+    },
+    {
+      "id": 14251,
+      "name": "Classy Chassis Campers",
+      "slug": "classy-chassis-campers"
+    },
+    {
+      "id": 14364,
+      "name": "TINY CAMPER COMPANY",
+      "slug": "tiny-camper-company"
+    },
+    {
+      "id": 14490,
+      "name": "Pack Mule Camper",
+      "slug": "pack-mule-camper"
+    },
+    {
+      "id": 14556,
+      "name": "X Series",
+      "slug": "x-series"
+    },
+    {
+      "id": 14557,
+      "name": "TH Series",
+      "slug": "th-series"
+    },
+    {
+      "id": 14558,
+      "name": "Hybrid Series",
+      "slug": "hybrid-series"
+    },
+    {
+      "id": 14780,
+      "name": "Xplor Campers",
+      "slug": "xplor-campers"
+    },
+    {
+      "id": 15822,
+      "name": "Camp-Let Trailer",
+      "slug": "camp-let-trailer"
+    },
+    {
+      "id": 15846,
+      "name": "Martin Camper",
+      "slug": "martin-camper"
+    },
+    {
+      "id": 16218,
+      "name": "Custom Line Campers",
+      "slug": "custom-line-campers"
+    },
+    {
+      "id": 17299,
+      "name": "LIGHT CAMPERS, INC.",
+      "slug": "light-campers-inc"
+    },
+    {
+      "id": 17911,
+      "name": "CAMPER PRODUCT INC",
+      "slug": "camper-product-inc"
+    },
+    {
+      "id": 18138,
+      "name": "B's In A Pod Camping LLC",
+      "slug": "b-s-in-a-pod-camping-llc"
+    },
+    {
+      "id": 18279,
+      "name": "JIM CAMPEN TRAILERS",
+      "slug": "jim-campen-trailers"
+    },
+    {
+      "id": 18771,
+      "name": "Camper Exchange",
+      "slug": "camper-exchange"
+    },
+    {
+      "id": 19648,
+      "name": "Biscamp's Trailer Sales",
+      "slug": "biscamp-s-trailer-sales"
+    },
+    {
+      "id": 20560,
+      "name": "Boondock Campers LLC",
+      "slug": "boondock-campers-llc"
+    },
+    {
+      "id": 20676,
+      "name": "Ameri-Camp Trailer",
+      "slug": "ameri-camp-trailer"
+    },
+    {
+      "id": 21198,
+      "name": "Blackseries Campers Inc.",
+      "slug": "blackseries-campers-inc"
+    },
+    {
+      "id": 22097,
+      "name": "Camp N Boat",
+      "slug": "camp-n-boat"
+    },
+    {
+      "id": 22680,
+      "name": "Timberline Range Camps Inc.",
+      "slug": "timberline-range-camps-inc"
+    },
+    {
+      "id": 23372,
+      "name": "Trailer-for-Two",
+      "slug": "trailer-for-two"
+    },
+    {
+      "id": 23373,
+      "name": "Base Camp",
+      "slug": "base-camp"
+    },
+    {
+      "id": 23374,
+      "name": "Lite Haul",
+      "slug": "lite-haul"
+    },
+    {
+      "id": 23449,
+      "name": "High Country Camps LLC",
+      "slug": "high-country-camps-llc"
+    },
+    {
+      "id": 23517,
+      "name": "Campbell & Kelly Inc.",
+      "slug": "campbell-kelly-inc"
+    },
+    {
+      "id": 23943,
+      "name": "Scamper Canada Ltd.",
+      "slug": "scamper-canada-ltd"
+    },
+    {
+      "id": 24864,
+      "name": "Happier Camper",
+      "slug": "happier-camper"
+    },
+    {
+      "id": 24869,
+      "name": "Market Direct Campers",
+      "slug": "market-direct-campers"
+    },
+    {
+      "id": 24954,
+      "name": "Trail Campers",
+      "slug": "trail-campers"
+    },
+    {
+      "id": 25366,
+      "name": "Escapade Camper",
+      "slug": "escapade-camper"
+    },
+    {
+      "id": 25527,
+      "name": "Cruise N Camp",
+      "slug": "cruise-n-camp"
+    },
+    {
+      "id": 26008,
+      "name": "Safari Explorer",
+      "slug": "safari-explorer"
+    },
+    {
+      "id": 26009,
+      "name": "Safari Extenda",
+      "slug": "safari-extenda"
+    },
+    {
+      "id": 26084,
+      "name": "Scamp",
+      "slug": "scamp"
+    },
+    {
+      "id": 27232,
+      "name": "My Getaway Camper",
+      "slug": "my-getaway-camper"
+    },
+    {
+      "id": 27568,
+      "name": "Roving Pony Campers",
+      "slug": "roving-pony-campers"
+    },
+    {
+      "id": 27576,
+      "name": "Campfire Homes",
+      "slug": "campfire-homes"
+    },
+    {
+      "id": 27676,
+      "name": "Carapace Campers",
+      "slug": "carapace-campers"
+    },
+    {
+      "id": 27789,
+      "name": "S.O.5.10.",
+      "slug": "s-o-5-10"
+    },
+    {
+      "id": 27790,
+      "name": "X.5.8.",
+      "slug": "x-5-8"
+    },
+    {
+      "id": 27791,
+      "name": "T.K.4.7.",
+      "slug": "t-k-4-7"
+    },
+    {
+      "id": 28268,
+      "name": "Journey",
+      "slug": "journey"
+    },
+    {
+      "id": 28269,
+      "name": "Journey Pro",
+      "slug": "journey-pro"
+    },
+    {
+      "id": 28273,
+      "name": "WeGo Camp Trailers",
+      "slug": "wego-camp-trailers"
+    },
+    {
+      "id": 28487,
+      "name": "Model D",
+      "slug": "model-d"
+    },
+    {
+      "id": 28631,
+      "name": "CAMPWORKS",
+      "slug": "campworks"
+    },
+    {
+      "id": 28836,
+      "name": "UKANCAMP",
+      "slug": "ukancamp"
+    },
+    {
+      "id": 28952,
+      "name": "SARO CAMPER",
+      "slug": "saro-camper"
+    },
+    {
+      "id": 29197,
+      "name": "RUPP OVERLAND CAMPERS, LLC",
+      "slug": "rupp-overland-campers-llc"
+    },
+    {
+      "id": 29247,
+      "name": "ARKTO CAMPERS LTD.",
+      "slug": "arkto-campers-ltd"
+    },
+    {
+      "id": 29285,
+      "name": "OFFTRAX CAMPERS",
+      "slug": "offtrax-campers"
+    },
+    {
+      "id": 29416,
+      "name": "Rustic Trail Campers",
+      "slug": "rustic-trail-campers"
+    },
+    {
+      "id": 29465,
+      "name": "EggCamper",
+      "slug": "eggcamper"
+    },
+    {
+      "id": 29573,
+      "name": "Sasquatch Campers",
+      "slug": "sasquatch-campers"
+    },
+    {
+      "id": 29850,
+      "name": "Frolik Cargo Campers",
+      "slug": "frolik-cargo-campers"
+    },
+    {
+      "id": 29862,
+      "name": "Model K",
+      "slug": "model-k"
+    },
+    {
+      "id": 29863,
+      "name": "Model J",
+      "slug": "model-j"
+    },
+    {
+      "id": 29864,
+      "name": "Model R",
+      "slug": "model-r"
+    },
+    {
+      "id": 29865,
+      "name": "Model X",
+      "slug": "model-x"
+    },
+    {
+      "id": 29866,
+      "name": "Model Z",
+      "slug": "model-z"
+    },
+    {
+      "id": 30267,
+      "name": "Camppad",
+      "slug": "camppad"
+    },
+    {
+      "id": 30321,
+      "name": "ALPACAMPER",
+      "slug": "alpacamper"
+    },
+    {
+      "id": 30395,
+      "name": "Mars",
+      "slug": "mars"
+    },
+    {
+      "id": 31117,
+      "name": "CACHE CAMPER MFG. INC",
+      "slug": "cache-camper-mfg-inc"
+    },
+    {
+      "id": 32048,
+      "name": "OFFROAD CAMPERS LLC",
+      "slug": "offroad-campers-llc"
+    },
+    {
+      "id": 32998,
+      "name": "Skinny Guy Campers",
+      "slug": "skinny-guy-campers"
+    },
+    {
+      "id": 33120,
+      "name": "Wonder Camper",
+      "slug": "wonder-camper"
+    },
+    {
+      "id": 33122,
+      "name": "ECOCAMPOR",
+      "slug": "ecocampor"
+    },
+    {
+      "id": 33262,
+      "name": "Type 2 Campers",
+      "slug": "type-2-campers"
+    },
+    {
+      "id": 34019,
+      "name": "URSUS CAMPERS LLC",
+      "slug": "ursus-campers-llc"
+    },
+    {
+      "id": 34133,
+      "name": "Cumberland Camper",
+      "slug": "cumberland-camper"
+    },
+    {
+      "id": 34338,
+      "name": "Murcator",
+      "slug": "murcator"
+    },
+    {
+      "id": 35296,
+      "name": "B&B CAMPER INC",
+      "slug": "b-b-camper-inc"
+    },
+    {
+      "id": 35334,
+      "name": "Van Camp Trailer & Body",
+      "slug": "van-camp-trailer-body"
+    },
+    {
+      "id": 36561,
+      "name": "Neo Camper",
+      "slug": "neo-camper"
+    },
+    {
+      "id": 36563,
+      "name": "X1",
+      "slug": "x1"
+    },
+    {
+      "id": 36564,
+      "name": "X2",
+      "slug": "x2"
+    },
+    {
+      "id": 36565,
+      "name": "X3",
+      "slug": "x3"
+    },
+    {
+      "id": 36566,
+      "name": "MX",
+      "slug": "mx"
+    },
+    {
+      "id": 36567,
+      "name": "TH610",
+      "slug": "th610"
+    },
+    {
+      "id": 36568,
+      "name": "TH730/TT730",
+      "slug": "th730-tt730"
+    },
+    {
+      "id": 36569,
+      "name": "Caravan",
+      "slug": "caravan"
+    },
+    {
+      "id": 36570,
+      "name": "Supertourer",
+      "slug": "supertourer"
+    },
+    {
+      "id": 36575,
+      "name": "Lost Road Campers",
+      "slug": "lost-road-campers"
+    },
+    {
+      "id": 36717,
+      "name": "Campbound",
+      "slug": "campbound"
+    },
+    {
+      "id": 36980,
+      "name": "Haven",
+      "slug": "haven"
+    },
+    {
+      "id": 37118,
+      "name": "TAB",
+      "slug": "tab"
+    },
+    {
+      "id": 37119,
+      "name": "TAG",
+      "slug": "tag"
+    },
+    {
+      "id": 37120,
+      "name": "Barefoot",
+      "slug": "barefoot"
+    },
+    {
+      "id": 37121,
+      "name": "AVIA",
+      "slug": "avia"
+    },
+    {
+      "id": 37122,
+      "name": "TADA",
+      "slug": "tada"
+    },
+    {
+      "id": 37123,
+      "name": "Ultimate Camper",
+      "slug": "ultimate-camper"
+    },
+    {
+      "id": 37643,
+      "name": "Campinawe",
+      "slug": "campinawe"
+    },
+    {
+      "id": 38407,
+      "name": "T-Rex Evo",
+      "slug": "t-rex-evo"
+    },
+    {
+      "id": 38408,
+      "name": "T-Rex 16S",
+      "slug": "t-rex-16s"
+    },
+    {
+      "id": 38409,
+      "name": "T-Rex 14R",
+      "slug": "t-rex-14r"
+    },
+    {
+      "id": 38410,
+      "name": "T-Rex Electric",
+      "slug": "t-rex-electric"
+    },
+    {
+      "id": 38411,
+      "name": "T-Rex 16X",
+      "slug": "t-rex-16x"
+    }
+  ]
+}

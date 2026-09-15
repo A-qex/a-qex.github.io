@@ -1,0 +1,18 @@
+{
+  "id": 4579,
+  "name": "TRUCK-TECH",
+  "slug": "truck-tech",
+  "logo": "logos/truck-tech.svg",
+  "models": [
+    {
+      "id": 7963,
+      "name": "TRUCK-TECH ENGINEERS INC.",
+      "slug": "truck-tech-engineers-inc"
+    },
+    {
+      "id": 35015,
+      "name": "Truck-Tech",
+      "slug": "truck-tech"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6759,
+  "name": "AMERITECH CORPORATION",
+  "slug": "ameritech-corporation",
+  "logo": "logos/ameritech-corporation.svg",
+  "models": [
+    {
+      "id": 18177,
+      "name": "F1",
+      "slug": "f1"
+    }
+  ]
+}

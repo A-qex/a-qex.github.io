@@ -1,0 +1,13 @@
+{
+  "id": 12061,
+  "name": "US281TTS",
+  "slug": "us281tts",
+  "logo": "logos/us281tts.svg",
+  "models": [
+    {
+      "id": 31361,
+      "name": "US281TTS",
+      "slug": "us281tts"
+    }
+  ]
+}

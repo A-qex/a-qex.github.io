@@ -1,0 +1,13 @@
+{
+  "id": 7030,
+  "name": "EL PASO TRAILERS",
+  "slug": "el-paso-trailers",
+  "logo": "logos/el-paso-trailers.svg",
+  "models": [
+    {
+      "id": 18671,
+      "name": "EL PASO TRAILERS",
+      "slug": "el-paso-trailers"
+    }
+  ]
+}

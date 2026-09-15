@@ -1,0 +1,23 @@
+{
+  "id": 3382,
+  "name": "TICO MANUFACTURING DIVISION",
+  "slug": "tico-manufacturing-division",
+  "logo": "logos/tico-manufacturing-division.svg",
+  "models": [
+    {
+      "id": 7649,
+      "name": "TICO Standard Terminal Tractor",
+      "slug": "tico-standard-terminal-tractor"
+    },
+    {
+      "id": 33172,
+      "name": "Pro-Spotter",
+      "slug": "pro-spotter"
+    },
+    {
+      "id": 36291,
+      "name": "Pro-eSpotter",
+      "slug": "pro-espotter"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4682,
+  "name": "TITANIUM TRAILER MFG",
+  "slug": "titanium-trailer-mfg",
+  "logo": "logos/titanium-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 9930,
+      "name": "Titanium Trailer MFG. LLC",
+      "slug": "titanium-trailer-mfg-llc"
+    }
+  ]
+}

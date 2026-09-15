@@ -1,0 +1,13 @@
+{
+  "id": 8048,
+  "name": "TOM'S TRAILER WORKS",
+  "slug": "tom-s-trailer-works",
+  "logo": "logos/tom-s-trailer-works.svg",
+  "models": [
+    {
+      "id": 21503,
+      "name": "Tom's Trailer Works",
+      "slug": "tom-s-trailer-works"
+    }
+  ]
+}

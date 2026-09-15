@@ -1,0 +1,13 @@
+{
+  "id": 3355,
+  "name": "THE HOG FARM",
+  "slug": "the-hog-farm",
+  "logo": "logos/the-hog-farm.svg",
+  "models": [
+    {
+      "id": 7595,
+      "name": "The Hog Farm",
+      "slug": "the-hog-farm"
+    }
+  ]
+}

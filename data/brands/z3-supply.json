@@ -1,0 +1,13 @@
+{
+  "id": 3809,
+  "name": "Z3 SUPPLY",
+  "slug": "z3-supply",
+  "logo": "logos/z3-supply.svg",
+  "models": [
+    {
+      "id": 8303,
+      "name": "Z3 SUPPLY",
+      "slug": "z3-supply"
+    }
+  ]
+}

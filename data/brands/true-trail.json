@@ -1,0 +1,18 @@
+{
+  "id": 4415,
+  "name": "TRUE TRAIL",
+  "slug": "true-trail",
+  "logo": "logos/true-trail.svg",
+  "models": [
+    {
+      "id": 9238,
+      "name": "True Trail Inc.",
+      "slug": "true-trail-inc"
+    },
+    {
+      "id": 18287,
+      "name": "TOW TRUE TRAILERS",
+      "slug": "tow-true-trailers"
+    }
+  ]
+}

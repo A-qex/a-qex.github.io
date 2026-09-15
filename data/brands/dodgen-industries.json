@@ -1,0 +1,13 @@
+{
+  "id": 1422,
+  "name": "DODGEN INDUSTRIES",
+  "slug": "dodgen-industries",
+  "logo": "logos/dodgen-industries.svg",
+  "models": [
+    {
+      "id": 4770,
+      "name": "Dodgen Industries",
+      "slug": "dodgen-industries"
+    }
+  ]
+}

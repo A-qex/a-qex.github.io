@@ -1,0 +1,33 @@
+{
+  "id": 3108,
+  "name": "SPV",
+  "slug": "spv",
+  "logo": "logos/spv.svg",
+  "models": [
+    {
+      "id": 7134,
+      "name": "CYN",
+      "slug": "cyn"
+    },
+    {
+      "id": 7135,
+      "name": "GL",
+      "slug": "gl"
+    },
+    {
+      "id": 7136,
+      "name": "PV",
+      "slug": "pv"
+    },
+    {
+      "id": 7137,
+      "name": "GV",
+      "slug": "gv"
+    },
+    {
+      "id": 7138,
+      "name": "RR",
+      "slug": "rr"
+    }
+  ]
+}

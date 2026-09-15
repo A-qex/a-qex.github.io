@@ -1,0 +1,13 @@
+{
+  "id": 7824,
+  "name": "DAREDEVIL CHOPPERS, INC",
+  "slug": "daredevil-choppers-inc",
+  "logo": "logos/daredevil-choppers-inc.svg",
+  "models": [
+    {
+      "id": 20996,
+      "name": "Daredevil Choppers, Inc Motorcycle",
+      "slug": "daredevil-choppers-inc-motorcycle"
+    }
+  ]
+}

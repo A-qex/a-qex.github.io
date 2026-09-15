@@ -1,0 +1,13 @@
+{
+  "id": 7642,
+  "name": "WESTERN CONSTRUCTION COMPONENTS",
+  "slug": "western-construction-components",
+  "logo": "logos/western-construction-components.svg",
+  "models": [
+    {
+      "id": 20584,
+      "name": "Western Construction Components",
+      "slug": "western-construction-components"
+    }
+  ]
+}

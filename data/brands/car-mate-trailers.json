@@ -1,0 +1,13 @@
+{
+  "id": 9225,
+  "name": "CAR*MATE TRAILERS",
+  "slug": "car-mate-trailers",
+  "logo": "logos/car-mate-trailers.svg",
+  "models": [
+    {
+      "id": 23460,
+      "name": "Car*Mate Trailers",
+      "slug": "car-mate-trailers"
+    }
+  ]
+}

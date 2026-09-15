@@ -1,0 +1,13 @@
+{
+  "id": 8900,
+  "name": "ALL-IN-ONE PRODUCTS",
+  "slug": "all-in-one-products",
+  "logo": "logos/all-in-one-products.svg",
+  "models": [
+    {
+      "id": 23008,
+      "name": "ALL-IN-ONE Products",
+      "slug": "all-in-one-products"
+    }
+  ]
+}

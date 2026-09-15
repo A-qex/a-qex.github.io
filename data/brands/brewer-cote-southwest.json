@@ -1,0 +1,13 @@
+{
+  "id": 3965,
+  "name": "BREWER COTE SOUTHWEST",
+  "slug": "brewer-cote-southwest",
+  "logo": "logos/brewer-cote-southwest.svg",
+  "models": [
+    {
+      "id": 8623,
+      "name": "Brewer Cote Southwest",
+      "slug": "brewer-cote-southwest"
+    }
+  ]
+}

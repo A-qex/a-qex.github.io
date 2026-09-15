@@ -1,0 +1,13 @@
+{
+  "id": 1510,
+  "name": "CHOPPER WORKS CYCLES",
+  "slug": "chopper-works-cycles",
+  "logo": "logos/chopper-works-cycles.svg",
+  "models": [
+    {
+      "id": 4906,
+      "name": "Chopper Work Cycles",
+      "slug": "chopper-work-cycles"
+    }
+  ]
+}

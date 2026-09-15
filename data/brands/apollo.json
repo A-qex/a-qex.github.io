@@ -1,0 +1,103 @@
+{
+  "id": 10199,
+  "name": "APOLLO",
+  "slug": "apollo",
+  "logo": "logos/apollo.svg",
+  "models": [
+    {
+      "id": 4915,
+      "name": "Aegis",
+      "slug": "aegis"
+    },
+    {
+      "id": 8773,
+      "name": "Frame",
+      "slug": "frame"
+    },
+    {
+      "id": 8774,
+      "name": "Nemesis",
+      "slug": "nemesis"
+    },
+    {
+      "id": 8775,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 8776,
+      "name": "Special Edition",
+      "slug": "special-edition"
+    },
+    {
+      "id": 8777,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 8778,
+      "name": "Zeus",
+      "slug": "zeus"
+    },
+    {
+      "id": 8779,
+      "name": "Chaos",
+      "slug": "chaos"
+    },
+    {
+      "id": 8780,
+      "name": "TRI-GODS",
+      "slug": "tri-gods"
+    },
+    {
+      "id": 8781,
+      "name": "Hydra",
+      "slug": "hydra"
+    },
+    {
+      "id": 8782,
+      "name": "X9",
+      "slug": "x9"
+    },
+    {
+      "id": 16183,
+      "name": "APOLLO TRAILER COMPANY",
+      "slug": "apollo-trailer-company"
+    },
+    {
+      "id": 26520,
+      "name": "Street Bike",
+      "slug": "street-bike"
+    },
+    {
+      "id": 26596,
+      "name": "Base",
+      "slug": "base"
+    },
+    {
+      "id": 26597,
+      "name": "Roadbike",
+      "slug": "roadbike"
+    },
+    {
+      "id": 26598,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 27237,
+      "name": "On road Motorcycle",
+      "slug": "on-road-motorcycle"
+    },
+    {
+      "id": 27238,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 37264,
+      "name": "Apollo Bikes",
+      "slug": "apollo-bikes"
+    }
+  ]
+}

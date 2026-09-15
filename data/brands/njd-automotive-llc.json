@@ -1,0 +1,13 @@
+{
+  "id": 2665,
+  "name": "NJD AUTOMOTIVE LLC",
+  "slug": "njd-automotive-llc",
+  "logo": "logos/njd-automotive-llc.svg",
+  "models": [
+    {
+      "id": 6550,
+      "name": "R32",
+      "slug": "r32"
+    }
+  ]
+}

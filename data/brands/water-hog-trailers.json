@@ -1,0 +1,13 @@
+{
+  "id": 3607,
+  "name": "WATER HOG TRAILERS",
+  "slug": "water-hog-trailers",
+  "logo": "logos/water-hog-trailers.svg",
+  "models": [
+    {
+      "id": 7987,
+      "name": "Water Hog Trailers LLC",
+      "slug": "water-hog-trailers-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2762,
+  "name": "PIEDMONT CUSTOM TRAILERS",
+  "slug": "piedmont-custom-trailers",
+  "logo": "logos/piedmont-custom-trailers.svg",
+  "models": [
+    {
+      "id": 6688,
+      "name": "Piedmont Custom Trailers",
+      "slug": "piedmont-custom-trailers"
+    }
+  ]
+}

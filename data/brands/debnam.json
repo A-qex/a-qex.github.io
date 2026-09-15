@@ -1,0 +1,13 @@
+{
+  "id": 5403,
+  "name": "DEBNAM",
+  "slug": "debnam",
+  "logo": "logos/debnam.svg",
+  "models": [
+    {
+      "id": 13959,
+      "name": "Debnam LSV",
+      "slug": "debnam-lsv"
+    }
+  ]
+}

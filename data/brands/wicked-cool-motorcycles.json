@@ -1,0 +1,13 @@
+{
+  "id": 7213,
+  "name": "WICKED COOL MOTORCYCLES",
+  "slug": "wicked-cool-motorcycles",
+  "logo": "logos/wicked-cool-motorcycles.svg",
+  "models": [
+    {
+      "id": 19520,
+      "name": "Wicked Cool Motorcycles",
+      "slug": "wicked-cool-motorcycles"
+    }
+  ]
+}

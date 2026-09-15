@@ -1,0 +1,28 @@
+{
+  "id": 7370,
+  "name": "ROADMASTER MOTOR CYCLES, INC",
+  "slug": "roadmaster-motor-cycles-inc",
+  "logo": "logos/roadmaster-motor-cycles-inc.svg",
+  "models": [
+    {
+      "id": 19729,
+      "name": "SSB",
+      "slug": "ssb"
+    },
+    {
+      "id": 19730,
+      "name": "GLH",
+      "slug": "glh"
+    },
+    {
+      "id": 19731,
+      "name": "SMB",
+      "slug": "smb"
+    },
+    {
+      "id": 19732,
+      "name": "RD",
+      "slug": "rd"
+    }
+  ]
+}

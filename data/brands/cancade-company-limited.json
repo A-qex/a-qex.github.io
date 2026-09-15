@@ -1,0 +1,13 @@
+{
+  "id": 8221,
+  "name": "CANCADE COMPANY LIMITED",
+  "slug": "cancade-company-limited",
+  "logo": "logos/cancade-company-limited.svg",
+  "models": [
+    {
+      "id": 21900,
+      "name": "Cancade Company Limited",
+      "slug": "cancade-company-limited"
+    }
+  ]
+}

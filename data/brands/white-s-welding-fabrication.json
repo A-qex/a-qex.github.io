@@ -1,0 +1,13 @@
+{
+  "id": 9109,
+  "name": "WHITE'S WELDING & FABRICATION",
+  "slug": "white-s-welding-fabrication",
+  "logo": "logos/white-s-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 23342,
+      "name": "White's Welding & Fabrication",
+      "slug": "white-s-welding-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4824,
+  "name": "ERETZ TRAILERS MANUFACTURER",
+  "slug": "eretz-trailers-manufacturer",
+  "logo": "logos/eretz-trailers-manufacturer.svg",
+  "models": [
+    {
+      "id": 10710,
+      "name": "Eretz Trailer Manufacturer",
+      "slug": "eretz-trailer-manufacturer"
+    }
+  ]
+}

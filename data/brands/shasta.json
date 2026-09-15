@@ -1,0 +1,18 @@
+{
+  "id": 9973,
+  "name": "SHASTA",
+  "slug": "shasta",
+  "logo": "logos/shasta.svg",
+  "models": [
+    {
+      "id": 15379,
+      "name": "Shasta Trailer",
+      "slug": "shasta-trailer"
+    },
+    {
+      "id": 25822,
+      "name": "Coachmen",
+      "slug": "coachmen"
+    }
+  ]
+}

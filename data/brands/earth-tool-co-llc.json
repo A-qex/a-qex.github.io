@@ -1,0 +1,13 @@
+{
+  "id": 6855,
+  "name": "EARTH TOOL CO LLC",
+  "slug": "earth-tool-co-llc",
+  "logo": "logos/earth-tool-co-llc.svg",
+  "models": [
+    {
+      "id": 18352,
+      "name": "Winch",
+      "slug": "winch"
+    }
+  ]
+}

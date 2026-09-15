@@ -1,0 +1,18 @@
+{
+  "id": 7979,
+  "name": "CENTRAL ALABAMA TRAILER & TRUCK EQUIPMENT",
+  "slug": "central-alabama-trailer-truck-equipment",
+  "logo": "logos/central-alabama-trailer-truck-equipment.svg",
+  "models": [
+    {
+      "id": 21358,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 21359,
+      "name": "Special",
+      "slug": "special"
+    }
+  ]
+}

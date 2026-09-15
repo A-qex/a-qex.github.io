@@ -1,0 +1,13 @@
+{
+  "id": 930,
+  "name": "CAPITAL AUTOMOTIVE",
+  "slug": "capital-automotive",
+  "logo": "logos/capital-automotive.svg",
+  "models": [
+    {
+      "id": 4127,
+      "name": "Capital Automotive",
+      "slug": "capital-automotive"
+    }
+  ]
+}

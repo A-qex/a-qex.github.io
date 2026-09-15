@@ -1,0 +1,13 @@
+{
+  "id": 1629,
+  "name": "BREWER AUTOMOTIVE EQUIPMENT",
+  "slug": "brewer-automotive-equipment",
+  "logo": "logos/brewer-automotive-equipment.svg",
+  "models": [
+    {
+      "id": 5688,
+      "name": "Brewer Automotive Equipment",
+      "slug": "brewer-automotive-equipment"
+    }
+  ]
+}

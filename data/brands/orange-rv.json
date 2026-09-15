@@ -1,0 +1,13 @@
+{
+  "id": 13779,
+  "name": "ORANGE RV",
+  "slug": "orange-rv",
+  "logo": "logos/orange-rv.svg",
+  "models": [
+    {
+      "id": 36934,
+      "name": "Orange RV",
+      "slug": "orange-rv"
+    }
+  ]
+}

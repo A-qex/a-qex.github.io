@@ -1,0 +1,13 @@
+{
+  "id": 13536,
+  "name": "BACKYARD TRS",
+  "slug": "backyard-trs",
+  "logo": "logos/backyard-trs.svg",
+  "models": [
+    {
+      "id": 36059,
+      "name": "Backyard TRS",
+      "slug": "backyard-trs"
+    }
+  ]
+}

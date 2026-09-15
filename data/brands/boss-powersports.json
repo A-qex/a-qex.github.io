@@ -1,0 +1,13 @@
+{
+  "id": 7757,
+  "name": "BOSS POWERSPORTS",
+  "slug": "boss-powersports",
+  "logo": "logos/boss-powersports.svg",
+  "models": [
+    {
+      "id": 20809,
+      "name": "Boss Powersports",
+      "slug": "boss-powersports"
+    }
+  ]
+}

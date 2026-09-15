@@ -1,0 +1,13 @@
+{
+  "id": 637,
+  "name": "CUSTOM CHOPPERWERKS",
+  "slug": "custom-chopperwerks",
+  "logo": "logos/custom-chopperwerks.svg",
+  "models": [
+    {
+      "id": 3834,
+      "name": "Custom ChooperWerks",
+      "slug": "custom-chooperwerks"
+    }
+  ]
+}

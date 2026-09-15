@@ -1,0 +1,13 @@
+{
+  "id": 7463,
+  "name": "BEAR RIVER FABRICATION & MACHINE",
+  "slug": "bear-river-fabrication-machine",
+  "logo": "logos/bear-river-fabrication-machine.svg",
+  "models": [
+    {
+      "id": 20262,
+      "name": "Bear River Fabrication & Machine",
+      "slug": "bear-river-fabrication-machine"
+    }
+  ]
+}

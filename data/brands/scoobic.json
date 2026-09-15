@@ -1,0 +1,18 @@
+{
+  "id": 12485,
+  "name": "SCOOBIC",
+  "slug": "scoobic",
+  "logo": "logos/scoobic.svg",
+  "models": [
+    {
+      "id": 32579,
+      "name": "4000D, 4000Z, 5000D, 5000Z",
+      "slug": "4000d-4000z-5000d-5000z"
+    },
+    {
+      "id": 32581,
+      "name": "4000D, 4000Z, 6000D, 6000Z",
+      "slug": "4000d-4000z-6000d-6000z"
+    }
+  ]
+}

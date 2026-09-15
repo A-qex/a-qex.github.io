@@ -1,0 +1,13 @@
+{
+  "id": 1466,
+  "name": "ECO-FUELER CORPORATION",
+  "slug": "eco-fueler-corporation",
+  "logo": "logos/eco-fueler-corporation.svg",
+  "models": [
+    {
+      "id": 4803,
+      "name": "Eco-Fueler Corporation",
+      "slug": "eco-fueler-corporation"
+    }
+  ]
+}

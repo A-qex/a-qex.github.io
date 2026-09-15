@@ -1,0 +1,13 @@
+{
+  "id": 1326,
+  "name": "DUKANE PRECAST",
+  "slug": "dukane-precast",
+  "logo": "logos/dukane-precast.svg",
+  "models": [
+    {
+      "id": 5652,
+      "name": "Dukane Precast",
+      "slug": "dukane-precast"
+    }
+  ]
+}

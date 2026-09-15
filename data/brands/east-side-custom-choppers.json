@@ -1,0 +1,13 @@
+{
+  "id": 8693,
+  "name": "EAST SIDE CUSTOM CHOPPERS",
+  "slug": "east-side-custom-choppers",
+  "logo": "logos/east-side-custom-choppers.svg",
+  "models": [
+    {
+      "id": 22751,
+      "name": "East Side Custom Choppers",
+      "slug": "east-side-custom-choppers"
+    }
+  ]
+}

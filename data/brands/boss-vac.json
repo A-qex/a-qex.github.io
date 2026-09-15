@@ -1,0 +1,13 @@
+{
+  "id": 11908,
+  "name": "BOSS VAC",
+  "slug": "boss-vac",
+  "logo": "logos/boss-vac.svg",
+  "models": [
+    {
+      "id": 30748,
+      "name": "BOSS VAC",
+      "slug": "boss-vac"
+    }
+  ]
+}

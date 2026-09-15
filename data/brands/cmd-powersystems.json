@@ -1,0 +1,13 @@
+{
+  "id": 1749,
+  "name": "CMD POWERSYSTEMS",
+  "slug": "cmd-powersystems",
+  "logo": "logos/cmd-powersystems.svg",
+  "models": [
+    {
+      "id": 5169,
+      "name": "CMD POWERSYSTEMS",
+      "slug": "cmd-powersystems"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12152,
+  "name": "EV PORTABLE",
+  "slug": "ev-portable",
+  "logo": "logos/ev-portable.svg",
+  "models": [
+    {
+      "id": 31572,
+      "name": "EV PORTABLE",
+      "slug": "ev-portable"
+    }
+  ]
+}

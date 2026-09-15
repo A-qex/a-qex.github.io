@@ -1,0 +1,13 @@
+{
+  "id": 3155,
+  "name": "TEXAS CUSTOM CHOPPERS",
+  "slug": "texas-custom-choppers",
+  "logo": "logos/texas-custom-choppers.svg",
+  "models": [
+    {
+      "id": 7257,
+      "name": "Texas Custom Chopper",
+      "slug": "texas-custom-chopper"
+    }
+  ]
+}

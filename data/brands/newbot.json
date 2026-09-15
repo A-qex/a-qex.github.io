@@ -1,0 +1,13 @@
+{
+  "id": 11789,
+  "name": "NEWBOT",
+  "slug": "newbot",
+  "logo": "logos/newbot.svg",
+  "models": [
+    {
+      "id": 30451,
+      "name": "NB",
+      "slug": "nb"
+    }
+  ]
+}

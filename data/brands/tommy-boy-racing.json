@@ -1,0 +1,18 @@
+{
+  "id": 3665,
+  "name": "TOMMY BOY RACING",
+  "slug": "tommy-boy-racing",
+  "logo": "logos/tommy-boy-racing.svg",
+  "models": [
+    {
+      "id": 8063,
+      "name": "Base model",
+      "slug": "base-model"
+    },
+    {
+      "id": 8064,
+      "name": "Custom model",
+      "slug": "custom-model"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": 5631,
+  "name": "PREMIER",
+  "slug": "premier",
+  "logo": "logos/premier.svg",
+  "models": [
+    {
+      "id": 5207,
+      "name": "CGS Premier",
+      "slug": "cgs-premier"
+    },
+    {
+      "id": 7107,
+      "name": "Premier Fabricating INC",
+      "slug": "premier-fabricating-inc"
+    },
+    {
+      "id": 7112,
+      "name": "Premier Fabricators LLC",
+      "slug": "premier-fabricators-llc"
+    },
+    {
+      "id": 7115,
+      "name": "Premier Pump and Power",
+      "slug": "premier-pump-and-power"
+    },
+    {
+      "id": 7120,
+      "name": "Premier Trailer",
+      "slug": "premier-trailer"
+    },
+    {
+      "id": 9094,
+      "name": "PREMIER NORTHWEST",
+      "slug": "premier-northwest"
+    },
+    {
+      "id": 14525,
+      "name": "Premier Trailer",
+      "slug": "premier-trailer"
+    },
+    {
+      "id": 14542,
+      "name": "Premier Coachbuilders Inc",
+      "slug": "premier-coachbuilders-inc"
+    },
+    {
+      "id": 18360,
+      "name": "Premier Trailer Manufacturing, Inc.",
+      "slug": "premier-trailer-manufacturing-inc"
+    },
+    {
+      "id": 21315,
+      "name": "Premier Trailers",
+      "slug": "premier-trailers"
+    },
+    {
+      "id": 22171,
+      "name": "Premier Coil",
+      "slug": "premier-coil"
+    },
+    {
+      "id": 27563,
+      "name": "KAISER PREMIER LLC",
+      "slug": "kaiser-premier-llc"
+    },
+    {
+      "id": 27988,
+      "name": "Trailers by Premier",
+      "slug": "trailers-by-premier"
+    },
+    {
+      "id": 28989,
+      "name": "BELLWETHER / Premier",
+      "slug": "bellwether-premier"
+    },
+    {
+      "id": 29169,
+      "name": "PREMIER",
+      "slug": "premier"
+    },
+    {
+      "id": 29587,
+      "name": "CGA 341",
+      "slug": "cga-341"
+    },
+    {
+      "id": 32029,
+      "name": "PREMIER TRAILER SOLUTIONS LLC",
+      "slug": "premier-trailer-solutions-llc"
+    },
+    {
+      "id": 33791,
+      "name": "MC-331",
+      "slug": "mc-331"
+    },
+    {
+      "id": 33792,
+      "name": "MC-338",
+      "slug": "mc-338"
+    },
+    {
+      "id": 33793,
+      "name": "TC-331",
+      "slug": "tc-331"
+    },
+    {
+      "id": 33794,
+      "name": "TC-338",
+      "slug": "tc-338"
+    },
+    {
+      "id": 33795,
+      "name": "TC-341",
+      "slug": "tc-341"
+    },
+    {
+      "id": 33796,
+      "name": "MC-331",
+      "slug": "mc-331"
+    }
+  ]
+}

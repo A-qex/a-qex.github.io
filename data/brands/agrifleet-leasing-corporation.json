@@ -1,0 +1,13 @@
+{
+  "id": 1243,
+  "name": "AGRIFLEET LEASING CORPORATION",
+  "slug": "agrifleet-leasing-corporation",
+  "logo": "logos/agrifleet-leasing-corporation.svg",
+  "models": [
+    {
+      "id": 4569,
+      "name": "AgriFleet Leasing Corporation",
+      "slug": "agrifleet-leasing-corporation"
+    }
+  ]
+}

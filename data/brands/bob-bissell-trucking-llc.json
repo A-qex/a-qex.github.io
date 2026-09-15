@@ -1,0 +1,13 @@
+{
+  "id": 12831,
+  "name": "BOB BISSELL TRUCKING LLC",
+  "slug": "bob-bissell-trucking-llc",
+  "logo": "logos/bob-bissell-trucking-llc.svg",
+  "models": [
+    {
+      "id": 33760,
+      "name": "Non-Code",
+      "slug": "non-code"
+    }
+  ]
+}

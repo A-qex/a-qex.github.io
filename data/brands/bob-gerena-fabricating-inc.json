@@ -1,0 +1,13 @@
+{
+  "id": 8158,
+  "name": "BOB GERENA FABRICATING INC",
+  "slug": "bob-gerena-fabricating-inc",
+  "logo": "logos/bob-gerena-fabricating-inc.svg",
+  "models": [
+    {
+      "id": 21800,
+      "name": "Bob Gerena Fabricating Inc Trailer",
+      "slug": "bob-gerena-fabricating-inc-trailer"
+    }
+  ]
+}

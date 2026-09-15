@@ -1,0 +1,13 @@
+{
+  "id": 3726,
+  "name": "UTILITY TENT TRAILERS",
+  "slug": "utility-tent-trailers",
+  "logo": "logos/utility-tent-trailers.svg",
+  "models": [
+    {
+      "id": 8167,
+      "name": "Utility Tent Trailers",
+      "slug": "utility-tent-trailers"
+    }
+  ]
+}

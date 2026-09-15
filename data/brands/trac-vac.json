@@ -1,0 +1,13 @@
+{
+  "id": 7175,
+  "name": "TRAC VAC",
+  "slug": "trac-vac",
+  "logo": "logos/trac-vac.svg",
+  "models": [
+    {
+      "id": 19265,
+      "name": "Trac Vac",
+      "slug": "trac-vac"
+    }
+  ]
+}

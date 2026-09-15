@@ -1,0 +1,13 @@
+{
+  "id": 2470,
+  "name": "OLD DOMINION BRUSH",
+  "slug": "old-dominion-brush",
+  "logo": "logos/old-dominion-brush.svg",
+  "models": [
+    {
+      "id": 6282,
+      "name": "ODB Trailer",
+      "slug": "odb-trailer"
+    }
+  ]
+}

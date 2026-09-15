@@ -1,0 +1,13 @@
+{
+  "id": 13408,
+  "name": "POWER HOUSE",
+  "slug": "power-house",
+  "logo": "logos/power-house.svg",
+  "models": [
+    {
+      "id": 35524,
+      "name": "Power House",
+      "slug": "power-house"
+    }
+  ]
+}

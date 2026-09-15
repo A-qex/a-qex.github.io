@@ -1,0 +1,18 @@
+{
+  "id": 4344,
+  "name": "SUNCOR",
+  "slug": "suncor",
+  "logo": "logos/suncor.svg",
+  "models": [
+    {
+      "id": 9148,
+      "name": "Altima",
+      "slug": "altima"
+    },
+    {
+      "id": 9149,
+      "name": "Desert",
+      "slug": "desert"
+    }
+  ]
+}

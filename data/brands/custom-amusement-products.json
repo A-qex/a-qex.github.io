@@ -1,0 +1,13 @@
+{
+  "id": 692,
+  "name": "CUSTOM AMUSEMENT PRODUCTS",
+  "slug": "custom-amusement-products",
+  "logo": "logos/custom-amusement-products.svg",
+  "models": [
+    {
+      "id": 3821,
+      "name": "Custom Amusement Products",
+      "slug": "custom-amusement-products"
+    }
+  ]
+}

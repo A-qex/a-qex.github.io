@@ -1,0 +1,13 @@
+{
+  "id": 12906,
+  "name": "CECZA",
+  "slug": "cecza",
+  "logo": "logos/cecza.svg",
+  "models": [
+    {
+      "id": 33941,
+      "name": "Cecza",
+      "slug": "cecza"
+    }
+  ]
+}

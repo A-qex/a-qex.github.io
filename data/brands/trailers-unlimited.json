@@ -1,0 +1,33 @@
+{
+  "id": 7402,
+  "name": "TRAILERS UNLIMITED",
+  "slug": "trailers-unlimited",
+  "logo": "logos/trailers-unlimited.svg",
+  "models": [
+    {
+      "id": 14522,
+      "name": "M & J Trailers Unlimited Inc",
+      "slug": "m-j-trailers-unlimited-inc"
+    },
+    {
+      "id": 18544,
+      "name": "TRAILERS UNLIMITED OF ARLINGTON",
+      "slug": "trailers-unlimited-of-arlington"
+    },
+    {
+      "id": 19776,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    },
+    {
+      "id": 22862,
+      "name": "Walker Mountain Trailers Unlimited",
+      "slug": "walker-mountain-trailers-unlimited"
+    },
+    {
+      "id": 37128,
+      "name": "Trailers Unlimited",
+      "slug": "trailers-unlimited"
+    }
+  ]
+}

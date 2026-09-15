@@ -1,0 +1,13 @@
+{
+  "id": 12474,
+  "name": "REVOLUTION BUILT",
+  "slug": "revolution-built",
+  "logo": "logos/revolution-built.svg",
+  "models": [
+    {
+      "id": 32533,
+      "name": "REVOLUTION BUILT",
+      "slug": "revolution-built"
+    }
+  ]
+}

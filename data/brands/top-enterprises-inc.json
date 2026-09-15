@@ -1,0 +1,13 @@
+{
+  "id": 7895,
+  "name": "TOP ENTERPRISES INC",
+  "slug": "top-enterprises-inc",
+  "logo": "logos/top-enterprises-inc.svg",
+  "models": [
+    {
+      "id": 21148,
+      "name": "Top Enterprises Inc Trailer",
+      "slug": "top-enterprises-inc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13742,
+  "name": "DOMANI",
+  "slug": "domani",
+  "logo": "logos/domani.svg",
+  "models": [
+    {
+      "id": 36719,
+      "name": "Domani",
+      "slug": "domani"
+    }
+  ]
+}

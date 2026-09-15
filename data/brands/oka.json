@@ -1,0 +1,63 @@
+{
+  "id": 2022,
+  "name": "OKA",
+  "slug": "oka",
+  "logo": "logos/oka.svg",
+  "models": [
+    {
+      "id": 4848,
+      "name": "Kombat",
+      "slug": "kombat"
+    },
+    {
+      "id": 5235,
+      "name": "Bazooka Farmstar Trailers",
+      "slug": "bazooka-farmstar-trailers"
+    },
+    {
+      "id": 8614,
+      "name": "Atoka Trailer & Mfg.",
+      "slug": "atoka-trailer-mfg"
+    },
+    {
+      "id": 17912,
+      "name": "MUSKOKA",
+      "slug": "muskoka"
+    },
+    {
+      "id": 22350,
+      "name": "Mokai Manufacturing Inc Trailer",
+      "slug": "mokai-manufacturing-inc-trailer"
+    },
+    {
+      "id": 27180,
+      "name": "NEV ZEV",
+      "slug": "nev-zev"
+    },
+    {
+      "id": 27181,
+      "name": "City Vehicle",
+      "slug": "city-vehicle"
+    },
+    {
+      "id": 27182,
+      "name": "Full Function vehicle",
+      "slug": "full-function-vehicle"
+    },
+    {
+      "id": 27183,
+      "name": "Kit Vehicle",
+      "slug": "kit-vehicle"
+    },
+    {
+      "id": 27184,
+      "name": "Utility Vehicle",
+      "slug": "utility-vehicle"
+    },
+    {
+      "id": 27185,
+      "name": "Motorcycle - 3 wheeled",
+      "slug": "motorcycle-3-wheeled"
+    }
+  ]
+}

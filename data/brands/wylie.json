@@ -1,0 +1,23 @@
+{
+  "id": 4488,
+  "name": "WYLIE",
+  "slug": "wylie",
+  "logo": "logos/wylie.svg",
+  "models": [
+    {
+      "id": 9441,
+      "name": "Wylie",
+      "slug": "wylie"
+    },
+    {
+      "id": 22102,
+      "name": "Tag Trailer",
+      "slug": "tag-trailer"
+    },
+    {
+      "id": 22103,
+      "name": "Gooseneck Trailer",
+      "slug": "gooseneck-trailer"
+    }
+  ]
+}

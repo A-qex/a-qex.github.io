@@ -1,0 +1,13 @@
+{
+  "id": 4517,
+  "name": "ADIRONDACK WHITE PINE CABINS",
+  "slug": "adirondack-white-pine-cabins",
+  "logo": "logos/adirondack-white-pine-cabins.svg",
+  "models": [
+    {
+      "id": 9582,
+      "name": "Adirondack White Pine Cabins",
+      "slug": "adirondack-white-pine-cabins"
+    }
+  ]
+}

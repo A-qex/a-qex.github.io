@@ -1,0 +1,13 @@
+{
+  "id": 12655,
+  "name": "VINTEGE TRAILERS",
+  "slug": "vintege-trailers",
+  "logo": "logos/vintege-trailers.svg",
+  "models": [
+    {
+      "id": 33197,
+      "name": "Vintege Trailers",
+      "slug": "vintege-trailers"
+    }
+  ]
+}

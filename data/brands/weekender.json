@@ -1,0 +1,13 @@
+{
+  "id": 5013,
+  "name": "WEEKENDER",
+  "slug": "weekender",
+  "logo": "logos/weekender.svg",
+  "models": [
+    {
+      "id": 12279,
+      "name": "Weekender",
+      "slug": "weekender"
+    }
+  ]
+}

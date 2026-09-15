@@ -1,0 +1,13 @@
+{
+  "id": 12749,
+  "name": "UBERDISPLAYS",
+  "slug": "uberdisplays",
+  "logo": "logos/uberdisplays.svg",
+  "models": [
+    {
+      "id": 33562,
+      "name": "UberDisplays",
+      "slug": "uberdisplays"
+    }
+  ]
+}

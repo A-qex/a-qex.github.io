@@ -1,0 +1,13 @@
+{
+  "id": 5923,
+  "name": "SWEET HOME",
+  "slug": "sweet-home",
+  "logo": "logos/sweet-home.svg",
+  "models": [
+    {
+      "id": 15401,
+      "name": "Sweet Home Stove Works, Inc",
+      "slug": "sweet-home-stove-works-inc"
+    }
+  ]
+}

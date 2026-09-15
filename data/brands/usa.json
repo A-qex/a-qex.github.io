@@ -1,0 +1,588 @@
+{
+  "id": 12228,
+  "name": "USA",
+  "slug": "usa",
+  "logo": "logos/usa.svg",
+  "models": [
+    {
+      "id": 3548,
+      "name": "Two-stroke",
+      "slug": "two-stroke"
+    },
+    {
+      "id": 3549,
+      "name": "Four-stroke",
+      "slug": "four-stroke"
+    },
+    {
+      "id": 4146,
+      "name": "DesignLine USA",
+      "slug": "designline-usa"
+    },
+    {
+      "id": 5323,
+      "name": "COMPAIR USA",
+      "slug": "compair-usa"
+    },
+    {
+      "id": 5371,
+      "name": "Jinhua Regard Manufacturing Company USA",
+      "slug": "jinhua-regard-manufacturing-company-usa"
+    },
+    {
+      "id": 5516,
+      "name": "Jumping J-Jays Franchises USA LLC",
+      "slug": "jumping-j-jays-franchises-usa-llc"
+    },
+    {
+      "id": 5649,
+      "name": "Dub Box USA",
+      "slug": "dub-box-usa"
+    },
+    {
+      "id": 6066,
+      "name": "HDK Plastic LTD USA",
+      "slug": "hdk-plastic-ltd-usa"
+    },
+    {
+      "id": 6416,
+      "name": "JAMCO USA",
+      "slug": "jamco-usa"
+    },
+    {
+      "id": 6823,
+      "name": "T5",
+      "slug": "t5"
+    },
+    {
+      "id": 6824,
+      "name": "T6",
+      "slug": "t6"
+    },
+    {
+      "id": 6826,
+      "name": "T7",
+      "slug": "t7"
+    },
+    {
+      "id": 6827,
+      "name": "T8",
+      "slug": "t8"
+    },
+    {
+      "id": 6828,
+      "name": "T5A",
+      "slug": "t5a"
+    },
+    {
+      "id": 6829,
+      "name": "T6A",
+      "slug": "t6a"
+    },
+    {
+      "id": 6845,
+      "name": "W. Brand",
+      "slug": "w-brand"
+    },
+    {
+      "id": 7440,
+      "name": "RL4",
+      "slug": "rl4"
+    },
+    {
+      "id": 7441,
+      "name": "AL4",
+      "slug": "al4"
+    },
+    {
+      "id": 7442,
+      "name": "AL5",
+      "slug": "al5"
+    },
+    {
+      "id": 7443,
+      "name": "AL5HT",
+      "slug": "al5ht"
+    },
+    {
+      "id": 7444,
+      "name": "AL4L",
+      "slug": "al4l"
+    },
+    {
+      "id": 7445,
+      "name": "AL5L",
+      "slug": "al5l"
+    },
+    {
+      "id": 7763,
+      "name": "Tuff Trailer",
+      "slug": "tuff-trailer"
+    },
+    {
+      "id": 7862,
+      "name": "Titan Haul USA",
+      "slug": "titan-haul-usa"
+    },
+    {
+      "id": 7882,
+      "name": "Walz Hardcore Cycles USA",
+      "slug": "walz-hardcore-cycles-usa"
+    },
+    {
+      "id": 8000,
+      "name": "SnoDozer",
+      "slug": "snodozer"
+    },
+    {
+      "id": 8048,
+      "name": "Tomcar USA",
+      "slug": "tomcar-usa"
+    },
+    {
+      "id": 8148,
+      "name": "Total Outdoor Adventures",
+      "slug": "total-outdoor-adventures"
+    },
+    {
+      "id": 8159,
+      "name": "USA Choppers",
+      "slug": "usa-choppers"
+    },
+    {
+      "id": 8160,
+      "name": "USA Motortoys",
+      "slug": "usa-motortoys"
+    },
+    {
+      "id": 8383,
+      "name": "Malach USA, LLP",
+      "slug": "malach-usa-llp"
+    },
+    {
+      "id": 8528,
+      "name": "Manac",
+      "slug": "manac"
+    },
+    {
+      "id": 8536,
+      "name": "Mastercraft Tools Florida, Inc. dba Altocraft USA",
+      "slug": "mastercraft-tools-florida-inc-dba-altocraft-usa"
+    },
+    {
+      "id": 9014,
+      "name": "Knucklehead Power USA, Inc.",
+      "slug": "knucklehead-power-usa-inc"
+    },
+    {
+      "id": 9948,
+      "name": "DP Coningplant USA Corp.",
+      "slug": "dp-coningplant-usa-corp"
+    },
+    {
+      "id": 10790,
+      "name": "Walinga USA",
+      "slug": "walinga-usa"
+    },
+    {
+      "id": 11405,
+      "name": "Double Eagle USA",
+      "slug": "double-eagle-usa"
+    },
+    {
+      "id": 11990,
+      "name": "USA Trailer Co.",
+      "slug": "usa-trailer-co"
+    },
+    {
+      "id": 12009,
+      "name": "Boom Trikes",
+      "slug": "boom-trikes"
+    },
+    {
+      "id": 12029,
+      "name": "USA FLIR DETECTION INC.",
+      "slug": "usa-flir-detection-inc"
+    },
+    {
+      "id": 12201,
+      "name": "USA",
+      "slug": "usa"
+    },
+    {
+      "id": 12855,
+      "name": "Baron USA Inc",
+      "slug": "baron-usa-inc"
+    },
+    {
+      "id": 13214,
+      "name": "RuggedBilt-USA, Inc",
+      "slug": "ruggedbilt-usa-inc"
+    },
+    {
+      "id": 13226,
+      "name": "Slusarski Mfg.",
+      "slug": "slusarski-mfg"
+    },
+    {
+      "id": 13752,
+      "name": "Highway Bleacher",
+      "slug": "highway-bleacher"
+    },
+    {
+      "id": 17326,
+      "name": "SHOOK ELECTRONCIS USA, INC.",
+      "slug": "shook-electroncis-usa-inc"
+    },
+    {
+      "id": 17384,
+      "name": "Show Trucks USA",
+      "slug": "show-trucks-usa"
+    },
+    {
+      "id": 17696,
+      "name": "Retro",
+      "slug": "retro"
+    },
+    {
+      "id": 17697,
+      "name": "Fusion",
+      "slug": "fusion"
+    },
+    {
+      "id": 17698,
+      "name": "Freedom",
+      "slug": "freedom"
+    },
+    {
+      "id": 18344,
+      "name": "SV500",
+      "slug": "sv500"
+    },
+    {
+      "id": 18345,
+      "name": "SV200",
+      "slug": "sv200"
+    },
+    {
+      "id": 18648,
+      "name": "14' model",
+      "slug": "14-model"
+    },
+    {
+      "id": 18649,
+      "name": "17' model",
+      "slug": "17-model"
+    },
+    {
+      "id": 21014,
+      "name": "Autodelta USA Inc",
+      "slug": "autodelta-usa-inc"
+    },
+    {
+      "id": 21306,
+      "name": "St Certification Service (USA) Co., Ltd.",
+      "slug": "st-certification-service-usa-co-ltd"
+    },
+    {
+      "id": 21680,
+      "name": "Swinglift USA Inc",
+      "slug": "swinglift-usa-inc"
+    },
+    {
+      "id": 22067,
+      "name": "Trailers USA, Inc.",
+      "slug": "trailers-usa-inc"
+    },
+    {
+      "id": 22196,
+      "name": "Pop Up",
+      "slug": "pop-up"
+    },
+    {
+      "id": 22293,
+      "name": "Phoenix USA Impex, Inc.",
+      "slug": "phoenix-usa-impex-inc"
+    },
+    {
+      "id": 22533,
+      "name": "Avanti Marine USA Inc.",
+      "slug": "avanti-marine-usa-inc"
+    },
+    {
+      "id": 22580,
+      "name": "Tarnel USA",
+      "slug": "tarnel-usa"
+    },
+    {
+      "id": 22980,
+      "name": "House of Metal LLC",
+      "slug": "house-of-metal-llc"
+    },
+    {
+      "id": 23023,
+      "name": "Digger HT",
+      "slug": "digger-ht"
+    },
+    {
+      "id": 23024,
+      "name": "Digger ST",
+      "slug": "digger-st"
+    },
+    {
+      "id": 23025,
+      "name": "Digger STF",
+      "slug": "digger-stf"
+    },
+    {
+      "id": 23026,
+      "name": "Digger DXF",
+      "slug": "digger-dxf"
+    },
+    {
+      "id": 23027,
+      "name": "Big Red Machine",
+      "slug": "big-red-machine"
+    },
+    {
+      "id": 23028,
+      "name": "The Captain",
+      "slug": "the-captain"
+    },
+    {
+      "id": 23029,
+      "name": "Billy Bike",
+      "slug": "billy-bike"
+    },
+    {
+      "id": 23030,
+      "name": "Premier",
+      "slug": "premier"
+    },
+    {
+      "id": 23031,
+      "name": "Digger DXFC",
+      "slug": "digger-dxfc"
+    },
+    {
+      "id": 23043,
+      "name": "Ikarus USA Bus",
+      "slug": "ikarus-usa-bus"
+    },
+    {
+      "id": 23361,
+      "name": "Plot USA Inc.",
+      "slug": "plot-usa-inc"
+    },
+    {
+      "id": 23443,
+      "name": "MOOG USA, INC.",
+      "slug": "moog-usa-inc"
+    },
+    {
+      "id": 24951,
+      "name": "Bonaparte USA",
+      "slug": "bonaparte-usa"
+    },
+    {
+      "id": 26753,
+      "name": "USA Trailers",
+      "slug": "usa-trailers"
+    },
+    {
+      "id": 26852,
+      "name": "FE550",
+      "slug": "fe550"
+    },
+    {
+      "id": 26909,
+      "name": "DeLucio USA",
+      "slug": "delucio-usa"
+    },
+    {
+      "id": 27473,
+      "name": "Musarro",
+      "slug": "musarro"
+    },
+    {
+      "id": 27551,
+      "name": "OSCO PRODUCTS LLC / USA",
+      "slug": "osco-products-llc-usa"
+    },
+    {
+      "id": 27553,
+      "name": "FINISHLINE MOTORSPORTS",
+      "slug": "finishline-motorsports"
+    },
+    {
+      "id": 27578,
+      "name": "Karry USA Trailers",
+      "slug": "karry-usa-trailers"
+    },
+    {
+      "id": 27619,
+      "name": "USA Trailer Company",
+      "slug": "usa-trailer-company"
+    },
+    {
+      "id": 28164,
+      "name": "Food Trucks USA",
+      "slug": "food-trucks-usa"
+    },
+    {
+      "id": 28267,
+      "name": "KRIN USA",
+      "slug": "krin-usa"
+    },
+    {
+      "id": 28287,
+      "name": "FS DESIGNS USA",
+      "slug": "fs-designs-usa"
+    },
+    {
+      "id": 29413,
+      "name": "Closed course competition",
+      "slug": "closed-course-competition"
+    },
+    {
+      "id": 29414,
+      "name": "Street Legal Enduro or EPA off-road / CARB Green Sticker",
+      "slug": "street-legal-enduro-or-epa-off-road-carb-green-sticker"
+    },
+    {
+      "id": 29787,
+      "name": "UPRISING ENGINEERING USA",
+      "slug": "uprising-engineering-usa"
+    },
+    {
+      "id": 29823,
+      "name": "FOODCART USA",
+      "slug": "foodcart-usa"
+    },
+    {
+      "id": 30016,
+      "name": "LIONC",
+      "slug": "lionc"
+    },
+    {
+      "id": 30017,
+      "name": "LIONM",
+      "slug": "lionm"
+    },
+    {
+      "id": 30018,
+      "name": "LIONA",
+      "slug": "liona"
+    },
+    {
+      "id": 30019,
+      "name": "LIOND",
+      "slug": "liond"
+    },
+    {
+      "id": 30020,
+      "name": "Lion8T",
+      "slug": "lion8t"
+    },
+    {
+      "id": 30247,
+      "name": "USA Trailer",
+      "slug": "usa-trailer"
+    },
+    {
+      "id": 30530,
+      "name": "USA Chassis",
+      "slug": "usa-chassis"
+    },
+    {
+      "id": 30817,
+      "name": "Beaverfit USA",
+      "slug": "beaverfit-usa"
+    },
+    {
+      "id": 31230,
+      "name": "DISCOUNT TRAILERS USA LLC",
+      "slug": "discount-trailers-usa-llc"
+    },
+    {
+      "id": 31858,
+      "name": "Sumo Trailers USA",
+      "slug": "sumo-trailers-usa"
+    },
+    {
+      "id": 31871,
+      "name": "USA",
+      "slug": "usa"
+    },
+    {
+      "id": 32030,
+      "name": "VIPER USA, INC.",
+      "slug": "viper-usa-inc"
+    },
+    {
+      "id": 32128,
+      "name": "Craggy",
+      "slug": "craggy"
+    },
+    {
+      "id": 32426,
+      "name": "Axis",
+      "slug": "axis"
+    },
+    {
+      "id": 32427,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 32428,
+      "name": "Bad Boy",
+      "slug": "bad-boy"
+    },
+    {
+      "id": 32429,
+      "name": "Challenger",
+      "slug": "challenger"
+    },
+    {
+      "id": 32430,
+      "name": "USA TRAILERS",
+      "slug": "usa-trailers"
+    },
+    {
+      "id": 32642,
+      "name": "Tool Trailer USA",
+      "slug": "tool-trailer-usa"
+    },
+    {
+      "id": 34736,
+      "name": "SwapLoader USA Ltd.",
+      "slug": "swaploader-usa-ltd"
+    },
+    {
+      "id": 35132,
+      "name": "Jinhua Better Trailer Manufacturing Co., LTD",
+      "slug": "jinhua-better-trailer-manufacturing-co-ltd"
+    },
+    {
+      "id": 35563,
+      "name": "Pro R66 USA Food Trailers",
+      "slug": "pro-r66-usa-food-trailers"
+    },
+    {
+      "id": 37319,
+      "name": "Scorpion Trailers USA",
+      "slug": "scorpion-trailers-usa"
+    },
+    {
+      "id": 37434,
+      "name": "Maverick Trailers USA",
+      "slug": "maverick-trailers-usa"
+    },
+    {
+      "id": 37620,
+      "name": "Worldwide Trailers USA",
+      "slug": "worldwide-trailers-usa"
+    }
+  ]
+}

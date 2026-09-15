@@ -1,0 +1,28 @@
+{
+  "id": 7001,
+  "name": "DANCO",
+  "slug": "danco",
+  "logo": "logos/danco.svg",
+  "models": [
+    {
+      "id": 3832,
+      "name": "Danco Products",
+      "slug": "danco-products"
+    },
+    {
+      "id": 18623,
+      "name": "Commercial Trailer (Agricultural)",
+      "slug": "commercial-trailer-agricultural"
+    },
+    {
+      "id": 20369,
+      "name": "Danco Trailer Sales",
+      "slug": "danco-trailer-sales"
+    },
+    {
+      "id": 35335,
+      "name": "Commercial Trailer (Garbage)",
+      "slug": "commercial-trailer-garbage"
+    }
+  ]
+}

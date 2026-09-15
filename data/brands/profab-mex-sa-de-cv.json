@@ -1,0 +1,13 @@
+{
+  "id": 3118,
+  "name": "PROFAB MEX SA DE CV",
+  "slug": "profab-mex-sa-de-cv",
+  "logo": "logos/profab-mex-sa-de-cv.svg",
+  "models": [
+    {
+      "id": 7203,
+      "name": "PROFAB MEX SA DE CV",
+      "slug": "profab-mex-sa-de-cv"
+    }
+  ]
+}

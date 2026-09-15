@@ -1,0 +1,13 @@
+{
+  "id": 7211,
+  "name": "TRUCKS UNLIMITED",
+  "slug": "trucks-unlimited",
+  "logo": "logos/trucks-unlimited.svg",
+  "models": [
+    {
+      "id": 19518,
+      "name": "TRUCKS UNLIMITED TRAILER",
+      "slug": "trucks-unlimited-trailer"
+    }
+  ]
+}

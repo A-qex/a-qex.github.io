@@ -1,0 +1,13 @@
+{
+  "id": 9667,
+  "name": "RUTANA",
+  "slug": "rutana",
+  "logo": "logos/rutana.svg",
+  "models": [
+    {
+      "id": 24494,
+      "name": "Rutana",
+      "slug": "rutana"
+    }
+  ]
+}

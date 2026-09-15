@@ -1,0 +1,13 @@
+{
+  "id": 3075,
+  "name": "SULLIVAN'S GARAGE",
+  "slug": "sullivan-s-garage",
+  "logo": "logos/sullivan-s-garage.svg",
+  "models": [
+    {
+      "id": 7097,
+      "name": "Sullivan's Garage",
+      "slug": "sullivan-s-garage"
+    }
+  ]
+}

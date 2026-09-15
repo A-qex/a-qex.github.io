@@ -1,0 +1,13 @@
+{
+  "id": 10660,
+  "name": "RED MOUNTAIN",
+  "slug": "red-mountain",
+  "logo": "logos/red-mountain.svg",
+  "models": [
+    {
+      "id": 28019,
+      "name": "Red Mountain",
+      "slug": "red-mountain"
+    }
+  ]
+}

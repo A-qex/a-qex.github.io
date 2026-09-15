@@ -1,0 +1,13 @@
+{
+  "id": 8582,
+  "name": "CART KINGS",
+  "slug": "cart-kings",
+  "logo": "logos/cart-kings.svg",
+  "models": [
+    {
+      "id": 22555,
+      "name": "Cart Kings",
+      "slug": "cart-kings"
+    }
+  ]
+}

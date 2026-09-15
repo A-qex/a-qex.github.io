@@ -1,0 +1,78 @@
+{
+  "id": 10949,
+  "name": "TARO",
+  "slug": "taro",
+  "logo": "logos/taro.svg",
+  "models": [
+    {
+      "id": 28655,
+      "name": "TR50",
+      "slug": "tr50"
+    },
+    {
+      "id": 28656,
+      "name": "TR150",
+      "slug": "tr150"
+    },
+    {
+      "id": 28657,
+      "name": "TR250",
+      "slug": "tr250"
+    },
+    {
+      "id": 28658,
+      "name": "TR300",
+      "slug": "tr300"
+    },
+    {
+      "id": 28659,
+      "name": "TR400",
+      "slug": "tr400"
+    },
+    {
+      "id": 28660,
+      "name": "TR500",
+      "slug": "tr500"
+    },
+    {
+      "id": 32403,
+      "name": "TR200",
+      "slug": "tr200"
+    },
+    {
+      "id": 32404,
+      "name": "TR3000",
+      "slug": "tr3000"
+    },
+    {
+      "id": 32405,
+      "name": "TR7000",
+      "slug": "tr7000"
+    },
+    {
+      "id": 32406,
+      "name": "TR1000",
+      "slug": "tr1000"
+    },
+    {
+      "id": 32407,
+      "name": "TR2000",
+      "slug": "tr2000"
+    },
+    {
+      "id": 32408,
+      "name": "TR125",
+      "slug": "tr125"
+    },
+    {
+      "id": 32409,
+      "name": "TR110",
+      "slug": "tr110"
+    },
+    {
+      "id": 32410,
+      "name": "TR750",
+      "slug": "tr750"
+    }
+  ]
+}

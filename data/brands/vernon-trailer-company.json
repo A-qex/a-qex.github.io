@@ -1,0 +1,13 @@
+{
+  "id": 6767,
+  "name": "VERNON TRAILER COMPANY",
+  "slug": "vernon-trailer-company",
+  "logo": "logos/vernon-trailer-company.svg",
+  "models": [
+    {
+      "id": 18188,
+      "name": "Vernon Trailer Company",
+      "slug": "vernon-trailer-company"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12423,
+  "name": "REMOLQUES QUSEM",
+  "slug": "remolques-qusem",
+  "logo": "logos/remolques-qusem.svg",
+  "models": [
+    {
+      "id": 32374,
+      "name": "REMOLQUES QUSEM",
+      "slug": "remolques-qusem"
+    }
+  ]
+}

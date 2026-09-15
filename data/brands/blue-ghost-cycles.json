@@ -1,0 +1,18 @@
+{
+  "id": 1398,
+  "name": "BLUE GHOST CYCLES",
+  "slug": "blue-ghost-cycles",
+  "logo": "logos/blue-ghost-cycles.svg",
+  "models": [
+    {
+      "id": 26724,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 26725,
+      "name": "Thunder",
+      "slug": "thunder"
+    }
+  ]
+}

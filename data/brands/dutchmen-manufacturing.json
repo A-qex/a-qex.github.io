@@ -1,0 +1,13 @@
+{
+  "id": 860,
+  "name": "DUTCHMEN MANUFACTURING",
+  "slug": "dutchmen-manufacturing",
+  "logo": "logos/dutchmen-manufacturing.svg",
+  "models": [
+    {
+      "id": 5608,
+      "name": "Dutchmen Manufacturing",
+      "slug": "dutchmen-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3715,
+  "name": "ROAD TRUCK ENGINEERING",
+  "slug": "road-truck-engineering",
+  "logo": "logos/road-truck-engineering.svg",
+  "models": [
+    {
+      "id": 8154,
+      "name": "Road Truck Engineering",
+      "slug": "road-truck-engineering"
+    }
+  ]
+}

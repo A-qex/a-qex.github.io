@@ -1,0 +1,13 @@
+{
+  "id": 13309,
+  "name": "ATLAS STEEL PRODUCTS",
+  "slug": "atlas-steel-products",
+  "logo": "logos/atlas-steel-products.svg",
+  "models": [
+    {
+      "id": 35281,
+      "name": "Atlas Steel Products",
+      "slug": "atlas-steel-products"
+    }
+  ]
+}

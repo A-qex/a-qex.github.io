@@ -1,0 +1,43 @@
+{
+  "id": 5967,
+  "name": "WAYNE",
+  "slug": "wayne",
+  "logo": "logos/wayne.svg",
+  "models": [
+    {
+      "id": 8001,
+      "name": "Wayne's Inc.",
+      "slug": "wayne-s-inc"
+    },
+    {
+      "id": 12400,
+      "name": "Mobile Refuse Collection Vehicle",
+      "slug": "mobile-refuse-collection-vehicle"
+    },
+    {
+      "id": 15676,
+      "name": "Wayne Trailer",
+      "slug": "wayne-trailer"
+    },
+    {
+      "id": 18457,
+      "name": "Lifestar",
+      "slug": "lifestar"
+    },
+    {
+      "id": 21242,
+      "name": "Wayne's Trailer Supply",
+      "slug": "wayne-s-trailer-supply"
+    },
+    {
+      "id": 22951,
+      "name": "Wayne A. Miller",
+      "slug": "wayne-a-miller"
+    },
+    {
+      "id": 23727,
+      "name": "Wayne's Screen Machine",
+      "slug": "wayne-s-screen-machine"
+    }
+  ]
+}

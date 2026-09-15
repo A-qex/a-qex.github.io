@@ -1,0 +1,13 @@
+{
+  "id": 10012,
+  "name": "WD TRAILER MFG",
+  "slug": "wd-trailer-mfg",
+  "logo": "logos/wd-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 25872,
+      "name": "WD Trailer Mfg",
+      "slug": "wd-trailer-mfg"
+    }
+  ]
+}

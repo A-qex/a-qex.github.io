@@ -1,0 +1,13 @@
+{
+  "id": 3824,
+  "name": "STREET SMART PERFORMANCE",
+  "slug": "street-smart-performance",
+  "logo": "logos/street-smart-performance.svg",
+  "models": [
+    {
+      "id": 8354,
+      "name": "Street Smart Performance",
+      "slug": "street-smart-performance"
+    }
+  ]
+}

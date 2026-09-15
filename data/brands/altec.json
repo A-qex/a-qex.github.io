@@ -1,0 +1,23 @@
+{
+  "id": 541,
+  "name": "ALTEC",
+  "slug": "altec",
+  "logo": "logos/altec.svg",
+  "models": [
+    {
+      "id": 2816,
+      "name": "Altec",
+      "slug": "altec"
+    },
+    {
+      "id": 12030,
+      "name": "Altec Industries, Inc.",
+      "slug": "altec-industries-inc"
+    },
+    {
+      "id": 28753,
+      "name": "CALTEC LLC",
+      "slug": "caltec-llc"
+    }
+  ]
+}

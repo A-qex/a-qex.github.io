@@ -1,0 +1,13 @@
+{
+  "id": 5705,
+  "name": "CALIFORNIA SIDECAR",
+  "slug": "california-sidecar",
+  "logo": "logos/california-sidecar.svg",
+  "models": [
+    {
+      "id": 14923,
+      "name": "California Sidecar",
+      "slug": "california-sidecar"
+    }
+  ]
+}

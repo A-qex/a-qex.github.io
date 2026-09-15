@@ -1,0 +1,13 @@
+{
+  "id": 12070,
+  "name": "ROMARCO",
+  "slug": "romarco",
+  "logo": "logos/romarco.svg",
+  "models": [
+    {
+      "id": 31382,
+      "name": "ROMARCO",
+      "slug": "romarco"
+    }
+  ]
+}

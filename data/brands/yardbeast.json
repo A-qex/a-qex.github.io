@@ -1,0 +1,13 @@
+{
+  "id": 7468,
+  "name": "YARDBEAST",
+  "slug": "yardbeast",
+  "logo": "logos/yardbeast.svg",
+  "models": [
+    {
+      "id": 20280,
+      "name": "Rederick Metal Industries Corp.",
+      "slug": "rederick-metal-industries-corp"
+    }
+  ]
+}

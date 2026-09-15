@@ -1,0 +1,13 @@
+{
+  "id": 12664,
+  "name": "ROADHOUSE CYCLES",
+  "slug": "roadhouse-cycles",
+  "logo": "logos/roadhouse-cycles.svg",
+  "models": [
+    {
+      "id": 33209,
+      "name": "Roadhouse Cycles",
+      "slug": "roadhouse-cycles"
+    }
+  ]
+}

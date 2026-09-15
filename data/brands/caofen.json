@@ -1,0 +1,168 @@
+{
+  "id": 11578,
+  "name": "CAOFEN",
+  "slug": "caofen",
+  "logo": "logos/caofen.svg",
+  "models": [
+    {
+      "id": 29890,
+      "name": "CAOFEN",
+      "slug": "caofen"
+    },
+    {
+      "id": 29891,
+      "name": "START",
+      "slug": "start"
+    },
+    {
+      "id": 29892,
+      "name": "WAY",
+      "slug": "way"
+    },
+    {
+      "id": 29893,
+      "name": "TIME",
+      "slug": "time"
+    },
+    {
+      "id": 29894,
+      "name": "HT5",
+      "slug": "ht5"
+    },
+    {
+      "id": 29895,
+      "name": "USS",
+      "slug": "uss"
+    },
+    {
+      "id": 29896,
+      "name": "TANK",
+      "slug": "tank"
+    },
+    {
+      "id": 29897,
+      "name": "LEOPARD",
+      "slug": "leopard"
+    },
+    {
+      "id": 29898,
+      "name": "FLY",
+      "slug": "fly"
+    },
+    {
+      "id": 29899,
+      "name": "F80",
+      "slug": "f80"
+    },
+    {
+      "id": 29900,
+      "name": "F10",
+      "slug": "f10"
+    },
+    {
+      "id": 29901,
+      "name": "F12",
+      "slug": "f12"
+    },
+    {
+      "id": 29902,
+      "name": "F16",
+      "slug": "f16"
+    },
+    {
+      "id": 29903,
+      "name": "F18",
+      "slug": "f18"
+    },
+    {
+      "id": 29904,
+      "name": "F33",
+      "slug": "f33"
+    },
+    {
+      "id": 29905,
+      "name": "F2000",
+      "slug": "f2000"
+    },
+    {
+      "id": 29906,
+      "name": "HUANGHE",
+      "slug": "huanghe"
+    },
+    {
+      "id": 29907,
+      "name": "SOCO",
+      "slug": "soco"
+    },
+    {
+      "id": 29908,
+      "name": "HORWIN",
+      "slug": "horwin"
+    },
+    {
+      "id": 29909,
+      "name": "LUNA",
+      "slug": "luna"
+    },
+    {
+      "id": 29910,
+      "name": "MASSIMO",
+      "slug": "massimo"
+    },
+    {
+      "id": 29911,
+      "name": "NATI",
+      "slug": "nati"
+    },
+    {
+      "id": 29912,
+      "name": "Z1",
+      "slug": "z1"
+    },
+    {
+      "id": 29913,
+      "name": "KSR",
+      "slug": "ksr"
+    },
+    {
+      "id": 29914,
+      "name": "SMILE",
+      "slug": "smile"
+    },
+    {
+      "id": 29915,
+      "name": "Z2",
+      "slug": "z2"
+    },
+    {
+      "id": 29916,
+      "name": "Z3",
+      "slug": "z3"
+    },
+    {
+      "id": 29917,
+      "name": "VERA",
+      "slug": "vera"
+    },
+    {
+      "id": 29918,
+      "name": "Z4",
+      "slug": "z4"
+    },
+    {
+      "id": 29919,
+      "name": "Z5",
+      "slug": "z5"
+    },
+    {
+      "id": 29920,
+      "name": "Z6",
+      "slug": "z6"
+    },
+    {
+      "id": 29921,
+      "name": "Z8",
+      "slug": "z8"
+    }
+  ]
+}

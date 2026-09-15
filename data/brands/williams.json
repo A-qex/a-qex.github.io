@@ -1,0 +1,38 @@
+{
+  "id": 5856,
+  "name": "WILLIAMS",
+  "slug": "williams",
+  "logo": "logos/williams.svg",
+  "models": [
+    {
+      "id": 5964,
+      "name": "Hank Williams Trailer Manufacturing",
+      "slug": "hank-williams-trailer-manufacturing"
+    },
+    {
+      "id": 8394,
+      "name": "Williamson Ocean-Trailers",
+      "slug": "williamson-ocean-trailers"
+    },
+    {
+      "id": 15294,
+      "name": "Williams Trailer",
+      "slug": "williams-trailer"
+    },
+    {
+      "id": 21308,
+      "name": "Log Trailer",
+      "slug": "log-trailer"
+    },
+    {
+      "id": 22584,
+      "name": "Williams Fire and Hazard Control, Inc.",
+      "slug": "williams-fire-and-hazard-control-inc"
+    },
+    {
+      "id": 27637,
+      "name": "J.W. Williams, Inc.",
+      "slug": "j-w-williams-inc"
+    }
+  ]
+}

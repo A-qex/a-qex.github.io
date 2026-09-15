@@ -1,0 +1,23 @@
+{
+  "id": 8138,
+  "name": "CARBO TECH, INC",
+  "slug": "carbo-tech-inc",
+  "logo": "logos/carbo-tech-inc.svg",
+  "models": [
+    {
+      "id": 21685,
+      "name": "Combo Body",
+      "slug": "combo-body"
+    },
+    {
+      "id": 21686,
+      "name": "Portable",
+      "slug": "portable"
+    },
+    {
+      "id": 21687,
+      "name": "Transport",
+      "slug": "transport"
+    }
+  ]
+}

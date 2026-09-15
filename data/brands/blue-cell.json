@@ -1,0 +1,13 @@
+{
+  "id": 14137,
+  "name": "BLUE CELL",
+  "slug": "blue-cell",
+  "logo": "logos/blue-cell.svg",
+  "models": [
+    {
+      "id": 38101,
+      "name": "Blue Cell",
+      "slug": "blue-cell"
+    }
+  ]
+}

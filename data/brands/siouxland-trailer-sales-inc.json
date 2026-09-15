@@ -1,0 +1,18 @@
+{
+  "id": 7125,
+  "name": "SIOUXLAND TRAILER SALES INC",
+  "slug": "siouxland-trailer-sales-inc",
+  "logo": "logos/siouxland-trailer-sales-inc.svg",
+  "models": [
+    {
+      "id": 18976,
+      "name": "SIOUXLAND TRAILER",
+      "slug": "siouxland-trailer"
+    },
+    {
+      "id": 18977,
+      "name": "DOLLY",
+      "slug": "dolly"
+    }
+  ]
+}

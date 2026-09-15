@@ -1,0 +1,13 @@
+{
+  "id": 718,
+  "name": "AMERICAN RECREATIONAL VEHICLES",
+  "slug": "american-recreational-vehicles",
+  "logo": "logos/american-recreational-vehicles.svg",
+  "models": [
+    {
+      "id": 3854,
+      "name": "American Recreational Vehicles",
+      "slug": "american-recreational-vehicles"
+    }
+  ]
+}

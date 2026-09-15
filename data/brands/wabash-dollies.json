@@ -1,0 +1,13 @@
+{
+  "id": 12321,
+  "name": "WABASH DOLLIES",
+  "slug": "wabash-dollies",
+  "logo": "logos/wabash-dollies.svg",
+  "models": [
+    {
+      "id": 32080,
+      "name": "Dolly",
+      "slug": "dolly"
+    }
+  ]
+}

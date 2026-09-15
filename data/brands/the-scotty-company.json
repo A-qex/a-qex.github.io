@@ -1,0 +1,13 @@
+{
+  "id": 9576,
+  "name": "THE SCOTTY COMPANY",
+  "slug": "the-scotty-company",
+  "logo": "logos/the-scotty-company.svg",
+  "models": [
+    {
+      "id": 23895,
+      "name": "The Scotty Company",
+      "slug": "the-scotty-company"
+    }
+  ]
+}

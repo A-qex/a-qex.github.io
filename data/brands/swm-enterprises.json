@@ -1,0 +1,13 @@
+{
+  "id": 4680,
+  "name": "SWM ENTERPRISES",
+  "slug": "swm-enterprises",
+  "logo": "logos/swm-enterprises.svg",
+  "models": [
+    {
+      "id": 9932,
+      "name": "SWM Enterprises LLC",
+      "slug": "swm-enterprises-llc"
+    }
+  ]
+}

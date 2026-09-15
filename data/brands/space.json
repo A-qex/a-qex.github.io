@@ -1,0 +1,28 @@
+{
+  "id": 10865,
+  "name": "SPACE",
+  "slug": "space",
+  "logo": "logos/space.svg",
+  "models": [
+    {
+      "id": 6462,
+      "name": "Nanfang Space Navigation Science & Technology",
+      "slug": "nanfang-space-navigation-science-technology"
+    },
+    {
+      "id": 6983,
+      "name": "Space Coast Industries, Inc.",
+      "slug": "space-coast-industries-inc"
+    },
+    {
+      "id": 28343,
+      "name": "Space Trailers",
+      "slug": "space-trailers"
+    },
+    {
+      "id": 28421,
+      "name": "SPACE Trailer",
+      "slug": "space-trailer"
+    }
+  ]
+}

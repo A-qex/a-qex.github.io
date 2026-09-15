@@ -1,0 +1,13 @@
+{
+  "id": 7098,
+  "name": "USPC",
+  "slug": "uspc",
+  "logo": "logos/uspc.svg",
+  "models": [
+    {
+      "id": 18927,
+      "name": "USPC",
+      "slug": "uspc"
+    }
+  ]
+}

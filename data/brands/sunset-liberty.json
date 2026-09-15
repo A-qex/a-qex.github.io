@@ -1,0 +1,13 @@
+{
+  "id": 3157,
+  "name": "SUNSET LIBERTY",
+  "slug": "sunset-liberty",
+  "logo": "logos/sunset-liberty.svg",
+  "models": [
+    {
+      "id": 28413,
+      "name": "Liberty",
+      "slug": "liberty"
+    }
+  ]
+}

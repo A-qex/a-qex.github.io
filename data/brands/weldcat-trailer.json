@@ -1,0 +1,13 @@
+{
+  "id": 11680,
+  "name": "WELDCAT TRAILER",
+  "slug": "weldcat-trailer",
+  "logo": "logos/weldcat-trailer.svg",
+  "models": [
+    {
+      "id": 30209,
+      "name": "WELDCAT Trailer",
+      "slug": "weldcat-trailer"
+    }
+  ]
+}

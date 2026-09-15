@@ -1,0 +1,13 @@
+{
+  "id": 3591,
+  "name": "SIGNCO",
+  "slug": "signco",
+  "logo": "logos/signco.svg",
+  "models": [
+    {
+      "id": 7973,
+      "name": "SIGNCO",
+      "slug": "signco"
+    }
+  ]
+}

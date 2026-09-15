@@ -1,0 +1,13 @@
+{
+  "id": 12863,
+  "name": "BUTTE BUILDOUTS",
+  "slug": "butte-buildouts",
+  "logo": "logos/butte-buildouts.svg",
+  "models": [
+    {
+      "id": 33814,
+      "name": "Butte Buildouts",
+      "slug": "butte-buildouts"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9165,
+  "name": "PDI TORAX SYSTEMS",
+  "slug": "pdi-torax-systems",
+  "logo": "logos/pdi-torax-systems.svg",
+  "models": [
+    {
+      "id": 23401,
+      "name": "PDI Torax Systems",
+      "slug": "pdi-torax-systems"
+    }
+  ]
+}

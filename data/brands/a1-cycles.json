@@ -1,0 +1,13 @@
+{
+  "id": 624,
+  "name": "A1 CYCLES",
+  "slug": "a1-cycles",
+  "logo": "logos/a1-cycles.svg",
+  "models": [
+    {
+      "id": 3739,
+      "name": "A1 Cycles",
+      "slug": "a1-cycles"
+    }
+  ]
+}

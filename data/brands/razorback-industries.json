@@ -1,0 +1,13 @@
+{
+  "id": 2912,
+  "name": "RAZORBACK INDUSTRIES",
+  "slug": "razorback-industries",
+  "logo": "logos/razorback-industries.svg",
+  "models": [
+    {
+      "id": 6864,
+      "name": "Razorback Industries",
+      "slug": "razorback-industries"
+    }
+  ]
+}

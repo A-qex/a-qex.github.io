@@ -1,0 +1,13 @@
+{
+  "id": 5697,
+  "name": "ASHFORD MFG",
+  "slug": "ashford-mfg",
+  "logo": "logos/ashford-mfg.svg",
+  "models": [
+    {
+      "id": 14916,
+      "name": "Travel Park",
+      "slug": "travel-park"
+    }
+  ]
+}

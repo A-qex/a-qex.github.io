@@ -1,0 +1,23 @@
+{
+  "id": 10336,
+  "name": "TRAILERMAN TRAILERS",
+  "slug": "trailerman-trailers",
+  "logo": "logos/trailerman-trailers.svg",
+  "models": [
+    {
+      "id": 7538,
+      "name": "TRAILERMAN TRAILERS, INC.",
+      "slug": "trailerman-trailers-inc"
+    },
+    {
+      "id": 27321,
+      "name": "Trailerman Trailers",
+      "slug": "trailerman-trailers"
+    },
+    {
+      "id": 32305,
+      "name": "Trailerman Trailers Ltd",
+      "slug": "trailerman-trailers-ltd"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5932,
+  "name": "TALBERT",
+  "slug": "talbert",
+  "logo": "logos/talbert.svg",
+  "models": [
+    {
+      "id": 18136,
+      "name": "TALBERT",
+      "slug": "talbert"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 938,
+  "name": "DESERT TOYS RV",
+  "slug": "desert-toys-rv",
+  "logo": "logos/desert-toys-rv.svg",
+  "models": [
+    {
+      "id": 4137,
+      "name": "Desert Toys RV",
+      "slug": "desert-toys-rv"
+    }
+  ]
+}

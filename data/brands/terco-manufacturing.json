@@ -1,0 +1,13 @@
+{
+  "id": 3294,
+  "name": "TERCO MANUFACTURING",
+  "slug": "terco-manufacturing",
+  "logo": "logos/terco-manufacturing.svg",
+  "models": [
+    {
+      "id": 7438,
+      "name": "Terco Manufacturing",
+      "slug": "terco-manufacturing"
+    }
+  ]
+}

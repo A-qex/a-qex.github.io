@@ -1,0 +1,13 @@
+{
+  "id": 7707,
+  "name": "X-CEL TRAILERS",
+  "slug": "x-cel-trailers",
+  "logo": "logos/x-cel-trailers.svg",
+  "models": [
+    {
+      "id": 20711,
+      "name": "X-CEL Trailers",
+      "slug": "x-cel-trailers"
+    }
+  ]
+}

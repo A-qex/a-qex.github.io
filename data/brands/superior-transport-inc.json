@@ -1,0 +1,13 @@
+{
+  "id": 8106,
+  "name": "SUPERIOR TRANSPORT INC",
+  "slug": "superior-transport-inc",
+  "logo": "logos/superior-transport-inc.svg",
+  "models": [
+    {
+      "id": 35019,
+      "name": "Superior Transport Inc",
+      "slug": "superior-transport-inc"
+    }
+  ]
+}

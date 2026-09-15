@@ -1,0 +1,13 @@
+{
+  "id": 7224,
+  "name": "BEAR TRAILER MANUFACTURING",
+  "slug": "bear-trailer-manufacturing",
+  "logo": "logos/bear-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 19530,
+      "name": "Bear Trailer Manufacturing",
+      "slug": "bear-trailer-manufacturing"
+    }
+  ]
+}

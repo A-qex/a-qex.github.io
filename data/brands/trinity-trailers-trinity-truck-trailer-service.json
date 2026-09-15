@@ -1,0 +1,13 @@
+{
+  "id": 9744,
+  "name": "TRINITY TRAILERS (TRINITY TRUCK & TRAILER SERVICE)",
+  "slug": "trinity-trailers-trinity-truck-trailer-service",
+  "logo": "logos/trinity-trailers-trinity-truck-trailer-service.svg",
+  "models": [
+    {
+      "id": 24952,
+      "name": "Trinity Trailers (Trinity Truck & Trailer Service)",
+      "slug": "trinity-trailers-trinity-truck-trailer-service"
+    }
+  ]
+}

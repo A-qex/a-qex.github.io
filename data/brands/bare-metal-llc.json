@@ -1,0 +1,13 @@
+{
+  "id": 10071,
+  "name": "BARE METAL, LLC",
+  "slug": "bare-metal-llc",
+  "logo": "logos/bare-metal-llc.svg",
+  "models": [
+    {
+      "id": 26022,
+      "name": "Bare Metal, LLC",
+      "slug": "bare-metal-llc"
+    }
+  ]
+}

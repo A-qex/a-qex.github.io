@@ -1,0 +1,13 @@
+{
+  "id": 6651,
+  "name": "TEMPEST CYCLES",
+  "slug": "tempest-cycles",
+  "logo": "logos/tempest-cycles.svg",
+  "models": [
+    {
+      "id": 18017,
+      "name": "TEMPEST CYCLES",
+      "slug": "tempest-cycles"
+    }
+  ]
+}

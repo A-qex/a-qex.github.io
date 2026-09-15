@@ -1,0 +1,13 @@
+{
+  "id": 7521,
+  "name": "UNI-GO NZ LTD",
+  "slug": "uni-go-nz-ltd",
+  "logo": "logos/uni-go-nz-ltd.svg",
+  "models": [
+    {
+      "id": 20389,
+      "name": "Uni-Go Nz Ltd Trailer",
+      "slug": "uni-go-nz-ltd-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5494,
+  "name": "WALLRICH WELDING",
+  "slug": "wallrich-welding",
+  "logo": "logos/wallrich-welding.svg",
+  "models": [
+    {
+      "id": 14246,
+      "name": "Wallrich Welding",
+      "slug": "wallrich-welding"
+    }
+  ]
+}

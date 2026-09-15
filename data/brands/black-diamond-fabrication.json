@@ -1,0 +1,13 @@
+{
+  "id": 9683,
+  "name": "BLACK DIAMOND FABRICATION",
+  "slug": "black-diamond-fabrication",
+  "logo": "logos/black-diamond-fabrication.svg",
+  "models": [
+    {
+      "id": 24719,
+      "name": "Black Diamond Fabrication",
+      "slug": "black-diamond-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3145,
+  "name": "SYLVANSPORT",
+  "slug": "sylvansport",
+  "logo": "logos/sylvansport.svg",
+  "models": [
+    {
+      "id": 7243,
+      "name": "SylvanSport",
+      "slug": "sylvansport"
+    }
+  ]
+}

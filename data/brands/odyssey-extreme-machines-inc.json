@@ -1,0 +1,13 @@
+{
+  "id": 8270,
+  "name": "ODYSSEY EXTREME MACHINES INC",
+  "slug": "odyssey-extreme-machines-inc",
+  "logo": "logos/odyssey-extreme-machines-inc.svg",
+  "models": [
+    {
+      "id": 22014,
+      "name": "Odyssey Extreme Machines Inc Motorcycle",
+      "slug": "odyssey-extreme-machines-inc-motorcycle"
+    }
+  ]
+}

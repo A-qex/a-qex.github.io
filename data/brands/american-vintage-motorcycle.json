@@ -1,0 +1,13 @@
+{
+  "id": 10376,
+  "name": "AMERICAN VINTAGE MOTORCYCLE",
+  "slug": "american-vintage-motorcycle",
+  "logo": "logos/american-vintage-motorcycle.svg",
+  "models": [
+    {
+      "id": 27391,
+      "name": "American Vintage Motorcycle",
+      "slug": "american-vintage-motorcycle"
+    }
+  ]
+}

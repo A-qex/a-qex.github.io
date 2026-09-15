@@ -1,0 +1,13 @@
+{
+  "id": 2818,
+  "name": "RIG WORKS",
+  "slug": "rig-works",
+  "logo": "logos/rig-works.svg",
+  "models": [
+    {
+      "id": 6759,
+      "name": "Rig Works Inc.",
+      "slug": "rig-works-inc"
+    }
+  ]
+}

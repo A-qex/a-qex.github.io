@@ -1,0 +1,13 @@
+{
+  "id": 13683,
+  "name": "RHYNO",
+  "slug": "rhyno",
+  "logo": "logos/rhyno.svg",
+  "models": [
+    {
+      "id": 36522,
+      "name": "Rhyno",
+      "slug": "rhyno"
+    }
+  ]
+}

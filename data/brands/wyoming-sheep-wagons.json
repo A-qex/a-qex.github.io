@@ -1,0 +1,13 @@
+{
+  "id": 8276,
+  "name": "WYOMING SHEEP WAGONS",
+  "slug": "wyoming-sheep-wagons",
+  "logo": "logos/wyoming-sheep-wagons.svg",
+  "models": [
+    {
+      "id": 22021,
+      "name": "Wyoming Sheep Wagons",
+      "slug": "wyoming-sheep-wagons"
+    }
+  ]
+}

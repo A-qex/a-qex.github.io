@@ -1,0 +1,13 @@
+{
+  "id": 4400,
+  "name": "SPENCER BOWMAN CUSTOMS",
+  "slug": "spencer-bowman-customs",
+  "logo": "logos/spencer-bowman-customs.svg",
+  "models": [
+    {
+      "id": 9203,
+      "name": "Spencer Bowman Customs",
+      "slug": "spencer-bowman-customs"
+    }
+  ]
+}

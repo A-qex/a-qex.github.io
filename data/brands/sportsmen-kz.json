@@ -1,0 +1,13 @@
+{
+  "id": 13214,
+  "name": "SPORTSMEN (KZ)",
+  "slug": "sportsmen-kz",
+  "logo": "logos/sportsmen-kz.svg",
+  "models": [
+    {
+      "id": 35098,
+      "name": "Sportsmen",
+      "slug": "sportsmen"
+    }
+  ]
+}

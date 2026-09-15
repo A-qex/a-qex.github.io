@@ -1,0 +1,13 @@
+{
+  "id": 12868,
+  "name": "RIDGELINE",
+  "slug": "ridgeline",
+  "logo": "logos/ridgeline.svg",
+  "models": [
+    {
+      "id": 33826,
+      "name": "Ridgeline",
+      "slug": "ridgeline"
+    }
+  ]
+}

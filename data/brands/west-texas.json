@@ -1,0 +1,18 @@
+{
+  "id": 10374,
+  "name": "WEST TEXAS",
+  "slug": "west-texas",
+  "logo": "logos/west-texas.svg",
+  "models": [
+    {
+      "id": 20831,
+      "name": "WEST TEXAS DOLLIES INC.",
+      "slug": "west-texas-dollies-inc"
+    },
+    {
+      "id": 27389,
+      "name": "West Texas",
+      "slug": "west-texas"
+    }
+  ]
+}

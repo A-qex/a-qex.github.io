@@ -1,0 +1,13 @@
+{
+  "id": 1184,
+  "name": "CANADA TRAILERS MANUFACTURING",
+  "slug": "canada-trailers-manufacturing",
+  "logo": "logos/canada-trailers-manufacturing.svg",
+  "models": [
+    {
+      "id": 4495,
+      "name": "Canada Trailers Manufacturing",
+      "slug": "canada-trailers-manufacturing"
+    }
+  ]
+}

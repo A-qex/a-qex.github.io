@@ -1,0 +1,13 @@
+{
+  "id": 3783,
+  "name": "VALENTI CHOPPERS",
+  "slug": "valenti-choppers",
+  "logo": "logos/valenti-choppers.svg",
+  "models": [
+    {
+      "id": 8289,
+      "name": "Valenti Choppers",
+      "slug": "valenti-choppers"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 7260,
+  "name": "DOUGLAS MARINE CORPORATION",
+  "slug": "douglas-marine-corporation",
+  "logo": "logos/douglas-marine-corporation.svg",
+  "models": [
+    {
+      "id": 19581,
+      "name": "SKATER 24",
+      "slug": "skater-24"
+    },
+    {
+      "id": 19582,
+      "name": "SKATER 28",
+      "slug": "skater-28"
+    },
+    {
+      "id": 19583,
+      "name": "SKATER 32",
+      "slug": "skater-32"
+    },
+    {
+      "id": 19584,
+      "name": "SKATER 40",
+      "slug": "skater-40"
+    }
+  ]
+}

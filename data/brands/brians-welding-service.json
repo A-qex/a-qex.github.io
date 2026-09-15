@@ -1,0 +1,13 @@
+{
+  "id": 9393,
+  "name": "BRIANS WELDING SERVICE",
+  "slug": "brians-welding-service",
+  "logo": "logos/brians-welding-service.svg",
+  "models": [
+    {
+      "id": 23655,
+      "name": "Brians Welding Service",
+      "slug": "brians-welding-service"
+    }
+  ]
+}

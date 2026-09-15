@@ -1,0 +1,63 @@
+{
+  "id": 12632,
+  "name": "ATLANT",
+  "slug": "atlant",
+  "logo": "logos/atlant.svg",
+  "models": [
+    {
+      "id": 6233,
+      "name": "Mid-Atlantic Transport, Inc.",
+      "slug": "mid-atlantic-transport-inc"
+    },
+    {
+      "id": 15737,
+      "name": "Atlanta Fabricating & Equipment Co",
+      "slug": "atlanta-fabricating-equipment-co"
+    },
+    {
+      "id": 17658,
+      "name": "ATLANTIC TRAILERS",
+      "slug": "atlantic-trailers"
+    },
+    {
+      "id": 18323,
+      "name": "MID-ATLANTIC LEASING, CORP.",
+      "slug": "mid-atlantic-leasing-corp"
+    },
+    {
+      "id": 29111,
+      "name": "SOUTH ATLANTA GOLF CARTS",
+      "slug": "south-atlanta-golf-carts"
+    },
+    {
+      "id": 31651,
+      "name": "Atlantic Marine Trailers",
+      "slug": "atlantic-marine-trailers"
+    },
+    {
+      "id": 32078,
+      "name": "Gulf Atlantic Cottages",
+      "slug": "gulf-atlantic-cottages"
+    },
+    {
+      "id": 33144,
+      "name": "ES",
+      "slug": "es"
+    },
+    {
+      "id": 33148,
+      "name": "EM",
+      "slug": "em"
+    },
+    {
+      "id": 33152,
+      "name": "EB",
+      "slug": "eb"
+    },
+    {
+      "id": 35527,
+      "name": "Atlantic Trailers Inc",
+      "slug": "atlantic-trailers-inc"
+    }
+  ]
+}

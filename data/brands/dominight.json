@@ -1,0 +1,13 @@
+{
+  "id": 4625,
+  "name": "DOMINIGHT",
+  "slug": "dominight",
+  "logo": "logos/dominight.svg",
+  "models": [
+    {
+      "id": 9816,
+      "name": "Dominight LLC",
+      "slug": "dominight-llc"
+    }
+  ]
+}

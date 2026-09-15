@@ -1,0 +1,38 @@
+{
+  "id": 10821,
+  "name": "THAMLEV",
+  "slug": "thamlev",
+  "logo": "logos/thamlev.svg",
+  "models": [
+    {
+      "id": 28355,
+      "name": "CITY Cobra",
+      "slug": "city-cobra"
+    },
+    {
+      "id": 28356,
+      "name": "CITY Cruiser",
+      "slug": "city-cruiser"
+    },
+    {
+      "id": 28357,
+      "name": "CITY Light",
+      "slug": "city-light"
+    },
+    {
+      "id": 30120,
+      "name": "Windcatcher",
+      "slug": "windcatcher"
+    },
+    {
+      "id": 30121,
+      "name": "Viper",
+      "slug": "viper"
+    },
+    {
+      "id": 32261,
+      "name": "Cobra Gyro",
+      "slug": "cobra-gyro"
+    }
+  ]
+}

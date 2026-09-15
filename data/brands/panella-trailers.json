@@ -1,0 +1,13 @@
+{
+  "id": 4219,
+  "name": "PANELLA TRAILERS",
+  "slug": "panella-trailers",
+  "logo": "logos/panella-trailers.svg",
+  "models": [
+    {
+      "id": 8984,
+      "name": "PANELLA TRAILERS",
+      "slug": "panella-trailers"
+    }
+  ]
+}

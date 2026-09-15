@@ -1,0 +1,13 @@
+{
+  "id": 8653,
+  "name": "POWER & CHROME",
+  "slug": "power-chrome",
+  "logo": "logos/power-chrome.svg",
+  "models": [
+    {
+      "id": 22704,
+      "name": "Power & Chrome",
+      "slug": "power-chrome"
+    }
+  ]
+}

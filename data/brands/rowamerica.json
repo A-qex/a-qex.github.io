@@ -1,0 +1,13 @@
+{
+  "id": 12242,
+  "name": "ROWAMERICA",
+  "slug": "rowamerica",
+  "logo": "logos/rowamerica.svg",
+  "models": [
+    {
+      "id": 31923,
+      "name": "ROWAMERICA",
+      "slug": "rowamerica"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 9807,
+  "name": "RC TRAILERS",
+  "slug": "rc-trailers",
+  "logo": "logos/rc-trailers.svg",
+  "models": [
+    {
+      "id": 25184,
+      "name": "RC Trailers",
+      "slug": "rc-trailers"
+    },
+    {
+      "id": 36129,
+      "name": "Zurc Trailers",
+      "slug": "zurc-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11640,
+  "name": "ULURU",
+  "slug": "uluru",
+  "logo": "logos/uluru.svg",
+  "models": [
+    {
+      "id": 30151,
+      "name": "Uluru",
+      "slug": "uluru"
+    }
+  ]
+}

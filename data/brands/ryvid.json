@@ -1,0 +1,13 @@
+{
+  "id": 11924,
+  "name": "RYVID",
+  "slug": "ryvid",
+  "logo": "logos/ryvid.svg",
+  "models": [
+    {
+      "id": 30775,
+      "name": "Anthem",
+      "slug": "anthem"
+    }
+  ]
+}

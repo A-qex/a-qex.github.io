@@ -1,0 +1,28 @@
+{
+  "id": 7434,
+  "name": "DELAVAN INDUSTRIES, INC",
+  "slug": "delavan-industries-inc",
+  "logo": "logos/delavan-industries-inc.svg",
+  "models": [
+    {
+      "id": 19825,
+      "name": "Model 2877A",
+      "slug": "model-2877a"
+    },
+    {
+      "id": 19826,
+      "name": "Model 2878",
+      "slug": "model-2878"
+    },
+    {
+      "id": 19827,
+      "name": "Model 6000",
+      "slug": "model-6000"
+    },
+    {
+      "id": 19828,
+      "name": "Model 4000",
+      "slug": "model-4000"
+    }
+  ]
+}

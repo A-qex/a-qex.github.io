@@ -1,0 +1,13 @@
+{
+  "id": 2921,
+  "name": "POLAR TANK TRAILER",
+  "slug": "polar-tank-trailer",
+  "logo": "logos/polar-tank-trailer.svg",
+  "models": [
+    {
+      "id": 6874,
+      "name": "Polar Tank Trailer",
+      "slug": "polar-tank-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1393,
+  "name": "ELECTRIC MOBILE CARS",
+  "slug": "electric-mobile-cars",
+  "logo": "logos/electric-mobile-cars.svg",
+  "models": [
+    {
+      "id": 4745,
+      "name": "Electric Mobile Cars",
+      "slug": "electric-mobile-cars"
+    }
+  ]
+}

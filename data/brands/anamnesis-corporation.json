@@ -1,0 +1,13 @@
+{
+  "id": 12113,
+  "name": "ANAMNESIS CORPORATION",
+  "slug": "anamnesis-corporation",
+  "logo": "logos/anamnesis-corporation.svg",
+  "models": [
+    {
+      "id": 31493,
+      "name": "ANAMNESIS CORPORATION",
+      "slug": "anamnesis-corporation"
+    }
+  ]
+}

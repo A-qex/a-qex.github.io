@@ -1,0 +1,18 @@
+{
+  "id": 11367,
+  "name": "ADVANCED BOAT",
+  "slug": "advanced-boat",
+  "logo": "logos/advanced-boat.svg",
+  "models": [
+    {
+      "id": 17660,
+      "name": "ADVANCED BOAT TRAILERS, INC.",
+      "slug": "advanced-boat-trailers-inc"
+    },
+    {
+      "id": 29461,
+      "name": "ADVANCED BOAT",
+      "slug": "advanced-boat"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5907,
+  "name": "SILVER STAR MFG",
+  "slug": "silver-star-mfg",
+  "logo": "logos/silver-star-mfg.svg",
+  "models": [
+    {
+      "id": 35139,
+      "name": "Silver Star Mfg",
+      "slug": "silver-star-mfg"
+    }
+  ]
+}

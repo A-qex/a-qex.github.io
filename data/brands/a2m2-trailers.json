@@ -1,0 +1,13 @@
+{
+  "id": 11534,
+  "name": "A2M2 TRAILERS",
+  "slug": "a2m2-trailers",
+  "logo": "logos/a2m2-trailers.svg",
+  "models": [
+    {
+      "id": 29791,
+      "name": "A2M2 Trailers",
+      "slug": "a2m2-trailers"
+    }
+  ]
+}

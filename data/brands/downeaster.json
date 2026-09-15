@@ -1,0 +1,13 @@
+{
+  "id": 1753,
+  "name": "DOWNEASTER",
+  "slug": "downeaster",
+  "logo": "logos/downeaster.svg",
+  "models": [
+    {
+      "id": 5177,
+      "name": "DownEaster",
+      "slug": "downeaster"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12948,
+  "name": "1955 CUSTOM BELAIR",
+  "slug": "1955-custom-belair",
+  "logo": "logos/1955-custom-belair.svg",
+  "models": [
+    {
+      "id": 34020,
+      "name": "1955 Custom Belair",
+      "slug": "1955-custom-belair"
+    }
+  ]
+}

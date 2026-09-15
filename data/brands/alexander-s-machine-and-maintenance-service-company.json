@@ -1,0 +1,13 @@
+{
+  "id": 4588,
+  "name": "ALEXANDER'S MACHINE AND MAINTENANCE SERVICE COMPANY",
+  "slug": "alexander-s-machine-and-maintenance-service-company",
+  "logo": "logos/alexander-s-machine-and-maintenance-service-company.svg",
+  "models": [
+    {
+      "id": 9749,
+      "name": "Alexander's Machine and Maintenance Service Company Inc.",
+      "slug": "alexander-s-machine-and-maintenance-service-company-inc"
+    }
+  ]
+}

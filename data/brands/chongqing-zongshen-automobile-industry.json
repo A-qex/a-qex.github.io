@@ -1,0 +1,13 @@
+{
+  "id": 4738,
+  "name": "CHONGQING ZONGSHEN AUTOMOBILE INDUSTRY",
+  "slug": "chongqing-zongshen-automobile-industry",
+  "logo": "logos/chongqing-zongshen-automobile-industry.svg",
+  "models": [
+    {
+      "id": 31364,
+      "name": "RX1E",
+      "slug": "rx1e"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12731,
+  "name": "WESTERN ELITE",
+  "slug": "western-elite",
+  "logo": "logos/western-elite.svg",
+  "models": [
+    {
+      "id": 33529,
+      "name": "Western Elite",
+      "slug": "western-elite"
+    }
+  ]
+}

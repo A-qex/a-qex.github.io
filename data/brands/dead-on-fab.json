@@ -1,0 +1,13 @@
+{
+  "id": 12300,
+  "name": "DEAD ON FAB",
+  "slug": "dead-on-fab",
+  "logo": "logos/dead-on-fab.svg",
+  "models": [
+    {
+      "id": 32040,
+      "name": "Dead On Fab",
+      "slug": "dead-on-fab"
+    }
+  ]
+}

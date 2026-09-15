@@ -1,0 +1,13 @@
+{
+  "id": 1406,
+  "name": "ECHO MANUFACTURING, LLC",
+  "slug": "echo-manufacturing-llc",
+  "logo": "logos/echo-manufacturing-llc.svg",
+  "models": [
+    {
+      "id": 4754,
+      "name": "Echo Manufacturing, LLC",
+      "slug": "echo-manufacturing-llc"
+    }
+  ]
+}

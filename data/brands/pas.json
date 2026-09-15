@@ -1,0 +1,68 @@
+{
+  "id": 7225,
+  "name": "PAS",
+  "slug": "pas",
+  "logo": "logos/pas.svg",
+  "models": [
+    {
+      "id": 5326,
+      "name": "COMPASS NORTH",
+      "slug": "compass-north"
+    },
+    {
+      "id": 18671,
+      "name": "EL PASO TRAILERS",
+      "slug": "el-paso-trailers"
+    },
+    {
+      "id": 19531,
+      "name": "GLS",
+      "slug": "gls"
+    },
+    {
+      "id": 19532,
+      "name": "HSE",
+      "slug": "hse"
+    },
+    {
+      "id": 19533,
+      "name": "GLD",
+      "slug": "gld"
+    },
+    {
+      "id": 19534,
+      "name": "AMG",
+      "slug": "amg"
+    },
+    {
+      "id": 19535,
+      "name": "LSX",
+      "slug": "lsx"
+    },
+    {
+      "id": 28937,
+      "name": "Passport",
+      "slug": "passport"
+    },
+    {
+      "id": 30033,
+      "name": "Compass Trailers",
+      "slug": "compass-trailers"
+    },
+    {
+      "id": 30232,
+      "name": "Compass Point Trailers",
+      "slug": "compass-point-trailers"
+    },
+    {
+      "id": 31704,
+      "name": "PASQ, LLC",
+      "slug": "pasq-llc"
+    },
+    {
+      "id": 35251,
+      "name": "Compass",
+      "slug": "compass"
+    }
+  ]
+}

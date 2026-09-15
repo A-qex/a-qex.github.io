@@ -1,0 +1,13 @@
+{
+  "id": 12980,
+  "name": "ELKINGTON",
+  "slug": "elkington",
+  "logo": "logos/elkington.svg",
+  "models": [
+    {
+      "id": 34083,
+      "name": "Original",
+      "slug": "original"
+    }
+  ]
+}

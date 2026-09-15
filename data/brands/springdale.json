@@ -1,0 +1,13 @@
+{
+  "id": 11108,
+  "name": "SPRINGDALE",
+  "slug": "springdale",
+  "logo": "logos/springdale.svg",
+  "models": [
+    {
+      "id": 28942,
+      "name": "Springdale",
+      "slug": "springdale"
+    }
+  ]
+}

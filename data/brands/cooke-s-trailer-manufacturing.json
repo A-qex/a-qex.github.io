@@ -1,0 +1,13 @@
+{
+  "id": 7683,
+  "name": "COOKE'S TRAILER MANUFACTURING",
+  "slug": "cooke-s-trailer-manufacturing",
+  "logo": "logos/cooke-s-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 35017,
+      "name": "Cooke's Trailer Manufacturing",
+      "slug": "cooke-s-trailer-manufacturing"
+    }
+  ]
+}

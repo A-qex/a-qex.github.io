@@ -1,0 +1,13 @@
+{
+  "id": 4770,
+  "name": "COOL CITY INC",
+  "slug": "cool-city-inc",
+  "logo": "logos/cool-city-inc.svg",
+  "models": [
+    {
+      "id": 10468,
+      "name": "Cool City Inc",
+      "slug": "cool-city-inc"
+    }
+  ]
+}

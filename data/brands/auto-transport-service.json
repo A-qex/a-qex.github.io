@@ -1,0 +1,18 @@
+{
+  "id": 9157,
+  "name": "AUTO TRANSPORT SERVICE",
+  "slug": "auto-transport-service",
+  "logo": "logos/auto-transport-service.svg",
+  "models": [
+    {
+      "id": 23390,
+      "name": "Stinger Steered",
+      "slug": "stinger-steered"
+    },
+    {
+      "id": 23391,
+      "name": "High Mount",
+      "slug": "high-mount"
+    }
+  ]
+}

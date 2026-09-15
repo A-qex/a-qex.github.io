@@ -1,0 +1,28 @@
+{
+  "id": 12382,
+  "name": "CERBERUS",
+  "slug": "cerberus",
+  "logo": "logos/cerberus.svg",
+  "models": [
+    {
+      "id": 5204,
+      "name": "Cerberus Trikes, LLC",
+      "slug": "cerberus-trikes-llc"
+    },
+    {
+      "id": 7611,
+      "name": "Inferno",
+      "slug": "inferno"
+    },
+    {
+      "id": 7612,
+      "name": "Labyrinth",
+      "slug": "labyrinth"
+    },
+    {
+      "id": 7613,
+      "name": "SheDevil",
+      "slug": "shedevil"
+    }
+  ]
+}

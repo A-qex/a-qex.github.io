@@ -1,0 +1,13 @@
+{
+  "id": 10310,
+  "name": "BRAZOSIRONWORKS",
+  "slug": "brazosironworks",
+  "logo": "logos/brazosironworks.svg",
+  "models": [
+    {
+      "id": 27257,
+      "name": "BrazosIronWorks",
+      "slug": "brazosironworks"
+    }
+  ]
+}

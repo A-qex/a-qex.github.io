@@ -1,0 +1,33 @@
+{
+  "id": 5772,
+  "name": "CHANCE COACH",
+  "slug": "chance-coach",
+  "logo": "logos/chance-coach.svg",
+  "models": [
+    {
+      "id": 15087,
+      "name": "Rubber Tired Tram",
+      "slug": "rubber-tired-tram"
+    },
+    {
+      "id": 26786,
+      "name": "Coach",
+      "slug": "coach"
+    },
+    {
+      "id": 26787,
+      "name": "Metro Bus",
+      "slug": "metro-bus"
+    },
+    {
+      "id": 26788,
+      "name": "Streetcar",
+      "slug": "streetcar"
+    },
+    {
+      "id": 26789,
+      "name": "Tram",
+      "slug": "tram"
+    }
+  ]
+}

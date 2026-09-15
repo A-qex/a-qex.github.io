@@ -1,0 +1,48 @@
+{
+  "id": 2476,
+  "name": "ROADMASTER",
+  "slug": "roadmaster",
+  "logo": "logos/roadmaster.svg",
+  "models": [
+    {
+      "id": 6283,
+      "name": "Roadmaster",
+      "slug": "roadmaster"
+    },
+    {
+      "id": 18812,
+      "name": "ROADMASTER INDUSTRIES, INC",
+      "slug": "roadmaster-industries-inc"
+    },
+    {
+      "id": 19729,
+      "name": "SSB",
+      "slug": "ssb"
+    },
+    {
+      "id": 19730,
+      "name": "GLH",
+      "slug": "glh"
+    },
+    {
+      "id": 19731,
+      "name": "SMB",
+      "slug": "smb"
+    },
+    {
+      "id": 19732,
+      "name": "RD",
+      "slug": "rd"
+    },
+    {
+      "id": 27000,
+      "name": "Incomplete Vehicle Chassis",
+      "slug": "incomplete-vehicle-chassis"
+    },
+    {
+      "id": 35213,
+      "name": "Roadmaster LLC",
+      "slug": "roadmaster-llc"
+    }
+  ]
+}

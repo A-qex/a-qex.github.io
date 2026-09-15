@@ -1,0 +1,13 @@
+{
+  "id": 7306,
+  "name": "SIERRA PRECISION TOOL",
+  "slug": "sierra-precision-tool",
+  "logo": "logos/sierra-precision-tool.svg",
+  "models": [
+    {
+      "id": 19642,
+      "name": "FLATBED",
+      "slug": "flatbed"
+    }
+  ]
+}

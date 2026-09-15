@@ -1,0 +1,23 @@
+{
+  "id": 11876,
+  "name": "PUVITER",
+  "slug": "puviter",
+  "logo": "logos/puviter.svg",
+  "models": [
+    {
+      "id": 30643,
+      "name": "HDB",
+      "slug": "hdb"
+    },
+    {
+      "id": 30644,
+      "name": "C",
+      "slug": "c"
+    },
+    {
+      "id": 30645,
+      "name": "EDB",
+      "slug": "edb"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7685,
+  "name": "CARGO-LINER INC",
+  "slug": "cargo-liner-inc",
+  "logo": "logos/cargo-liner-inc.svg",
+  "models": [
+    {
+      "id": 20682,
+      "name": "Cargo-Liner Inc Trailer",
+      "slug": "cargo-liner-inc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 11294,
+  "name": "BLACK TEA MOTORBIKES",
+  "slug": "black-tea-motorbikes",
+  "logo": "logos/black-tea-motorbikes.svg",
+  "models": [
+    {
+      "id": 29341,
+      "name": "Bonfire & Bonfire X",
+      "slug": "bonfire-bonfire-x"
+    },
+    {
+      "id": 29342,
+      "name": "Lightning & Lightning X",
+      "slug": "lightning-lightning-x"
+    }
+  ]
+}

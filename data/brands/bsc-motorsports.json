@@ -1,0 +1,13 @@
+{
+  "id": 1082,
+  "name": "BSC MOTORSPORTS",
+  "slug": "bsc-motorsports",
+  "logo": "logos/bsc-motorsports.svg",
+  "models": [
+    {
+      "id": 4362,
+      "name": "BSC Motorsports",
+      "slug": "bsc-motorsports"
+    }
+  ]
+}

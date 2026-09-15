@@ -1,0 +1,13 @@
+{
+  "id": 617,
+  "name": "CRANEWORKS",
+  "slug": "craneworks",
+  "logo": "logos/craneworks.svg",
+  "models": [
+    {
+      "id": 3711,
+      "name": "CraneWorks",
+      "slug": "craneworks"
+    }
+  ]
+}

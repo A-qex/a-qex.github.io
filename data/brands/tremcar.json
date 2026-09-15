@@ -1,0 +1,48 @@
+{
+  "id": 10984,
+  "name": "TREMCAR",
+  "slug": "tremcar",
+  "logo": "logos/tremcar.svg",
+  "models": [
+    {
+      "id": 22044,
+      "name": "TC/DOT 406",
+      "slug": "tc-dot-406"
+    },
+    {
+      "id": 22045,
+      "name": "TC/DOT 407",
+      "slug": "tc-dot-407"
+    },
+    {
+      "id": 22046,
+      "name": "TC/DOT 412",
+      "slug": "tc-dot-412"
+    },
+    {
+      "id": 22047,
+      "name": "TC/DOT 423",
+      "slug": "tc-dot-423"
+    },
+    {
+      "id": 22048,
+      "name": "Dry-Bulk",
+      "slug": "dry-bulk"
+    },
+    {
+      "id": 22049,
+      "name": "Farm-Pick Up",
+      "slug": "farm-pick-up"
+    },
+    {
+      "id": 22050,
+      "name": "Non-Code",
+      "slug": "non-code"
+    },
+    {
+      "id": 22051,
+      "name": "Sanitary",
+      "slug": "sanitary"
+    }
+  ]
+}

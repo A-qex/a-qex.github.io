@@ -1,0 +1,13 @@
+{
+  "id": 7353,
+  "name": "ALLOY CUSTOM VACUUM PRODUCTS INC",
+  "slug": "alloy-custom-vacuum-products-inc",
+  "logo": "logos/alloy-custom-vacuum-products-inc.svg",
+  "models": [
+    {
+      "id": 19708,
+      "name": "Cryogenic Trailer",
+      "slug": "cryogenic-trailer"
+    }
+  ]
+}

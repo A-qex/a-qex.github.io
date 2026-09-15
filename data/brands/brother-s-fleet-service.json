@@ -1,0 +1,13 @@
+{
+  "id": 7316,
+  "name": "BROTHER'S FLEET SERVICE",
+  "slug": "brother-s-fleet-service",
+  "logo": "logos/brother-s-fleet-service.svg",
+  "models": [
+    {
+      "id": 19652,
+      "name": "Exterior Post",
+      "slug": "exterior-post"
+    }
+  ]
+}

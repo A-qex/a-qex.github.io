@@ -1,0 +1,13 @@
+{
+  "id": 780,
+  "name": "ACTION EQUIPMENT",
+  "slug": "action-equipment",
+  "logo": "logos/action-equipment.svg",
+  "models": [
+    {
+      "id": 3947,
+      "name": "Action Equipment",
+      "slug": "action-equipment"
+    }
+  ]
+}

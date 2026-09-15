@@ -1,0 +1,18 @@
+{
+  "id": 8528,
+  "name": "POSI-PLUS",
+  "slug": "posi-plus",
+  "logo": "logos/posi-plus.svg",
+  "models": [
+    {
+      "id": 22470,
+      "name": "Posi-Plus",
+      "slug": "posi-plus"
+    },
+    {
+      "id": 33555,
+      "name": "POSI-PLUS MFG., LLC",
+      "slug": "posi-plus-mfg-llc"
+    }
+  ]
+}

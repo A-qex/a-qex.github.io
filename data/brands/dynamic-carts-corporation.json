@@ -1,0 +1,13 @@
+{
+  "id": 10591,
+  "name": "DYNAMIC CARTS CORPORATION",
+  "slug": "dynamic-carts-corporation",
+  "logo": "logos/dynamic-carts-corporation.svg",
+  "models": [
+    {
+      "id": 27832,
+      "name": "Dynamic Carts Corporation",
+      "slug": "dynamic-carts-corporation"
+    }
+  ]
+}

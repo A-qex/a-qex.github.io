@@ -1,0 +1,13 @@
+{
+  "id": 4360,
+  "name": "SECOND TRUNK TRAILERS",
+  "slug": "second-trunk-trailers",
+  "logo": "logos/second-trunk-trailers.svg",
+  "models": [
+    {
+      "id": 9162,
+      "name": "Scecond Trunk Trailers, Inc.",
+      "slug": "scecond-trunk-trailers-inc"
+    }
+  ]
+}

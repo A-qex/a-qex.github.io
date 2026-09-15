@@ -1,0 +1,13 @@
+{
+  "id": 7908,
+  "name": "WSD",
+  "slug": "wsd",
+  "logo": "logos/wsd.svg",
+  "models": [
+    {
+      "id": 21172,
+      "name": "CSC Motorcycles Inc",
+      "slug": "csc-motorcycles-inc"
+    }
+  ]
+}

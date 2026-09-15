@@ -1,0 +1,13 @@
+{
+  "id": 11324,
+  "name": "SEGWAY",
+  "slug": "segway",
+  "logo": "logos/segway.svg",
+  "models": [
+    {
+      "id": 32307,
+      "name": "E110",
+      "slug": "e110"
+    }
+  ]
+}

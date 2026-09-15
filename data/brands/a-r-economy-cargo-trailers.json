@@ -1,0 +1,13 @@
+{
+  "id": 11655,
+  "name": "A&R ECONOMY CARGO TRAILERS",
+  "slug": "a-r-economy-cargo-trailers",
+  "logo": "logos/a-r-economy-cargo-trailers.svg",
+  "models": [
+    {
+      "id": 30186,
+      "name": "A&R Economy Cargo Trailers",
+      "slug": "a-r-economy-cargo-trailers"
+    }
+  ]
+}

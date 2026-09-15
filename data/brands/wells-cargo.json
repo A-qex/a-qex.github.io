@@ -1,0 +1,13 @@
+{
+  "id": 6062,
+  "name": "WELLS CARGO",
+  "slug": "wells-cargo",
+  "logo": "logos/wells-cargo.svg",
+  "models": [
+    {
+      "id": 15857,
+      "name": "Wells Cargo Trailer",
+      "slug": "wells-cargo-trailer"
+    }
+  ]
+}

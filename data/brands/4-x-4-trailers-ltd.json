@@ -1,0 +1,13 @@
+{
+  "id": 8175,
+  "name": "4 X 4 TRAILERS LTD",
+  "slug": "4-x-4-trailers-ltd",
+  "logo": "logos/4-x-4-trailers-ltd.svg",
+  "models": [
+    {
+      "id": 21825,
+      "name": "4 X 4 Trailers Ltd",
+      "slug": "4-x-4-trailers-ltd"
+    }
+  ]
+}

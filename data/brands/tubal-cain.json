@@ -1,0 +1,13 @@
+{
+  "id": 10883,
+  "name": "TUBAL-CAIN",
+  "slug": "tubal-cain",
+  "logo": "logos/tubal-cain.svg",
+  "models": [
+    {
+      "id": 29535,
+      "name": "Tubal-Cain",
+      "slug": "tubal-cain"
+    }
+  ]
+}

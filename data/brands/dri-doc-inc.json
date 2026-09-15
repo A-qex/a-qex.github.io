@@ -1,0 +1,13 @@
+{
+  "id": 6115,
+  "name": "DRI-DOC INC",
+  "slug": "dri-doc-inc",
+  "logo": "logos/dri-doc-inc.svg",
+  "models": [
+    {
+      "id": 16230,
+      "name": "Dri-Doc Inc",
+      "slug": "dri-doc-inc"
+    }
+  ]
+}

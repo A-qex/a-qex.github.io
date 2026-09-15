@@ -1,0 +1,13 @@
+{
+  "id": 3954,
+  "name": "BOWIE INDUSTRIES",
+  "slug": "bowie-industries",
+  "logo": "logos/bowie-industries.svg",
+  "models": [
+    {
+      "id": 8580,
+      "name": "Bowie Industries, Inc.",
+      "slug": "bowie-industries-inc"
+    }
+  ]
+}

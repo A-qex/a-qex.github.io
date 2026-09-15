@@ -1,0 +1,13 @@
+{
+  "id": 7674,
+  "name": "AMERICAN WELDING & MACHINE CO",
+  "slug": "american-welding-machine-co",
+  "logo": "logos/american-welding-machine-co.svg",
+  "models": [
+    {
+      "id": 20669,
+      "name": "American Welding & Machine Co Trailer",
+      "slug": "american-welding-machine-co-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12298,
+  "name": "TRIPPS",
+  "slug": "tripps",
+  "logo": "logos/tripps.svg",
+  "models": [
+    {
+      "id": 32038,
+      "name": "TRIPPS",
+      "slug": "tripps"
+    }
+  ]
+}

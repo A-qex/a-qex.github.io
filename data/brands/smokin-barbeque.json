@@ -1,0 +1,13 @@
+{
+  "id": 3761,
+  "name": "SMOKIN' BARBEQUE",
+  "slug": "smokin-barbeque",
+  "logo": "logos/smokin-barbeque.svg",
+  "models": [
+    {
+      "id": 8247,
+      "name": "SMOKIN' BARBEQUE",
+      "slug": "smokin-barbeque"
+    }
+  ]
+}

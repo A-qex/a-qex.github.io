@@ -1,0 +1,13 @@
+{
+  "id": 8315,
+  "name": "RICHARDSON RICE TRAILERS LTD",
+  "slug": "richardson-rice-trailers-ltd",
+  "logo": "logos/richardson-rice-trailers-ltd.svg",
+  "models": [
+    {
+      "id": 22105,
+      "name": "Beaufort 7'6\"",
+      "slug": "beaufort-7-6"
+    }
+  ]
+}

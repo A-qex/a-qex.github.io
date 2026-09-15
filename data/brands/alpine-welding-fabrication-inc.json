@@ -1,0 +1,13 @@
+{
+  "id": 8030,
+  "name": "ALPINE WELDING & FABRICATION INC",
+  "slug": "alpine-welding-fabrication-inc",
+  "logo": "logos/alpine-welding-fabrication-inc.svg",
+  "models": [
+    {
+      "id": 21485,
+      "name": "ALPINE WELDING & FABRICATION INC TRAILER",
+      "slug": "alpine-welding-fabrication-inc-trailer"
+    }
+  ]
+}

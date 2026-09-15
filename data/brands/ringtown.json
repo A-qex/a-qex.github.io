@@ -1,0 +1,13 @@
+{
+  "id": 5889,
+  "name": "RINGTOWN",
+  "slug": "ringtown",
+  "logo": "logos/ringtown.svg",
+  "models": [
+    {
+      "id": 15336,
+      "name": "Ringtown Wilburt Vault Works Inc",
+      "slug": "ringtown-wilburt-vault-works-inc"
+    }
+  ]
+}

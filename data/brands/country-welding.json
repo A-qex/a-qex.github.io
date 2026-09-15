@@ -1,0 +1,13 @@
+{
+  "id": 8770,
+  "name": "COUNTRY WELDING",
+  "slug": "country-welding",
+  "logo": "logos/country-welding.svg",
+  "models": [
+    {
+      "id": 22864,
+      "name": "Country Welding",
+      "slug": "country-welding"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2417,
+  "name": "NRG TRAILERS",
+  "slug": "nrg-trailers",
+  "logo": "logos/nrg-trailers.svg",
+  "models": [
+    {
+      "id": 6204,
+      "name": "NRG Trailer",
+      "slug": "nrg-trailer"
+    }
+  ]
+}

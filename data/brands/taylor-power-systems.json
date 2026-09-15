@@ -1,0 +1,13 @@
+{
+  "id": 5243,
+  "name": "TAYLOR POWER SYSTEMS",
+  "slug": "taylor-power-systems",
+  "logo": "logos/taylor-power-systems.svg",
+  "models": [
+    {
+      "id": 13301,
+      "name": "Taylor Power Systems",
+      "slug": "taylor-power-systems"
+    }
+  ]
+}

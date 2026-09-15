@@ -1,0 +1,13 @@
+{
+  "id": 11052,
+  "name": "ARMLIFT",
+  "slug": "armlift",
+  "logo": "logos/armlift.svg",
+  "models": [
+    {
+      "id": 28845,
+      "name": "Armlift",
+      "slug": "armlift"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7013,
+  "name": "ATWOOD TRAILERS",
+  "slug": "atwood-trailers",
+  "logo": "logos/atwood-trailers.svg",
+  "models": [
+    {
+      "id": 18644,
+      "name": "ATWOOD TRAILERS",
+      "slug": "atwood-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6684,
+  "name": "AMERICAN QUANTUM CYCLES",
+  "slug": "american-quantum-cycles",
+  "logo": "logos/american-quantum-cycles.svg",
+  "models": [
+    {
+      "id": 18089,
+      "name": "QUANTUM",
+      "slug": "quantum"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2537,
+  "name": "PROHAULER",
+  "slug": "prohauler",
+  "logo": "logos/prohauler.svg",
+  "models": [
+    {
+      "id": 6369,
+      "name": "Prohauler",
+      "slug": "prohauler"
+    }
+  ]
+}

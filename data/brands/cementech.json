@@ -1,0 +1,13 @@
+{
+  "id": 6045,
+  "name": "CEMENTECH",
+  "slug": "cementech",
+  "logo": "logos/cementech.svg",
+  "models": [
+    {
+      "id": 15823,
+      "name": "CEMENTECH TRAILER",
+      "slug": "cementech-trailer"
+    }
+  ]
+}

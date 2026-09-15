@@ -1,0 +1,18 @@
+{
+  "id": 4497,
+  "name": "XTREME GREEN PRODUCTS",
+  "slug": "xtreme-green-products",
+  "logo": "logos/xtreme-green-products.svg",
+  "models": [
+    {
+      "id": 9461,
+      "name": "Xtreme Green Products, Inc.",
+      "slug": "xtreme-green-products-inc"
+    },
+    {
+      "id": 24891,
+      "name": "Xforce",
+      "slug": "xforce"
+    }
+  ]
+}

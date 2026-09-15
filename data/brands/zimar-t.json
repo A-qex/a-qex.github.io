@@ -1,0 +1,13 @@
+{
+  "id": 11122,
+  "name": "ZIMAR-T",
+  "slug": "zimar-t",
+  "logo": "logos/zimar-t.svg",
+  "models": [
+    {
+      "id": 28995,
+      "name": "ZIMAR-T",
+      "slug": "zimar-t"
+    }
+  ]
+}

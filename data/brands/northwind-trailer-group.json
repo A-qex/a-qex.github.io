@@ -1,0 +1,13 @@
+{
+  "id": 11157,
+  "name": "NORTHWIND TRAILER GROUP",
+  "slug": "northwind-trailer-group",
+  "logo": "logos/northwind-trailer-group.svg",
+  "models": [
+    {
+      "id": 29108,
+      "name": "Northwind Trailer Group",
+      "slug": "northwind-trailer-group"
+    }
+  ]
+}

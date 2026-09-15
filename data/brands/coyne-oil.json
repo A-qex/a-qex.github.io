@@ -1,0 +1,13 @@
+{
+  "id": 716,
+  "name": "COYNE OIL",
+  "slug": "coyne-oil",
+  "logo": "logos/coyne-oil.svg",
+  "models": [
+    {
+      "id": 3845,
+      "name": "Coyne Oil",
+      "slug": "coyne-oil"
+    }
+  ]
+}

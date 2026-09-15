@@ -1,0 +1,13 @@
+{
+  "id": 5405,
+  "name": "CLEMENT INDUSTRIES",
+  "slug": "clement-industries",
+  "logo": "logos/clement-industries.svg",
+  "models": [
+    {
+      "id": 13961,
+      "name": "Clement",
+      "slug": "clement"
+    }
+  ]
+}

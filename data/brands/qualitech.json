@@ -1,0 +1,13 @@
+{
+  "id": 2598,
+  "name": "QUALITECH",
+  "slug": "qualitech",
+  "logo": "logos/qualitech.svg",
+  "models": [
+    {
+      "id": 6438,
+      "name": "Qualitech",
+      "slug": "qualitech"
+    }
+  ]
+}

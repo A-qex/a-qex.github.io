@@ -1,0 +1,13 @@
+{
+  "id": 8690,
+  "name": "SUNSET TRAILER SALES",
+  "slug": "sunset-trailer-sales",
+  "logo": "logos/sunset-trailer-sales.svg",
+  "models": [
+    {
+      "id": 22748,
+      "name": "Sunset Trailer Sales",
+      "slug": "sunset-trailer-sales"
+    }
+  ]
+}

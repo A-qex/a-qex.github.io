@@ -1,0 +1,13 @@
+{
+  "id": 13351,
+  "name": "SIVO",
+  "slug": "sivo",
+  "logo": "logos/sivo.svg",
+  "models": [
+    {
+      "id": 35398,
+      "name": "Sivo",
+      "slug": "sivo"
+    }
+  ]
+}

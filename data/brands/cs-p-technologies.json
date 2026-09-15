@@ -1,0 +1,13 @@
+{
+  "id": 10440,
+  "name": "CS&P TECHNOLOGIES",
+  "slug": "cs-p-technologies",
+  "logo": "logos/cs-p-technologies.svg",
+  "models": [
+    {
+      "id": 27548,
+      "name": "CS&P TECHNOLOGIES",
+      "slug": "cs-p-technologies"
+    }
+  ]
+}

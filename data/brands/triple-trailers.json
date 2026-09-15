@@ -1,0 +1,13 @@
+{
+  "id": 13588,
+  "name": "TRIPLE TRAILERS",
+  "slug": "triple-trailers",
+  "logo": "logos/triple-trailers.svg",
+  "models": [
+    {
+      "id": 36145,
+      "name": "Triple Trailers",
+      "slug": "triple-trailers"
+    }
+  ]
+}

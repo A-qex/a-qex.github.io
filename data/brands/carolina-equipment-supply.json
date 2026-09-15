@@ -1,0 +1,13 @@
+{
+  "id": 994,
+  "name": "CAROLINA EQUIPMENT & SUPPLY",
+  "slug": "carolina-equipment-supply",
+  "logo": "logos/carolina-equipment-supply.svg",
+  "models": [
+    {
+      "id": 4223,
+      "name": "Carolina Equipment & Supply",
+      "slug": "carolina-equipment-supply"
+    }
+  ]
+}

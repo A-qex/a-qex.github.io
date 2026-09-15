@@ -1,0 +1,13 @@
+{
+  "id": 5238,
+  "name": "STILES TRAILER COMPANY",
+  "slug": "stiles-trailer-company",
+  "logo": "logos/stiles-trailer-company.svg",
+  "models": [
+    {
+      "id": 13291,
+      "name": "Stiles Trailer Company",
+      "slug": "stiles-trailer-company"
+    }
+  ]
+}

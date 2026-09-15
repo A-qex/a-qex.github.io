@@ -1,0 +1,13 @@
+{
+  "id": 6979,
+  "name": "B-WELDING",
+  "slug": "b-welding",
+  "logo": "logos/b-welding.svg",
+  "models": [
+    {
+      "id": 18559,
+      "name": "B-WELDING",
+      "slug": "b-welding"
+    }
+  ]
+}

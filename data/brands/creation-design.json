@@ -1,0 +1,13 @@
+{
+  "id": 5689,
+  "name": "CREATION DESIGN",
+  "slug": "creation-design",
+  "logo": "logos/creation-design.svg",
+  "models": [
+    {
+      "id": 35226,
+      "name": "Creation Design",
+      "slug": "creation-design"
+    }
+  ]
+}

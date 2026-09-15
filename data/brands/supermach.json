@@ -1,0 +1,23 @@
+{
+  "id": 12035,
+  "name": "SUPERMACH",
+  "slug": "supermach",
+  "logo": "logos/supermach.svg",
+  "models": [
+    {
+      "id": 31179,
+      "name": "MP50",
+      "slug": "mp50"
+    },
+    {
+      "id": 31180,
+      "name": "MP150",
+      "slug": "mp150"
+    },
+    {
+      "id": 38517,
+      "name": "Meta",
+      "slug": "meta"
+    }
+  ]
+}

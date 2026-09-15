@@ -1,0 +1,13 @@
+{
+  "id": 13635,
+  "name": "TRAILERS BY MACHINE WORX",
+  "slug": "trailers-by-machine-worx",
+  "logo": "logos/trailers-by-machine-worx.svg",
+  "models": [
+    {
+      "id": 36386,
+      "name": "Trailers By Machine WorX",
+      "slug": "trailers-by-machine-worx"
+    }
+  ]
+}

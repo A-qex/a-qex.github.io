@@ -1,0 +1,33 @@
+{
+  "id": 13796,
+  "name": "XINBEN",
+  "slug": "xinben",
+  "logo": "logos/xinben.svg",
+  "models": [
+    {
+      "id": 36963,
+      "name": "XB200T",
+      "slug": "xb200t"
+    },
+    {
+      "id": 36964,
+      "name": "XB250T",
+      "slug": "xb250t"
+    },
+    {
+      "id": 36965,
+      "name": "XB300T",
+      "slug": "xb300t"
+    },
+    {
+      "id": 36966,
+      "name": "XB150T",
+      "slug": "xb150t"
+    },
+    {
+      "id": 36967,
+      "name": "XB50QT",
+      "slug": "xb50qt"
+    }
+  ]
+}

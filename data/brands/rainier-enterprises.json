@@ -1,0 +1,13 @@
+{
+  "id": 8075,
+  "name": "RAINIER ENTERPRISES",
+  "slug": "rainier-enterprises",
+  "logo": "logos/rainier-enterprises.svg",
+  "models": [
+    {
+      "id": 21550,
+      "name": "Rainier Enterprises Trailer",
+      "slug": "rainier-enterprises-trailer"
+    }
+  ]
+}

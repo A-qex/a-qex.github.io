@@ -1,0 +1,13 @@
+{
+  "id": 3284,
+  "name": "SHAFER AND SHAFER WELDING",
+  "slug": "shafer-and-shafer-welding",
+  "logo": "logos/shafer-and-shafer-welding.svg",
+  "models": [
+    {
+      "id": 7425,
+      "name": "Shafer and Shafer Welding",
+      "slug": "shafer-and-shafer-welding"
+    }
+  ]
+}

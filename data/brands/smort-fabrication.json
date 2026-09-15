@@ -1,0 +1,13 @@
+{
+  "id": 10959,
+  "name": "SMORT FABRICATION",
+  "slug": "smort-fabrication",
+  "logo": "logos/smort-fabrication.svg",
+  "models": [
+    {
+      "id": 28670,
+      "name": "SMORT FABRICATION",
+      "slug": "smort-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 668,
+  "name": "D & P WELDING",
+  "slug": "d-p-welding",
+  "logo": "logos/d-p-welding.svg",
+  "models": [
+    {
+      "id": 3744,
+      "name": "D & P Welding",
+      "slug": "d-p-welding"
+    }
+  ]
+}

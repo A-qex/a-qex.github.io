@@ -1,0 +1,13 @@
+{
+  "id": 11788,
+  "name": "AHGO FOOD TRAILERS",
+  "slug": "ahgo-food-trailers",
+  "logo": "logos/ahgo-food-trailers.svg",
+  "models": [
+    {
+      "id": 30449,
+      "name": "AHGO FOOD TRAILERS",
+      "slug": "ahgo-food-trailers"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 5346,
+  "name": "PROCESS ENGINEERING INC",
+  "slug": "process-engineering-inc",
+  "logo": "logos/process-engineering-inc.svg",
+  "models": [
+    {
+      "id": 13675,
+      "name": "Process Engineering",
+      "slug": "process-engineering"
+    },
+    {
+      "id": 34728,
+      "name": "Process Engineering Inc",
+      "slug": "process-engineering-inc"
+    }
+  ]
+}

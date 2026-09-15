@@ -1,0 +1,13 @@
+{
+  "id": 5137,
+  "name": "WISTAR EQUIPMENT",
+  "slug": "wistar-equipment",
+  "logo": "logos/wistar-equipment.svg",
+  "models": [
+    {
+      "id": 12862,
+      "name": "WISTAR EQUIPMENT",
+      "slug": "wistar-equipment"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2543,
+  "name": "PARAMOUNT CUSTOM CYCLES",
+  "slug": "paramount-custom-cycles",
+  "logo": "logos/paramount-custom-cycles.svg",
+  "models": [
+    {
+      "id": 6375,
+      "name": "Paramount Custom Cycles",
+      "slug": "paramount-custom-cycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9063,
+  "name": "TINY SMART HOUSE",
+  "slug": "tiny-smart-house",
+  "logo": "logos/tiny-smart-house.svg",
+  "models": [
+    {
+      "id": 23292,
+      "name": "Tiny SMART House",
+      "slug": "tiny-smart-house"
+    }
+  ]
+}

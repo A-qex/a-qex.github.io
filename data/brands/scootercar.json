@@ -1,0 +1,13 @@
+{
+  "id": 12158,
+  "name": "SCOOTERCAR",
+  "slug": "scootercar",
+  "logo": "logos/scootercar.svg",
+  "models": [
+    {
+      "id": 31649,
+      "name": "Scootercar",
+      "slug": "scootercar"
+    }
+  ]
+}

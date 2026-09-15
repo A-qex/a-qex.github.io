@@ -1,0 +1,43 @@
+{
+  "id": 8634,
+  "name": "XTC MOTORCYCLES",
+  "slug": "xtc-motorcycles",
+  "logo": "logos/xtc-motorcycles.svg",
+  "models": [
+    {
+      "id": 22659,
+      "name": "Bagster",
+      "slug": "bagster"
+    },
+    {
+      "id": 22660,
+      "name": "Prostreet",
+      "slug": "prostreet"
+    },
+    {
+      "id": 22661,
+      "name": "Barfly",
+      "slug": "barfly"
+    },
+    {
+      "id": 22662,
+      "name": "Bobster",
+      "slug": "bobster"
+    },
+    {
+      "id": 22663,
+      "name": "Texas Special",
+      "slug": "texas-special"
+    },
+    {
+      "id": 22664,
+      "name": "Reaper",
+      "slug": "reaper"
+    },
+    {
+      "id": 22665,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

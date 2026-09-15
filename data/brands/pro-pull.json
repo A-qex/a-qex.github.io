@@ -1,0 +1,13 @@
+{
+  "id": 6766,
+  "name": "PRO PULL",
+  "slug": "pro-pull",
+  "logo": "logos/pro-pull.svg",
+  "models": [
+    {
+      "id": 18187,
+      "name": "PRO PULL",
+      "slug": "pro-pull"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 4823,
+  "name": "XPO",
+  "slug": "xpo",
+  "logo": "logos/xpo.svg",
+  "models": [
+    {
+      "id": 10709,
+      "name": "XPO",
+      "slug": "xpo"
+    },
+    {
+      "id": 28257,
+      "name": "Exponent V2",
+      "slug": "exponent-v2"
+    },
+    {
+      "id": 35092,
+      "name": "Foreign Export",
+      "slug": "foreign-export"
+    }
+  ]
+}

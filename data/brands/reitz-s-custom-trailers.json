@@ -1,0 +1,13 @@
+{
+  "id": 3377,
+  "name": "REITZ'S CUSTOM TRAILERS",
+  "slug": "reitz-s-custom-trailers",
+  "logo": "logos/reitz-s-custom-trailers.svg",
+  "models": [
+    {
+      "id": 7643,
+      "name": "The Reitz Pump Corp Custom Trailers",
+      "slug": "the-reitz-pump-corp-custom-trailers"
+    }
+  ]
+}

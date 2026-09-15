@@ -1,0 +1,13 @@
+{
+  "id": 5917,
+  "name": "SUN-LAND EXPRESS",
+  "slug": "sun-land-express",
+  "logo": "logos/sun-land-express.svg",
+  "models": [
+    {
+      "id": 15393,
+      "name": "Sun-Land Recreational Vehicles",
+      "slug": "sun-land-recreational-vehicles"
+    }
+  ]
+}

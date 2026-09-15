@@ -1,0 +1,28 @@
+{
+  "id": 6295,
+  "name": "RMC",
+  "slug": "rmc",
+  "logo": "logos/rmc.svg",
+  "models": [
+    {
+      "id": 4446,
+      "name": "Formcaster",
+      "slug": "formcaster"
+    },
+    {
+      "id": 17416,
+      "name": "R2000",
+      "slug": "r2000"
+    },
+    {
+      "id": 21012,
+      "name": "NORMco Energy Products, LLC",
+      "slug": "normco-energy-products-llc"
+    },
+    {
+      "id": 21850,
+      "name": "R2100",
+      "slug": "r2100"
+    }
+  ]
+}

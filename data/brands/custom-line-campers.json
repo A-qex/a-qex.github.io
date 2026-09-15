@@ -1,0 +1,13 @@
+{
+  "id": 6110,
+  "name": "CUSTOM LINE CAMPERS",
+  "slug": "custom-line-campers",
+  "logo": "logos/custom-line-campers.svg",
+  "models": [
+    {
+      "id": 16218,
+      "name": "Custom Line Campers",
+      "slug": "custom-line-campers"
+    }
+  ]
+}

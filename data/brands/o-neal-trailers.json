@@ -1,0 +1,13 @@
+{
+  "id": 2424,
+  "name": "O'NEAL TRAILERS",
+  "slug": "o-neal-trailers",
+  "logo": "logos/o-neal-trailers.svg",
+  "models": [
+    {
+      "id": 6225,
+      "name": "O'Neal Trailers Model",
+      "slug": "o-neal-trailers-model"
+    }
+  ]
+}

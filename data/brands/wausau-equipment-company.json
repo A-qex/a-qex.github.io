@@ -1,0 +1,13 @@
+{
+  "id": 3616,
+  "name": "WAUSAU EQUIPMENT COMPANY",
+  "slug": "wausau-equipment-company",
+  "logo": "logos/wausau-equipment-company.svg",
+  "models": [
+    {
+      "id": 8000,
+      "name": "SnoDozer",
+      "slug": "snodozer"
+    }
+  ]
+}

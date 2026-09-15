@@ -1,0 +1,18 @@
+{
+  "id": 3079,
+  "name": "SPECIALIZED TRUCK EQUIPMENT",
+  "slug": "specialized-truck-equipment",
+  "logo": "logos/specialized-truck-equipment.svg",
+  "models": [
+    {
+      "id": 7096,
+      "name": "Specialized Truck Equipment Manufacturing, LLC.",
+      "slug": "specialized-truck-equipment-manufacturing-llc"
+    },
+    {
+      "id": 7101,
+      "name": "Specialized Truck Equipment",
+      "slug": "specialized-truck-equipment"
+    }
+  ]
+}

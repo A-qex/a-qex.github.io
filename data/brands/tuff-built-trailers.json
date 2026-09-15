@@ -1,0 +1,13 @@
+{
+  "id": 3472,
+  "name": "TUFF-BUILT TRAILERS",
+  "slug": "tuff-built-trailers",
+  "logo": "logos/tuff-built-trailers.svg",
+  "models": [
+    {
+      "id": 7765,
+      "name": "Tuff-Built Trailers",
+      "slug": "tuff-built-trailers"
+    }
+  ]
+}

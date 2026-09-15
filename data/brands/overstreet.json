@@ -1,0 +1,13 @@
+{
+  "id": 10534,
+  "name": "OVERSTREET",
+  "slug": "overstreet",
+  "logo": "logos/overstreet.svg",
+  "models": [
+    {
+      "id": 27686,
+      "name": "Overstreet",
+      "slug": "overstreet"
+    }
+  ]
+}

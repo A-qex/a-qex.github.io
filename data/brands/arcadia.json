@@ -1,0 +1,13 @@
+{
+  "id": 11082,
+  "name": "ARCADIA",
+  "slug": "arcadia",
+  "logo": "logos/arcadia.svg",
+  "models": [
+    {
+      "id": 28917,
+      "name": "Arcadia",
+      "slug": "arcadia"
+    }
+  ]
+}

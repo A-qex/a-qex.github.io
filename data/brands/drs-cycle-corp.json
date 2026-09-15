@@ -1,0 +1,13 @@
+{
+  "id": 8136,
+  "name": "DRS CYCLE CORP",
+  "slug": "drs-cycle-corp",
+  "logo": "logos/drs-cycle-corp.svg",
+  "models": [
+    {
+      "id": 21683,
+      "name": "DRS Cycle Corp",
+      "slug": "drs-cycle-corp"
+    }
+  ]
+}

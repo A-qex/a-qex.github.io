@@ -1,0 +1,13 @@
+{
+  "id": 7763,
+  "name": "STONE COLD",
+  "slug": "stone-cold",
+  "logo": "logos/stone-cold.svg",
+  "models": [
+    {
+      "id": 20818,
+      "name": "Stone Cold",
+      "slug": "stone-cold"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5872,
+  "name": "PERRY ENT",
+  "slug": "perry-ent",
+  "logo": "logos/perry-ent.svg",
+  "models": [
+    {
+      "id": 15315,
+      "name": "Perry Ent Trailer",
+      "slug": "perry-ent-trailer"
+    }
+  ]
+}

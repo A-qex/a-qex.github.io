@@ -1,0 +1,68 @@
+{
+  "id": 12387,
+  "name": "ARKANSAS BOATS LLC",
+  "slug": "arkansas-boats-llc",
+  "logo": "logos/arkansas-boats-llc.svg",
+  "models": [
+    {
+      "id": 32306,
+      "name": "ARKANSAS BOATS LLC",
+      "slug": "arkansas-boats-llc"
+    },
+    {
+      "id": 33710,
+      "name": "Skiff Cat",
+      "slug": "skiff-cat"
+    },
+    {
+      "id": 33711,
+      "name": "Puma Cougar",
+      "slug": "puma-cougar"
+    },
+    {
+      "id": 33712,
+      "name": "Eyra",
+      "slug": "eyra"
+    },
+    {
+      "id": 33713,
+      "name": "Pantera II",
+      "slug": "pantera-ii"
+    },
+    {
+      "id": 33714,
+      "name": "Bay Cat",
+      "slug": "bay-cat"
+    },
+    {
+      "id": 33715,
+      "name": "Lynx",
+      "slug": "lynx"
+    },
+    {
+      "id": 33716,
+      "name": "Caracal",
+      "slug": "caracal"
+    },
+    {
+      "id": 33717,
+      "name": "Phelix",
+      "slug": "phelix"
+    },
+    {
+      "id": 33718,
+      "name": "Sabre Margay",
+      "slug": "sabre-margay"
+    },
+    {
+      "id": 33719,
+      "name": "Pantera Classic",
+      "slug": "pantera-classic"
+    },
+    {
+      "id": 33720,
+      "name": "Jaguar",
+      "slug": "jaguar"
+    }
+  ]
+}

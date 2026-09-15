@@ -1,0 +1,18 @@
+{
+  "id": 10970,
+  "name": "BULLDOG TRAILERS",
+  "slug": "bulldog-trailers",
+  "logo": "logos/bulldog-trailers.svg",
+  "models": [
+    {
+      "id": 22545,
+      "name": "Bulldog Trailers Inc.",
+      "slug": "bulldog-trailers-inc"
+    },
+    {
+      "id": 28707,
+      "name": "BULLDOG TRAILERS",
+      "slug": "bulldog-trailers"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 1331,
+  "name": "AUTOCAR INDUSTRIES",
+  "slug": "autocar-industries",
+  "logo": "logos/autocar-industries.svg",
+  "models": [
+    {
+      "id": 4680,
+      "name": "Terminal Tractor (XSPOTTER) Off-Highway",
+      "slug": "terminal-tractor-xspotter-off-highway"
+    },
+    {
+      "id": 4681,
+      "name": "Terminal Tractor (XSPOTTER) On-Highway",
+      "slug": "terminal-tractor-xspotter-on-highway"
+    },
+    {
+      "id": 4682,
+      "name": "Conventional",
+      "slug": "conventional"
+    },
+    {
+      "id": 4683,
+      "name": "Medium Duty On-Highway (XPERT)",
+      "slug": "medium-duty-on-highway-xpert"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 12792,
+  "name": "DEMI",
+  "slug": "demi",
+  "logo": "logos/demi.svg",
+  "models": [
+    {
+      "id": 3939,
+      "name": "Academi Training Center",
+      "slug": "academi-training-center"
+    },
+    {
+      "id": 33668,
+      "name": "DEMI",
+      "slug": "demi"
+    }
+  ]
+}

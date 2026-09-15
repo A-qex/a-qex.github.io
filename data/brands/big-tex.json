@@ -1,0 +1,18 @@
+{
+  "id": 1136,
+  "name": "BIG TEX",
+  "slug": "big-tex",
+  "logo": "logos/big-tex.svg",
+  "models": [
+    {
+      "id": 5625,
+      "name": "Big Tex",
+      "slug": "big-tex"
+    },
+    {
+      "id": 18957,
+      "name": "Big Tex/Sun Trailers/Venture",
+      "slug": "big-tex-sun-trailers-venture"
+    }
+  ]
+}

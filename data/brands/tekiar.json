@@ -1,0 +1,13 @@
+{
+  "id": 12583,
+  "name": "TEKIAR",
+  "slug": "tekiar",
+  "logo": "logos/tekiar.svg",
+  "models": [
+    {
+      "id": 33008,
+      "name": "Tekiar",
+      "slug": "tekiar"
+    }
+  ]
+}

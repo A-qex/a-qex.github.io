@@ -1,0 +1,13 @@
+{
+  "id": 12137,
+  "name": "BULL CHASSIS",
+  "slug": "bull-chassis",
+  "logo": "logos/bull-chassis.svg",
+  "models": [
+    {
+      "id": 31548,
+      "name": "Bull Chassis",
+      "slug": "bull-chassis"
+    }
+  ]
+}

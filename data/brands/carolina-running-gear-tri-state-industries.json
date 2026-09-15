@@ -1,0 +1,13 @@
+{
+  "id": 6893,
+  "name": "CAROLINA RUNNING GEAR (TRI-STATE INDUSTRIES)",
+  "slug": "carolina-running-gear-tri-state-industries",
+  "logo": "logos/carolina-running-gear-tri-state-industries.svg",
+  "models": [
+    {
+      "id": 18402,
+      "name": "Carolina Running Gear (Tri-State Industries)",
+      "slug": "carolina-running-gear-tri-state-industries"
+    }
+  ]
+}

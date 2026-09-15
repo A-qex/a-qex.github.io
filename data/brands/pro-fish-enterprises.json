@@ -1,0 +1,13 @@
+{
+  "id": 3110,
+  "name": "PRO FISH ENTERPRISES",
+  "slug": "pro-fish-enterprises",
+  "logo": "logos/pro-fish-enterprises.svg",
+  "models": [
+    {
+      "id": 7140,
+      "name": "Pro Fish Enterprises",
+      "slug": "pro-fish-enterprises"
+    }
+  ]
+}

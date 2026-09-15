@@ -1,0 +1,68 @@
+{
+  "id": 2390,
+  "name": "ROLCO TRAILERS",
+  "slug": "rolco-trailers",
+  "logo": "logos/rolco-trailers.svg",
+  "models": [
+    {
+      "id": 6168,
+      "name": "Rolco Trailers",
+      "slug": "rolco-trailers"
+    },
+    {
+      "id": 19026,
+      "name": "50",
+      "slug": "50"
+    },
+    {
+      "id": 19027,
+      "name": "100",
+      "slug": "100"
+    },
+    {
+      "id": 19028,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 19029,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 19030,
+      "name": "400",
+      "slug": "400"
+    },
+    {
+      "id": 19031,
+      "name": "500",
+      "slug": "500"
+    },
+    {
+      "id": 19032,
+      "name": "600",
+      "slug": "600"
+    },
+    {
+      "id": 19033,
+      "name": "800",
+      "slug": "800"
+    },
+    {
+      "id": 19034,
+      "name": "SJ16",
+      "slug": "sj16"
+    },
+    {
+      "id": 19035,
+      "name": "J16817",
+      "slug": "j16817"
+    },
+    {
+      "id": 19059,
+      "name": "900",
+      "slug": "900"
+    }
+  ]
+}

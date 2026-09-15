@@ -1,0 +1,13 @@
+{
+  "id": 9359,
+  "name": "BRANDY INDUSTRIES",
+  "slug": "brandy-industries",
+  "logo": "logos/brandy-industries.svg",
+  "models": [
+    {
+      "id": 23617,
+      "name": "Brandy Industries",
+      "slug": "brandy-industries"
+    }
+  ]
+}

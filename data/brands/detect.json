@@ -1,0 +1,18 @@
+{
+  "id": 809,
+  "name": "DETECT",
+  "slug": "detect",
+  "logo": "logos/detect.svg",
+  "models": [
+    {
+      "id": 3962,
+      "name": "DeTect",
+      "slug": "detect"
+    },
+    {
+      "id": 12029,
+      "name": "USA FLIR DETECTION INC.",
+      "slug": "usa-flir-detection-inc"
+    }
+  ]
+}

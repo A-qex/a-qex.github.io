@@ -1,0 +1,13 @@
+{
+  "id": 1154,
+  "name": "EMF",
+  "slug": "emf",
+  "logo": "logos/emf.svg",
+  "models": [
+    {
+      "id": 4465,
+      "name": "EMF",
+      "slug": "emf"
+    }
+  ]
+}

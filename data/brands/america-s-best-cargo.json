@@ -1,0 +1,13 @@
+{
+  "id": 6071,
+  "name": "AMERICA'S BEST CARGO",
+  "slug": "america-s-best-cargo",
+  "logo": "logos/america-s-best-cargo.svg",
+  "models": [
+    {
+      "id": 15903,
+      "name": "America's Best Cargo",
+      "slug": "america-s-best-cargo"
+    }
+  ]
+}

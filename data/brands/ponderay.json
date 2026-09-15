@@ -1,0 +1,13 @@
+{
+  "id": 11240,
+  "name": "PONDERAY",
+  "slug": "ponderay",
+  "logo": "logos/ponderay.svg",
+  "models": [
+    {
+      "id": 29259,
+      "name": "Ponderay",
+      "slug": "ponderay"
+    }
+  ]
+}

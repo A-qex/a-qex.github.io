@@ -1,0 +1,13 @@
+{
+  "id": 5040,
+  "name": "WAYNE ENGINEERING CORPORATION",
+  "slug": "wayne-engineering-corporation",
+  "logo": "logos/wayne-engineering-corporation.svg",
+  "models": [
+    {
+      "id": 12400,
+      "name": "Mobile Refuse Collection Vehicle",
+      "slug": "mobile-refuse-collection-vehicle"
+    }
+  ]
+}

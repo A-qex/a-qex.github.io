@@ -1,0 +1,18 @@
+{
+  "id": 5042,
+  "name": "COSTIN SPORTS CAR",
+  "slug": "costin-sports-car",
+  "logo": "logos/costin-sports-car.svg",
+  "models": [
+    {
+      "id": 12402,
+      "name": "Sports car",
+      "slug": "sports-car"
+    },
+    {
+      "id": 26991,
+      "name": "Racing Car",
+      "slug": "racing-car"
+    }
+  ]
+}

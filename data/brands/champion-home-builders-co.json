@@ -1,0 +1,28 @@
+{
+  "id": 7794,
+  "name": "CHAMPION HOME BUILDERS CO",
+  "slug": "champion-home-builders-co",
+  "logo": "logos/champion-home-builders-co.svg",
+  "models": [
+    {
+      "id": 20944,
+      "name": "Parkridge",
+      "slug": "parkridge"
+    },
+    {
+      "id": 20945,
+      "name": "Sunview",
+      "slug": "sunview"
+    },
+    {
+      "id": 20946,
+      "name": "Park River",
+      "slug": "park-river"
+    },
+    {
+      "id": 20947,
+      "name": "Manatee",
+      "slug": "manatee"
+    }
+  ]
+}

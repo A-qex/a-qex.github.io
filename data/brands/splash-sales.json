@@ -1,0 +1,13 @@
+{
+  "id": 11531,
+  "name": "SPLASH SALES",
+  "slug": "splash-sales",
+  "logo": "logos/splash-sales.svg",
+  "models": [
+    {
+      "id": 29788,
+      "name": "SPLASH SALES",
+      "slug": "splash-sales"
+    }
+  ]
+}

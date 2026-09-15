@@ -1,0 +1,13 @@
+{
+  "id": 11130,
+  "name": "REMACKEL TRAILERS",
+  "slug": "remackel-trailers",
+  "logo": "logos/remackel-trailers.svg",
+  "models": [
+    {
+      "id": 29047,
+      "name": "REMACKEL TRAILERS",
+      "slug": "remackel-trailers"
+    }
+  ]
+}

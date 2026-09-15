@@ -1,0 +1,13 @@
+{
+  "id": 9326,
+  "name": "CARBODIES",
+  "slug": "carbodies",
+  "logo": "logos/carbodies.svg",
+  "models": [
+    {
+      "id": 23563,
+      "name": "London Taxi",
+      "slug": "london-taxi"
+    }
+  ]
+}

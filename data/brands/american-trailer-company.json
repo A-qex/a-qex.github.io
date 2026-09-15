@@ -1,0 +1,13 @@
+{
+  "id": 8969,
+  "name": "AMERICAN TRAILER COMPANY",
+  "slug": "american-trailer-company",
+  "logo": "logos/american-trailer-company.svg",
+  "models": [
+    {
+      "id": 23096,
+      "name": "American Trailer Company",
+      "slug": "american-trailer-company"
+    }
+  ]
+}

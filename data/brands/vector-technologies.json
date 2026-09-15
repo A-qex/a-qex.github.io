@@ -1,0 +1,13 @@
+{
+  "id": 4427,
+  "name": "VECTOR TECHNOLOGIES",
+  "slug": "vector-technologies",
+  "logo": "logos/vector-technologies.svg",
+  "models": [
+    {
+      "id": 9256,
+      "name": "Vector Technologies LTD.",
+      "slug": "vector-technologies-ltd"
+    }
+  ]
+}

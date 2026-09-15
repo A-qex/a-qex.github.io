@@ -1,0 +1,13 @@
+{
+  "id": 2754,
+  "name": "R WAY TRAILER",
+  "slug": "r-way-trailer",
+  "logo": "logos/r-way-trailer.svg",
+  "models": [
+    {
+      "id": 6679,
+      "name": "R Way Trailer",
+      "slug": "r-way-trailer"
+    }
+  ]
+}

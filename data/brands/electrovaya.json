@@ -1,0 +1,13 @@
+{
+  "id": 1050,
+  "name": "ELECTROVAYA",
+  "slug": "electrovaya",
+  "logo": "logos/electrovaya.svg",
+  "models": [
+    {
+      "id": 4310,
+      "name": "Electrovaya",
+      "slug": "electrovaya"
+    }
+  ]
+}

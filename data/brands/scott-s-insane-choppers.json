@@ -1,0 +1,18 @@
+{
+  "id": 3039,
+  "name": "SCOTT'S INSANE CHOPPERS",
+  "slug": "scott-s-insane-choppers",
+  "logo": "logos/scott-s-insane-choppers.svg",
+  "models": [
+    {
+      "id": 7061,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 7063,
+      "name": "Deluxe",
+      "slug": "deluxe"
+    }
+  ]
+}

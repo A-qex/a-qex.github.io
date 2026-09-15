@@ -1,0 +1,13 @@
+{
+  "id": 7873,
+  "name": "DEBRA H MORGAN CO",
+  "slug": "debra-h-morgan-co",
+  "logo": "logos/debra-h-morgan-co.svg",
+  "models": [
+    {
+      "id": 21100,
+      "name": "Debra H Morgan Co Trailer",
+      "slug": "debra-h-morgan-co-trailer"
+    }
+  ]
+}

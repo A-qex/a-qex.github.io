@@ -1,0 +1,13 @@
+{
+  "id": 2718,
+  "name": "PERSONAL TRAILERS",
+  "slug": "personal-trailers",
+  "logo": "logos/personal-trailers.svg",
+  "models": [
+    {
+      "id": 6636,
+      "name": "Personal Trailers",
+      "slug": "personal-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12380,
+  "name": "DY CONCRETE PUMPS",
+  "slug": "dy-concrete-pumps",
+  "logo": "logos/dy-concrete-pumps.svg",
+  "models": [
+    {
+      "id": 32294,
+      "name": "DY Concrete Pumps",
+      "slug": "dy-concrete-pumps"
+    }
+  ]
+}

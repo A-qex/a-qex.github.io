@@ -1,0 +1,58 @@
+{
+  "id": 13199,
+  "name": "RIF PERFORMANCE",
+  "slug": "rif-performance",
+  "logo": "logos/rif-performance.svg",
+  "models": [
+    {
+      "id": 35057,
+      "name": "RIDE",
+      "slug": "ride"
+    },
+    {
+      "id": 35058,
+      "name": "RACE",
+      "slug": "race"
+    },
+    {
+      "id": 35060,
+      "name": "FURY",
+      "slug": "fury"
+    },
+    {
+      "id": 35061,
+      "name": "BANSHEE",
+      "slug": "banshee"
+    },
+    {
+      "id": 35062,
+      "name": "RAGE",
+      "slug": "rage"
+    },
+    {
+      "id": 35063,
+      "name": "X6",
+      "slug": "x6"
+    },
+    {
+      "id": 35065,
+      "name": "X7",
+      "slug": "x7"
+    },
+    {
+      "id": 35066,
+      "name": "X8",
+      "slug": "x8"
+    },
+    {
+      "id": 35068,
+      "name": "X9",
+      "slug": "x9"
+    },
+    {
+      "id": 35069,
+      "name": "1",
+      "slug": "1"
+    }
+  ]
+}

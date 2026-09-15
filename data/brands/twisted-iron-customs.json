@@ -1,0 +1,13 @@
+{
+  "id": 3488,
+  "name": "TWISTED IRON CUSTOMS",
+  "slug": "twisted-iron-customs",
+  "logo": "logos/twisted-iron-customs.svg",
+  "models": [
+    {
+      "id": 7786,
+      "name": "Twisted Iron Customs",
+      "slug": "twisted-iron-customs"
+    }
+  ]
+}

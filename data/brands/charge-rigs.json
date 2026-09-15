@@ -1,0 +1,13 @@
+{
+  "id": 13128,
+  "name": "CHARGE RIGS",
+  "slug": "charge-rigs",
+  "logo": "logos/charge-rigs.svg",
+  "models": [
+    {
+      "id": 34803,
+      "name": "CHARGE RIGS",
+      "slug": "charge-rigs"
+    }
+  ]
+}

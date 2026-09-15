@@ -1,0 +1,13 @@
+{
+  "id": 2007,
+  "name": "CHARIOT MANUFACTURING",
+  "slug": "chariot-manufacturing",
+  "logo": "logos/chariot-manufacturing.svg",
+  "models": [
+    {
+      "id": 5742,
+      "name": "Chariot Manufacturing",
+      "slug": "chariot-manufacturing"
+    }
+  ]
+}

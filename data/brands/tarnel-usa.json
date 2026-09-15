@@ -1,0 +1,13 @@
+{
+  "id": 8590,
+  "name": "TARNEL USA",
+  "slug": "tarnel-usa",
+  "logo": "logos/tarnel-usa.svg",
+  "models": [
+    {
+      "id": 22580,
+      "name": "Tarnel USA",
+      "slug": "tarnel-usa"
+    }
+  ]
+}

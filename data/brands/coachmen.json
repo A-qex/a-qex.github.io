@@ -1,0 +1,13 @@
+{
+  "id": 5335,
+  "name": "COACHMEN",
+  "slug": "coachmen",
+  "logo": "logos/coachmen.svg",
+  "models": [
+    {
+      "id": 13666,
+      "name": "Coachmen",
+      "slug": "coachmen"
+    }
+  ]
+}

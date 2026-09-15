@@ -1,0 +1,13 @@
+{
+  "id": 5414,
+  "name": "VENTURE BUGGY",
+  "slug": "venture-buggy",
+  "logo": "logos/venture-buggy.svg",
+  "models": [
+    {
+      "id": 13976,
+      "name": "Venture Buggy, Inc",
+      "slug": "venture-buggy-inc"
+    }
+  ]
+}

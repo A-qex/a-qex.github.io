@@ -1,0 +1,13 @@
+{
+  "id": 10749,
+  "name": "TOUCH OF REDLAND",
+  "slug": "touch-of-redland",
+  "logo": "logos/touch-of-redland.svg",
+  "models": [
+    {
+      "id": 28194,
+      "name": "Touch of Redland",
+      "slug": "touch-of-redland"
+    }
+  ]
+}

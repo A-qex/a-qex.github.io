@@ -1,0 +1,13 @@
+{
+  "id": 1440,
+  "name": "ALL FAB TRAILERS",
+  "slug": "all-fab-trailers",
+  "logo": "logos/all-fab-trailers.svg",
+  "models": [
+    {
+      "id": 4789,
+      "name": "All Fab Trailers",
+      "slug": "all-fab-trailers"
+    }
+  ]
+}

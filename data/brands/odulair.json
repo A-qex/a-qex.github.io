@@ -1,0 +1,13 @@
+{
+  "id": 6630,
+  "name": "ODULAIR",
+  "slug": "odulair",
+  "logo": "logos/odulair.svg",
+  "models": [
+    {
+      "id": 17993,
+      "name": "Odulair",
+      "slug": "odulair"
+    }
+  ]
+}

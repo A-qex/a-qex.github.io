@@ -1,0 +1,103 @@
+{
+  "id": 9694,
+  "name": "YW",
+  "slug": "yw",
+  "logo": "logos/yw.svg",
+  "models": [
+    {
+      "id": 5327,
+      "name": "COMPETITION BODYWORKS",
+      "slug": "competition-bodyworks"
+    },
+    {
+      "id": 17916,
+      "name": "Easyway Tailers, Inc",
+      "slug": "easyway-tailers-inc"
+    },
+    {
+      "id": 18935,
+      "name": "Keyway Fabrication & Design",
+      "slug": "keyway-fabrication-design"
+    },
+    {
+      "id": 22522,
+      "name": "BYW Trailers",
+      "slug": "byw-trailers"
+    },
+    {
+      "id": 23469,
+      "name": "SturdyWeld Equipment & Design, Inc.",
+      "slug": "sturdyweld-equipment-design-inc"
+    },
+    {
+      "id": 24749,
+      "name": "EV100",
+      "slug": "ev100"
+    },
+    {
+      "id": 24750,
+      "name": "EV200",
+      "slug": "ev200"
+    },
+    {
+      "id": 29820,
+      "name": "Reliance, Alloy, Comet, Sturdyweld",
+      "slug": "reliance-alloy-comet-sturdyweld"
+    },
+    {
+      "id": 37169,
+      "name": "Sybrix",
+      "slug": "sybrix"
+    },
+    {
+      "id": 37256,
+      "name": "Base Camp 3B",
+      "slug": "base-camp-3b"
+    },
+    {
+      "id": 37257,
+      "name": "Black Rhino 2A",
+      "slug": "black-rhino-2a"
+    },
+    {
+      "id": 37258,
+      "name": "Black Rhino 2I",
+      "slug": "black-rhino-2i"
+    },
+    {
+      "id": 38009,
+      "name": "T1",
+      "slug": "t1"
+    },
+    {
+      "id": 38010,
+      "name": "T2",
+      "slug": "t2"
+    },
+    {
+      "id": 38011,
+      "name": "T3",
+      "slug": "t3"
+    },
+    {
+      "id": 38012,
+      "name": "T4",
+      "slug": "t4"
+    },
+    {
+      "id": 38013,
+      "name": "Wolverine",
+      "slug": "wolverine"
+    },
+    {
+      "id": 38014,
+      "name": "Vela",
+      "slug": "vela"
+    },
+    {
+      "id": 38015,
+      "name": "Coyote",
+      "slug": "coyote"
+    }
+  ]
+}

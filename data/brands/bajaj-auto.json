@@ -1,0 +1,68 @@
+{
+  "id": 4007,
+  "name": "BAJAJ AUTO",
+  "slug": "bajaj-auto",
+  "logo": "logos/bajaj-auto.svg",
+  "models": [
+    {
+      "id": 8663,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 8664,
+      "name": "Chetak",
+      "slug": "chetak"
+    },
+    {
+      "id": 8665,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 8666,
+      "name": "Saffire",
+      "slug": "saffire"
+    },
+    {
+      "id": 8667,
+      "name": "Caliber",
+      "slug": "caliber"
+    },
+    {
+      "id": 8668,
+      "name": "Boxer",
+      "slug": "boxer"
+    },
+    {
+      "id": 8669,
+      "name": "Acer",
+      "slug": "acer"
+    },
+    {
+      "id": 8670,
+      "name": "Eliminator",
+      "slug": "eliminator"
+    },
+    {
+      "id": 8671,
+      "name": "Spirit",
+      "slug": "spirit"
+    },
+    {
+      "id": 8672,
+      "name": "Spice",
+      "slug": "spice"
+    },
+    {
+      "id": 8673,
+      "name": "M80 Major",
+      "slug": "m80-major"
+    },
+    {
+      "id": 8674,
+      "name": "Pulsar",
+      "slug": "pulsar"
+    }
+  ]
+}

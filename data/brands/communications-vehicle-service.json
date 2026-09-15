@@ -1,0 +1,13 @@
+{
+  "id": 9912,
+  "name": "COMMUNICATIONS VEHICLE SERVICE",
+  "slug": "communications-vehicle-service",
+  "logo": "logos/communications-vehicle-service.svg",
+  "models": [
+    {
+      "id": 25536,
+      "name": "Communications Vehicle Service",
+      "slug": "communications-vehicle-service"
+    }
+  ]
+}

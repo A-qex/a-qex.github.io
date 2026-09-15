@@ -1,0 +1,13 @@
+{
+  "id": 8862,
+  "name": "PARK N' RIDE TRAILERS",
+  "slug": "park-n-ride-trailers",
+  "logo": "logos/park-n-ride-trailers.svg",
+  "models": [
+    {
+      "id": 22966,
+      "name": "Park N' Ride Trailers",
+      "slug": "park-n-ride-trailers"
+    }
+  ]
+}

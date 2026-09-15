@@ -1,0 +1,13 @@
+{
+  "id": 7643,
+  "name": "OCTANE TRAILERS",
+  "slug": "octane-trailers",
+  "logo": "logos/octane-trailers.svg",
+  "models": [
+    {
+      "id": 20585,
+      "name": "Octane Trailers",
+      "slug": "octane-trailers"
+    }
+  ]
+}

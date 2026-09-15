@@ -1,0 +1,33 @@
+{
+  "id": 12319,
+  "name": "WABASH VANS",
+  "slug": "wabash-vans",
+  "logo": "logos/wabash-vans.svg",
+  "models": [
+    {
+      "id": 10942,
+      "name": "Dry Van Duraplate",
+      "slug": "dry-van-duraplate"
+    },
+    {
+      "id": 10943,
+      "name": "Dry Van Sheet & Post",
+      "slug": "dry-van-sheet-post"
+    },
+    {
+      "id": 10944,
+      "name": "Roadrailer Van",
+      "slug": "roadrailer-van"
+    },
+    {
+      "id": 10945,
+      "name": "Refrigerated Van",
+      "slug": "refrigerated-van"
+    },
+    {
+      "id": 34799,
+      "name": "ARCTIC LITE",
+      "slug": "arctic-lite"
+    }
+  ]
+}

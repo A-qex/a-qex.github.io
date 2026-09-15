@@ -1,0 +1,13 @@
+{
+  "id": 10636,
+  "name": "7 SEAS TRAILERS",
+  "slug": "7-seas-trailers",
+  "logo": "logos/7-seas-trailers.svg",
+  "models": [
+    {
+      "id": 27979,
+      "name": "7 Seas Trailers",
+      "slug": "7-seas-trailers"
+    }
+  ]
+}

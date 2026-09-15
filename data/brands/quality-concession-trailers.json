@@ -1,0 +1,13 @@
+{
+  "id": 2710,
+  "name": "QUALITY CONCESSION TRAILERS",
+  "slug": "quality-concession-trailers",
+  "logo": "logos/quality-concession-trailers.svg",
+  "models": [
+    {
+      "id": 6628,
+      "name": "Quality Concession Trailers",
+      "slug": "quality-concession-trailers"
+    }
+  ]
+}

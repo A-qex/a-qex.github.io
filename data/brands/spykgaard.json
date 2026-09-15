@@ -1,0 +1,13 @@
+{
+  "id": 6160,
+  "name": "SPYKGAARD",
+  "slug": "spykgaard",
+  "logo": "logos/spykgaard.svg",
+  "models": [
+    {
+      "id": 16293,
+      "name": "Spykgaard Industries",
+      "slug": "spykgaard-industries"
+    }
+  ]
+}

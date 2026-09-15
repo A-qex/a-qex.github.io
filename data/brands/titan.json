@@ -1,0 +1,153 @@
+{
+  "id": 6898,
+  "name": "TITAN",
+  "slug": "titan",
+  "logo": "logos/titan.svg",
+  "models": [
+    {
+      "id": 7862,
+      "name": "Titan Haul USA",
+      "slug": "titan-haul-usa"
+    },
+    {
+      "id": 7995,
+      "name": "Titan Manufacturing",
+      "slug": "titan-manufacturing"
+    },
+    {
+      "id": 7996,
+      "name": "Titan Marine LLC",
+      "slug": "titan-marine-llc"
+    },
+    {
+      "id": 7997,
+      "name": "Titan Trailer MFG",
+      "slug": "titan-trailer-mfg"
+    },
+    {
+      "id": 7999,
+      "name": "Titan Trailers",
+      "slug": "titan-trailers"
+    },
+    {
+      "id": 8013,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 8014,
+      "name": "Expedition",
+      "slug": "expedition"
+    },
+    {
+      "id": 8015,
+      "name": "Scout",
+      "slug": "scout"
+    },
+    {
+      "id": 9930,
+      "name": "Titanium Trailer MFG. LLC",
+      "slug": "titanium-trailer-mfg-llc"
+    },
+    {
+      "id": 18407,
+      "name": "SCORPION",
+      "slug": "scorpion"
+    },
+    {
+      "id": 18408,
+      "name": "SIDEWINDER",
+      "slug": "sidewinder"
+    },
+    {
+      "id": 18409,
+      "name": "ROADRUNNER",
+      "slug": "roadrunner"
+    },
+    {
+      "id": 18410,
+      "name": "GECKO",
+      "slug": "gecko"
+    },
+    {
+      "id": 18411,
+      "name": "COYOTE",
+      "slug": "coyote"
+    },
+    {
+      "id": 18621,
+      "name": "Titan",
+      "slug": "titan"
+    },
+    {
+      "id": 20717,
+      "name": "ZRM/ZSX",
+      "slug": "zrm-zsx"
+    },
+    {
+      "id": 20718,
+      "name": "TRM/TSX",
+      "slug": "trm-tsx"
+    },
+    {
+      "id": 22277,
+      "name": "Titan Fabrication & Welding Trailer",
+      "slug": "titan-fabrication-welding-trailer"
+    },
+    {
+      "id": 28598,
+      "name": "TITAN",
+      "slug": "titan"
+    },
+    {
+      "id": 29160,
+      "name": "TITAN FOOD TRAILERS LLC",
+      "slug": "titan-food-trailers-llc"
+    },
+    {
+      "id": 29529,
+      "name": "Titanium Cargo Trailers",
+      "slug": "titanium-cargo-trailers"
+    },
+    {
+      "id": 29642,
+      "name": "EV TITAN",
+      "slug": "ev-titan"
+    },
+    {
+      "id": 31105,
+      "name": "Titan Truss",
+      "slug": "titan-truss"
+    },
+    {
+      "id": 32379,
+      "name": "TITAN INTELLIGENCE TECHNOLOGY LLC",
+      "slug": "titan-intelligence-technology-llc"
+    },
+    {
+      "id": 33192,
+      "name": "Titan Imports",
+      "slug": "titan-imports"
+    },
+    {
+      "id": 33811,
+      "name": "TITAN",
+      "slug": "titan"
+    },
+    {
+      "id": 37475,
+      "name": "Titansis",
+      "slug": "titansis"
+    },
+    {
+      "id": 38156,
+      "name": "Titanium Caravans",
+      "slug": "titanium-caravans"
+    },
+    {
+      "id": 38303,
+      "name": "TitanHaul",
+      "slug": "titanhaul"
+    }
+  ]
+}

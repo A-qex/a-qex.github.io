@@ -1,0 +1,13 @@
+{
+  "id": 8051,
+  "name": "R & R FARMS, MFG",
+  "slug": "r-r-farms-mfg",
+  "logo": "logos/r-r-farms-mfg.svg",
+  "models": [
+    {
+      "id": 21507,
+      "name": "R & R FARMS, MFG",
+      "slug": "r-r-farms-mfg"
+    }
+  ]
+}

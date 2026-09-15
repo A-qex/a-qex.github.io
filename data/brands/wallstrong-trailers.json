@@ -1,0 +1,13 @@
+{
+  "id": 9397,
+  "name": "WALLSTRONG TRAILERS",
+  "slug": "wallstrong-trailers",
+  "logo": "logos/wallstrong-trailers.svg",
+  "models": [
+    {
+      "id": 23659,
+      "name": "Wallstrong Trailers",
+      "slug": "wallstrong-trailers"
+    }
+  ]
+}

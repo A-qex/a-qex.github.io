@@ -1,0 +1,13 @@
+{
+  "id": 722,
+  "name": "AMERICAN SPORTWORKS",
+  "slug": "american-sportworks",
+  "logo": "logos/american-sportworks.svg",
+  "models": [
+    {
+      "id": 3874,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

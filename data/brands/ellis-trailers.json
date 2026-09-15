@@ -1,0 +1,13 @@
+{
+  "id": 5713,
+  "name": "ELLIS TRAILERS",
+  "slug": "ellis-trailers",
+  "logo": "logos/ellis-trailers.svg",
+  "models": [
+    {
+      "id": 14933,
+      "name": "Ellis Trailers",
+      "slug": "ellis-trailers"
+    }
+  ]
+}

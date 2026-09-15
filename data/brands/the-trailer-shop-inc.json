@@ -1,0 +1,13 @@
+{
+  "id": 3393,
+  "name": "THE TRAILER SHOP, INC",
+  "slug": "the-trailer-shop-inc",
+  "logo": "logos/the-trailer-shop-inc.svg",
+  "models": [
+    {
+      "id": 7680,
+      "name": "The Trailer Chop, INC",
+      "slug": "the-trailer-chop-inc"
+    }
+  ]
+}

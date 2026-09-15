@@ -1,0 +1,13 @@
+{
+  "id": 4797,
+  "name": "AG SHIELD MANUFACTURING",
+  "slug": "ag-shield-manufacturing",
+  "logo": "logos/ag-shield-manufacturing.svg",
+  "models": [
+    {
+      "id": 10578,
+      "name": "AG Shield Manufacturing",
+      "slug": "ag-shield-manufacturing"
+    }
+  ]
+}

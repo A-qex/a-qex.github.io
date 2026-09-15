@@ -1,0 +1,13 @@
+{
+  "id": 7513,
+  "name": "X-TREME TRAILER MFG",
+  "slug": "x-treme-trailer-mfg",
+  "logo": "logos/x-treme-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 20378,
+      "name": "X-Treme Trailer Mfg",
+      "slug": "x-treme-trailer-mfg"
+    }
+  ]
+}

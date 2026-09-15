@@ -1,0 +1,13 @@
+{
+  "id": 1110,
+  "name": "ELLINGTON INDUSTRY SUPPLY",
+  "slug": "ellington-industry-supply",
+  "logo": "logos/ellington-industry-supply.svg",
+  "models": [
+    {
+      "id": 4399,
+      "name": "Ellington Industry Supply",
+      "slug": "ellington-industry-supply"
+    }
+  ]
+}

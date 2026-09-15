@@ -1,0 +1,68 @@
+{
+  "id": 4762,
+  "name": "ATLAS",
+  "slug": "atlas",
+  "logo": "logos/atlas.svg",
+  "models": [
+    {
+      "id": 4565,
+      "name": "Atlas Custom Trailers",
+      "slug": "atlas-custom-trailers"
+    },
+    {
+      "id": 10195,
+      "name": "HARLEY",
+      "slug": "harley"
+    },
+    {
+      "id": 12128,
+      "name": "ATLAS Lift Trailers, Inc.",
+      "slug": "atlas-lift-trailers-inc"
+    },
+    {
+      "id": 19813,
+      "name": "Atlas Copco Compressors Inc",
+      "slug": "atlas-copco-compressors-inc"
+    },
+    {
+      "id": 20687,
+      "name": "Atlas Mfg Co Inc Trailer",
+      "slug": "atlas-mfg-co-inc-trailer"
+    },
+    {
+      "id": 21939,
+      "name": "Atlas Specialty Products",
+      "slug": "atlas-specialty-products"
+    },
+    {
+      "id": 23800,
+      "name": "Atlas Copco",
+      "slug": "atlas-copco"
+    },
+    {
+      "id": 27442,
+      "name": "MAX-ATLAS",
+      "slug": "max-atlas"
+    },
+    {
+      "id": 28920,
+      "name": "Atlas",
+      "slug": "atlas"
+    },
+    {
+      "id": 32349,
+      "name": "Atlas",
+      "slug": "atlas"
+    },
+    {
+      "id": 33602,
+      "name": "Atlas",
+      "slug": "atlas"
+    },
+    {
+      "id": 35281,
+      "name": "Atlas Steel Products",
+      "slug": "atlas-steel-products"
+    }
+  ]
+}

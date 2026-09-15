@@ -1,0 +1,53 @@
+{
+  "id": 9865,
+  "name": "SCAG POWER EQUIPMENT",
+  "slug": "scag-power-equipment",
+  "logo": "logos/scag-power-equipment.svg",
+  "models": [
+    {
+      "id": 25382,
+      "name": "Leaf Vacuum",
+      "slug": "leaf-vacuum"
+    },
+    {
+      "id": 25383,
+      "name": "TL20W-29BV",
+      "slug": "tl20w-29bv"
+    },
+    {
+      "id": 25384,
+      "name": "TL20W-26CH-EFI",
+      "slug": "tl20w-26ch-efi"
+    },
+    {
+      "id": 25385,
+      "name": "TLB25-35BV",
+      "slug": "tlb25-35bv"
+    },
+    {
+      "id": 25386,
+      "name": "TLB25-37CH",
+      "slug": "tlb25-37ch"
+    },
+    {
+      "id": 25387,
+      "name": "TLB25-48KBD",
+      "slug": "tlb25-48kbd"
+    },
+    {
+      "id": 27468,
+      "name": "TLB25-49KBD",
+      "slug": "tlb25-49kbd"
+    },
+    {
+      "id": 29869,
+      "name": "Scag Power Equipment",
+      "slug": "scag-power-equipment"
+    },
+    {
+      "id": 32318,
+      "name": "TL2OW-33BV",
+      "slug": "tl2ow-33bv"
+    }
+  ]
+}

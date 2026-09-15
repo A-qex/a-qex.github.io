@@ -1,0 +1,13 @@
+{
+  "id": 941,
+  "name": "DESIGN WORX",
+  "slug": "design-worx",
+  "logo": "logos/design-worx.svg",
+  "models": [
+    {
+      "id": 4144,
+      "name": "Design Worx",
+      "slug": "design-worx"
+    }
+  ]
+}

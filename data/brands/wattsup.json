@@ -1,0 +1,13 @@
+{
+  "id": 14125,
+  "name": "WATTSUP",
+  "slug": "wattsup",
+  "logo": "logos/wattsup.svg",
+  "models": [
+    {
+      "id": 38041,
+      "name": "Wattsup",
+      "slug": "wattsup"
+    }
+  ]
+}

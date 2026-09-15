@@ -1,0 +1,13 @@
+{
+  "id": 13213,
+  "name": "VENOM (INFERNO)",
+  "slug": "venom-inferno",
+  "logo": "logos/venom-inferno.svg",
+  "models": [
+    {
+      "id": 35097,
+      "name": "Venom (Inferno)",
+      "slug": "venom-inferno"
+    }
+  ]
+}

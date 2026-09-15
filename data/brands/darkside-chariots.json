@@ -1,0 +1,13 @@
+{
+  "id": 752,
+  "name": "DARKSIDE CHARIOTS",
+  "slug": "darkside-chariots",
+  "logo": "logos/darkside-chariots.svg",
+  "models": [
+    {
+      "id": 3920,
+      "name": "Darkside Chariots",
+      "slug": "darkside-chariots"
+    }
+  ]
+}

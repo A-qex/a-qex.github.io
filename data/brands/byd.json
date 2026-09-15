@@ -1,0 +1,168 @@
+{
+  "id": 1991,
+  "name": "BYD",
+  "slug": "byd",
+  "logo": "logos/byd.svg",
+  "models": [
+    {
+      "id": 4394,
+      "name": "e6",
+      "slug": "e6"
+    },
+    {
+      "id": 5581,
+      "name": "eBUS",
+      "slug": "ebus"
+    },
+    {
+      "id": 9645,
+      "name": "Electric Bus",
+      "slug": "electric-bus"
+    },
+    {
+      "id": 12271,
+      "name": "Electric Truck",
+      "slug": "electric-truck"
+    },
+    {
+      "id": 25204,
+      "name": "Electric Truck Chassis",
+      "slug": "electric-truck-chassis"
+    },
+    {
+      "id": 25205,
+      "name": "Fuel Cell Truck",
+      "slug": "fuel-cell-truck"
+    },
+    {
+      "id": 25206,
+      "name": "Fuel Cell Truck Chassis",
+      "slug": "fuel-cell-truck-chassis"
+    },
+    {
+      "id": 25266,
+      "name": "Electric Bus Chassis",
+      "slug": "electric-bus-chassis"
+    },
+    {
+      "id": 25267,
+      "name": "Fuel Cell Bus",
+      "slug": "fuel-cell-bus"
+    },
+    {
+      "id": 25268,
+      "name": "Fuel Cell Bus Chassis",
+      "slug": "fuel-cell-bus-chassis"
+    },
+    {
+      "id": 27760,
+      "name": "Electric Truck Tractor",
+      "slug": "electric-truck-tractor"
+    },
+    {
+      "id": 27761,
+      "name": "Fuel Cell Truck Tractor",
+      "slug": "fuel-cell-truck-tractor"
+    },
+    {
+      "id": 32483,
+      "name": "K7M",
+      "slug": "k7m"
+    },
+    {
+      "id": 32484,
+      "name": "K7MER",
+      "slug": "k7mer"
+    },
+    {
+      "id": 32485,
+      "name": "K8M",
+      "slug": "k8m"
+    },
+    {
+      "id": 32486,
+      "name": "K9M",
+      "slug": "k9m"
+    },
+    {
+      "id": 32487,
+      "name": "K9MD",
+      "slug": "k9md"
+    },
+    {
+      "id": 32488,
+      "name": "K11M",
+      "slug": "k11m"
+    },
+    {
+      "id": 32489,
+      "name": "C8M",
+      "slug": "c8m"
+    },
+    {
+      "id": 32490,
+      "name": "C8MS",
+      "slug": "c8ms"
+    },
+    {
+      "id": 32491,
+      "name": "C10M",
+      "slug": "c10m"
+    },
+    {
+      "id": 32492,
+      "name": "C10MS",
+      "slug": "c10ms"
+    },
+    {
+      "id": 32493,
+      "name": "Type-A Electric School Bus",
+      "slug": "type-a-electric-school-bus"
+    },
+    {
+      "id": 32494,
+      "name": "Type-C Electric School Bus",
+      "slug": "type-c-electric-school-bus"
+    },
+    {
+      "id": 32495,
+      "name": "Type-D Electric School Bus",
+      "slug": "type-d-electric-school-bus"
+    },
+    {
+      "id": 33131,
+      "name": "6F/6R",
+      "slug": "6f-6r"
+    },
+    {
+      "id": 33132,
+      "name": "8TT",
+      "slug": "8tt"
+    },
+    {
+      "id": 33133,
+      "name": "8Y",
+      "slug": "8y"
+    },
+    {
+      "id": 35385,
+      "name": "Achiever",
+      "slug": "achiever"
+    },
+    {
+      "id": 35386,
+      "name": "Creator",
+      "slug": "creator"
+    },
+    {
+      "id": 35387,
+      "name": "Dreamer",
+      "slug": "dreamer"
+    },
+    {
+      "id": 35388,
+      "name": "8R",
+      "slug": "8r"
+    }
+  ]
+}

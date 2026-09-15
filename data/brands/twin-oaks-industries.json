@@ -1,0 +1,13 @@
+{
+  "id": 3485,
+  "name": "TWIN OAKS INDUSTRIES",
+  "slug": "twin-oaks-industries",
+  "logo": "logos/twin-oaks-industries.svg",
+  "models": [
+    {
+      "id": 7780,
+      "name": "Twin Oaks Industries",
+      "slug": "twin-oaks-industries"
+    }
+  ]
+}

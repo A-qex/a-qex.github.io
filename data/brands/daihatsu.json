@@ -1,0 +1,23 @@
+{
+  "id": 847,
+  "name": "DAIHATSU",
+  "slug": "daihatsu",
+  "logo": "logos/daihatsu.svg",
+  "models": [
+    {
+      "id": 12954,
+      "name": "Charade",
+      "slug": "charade"
+    },
+    {
+      "id": 12955,
+      "name": "Rocky",
+      "slug": "rocky"
+    },
+    {
+      "id": 27240,
+      "name": "Low Speed Vehicle",
+      "slug": "low-speed-vehicle"
+    }
+  ]
+}

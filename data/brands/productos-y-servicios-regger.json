@@ -1,0 +1,13 @@
+{
+  "id": 3116,
+  "name": "PRODUCTOS Y SERVICIOS REGGER",
+  "slug": "productos-y-servicios-regger",
+  "logo": "logos/productos-y-servicios-regger.svg",
+  "models": [
+    {
+      "id": 7195,
+      "name": "Productos Y Servicios Regger",
+      "slug": "productos-y-servicios-regger"
+    }
+  ]
+}

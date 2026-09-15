@@ -1,0 +1,13 @@
+{
+  "id": 11267,
+  "name": "PRO STANDS",
+  "slug": "pro-stands",
+  "logo": "logos/pro-stands.svg",
+  "models": [
+    {
+      "id": 29309,
+      "name": "PRO STANDS",
+      "slug": "pro-stands"
+    }
+  ]
+}

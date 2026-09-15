@@ -1,0 +1,13 @@
+{
+  "id": 8373,
+  "name": "BIG DOG INDUSTRIES",
+  "slug": "big-dog-industries",
+  "logo": "logos/big-dog-industries.svg",
+  "models": [
+    {
+      "id": 22242,
+      "name": "Big Dog Industries Trailers",
+      "slug": "big-dog-industries-trailers"
+    }
+  ]
+}

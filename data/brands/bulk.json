@@ -1,0 +1,98 @@
+{
+  "id": 6975,
+  "name": "BULK",
+  "slug": "bulk",
+  "logo": "logos/bulk.svg",
+  "models": [
+    {
+      "id": 4372,
+      "name": "Bulk Tank International",
+      "slug": "bulk-tank-international"
+    },
+    {
+      "id": 4383,
+      "name": "Bulk Tek Manufacturing",
+      "slug": "bulk-tek-manufacturing"
+    },
+    {
+      "id": 14295,
+      "name": "BULK FABRICATED PRODUCTS",
+      "slug": "bulk-fabricated-products"
+    },
+    {
+      "id": 18546,
+      "name": "DOT/TC-406",
+      "slug": "dot-tc-406"
+    },
+    {
+      "id": 18547,
+      "name": "DOT/TC-407",
+      "slug": "dot-tc-407"
+    },
+    {
+      "id": 18548,
+      "name": "DOT/TC-412",
+      "slug": "dot-tc-412"
+    },
+    {
+      "id": 18549,
+      "name": "DOT/TC-407/412",
+      "slug": "dot-tc-407-412"
+    },
+    {
+      "id": 18550,
+      "name": "NON-CODE",
+      "slug": "non-code"
+    },
+    {
+      "id": 18551,
+      "name": "3A",
+      "slug": "3a"
+    },
+    {
+      "id": 18552,
+      "name": "FOOD GRADE",
+      "slug": "food-grade"
+    },
+    {
+      "id": 18553,
+      "name": "PNEUMATIC",
+      "slug": "pneumatic"
+    },
+    {
+      "id": 18554,
+      "name": "DOLLY",
+      "slug": "dolly"
+    },
+    {
+      "id": 18555,
+      "name": "MC-331",
+      "slug": "mc-331"
+    },
+    {
+      "id": 18556,
+      "name": "MC-338",
+      "slug": "mc-338"
+    },
+    {
+      "id": 18557,
+      "name": "OTHER",
+      "slug": "other"
+    },
+    {
+      "id": 18558,
+      "name": "ETM",
+      "slug": "etm"
+    },
+    {
+      "id": 22682,
+      "name": "DOT/TC Specification",
+      "slug": "dot-tc-specification"
+    },
+    {
+      "id": 22683,
+      "name": "NON-DOT/TC Spec",
+      "slug": "non-dot-tc-spec"
+    }
+  ]
+}

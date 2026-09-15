@@ -1,0 +1,73 @@
+{
+  "id": 12570,
+  "name": "VECTOR",
+  "slug": "vector",
+  "logo": "logos/vector.svg",
+  "models": [
+    {
+      "id": 5473,
+      "name": "Custom Model",
+      "slug": "custom-model"
+    },
+    {
+      "id": 9256,
+      "name": "Vector Technologies LTD.",
+      "slug": "vector-technologies-ltd"
+    },
+    {
+      "id": 22785,
+      "name": "Vector Trailers",
+      "slug": "vector-trailers"
+    },
+    {
+      "id": 23486,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 32996,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 33127,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 35468,
+      "name": "10420",
+      "slug": "10420"
+    },
+    {
+      "id": 35469,
+      "name": "10421",
+      "slug": "10421"
+    },
+    {
+      "id": 35470,
+      "name": "10422",
+      "slug": "10422"
+    },
+    {
+      "id": 35471,
+      "name": "10423",
+      "slug": "10423"
+    },
+    {
+      "id": 35472,
+      "name": "10424",
+      "slug": "10424"
+    },
+    {
+      "id": 35473,
+      "name": "10425",
+      "slug": "10425"
+    },
+    {
+      "id": 35474,
+      "name": "10457",
+      "slug": "10457"
+    }
+  ]
+}

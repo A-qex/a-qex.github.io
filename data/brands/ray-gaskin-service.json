@@ -1,0 +1,13 @@
+{
+  "id": 9256,
+  "name": "RAY GASKIN SERVICE",
+  "slug": "ray-gaskin-service",
+  "logo": "logos/ray-gaskin-service.svg",
+  "models": [
+    {
+      "id": 23492,
+      "name": "Ray Gaskin Service",
+      "slug": "ray-gaskin-service"
+    }
+  ]
+}

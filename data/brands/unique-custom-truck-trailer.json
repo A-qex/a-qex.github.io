@@ -1,0 +1,13 @@
+{
+  "id": 4420,
+  "name": "UNIQUE CUSTOM TRUCK & TRAILER",
+  "slug": "unique-custom-truck-trailer",
+  "logo": "logos/unique-custom-truck-trailer.svg",
+  "models": [
+    {
+      "id": 9249,
+      "name": "Unique Custom Truck & Trailer",
+      "slug": "unique-custom-truck-trailer"
+    }
+  ]
+}

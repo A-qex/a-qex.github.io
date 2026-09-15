@@ -1,0 +1,18 @@
+{
+  "id": 10202,
+  "name": "ALL AMERICAN MANUFACTURING LLC",
+  "slug": "all-american-manufacturing-llc",
+  "logo": "logos/all-american-manufacturing-llc.svg",
+  "models": [
+    {
+      "id": 26565,
+      "name": "Prostreet",
+      "slug": "prostreet"
+    },
+    {
+      "id": 26566,
+      "name": "Chopper",
+      "slug": "chopper"
+    }
+  ]
+}

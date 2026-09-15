@@ -1,0 +1,13 @@
+{
+  "id": 5946,
+  "name": "TRAILSTAR",
+  "slug": "trailstar",
+  "logo": "logos/trailstar.svg",
+  "models": [
+    {
+      "id": 15642,
+      "name": "TrailStar Manufacturing Corp",
+      "slug": "trailstar-manufacturing-corp"
+    }
+  ]
+}

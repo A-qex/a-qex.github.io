@@ -1,0 +1,48 @@
+{
+  "id": 9044,
+  "name": "ALUMINUM MODEL",
+  "slug": "aluminum-model",
+  "logo": "logos/aluminum-model.svg",
+  "models": [
+    {
+      "id": 23209,
+      "name": "A/U",
+      "slug": "a-u"
+    },
+    {
+      "id": 23210,
+      "name": "TA/TU",
+      "slug": "ta-tu"
+    },
+    {
+      "id": 23211,
+      "name": "TIA/TIU",
+      "slug": "tia-tiu"
+    },
+    {
+      "id": 23212,
+      "name": "AL*/UL",
+      "slug": "al-ul"
+    },
+    {
+      "id": 23213,
+      "name": "TAL*/TUL*",
+      "slug": "tal-tul"
+    },
+    {
+      "id": 23215,
+      "name": "AL90DB",
+      "slug": "al90db"
+    },
+    {
+      "id": 23216,
+      "name": "TA102",
+      "slug": "ta102"
+    },
+    {
+      "id": 23217,
+      "name": "TIA102",
+      "slug": "tia102"
+    }
+  ]
+}

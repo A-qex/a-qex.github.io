@@ -1,0 +1,23 @@
+{
+  "id": 7875,
+  "name": "SPIRIT TRAILERS",
+  "slug": "spirit-trailers",
+  "logo": "logos/spirit-trailers.svg",
+  "models": [
+    {
+      "id": 9259,
+      "name": "Viking Vee, Inc.(dba Viking Spirit Trailers)",
+      "slug": "viking-vee-inc-dba-viking-spirit-trailers"
+    },
+    {
+      "id": 21102,
+      "name": "Spirit Trailers",
+      "slug": "spirit-trailers"
+    },
+    {
+      "id": 21467,
+      "name": "Enclosed",
+      "slug": "enclosed"
+    }
+  ]
+}

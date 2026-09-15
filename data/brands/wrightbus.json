@@ -1,0 +1,13 @@
+{
+  "id": 4480,
+  "name": "WRIGHTBUS",
+  "slug": "wrightbus",
+  "logo": "logos/wrightbus.svg",
+  "models": [
+    {
+      "id": 9433,
+      "name": "Streetcar",
+      "slug": "streetcar"
+    }
+  ]
+}

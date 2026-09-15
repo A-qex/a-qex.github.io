@@ -1,0 +1,13 @@
+{
+  "id": 10895,
+  "name": "TWAIN TRAILERS",
+  "slug": "twain-trailers",
+  "logo": "logos/twain-trailers.svg",
+  "models": [
+    {
+      "id": 28488,
+      "name": "Twain Trailers",
+      "slug": "twain-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5270,
+  "name": "BATCO",
+  "slug": "batco",
+  "logo": "logos/batco.svg",
+  "models": [
+    {
+      "id": 13356,
+      "name": "Batco",
+      "slug": "batco"
+    }
+  ]
+}

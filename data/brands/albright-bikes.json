@@ -1,0 +1,13 @@
+{
+  "id": 1293,
+  "name": "ALBRIGHT BIKES",
+  "slug": "albright-bikes",
+  "logo": "logos/albright-bikes.svg",
+  "models": [
+    {
+      "id": 4624,
+      "name": "Albright Bikes",
+      "slug": "albright-bikes"
+    }
+  ]
+}

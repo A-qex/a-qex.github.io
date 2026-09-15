@@ -1,0 +1,18 @@
+{
+  "id": 7581,
+  "name": "COMPTANK",
+  "slug": "comptank",
+  "logo": "logos/comptank.svg",
+  "models": [
+    {
+      "id": 20516,
+      "name": "A Model Liquid Comptank DOT 412",
+      "slug": "a-model-liquid-comptank-dot-412"
+    },
+    {
+      "id": 32313,
+      "name": "Model Cargo Tank Semi-Trailer",
+      "slug": "model-cargo-tank-semi-trailer"
+    }
+  ]
+}

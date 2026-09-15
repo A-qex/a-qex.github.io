@@ -1,0 +1,13 @@
+{
+  "id": 9790,
+  "name": "SOUTHCOAST",
+  "slug": "southcoast",
+  "logo": "logos/southcoast.svg",
+  "models": [
+    {
+      "id": 25135,
+      "name": "SouthCoast",
+      "slug": "southcoast"
+    }
+  ]
+}

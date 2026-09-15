@@ -1,0 +1,38 @@
+{
+  "id": 5516,
+  "name": "OLYMPIC",
+  "slug": "olympic",
+  "logo": "logos/olympic.svg",
+  "models": [
+    {
+      "id": 6184,
+      "name": "Olympic Trailers",
+      "slug": "olympic-trailers"
+    },
+    {
+      "id": 14284,
+      "name": "Olympic",
+      "slug": "olympic"
+    },
+    {
+      "id": 18453,
+      "name": "Olympic Manufacturing and Sales, Inc.",
+      "slug": "olympic-manufacturing-and-sales-inc"
+    },
+    {
+      "id": 18582,
+      "name": "OLYMPIC FIBERGLASS INDUSTRIES, INC",
+      "slug": "olympic-fiberglass-industries-inc"
+    },
+    {
+      "id": 20373,
+      "name": "Olympic Trailers Inc",
+      "slug": "olympic-trailers-inc"
+    },
+    {
+      "id": 27055,
+      "name": "Olympic Trailer MFG",
+      "slug": "olympic-trailer-mfg"
+    }
+  ]
+}

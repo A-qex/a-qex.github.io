@@ -1,0 +1,33 @@
+{
+  "id": 1606,
+  "name": "BACKROAD CHOPPERS",
+  "slug": "backroad-choppers",
+  "logo": "logos/backroad-choppers.svg",
+  "models": [
+    {
+      "id": 5010,
+      "name": "Boulevard 200",
+      "slug": "boulevard-200"
+    },
+    {
+      "id": 5011,
+      "name": "Pro Street 250",
+      "slug": "pro-street-250"
+    },
+    {
+      "id": 5012,
+      "name": "Street Fighter",
+      "slug": "street-fighter"
+    },
+    {
+      "id": 5013,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 19890,
+      "name": "Boulevard 300",
+      "slug": "boulevard-300"
+    }
+  ]
+}

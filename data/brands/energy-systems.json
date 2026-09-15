@@ -1,0 +1,13 @@
+{
+  "id": 6140,
+  "name": "ENERGY SYSTEMS",
+  "slug": "energy-systems",
+  "logo": "logos/energy-systems.svg",
+  "models": [
+    {
+      "id": 16267,
+      "name": "ENERGY SYSTEMS",
+      "slug": "energy-systems"
+    }
+  ]
+}

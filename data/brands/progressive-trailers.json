@@ -1,0 +1,18 @@
+{
+  "id": 2534,
+  "name": "PROGRESSIVE TRAILERS",
+  "slug": "progressive-trailers",
+  "logo": "logos/progressive-trailers.svg",
+  "models": [
+    {
+      "id": 6361,
+      "name": "Progressive Trailers",
+      "slug": "progressive-trailers"
+    },
+    {
+      "id": 25208,
+      "name": "Progressive Trailers Inc.",
+      "slug": "progressive-trailers-inc"
+    }
+  ]
+}

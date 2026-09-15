@@ -1,0 +1,23 @@
+{
+  "id": 13924,
+  "name": "BEACHMAN",
+  "slug": "beachman",
+  "logo": "logos/beachman.svg",
+  "models": [
+    {
+      "id": 37322,
+      "name": "64",
+      "slug": "64"
+    },
+    {
+      "id": 37323,
+      "name": "Aviator",
+      "slug": "aviator"
+    },
+    {
+      "id": 38164,
+      "name": "NY64",
+      "slug": "ny64"
+    }
+  ]
+}

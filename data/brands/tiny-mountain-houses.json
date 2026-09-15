@@ -1,0 +1,63 @@
+{
+  "id": 11163,
+  "name": "TINY MOUNTAIN HOUSES",
+  "slug": "tiny-mountain-houses",
+  "logo": "logos/tiny-mountain-houses.svg",
+  "models": [
+    {
+      "id": 29127,
+      "name": "TAHOMA PEAK",
+      "slug": "tahoma-peak"
+    },
+    {
+      "id": 29128,
+      "name": "CHINOOK PEAK",
+      "slug": "chinook-peak"
+    },
+    {
+      "id": 29129,
+      "name": "MT. KILIMANJARO",
+      "slug": "mt-kilimanjaro"
+    },
+    {
+      "id": 29130,
+      "name": "PYRAMID PEAK",
+      "slug": "pyramid-peak"
+    },
+    {
+      "id": 29131,
+      "name": "CASTLE PEAK",
+      "slug": "castle-peak"
+    },
+    {
+      "id": 29132,
+      "name": "MT. BACHELOR",
+      "slug": "mt-bachelor"
+    },
+    {
+      "id": 29133,
+      "name": "NICKOLAUS RIDGE",
+      "slug": "nickolaus-ridge"
+    },
+    {
+      "id": 29134,
+      "name": "GRAND TETON",
+      "slug": "grand-teton"
+    },
+    {
+      "id": 29135,
+      "name": "DENALI",
+      "slug": "denali"
+    },
+    {
+      "id": 29136,
+      "name": "MT WHITNEY",
+      "slug": "mt-whitney"
+    },
+    {
+      "id": 29137,
+      "name": "CLOUD PEAK",
+      "slug": "cloud-peak"
+    }
+  ]
+}

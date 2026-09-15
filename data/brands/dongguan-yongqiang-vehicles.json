@@ -1,0 +1,13 @@
+{
+  "id": 1607,
+  "name": "DONGGUAN YONGQIANG VEHICLES",
+  "slug": "dongguan-yongqiang-vehicles",
+  "logo": "logos/dongguan-yongqiang-vehicles.svg",
+  "models": [
+    {
+      "id": 5014,
+      "name": "Dongguan Yongqiang Vehicles Manufacturing CO., Ltd.",
+      "slug": "dongguan-yongqiang-vehicles-manufacturing-co-ltd"
+    }
+  ]
+}

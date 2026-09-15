@@ -1,0 +1,208 @@
+{
+  "id": 5502,
+  "name": "ASE",
+  "slug": "ase",
+  "logo": "logos/ase.svg",
+  "models": [
+    {
+      "id": 1699,
+      "name": "Quattroporte",
+      "slug": "quattroporte"
+    },
+    {
+      "id": 1700,
+      "name": "Granturismo",
+      "slug": "granturismo"
+    },
+    {
+      "id": 3929,
+      "name": "Delta Waseca Mini",
+      "slug": "delta-waseca-mini"
+    },
+    {
+      "id": 4790,
+      "name": "All Phase Trailer and Equipment",
+      "slug": "all-phase-trailer-and-equipment"
+    },
+    {
+      "id": 5214,
+      "name": "Twin Peaks",
+      "slug": "twin-peaks"
+    },
+    {
+      "id": 5215,
+      "name": "Silver Creek",
+      "slug": "silver-creek"
+    },
+    {
+      "id": 5216,
+      "name": "Front Range",
+      "slug": "front-range"
+    },
+    {
+      "id": 5444,
+      "name": "Johnstown Tube Laser, LLC dba Environmental Tank Corporation",
+      "slug": "johnstown-tube-laser-llc-dba-environmental-tank-corporation"
+    },
+    {
+      "id": 5591,
+      "name": "Kaase Trailers, LLC.",
+      "slug": "kaase-trailers-llc"
+    },
+    {
+      "id": 5795,
+      "name": "Chase Trailers, LLC",
+      "slug": "chase-trailers-llc"
+    },
+    {
+      "id": 6696,
+      "name": "Jenison Airlease Inc.",
+      "slug": "jenison-airlease-inc"
+    },
+    {
+      "id": 6981,
+      "name": "Portland Vintage",
+      "slug": "portland-vintage"
+    },
+    {
+      "id": 7070,
+      "name": "PRECISION LASER & MFG LLC",
+      "slug": "precision-laser-mfg-llc"
+    },
+    {
+      "id": 8861,
+      "name": "ENVASES DE ACERO, S.A. DE C.V.",
+      "slug": "envases-de-acero-s-a-de-c-v"
+    },
+    {
+      "id": 9154,
+      "name": "Ry-Chase, Inc.",
+      "slug": "ry-chase-inc"
+    },
+    {
+      "id": 9746,
+      "name": "Coupe",
+      "slug": "coupe"
+    },
+    {
+      "id": 9747,
+      "name": "Spyder",
+      "slug": "spyder"
+    },
+    {
+      "id": 11445,
+      "name": "Ghibli",
+      "slug": "ghibli"
+    },
+    {
+      "id": 11446,
+      "name": "Levante",
+      "slug": "levante"
+    },
+    {
+      "id": 14267,
+      "name": "ASE Trailers",
+      "slug": "ase-trailers"
+    },
+    {
+      "id": 14622,
+      "name": "Merak",
+      "slug": "merak"
+    },
+    {
+      "id": 14623,
+      "name": "Biturbo",
+      "slug": "biturbo"
+    },
+    {
+      "id": 17694,
+      "name": "T. & W. PEASE, LLC",
+      "slug": "t-w-pease-llc"
+    },
+    {
+      "id": 18658,
+      "name": "CP-755",
+      "slug": "cp-755"
+    },
+    {
+      "id": 18659,
+      "name": "CP-755 D",
+      "slug": "cp-755-d"
+    },
+    {
+      "id": 18660,
+      "name": "AAT-5",
+      "slug": "aat-5"
+    },
+    {
+      "id": 18661,
+      "name": "CUSTOM",
+      "slug": "custom"
+    },
+    {
+      "id": 20322,
+      "name": "Laser Straight Mfg. Inc Trailer",
+      "slug": "laser-straight-mfg-inc-trailer"
+    },
+    {
+      "id": 21657,
+      "name": "Phase ll Truck Body, lnc",
+      "slug": "phase-ll-truck-body-lnc"
+    },
+    {
+      "id": 23167,
+      "name": "TC",
+      "slug": "tc"
+    },
+    {
+      "id": 23168,
+      "name": "430",
+      "slug": "430"
+    },
+    {
+      "id": 23169,
+      "name": "228",
+      "slug": "228"
+    },
+    {
+      "id": 28982,
+      "name": "MC20",
+      "slug": "mc20"
+    },
+    {
+      "id": 30381,
+      "name": "Grecale",
+      "slug": "grecale"
+    },
+    {
+      "id": 30608,
+      "name": "FABRICACIONES Y SERVICIOS DE MEXICO SA DE CV ( FASEMEX/ LIDDELL)",
+      "slug": "fabricaciones-y-servicios-de-mexico-sa-de-cv-fasemex-liddell"
+    },
+    {
+      "id": 30835,
+      "name": "Racer Chaser",
+      "slug": "racer-chaser"
+    },
+    {
+      "id": 31539,
+      "name": "Grancabrio",
+      "slug": "grancabrio"
+    },
+    {
+      "id": 35681,
+      "name": "Powerbase Solar",
+      "slug": "powerbase-solar"
+    },
+    {
+      "id": 37138,
+      "name": "KASE Pumping Systems LLC",
+      "slug": "kase-pumping-systems-llc"
+    },
+    {
+      "id": 38002,
+      "name": "MCPura",
+      "slug": "mcpura"
+    }
+  ]
+}

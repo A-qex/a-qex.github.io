@@ -1,0 +1,18 @@
+{
+  "id": 6816,
+  "name": "EMBUGGY",
+  "slug": "embuggy",
+  "logo": "logos/embuggy.svg",
+  "models": [
+    {
+      "id": 18276,
+      "name": "EV100",
+      "slug": "ev100"
+    },
+    {
+      "id": 18277,
+      "name": "EV150",
+      "slug": "ev150"
+    }
+  ]
+}

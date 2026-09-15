@@ -1,0 +1,13 @@
+{
+  "id": 11387,
+  "name": "PETERS MANUFACTURING",
+  "slug": "peters-manufacturing",
+  "logo": "logos/peters-manufacturing.svg",
+  "models": [
+    {
+      "id": 29505,
+      "name": "Peters Manufacturing",
+      "slug": "peters-manufacturing"
+    }
+  ]
+}

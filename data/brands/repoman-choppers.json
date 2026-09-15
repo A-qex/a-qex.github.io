@@ -1,0 +1,13 @@
+{
+  "id": 2801,
+  "name": "REPOMAN CHOPPERS",
+  "slug": "repoman-choppers",
+  "logo": "logos/repoman-choppers.svg",
+  "models": [
+    {
+      "id": 6742,
+      "name": "Repoman Choppers Inc.",
+      "slug": "repoman-choppers-inc"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 10450,
+  "name": "WILSON",
+  "slug": "wilson",
+  "logo": "logos/wilson.svg",
+  "models": [
+    {
+      "id": 8390,
+      "name": "Wilson Trailer Co.",
+      "slug": "wilson-trailer-co"
+    },
+    {
+      "id": 8391,
+      "name": "Wilson Steel Products Co., Inc.",
+      "slug": "wilson-steel-products-co-inc"
+    },
+    {
+      "id": 9950,
+      "name": "Wilson Manufacturing",
+      "slug": "wilson-manufacturing"
+    },
+    {
+      "id": 19557,
+      "name": "Wilson Custom Trailer Inc",
+      "slug": "wilson-custom-trailer-inc"
+    },
+    {
+      "id": 21826,
+      "name": "N.I. Wilson",
+      "slug": "n-i-wilson"
+    },
+    {
+      "id": 27561,
+      "name": "Wilson",
+      "slug": "wilson"
+    },
+    {
+      "id": 34060,
+      "name": "Wilson",
+      "slug": "wilson"
+    }
+  ]
+}

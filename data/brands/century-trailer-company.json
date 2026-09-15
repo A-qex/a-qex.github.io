@@ -1,0 +1,13 @@
+{
+  "id": 5576,
+  "name": "CENTURY TRAILER COMPANY",
+  "slug": "century-trailer-company",
+  "logo": "logos/century-trailer-company.svg",
+  "models": [
+    {
+      "id": 35280,
+      "name": "Century Trailer Company",
+      "slug": "century-trailer-company"
+    }
+  ]
+}

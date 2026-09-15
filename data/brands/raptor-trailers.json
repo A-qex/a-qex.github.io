@@ -1,0 +1,13 @@
+{
+  "id": 14146,
+  "name": "RAPTOR TRAILERS",
+  "slug": "raptor-trailers",
+  "logo": "logos/raptor-trailers.svg",
+  "models": [
+    {
+      "id": 38157,
+      "name": "Raptor Trailers",
+      "slug": "raptor-trailers"
+    }
+  ]
+}

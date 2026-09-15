@@ -1,0 +1,13 @@
+{
+  "id": 5882,
+  "name": "OUTABOUT",
+  "slug": "outabout",
+  "logo": "logos/outabout.svg",
+  "models": [
+    {
+      "id": 15328,
+      "name": "R.V Classics Inc",
+      "slug": "r-v-classics-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1729,
+  "name": "CLC",
+  "slug": "clc",
+  "logo": "logos/clc.svg",
+  "models": [
+    {
+      "id": 5133,
+      "name": "CLC",
+      "slug": "clc"
+    }
+  ]
+}

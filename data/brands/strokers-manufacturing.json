@@ -1,0 +1,13 @@
+{
+  "id": 6954,
+  "name": "STROKERS MANUFACTURING",
+  "slug": "strokers-manufacturing",
+  "logo": "logos/strokers-manufacturing.svg",
+  "models": [
+    {
+      "id": 22379,
+      "name": "Strokers Manufacturing Motorcycle",
+      "slug": "strokers-manufacturing-motorcycle"
+    }
+  ]
+}

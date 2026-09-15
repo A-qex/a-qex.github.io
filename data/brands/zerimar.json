@@ -1,0 +1,13 @@
+{
+  "id": 11018,
+  "name": "ZERIMAR",
+  "slug": "zerimar",
+  "logo": "logos/zerimar.svg",
+  "models": [
+    {
+      "id": 28789,
+      "name": "ZERIMAR",
+      "slug": "zerimar"
+    }
+  ]
+}

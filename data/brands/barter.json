@@ -1,0 +1,13 @@
+{
+  "id": 13824,
+  "name": "BARTER",
+  "slug": "barter",
+  "logo": "logos/barter.svg",
+  "models": [
+    {
+      "id": 37130,
+      "name": "Barter",
+      "slug": "barter"
+    }
+  ]
+}

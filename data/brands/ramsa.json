@@ -1,0 +1,13 @@
+{
+  "id": 12487,
+  "name": "RAMSA",
+  "slug": "ramsa",
+  "logo": "logos/ramsa.svg",
+  "models": [
+    {
+      "id": 32583,
+      "name": "RAMSA",
+      "slug": "ramsa"
+    }
+  ]
+}

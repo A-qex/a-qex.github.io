@@ -1,0 +1,13 @@
+{
+  "id": 3933,
+  "name": "BIOHAZARD CYCLES",
+  "slug": "biohazard-cycles",
+  "logo": "logos/biohazard-cycles.svg",
+  "models": [
+    {
+      "id": 8556,
+      "name": "Biohazard Cycles Inc.",
+      "slug": "biohazard-cycles-inc"
+    }
+  ]
+}

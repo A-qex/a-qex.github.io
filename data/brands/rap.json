@@ -1,0 +1,123 @@
+{
+  "id": 12484,
+  "name": "RAP",
+  "slug": "rap",
+  "logo": "logos/rap.svg",
+  "models": [
+    {
+      "id": 3927,
+      "name": "Dell Rapids Custom Trailers",
+      "slug": "dell-rapids-custom-trailers"
+    },
+    {
+      "id": 4501,
+      "name": "Enduraplas",
+      "slug": "enduraplas"
+    },
+    {
+      "id": 6806,
+      "name": "Rapid Power",
+      "slug": "rapid-power"
+    },
+    {
+      "id": 9161,
+      "name": "Scrap Iron Kustoms Inc.",
+      "slug": "scrap-iron-kustoms-inc"
+    },
+    {
+      "id": 18985,
+      "name": "TerraPod",
+      "slug": "terrapod"
+    },
+    {
+      "id": 20370,
+      "name": "Rapid Tool & Equipment",
+      "slug": "rapid-tool-equipment"
+    },
+    {
+      "id": 20741,
+      "name": "Rock Rapids Repair Trailer",
+      "slug": "rock-rapids-repair-trailer"
+    },
+    {
+      "id": 22744,
+      "name": "Rapid Hook Transportation Systems Inc.",
+      "slug": "rapid-hook-transportation-systems-inc"
+    },
+    {
+      "id": 27364,
+      "name": "Raptor",
+      "slug": "raptor"
+    },
+    {
+      "id": 27676,
+      "name": "Carapace Campers",
+      "slug": "carapace-campers"
+    },
+    {
+      "id": 28750,
+      "name": "RAPTOR DESIGN & ENGINEERING LLC",
+      "slug": "raptor-design-engineering-llc"
+    },
+    {
+      "id": 28938,
+      "name": "Raptor",
+      "slug": "raptor"
+    },
+    {
+      "id": 29817,
+      "name": "RAP / R Antonio’s P",
+      "slug": "rap-r-antonio-s-p"
+    },
+    {
+      "id": 31486,
+      "name": "DRAPERBILT",
+      "slug": "draperbilt"
+    },
+    {
+      "id": 32446,
+      "name": "TERRAPIN TRAILERS",
+      "slug": "terrapin-trailers"
+    },
+    {
+      "id": 32578,
+      "name": "4000D, 4000Z, 5000D, 5000Z",
+      "slug": "4000d-4000z-5000d-5000z"
+    },
+    {
+      "id": 32580,
+      "name": "4000D, 4000Z, 6000D, 6000Z",
+      "slug": "4000d-4000z-6000d-6000z"
+    },
+    {
+      "id": 33128,
+      "name": "Raptor",
+      "slug": "raptor"
+    },
+    {
+      "id": 33216,
+      "name": "ZYBERGRAPH, LLC",
+      "slug": "zybergraph-llc"
+    },
+    {
+      "id": 33877,
+      "name": "RAPTOR MFG.",
+      "slug": "raptor-mfg"
+    },
+    {
+      "id": 35218,
+      "name": "REGAL RAPTOR",
+      "slug": "regal-raptor"
+    },
+    {
+      "id": 35550,
+      "name": "Bootstrap",
+      "slug": "bootstrap"
+    },
+    {
+      "id": 38157,
+      "name": "Raptor Trailers",
+      "slug": "raptor-trailers"
+    }
+  ]
+}

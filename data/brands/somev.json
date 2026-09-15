@@ -1,0 +1,13 @@
+{
+  "id": 10550,
+  "name": "SOMEV",
+  "slug": "somev",
+  "logo": "logos/somev.svg",
+  "models": [
+    {
+      "id": 27735,
+      "name": "SomEV",
+      "slug": "somev"
+    }
+  ]
+}

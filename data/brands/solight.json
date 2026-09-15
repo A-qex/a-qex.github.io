@@ -1,0 +1,13 @@
+{
+  "id": 4811,
+  "name": "SOLIGHT",
+  "slug": "solight",
+  "logo": "logos/solight.svg",
+  "models": [
+    {
+      "id": 10598,
+      "name": "Solight",
+      "slug": "solight"
+    }
+  ]
+}

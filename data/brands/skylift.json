@@ -1,0 +1,13 @@
+{
+  "id": 8470,
+  "name": "SKYLIFT",
+  "slug": "skylift",
+  "logo": "logos/skylift.svg",
+  "models": [
+    {
+      "id": 22403,
+      "name": "Skylift",
+      "slug": "skylift"
+    }
+  ]
+}

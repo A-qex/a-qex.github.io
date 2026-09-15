@@ -1,0 +1,13 @@
+{
+  "id": 8665,
+  "name": "AMARON TRAILERS",
+  "slug": "amaron-trailers",
+  "logo": "logos/amaron-trailers.svg",
+  "models": [
+    {
+      "id": 22716,
+      "name": "Amaron Trailers",
+      "slug": "amaron-trailers"
+    }
+  ]
+}

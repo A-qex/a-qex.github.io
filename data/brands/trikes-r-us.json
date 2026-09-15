@@ -1,0 +1,13 @@
+{
+  "id": 3548,
+  "name": "TRIKES-R-US",
+  "slug": "trikes-r-us",
+  "logo": "logos/trikes-r-us.svg",
+  "models": [
+    {
+      "id": 7898,
+      "name": "TRIKES-R-US",
+      "slug": "trikes-r-us"
+    }
+  ]
+}

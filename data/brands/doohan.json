@@ -1,0 +1,323 @@
+{
+  "id": 4834,
+  "name": "DOOHAN",
+  "slug": "doohan",
+  "logo": "logos/doohan.svg",
+  "models": [
+    {
+      "id": 10720,
+      "name": "1 series",
+      "slug": "1-series"
+    },
+    {
+      "id": 10722,
+      "name": "2 series",
+      "slug": "2-series"
+    },
+    {
+      "id": 10724,
+      "name": "3 series",
+      "slug": "3-series"
+    },
+    {
+      "id": 10726,
+      "name": "4 series",
+      "slug": "4-series"
+    },
+    {
+      "id": 10728,
+      "name": "5 series",
+      "slug": "5-series"
+    },
+    {
+      "id": 10730,
+      "name": "6 series",
+      "slug": "6-series"
+    },
+    {
+      "id": 10732,
+      "name": "7 series",
+      "slug": "7-series"
+    },
+    {
+      "id": 10733,
+      "name": "8 series",
+      "slug": "8-series"
+    },
+    {
+      "id": 10734,
+      "name": "9 series",
+      "slug": "9-series"
+    },
+    {
+      "id": 10735,
+      "name": "10 series",
+      "slug": "10-series"
+    },
+    {
+      "id": 10736,
+      "name": "11 series",
+      "slug": "11-series"
+    },
+    {
+      "id": 10737,
+      "name": "12 series",
+      "slug": "12-series"
+    },
+    {
+      "id": 10738,
+      "name": "13 series",
+      "slug": "13-series"
+    },
+    {
+      "id": 10739,
+      "name": "14 series",
+      "slug": "14-series"
+    },
+    {
+      "id": 10740,
+      "name": "15 series",
+      "slug": "15-series"
+    },
+    {
+      "id": 10741,
+      "name": "16 series",
+      "slug": "16-series"
+    },
+    {
+      "id": 10742,
+      "name": "17 series",
+      "slug": "17-series"
+    },
+    {
+      "id": 10743,
+      "name": "18 series",
+      "slug": "18-series"
+    },
+    {
+      "id": 10744,
+      "name": "19 series",
+      "slug": "19-series"
+    },
+    {
+      "id": 10745,
+      "name": "20 series",
+      "slug": "20-series"
+    },
+    {
+      "id": 10746,
+      "name": "21 series",
+      "slug": "21-series"
+    },
+    {
+      "id": 10747,
+      "name": "22 series",
+      "slug": "22-series"
+    },
+    {
+      "id": 10748,
+      "name": "23 series",
+      "slug": "23-series"
+    },
+    {
+      "id": 10749,
+      "name": "24 series",
+      "slug": "24-series"
+    },
+    {
+      "id": 10750,
+      "name": "25 series",
+      "slug": "25-series"
+    },
+    {
+      "id": 10751,
+      "name": "26 series",
+      "slug": "26-series"
+    },
+    {
+      "id": 10752,
+      "name": "27 series",
+      "slug": "27-series"
+    },
+    {
+      "id": 10753,
+      "name": "28 series",
+      "slug": "28-series"
+    },
+    {
+      "id": 10754,
+      "name": "29 series",
+      "slug": "29-series"
+    },
+    {
+      "id": 10755,
+      "name": "30 series",
+      "slug": "30-series"
+    },
+    {
+      "id": 10756,
+      "name": "31 series",
+      "slug": "31-series"
+    },
+    {
+      "id": 10757,
+      "name": "32 series",
+      "slug": "32-series"
+    },
+    {
+      "id": 19308,
+      "name": "DH01",
+      "slug": "dh01"
+    },
+    {
+      "id": 19309,
+      "name": "DH02",
+      "slug": "dh02"
+    },
+    {
+      "id": 19310,
+      "name": "DH03",
+      "slug": "dh03"
+    },
+    {
+      "id": 19311,
+      "name": "DH04",
+      "slug": "dh04"
+    },
+    {
+      "id": 19312,
+      "name": "DH05",
+      "slug": "dh05"
+    },
+    {
+      "id": 19314,
+      "name": "DH06",
+      "slug": "dh06"
+    },
+    {
+      "id": 19315,
+      "name": "DH07",
+      "slug": "dh07"
+    },
+    {
+      "id": 19316,
+      "name": "DH08",
+      "slug": "dh08"
+    },
+    {
+      "id": 19317,
+      "name": "DH09",
+      "slug": "dh09"
+    },
+    {
+      "id": 19318,
+      "name": "DH10",
+      "slug": "dh10"
+    },
+    {
+      "id": 19319,
+      "name": "DH11",
+      "slug": "dh11"
+    },
+    {
+      "id": 19320,
+      "name": "DH12",
+      "slug": "dh12"
+    },
+    {
+      "id": 19321,
+      "name": "DH13",
+      "slug": "dh13"
+    },
+    {
+      "id": 19322,
+      "name": "DH14",
+      "slug": "dh14"
+    },
+    {
+      "id": 19323,
+      "name": "DH15",
+      "slug": "dh15"
+    },
+    {
+      "id": 19324,
+      "name": "DH16",
+      "slug": "dh16"
+    },
+    {
+      "id": 19325,
+      "name": "DH17",
+      "slug": "dh17"
+    },
+    {
+      "id": 19326,
+      "name": "DH18",
+      "slug": "dh18"
+    },
+    {
+      "id": 19327,
+      "name": "DH19",
+      "slug": "dh19"
+    },
+    {
+      "id": 19328,
+      "name": "DH20",
+      "slug": "dh20"
+    },
+    {
+      "id": 19329,
+      "name": "DH21",
+      "slug": "dh21"
+    },
+    {
+      "id": 19330,
+      "name": "DH22",
+      "slug": "dh22"
+    },
+    {
+      "id": 19331,
+      "name": "DH23",
+      "slug": "dh23"
+    },
+    {
+      "id": 19332,
+      "name": "DH24",
+      "slug": "dh24"
+    },
+    {
+      "id": 19333,
+      "name": "DH25",
+      "slug": "dh25"
+    },
+    {
+      "id": 19334,
+      "name": "DH26",
+      "slug": "dh26"
+    },
+    {
+      "id": 19335,
+      "name": "DH27",
+      "slug": "dh27"
+    },
+    {
+      "id": 19336,
+      "name": "DH28",
+      "slug": "dh28"
+    },
+    {
+      "id": 19337,
+      "name": "DH29",
+      "slug": "dh29"
+    },
+    {
+      "id": 19338,
+      "name": "DH30",
+      "slug": "dh30"
+    },
+    {
+      "id": 19339,
+      "name": "DH31",
+      "slug": "dh31"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 13645,
+  "name": "79BIKE",
+  "slug": "79bike",
+  "logo": "logos/79bike.svg",
+  "models": [
+    {
+      "id": 36432,
+      "name": "Falcon",
+      "slug": "falcon"
+    },
+    {
+      "id": 36433,
+      "name": "Lynx",
+      "slug": "lynx"
+    }
+  ]
+}

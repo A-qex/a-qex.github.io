@@ -1,0 +1,13 @@
+{
+  "id": 4694,
+  "name": "CALNAN ENTERPRISES",
+  "slug": "calnan-enterprises",
+  "logo": "logos/calnan-enterprises.svg",
+  "models": [
+    {
+      "id": 9959,
+      "name": "Calnan Enterprises Inc.",
+      "slug": "calnan-enterprises-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5885,
+  "name": "REBUILDERS & SANDBLASTERS, INC",
+  "slug": "rebuilders-sandblasters-inc",
+  "logo": "logos/rebuilders-sandblasters-inc.svg",
+  "models": [
+    {
+      "id": 15332,
+      "name": "REBUILDERS & SANDBLASTERS, INC TRAILER",
+      "slug": "rebuilders-sandblasters-inc-trailer"
+    }
+  ]
+}

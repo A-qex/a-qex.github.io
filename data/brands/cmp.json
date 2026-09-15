@@ -1,0 +1,13 @@
+{
+  "id": 10556,
+  "name": "CMP",
+  "slug": "cmp",
+  "logo": "logos/cmp.svg",
+  "models": [
+    {
+      "id": 27742,
+      "name": "CMP",
+      "slug": "cmp"
+    }
+  ]
+}

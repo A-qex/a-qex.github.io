@@ -1,0 +1,18 @@
+{
+  "id": 11279,
+  "name": "AIRY",
+  "slug": "airy",
+  "logo": "logos/airy.svg",
+  "models": [
+    {
+      "id": 25173,
+      "name": "Street Buggy",
+      "slug": "street-buggy"
+    },
+    {
+      "id": 29323,
+      "name": "AIRY",
+      "slug": "airy"
+    }
+  ]
+}

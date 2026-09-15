@@ -1,0 +1,13 @@
+{
+  "id": 9010,
+  "name": "COAST CONTAINER CORPORATION",
+  "slug": "coast-container-corporation",
+  "logo": "logos/coast-container-corporation.svg",
+  "models": [
+    {
+      "id": 23138,
+      "name": "Coast Container Corporation",
+      "slug": "coast-container-corporation"
+    }
+  ]
+}

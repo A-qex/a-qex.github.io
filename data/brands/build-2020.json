@@ -1,0 +1,13 @@
+{
+  "id": 1090,
+  "name": "BUILD 2020",
+  "slug": "build-2020",
+  "logo": "logos/build-2020.svg",
+  "models": [
+    {
+      "id": 4370,
+      "name": "Build 2020",
+      "slug": "build-2020"
+    }
+  ]
+}

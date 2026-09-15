@@ -1,0 +1,13 @@
+{
+  "id": 2561,
+  "name": "PARKER BROTHERS CHOPPERS",
+  "slug": "parker-brothers-choppers",
+  "logo": "logos/parker-brothers-choppers.svg",
+  "models": [
+    {
+      "id": 6390,
+      "name": "Parker Brothers Chopper",
+      "slug": "parker-brothers-chopper"
+    }
+  ]
+}

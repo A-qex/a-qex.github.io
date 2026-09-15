@@ -1,0 +1,13 @@
+{
+  "id": 713,
+  "name": "CRIMINAL CUSTOMS",
+  "slug": "criminal-customs",
+  "logo": "logos/criminal-customs.svg",
+  "models": [
+    {
+      "id": 3841,
+      "name": "Criminal Customs",
+      "slug": "criminal-customs"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 1645,
+  "name": "VENGEANCE MOTORCYCLES",
+  "slug": "vengeance-motorcycles",
+  "logo": "logos/vengeance-motorcycles.svg",
+  "models": [
+    {
+      "id": 11241,
+      "name": "280",
+      "slug": "280"
+    },
+    {
+      "id": 11242,
+      "name": "250",
+      "slug": "250"
+    },
+    {
+      "id": 11243,
+      "name": "200",
+      "slug": "200"
+    }
+  ]
+}

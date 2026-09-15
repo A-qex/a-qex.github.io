@@ -1,0 +1,23 @@
+{
+  "id": 10980,
+  "name": "4 W",
+  "slug": "4-w",
+  "logo": "logos/4-w.svg",
+  "models": [
+    {
+      "id": 13965,
+      "name": "C4 Welding",
+      "slug": "c4-welding"
+    },
+    {
+      "id": 28734,
+      "name": "4 W",
+      "slug": "4-w"
+    },
+    {
+      "id": 32402,
+      "name": "4 Wide",
+      "slug": "4-wide"
+    }
+  ]
+}

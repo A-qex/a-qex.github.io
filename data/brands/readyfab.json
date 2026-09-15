@@ -1,0 +1,13 @@
+{
+  "id": 10596,
+  "name": "READYFAB",
+  "slug": "readyfab",
+  "logo": "logos/readyfab.svg",
+  "models": [
+    {
+      "id": 27848,
+      "name": "ReadyFab",
+      "slug": "readyfab"
+    }
+  ]
+}

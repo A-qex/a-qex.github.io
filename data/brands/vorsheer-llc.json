@@ -1,0 +1,38 @@
+{
+  "id": 10300,
+  "name": "VORSHEER, LLC",
+  "slug": "vorsheer-llc",
+  "logo": "logos/vorsheer-llc.svg",
+  "models": [
+    {
+      "id": 27229,
+      "name": "Vorsheer, LLC",
+      "slug": "vorsheer-llc"
+    },
+    {
+      "id": 28838,
+      "name": "XOC Model",
+      "slug": "xoc-model"
+    },
+    {
+      "id": 28839,
+      "name": "XER Model",
+      "slug": "xer-model"
+    },
+    {
+      "id": 28840,
+      "name": "Armadillo Model",
+      "slug": "armadillo-model"
+    },
+    {
+      "id": 28841,
+      "name": "XRT Model",
+      "slug": "xrt-model"
+    },
+    {
+      "id": 28842,
+      "name": "XCT Model",
+      "slug": "xct-model"
+    }
+  ]
+}

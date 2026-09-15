@@ -1,0 +1,18 @@
+{
+  "id": 8284,
+  "name": "NORTHERN REPAIR & WELDING",
+  "slug": "northern-repair-welding",
+  "logo": "logos/northern-repair-welding.svg",
+  "models": [
+    {
+      "id": 22042,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 22043,
+      "name": "Cargo",
+      "slug": "cargo"
+    }
+  ]
+}

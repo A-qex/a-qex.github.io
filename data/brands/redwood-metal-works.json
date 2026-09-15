@@ -1,0 +1,13 @@
+{
+  "id": 4363,
+  "name": "REDWOOD METAL WORKS",
+  "slug": "redwood-metal-works",
+  "logo": "logos/redwood-metal-works.svg",
+  "models": [
+    {
+      "id": 9168,
+      "name": "REDWOOD METAL WORKS",
+      "slug": "redwood-metal-works"
+    }
+  ]
+}

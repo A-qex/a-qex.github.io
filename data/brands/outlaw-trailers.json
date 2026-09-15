@@ -1,0 +1,23 @@
+{
+  "id": 2455,
+  "name": "OUTLAW TRAILERS",
+  "slug": "outlaw-trailers",
+  "logo": "logos/outlaw-trailers.svg",
+  "models": [
+    {
+      "id": 6263,
+      "name": "Outlaw Trailers",
+      "slug": "outlaw-trailers"
+    },
+    {
+      "id": 31509,
+      "name": "OUTLAW TRAILERS SALES",
+      "slug": "outlaw-trailers-sales"
+    },
+    {
+      "id": 31657,
+      "name": "OUTLAW TRAILERS",
+      "slug": "outlaw-trailers"
+    }
+  ]
+}

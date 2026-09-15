@@ -1,0 +1,13 @@
+{
+  "id": 11502,
+  "name": "BLUFF CITY",
+  "slug": "bluff-city",
+  "logo": "logos/bluff-city.svg",
+  "models": [
+    {
+      "id": 29731,
+      "name": "Bluff City",
+      "slug": "bluff-city"
+    }
+  ]
+}

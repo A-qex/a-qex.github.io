@@ -1,0 +1,13 @@
+{
+  "id": 3288,
+  "name": "TECHLINE ENGINEERING",
+  "slug": "techline-engineering",
+  "logo": "logos/techline-engineering.svg",
+  "models": [
+    {
+      "id": 7432,
+      "name": "Techline Engineering",
+      "slug": "techline-engineering"
+    }
+  ]
+}

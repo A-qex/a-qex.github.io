@@ -1,0 +1,13 @@
+{
+  "id": 656,
+  "name": "CYCLESTREAM",
+  "slug": "cyclestream",
+  "logo": "logos/cyclestream.svg",
+  "models": [
+    {
+      "id": 3729,
+      "name": "CycleStream",
+      "slug": "cyclestream"
+    }
+  ]
+}

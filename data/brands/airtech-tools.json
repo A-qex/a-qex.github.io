@@ -1,0 +1,13 @@
+{
+  "id": 1253,
+  "name": "AIRTECH TOOLS",
+  "slug": "airtech-tools",
+  "logo": "logos/airtech-tools.svg",
+  "models": [
+    {
+      "id": 4576,
+      "name": "AirTech Tools",
+      "slug": "airtech-tools"
+    }
+  ]
+}

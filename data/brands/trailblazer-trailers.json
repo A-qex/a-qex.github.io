@@ -1,0 +1,13 @@
+{
+  "id": 7879,
+  "name": "TRAILBLAZER TRAILERS",
+  "slug": "trailblazer-trailers",
+  "logo": "logos/trailblazer-trailers.svg",
+  "models": [
+    {
+      "id": 21106,
+      "name": "TRAILBLAZER TRAILERS",
+      "slug": "trailblazer-trailers"
+    }
+  ]
+}

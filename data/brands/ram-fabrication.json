@@ -1,0 +1,13 @@
+{
+  "id": 8069,
+  "name": "RAM FABRICATION",
+  "slug": "ram-fabrication",
+  "logo": "logos/ram-fabrication.svg",
+  "models": [
+    {
+      "id": 21544,
+      "name": "Ram Fabrication",
+      "slug": "ram-fabrication"
+    }
+  ]
+}

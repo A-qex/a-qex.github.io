@@ -1,0 +1,13 @@
+{
+  "id": 13386,
+  "name": "OTV TRAILERS",
+  "slug": "otv-trailers",
+  "logo": "logos/otv-trailers.svg",
+  "models": [
+    {
+      "id": 35451,
+      "name": "OTV Trailers",
+      "slug": "otv-trailers"
+    }
+  ]
+}

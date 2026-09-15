@@ -1,0 +1,13 @@
+{
+  "id": 11917,
+  "name": "RM THUNE LLC",
+  "slug": "rm-thune-llc",
+  "logo": "logos/rm-thune-llc.svg",
+  "models": [
+    {
+      "id": 30759,
+      "name": "Model 1",
+      "slug": "model-1"
+    }
+  ]
+}

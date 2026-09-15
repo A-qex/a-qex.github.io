@@ -1,0 +1,93 @@
+{
+  "id": 9740,
+  "name": "RS MANUFACTURING",
+  "slug": "rs-manufacturing",
+  "logo": "logos/rs-manufacturing.svg",
+  "models": [
+    {
+      "id": 4495,
+      "name": "Canada Trailers Manufacturing",
+      "slug": "canada-trailers-manufacturing"
+    },
+    {
+      "id": 5352,
+      "name": "Identity Motors Manufacturing & Assembly",
+      "slug": "identity-motors-manufacturing-assembly"
+    },
+    {
+      "id": 5928,
+      "name": "Choice Trailers Manufacturing",
+      "slug": "choice-trailers-manufacturing"
+    },
+    {
+      "id": 7703,
+      "name": "Three Feathers Manufacturing",
+      "slug": "three-feathers-manufacturing"
+    },
+    {
+      "id": 8117,
+      "name": "Top Notch Trailers Manufacturing Inc",
+      "slug": "top-notch-trailers-manufacturing-inc"
+    },
+    {
+      "id": 17786,
+      "name": "C & B TRAILERS MANUFACTURING LLC",
+      "slug": "c-b-trailers-manufacturing-llc"
+    },
+    {
+      "id": 20827,
+      "name": "Trotters Manufacturing, Inc Trailer",
+      "slug": "trotters-manufacturing-inc-trailer"
+    },
+    {
+      "id": 21006,
+      "name": "Bautista Welding & Custom Trailers Manufacturing LLC",
+      "slug": "bautista-welding-custom-trailers-manufacturing-llc"
+    },
+    {
+      "id": 21007,
+      "name": "Rears Manufacturing Co.",
+      "slug": "rears-manufacturing-co"
+    },
+    {
+      "id": 21241,
+      "name": "Bodholt Brothers Manufacturing Trailer",
+      "slug": "bodholt-brothers-manufacturing-trailer"
+    },
+    {
+      "id": 21618,
+      "name": "Shrum Trailers Manufacturing LLC",
+      "slug": "shrum-trailers-manufacturing-llc"
+    },
+    {
+      "id": 21895,
+      "name": "Lesters Manufacturing Inc Trailer",
+      "slug": "lesters-manufacturing-inc-trailer"
+    },
+    {
+      "id": 22379,
+      "name": "Strokers Manufacturing Motorcycle",
+      "slug": "strokers-manufacturing-motorcycle"
+    },
+    {
+      "id": 24397,
+      "name": "MP Trailers Manufacturing, Inc.",
+      "slug": "mp-trailers-manufacturing-inc"
+    },
+    {
+      "id": 24763,
+      "name": "RennWorks Trailers Manufacturing",
+      "slug": "rennworks-trailers-manufacturing"
+    },
+    {
+      "id": 24945,
+      "name": "RS Manufacturing",
+      "slug": "rs-manufacturing"
+    },
+    {
+      "id": 29505,
+      "name": "Peters Manufacturing",
+      "slug": "peters-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1623,
+  "name": "BAD BOYS CHOPPERS",
+  "slug": "bad-boys-choppers",
+  "logo": "logos/bad-boys-choppers.svg",
+  "models": [
+    {
+      "id": 5043,
+      "name": "Bad Boys Choppers",
+      "slug": "bad-boys-choppers"
+    }
+  ]
+}

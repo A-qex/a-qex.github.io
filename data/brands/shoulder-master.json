@@ -1,0 +1,13 @@
+{
+  "id": 12726,
+  "name": "SHOULDER MASTER",
+  "slug": "shoulder-master",
+  "logo": "logos/shoulder-master.svg",
+  "models": [
+    {
+      "id": 33497,
+      "name": "Shoulder Master",
+      "slug": "shoulder-master"
+    }
+  ]
+}

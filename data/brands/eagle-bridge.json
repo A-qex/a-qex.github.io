@@ -1,0 +1,18 @@
+{
+  "id": 6750,
+  "name": "EAGLE BRIDGE",
+  "slug": "eagle-bridge",
+  "logo": "logos/eagle-bridge.svg",
+  "models": [
+    {
+      "id": 18168,
+      "name": "EAGLE BRIDGE",
+      "slug": "eagle-bridge"
+    },
+    {
+      "id": 18169,
+      "name": "PELICAN HOPPER",
+      "slug": "pelican-hopper"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7783,
+  "name": "CABLE PULLING EQUIPMENT INC",
+  "slug": "cable-pulling-equipment-inc",
+  "logo": "logos/cable-pulling-equipment-inc.svg",
+  "models": [
+    {
+      "id": 20859,
+      "name": "Cable Pulling Equipment Inc Trailer",
+      "slug": "cable-pulling-equipment-inc-trailer"
+    }
+  ]
+}

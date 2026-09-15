@@ -1,0 +1,18 @@
+{
+  "id": 13972,
+  "name": "A & O",
+  "slug": "a-o",
+  "logo": "logos/a-o.svg",
+  "models": [
+    {
+      "id": 37413,
+      "name": "Scout",
+      "slug": "scout"
+    },
+    {
+      "id": 37414,
+      "name": "Patton",
+      "slug": "patton"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4782,
+  "name": "AMERICAN WASH COMPANY",
+  "slug": "american-wash-company",
+  "logo": "logos/american-wash-company.svg",
+  "models": [
+    {
+      "id": 10526,
+      "name": "American Wash Company",
+      "slug": "american-wash-company"
+    }
+  ]
+}

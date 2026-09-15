@@ -1,0 +1,13 @@
+{
+  "id": 772,
+  "name": "ACADEMI TRAINING CENTER",
+  "slug": "academi-training-center",
+  "logo": "logos/academi-training-center.svg",
+  "models": [
+    {
+      "id": 3939,
+      "name": "Academi Training Center",
+      "slug": "academi-training-center"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 5817,
+  "name": "ORANGE EV LLC",
+  "slug": "orange-ev-llc",
+  "logo": "logos/orange-ev-llc.svg",
+  "models": [
+    {
+      "id": 15219,
+      "name": "T-Series Pure Electric Terminal Truck",
+      "slug": "t-series-pure-electric-terminal-truck"
+    },
+    {
+      "id": 32295,
+      "name": "E-Series Pure Electric Terminal Truck",
+      "slug": "e-series-pure-electric-terminal-truck"
+    },
+    {
+      "id": 32655,
+      "name": "Husk-e",
+      "slug": "husk-e"
+    },
+    {
+      "id": 34707,
+      "name": "e-Triever",
+      "slug": "e-triever"
+    }
+  ]
+}

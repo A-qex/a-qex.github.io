@@ -1,0 +1,13 @@
+{
+  "id": 13416,
+  "name": "SOLGUARD TRAILERS",
+  "slug": "solguard-trailers",
+  "logo": "logos/solguard-trailers.svg",
+  "models": [
+    {
+      "id": 35553,
+      "name": "Solguard Trailers",
+      "slug": "solguard-trailers"
+    }
+  ]
+}

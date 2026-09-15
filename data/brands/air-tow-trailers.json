@@ -1,0 +1,13 @@
+{
+  "id": 12053,
+  "name": "AIR-TOW TRAILERS",
+  "slug": "air-tow-trailers",
+  "logo": "logos/air-tow-trailers.svg",
+  "models": [
+    {
+      "id": 31349,
+      "name": "Air-Tow Trailers",
+      "slug": "air-tow-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7544,
+  "name": "SPRAYER SPECIALTIES INC",
+  "slug": "sprayer-specialties-inc",
+  "logo": "logos/sprayer-specialties-inc.svg",
+  "models": [
+    {
+      "id": 20442,
+      "name": "Sprayer Specialities Inc Trailer",
+      "slug": "sprayer-specialities-inc-trailer"
+    }
+  ]
+}

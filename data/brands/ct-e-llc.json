@@ -1,0 +1,13 @@
+{
+  "id": 11536,
+  "name": "CT&E, LLC",
+  "slug": "ct-e-llc",
+  "logo": "logos/ct-e-llc.svg",
+  "models": [
+    {
+      "id": 29810,
+      "name": "CT&E",
+      "slug": "ct-e"
+    }
+  ]
+}

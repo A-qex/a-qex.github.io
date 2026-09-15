@@ -1,0 +1,13 @@
+{
+  "id": 11844,
+  "name": "TRIPLE X",
+  "slug": "triple-x",
+  "logo": "logos/triple-x.svg",
+  "models": [
+    {
+      "id": 30598,
+      "name": "Triple X",
+      "slug": "triple-x"
+    }
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "id": 4128,
+  "name": "CLASSIC",
+  "slug": "classic",
+  "logo": "logos/classic.svg",
+  "models": [
+    {
+      "id": 4188,
+      "name": "Fast Eddie's Customs and Classics",
+      "slug": "fast-eddie-s-customs-and-classics"
+    },
+    {
+      "id": 5052,
+      "name": "American Classic Motors Inc.",
+      "slug": "american-classic-motors-inc"
+    },
+    {
+      "id": 5088,
+      "name": "CLASSIC DESIGN TRAILERS",
+      "slug": "classic-design-trailers"
+    },
+    {
+      "id": 5090,
+      "name": "CLASSIC TRAILERS SD",
+      "slug": "classic-trailers-sd"
+    },
+    {
+      "id": 5365,
+      "name": "Ravenhawk",
+      "slug": "ravenhawk"
+    },
+    {
+      "id": 6043,
+      "name": "Las Vegas Classic Coach",
+      "slug": "las-vegas-classic-coach"
+    },
+    {
+      "id": 8865,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 8886,
+      "name": "CLASSIC TRAILERS",
+      "slug": "classic-trailers"
+    },
+    {
+      "id": 8939,
+      "name": "Limo",
+      "slug": "limo"
+    },
+    {
+      "id": 12899,
+      "name": "Customer Specifications",
+      "slug": "customer-specifications"
+    },
+    {
+      "id": 12900,
+      "name": "Dakota Rattler",
+      "slug": "dakota-rattler"
+    },
+    {
+      "id": 12901,
+      "name": "Rustler",
+      "slug": "rustler"
+    },
+    {
+      "id": 12902,
+      "name": "Gunfighter",
+      "slug": "gunfighter"
+    },
+    {
+      "id": 12903,
+      "name": "Gambler",
+      "slug": "gambler"
+    },
+    {
+      "id": 12904,
+      "name": "Drifter",
+      "slug": "drifter"
+    },
+    {
+      "id": 12905,
+      "name": "Renegade",
+      "slug": "renegade"
+    },
+    {
+      "id": 12906,
+      "name": "Hired Gun",
+      "slug": "hired-gun"
+    },
+    {
+      "id": 13674,
+      "name": "Classic Tows",
+      "slug": "classic-tows"
+    },
+    {
+      "id": 14279,
+      "name": "Extreme Classic Trailers",
+      "slug": "extreme-classic-trailers"
+    },
+    {
+      "id": 14708,
+      "name": "Flying Tiger",
+      "slug": "flying-tiger"
+    },
+    {
+      "id": 14709,
+      "name": "Twist N Go (TNG)",
+      "slug": "twist-n-go-tng"
+    },
+    {
+      "id": 14710,
+      "name": "L Series",
+      "slug": "l-series"
+    },
+    {
+      "id": 14713,
+      "name": "TNG Off Road",
+      "slug": "tng-off-road"
+    },
+    {
+      "id": 15307,
+      "name": "Owen Classic",
+      "slug": "owen-classic"
+    },
+    {
+      "id": 15308,
+      "name": "OTT8000",
+      "slug": "ott8000"
+    },
+    {
+      "id": 17775,
+      "name": "Lambretta",
+      "slug": "lambretta"
+    },
+    {
+      "id": 17776,
+      "name": "Ural",
+      "slug": "ural"
+    },
+    {
+      "id": 17922,
+      "name": "CLASSIC MC",
+      "slug": "classic-mc"
+    },
+    {
+      "id": 18380,
+      "name": "Duchess",
+      "slug": "duchess"
+    },
+    {
+      "id": 18381,
+      "name": "Duke",
+      "slug": "duke"
+    },
+    {
+      "id": 18382,
+      "name": "Marlene",
+      "slug": "marlene"
+    },
+    {
+      "id": 18386,
+      "name": "Saxon",
+      "slug": "saxon"
+    },
+    {
+      "id": 18387,
+      "name": "Sebring",
+      "slug": "sebring"
+    },
+    {
+      "id": 18388,
+      "name": "MX",
+      "slug": "mx"
+    },
+    {
+      "id": 18389,
+      "name": "Cobra",
+      "slug": "cobra"
+    },
+    {
+      "id": 19173,
+      "name": "172200SN",
+      "slug": "172200sn"
+    },
+    {
+      "id": 19174,
+      "name": "182800S",
+      "slug": "182800s"
+    },
+    {
+      "id": 19175,
+      "name": "193000S",
+      "slug": "193000s"
+    },
+    {
+      "id": 19176,
+      "name": "213000S",
+      "slug": "213000s"
+    },
+    {
+      "id": 19177,
+      "name": "21T4000S",
+      "slug": "21t4000s"
+    },
+    {
+      "id": 19178,
+      "name": "23T5400",
+      "slug": "23t5400"
+    },
+    {
+      "id": 19179,
+      "name": "25T6200",
+      "slug": "25t6200"
+    },
+    {
+      "id": 19180,
+      "name": "27T7300",
+      "slug": "27t7300"
+    },
+    {
+      "id": 19181,
+      "name": "30T9700",
+      "slug": "30t9700"
+    },
+    {
+      "id": 19182,
+      "name": "30TR1100",
+      "slug": "30tr1100"
+    },
+    {
+      "id": 19183,
+      "name": "34TR1100",
+      "slug": "34tr1100"
+    },
+    {
+      "id": 19184,
+      "name": "172800SN",
+      "slug": "172800sn"
+    },
+    {
+      "id": 19185,
+      "name": "183000S",
+      "slug": "183000s"
+    },
+    {
+      "id": 19186,
+      "name": "19T3500S",
+      "slug": "19t3500s"
+    },
+    {
+      "id": 19187,
+      "name": "21T3600S",
+      "slug": "21t3600s"
+    },
+    {
+      "id": 19188,
+      "name": "23T4600",
+      "slug": "23t4600"
+    },
+    {
+      "id": 19189,
+      "name": "25T5300",
+      "slug": "25t5300"
+    },
+    {
+      "id": 19190,
+      "name": "25T7400",
+      "slug": "25t7400"
+    },
+    {
+      "id": 19191,
+      "name": "27T8000",
+      "slug": "27t8000"
+    },
+    {
+      "id": 19192,
+      "name": "30TR9500",
+      "slug": "30tr9500"
+    },
+    {
+      "id": 19193,
+      "name": "34TR9000",
+      "slug": "34tr9000"
+    },
+    {
+      "id": 19194,
+      "name": "34TR1250",
+      "slug": "34tr1250"
+    },
+    {
+      "id": 19195,
+      "name": "14700",
+      "slug": "14700"
+    },
+    {
+      "id": 19196,
+      "name": "161500",
+      "slug": "161500"
+    },
+    {
+      "id": 19197,
+      "name": "161000",
+      "slug": "161000"
+    },
+    {
+      "id": 19198,
+      "name": "171500",
+      "slug": "171500"
+    },
+    {
+      "id": 19199,
+      "name": "161500LR",
+      "slug": "161500lr"
+    },
+    {
+      "id": 19200,
+      "name": "172000LR",
+      "slug": "172000lr"
+    },
+    {
+      "id": 19201,
+      "name": "WV1150UD",
+      "slug": "wv1150ud"
+    },
+    {
+      "id": 19202,
+      "name": "171600WV",
+      "slug": "171600wv"
+    },
+    {
+      "id": 19203,
+      "name": "152200C",
+      "slug": "152200c"
+    },
+    {
+      "id": 19204,
+      "name": "172800C",
+      "slug": "172800c"
+    },
+    {
+      "id": 19205,
+      "name": "183000C",
+      "slug": "183000c"
+    },
+    {
+      "id": 19206,
+      "name": "193000C",
+      "slug": "193000c"
+    },
+    {
+      "id": 19207,
+      "name": "19T3500C",
+      "slug": "19t3500c"
+    },
+    {
+      "id": 19208,
+      "name": "203300C",
+      "slug": "203300c"
+    },
+    {
+      "id": 19209,
+      "name": "20T4900C",
+      "slug": "20t4900c"
+    },
+    {
+      "id": 19210,
+      "name": "24T4800C",
+      "slug": "24t4800c"
+    },
+    {
+      "id": 19211,
+      "name": "26T4700C",
+      "slug": "26t4700c"
+    },
+    {
+      "id": 19212,
+      "name": "26T6500C",
+      "slug": "26t6500c"
+    },
+    {
+      "id": 19213,
+      "name": "28T6300C",
+      "slug": "28t6300c"
+    },
+    {
+      "id": 19214,
+      "name": "28R8200C",
+      "slug": "28r8200c"
+    },
+    {
+      "id": 19215,
+      "name": "30R8200C",
+      "slug": "30r8200c"
+    },
+    {
+      "id": 19216,
+      "name": "30R13400",
+      "slug": "30r13400"
+    },
+    {
+      "id": 19217,
+      "name": "32R12700",
+      "slug": "32r12700"
+    },
+    {
+      "id": 19218,
+      "name": "34R10400",
+      "slug": "34r10400"
+    },
+    {
+      "id": 19219,
+      "name": "34R15000",
+      "slug": "34r15000"
+    },
+    {
+      "id": 19220,
+      "name": "36R12400",
+      "slug": "36r12400"
+    },
+    {
+      "id": 19221,
+      "name": "38R10200",
+      "slug": "38r10200"
+    },
+    {
+      "id": 19223,
+      "name": "40R12000",
+      "slug": "40r12000"
+    },
+    {
+      "id": 19224,
+      "name": "42R9800C",
+      "slug": "42r9800c"
+    },
+    {
+      "id": 19225,
+      "name": "42R14600",
+      "slug": "42r14600"
+    },
+    {
+      "id": 19226,
+      "name": "14100",
+      "slug": "14100"
+    },
+    {
+      "id": 19227,
+      "name": "172000",
+      "slug": "172000"
+    },
+    {
+      "id": 19228,
+      "name": "171650LR",
+      "slug": "171650lr"
+    },
+    {
+      "id": 19229,
+      "name": "WV600U",
+      "slug": "wv600u"
+    },
+    {
+      "id": 19230,
+      "name": "161600WV",
+      "slug": "161600wv"
+    },
+    {
+      "id": 19231,
+      "name": "151500C",
+      "slug": "151500c"
+    },
+    {
+      "id": 19232,
+      "name": "172200C",
+      "slug": "172200c"
+    },
+    {
+      "id": 19233,
+      "name": "182800C",
+      "slug": "182800c"
+    },
+    {
+      "id": 19234,
+      "name": "192800C",
+      "slug": "192800c"
+    },
+    {
+      "id": 19236,
+      "name": "203000C",
+      "slug": "203000c"
+    },
+    {
+      "id": 19238,
+      "name": "22T4900C",
+      "slug": "22t4900c"
+    },
+    {
+      "id": 19239,
+      "name": "24T5600",
+      "slug": "24t5600"
+    },
+    {
+      "id": 19240,
+      "name": "26T5500C",
+      "slug": "26t5500c"
+    },
+    {
+      "id": 19241,
+      "name": "26T8400C",
+      "slug": "26t8400c"
+    },
+    {
+      "id": 19242,
+      "name": "28T8200C",
+      "slug": "28t8200c"
+    },
+    {
+      "id": 19243,
+      "name": "28R10600",
+      "slug": "28r10600"
+    },
+    {
+      "id": 19244,
+      "name": "30R11300",
+      "slug": "30r11300"
+    },
+    {
+      "id": 19245,
+      "name": "32R10600",
+      "slug": "32r10600"
+    },
+    {
+      "id": 19246,
+      "name": "32R15400",
+      "slug": "32r15400"
+    },
+    {
+      "id": 19247,
+      "name": "34R12500",
+      "slug": "34r12500"
+    },
+    {
+      "id": 19248,
+      "name": "36R10300",
+      "slug": "36r10300"
+    },
+    {
+      "id": 19249,
+      "name": "36R15000",
+      "slug": "36r15000"
+    },
+    {
+      "id": 19250,
+      "name": "38R12300",
+      "slug": "38r12300"
+    },
+    {
+      "id": 19251,
+      "name": "40R10000",
+      "slug": "40r10000"
+    },
+    {
+      "id": 19252,
+      "name": "40R14800",
+      "slug": "40r14800"
+    },
+    {
+      "id": 19253,
+      "name": "42R11900",
+      "slug": "42r11900"
+    },
+    {
+      "id": 20259,
+      "name": "Rolls Royce",
+      "slug": "rolls-royce"
+    },
+    {
+      "id": 20260,
+      "name": "Model T",
+      "slug": "model-t"
+    },
+    {
+      "id": 20291,
+      "name": "'34 Landau",
+      "slug": "34-landau"
+    },
+    {
+      "id": 20292,
+      "name": "'32 Phaeton",
+      "slug": "32-phaeton"
+    },
+    {
+      "id": 20293,
+      "name": "'32 Roadster",
+      "slug": "32-roadster"
+    },
+    {
+      "id": 20294,
+      "name": "'36 Stepside Pickup",
+      "slug": "36-stepside-pickup"
+    },
+    {
+      "id": 20295,
+      "name": "'32 Roadster Wide Body",
+      "slug": "32-roadster-wide-body"
+    },
+    {
+      "id": 20296,
+      "name": "'35 Cabriolet",
+      "slug": "35-cabriolet"
+    },
+    {
+      "id": 21187,
+      "name": "CMC",
+      "slug": "cmc"
+    },
+    {
+      "id": 21914,
+      "name": "Classic Acquisitions LLC",
+      "slug": "classic-acquisitions-llc"
+    },
+    {
+      "id": 22672,
+      "name": "Sun Classic",
+      "slug": "sun-classic"
+    },
+    {
+      "id": 23336,
+      "name": "Classic Welding",
+      "slug": "classic-welding"
+    },
+    {
+      "id": 23880,
+      "name": "XC-53",
+      "slug": "xc-53"
+    },
+    {
+      "id": 23881,
+      "name": "MIGI",
+      "slug": "migi"
+    },
+    {
+      "id": 23882,
+      "name": "OTHER",
+      "slug": "other"
+    },
+    {
+      "id": 24895,
+      "name": "Classic Trolley",
+      "slug": "classic-trolley"
+    },
+    {
+      "id": 32282,
+      "name": "CAROLINA CLASSIC",
+      "slug": "carolina-classic"
+    },
+    {
+      "id": 35350,
+      "name": "Jawa",
+      "slug": "jawa"
+    },
+    {
+      "id": 35351,
+      "name": "Yezdi",
+      "slug": "yezdi"
+    },
+    {
+      "id": 35352,
+      "name": "BSA",
+      "slug": "bsa"
+    },
+    {
+      "id": 35368,
+      "name": "SC31T",
+      "slug": "sc31t"
+    }
+  ]
+}

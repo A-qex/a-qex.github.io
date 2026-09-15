@@ -1,0 +1,13 @@
+{
+  "id": 3555,
+  "name": "SHIPSHE WELDING",
+  "slug": "shipshe-welding",
+  "logo": "logos/shipshe-welding.svg",
+  "models": [
+    {
+      "id": 7908,
+      "name": "SHIPSHE WELDING",
+      "slug": "shipshe-welding"
+    }
+  ]
+}

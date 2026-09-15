@@ -1,0 +1,13 @@
+{
+  "id": 7216,
+  "name": "BULLY BRAND TRAILERS",
+  "slug": "bully-brand-trailers",
+  "logo": "logos/bully-brand-trailers.svg",
+  "models": [
+    {
+      "id": 19523,
+      "name": "Bully Brand Trailers",
+      "slug": "bully-brand-trailers"
+    }
+  ]
+}

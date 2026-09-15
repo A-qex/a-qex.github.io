@@ -1,0 +1,13 @@
+{
+  "id": 1377,
+  "name": "CHONGQING KAIER MOTORCYCLE",
+  "slug": "chongqing-kaier-motorcycle",
+  "logo": "logos/chongqing-kaier-motorcycle.svg",
+  "models": [
+    {
+      "id": 4724,
+      "name": "Chongqing Kaier Motorcycle",
+      "slug": "chongqing-kaier-motorcycle"
+    }
+  ]
+}

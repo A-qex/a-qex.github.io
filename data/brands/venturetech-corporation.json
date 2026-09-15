@@ -1,0 +1,13 @@
+{
+  "id": 3371,
+  "name": "VENTURETECH CORPORATION",
+  "slug": "venturetech-corporation",
+  "logo": "logos/venturetech-corporation.svg",
+  "models": [
+    {
+      "id": 7630,
+      "name": "Venturetech Corporation",
+      "slug": "venturetech-corporation"
+    }
+  ]
+}

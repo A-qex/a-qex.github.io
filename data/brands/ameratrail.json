@@ -1,0 +1,13 @@
+{
+  "id": 1514,
+  "name": "AMERATRAIL",
+  "slug": "ameratrail",
+  "logo": "logos/ameratrail.svg",
+  "models": [
+    {
+      "id": 4908,
+      "name": "AmeraTrail",
+      "slug": "ameratrail"
+    }
+  ]
+}

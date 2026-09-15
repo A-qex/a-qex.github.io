@@ -1,0 +1,13 @@
+{
+  "id": 4839,
+  "name": "WALINGA USA",
+  "slug": "walinga-usa",
+  "logo": "logos/walinga-usa.svg",
+  "models": [
+    {
+      "id": 10790,
+      "name": "Walinga USA",
+      "slug": "walinga-usa"
+    }
+  ]
+}

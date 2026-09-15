@@ -1,0 +1,38 @@
+{
+  "id": 10224,
+  "name": "POLESTAR",
+  "slug": "polestar",
+  "logo": "logos/polestar.svg",
+  "models": [
+    {
+      "id": 26801,
+      "name": "Polestar 1",
+      "slug": "polestar-1"
+    },
+    {
+      "id": 27554,
+      "name": "Polestar 2",
+      "slug": "polestar-2"
+    },
+    {
+      "id": 28165,
+      "name": "Polestar Trailers, Inc.",
+      "slug": "polestar-trailers-inc"
+    },
+    {
+      "id": 32388,
+      "name": "Polestar 3",
+      "slug": "polestar-3"
+    },
+    {
+      "id": 34853,
+      "name": "Polestar 4",
+      "slug": "polestar-4"
+    },
+    {
+      "id": 37972,
+      "name": "Polestar 5",
+      "slug": "polestar-5"
+    }
+  ]
+}

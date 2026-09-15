@@ -1,0 +1,13 @@
+{
+  "id": 2462,
+  "name": "NORTH COAST TRUCK BODY  LLC",
+  "slug": "north-coast-truck-body-llc",
+  "logo": "logos/north-coast-truck-body-llc.svg",
+  "models": [
+    {
+      "id": 6275,
+      "name": "North Coast Truck Body",
+      "slug": "north-coast-truck-body"
+    }
+  ]
+}

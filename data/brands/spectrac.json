@@ -1,0 +1,13 @@
+{
+  "id": 6667,
+  "name": "SPECTRAC",
+  "slug": "spectrac",
+  "logo": "logos/spectrac.svg",
+  "models": [
+    {
+      "id": 18052,
+      "name": "SPECTRAC",
+      "slug": "spectrac"
+    }
+  ]
+}

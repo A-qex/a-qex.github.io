@@ -1,0 +1,13 @@
+{
+  "id": 1596,
+  "name": "DMP AWNINGS",
+  "slug": "dmp-awnings",
+  "logo": "logos/dmp-awnings.svg",
+  "models": [
+    {
+      "id": 5000,
+      "name": "DMP Awnings",
+      "slug": "dmp-awnings"
+    }
+  ]
+}

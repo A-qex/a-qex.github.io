@@ -1,0 +1,53 @@
+{
+  "id": 11538,
+  "name": "ABS",
+  "slug": "abs",
+  "logo": "logos/abs.svg",
+  "models": [
+    {
+      "id": 3713,
+      "name": "Absolute Concepts",
+      "slug": "absolute-concepts"
+    },
+    {
+      "id": 3935,
+      "name": "Absolute Performance",
+      "slug": "absolute-performance"
+    },
+    {
+      "id": 3936,
+      "name": "Absolute Trailer Sales",
+      "slug": "absolute-trailer-sales"
+    },
+    {
+      "id": 3990,
+      "name": "Absolutely Wild Ranch",
+      "slug": "absolutely-wild-ranch"
+    },
+    {
+      "id": 4509,
+      "name": "ENERGY ABSORPTION SYSTEMS",
+      "slug": "energy-absorption-systems"
+    },
+    {
+      "id": 9760,
+      "name": "Calmarc Cabs",
+      "slug": "calmarc-cabs"
+    },
+    {
+      "id": 23145,
+      "name": "TABSA Trailer Company",
+      "slug": "tabsa-trailer-company"
+    },
+    {
+      "id": 28296,
+      "name": "EVLABS",
+      "slug": "evlabs"
+    },
+    {
+      "id": 29812,
+      "name": "ABS",
+      "slug": "abs"
+    }
+  ]
+}

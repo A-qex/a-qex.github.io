@@ -1,0 +1,13 @@
+{
+  "id": 9649,
+  "name": "STEALTHCRAFT BOATS",
+  "slug": "stealthcraft-boats",
+  "logo": "logos/stealthcraft-boats.svg",
+  "models": [
+    {
+      "id": 24391,
+      "name": "StealthCraft Boats",
+      "slug": "stealthcraft-boats"
+    }
+  ]
+}

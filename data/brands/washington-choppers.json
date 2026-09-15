@@ -1,0 +1,13 @@
+{
+  "id": 3604,
+  "name": "WASHINGTON CHOPPERS",
+  "slug": "washington-choppers",
+  "logo": "logos/washington-choppers.svg",
+  "models": [
+    {
+      "id": 7990,
+      "name": "Washington Choppers",
+      "slug": "washington-choppers"
+    }
+  ]
+}

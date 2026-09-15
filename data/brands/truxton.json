@@ -1,0 +1,13 @@
+{
+  "id": 10580,
+  "name": "TRUXTON",
+  "slug": "truxton",
+  "logo": "logos/truxton.svg",
+  "models": [
+    {
+      "id": 27792,
+      "name": "Truxton",
+      "slug": "truxton"
+    }
+  ]
+}

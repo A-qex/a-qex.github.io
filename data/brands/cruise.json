@@ -1,0 +1,513 @@
+{
+  "id": 10647,
+  "name": "CRUISE",
+  "slug": "cruise",
+  "logo": "logos/cruise.svg",
+  "models": [
+    {
+      "id": 4155,
+      "name": "Utility Cart",
+      "slug": "utility-cart"
+    },
+    {
+      "id": 4156,
+      "name": "Baja",
+      "slug": "baja"
+    },
+    {
+      "id": 4510,
+      "name": "X412",
+      "slug": "x412"
+    },
+    {
+      "id": 4511,
+      "name": "X636",
+      "slug": "x636"
+    },
+    {
+      "id": 4512,
+      "name": "X654",
+      "slug": "x654"
+    },
+    {
+      "id": 4513,
+      "name": "X854",
+      "slug": "x854"
+    },
+    {
+      "id": 4514,
+      "name": "X212CB",
+      "slug": "x212cb"
+    },
+    {
+      "id": 4515,
+      "name": "X212CV",
+      "slug": "x212cv"
+    },
+    {
+      "id": 4516,
+      "name": "X212RT",
+      "slug": "x212rt"
+    },
+    {
+      "id": 4517,
+      "name": "X212SS",
+      "slug": "x212ss"
+    },
+    {
+      "id": 4518,
+      "name": "X236CB",
+      "slug": "x236cb"
+    },
+    {
+      "id": 4519,
+      "name": "X236CV",
+      "slug": "x236cv"
+    },
+    {
+      "id": 4520,
+      "name": "X236RT",
+      "slug": "x236rt"
+    },
+    {
+      "id": 4521,
+      "name": "X236SS",
+      "slug": "x236ss"
+    },
+    {
+      "id": 4522,
+      "name": "X2HCT",
+      "slug": "x2hct"
+    },
+    {
+      "id": 4523,
+      "name": "X436",
+      "slug": "x436"
+    },
+    {
+      "id": 4524,
+      "name": "X2",
+      "slug": "x2"
+    },
+    {
+      "id": 4525,
+      "name": "XBTB",
+      "slug": "xbtb"
+    },
+    {
+      "id": 6904,
+      "name": "Riverside Cruiser",
+      "slug": "riverside-cruiser"
+    },
+    {
+      "id": 8871,
+      "name": "Lifted Classic Scout",
+      "slug": "lifted-classic-scout"
+    },
+    {
+      "id": 8873,
+      "name": "Sunray",
+      "slug": "sunray"
+    },
+    {
+      "id": 8874,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 8875,
+      "name": "Kudo",
+      "slug": "kudo"
+    },
+    {
+      "id": 8876,
+      "name": "Kudo Transport",
+      "slug": "kudo-transport"
+    },
+    {
+      "id": 8877,
+      "name": "Kudo Utility",
+      "slug": "kudo-utility"
+    },
+    {
+      "id": 8878,
+      "name": "Lifted Sunray Scout",
+      "slug": "lifted-sunray-scout"
+    },
+    {
+      "id": 9758,
+      "name": "Crusie N Snooze Inc.",
+      "slug": "crusie-n-snooze-inc"
+    },
+    {
+      "id": 9863,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 12894,
+      "name": "Catamaran Cruisers",
+      "slug": "catamaran-cruisers"
+    },
+    {
+      "id": 19728,
+      "name": "XJ",
+      "slug": "xj"
+    },
+    {
+      "id": 20721,
+      "name": "X412 / M4 / M4S",
+      "slug": "x412-m4-m4s"
+    },
+    {
+      "id": 20722,
+      "name": "X636 / M6BTB / M6BTBS",
+      "slug": "x636-m6btb-m6btbs"
+    },
+    {
+      "id": 20723,
+      "name": "X654 / M6 / M6S",
+      "slug": "x654-m6-m6s"
+    },
+    {
+      "id": 20724,
+      "name": "X854 / M8BTB / M8BTBS",
+      "slug": "x854-m8btb-m8btbs"
+    },
+    {
+      "id": 20725,
+      "name": "X212CB / M2CB4 / M2CB4S",
+      "slug": "x212cb-m2cb4-m2cb4s"
+    },
+    {
+      "id": 20726,
+      "name": "X212CV / M2CV4 / M2CV4S",
+      "slug": "x212cv-m2cv4-m2cv4s"
+    },
+    {
+      "id": 20727,
+      "name": "X212RT / M2RT4 / M2RT4S",
+      "slug": "x212rt-m2rt4-m2rt4s"
+    },
+    {
+      "id": 20728,
+      "name": "X212SS / M2SB4 / M2SB4S",
+      "slug": "x212ss-m2sb4-m2sb4s"
+    },
+    {
+      "id": 20729,
+      "name": "X236CB / M2CB6 / M2CB6S",
+      "slug": "x236cb-m2cb6-m2cb6s"
+    },
+    {
+      "id": 20730,
+      "name": "X236CV / M2CV6 / M2CV6S",
+      "slug": "x236cv-m2cv6-m2cv6s"
+    },
+    {
+      "id": 20731,
+      "name": "X236RT / M2RT6 / M2RT6S",
+      "slug": "x236rt-m2rt6-m2rt6s"
+    },
+    {
+      "id": 20732,
+      "name": "X236SS / M2SB6 / M2SB6S",
+      "slug": "x236ss-m2sb6-m2sb6s"
+    },
+    {
+      "id": 20733,
+      "name": "X436 / M4CB3 / M4SB3 / M4SB3S",
+      "slug": "x436-m4cb3-m4sb3-m4sb3s"
+    },
+    {
+      "id": 20734,
+      "name": "X2 / R2CB / R2CBS / R2SB / R2SBS / R2CV / R2CVS",
+      "slug": "x2-r2cb-r2cbs-r2sb-r2sbs-r2cv-r2cvs"
+    },
+    {
+      "id": 20735,
+      "name": "XBTB / R4BTB / R4BTBS",
+      "slug": "xbtb-r4btb-r4btbs"
+    },
+    {
+      "id": 20736,
+      "name": "M5 / M5S / M7 / M7S",
+      "slug": "m5-m5s-m7-m7s"
+    },
+    {
+      "id": 20737,
+      "name": "MOKE",
+      "slug": "moke"
+    },
+    {
+      "id": 22390,
+      "name": "Cruise Air",
+      "slug": "cruise-air"
+    },
+    {
+      "id": 22394,
+      "name": "Cruise Master",
+      "slug": "cruise-master"
+    },
+    {
+      "id": 23547,
+      "name": "Vista Cruiser Mfg.",
+      "slug": "vista-cruiser-mfg"
+    },
+    {
+      "id": 24772,
+      "name": "HD2",
+      "slug": "hd2"
+    },
+    {
+      "id": 24773,
+      "name": "HD4",
+      "slug": "hd4"
+    },
+    {
+      "id": 24774,
+      "name": "Hide",
+      "slug": "hide"
+    },
+    {
+      "id": 25527,
+      "name": "Cruise N Camp",
+      "slug": "cruise-n-camp"
+    },
+    {
+      "id": 25898,
+      "name": "LC79-R",
+      "slug": "lc79-r"
+    },
+    {
+      "id": 25899,
+      "name": "LC78-R",
+      "slug": "lc78-r"
+    },
+    {
+      "id": 25904,
+      "name": "LC40-R",
+      "slug": "lc40-r"
+    },
+    {
+      "id": 25905,
+      "name": "LC44-R",
+      "slug": "lc44-r"
+    },
+    {
+      "id": 25906,
+      "name": "LC45-R",
+      "slug": "lc45-r"
+    },
+    {
+      "id": 25907,
+      "name": "LC47-R",
+      "slug": "lc47-r"
+    },
+    {
+      "id": 26802,
+      "name": "Custom Utility Cart",
+      "slug": "custom-utility-cart"
+    },
+    {
+      "id": 26803,
+      "name": "Custom Passenger Car",
+      "slug": "custom-passenger-car"
+    },
+    {
+      "id": 26804,
+      "name": "M3AMB",
+      "slug": "m3amb"
+    },
+    {
+      "id": 26805,
+      "name": "M4",
+      "slug": "m4"
+    },
+    {
+      "id": 26806,
+      "name": "M6BTB",
+      "slug": "m6btb"
+    },
+    {
+      "id": 26807,
+      "name": "M8BTB/M6CB3/M7W Flex",
+      "slug": "m8btb-m6cb3-m7w-flex"
+    },
+    {
+      "id": 26808,
+      "name": "M2CB4",
+      "slug": "m2cb4"
+    },
+    {
+      "id": 26809,
+      "name": "M2CV4",
+      "slug": "m2cv4"
+    },
+    {
+      "id": 26810,
+      "name": "M2RT4",
+      "slug": "m2rt4"
+    },
+    {
+      "id": 26811,
+      "name": "M2SB4",
+      "slug": "m2sb4"
+    },
+    {
+      "id": 26812,
+      "name": "M2CB6",
+      "slug": "m2cb6"
+    },
+    {
+      "id": 26813,
+      "name": "M2CV6",
+      "slug": "m2cv6"
+    },
+    {
+      "id": 26814,
+      "name": "M2RT6",
+      "slug": "m2rt6"
+    },
+    {
+      "id": 26815,
+      "name": "M2SB6",
+      "slug": "m2sb6"
+    },
+    {
+      "id": 26816,
+      "name": "M4CB3/M4SB3",
+      "slug": "m4cb3-m4sb3"
+    },
+    {
+      "id": 26817,
+      "name": "R2 Series",
+      "slug": "r2-series"
+    },
+    {
+      "id": 26818,
+      "name": "R4BTB/R2AMB",
+      "slug": "r4btb-r2amb"
+    },
+    {
+      "id": 26819,
+      "name": "M5W/M7W",
+      "slug": "m5w-m7w"
+    },
+    {
+      "id": 26820,
+      "name": "eMOKE",
+      "slug": "emoke"
+    },
+    {
+      "id": 26821,
+      "name": "HDe",
+      "slug": "hde"
+    },
+    {
+      "id": 26822,
+      "name": "M6",
+      "slug": "m6"
+    },
+    {
+      "id": 27032,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 27488,
+      "name": "Phoenix Cruiser",
+      "slug": "phoenix-cruiser"
+    },
+    {
+      "id": 28928,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 28980,
+      "name": "Cruise AV",
+      "slug": "cruise-av"
+    },
+    {
+      "id": 29749,
+      "name": "I20",
+      "slug": "i20"
+    },
+    {
+      "id": 29750,
+      "name": "I40",
+      "slug": "i40"
+    },
+    {
+      "id": 29751,
+      "name": "I60",
+      "slug": "i60"
+    },
+    {
+      "id": 29752,
+      "name": "I80",
+      "slug": "i80"
+    },
+    {
+      "id": 29753,
+      "name": "E20",
+      "slug": "e20"
+    },
+    {
+      "id": 29754,
+      "name": "E40",
+      "slug": "e40"
+    },
+    {
+      "id": 29755,
+      "name": "E60",
+      "slug": "e60"
+    },
+    {
+      "id": 29756,
+      "name": "C20",
+      "slug": "c20"
+    },
+    {
+      "id": 29757,
+      "name": "C40",
+      "slug": "c40"
+    },
+    {
+      "id": 29758,
+      "name": "C60",
+      "slug": "c60"
+    },
+    {
+      "id": 29759,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 29760,
+      "name": "M8",
+      "slug": "m8"
+    },
+    {
+      "id": 29761,
+      "name": "R2",
+      "slug": "r2"
+    },
+    {
+      "id": 29762,
+      "name": "R4",
+      "slug": "r4"
+    },
+    {
+      "id": 35736,
+      "name": "Shadow Cruiser",
+      "slug": "shadow-cruiser"
+    },
+    {
+      "id": 37864,
+      "name": "Ecocruise",
+      "slug": "ecocruise"
+    }
+  ]
+}

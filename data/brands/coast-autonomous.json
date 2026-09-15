@@ -1,0 +1,18 @@
+{
+  "id": 8618,
+  "name": "COAST AUTONOMOUS",
+  "slug": "coast-autonomous",
+  "logo": "logos/coast-autonomous.svg",
+  "models": [
+    {
+      "id": 22625,
+      "name": "Pierre",
+      "slug": "pierre"
+    },
+    {
+      "id": 22979,
+      "name": "Coast Autonomous",
+      "slug": "coast-autonomous"
+    }
+  ]
+}

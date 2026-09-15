@@ -1,0 +1,33 @@
+{
+  "id": 2830,
+  "name": "RAINIER TRUCK AND CHASSIS",
+  "slug": "rainier-truck-and-chassis",
+  "logo": "logos/rainier-truck-and-chassis.svg",
+  "models": [
+    {
+      "id": 6771,
+      "name": "RT - 3300",
+      "slug": "rt-3300"
+    },
+    {
+      "id": 6772,
+      "name": "RT - 2600",
+      "slug": "rt-2600"
+    },
+    {
+      "id": 6773,
+      "name": "RT - 1950",
+      "slug": "rt-1950"
+    },
+    {
+      "id": 6774,
+      "name": "RT - 1600",
+      "slug": "rt-1600"
+    },
+    {
+      "id": 29684,
+      "name": "Open Model",
+      "slug": "open-model"
+    }
+  ]
+}

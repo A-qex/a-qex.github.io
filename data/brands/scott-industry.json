@@ -1,0 +1,13 @@
+{
+  "id": 8379,
+  "name": "SCOTT INDUSTRY",
+  "slug": "scott-industry",
+  "logo": "logos/scott-industry.svg",
+  "models": [
+    {
+      "id": 22255,
+      "name": "Scott Industry",
+      "slug": "scott-industry"
+    }
+  ]
+}

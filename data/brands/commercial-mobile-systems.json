@@ -1,0 +1,13 @@
+{
+  "id": 7008,
+  "name": "COMMERCIAL MOBILE SYSTEMS",
+  "slug": "commercial-mobile-systems",
+  "logo": "logos/commercial-mobile-systems.svg",
+  "models": [
+    {
+      "id": 18630,
+      "name": "Commercial Office",
+      "slug": "commercial-office"
+    }
+  ]
+}

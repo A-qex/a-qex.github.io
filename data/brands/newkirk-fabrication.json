@@ -1,0 +1,13 @@
+{
+  "id": 2221,
+  "name": "NEWKIRK FABRICATION",
+  "slug": "newkirk-fabrication",
+  "logo": "logos/newkirk-fabrication.svg",
+  "models": [
+    {
+      "id": 6011,
+      "name": "NEWKIRK FABRICATION",
+      "slug": "newkirk-fabrication"
+    }
+  ]
+}

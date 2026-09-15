@@ -1,0 +1,13 @@
+{
+  "id": 1643,
+  "name": "BAD ISLAND TOYZ",
+  "slug": "bad-island-toyz",
+  "logo": "logos/bad-island-toyz.svg",
+  "models": [
+    {
+      "id": 5065,
+      "name": "Bad Island Toyz",
+      "slug": "bad-island-toyz"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6338,
+  "name": "PETTY TRAILERS",
+  "slug": "petty-trailers",
+  "logo": "logos/petty-trailers.svg",
+  "models": [
+    {
+      "id": 17567,
+      "name": "PETTY TRAILERS",
+      "slug": "petty-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5951,
+  "name": "TRI-CITY BOAT DOCK",
+  "slug": "tri-city-boat-dock",
+  "logo": "logos/tri-city-boat-dock.svg",
+  "models": [
+    {
+      "id": 15653,
+      "name": "Tri-City Boat Dock",
+      "slug": "tri-city-boat-dock"
+    }
+  ]
+}

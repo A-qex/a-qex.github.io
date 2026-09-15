@@ -1,0 +1,23 @@
+{
+  "id": 3146,
+  "name": "RUSSELL MARLOWE CUSTOM CYCLES",
+  "slug": "russell-marlowe-custom-cycles",
+  "logo": "logos/russell-marlowe-custom-cycles.svg",
+  "models": [
+    {
+      "id": 7244,
+      "name": "Phoenix 250 Frame",
+      "slug": "phoenix-250-frame"
+    },
+    {
+      "id": 7245,
+      "name": "Tore Loose 280 Frame",
+      "slug": "tore-loose-280-frame"
+    },
+    {
+      "id": 7246,
+      "name": "Custom",
+      "slug": "custom"
+    }
+  ]
+}

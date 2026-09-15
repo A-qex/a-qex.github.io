@@ -1,0 +1,13 @@
+{
+  "id": 8835,
+  "name": "EDGE RECREATION VEHICLES",
+  "slug": "edge-recreation-vehicles",
+  "logo": "logos/edge-recreation-vehicles.svg",
+  "models": [
+    {
+      "id": 22937,
+      "name": "Edge Recreation Vehicles",
+      "slug": "edge-recreation-vehicles"
+    }
+  ]
+}

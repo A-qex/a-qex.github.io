@@ -1,0 +1,13 @@
+{
+  "id": 875,
+  "name": "BESTBILT TRAILERS",
+  "slug": "bestbilt-trailers",
+  "logo": "logos/bestbilt-trailers.svg",
+  "models": [
+    {
+      "id": 5614,
+      "name": "BestBilt Trailers",
+      "slug": "bestbilt-trailers"
+    }
+  ]
+}

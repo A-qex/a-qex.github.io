@@ -1,0 +1,13 @@
+{
+  "id": 1301,
+  "name": "DTP MUSCLE CUSTOM CHOPPERS",
+  "slug": "dtp-muscle-custom-choppers",
+  "logo": "logos/dtp-muscle-custom-choppers.svg",
+  "models": [
+    {
+      "id": 27093,
+      "name": "DTP Muscle Custom Choppers",
+      "slug": "dtp-muscle-custom-choppers"
+    }
+  ]
+}

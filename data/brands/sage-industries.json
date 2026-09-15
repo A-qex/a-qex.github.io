@@ -1,0 +1,13 @@
+{
+  "id": 3337,
+  "name": "SAGE INDUSTRIES",
+  "slug": "sage-industries",
+  "logo": "logos/sage-industries.svg",
+  "models": [
+    {
+      "id": 7529,
+      "name": "Sage Industries",
+      "slug": "sage-industries"
+    }
+  ]
+}

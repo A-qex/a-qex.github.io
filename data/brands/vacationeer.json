@@ -1,0 +1,13 @@
+{
+  "id": 5962,
+  "name": "VACATIONEER",
+  "slug": "vacationeer",
+  "logo": "logos/vacationeer.svg",
+  "models": [
+    {
+      "id": 15663,
+      "name": "Aerostar",
+      "slug": "aerostar"
+    }
+  ]
+}

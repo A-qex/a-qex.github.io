@@ -1,0 +1,108 @@
+{
+  "id": 11448,
+  "name": "ZHONGXING",
+  "slug": "zhongxing",
+  "logo": "logos/zhongxing.svg",
+  "models": [
+    {
+      "id": 29598,
+      "name": "ZXGS-50A",
+      "slug": "zxgs-50a"
+    },
+    {
+      "id": 29599,
+      "name": "ZXGS-50B",
+      "slug": "zxgs-50b"
+    },
+    {
+      "id": 29600,
+      "name": "ZXGS-50C",
+      "slug": "zxgs-50c"
+    },
+    {
+      "id": 29601,
+      "name": "ZXGS-50D",
+      "slug": "zxgs-50d"
+    },
+    {
+      "id": 29602,
+      "name": "ZXGS-50E",
+      "slug": "zxgs-50e"
+    },
+    {
+      "id": 29603,
+      "name": "ZXGS-50F",
+      "slug": "zxgs-50f"
+    },
+    {
+      "id": 29604,
+      "name": "ZXGS-50G",
+      "slug": "zxgs-50g"
+    },
+    {
+      "id": 29605,
+      "name": "ZXGS-50H",
+      "slug": "zxgs-50h"
+    },
+    {
+      "id": 29606,
+      "name": "ZXGS-50J",
+      "slug": "zxgs-50j"
+    },
+    {
+      "id": 29607,
+      "name": "ZXGS-50K",
+      "slug": "zxgs-50k"
+    },
+    {
+      "id": 29608,
+      "name": "ZXGS-150A",
+      "slug": "zxgs-150a"
+    },
+    {
+      "id": 29609,
+      "name": "ZXGS-150B",
+      "slug": "zxgs-150b"
+    },
+    {
+      "id": 29610,
+      "name": "ZXGS-150C",
+      "slug": "zxgs-150c"
+    },
+    {
+      "id": 29611,
+      "name": "ZXGS-150D",
+      "slug": "zxgs-150d"
+    },
+    {
+      "id": 29612,
+      "name": "ZXGS-150E",
+      "slug": "zxgs-150e"
+    },
+    {
+      "id": 29613,
+      "name": "ZXGS-150F",
+      "slug": "zxgs-150f"
+    },
+    {
+      "id": 29614,
+      "name": "ZXGS-150G",
+      "slug": "zxgs-150g"
+    },
+    {
+      "id": 29615,
+      "name": "ZXGS-150H",
+      "slug": "zxgs-150h"
+    },
+    {
+      "id": 29616,
+      "name": "ZXGS-150J",
+      "slug": "zxgs-150j"
+    },
+    {
+      "id": 29617,
+      "name": "ZXGS-150K",
+      "slug": "zxgs-150k"
+    }
+  ]
+}

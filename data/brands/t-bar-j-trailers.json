@@ -1,0 +1,13 @@
+{
+  "id": 8857,
+  "name": "T BAR J TRAILERS",
+  "slug": "t-bar-j-trailers",
+  "logo": "logos/t-bar-j-trailers.svg",
+  "models": [
+    {
+      "id": 22961,
+      "name": "T Bar J Trailers",
+      "slug": "t-bar-j-trailers"
+    }
+  ]
+}

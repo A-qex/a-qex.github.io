@@ -1,0 +1,13 @@
+{
+  "id": 5879,
+  "name": "REPLICA MINI TRAILER",
+  "slug": "replica-mini-trailer",
+  "logo": "logos/replica-mini-trailer.svg",
+  "models": [
+    {
+      "id": 15324,
+      "name": "Pony",
+      "slug": "pony"
+    }
+  ]
+}

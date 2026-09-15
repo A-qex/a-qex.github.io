@@ -1,0 +1,13 @@
+{
+  "id": 4677,
+  "name": "EQUIPMENT SOURCE",
+  "slug": "equipment-source",
+  "logo": "logos/equipment-source.svg",
+  "models": [
+    {
+      "id": 9935,
+      "name": "Equipment Source, Inc.",
+      "slug": "equipment-source-inc"
+    }
+  ]
+}

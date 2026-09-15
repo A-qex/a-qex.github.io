@@ -1,0 +1,23 @@
+{
+  "id": 8726,
+  "name": "CARE INDUSTRIES LTD",
+  "slug": "care-industries-ltd",
+  "logo": "logos/care-industries-ltd.svg",
+  "models": [
+    {
+      "id": 22792,
+      "name": "Single",
+      "slug": "single"
+    },
+    {
+      "id": 22793,
+      "name": "Slant",
+      "slug": "slant"
+    },
+    {
+      "id": 22794,
+      "name": "Double",
+      "slug": "double"
+    }
+  ]
+}

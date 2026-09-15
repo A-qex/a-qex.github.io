@@ -1,0 +1,13 @@
+{
+  "id": 12534,
+  "name": "APEX ENERGY SVC",
+  "slug": "apex-energy-svc",
+  "logo": "logos/apex-energy-svc.svg",
+  "models": [
+    {
+      "id": 32660,
+      "name": "Apex Energy Svc",
+      "slug": "apex-energy-svc"
+    }
+  ]
+}

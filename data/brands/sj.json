@@ -1,0 +1,23 @@
+{
+  "id": 11450,
+  "name": "SJ",
+  "slug": "sj",
+  "logo": "logos/sj.svg",
+  "models": [
+    {
+      "id": 8093,
+      "name": "SJ PARK MODELS",
+      "slug": "sj-park-models"
+    },
+    {
+      "id": 26754,
+      "name": "SJT Trailers",
+      "slug": "sjt-trailers"
+    },
+    {
+      "id": 29620,
+      "name": "SJ",
+      "slug": "sj"
+    }
+  ]
+}

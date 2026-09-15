@@ -1,0 +1,13 @@
+{
+  "id": 7580,
+  "name": "RAWMAXX",
+  "slug": "rawmaxx",
+  "logo": "logos/rawmaxx.svg",
+  "models": [
+    {
+      "id": 20514,
+      "name": "Rawmaxx",
+      "slug": "rawmaxx"
+    }
+  ]
+}

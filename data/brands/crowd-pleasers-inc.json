@@ -1,0 +1,28 @@
+{
+  "id": 7025,
+  "name": "CROWD PLEASERS, INC",
+  "slug": "crowd-pleasers-inc",
+  "logo": "logos/crowd-pleasers-inc.svg",
+  "models": [
+    {
+      "id": 18658,
+      "name": "CP-755",
+      "slug": "cp-755"
+    },
+    {
+      "id": 18659,
+      "name": "CP-755 D",
+      "slug": "cp-755-d"
+    },
+    {
+      "id": 18660,
+      "name": "AAT-5",
+      "slug": "aat-5"
+    },
+    {
+      "id": 18661,
+      "name": "CUSTOM",
+      "slug": "custom"
+    }
+  ]
+}

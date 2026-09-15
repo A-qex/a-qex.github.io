@@ -1,0 +1,13 @@
+{
+  "id": 3645,
+  "name": "TNT TRAILERS",
+  "slug": "tnt-trailers",
+  "logo": "logos/tnt-trailers.svg",
+  "models": [
+    {
+      "id": 8029,
+      "name": "TNT Trailers",
+      "slug": "tnt-trailers"
+    }
+  ]
+}

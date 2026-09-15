@@ -1,0 +1,13 @@
+{
+  "id": 4980,
+  "name": "VALKYRIE TRAILERS",
+  "slug": "valkyrie-trailers",
+  "logo": "logos/valkyrie-trailers.svg",
+  "models": [
+    {
+      "id": 12196,
+      "name": "Valkyrie Trailers",
+      "slug": "valkyrie-trailers"
+    }
+  ]
+}

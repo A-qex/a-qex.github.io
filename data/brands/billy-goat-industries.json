@@ -1,0 +1,13 @@
+{
+  "id": 1192,
+  "name": "BILLY GOAT INDUSTRIES",
+  "slug": "billy-goat-industries",
+  "logo": "logos/billy-goat-industries.svg",
+  "models": [
+    {
+      "id": 5632,
+      "name": "Billy Goat Industries",
+      "slug": "billy-goat-industries"
+    }
+  ]
+}

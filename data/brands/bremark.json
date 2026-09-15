@@ -1,0 +1,43 @@
+{
+  "id": 13263,
+  "name": "BREMARK",
+  "slug": "bremark",
+  "logo": "logos/bremark.svg",
+  "models": [
+    {
+      "id": 35203,
+      "name": "39 Roadster",
+      "slug": "39-roadster"
+    },
+    {
+      "id": 35204,
+      "name": "Brooklyn",
+      "slug": "brooklyn"
+    },
+    {
+      "id": 35205,
+      "name": "California Roadster",
+      "slug": "california-roadster"
+    },
+    {
+      "id": 35206,
+      "name": "E-Wagon",
+      "slug": "e-wagon"
+    },
+    {
+      "id": 35207,
+      "name": "Moke",
+      "slug": "moke"
+    },
+    {
+      "id": 35208,
+      "name": "T-Sport",
+      "slug": "t-sport"
+    },
+    {
+      "id": 35209,
+      "name": "Custom Order Vehicle",
+      "slug": "custom-order-vehicle"
+    }
+  ]
+}

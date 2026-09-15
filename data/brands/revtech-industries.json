@@ -1,0 +1,28 @@
+{
+  "id": 7661,
+  "name": "REVTECH INDUSTRIES",
+  "slug": "revtech-industries",
+  "logo": "logos/revtech-industries.svg",
+  "models": [
+    {
+      "id": 20626,
+      "name": "Race Trailers",
+      "slug": "race-trailers"
+    },
+    {
+      "id": 20627,
+      "name": "Utility Trailers",
+      "slug": "utility-trailers"
+    },
+    {
+      "id": 20628,
+      "name": "Recreational Trailers",
+      "slug": "recreational-trailers"
+    },
+    {
+      "id": 20629,
+      "name": "Race Stacker Trailers",
+      "slug": "race-stacker-trailers"
+    }
+  ]
+}

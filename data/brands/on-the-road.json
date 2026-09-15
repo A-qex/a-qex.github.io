@@ -1,0 +1,13 @@
+{
+  "id": 5863,
+  "name": "ON THE ROAD",
+  "slug": "on-the-road",
+  "logo": "logos/on-the-road.svg",
+  "models": [
+    {
+      "id": 15305,
+      "name": "On the Road Trailers",
+      "slug": "on-the-road-trailers"
+    }
+  ]
+}

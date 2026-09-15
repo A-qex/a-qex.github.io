@@ -1,0 +1,13 @@
+{
+  "id": 1064,
+  "name": "ELITE EQUIPMENT",
+  "slug": "elite-equipment",
+  "logo": "logos/elite-equipment.svg",
+  "models": [
+    {
+      "id": 4348,
+      "name": "Elite Equipment",
+      "slug": "elite-equipment"
+    }
+  ]
+}

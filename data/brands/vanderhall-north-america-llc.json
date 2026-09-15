@@ -1,0 +1,23 @@
+{
+  "id": 12271,
+  "name": "VANDERHALL NORTH AMERICA LLC",
+  "slug": "vanderhall-north-america-llc",
+  "logo": "logos/vanderhall-north-america-llc.svg",
+  "models": [
+    {
+      "id": 32001,
+      "name": "Santarosa",
+      "slug": "santarosa"
+    },
+    {
+      "id": 32002,
+      "name": "Edison²",
+      "slug": "edison"
+    },
+    {
+      "id": 32003,
+      "name": "Brawley",
+      "slug": "brawley"
+    }
+  ]
+}

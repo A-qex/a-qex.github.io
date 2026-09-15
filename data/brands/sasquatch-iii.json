@@ -1,0 +1,13 @@
+{
+  "id": 11659,
+  "name": "SASQUATCH III",
+  "slug": "sasquatch-iii",
+  "logo": "logos/sasquatch-iii.svg",
+  "models": [
+    {
+      "id": 30190,
+      "name": "SASQUATCH III",
+      "slug": "sasquatch-iii"
+    }
+  ]
+}

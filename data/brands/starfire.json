@@ -1,0 +1,23 @@
+{
+  "id": 12854,
+  "name": "STARFIRE",
+  "slug": "starfire",
+  "logo": "logos/starfire.svg",
+  "models": [
+    {
+      "id": 7755,
+      "name": "Starfire Trailer Systems",
+      "slug": "starfire-trailer-systems"
+    },
+    {
+      "id": 33802,
+      "name": "Starfire",
+      "slug": "starfire"
+    },
+    {
+      "id": 35110,
+      "name": "Starfire",
+      "slug": "starfire"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13378,
+  "name": "VJ TRAILERS",
+  "slug": "vj-trailers",
+  "logo": "logos/vj-trailers.svg",
+  "models": [
+    {
+      "id": 35442,
+      "name": "VJ Trailers",
+      "slug": "vj-trailers"
+    }
+  ]
+}

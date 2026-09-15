@@ -1,0 +1,18 @@
+{
+  "id": 4063,
+  "name": "EXCELSIOR-HENDERSON MOTORCYCLES",
+  "slug": "excelsior-henderson-motorcycles",
+  "logo": "logos/excelsior-henderson-motorcycles.svg",
+  "models": [
+    {
+      "id": 11204,
+      "name": "Heavyweight Cruiser",
+      "slug": "heavyweight-cruiser"
+    },
+    {
+      "id": 11205,
+      "name": "Road Crew",
+      "slug": "road-crew"
+    }
+  ]
+}

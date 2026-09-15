@@ -1,0 +1,13 @@
+{
+  "id": 2428,
+  "name": "NORTH AMERICAN CARGO",
+  "slug": "north-american-cargo",
+  "logo": "logos/north-american-cargo.svg",
+  "models": [
+    {
+      "id": 6229,
+      "name": "NORTH AMERICAN CARGO",
+      "slug": "north-american-cargo"
+    }
+  ]
+}

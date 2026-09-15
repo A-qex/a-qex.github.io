@@ -1,0 +1,13 @@
+{
+  "id": 7961,
+  "name": "SOUTHWEST SPECIALTY TRAILERS",
+  "slug": "southwest-specialty-trailers",
+  "logo": "logos/southwest-specialty-trailers.svg",
+  "models": [
+    {
+      "id": 21266,
+      "name": "Southwest Specialty Trailers",
+      "slug": "southwest-specialty-trailers"
+    }
+  ]
+}

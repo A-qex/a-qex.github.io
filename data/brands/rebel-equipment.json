@@ -1,0 +1,28 @@
+{
+  "id": 2930,
+  "name": "REBEL EQUIPMENT",
+  "slug": "rebel-equipment",
+  "logo": "logos/rebel-equipment.svg",
+  "models": [
+    {
+      "id": 6883,
+      "name": "SR (Workover Rig Carrier)",
+      "slug": "sr-workover-rig-carrier"
+    },
+    {
+      "id": 6884,
+      "name": "DR (Drilling Rig Carrier)",
+      "slug": "dr-drilling-rig-carrier"
+    },
+    {
+      "id": 6885,
+      "name": "SWR (Swab Rig Carrier)",
+      "slug": "swr-swab-rig-carrier"
+    },
+    {
+      "id": 6886,
+      "name": "Special (Details to be recorded)",
+      "slug": "special-details-to-be-recorded"
+    }
+  ]
+}

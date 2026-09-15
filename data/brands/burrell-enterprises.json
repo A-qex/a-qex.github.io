@@ -1,0 +1,13 @@
+{
+  "id": 9087,
+  "name": "BURRELL ENTERPRISES",
+  "slug": "burrell-enterprises",
+  "logo": "logos/burrell-enterprises.svg",
+  "models": [
+    {
+      "id": 23320,
+      "name": "Burrell Enterprises",
+      "slug": "burrell-enterprises"
+    }
+  ]
+}

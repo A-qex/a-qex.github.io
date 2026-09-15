@@ -1,0 +1,28 @@
+{
+  "id": 543,
+  "name": "BECKENRIDGE",
+  "slug": "beckenridge",
+  "logo": "logos/beckenridge.svg",
+  "models": [
+    {
+      "id": 2823,
+      "name": "Hornet",
+      "slug": "hornet"
+    },
+    {
+      "id": 2824,
+      "name": "Challenger",
+      "slug": "challenger"
+    },
+    {
+      "id": 2825,
+      "name": "Escaper",
+      "slug": "escaper"
+    },
+    {
+      "id": 2826,
+      "name": "Breckenridge",
+      "slug": "breckenridge"
+    }
+  ]
+}

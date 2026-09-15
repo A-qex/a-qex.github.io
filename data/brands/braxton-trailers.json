@@ -1,0 +1,13 @@
+{
+  "id": 4678,
+  "name": "BRAXTON TRAILERS",
+  "slug": "braxton-trailers",
+  "logo": "logos/braxton-trailers.svg",
+  "models": [
+    {
+      "id": 9934,
+      "name": "Braxton Trailers, LLC",
+      "slug": "braxton-trailers-llc"
+    }
+  ]
+}

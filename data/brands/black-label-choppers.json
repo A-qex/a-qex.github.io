@@ -1,0 +1,13 @@
+{
+  "id": 6936,
+  "name": "BLACK LABEL CHOPPERS",
+  "slug": "black-label-choppers",
+  "logo": "logos/black-label-choppers.svg",
+  "models": [
+    {
+      "id": 18496,
+      "name": "BLACK LABEL CHOPPERS LLC",
+      "slug": "black-label-choppers-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13124,
+  "name": "PANTHER CARGO",
+  "slug": "panther-cargo",
+  "logo": "logos/panther-cargo.svg",
+  "models": [
+    {
+      "id": 34798,
+      "name": "Panther Cargo",
+      "slug": "panther-cargo"
+    }
+  ]
+}

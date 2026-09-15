@@ -1,0 +1,128 @@
+{
+  "id": 5755,
+  "name": "EUROSTYLE",
+  "slug": "eurostyle",
+  "logo": "logos/eurostyle.svg",
+  "models": [
+    {
+      "id": 15004,
+      "name": "900 Hailwood",
+      "slug": "900-hailwood"
+    },
+    {
+      "id": 15005,
+      "name": "1000 Mile Hailwood",
+      "slug": "1000-mile-hailwood"
+    },
+    {
+      "id": 15006,
+      "name": "1000 S-2",
+      "slug": "1000-s-2"
+    },
+    {
+      "id": 15007,
+      "name": "Pantah 750 F-1",
+      "slug": "pantah-750-f-1"
+    },
+    {
+      "id": 15008,
+      "name": "NS250R",
+      "slug": "ns250r"
+    },
+    {
+      "id": 15009,
+      "name": "NS400R",
+      "slug": "ns400r"
+    },
+    {
+      "id": 15010,
+      "name": "VF1000R",
+      "slug": "vf1000r"
+    },
+    {
+      "id": 15011,
+      "name": "XLV750",
+      "slug": "xlv750"
+    },
+    {
+      "id": 15012,
+      "name": "KR250",
+      "slug": "kr250"
+    },
+    {
+      "id": 15013,
+      "name": "GPZ400F",
+      "slug": "gpz400f"
+    },
+    {
+      "id": 15014,
+      "name": "GPZ750",
+      "slug": "gpz750"
+    },
+    {
+      "id": 15015,
+      "name": "GPZ1000",
+      "slug": "gpz1000"
+    },
+    {
+      "id": 15016,
+      "name": "RG250",
+      "slug": "rg250"
+    },
+    {
+      "id": 15017,
+      "name": "RG400",
+      "slug": "rg400"
+    },
+    {
+      "id": 15018,
+      "name": "RG500",
+      "slug": "rg500"
+    },
+    {
+      "id": 15019,
+      "name": "GSX400R",
+      "slug": "gsx400r"
+    },
+    {
+      "id": 15022,
+      "name": "FZ750R",
+      "slug": "fz750r"
+    },
+    {
+      "id": 15023,
+      "name": "RD350LC",
+      "slug": "rd350lc"
+    },
+    {
+      "id": 15025,
+      "name": "TZR250S",
+      "slug": "tzr250s"
+    },
+    {
+      "id": 15026,
+      "name": "DB1 750",
+      "slug": "db1-750"
+    },
+    {
+      "id": 15027,
+      "name": "SFC 1000",
+      "slug": "sfc-1000"
+    },
+    {
+      "id": 15028,
+      "name": "TRANSALP 600",
+      "slug": "transalp-600"
+    },
+    {
+      "id": 15029,
+      "name": "MG1000",
+      "slug": "mg1000"
+    },
+    {
+      "id": 15030,
+      "name": "XBR 500",
+      "slug": "xbr-500"
+    }
+  ]
+}

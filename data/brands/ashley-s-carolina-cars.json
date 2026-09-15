@@ -1,0 +1,13 @@
+{
+  "id": 12182,
+  "name": "ASHLEY'S CAROLINA CARS",
+  "slug": "ashley-s-carolina-cars",
+  "logo": "logos/ashley-s-carolina-cars.svg",
+  "models": [
+    {
+      "id": 31691,
+      "name": "Ashley's Carolina Cars",
+      "slug": "ashley-s-carolina-cars"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2815,
+  "name": "RIDGESTONE CABINS",
+  "slug": "ridgestone-cabins",
+  "logo": "logos/ridgestone-cabins.svg",
+  "models": [
+    {
+      "id": 6756,
+      "name": "Ridgestone Cabins Inc.",
+      "slug": "ridgestone-cabins-inc"
+    }
+  ]
+}

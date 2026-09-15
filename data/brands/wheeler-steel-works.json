@@ -1,0 +1,13 @@
+{
+  "id": 5925,
+  "name": "WHEELER STEEL WORKS",
+  "slug": "wheeler-steel-works",
+  "logo": "logos/wheeler-steel-works.svg",
+  "models": [
+    {
+      "id": 23544,
+      "name": "Wheeler Steel Works, Inc.",
+      "slug": "wheeler-steel-works-inc"
+    }
+  ]
+}

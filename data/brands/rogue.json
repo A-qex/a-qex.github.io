@@ -1,0 +1,33 @@
+{
+  "id": 10566,
+  "name": "ROGUE",
+  "slug": "rogue",
+  "logo": "logos/rogue.svg",
+  "models": [
+    {
+      "id": 20513,
+      "name": "ROGUE CHOPPERS",
+      "slug": "rogue-choppers"
+    },
+    {
+      "id": 22908,
+      "name": "Rogue Industries, Inc.",
+      "slug": "rogue-industries-inc"
+    },
+    {
+      "id": 27776,
+      "name": "Rogue",
+      "slug": "rogue"
+    },
+    {
+      "id": 35259,
+      "name": "Rogue",
+      "slug": "rogue"
+    },
+    {
+      "id": 38040,
+      "name": "Rogue Carts",
+      "slug": "rogue-carts"
+    }
+  ]
+}

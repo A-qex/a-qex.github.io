@@ -1,0 +1,13 @@
+{
+  "id": 4086,
+  "name": "DUMAS WELDING",
+  "slug": "dumas-welding",
+  "logo": "logos/dumas-welding.svg",
+  "models": [
+    {
+      "id": 8794,
+      "name": "Dumas Welding",
+      "slug": "dumas-welding"
+    }
+  ]
+}

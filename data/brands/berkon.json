@@ -1,0 +1,13 @@
+{
+  "id": 10126,
+  "name": "BERKON",
+  "slug": "berkon",
+  "logo": "logos/berkon.svg",
+  "models": [
+    {
+      "id": 26170,
+      "name": "Berkon",
+      "slug": "berkon"
+    }
+  ]
+}

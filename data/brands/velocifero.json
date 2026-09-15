@@ -1,0 +1,78 @@
+{
+  "id": 13485,
+  "name": "VELOCIFERO",
+  "slug": "velocifero",
+  "logo": "logos/velocifero.svg",
+  "models": [
+    {
+      "id": 35812,
+      "name": "Tennis",
+      "slug": "tennis"
+    },
+    {
+      "id": 35813,
+      "name": "Mobster",
+      "slug": "mobster"
+    },
+    {
+      "id": 35814,
+      "name": "Jump",
+      "slug": "jump"
+    },
+    {
+      "id": 35815,
+      "name": "Mad",
+      "slug": "mad"
+    },
+    {
+      "id": 35816,
+      "name": "Mad Truck",
+      "slug": "mad-truck"
+    },
+    {
+      "id": 35817,
+      "name": "B1",
+      "slug": "b1"
+    },
+    {
+      "id": 35818,
+      "name": "Slider",
+      "slug": "slider"
+    },
+    {
+      "id": 35819,
+      "name": "Beach Mad",
+      "slug": "beach-mad"
+    },
+    {
+      "id": 35820,
+      "name": "Race-X",
+      "slug": "race-x"
+    },
+    {
+      "id": 35821,
+      "name": "City-X",
+      "slug": "city-x"
+    },
+    {
+      "id": 35822,
+      "name": "Slam",
+      "slug": "slam"
+    },
+    {
+      "id": 35823,
+      "name": "Rewind",
+      "slug": "rewind"
+    },
+    {
+      "id": 35824,
+      "name": "City-One",
+      "slug": "city-one"
+    },
+    {
+      "id": 35825,
+      "name": "Beach Mad Sport",
+      "slug": "beach-mad-sport"
+    }
+  ]
+}

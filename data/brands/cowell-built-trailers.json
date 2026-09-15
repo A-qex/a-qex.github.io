@@ -1,0 +1,13 @@
+{
+  "id": 12008,
+  "name": "COWELL BUILT TRAILERS",
+  "slug": "cowell-built-trailers",
+  "logo": "logos/cowell-built-trailers.svg",
+  "models": [
+    {
+      "id": 31121,
+      "name": "COWELL BUILT TRAILERS",
+      "slug": "cowell-built-trailers"
+    }
+  ]
+}

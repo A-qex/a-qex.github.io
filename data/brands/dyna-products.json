@@ -1,0 +1,13 @@
+{
+  "id": 1159,
+  "name": "DYNA PRODUCTS",
+  "slug": "dyna-products",
+  "logo": "logos/dyna-products.svg",
+  "models": [
+    {
+      "id": 4469,
+      "name": "Dyna Products",
+      "slug": "dyna-products"
+    }
+  ]
+}

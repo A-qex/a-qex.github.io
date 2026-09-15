@@ -1,0 +1,18 @@
+{
+  "id": 7863,
+  "name": "DAILEY TRAILERS INC",
+  "slug": "dailey-trailers-inc",
+  "logo": "logos/dailey-trailers-inc.svg",
+  "models": [
+    {
+      "id": 21066,
+      "name": "Open",
+      "slug": "open"
+    },
+    {
+      "id": 21067,
+      "name": "Enclosed",
+      "slug": "enclosed"
+    }
+  ]
+}

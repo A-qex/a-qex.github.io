@@ -1,0 +1,13 @@
+{
+  "id": 1898,
+  "name": "BLACKSMITH TRAILERS",
+  "slug": "blacksmith-trailers",
+  "logo": "logos/blacksmith-trailers.svg",
+  "models": [
+    {
+      "id": 5429,
+      "name": "Blacksmith Trailers",
+      "slug": "blacksmith-trailers"
+    }
+  ]
+}

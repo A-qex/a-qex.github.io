@@ -1,0 +1,13 @@
+{
+  "id": 5408,
+  "name": "RINGO",
+  "slug": "ringo",
+  "logo": "logos/ringo.svg",
+  "models": [
+    {
+      "id": 13966,
+      "name": "Ringo Trailer",
+      "slug": "ringo-trailer"
+    }
+  ]
+}

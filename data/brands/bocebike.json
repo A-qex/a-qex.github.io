@@ -1,0 +1,63 @@
+{
+  "id": 13672,
+  "name": "BOCEBIKE",
+  "slug": "bocebike",
+  "logo": "logos/bocebike.svg",
+  "models": [
+    {
+      "id": 36484,
+      "name": "ET3",
+      "slug": "et3"
+    },
+    {
+      "id": 36486,
+      "name": "ET7",
+      "slug": "et7"
+    },
+    {
+      "id": 36488,
+      "name": "ES11",
+      "slug": "es11"
+    },
+    {
+      "id": 36490,
+      "name": "ER8",
+      "slug": "er8"
+    },
+    {
+      "id": 36492,
+      "name": "ER3",
+      "slug": "er3"
+    },
+    {
+      "id": 36494,
+      "name": "KXA",
+      "slug": "kxa"
+    },
+    {
+      "id": 36496,
+      "name": "KXP",
+      "slug": "kxp"
+    },
+    {
+      "id": 36498,
+      "name": "KXB",
+      "slug": "kxb"
+    },
+    {
+      "id": 36500,
+      "name": "KXU",
+      "slug": "kxu"
+    },
+    {
+      "id": 36502,
+      "name": "KXE",
+      "slug": "kxe"
+    },
+    {
+      "id": 36504,
+      "name": "KXG",
+      "slug": "kxg"
+    }
+  ]
+}

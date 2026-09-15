@@ -1,0 +1,13 @@
+{
+  "id": 8887,
+  "name": "CLASS TRAILER MANUFACTURING",
+  "slug": "class-trailer-manufacturing",
+  "logo": "logos/class-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 22993,
+      "name": "Class Trailer Manufacturing",
+      "slug": "class-trailer-manufacturing"
+    }
+  ]
+}

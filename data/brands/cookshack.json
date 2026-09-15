@@ -1,0 +1,13 @@
+{
+  "id": 1884,
+  "name": "COOKSHACK",
+  "slug": "cookshack",
+  "logo": "logos/cookshack.svg",
+  "models": [
+    {
+      "id": 5388,
+      "name": "COOKSHACK",
+      "slug": "cookshack"
+    }
+  ]
+}

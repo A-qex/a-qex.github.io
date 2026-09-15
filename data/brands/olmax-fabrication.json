@@ -1,0 +1,13 @@
+{
+  "id": 2383,
+  "name": "OLMAX FABRICATION",
+  "slug": "olmax-fabrication",
+  "logo": "logos/olmax-fabrication.svg",
+  "models": [
+    {
+      "id": 6162,
+      "name": "Olmax Fabrication",
+      "slug": "olmax-fabrication"
+    }
+  ]
+}

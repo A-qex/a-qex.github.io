@@ -1,0 +1,18 @@
+{
+  "id": 7017,
+  "name": "USA MOTOR CORPORATION",
+  "slug": "usa-motor-corporation",
+  "logo": "logos/usa-motor-corporation.svg",
+  "models": [
+    {
+      "id": 18648,
+      "name": "14' model",
+      "slug": "14-model"
+    },
+    {
+      "id": 18649,
+      "name": "17' model",
+      "slug": "17-model"
+    }
+  ]
+}

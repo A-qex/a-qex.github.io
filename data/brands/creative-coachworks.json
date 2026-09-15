@@ -1,0 +1,18 @@
+{
+  "id": 629,
+  "name": "CREATIVE COACHWORKS",
+  "slug": "creative-coachworks",
+  "logo": "logos/creative-coachworks.svg",
+  "models": [
+    {
+      "id": 3714,
+      "name": "Creative Coachworks",
+      "slug": "creative-coachworks"
+    },
+    {
+      "id": 23623,
+      "name": "Baron Automobile Line",
+      "slug": "baron-automobile-line"
+    }
+  ]
+}

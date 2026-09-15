@@ -1,0 +1,13 @@
+{
+  "id": 4589,
+  "name": "SCOTT'S WELDING & FABRICATION",
+  "slug": "scott-s-welding-fabrication",
+  "logo": "logos/scott-s-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 9748,
+      "name": "Scott's Welding & Fabrication",
+      "slug": "scott-s-welding-fabrication"
+    }
+  ]
+}

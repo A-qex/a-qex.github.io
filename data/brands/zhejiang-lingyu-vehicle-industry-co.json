@@ -1,0 +1,28 @@
+{
+  "id": 3944,
+  "name": "ZHEJIANG LINGYU VEHICLE INDUSTRY CO",
+  "slug": "zhejiang-lingyu-vehicle-industry-co",
+  "logo": "logos/zhejiang-lingyu-vehicle-industry-co.svg",
+  "models": [
+    {
+      "id": 8577,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 15852,
+      "name": "JIAJI",
+      "slug": "jiaji"
+    },
+    {
+      "id": 15853,
+      "name": "HUATIAN",
+      "slug": "huatian"
+    },
+    {
+      "id": 15854,
+      "name": "FEILING",
+      "slug": "feiling"
+    }
+  ]
+}

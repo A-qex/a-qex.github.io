@@ -1,0 +1,13 @@
+{
+  "id": 1116,
+  "name": "C&W INDUSTRIES",
+  "slug": "c-w-industries",
+  "logo": "logos/c-w-industries.svg",
+  "models": [
+    {
+      "id": 4405,
+      "name": "C&W Industries",
+      "slug": "c-w-industries"
+    }
+  ]
+}

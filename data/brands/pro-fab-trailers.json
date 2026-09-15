@@ -1,0 +1,13 @@
+{
+  "id": 13082,
+  "name": "PRO-FAB TRAILERS",
+  "slug": "pro-fab-trailers",
+  "logo": "logos/pro-fab-trailers.svg",
+  "models": [
+    {
+      "id": 34712,
+      "name": "PRO-FAB TRAILERS",
+      "slug": "pro-fab-trailers"
+    }
+  ]
+}

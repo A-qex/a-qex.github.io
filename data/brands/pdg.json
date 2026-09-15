@@ -1,0 +1,13 @@
+{
+  "id": 12912,
+  "name": "PDG",
+  "slug": "pdg",
+  "logo": "logos/pdg.svg",
+  "models": [
+    {
+      "id": 33955,
+      "name": "PDG",
+      "slug": "pdg"
+    }
+  ]
+}

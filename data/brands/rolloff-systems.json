@@ -1,0 +1,13 @@
+{
+  "id": 3194,
+  "name": "ROLLOFF SYSTEMS",
+  "slug": "rolloff-systems",
+  "logo": "logos/rolloff-systems.svg",
+  "models": [
+    {
+      "id": 7295,
+      "name": "Rolloff Systems",
+      "slug": "rolloff-systems"
+    }
+  ]
+}

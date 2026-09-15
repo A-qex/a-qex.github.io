@@ -1,0 +1,13 @@
+{
+  "id": 12379,
+  "name": "EBUSCO",
+  "slug": "ebusco",
+  "logo": "logos/ebusco.svg",
+  "models": [
+    {
+      "id": 32292,
+      "name": "3.0",
+      "slug": "3-0"
+    }
+  ]
+}

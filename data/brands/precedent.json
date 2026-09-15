@@ -1,0 +1,18 @@
+{
+  "id": 5771,
+  "name": "PRECEDENT",
+  "slug": "precedent",
+  "logo": "logos/precedent.svg",
+  "models": [
+    {
+      "id": 15085,
+      "name": "Lands",
+      "slug": "lands"
+    },
+    {
+      "id": 27581,
+      "name": "70E",
+      "slug": "70e"
+    }
+  ]
+}

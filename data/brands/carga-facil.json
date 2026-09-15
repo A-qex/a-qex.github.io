@@ -1,0 +1,13 @@
+{
+  "id": 868,
+  "name": "CARGA FACIL",
+  "slug": "carga-facil",
+  "logo": "logos/carga-facil.svg",
+  "models": [
+    {
+      "id": 4053,
+      "name": "Carga Facil",
+      "slug": "carga-facil"
+    }
+  ]
+}

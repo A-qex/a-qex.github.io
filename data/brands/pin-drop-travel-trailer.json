@@ -1,0 +1,13 @@
+{
+  "id": 10003,
+  "name": "PIN DROP TRAVEL TRAILER",
+  "slug": "pin-drop-travel-trailer",
+  "logo": "logos/pin-drop-travel-trailer.svg",
+  "models": [
+    {
+      "id": 25855,
+      "name": "Pin Drop Travel Trailer",
+      "slug": "pin-drop-travel-trailer"
+    }
+  ]
+}

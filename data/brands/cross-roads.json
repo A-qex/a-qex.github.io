@@ -1,0 +1,13 @@
+{
+  "id": 10978,
+  "name": "CROSS ROADS",
+  "slug": "cross-roads",
+  "logo": "logos/cross-roads.svg",
+  "models": [
+    {
+      "id": 28732,
+      "name": "CROSS ROADS",
+      "slug": "cross-roads"
+    }
+  ]
+}

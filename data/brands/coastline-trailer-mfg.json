@@ -1,0 +1,13 @@
+{
+  "id": 1776,
+  "name": "COASTLINE TRAILER MFG",
+  "slug": "coastline-trailer-mfg",
+  "logo": "logos/coastline-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 5210,
+      "name": "COASTLINE TRAILER MFG",
+      "slug": "coastline-trailer-mfg"
+    }
+  ]
+}

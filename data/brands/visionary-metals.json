@@ -1,0 +1,13 @@
+{
+  "id": 3442,
+  "name": "VISIONARY METALS",
+  "slug": "visionary-metals",
+  "logo": "logos/visionary-metals.svg",
+  "models": [
+    {
+      "id": 7735,
+      "name": "Visionary Metals, LLC",
+      "slug": "visionary-metals-llc"
+    }
+  ]
+}

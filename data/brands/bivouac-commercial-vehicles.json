@@ -1,0 +1,13 @@
+{
+  "id": 8959,
+  "name": "BIVOUAC COMMERCIAL VEHICLES",
+  "slug": "bivouac-commercial-vehicles",
+  "logo": "logos/bivouac-commercial-vehicles.svg",
+  "models": [
+    {
+      "id": 23086,
+      "name": "Bivouac Commercial Vehicles",
+      "slug": "bivouac-commercial-vehicles"
+    }
+  ]
+}

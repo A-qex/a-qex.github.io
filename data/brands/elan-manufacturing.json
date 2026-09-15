@@ -1,0 +1,13 @@
+{
+  "id": 6500,
+  "name": "ELAN MANUFACTURING",
+  "slug": "elan-manufacturing",
+  "logo": "logos/elan-manufacturing.svg",
+  "models": [
+    {
+      "id": 20885,
+      "name": "Trelan Manufacturing",
+      "slug": "trelan-manufacturing"
+    }
+  ]
+}

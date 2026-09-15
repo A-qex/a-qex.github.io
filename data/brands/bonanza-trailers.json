@@ -1,0 +1,13 @@
+{
+  "id": 9077,
+  "name": "BONANZA TRAILERS",
+  "slug": "bonanza-trailers",
+  "logo": "logos/bonanza-trailers.svg",
+  "models": [
+    {
+      "id": 23310,
+      "name": "Bonanza Trailers",
+      "slug": "bonanza-trailers"
+    }
+  ]
+}

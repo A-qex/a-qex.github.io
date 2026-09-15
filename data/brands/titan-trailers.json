@@ -1,0 +1,18 @@
+{
+  "id": 3631,
+  "name": "TITAN TRAILERS",
+  "slug": "titan-trailers",
+  "logo": "logos/titan-trailers.svg",
+  "models": [
+    {
+      "id": 7999,
+      "name": "Titan Trailers",
+      "slug": "titan-trailers"
+    },
+    {
+      "id": 18621,
+      "name": "Titan",
+      "slug": "titan"
+    }
+  ]
+}

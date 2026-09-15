@@ -1,0 +1,13 @@
+{
+  "id": 10182,
+  "name": "TRANFORMACION Y TRANSPORTE SA DE CV",
+  "slug": "tranformacion-y-transporte-sa-de-cv",
+  "logo": "logos/tranformacion-y-transporte-sa-de-cv.svg",
+  "models": [
+    {
+      "id": 26501,
+      "name": "Tranformacion y Transporte SA de CV",
+      "slug": "tranformacion-y-transporte-sa-de-cv"
+    }
+  ]
+}

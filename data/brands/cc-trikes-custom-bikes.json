@@ -1,0 +1,33 @@
+{
+  "id": 1713,
+  "name": "CC TRIKES & CUSTOM BIKES",
+  "slug": "cc-trikes-custom-bikes",
+  "logo": "logos/cc-trikes-custom-bikes.svg",
+  "models": [
+    {
+      "id": 5130,
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "id": 26782,
+      "name": "Slingblade",
+      "slug": "slingblade"
+    },
+    {
+      "id": 26783,
+      "name": "Switchblade",
+      "slug": "switchblade"
+    },
+    {
+      "id": 26784,
+      "name": "VW",
+      "slug": "vw"
+    },
+    {
+      "id": 26785,
+      "name": "Trizilia",
+      "slug": "trizilia"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9220,
+  "name": "ROAMER CORPORATION",
+  "slug": "roamer-corporation",
+  "logo": "logos/roamer-corporation.svg",
+  "models": [
+    {
+      "id": 23455,
+      "name": "Roamer Corporation",
+      "slug": "roamer-corporation"
+    }
+  ]
+}

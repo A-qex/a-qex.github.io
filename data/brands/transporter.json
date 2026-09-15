@@ -1,0 +1,28 @@
+{
+  "id": 10685,
+  "name": "TRANSPORTER",
+  "slug": "transporter",
+  "logo": "logos/transporter.svg",
+  "models": [
+    {
+      "id": 6643,
+      "name": "SALBOATTRANSPORTER TRAILERS LLC",
+      "slug": "salboattransporter-trailers-llc"
+    },
+    {
+      "id": 22411,
+      "name": "Motorsports Transporters, L.L.C.",
+      "slug": "motorsports-transporters-l-l-c"
+    },
+    {
+      "id": 28105,
+      "name": "TRANSPORTER",
+      "slug": "transporter"
+    },
+    {
+      "id": 38006,
+      "name": "Bruce Transporters / Evolve",
+      "slug": "bruce-transporters-evolve"
+    }
+  ]
+}

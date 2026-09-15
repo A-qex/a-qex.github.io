@@ -1,0 +1,68 @@
+{
+  "id": 11624,
+  "name": "ANCHI",
+  "slug": "anchi",
+  "logo": "logos/anchi.svg",
+  "models": [
+    {
+      "id": 5516,
+      "name": "Jumping J-Jays Franchises USA LLC",
+      "slug": "jumping-j-jays-franchises-usa-llc"
+    },
+    {
+      "id": 7421,
+      "name": "TRAILER FRANCHISE",
+      "slug": "trailer-franchise"
+    },
+    {
+      "id": 30049,
+      "name": "UFO",
+      "slug": "ufo"
+    },
+    {
+      "id": 30050,
+      "name": "ARMY",
+      "slug": "army"
+    },
+    {
+      "id": 30051,
+      "name": "EAGLE",
+      "slug": "eagle"
+    },
+    {
+      "id": 30052,
+      "name": "MONSTER",
+      "slug": "monster"
+    },
+    {
+      "id": 30053,
+      "name": "ROBOT",
+      "slug": "robot"
+    },
+    {
+      "id": 30054,
+      "name": "NAVY",
+      "slug": "navy"
+    },
+    {
+      "id": 30055,
+      "name": "NINJIA",
+      "slug": "ninjia"
+    },
+    {
+      "id": 30056,
+      "name": "WIND-3",
+      "slug": "wind-3"
+    },
+    {
+      "id": 30057,
+      "name": "JIAOLONG",
+      "slug": "jiaolong"
+    },
+    {
+      "id": 30058,
+      "name": "BOM",
+      "slug": "bom"
+    }
+  ]
+}

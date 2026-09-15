@@ -1,0 +1,13 @@
+{
+  "id": 8477,
+  "name": "SMOKE DOG LLC",
+  "slug": "smoke-dog-llc",
+  "logo": "logos/smoke-dog-llc.svg",
+  "models": [
+    {
+      "id": 22410,
+      "name": "Smoke Dog LLC Motorcycle",
+      "slug": "smoke-dog-llc-motorcycle"
+    }
+  ]
+}

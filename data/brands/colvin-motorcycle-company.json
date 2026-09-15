@@ -1,0 +1,18 @@
+{
+  "id": 4895,
+  "name": "COLVIN MOTORCYCLE COMPANY",
+  "slug": "colvin-motorcycle-company",
+  "logo": "logos/colvin-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 11906,
+      "name": "Performance Street",
+      "slug": "performance-street"
+    },
+    {
+      "id": 11907,
+      "name": "Standard Street",
+      "slug": "standard-street"
+    }
+  ]
+}

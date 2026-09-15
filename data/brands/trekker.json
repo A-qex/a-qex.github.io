@@ -1,0 +1,13 @@
+{
+  "id": 647,
+  "name": "TREKKER",
+  "slug": "trekker",
+  "logo": "logos/trekker.svg",
+  "models": [
+    {
+      "id": 3721,
+      "name": "Remorque Trekker",
+      "slug": "remorque-trekker"
+    }
+  ]
+}

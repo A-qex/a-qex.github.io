@@ -1,0 +1,13 @@
+{
+  "id": 3476,
+  "name": "TUMBLEWEED TRAILER",
+  "slug": "tumbleweed-trailer",
+  "logo": "logos/tumbleweed-trailer.svg",
+  "models": [
+    {
+      "id": 7769,
+      "name": "Tumbleweed Trailer",
+      "slug": "tumbleweed-trailer"
+    }
+  ]
+}

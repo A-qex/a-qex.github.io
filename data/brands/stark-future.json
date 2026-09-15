@@ -1,0 +1,13 @@
+{
+  "id": 13452,
+  "name": "STARK FUTURE",
+  "slug": "stark-future",
+  "logo": "logos/stark-future.svg",
+  "models": [
+    {
+      "id": 35725,
+      "name": "Varg 1",
+      "slug": "varg-1"
+    }
+  ]
+}

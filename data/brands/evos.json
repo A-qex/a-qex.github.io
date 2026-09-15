@@ -1,0 +1,103 @@
+{
+  "id": 12813,
+  "name": "EVOS",
+  "slug": "evos",
+  "logo": "logos/evos.svg",
+  "models": [
+    {
+      "id": 8906,
+      "name": "H3 Coach",
+      "slug": "h3-coach"
+    },
+    {
+      "id": 8907,
+      "name": "XL Coach",
+      "slug": "xl-coach"
+    },
+    {
+      "id": 8911,
+      "name": "XL2 Coach",
+      "slug": "xl2-coach"
+    },
+    {
+      "id": 8913,
+      "name": "X3 Coach (Passenger & Commuter)",
+      "slug": "x3-coach-passenger-commuter"
+    },
+    {
+      "id": 13606,
+      "name": "X3 Passenger Coach",
+      "slug": "x3-passenger-coach"
+    },
+    {
+      "id": 13607,
+      "name": "X3 Commuter Coach",
+      "slug": "x3-commuter-coach"
+    },
+    {
+      "id": 17907,
+      "name": "H3 Passenger Coach",
+      "slug": "h3-passenger-coach"
+    },
+    {
+      "id": 17909,
+      "name": "X3 Incomplete Passenger Coach",
+      "slug": "x3-incomplete-passenger-coach"
+    },
+    {
+      "id": 25888,
+      "name": "H3 Incomplete Passenger Coach",
+      "slug": "h3-incomplete-passenger-coach"
+    },
+    {
+      "id": 28636,
+      "name": "X3 Converted Coach Shell",
+      "slug": "x3-converted-coach-shell"
+    },
+    {
+      "id": 28637,
+      "name": "XL Converted Coach Shell",
+      "slug": "xl-converted-coach-shell"
+    },
+    {
+      "id": 28638,
+      "name": "H3 Converted Coach Shell",
+      "slug": "h3-converted-coach-shell"
+    },
+    {
+      "id": 28639,
+      "name": "XL2 Converted Coach Shell",
+      "slug": "xl2-converted-coach-shell"
+    },
+    {
+      "id": 28642,
+      "name": "Astral XL",
+      "slug": "astral-xl"
+    },
+    {
+      "id": 28643,
+      "name": "Prevost XL",
+      "slug": "prevost-xl"
+    },
+    {
+      "id": 28644,
+      "name": "Motorhome Shell",
+      "slug": "motorhome-shell"
+    },
+    {
+      "id": 28645,
+      "name": "Bus Shell",
+      "slug": "bus-shell"
+    },
+    {
+      "id": 33686,
+      "name": "Evos",
+      "slug": "evos"
+    },
+    {
+      "id": 35397,
+      "name": "H3 Battery Electric Coach",
+      "slug": "h3-battery-electric-coach"
+    }
+  ]
+}

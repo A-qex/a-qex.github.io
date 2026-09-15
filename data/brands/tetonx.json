@@ -1,0 +1,23 @@
+{
+  "id": 6381,
+  "name": "TETONX",
+  "slug": "tetonx",
+  "logo": "logos/tetonx.svg",
+  "models": [
+    {
+      "id": 17628,
+      "name": "TetonX Trailer",
+      "slug": "tetonx-trailer"
+    },
+    {
+      "id": 31439,
+      "name": "TetonX",
+      "slug": "tetonx"
+    },
+    {
+      "id": 35735,
+      "name": "AppalachianX",
+      "slug": "appalachianx"
+    }
+  ]
+}

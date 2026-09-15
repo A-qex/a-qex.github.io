@@ -1,0 +1,63 @@
+{
+  "id": 3428,
+  "name": "SHANGHAI HONLING MOTORCYCLE MANUFACTURE",
+  "slug": "shanghai-honling-motorcycle-manufacture",
+  "logo": "logos/shanghai-honling-motorcycle-manufacture.svg",
+  "models": [
+    {
+      "id": 14732,
+      "name": "HL50 series",
+      "slug": "hl50-series"
+    },
+    {
+      "id": 14733,
+      "name": "HL 100 series",
+      "slug": "hl-100-series"
+    },
+    {
+      "id": 14734,
+      "name": "HL 125 series",
+      "slug": "hl-125-series"
+    },
+    {
+      "id": 14735,
+      "name": "HL 150 series",
+      "slug": "hl-150-series"
+    },
+    {
+      "id": 14736,
+      "name": "HL 200 series",
+      "slug": "hl-200-series"
+    },
+    {
+      "id": 14737,
+      "name": "HL 250 series",
+      "slug": "hl-250-series"
+    },
+    {
+      "id": 14738,
+      "name": "HL 80 series",
+      "slug": "hl-80-series"
+    },
+    {
+      "id": 14739,
+      "name": "HL 90 series",
+      "slug": "hl-90-series"
+    },
+    {
+      "id": 14740,
+      "name": "HL 110 series",
+      "slug": "hl-110-series"
+    },
+    {
+      "id": 14741,
+      "name": "HL 350 series",
+      "slug": "hl-350-series"
+    },
+    {
+      "id": 14742,
+      "name": "HL 650 series",
+      "slug": "hl-650-series"
+    }
+  ]
+}

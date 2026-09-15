@@ -1,0 +1,13 @@
+{
+  "id": 3496,
+  "name": "TIGHTLINE FISH HOUSE",
+  "slug": "tightline-fish-house",
+  "logo": "logos/tightline-fish-house.svg",
+  "models": [
+    {
+      "id": 7804,
+      "name": "Tightline Fish House",
+      "slug": "tightline-fish-house"
+    }
+  ]
+}

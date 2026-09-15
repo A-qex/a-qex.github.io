@@ -1,0 +1,13 @@
+{
+  "id": 869,
+  "name": "BERG EQUIPMENT CORPORATION",
+  "slug": "berg-equipment-corporation",
+  "logo": "logos/berg-equipment-corporation.svg",
+  "models": [
+    {
+      "id": 5609,
+      "name": "Berg Equipment Corporation",
+      "slug": "berg-equipment-corporation"
+    }
+  ]
+}

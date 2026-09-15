@@ -1,0 +1,13 @@
+{
+  "id": 13705,
+  "name": "RPG BRANDS",
+  "slug": "rpg-brands",
+  "logo": "logos/rpg-brands.svg",
+  "models": [
+    {
+      "id": 36590,
+      "name": "RPG Brands",
+      "slug": "rpg-brands"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 3206,
+  "name": "TAG-A-LONG TRAILERS",
+  "slug": "tag-a-long-trailers",
+  "logo": "logos/tag-a-long-trailers.svg",
+  "models": [
+    {
+      "id": 7308,
+      "name": "Tag-A-Long Trailers",
+      "slug": "tag-a-long-trailers"
+    },
+    {
+      "id": 15824,
+      "name": "Tag-A-Longs",
+      "slug": "tag-a-longs"
+    },
+    {
+      "id": 27477,
+      "name": "Cargo Trailers",
+      "slug": "cargo-trailers"
+    },
+    {
+      "id": 27478,
+      "name": "EG Trailers",
+      "slug": "eg-trailers"
+    },
+    {
+      "id": 27479,
+      "name": "Special Order Trailer",
+      "slug": "special-order-trailer"
+    },
+    {
+      "id": 27480,
+      "name": "Small Tilts",
+      "slug": "small-tilts"
+    },
+    {
+      "id": 27481,
+      "name": "Tag-a-Long Tilts",
+      "slug": "tag-a-long-tilts"
+    },
+    {
+      "id": 27482,
+      "name": "LBF",
+      "slug": "lbf"
+    },
+    {
+      "id": 27483,
+      "name": "LBS",
+      "slug": "lbs"
+    },
+    {
+      "id": 27484,
+      "name": "105A",
+      "slug": "105a"
+    }
+  ]
+}

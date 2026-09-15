@@ -1,0 +1,13 @@
+{
+  "id": 10083,
+  "name": "TRAILERSHOP",
+  "slug": "trailershop",
+  "logo": "logos/trailershop.svg",
+  "models": [
+    {
+      "id": 26038,
+      "name": "Trailershop",
+      "slug": "trailershop"
+    }
+  ]
+}

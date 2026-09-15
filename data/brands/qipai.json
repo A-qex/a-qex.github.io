@@ -1,0 +1,133 @@
+{
+  "id": 4819,
+  "name": "QIPAI",
+  "slug": "qipai",
+  "logo": "logos/qipai.svg",
+  "models": [
+    {
+      "id": 10641,
+      "name": "Pony 100",
+      "slug": "pony-100"
+    },
+    {
+      "id": 17265,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 17266,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 17267,
+      "name": "Enduro",
+      "slug": "enduro"
+    },
+    {
+      "id": 17268,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 24986,
+      "name": "HUNIER",
+      "slug": "hunier"
+    },
+    {
+      "id": 24987,
+      "name": "MASTER",
+      "slug": "master"
+    },
+    {
+      "id": 24988,
+      "name": "KP",
+      "slug": "kp"
+    },
+    {
+      "id": 24989,
+      "name": "KPC",
+      "slug": "kpc"
+    },
+    {
+      "id": 24990,
+      "name": "KPG",
+      "slug": "kpg"
+    },
+    {
+      "id": 24991,
+      "name": "KPM",
+      "slug": "kpm"
+    },
+    {
+      "id": 24992,
+      "name": "KPmini",
+      "slug": "kpmini"
+    },
+    {
+      "id": 24993,
+      "name": "KPR",
+      "slug": "kpr"
+    },
+    {
+      "id": 24994,
+      "name": "KPRS",
+      "slug": "kprs"
+    },
+    {
+      "id": 24995,
+      "name": "KPS",
+      "slug": "kps"
+    },
+    {
+      "id": 24996,
+      "name": "KPT",
+      "slug": "kpt"
+    },
+    {
+      "id": 24997,
+      "name": "QP",
+      "slug": "qp"
+    },
+    {
+      "id": 24998,
+      "name": "S-Ray",
+      "slug": "s-ray"
+    },
+    {
+      "id": 24999,
+      "name": "SS3",
+      "slug": "ss3"
+    },
+    {
+      "id": 25000,
+      "name": "ED",
+      "slug": "ed"
+    },
+    {
+      "id": 25001,
+      "name": "EDT",
+      "slug": "edt"
+    },
+    {
+      "id": 25002,
+      "name": "T1",
+      "slug": "t1"
+    },
+    {
+      "id": 25003,
+      "name": "T2",
+      "slug": "t2"
+    },
+    {
+      "id": 25004,
+      "name": "T3",
+      "slug": "t3"
+    },
+    {
+      "id": 30296,
+      "name": "AL",
+      "slug": "al"
+    }
+  ]
+}

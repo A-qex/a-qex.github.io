@@ -1,0 +1,13 @@
+{
+  "id": 4802,
+  "name": "THURSTON MANUFACTURING COMPANY",
+  "slug": "thurston-manufacturing-company",
+  "logo": "logos/thurston-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 10583,
+      "name": "Thurston Manufacturing Company",
+      "slug": "thurston-manufacturing-company"
+    }
+  ]
+}

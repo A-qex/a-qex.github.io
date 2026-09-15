@@ -1,0 +1,13 @@
+{
+  "id": 13438,
+  "name": "WINDSTRONG INDUSTRIES, LLC",
+  "slug": "windstrong-industries-llc",
+  "logo": "logos/windstrong-industries-llc.svg",
+  "models": [
+    {
+      "id": 35666,
+      "name": "Windstrong",
+      "slug": "windstrong"
+    }
+  ]
+}

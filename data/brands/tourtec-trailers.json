@@ -1,0 +1,13 @@
+{
+  "id": 3729,
+  "name": "TOURTEC TRAILERS",
+  "slug": "tourtec-trailers",
+  "logo": "logos/tourtec-trailers.svg",
+  "models": [
+    {
+      "id": 8170,
+      "name": "Tourtec Trailers",
+      "slug": "tourtec-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4620,
+  "name": "ET MANUFACTURING CORP",
+  "slug": "et-manufacturing-corp",
+  "logo": "logos/et-manufacturing-corp.svg",
+  "models": [
+    {
+      "id": 9821,
+      "name": "ET Manufacturing Corp",
+      "slug": "et-manufacturing-corp"
+    }
+  ]
+}

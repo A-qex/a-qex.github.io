@@ -1,0 +1,13 @@
+{
+  "id": 8603,
+  "name": "AUTO CRAFT WHOLESALE AUTO",
+  "slug": "auto-craft-wholesale-auto",
+  "logo": "logos/auto-craft-wholesale-auto.svg",
+  "models": [
+    {
+      "id": 22606,
+      "name": "EZ GO/Club Car/Yamaha",
+      "slug": "ez-go-club-car-yamaha"
+    }
+  ]
+}

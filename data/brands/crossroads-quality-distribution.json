@@ -1,0 +1,13 @@
+{
+  "id": 11881,
+  "name": "CROSSROADS QUALITY DISTRIBUTION",
+  "slug": "crossroads-quality-distribution",
+  "logo": "logos/crossroads-quality-distribution.svg",
+  "models": [
+    {
+      "id": 30651,
+      "name": "Crossroads Quality Distribution",
+      "slug": "crossroads-quality-distribution"
+    }
+  ]
+}

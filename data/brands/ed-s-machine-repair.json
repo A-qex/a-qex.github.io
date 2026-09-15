@@ -1,0 +1,13 @@
+{
+  "id": 8200,
+  "name": "ED'S MACHINE & REPAIR",
+  "slug": "ed-s-machine-repair",
+  "logo": "logos/ed-s-machine-repair.svg",
+  "models": [
+    {
+      "id": 21869,
+      "name": "Ed's Machine & Repair",
+      "slug": "ed-s-machine-repair"
+    }
+  ]
+}

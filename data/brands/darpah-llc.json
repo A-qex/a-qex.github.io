@@ -1,0 +1,13 @@
+{
+  "id": 11854,
+  "name": "DARPAH LLC",
+  "slug": "darpah-llc",
+  "logo": "logos/darpah-llc.svg",
+  "models": [
+    {
+      "id": 30611,
+      "name": "DarPah LLC",
+      "slug": "darpah-llc"
+    }
+  ]
+}

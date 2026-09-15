@@ -1,0 +1,18 @@
+{
+  "id": 10724,
+  "name": "CROWNLINE",
+  "slug": "crownline",
+  "logo": "logos/crownline.svg",
+  "models": [
+    {
+      "id": 28168,
+      "name": "Crownline",
+      "slug": "crownline"
+    },
+    {
+      "id": 30377,
+      "name": "Crownline",
+      "slug": "crownline"
+    }
+  ]
+}

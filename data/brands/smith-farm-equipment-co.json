@@ -1,0 +1,13 @@
+{
+  "id": 7460,
+  "name": "SMITH FARM EQUIPMENT CO",
+  "slug": "smith-farm-equipment-co",
+  "logo": "logos/smith-farm-equipment-co.svg",
+  "models": [
+    {
+      "id": 19889,
+      "name": "Smith Farm Equipment Co Trailer",
+      "slug": "smith-farm-equipment-co-trailer"
+    }
+  ]
+}

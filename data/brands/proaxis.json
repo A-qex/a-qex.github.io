@@ -1,0 +1,13 @@
+{
+  "id": 3113,
+  "name": "PROAXIS",
+  "slug": "proaxis",
+  "logo": "logos/proaxis.svg",
+  "models": [
+    {
+      "id": 7163,
+      "name": "Proaxis",
+      "slug": "proaxis"
+    }
+  ]
+}

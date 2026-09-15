@@ -1,0 +1,28 @@
+{
+  "id": 6701,
+  "name": "ETI ELECTRIC TRANSIT INC",
+  "slug": "eti-electric-transit-inc",
+  "logo": "logos/eti-electric-transit-inc.svg",
+  "models": [
+    {
+      "id": 18108,
+      "name": "14TR/USA",
+      "slug": "14tr-usa"
+    },
+    {
+      "id": 18109,
+      "name": "14TR E2",
+      "slug": "14tr-e2"
+    },
+    {
+      "id": 18110,
+      "name": "14TR-SF",
+      "slug": "14tr-sf"
+    },
+    {
+      "id": 18111,
+      "name": "15TR-SF",
+      "slug": "15tr-sf"
+    }
+  ]
+}

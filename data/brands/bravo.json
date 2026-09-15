@@ -1,0 +1,28 @@
+{
+  "id": 13121,
+  "name": "BRAVO",
+  "slug": "bravo",
+  "logo": "logos/bravo.svg",
+  "models": [
+    {
+      "id": 5685,
+      "name": "Bravo Trailers",
+      "slug": "bravo-trailers"
+    },
+    {
+      "id": 5686,
+      "name": "Bravo Trailers Inc.",
+      "slug": "bravo-trailers-inc"
+    },
+    {
+      "id": 34771,
+      "name": "Bravo",
+      "slug": "bravo"
+    },
+    {
+      "id": 36596,
+      "name": "Bravo Zulu",
+      "slug": "bravo-zulu"
+    }
+  ]
+}

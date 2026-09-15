@@ -1,0 +1,13 @@
+{
+  "id": 5949,
+  "name": "TRAVALONG",
+  "slug": "travalong",
+  "logo": "logos/travalong.svg",
+  "models": [
+    {
+      "id": 15649,
+      "name": "Travalong Trailer",
+      "slug": "travalong-trailer"
+    }
+  ]
+}

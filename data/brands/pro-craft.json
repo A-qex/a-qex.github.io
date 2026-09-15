@@ -1,0 +1,13 @@
+{
+  "id": 6004,
+  "name": "PRO-CRAFT",
+  "slug": "pro-craft",
+  "logo": "logos/pro-craft.svg",
+  "models": [
+    {
+      "id": 15755,
+      "name": "Pro-Craft Trailer",
+      "slug": "pro-craft-trailer"
+    }
+  ]
+}

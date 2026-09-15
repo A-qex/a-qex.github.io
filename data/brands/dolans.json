@@ -1,0 +1,13 @@
+{
+  "id": 9028,
+  "name": "DOLANS",
+  "slug": "dolans",
+  "logo": "logos/dolans.svg",
+  "models": [
+    {
+      "id": 23171,
+      "name": "Dolans",
+      "slug": "dolans"
+    }
+  ]
+}

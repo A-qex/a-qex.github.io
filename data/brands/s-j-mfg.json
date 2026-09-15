@@ -1,0 +1,13 @@
+{
+  "id": 6211,
+  "name": "S & J MFG",
+  "slug": "s-j-mfg",
+  "logo": "logos/s-j-mfg.svg",
+  "models": [
+    {
+      "id": 35325,
+      "name": "S & J Mfg",
+      "slug": "s-j-mfg"
+    }
+  ]
+}

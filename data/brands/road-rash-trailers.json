@@ -1,0 +1,13 @@
+{
+  "id": 3063,
+  "name": "ROAD RASH TRAILERS",
+  "slug": "road-rash-trailers",
+  "logo": "logos/road-rash-trailers.svg",
+  "models": [
+    {
+      "id": 7082,
+      "name": "Road Rash Trailers",
+      "slug": "road-rash-trailers"
+    }
+  ]
+}

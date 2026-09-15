@@ -1,0 +1,13 @@
+{
+  "id": 1196,
+  "name": "CANADIAN ELECTRIC VEHICLES",
+  "slug": "canadian-electric-vehicles",
+  "logo": "logos/canadian-electric-vehicles.svg",
+  "models": [
+    {
+      "id": 4505,
+      "name": "CEV/Might-E Truck",
+      "slug": "cev-might-e-truck"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1523,
+  "name": "AZTEC TRAILER",
+  "slug": "aztec-trailer",
+  "logo": "logos/aztec-trailer.svg",
+  "models": [
+    {
+      "id": 4917,
+      "name": "Aztec Trailer",
+      "slug": "aztec-trailer"
+    }
+  ]
+}

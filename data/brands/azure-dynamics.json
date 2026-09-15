@@ -1,0 +1,13 @@
+{
+  "id": 1533,
+  "name": "AZURE DYNAMICS",
+  "slug": "azure-dynamics",
+  "logo": "logos/azure-dynamics.svg",
+  "models": [
+    {
+      "id": 4923,
+      "name": "Transit Connect Electric",
+      "slug": "transit-connect-electric"
+    }
+  ]
+}

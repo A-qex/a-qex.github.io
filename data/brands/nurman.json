@@ -1,0 +1,13 @@
+{
+  "id": 11192,
+  "name": "NURMAN",
+  "slug": "nurman",
+  "logo": "logos/nurman.svg",
+  "models": [
+    {
+      "id": 29192,
+      "name": "Nurman",
+      "slug": "nurman"
+    }
+  ]
+}

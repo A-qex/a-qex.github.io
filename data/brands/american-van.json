@@ -1,0 +1,13 @@
+{
+  "id": 9748,
+  "name": "AMERICAN VAN",
+  "slug": "american-van",
+  "logo": "logos/american-van.svg",
+  "models": [
+    {
+      "id": 24956,
+      "name": "American Van",
+      "slug": "american-van"
+    }
+  ]
+}

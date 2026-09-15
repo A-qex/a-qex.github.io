@@ -1,0 +1,13 @@
+{
+  "id": 735,
+  "name": "DAVIS METAL WORKS",
+  "slug": "davis-metal-works",
+  "logo": "logos/davis-metal-works.svg",
+  "models": [
+    {
+      "id": 3877,
+      "name": "Davis Metal Works",
+      "slug": "davis-metal-works"
+    }
+  ]
+}

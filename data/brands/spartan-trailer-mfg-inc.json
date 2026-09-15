@@ -1,0 +1,13 @@
+{
+  "id": 4754,
+  "name": "SPARTAN TRAILER MFG INC",
+  "slug": "spartan-trailer-mfg-inc",
+  "logo": "logos/spartan-trailer-mfg-inc.svg",
+  "models": [
+    {
+      "id": 10466,
+      "name": "Spartan Trailer Mfg INC",
+      "slug": "spartan-trailer-mfg-inc"
+    }
+  ]
+}

@@ -1,0 +1,1308 @@
+{
+  "id": 452,
+  "name": "BMW",
+  "slug": "bmw",
+  "logo": "logos/bmw.svg",
+  "models": [
+    {
+      "id": 1707,
+      "name": "128i",
+      "slug": "128i"
+    },
+    {
+      "id": 1708,
+      "name": "135i",
+      "slug": "135i"
+    },
+    {
+      "id": 1709,
+      "name": "328i",
+      "slug": "328i"
+    },
+    {
+      "id": 1710,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 1711,
+      "name": "335i",
+      "slug": "335i"
+    },
+    {
+      "id": 1712,
+      "name": "335is",
+      "slug": "335is"
+    },
+    {
+      "id": 1713,
+      "name": "335d",
+      "slug": "335d"
+    },
+    {
+      "id": 1714,
+      "name": "X6",
+      "slug": "x6"
+    },
+    {
+      "id": 1715,
+      "name": "528i",
+      "slug": "528i"
+    },
+    {
+      "id": 1716,
+      "name": "535i",
+      "slug": "535i"
+    },
+    {
+      "id": 1717,
+      "name": "X5",
+      "slug": "x5"
+    },
+    {
+      "id": 1718,
+      "name": "550i",
+      "slug": "550i"
+    },
+    {
+      "id": 1719,
+      "name": "X3",
+      "slug": "x3"
+    },
+    {
+      "id": 1720,
+      "name": "740i",
+      "slug": "740i"
+    },
+    {
+      "id": 1721,
+      "name": "740Li",
+      "slug": "740li"
+    },
+    {
+      "id": 1722,
+      "name": "750i",
+      "slug": "750i"
+    },
+    {
+      "id": 1723,
+      "name": "750Li",
+      "slug": "750li"
+    },
+    {
+      "id": 1724,
+      "name": "760Li",
+      "slug": "760li"
+    },
+    {
+      "id": 1725,
+      "name": "Z4",
+      "slug": "z4"
+    },
+    {
+      "id": 1727,
+      "name": "750xi",
+      "slug": "750xi"
+    },
+    {
+      "id": 1728,
+      "name": "750Lxi",
+      "slug": "750lxi"
+    },
+    {
+      "id": 1729,
+      "name": "M6",
+      "slug": "m6"
+    },
+    {
+      "id": 1730,
+      "name": "528xi",
+      "slug": "528xi"
+    },
+    {
+      "id": 1731,
+      "name": "640i",
+      "slug": "640i"
+    },
+    {
+      "id": 1732,
+      "name": "650i",
+      "slug": "650i"
+    },
+    {
+      "id": 1733,
+      "name": "650xi",
+      "slug": "650xi"
+    },
+    {
+      "id": 1736,
+      "name": "G 450 X",
+      "slug": "g-450-x"
+    },
+    {
+      "id": 1737,
+      "name": "F 800 S",
+      "slug": "f-800-s"
+    },
+    {
+      "id": 1738,
+      "name": "F 800 ST",
+      "slug": "f-800-st"
+    },
+    {
+      "id": 1739,
+      "name": "F 800 GS",
+      "slug": "f-800-gs"
+    },
+    {
+      "id": 1740,
+      "name": "F 800 R",
+      "slug": "f-800-r"
+    },
+    {
+      "id": 1741,
+      "name": "HP2",
+      "slug": "hp2"
+    },
+    {
+      "id": 1742,
+      "name": "S 1000 RR",
+      "slug": "s-1000-rr"
+    },
+    {
+      "id": 1743,
+      "name": "R 1200 GS",
+      "slug": "r-1200-gs"
+    },
+    {
+      "id": 1744,
+      "name": "R 1200 R",
+      "slug": "r-1200-r"
+    },
+    {
+      "id": 1745,
+      "name": "R 1200 RT",
+      "slug": "r-1200-rt"
+    },
+    {
+      "id": 1746,
+      "name": "K 1300 S",
+      "slug": "k-1300-s"
+    },
+    {
+      "id": 1747,
+      "name": "K 1300 GT",
+      "slug": "k-1300-gt"
+    },
+    {
+      "id": 1748,
+      "name": "K 1300 R",
+      "slug": "k-1300-r"
+    },
+    {
+      "id": 1749,
+      "name": "F 650 GS",
+      "slug": "f-650-gs"
+    },
+    {
+      "id": 1750,
+      "name": "G 650 GS",
+      "slug": "g-650-gs"
+    },
+    {
+      "id": 1751,
+      "name": "R 900 RT",
+      "slug": "r-900-rt"
+    },
+    {
+      "id": 1752,
+      "name": "K 1600 GT",
+      "slug": "k-1600-gt"
+    },
+    {
+      "id": 1753,
+      "name": "K 1600 GTL",
+      "slug": "k-1600-gtl"
+    },
+    {
+      "id": 1754,
+      "name": "F 700 GS",
+      "slug": "f-700-gs"
+    },
+    {
+      "id": 1755,
+      "name": "F 800 GT",
+      "slug": "f-800-gt"
+    },
+    {
+      "id": 1756,
+      "name": "C 600",
+      "slug": "c-600"
+    },
+    {
+      "id": 1757,
+      "name": "C 650 GT",
+      "slug": "c-650-gt"
+    },
+    {
+      "id": 1758,
+      "name": "HP4",
+      "slug": "hp4"
+    },
+    {
+      "id": 1759,
+      "name": "S 1000 R",
+      "slug": "s-1000-r"
+    },
+    {
+      "id": 1760,
+      "name": "R nineT",
+      "slug": "r-ninet"
+    },
+    {
+      "id": 1970,
+      "name": "1M",
+      "slug": "1m"
+    },
+    {
+      "id": 1971,
+      "name": "ActiveE",
+      "slug": "activee"
+    },
+    {
+      "id": 2024,
+      "name": "M5",
+      "slug": "m5"
+    },
+    {
+      "id": 2170,
+      "name": "228i",
+      "slug": "228i"
+    },
+    {
+      "id": 2171,
+      "name": "M235i",
+      "slug": "m235i"
+    },
+    {
+      "id": 2172,
+      "name": "320i",
+      "slug": "320i"
+    },
+    {
+      "id": 2173,
+      "name": "328d",
+      "slug": "328d"
+    },
+    {
+      "id": 2178,
+      "name": "i3",
+      "slug": "i3"
+    },
+    {
+      "id": 2179,
+      "name": "i8",
+      "slug": "i8"
+    },
+    {
+      "id": 2219,
+      "name": "ActiveHybrid 3",
+      "slug": "activehybrid-3"
+    },
+    {
+      "id": 2220,
+      "name": "428i",
+      "slug": "428i"
+    },
+    {
+      "id": 2230,
+      "name": "435i",
+      "slug": "435i"
+    },
+    {
+      "id": 2231,
+      "name": "535d",
+      "slug": "535d"
+    },
+    {
+      "id": 2240,
+      "name": "ActiveHybrid 5",
+      "slug": "activehybrid-5"
+    },
+    {
+      "id": 2300,
+      "name": "X1",
+      "slug": "x1"
+    },
+    {
+      "id": 2350,
+      "name": "R 1150 GS",
+      "slug": "r-1150-gs"
+    },
+    {
+      "id": 2351,
+      "name": "R 1200 S",
+      "slug": "r-1200-s"
+    },
+    {
+      "id": 2352,
+      "name": "R 1200 ST",
+      "slug": "r-1200-st"
+    },
+    {
+      "id": 2353,
+      "name": "K 1200 R",
+      "slug": "k-1200-r"
+    },
+    {
+      "id": 2354,
+      "name": "K 1200 S",
+      "slug": "k-1200-s"
+    },
+    {
+      "id": 2355,
+      "name": "K 1200 LT",
+      "slug": "k-1200-lt"
+    },
+    {
+      "id": 2359,
+      "name": "K 1200 GT",
+      "slug": "k-1200-gt"
+    },
+    {
+      "id": 2360,
+      "name": "R 1150 R",
+      "slug": "r-1150-r"
+    },
+    {
+      "id": 2361,
+      "name": "R 850 R",
+      "slug": "r-850-r"
+    },
+    {
+      "id": 2376,
+      "name": "535xi",
+      "slug": "535xi"
+    },
+    {
+      "id": 2377,
+      "name": "328xi",
+      "slug": "328xi"
+    },
+    {
+      "id": 2378,
+      "name": "335xi",
+      "slug": "335xi"
+    },
+    {
+      "id": 2584,
+      "name": "525i",
+      "slug": "525i"
+    },
+    {
+      "id": 2585,
+      "name": "530i",
+      "slug": "530i"
+    },
+    {
+      "id": 2586,
+      "name": "530xi",
+      "slug": "530xi"
+    },
+    {
+      "id": 2587,
+      "name": "525xi",
+      "slug": "525xi"
+    },
+    {
+      "id": 2762,
+      "name": "325Ci",
+      "slug": "325ci"
+    },
+    {
+      "id": 2763,
+      "name": "330Ci",
+      "slug": "330ci"
+    },
+    {
+      "id": 2764,
+      "name": "325i",
+      "slug": "325i"
+    },
+    {
+      "id": 2765,
+      "name": "325xi",
+      "slug": "325xi"
+    },
+    {
+      "id": 2777,
+      "name": "330i",
+      "slug": "330i"
+    },
+    {
+      "id": 2778,
+      "name": "330xi",
+      "slug": "330xi"
+    },
+    {
+      "id": 2804,
+      "name": "760i",
+      "slug": "760i"
+    },
+    {
+      "id": 3051,
+      "name": "545i",
+      "slug": "545i"
+    },
+    {
+      "id": 3052,
+      "name": "645Ci",
+      "slug": "645ci"
+    },
+    {
+      "id": 3054,
+      "name": "745i",
+      "slug": "745i"
+    },
+    {
+      "id": 3055,
+      "name": "745Li",
+      "slug": "745li"
+    },
+    {
+      "id": 5094,
+      "name": "K 1100 RS",
+      "slug": "k-1100-rs"
+    },
+    {
+      "id": 5095,
+      "name": "K75",
+      "slug": "k75"
+    },
+    {
+      "id": 5096,
+      "name": "K75S",
+      "slug": "k75s"
+    },
+    {
+      "id": 5097,
+      "name": "K75RT",
+      "slug": "k75rt"
+    },
+    {
+      "id": 5098,
+      "name": "K 1100 LT",
+      "slug": "k-1100-lt"
+    },
+    {
+      "id": 5099,
+      "name": "R 100",
+      "slug": "r-100"
+    },
+    {
+      "id": 5100,
+      "name": "R 100 R",
+      "slug": "r-100-r"
+    },
+    {
+      "id": 5101,
+      "name": "R 100 RT",
+      "slug": "r-100-rt"
+    },
+    {
+      "id": 5102,
+      "name": "R 100 GS",
+      "slug": "r-100-gs"
+    },
+    {
+      "id": 5104,
+      "name": "R 1100 R",
+      "slug": "r-1100-r"
+    },
+    {
+      "id": 5105,
+      "name": "R 1100 RS",
+      "slug": "r-1100-rs"
+    },
+    {
+      "id": 5106,
+      "name": "R 1100 GS",
+      "slug": "r-1100-gs"
+    },
+    {
+      "id": 5108,
+      "name": "F 650",
+      "slug": "f-650"
+    },
+    {
+      "id": 5109,
+      "name": "F 650 S",
+      "slug": "f-650-s"
+    },
+    {
+      "id": 5110,
+      "name": "R 1100 RT",
+      "slug": "r-1100-rt"
+    },
+    {
+      "id": 5111,
+      "name": "K 1200 RS",
+      "slug": "k-1200-rs"
+    },
+    {
+      "id": 5112,
+      "name": "R 1200 C",
+      "slug": "r-1200-c"
+    },
+    {
+      "id": 5132,
+      "name": "F 650 CS",
+      "slug": "f-650-cs"
+    },
+    {
+      "id": 5136,
+      "name": "R 1100 S",
+      "slug": "r-1100-s"
+    },
+    {
+      "id": 5137,
+      "name": "R 1150 RS",
+      "slug": "r-1150-rs"
+    },
+    {
+      "id": 5138,
+      "name": "R 1150 RT",
+      "slug": "r-1150-rt"
+    },
+    {
+      "id": 5139,
+      "name": "R 1200 CL",
+      "slug": "r-1200-cl"
+    },
+    {
+      "id": 5178,
+      "name": "318i",
+      "slug": "318i"
+    },
+    {
+      "id": 5185,
+      "name": "318iS",
+      "slug": "318is"
+    },
+    {
+      "id": 5186,
+      "name": "318iC",
+      "slug": "318ic"
+    },
+    {
+      "id": 5187,
+      "name": "325iS",
+      "slug": "325is"
+    },
+    {
+      "id": 5190,
+      "name": "325iC",
+      "slug": "325ic"
+    },
+    {
+      "id": 5195,
+      "name": "540i",
+      "slug": "540i"
+    },
+    {
+      "id": 5198,
+      "name": "840Ci",
+      "slug": "840ci"
+    },
+    {
+      "id": 5199,
+      "name": "850Ci",
+      "slug": "850ci"
+    },
+    {
+      "id": 5200,
+      "name": "850CSi",
+      "slug": "850csi"
+    },
+    {
+      "id": 5217,
+      "name": "318ti",
+      "slug": "318ti"
+    },
+    {
+      "id": 5237,
+      "name": "328iC",
+      "slug": "328ic"
+    },
+    {
+      "id": 5238,
+      "name": "328iS",
+      "slug": "328is"
+    },
+    {
+      "id": 5239,
+      "name": "Z3",
+      "slug": "z3"
+    },
+    {
+      "id": 5253,
+      "name": "323i",
+      "slug": "323i"
+    },
+    {
+      "id": 5254,
+      "name": "323is",
+      "slug": "323is"
+    },
+    {
+      "id": 5255,
+      "name": "323iC",
+      "slug": "323ic"
+    },
+    {
+      "id": 5324,
+      "name": "Z8",
+      "slug": "z8"
+    },
+    {
+      "id": 5343,
+      "name": "525iA",
+      "slug": "525ia"
+    },
+    {
+      "id": 5347,
+      "name": "530iA",
+      "slug": "530ia"
+    },
+    {
+      "id": 5348,
+      "name": "540iA",
+      "slug": "540ia"
+    },
+    {
+      "id": 5355,
+      "name": "Alpina",
+      "slug": "alpina"
+    },
+    {
+      "id": 5384,
+      "name": "645i",
+      "slug": "645i"
+    },
+    {
+      "id": 5992,
+      "name": "X4",
+      "slug": "x4"
+    },
+    {
+      "id": 9253,
+      "name": "335",
+      "slug": "335"
+    },
+    {
+      "id": 9452,
+      "name": "740iL",
+      "slug": "740il"
+    },
+    {
+      "id": 9453,
+      "name": "750iL",
+      "slug": "750il"
+    },
+    {
+      "id": 9459,
+      "name": "M3Ci",
+      "slug": "m3ci"
+    },
+    {
+      "id": 9567,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 9568,
+      "name": "340i",
+      "slug": "340i"
+    },
+    {
+      "id": 9569,
+      "name": "330e",
+      "slug": "330e"
+    },
+    {
+      "id": 9570,
+      "name": "M4",
+      "slug": "m4"
+    },
+    {
+      "id": 10045,
+      "name": "S 1000 XR",
+      "slug": "s-1000-xr"
+    },
+    {
+      "id": 10046,
+      "name": "R 1200 RS",
+      "slug": "r-1200-rs"
+    },
+    {
+      "id": 10047,
+      "name": "C 650",
+      "slug": "c-650"
+    },
+    {
+      "id": 10587,
+      "name": "328Ci",
+      "slug": "328ci"
+    },
+    {
+      "id": 13375,
+      "name": "R 100 GSPD",
+      "slug": "r-100-gspd"
+    },
+    {
+      "id": 13425,
+      "name": "735i",
+      "slug": "735i"
+    },
+    {
+      "id": 13426,
+      "name": "735iL",
+      "slug": "735il"
+    },
+    {
+      "id": 13427,
+      "name": "850i",
+      "slug": "850i"
+    },
+    {
+      "id": 13429,
+      "name": "325ix",
+      "slug": "325ix"
+    },
+    {
+      "id": 13431,
+      "name": "325/325e",
+      "slug": "325-325e"
+    },
+    {
+      "id": 13437,
+      "name": "635CSi",
+      "slug": "635csi"
+    },
+    {
+      "id": 13438,
+      "name": "535i/535is",
+      "slug": "535i-535is"
+    },
+    {
+      "id": 13439,
+      "name": "L7",
+      "slug": "l7"
+    },
+    {
+      "id": 13442,
+      "name": "524td",
+      "slug": "524td"
+    },
+    {
+      "id": 13448,
+      "name": "528e",
+      "slug": "528e"
+    },
+    {
+      "id": 13459,
+      "name": "325i/325is",
+      "slug": "325i-325is"
+    },
+    {
+      "id": 13825,
+      "name": "230i",
+      "slug": "230i"
+    },
+    {
+      "id": 13826,
+      "name": "M240i",
+      "slug": "m240i"
+    },
+    {
+      "id": 13827,
+      "name": "430i",
+      "slug": "430i"
+    },
+    {
+      "id": 13828,
+      "name": "440i",
+      "slug": "440i"
+    },
+    {
+      "id": 13834,
+      "name": "B7",
+      "slug": "b7"
+    },
+    {
+      "id": 13835,
+      "name": "740e",
+      "slug": "740e"
+    },
+    {
+      "id": 13868,
+      "name": "750i, Alpina B7",
+      "slug": "750i-alpina-b7"
+    },
+    {
+      "id": 14503,
+      "name": "533i",
+      "slug": "533i"
+    },
+    {
+      "id": 14504,
+      "name": "633 csi",
+      "slug": "633-csi"
+    },
+    {
+      "id": 14505,
+      "name": "733i",
+      "slug": "733i"
+    },
+    {
+      "id": 14578,
+      "name": "R 100 RS",
+      "slug": "r-100-rs"
+    },
+    {
+      "id": 14579,
+      "name": "K 100 LT",
+      "slug": "k-100-lt"
+    },
+    {
+      "id": 14580,
+      "name": "K 100 RS",
+      "slug": "k-100-rs"
+    },
+    {
+      "id": 14581,
+      "name": "K1",
+      "slug": "k1"
+    },
+    {
+      "id": 14583,
+      "name": "K100",
+      "slug": "k100"
+    },
+    {
+      "id": 14584,
+      "name": "K 100 RT",
+      "slug": "k-100-rt"
+    },
+    {
+      "id": 14585,
+      "name": "R 65",
+      "slug": "r-65"
+    },
+    {
+      "id": 14586,
+      "name": "R 80",
+      "slug": "r-80"
+    },
+    {
+      "id": 14587,
+      "name": "R 80 RT",
+      "slug": "r-80-rt"
+    },
+    {
+      "id": 14588,
+      "name": "R 80 GS",
+      "slug": "r-80-gs"
+    },
+    {
+      "id": 14589,
+      "name": "R 65 LS",
+      "slug": "r-65-ls"
+    },
+    {
+      "id": 14590,
+      "name": "R 80 ST",
+      "slug": "r-80-st"
+    },
+    {
+      "id": 14829,
+      "name": "R 100 CS",
+      "slug": "r-100-cs"
+    },
+    {
+      "id": 19172,
+      "name": "730i",
+      "slug": "730i"
+    },
+    {
+      "id": 20811,
+      "name": "540d",
+      "slug": "540d"
+    },
+    {
+      "id": 20813,
+      "name": "530e",
+      "slug": "530e"
+    },
+    {
+      "id": 20814,
+      "name": "M550i",
+      "slug": "m550i"
+    },
+    {
+      "id": 20815,
+      "name": "M760i",
+      "slug": "m760i"
+    },
+    {
+      "id": 21787,
+      "name": "650i, Alpina B6",
+      "slug": "650i-alpina-b6"
+    },
+    {
+      "id": 21788,
+      "name": "750Li, Alpina B7",
+      "slug": "750li-alpina-b7"
+    },
+    {
+      "id": 21790,
+      "name": "750Lxi, Alpina B7",
+      "slug": "750lxi-alpina-b7"
+    },
+    {
+      "id": 21791,
+      "name": "750xi, Alpina B7",
+      "slug": "750xi-alpina-b7"
+    },
+    {
+      "id": 21792,
+      "name": "750i, B7",
+      "slug": "750i-b7"
+    },
+    {
+      "id": 21793,
+      "name": "650i, B6",
+      "slug": "650i-b6"
+    },
+    {
+      "id": 24940,
+      "name": "X2",
+      "slug": "x2"
+    },
+    {
+      "id": 24944,
+      "name": "640xi",
+      "slug": "640xi"
+    },
+    {
+      "id": 25884,
+      "name": "X7",
+      "slug": "x7"
+    },
+    {
+      "id": 26481,
+      "name": "M340i",
+      "slug": "m340i"
+    },
+    {
+      "id": 26482,
+      "name": "745e",
+      "slug": "745e"
+    },
+    {
+      "id": 26483,
+      "name": "840i",
+      "slug": "840i"
+    },
+    {
+      "id": 26484,
+      "name": "M850i",
+      "slug": "m850i"
+    },
+    {
+      "id": 26485,
+      "name": "M8",
+      "slug": "m8"
+    },
+    {
+      "id": 26611,
+      "name": "G 310 R",
+      "slug": "g-310-r"
+    },
+    {
+      "id": 26612,
+      "name": "G 310 GS",
+      "slug": "g-310-gs"
+    },
+    {
+      "id": 26613,
+      "name": "C 400 GT",
+      "slug": "c-400-gt"
+    },
+    {
+      "id": 26614,
+      "name": "C 400 X",
+      "slug": "c-400-x"
+    },
+    {
+      "id": 26617,
+      "name": "F 750 GS",
+      "slug": "f-750-gs"
+    },
+    {
+      "id": 26618,
+      "name": "F 850 GS",
+      "slug": "f-850-gs"
+    },
+    {
+      "id": 26625,
+      "name": "R 1250 GS",
+      "slug": "r-1250-gs"
+    },
+    {
+      "id": 26626,
+      "name": "R 1250 RT",
+      "slug": "r-1250-rt"
+    },
+    {
+      "id": 26628,
+      "name": "R 1250 R",
+      "slug": "r-1250-r"
+    },
+    {
+      "id": 26629,
+      "name": "R 1250 RS",
+      "slug": "r-1250-rs"
+    },
+    {
+      "id": 26636,
+      "name": "K 1600 B",
+      "slug": "k-1600-b"
+    },
+    {
+      "id": 26637,
+      "name": "C Evolution",
+      "slug": "c-evolution"
+    },
+    {
+      "id": 26851,
+      "name": "G 650",
+      "slug": "g-650"
+    },
+    {
+      "id": 27296,
+      "name": "F 900",
+      "slug": "f-900"
+    },
+    {
+      "id": 28092,
+      "name": "R 18 Classic",
+      "slug": "r-18-classic"
+    },
+    {
+      "id": 28093,
+      "name": "R 18",
+      "slug": "r-18"
+    },
+    {
+      "id": 28100,
+      "name": "M440i",
+      "slug": "m440i"
+    },
+    {
+      "id": 29050,
+      "name": "M760Li",
+      "slug": "m760li"
+    },
+    {
+      "id": 29051,
+      "name": "745Le",
+      "slug": "745le"
+    },
+    {
+      "id": 29435,
+      "name": "CE 04",
+      "slug": "ce-04"
+    },
+    {
+      "id": 29436,
+      "name": "M 1000",
+      "slug": "m-1000"
+    },
+    {
+      "id": 29578,
+      "name": "iX",
+      "slug": "ix"
+    },
+    {
+      "id": 29579,
+      "name": "i4",
+      "slug": "i4"
+    },
+    {
+      "id": 30512,
+      "name": "i7",
+      "slug": "i7"
+    },
+    {
+      "id": 30516,
+      "name": "XM",
+      "slug": "xm"
+    },
+    {
+      "id": 31534,
+      "name": "ActiveHybrid 7",
+      "slug": "activehybrid-7"
+    },
+    {
+      "id": 31653,
+      "name": "Alpina B8",
+      "slug": "alpina-b8"
+    },
+    {
+      "id": 32327,
+      "name": "750e",
+      "slug": "750e"
+    },
+    {
+      "id": 32328,
+      "name": "i5",
+      "slug": "i5"
+    },
+    {
+      "id": 33564,
+      "name": "CE 02",
+      "slug": "ce-02"
+    },
+    {
+      "id": 33565,
+      "name": "R 18 Roctane",
+      "slug": "r-18-roctane"
+    },
+    {
+      "id": 33566,
+      "name": "R 18 B",
+      "slug": "r-18-b"
+    },
+    {
+      "id": 33567,
+      "name": "R 18 Transcontinental",
+      "slug": "r-18-transcontinental"
+    },
+    {
+      "id": 33568,
+      "name": "F 900 GS",
+      "slug": "f-900-gs"
+    },
+    {
+      "id": 33569,
+      "name": "F 900 GS Adventure",
+      "slug": "f-900-gs-adventure"
+    },
+    {
+      "id": 33570,
+      "name": "F 900 R",
+      "slug": "f-900-r"
+    },
+    {
+      "id": 33571,
+      "name": "F 900 XR",
+      "slug": "f-900-xr"
+    },
+    {
+      "id": 33572,
+      "name": "M 1000 XR",
+      "slug": "m-1000-xr"
+    },
+    {
+      "id": 33573,
+      "name": "M 1000 R",
+      "slug": "m-1000-r"
+    },
+    {
+      "id": 33574,
+      "name": "M 1000 RR",
+      "slug": "m-1000-rr"
+    },
+    {
+      "id": 33575,
+      "name": "R 1250 GS Adventure",
+      "slug": "r-1250-gs-adventure"
+    },
+    {
+      "id": 33576,
+      "name": "R 1300 GS",
+      "slug": "r-1300-gs"
+    },
+    {
+      "id": 33577,
+      "name": "R 12",
+      "slug": "r-12"
+    },
+    {
+      "id": 33578,
+      "name": "R 12 nineT",
+      "slug": "r-12-ninet"
+    },
+    {
+      "id": 33706,
+      "name": "325/325eS",
+      "slug": "325-325es"
+    },
+    {
+      "id": 34628,
+      "name": "550e",
+      "slug": "550e"
+    },
+    {
+      "id": 35419,
+      "name": "F 900 GS-P",
+      "slug": "f-900-gs-p"
+    },
+    {
+      "id": 35420,
+      "name": "R 1300 GS Adventure",
+      "slug": "r-1300-gs-adventure"
+    },
+    {
+      "id": 35528,
+      "name": "228",
+      "slug": "228"
+    },
+    {
+      "id": 36379,
+      "name": "M235",
+      "slug": "m235"
+    },
+    {
+      "id": 36591,
+      "name": "R 1300 RT",
+      "slug": "r-1300-rt"
+    },
+    {
+      "id": 36592,
+      "name": "R 1300 R",
+      "slug": "r-1300-r"
+    },
+    {
+      "id": 36593,
+      "name": "R 1300 RS",
+      "slug": "r-1300-rs"
+    },
+    {
+      "id": 36594,
+      "name": "R 12 G/S",
+      "slug": "r-12-g-s"
+    },
+    {
+      "id": 38515,
+      "name": "F 450 GS",
+      "slug": "f-450-gs"
+    },
+    {
+      "id": 38516,
+      "name": "M 1000 RS",
+      "slug": "m-1000-rs"
+    }
+  ]
+}

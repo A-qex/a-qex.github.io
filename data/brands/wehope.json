@@ -1,0 +1,13 @@
+{
+  "id": 11782,
+  "name": "WEHOPE",
+  "slug": "wehope",
+  "logo": "logos/wehope.svg",
+  "models": [
+    {
+      "id": 30423,
+      "name": "Wehope",
+      "slug": "wehope"
+    }
+  ]
+}

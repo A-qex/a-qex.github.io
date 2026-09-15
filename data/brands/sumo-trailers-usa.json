@@ -1,0 +1,13 @@
+{
+  "id": 12221,
+  "name": "SUMO TRAILERS USA",
+  "slug": "sumo-trailers-usa",
+  "logo": "logos/sumo-trailers-usa.svg",
+  "models": [
+    {
+      "id": 31858,
+      "name": "Sumo Trailers USA",
+      "slug": "sumo-trailers-usa"
+    }
+  ]
+}

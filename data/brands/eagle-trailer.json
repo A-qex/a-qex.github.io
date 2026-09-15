@@ -1,0 +1,98 @@
+{
+  "id": 7339,
+  "name": "EAGLE TRAILER",
+  "slug": "eagle-trailer",
+  "logo": "logos/eagle-trailer.svg",
+  "models": [
+    {
+      "id": 4660,
+      "name": "Eagle Trailer CO., INC",
+      "slug": "eagle-trailer-co-inc"
+    },
+    {
+      "id": 4663,
+      "name": "Eagle Trailer Manufacturing",
+      "slug": "eagle-trailer-manufacturing"
+    },
+    {
+      "id": 4672,
+      "name": "Eagle Trailer Sales",
+      "slug": "eagle-trailer-sales"
+    },
+    {
+      "id": 5058,
+      "name": "American Eagle Trailers, Inc.",
+      "slug": "american-eagle-trailers-inc"
+    },
+    {
+      "id": 8942,
+      "name": "Iron Eagle Trailers, Inc.",
+      "slug": "iron-eagle-trailers-inc"
+    },
+    {
+      "id": 12173,
+      "name": "Eagle Trailers",
+      "slug": "eagle-trailers"
+    },
+    {
+      "id": 13013,
+      "name": "Eagle Trailers LLC",
+      "slug": "eagle-trailers-llc"
+    },
+    {
+      "id": 17125,
+      "name": "Eagle Trailers Inc",
+      "slug": "eagle-trailers-inc"
+    },
+    {
+      "id": 19682,
+      "name": "Spirit",
+      "slug": "spirit"
+    },
+    {
+      "id": 19683,
+      "name": "Special Edition",
+      "slug": "special-edition"
+    },
+    {
+      "id": 19684,
+      "name": "Premier",
+      "slug": "premier"
+    },
+    {
+      "id": 19685,
+      "name": "Marlin",
+      "slug": "marlin"
+    },
+    {
+      "id": 19686,
+      "name": "Motorcyle",
+      "slug": "motorcyle"
+    },
+    {
+      "id": 21444,
+      "name": "American Eagle",
+      "slug": "american-eagle"
+    },
+    {
+      "id": 22101,
+      "name": "Eagle Trailers Mfg",
+      "slug": "eagle-trailers-mfg"
+    },
+    {
+      "id": 23502,
+      "name": "Golden Eagle Trailer Manufacturing & Welding Works",
+      "slug": "golden-eagle-trailer-manufacturing-welding-works"
+    },
+    {
+      "id": 29477,
+      "name": "Fearless Eagle Trailers",
+      "slug": "fearless-eagle-trailers"
+    },
+    {
+      "id": 37553,
+      "name": "Twin Eagle Trailers",
+      "slug": "twin-eagle-trailers"
+    }
+  ]
+}

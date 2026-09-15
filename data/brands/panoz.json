@@ -1,0 +1,13 @@
+{
+  "id": 4220,
+  "name": "PANOZ",
+  "slug": "panoz",
+  "logo": "logos/panoz.svg",
+  "models": [
+    {
+      "id": 8985,
+      "name": "Panoz Roadster",
+      "slug": "panoz-roadster"
+    }
+  ]
+}

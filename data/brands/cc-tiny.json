@@ -1,0 +1,13 @@
+{
+  "id": 10813,
+  "name": "CC TINY",
+  "slug": "cc-tiny",
+  "logo": "logos/cc-tiny.svg",
+  "models": [
+    {
+      "id": 28348,
+      "name": "CC Tiny",
+      "slug": "cc-tiny"
+    }
+  ]
+}

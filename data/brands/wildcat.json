@@ -1,0 +1,53 @@
+{
+  "id": 3847,
+  "name": "WILDCAT",
+  "slug": "wildcat",
+  "logo": "logos/wildcat.svg",
+  "models": [
+    {
+      "id": 8398,
+      "name": "Wildcat",
+      "slug": "wildcat"
+    },
+    {
+      "id": 17845,
+      "name": "WILDCAT MOTORCYCLES",
+      "slug": "wildcat-motorcycles"
+    },
+    {
+      "id": 19608,
+      "name": "WILDCAT TRAILER CO",
+      "slug": "wildcat-trailer-co"
+    },
+    {
+      "id": 33265,
+      "name": "Wildcat Cable Solutions",
+      "slug": "wildcat-cable-solutions"
+    },
+    {
+      "id": 36158,
+      "name": "510 Cougar",
+      "slug": "510-cougar"
+    },
+    {
+      "id": 36159,
+      "name": "510LT Cougar",
+      "slug": "510lt-cougar"
+    },
+    {
+      "id": 36160,
+      "name": "516 Cougar",
+      "slug": "516-cougar"
+    },
+    {
+      "id": 36161,
+      "name": "521 Cougar",
+      "slug": "521-cougar"
+    },
+    {
+      "id": 36162,
+      "name": "626 Cougar",
+      "slug": "626-cougar"
+    }
+  ]
+}

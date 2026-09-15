@@ -1,0 +1,13 @@
+{
+  "id": 9164,
+  "name": "B & L TRAILER MANUFACTURER",
+  "slug": "b-l-trailer-manufacturer",
+  "logo": "logos/b-l-trailer-manufacturer.svg",
+  "models": [
+    {
+      "id": 23400,
+      "name": "B & L Trailer Manufacturer",
+      "slug": "b-l-trailer-manufacturer"
+    }
+  ]
+}

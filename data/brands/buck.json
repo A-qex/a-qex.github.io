@@ -1,0 +1,83 @@
+{
+  "id": 9880,
+  "name": "BUCK",
+  "slug": "buck",
+  "logo": "logos/buck.svg",
+  "models": [
+    {
+      "id": 4365,
+      "name": "Buck Dandy",
+      "slug": "buck-dandy"
+    },
+    {
+      "id": 4368,
+      "name": "Buckeye Fire",
+      "slug": "buckeye-fire"
+    },
+    {
+      "id": 4478,
+      "name": "Buckner Trailers",
+      "slug": "buckner-trailers"
+    },
+    {
+      "id": 17670,
+      "name": "NEW BUCK CORPORATION",
+      "slug": "new-buck-corporation"
+    },
+    {
+      "id": 20286,
+      "name": "BUCKBILT TRAILERS, INC.",
+      "slug": "buckbilt-trailers-inc"
+    },
+    {
+      "id": 21511,
+      "name": "Buckeye Trailer Mfg. Co.",
+      "slug": "buckeye-trailer-mfg-co"
+    },
+    {
+      "id": 23002,
+      "name": "Buckeye Carriage",
+      "slug": "buckeye-carriage"
+    },
+    {
+      "id": 25408,
+      "name": "Buck Utility Trailers",
+      "slug": "buck-utility-trailers"
+    },
+    {
+      "id": 26515,
+      "name": "Buckeye Truck Equipment Inc.",
+      "slug": "buckeye-truck-equipment-inc"
+    },
+    {
+      "id": 28172,
+      "name": "BUCKSHOT MFG",
+      "slug": "buckshot-mfg"
+    },
+    {
+      "id": 29990,
+      "name": "Buckeye",
+      "slug": "buckeye"
+    },
+    {
+      "id": 30642,
+      "name": "BUCKSTOP TRUCKWARE, INC",
+      "slug": "buckstop-truckware-inc"
+    },
+    {
+      "id": 31363,
+      "name": "Buckwild",
+      "slug": "buckwild"
+    },
+    {
+      "id": 31941,
+      "name": "Arbuckle's Homes To Go Inc",
+      "slug": "arbuckle-s-homes-to-go-inc"
+    },
+    {
+      "id": 38306,
+      "name": "Buckshot Trailers",
+      "slug": "buckshot-trailers"
+    }
+  ]
+}

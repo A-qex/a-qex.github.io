@@ -1,0 +1,13 @@
+{
+  "id": 1286,
+  "name": "AIRTRONICS METAL PRODUCTS",
+  "slug": "airtronics-metal-products",
+  "logo": "logos/airtronics-metal-products.svg",
+  "models": [
+    {
+      "id": 4611,
+      "name": "Airtronics Metal Products",
+      "slug": "airtronics-metal-products"
+    }
+  ]
+}

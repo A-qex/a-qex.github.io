@@ -1,0 +1,13 @@
+{
+  "id": 5421,
+  "name": "BTM",
+  "slug": "btm",
+  "logo": "logos/btm.svg",
+  "models": [
+    {
+      "id": 13989,
+      "name": "BENCHMARK TOOL & MACHINE INC",
+      "slug": "benchmark-tool-machine-inc"
+    }
+  ]
+}

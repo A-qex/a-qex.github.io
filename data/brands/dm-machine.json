@@ -1,0 +1,13 @@
+{
+  "id": 1593,
+  "name": "DM MACHINE",
+  "slug": "dm-machine",
+  "logo": "logos/dm-machine.svg",
+  "models": [
+    {
+      "id": 4996,
+      "name": "DM Machine",
+      "slug": "dm-machine"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 785,
+  "name": "ADDCO",
+  "slug": "addco",
+  "logo": "logos/addco.svg",
+  "models": [
+    {
+      "id": 3952,
+      "name": "Addco",
+      "slug": "addco"
+    }
+  ]
+}

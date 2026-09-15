@@ -1,0 +1,18 @@
+{
+  "id": 7162,
+  "name": "COWBOY COACHES",
+  "slug": "cowboy-coaches",
+  "logo": "logos/cowboy-coaches.svg",
+  "models": [
+    {
+      "id": 19170,
+      "name": "Gooseneck Trailer",
+      "slug": "gooseneck-trailer"
+    },
+    {
+      "id": 19551,
+      "name": "Tag Trailer",
+      "slug": "tag-trailer"
+    }
+  ]
+}

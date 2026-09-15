@@ -1,0 +1,13 @@
+{
+  "id": 6072,
+  "name": "TRAILMOBILE",
+  "slug": "trailmobile",
+  "logo": "logos/trailmobile.svg",
+  "models": [
+    {
+      "id": 15904,
+      "name": "Trailmobile Trailer",
+      "slug": "trailmobile-trailer"
+    }
+  ]
+}

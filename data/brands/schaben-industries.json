@@ -1,0 +1,13 @@
+{
+  "id": 1013,
+  "name": "SCHABEN INDUSTRIES",
+  "slug": "schaben-industries",
+  "logo": "logos/schaben-industries.svg",
+  "models": [
+    {
+      "id": 4244,
+      "name": "Schaben Industries",
+      "slug": "schaben-industries"
+    }
+  ]
+}

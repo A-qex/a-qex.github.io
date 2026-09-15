@@ -1,0 +1,13 @@
+{
+  "id": 1682,
+  "name": "CLASSIC TRAILERS SD",
+  "slug": "classic-trailers-sd",
+  "logo": "logos/classic-trailers-sd.svg",
+  "models": [
+    {
+      "id": 5090,
+      "name": "CLASSIC TRAILERS SD",
+      "slug": "classic-trailers-sd"
+    }
+  ]
+}

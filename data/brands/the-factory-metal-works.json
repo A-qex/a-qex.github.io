@@ -1,0 +1,23 @@
+{
+  "id": 3347,
+  "name": "THE FACTORY METAL WORKS",
+  "slug": "the-factory-metal-works",
+  "logo": "logos/the-factory-metal-works.svg",
+  "models": [
+    {
+      "id": 7539,
+      "name": "The Factory Metal Works Trailer",
+      "slug": "the-factory-metal-works-trailer"
+    },
+    {
+      "id": 7541,
+      "name": "Tour",
+      "slug": "tour"
+    },
+    {
+      "id": 7545,
+      "name": "Base",
+      "slug": "base"
+    }
+  ]
+}

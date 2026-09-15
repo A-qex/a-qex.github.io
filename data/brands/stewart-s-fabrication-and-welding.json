@@ -1,0 +1,13 @@
+{
+  "id": 3663,
+  "name": "STEWART'S FABRICATION AND WELDING",
+  "slug": "stewart-s-fabrication-and-welding",
+  "logo": "logos/stewart-s-fabrication-and-welding.svg",
+  "models": [
+    {
+      "id": 8061,
+      "name": "Stewart's Fabrication and Welding",
+      "slug": "stewart-s-fabrication-and-welding"
+    }
+  ]
+}

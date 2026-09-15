@@ -1,0 +1,38 @@
+{
+  "id": 1037,
+  "name": "ELECTRIC VEHICLES INTERNATIONAL",
+  "slug": "electric-vehicles-international",
+  "logo": "logos/electric-vehicles-international.svg",
+  "models": [
+    {
+      "id": 12282,
+      "name": "Freightliner M2",
+      "slug": "freightliner-m2"
+    },
+    {
+      "id": 12283,
+      "name": "FCCC MT45",
+      "slug": "fccc-mt45"
+    },
+    {
+      "id": 12284,
+      "name": "FCCC MT55",
+      "slug": "fccc-mt55"
+    },
+    {
+      "id": 12285,
+      "name": "Ford F350",
+      "slug": "ford-f350"
+    },
+    {
+      "id": 12286,
+      "name": "Ford F450",
+      "slug": "ford-f450"
+    },
+    {
+      "id": 12287,
+      "name": "LSV",
+      "slug": "lsv"
+    }
+  ]
+}

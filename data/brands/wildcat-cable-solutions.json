@@ -1,0 +1,13 @@
+{
+  "id": 12694,
+  "name": "WILDCAT CABLE SOLUTIONS",
+  "slug": "wildcat-cable-solutions",
+  "logo": "logos/wildcat-cable-solutions.svg",
+  "models": [
+    {
+      "id": 33265,
+      "name": "Wildcat Cable Solutions",
+      "slug": "wildcat-cable-solutions"
+    }
+  ]
+}

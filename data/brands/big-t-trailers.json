@@ -1,0 +1,13 @@
+{
+  "id": 8658,
+  "name": "BIG \"T\" TRAILERS",
+  "slug": "big-t-trailers",
+  "logo": "logos/big-t-trailers.svg",
+  "models": [
+    {
+      "id": 22709,
+      "name": "Big \"T\" Trailers",
+      "slug": "big-t-trailers"
+    }
+  ]
+}

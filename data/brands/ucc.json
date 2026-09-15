@@ -1,0 +1,48 @@
+{
+  "id": 6069,
+  "name": "UCC",
+  "slug": "ucc",
+  "logo": "logos/ucc.svg",
+  "models": [
+    {
+      "id": 15899,
+      "name": "427",
+      "slug": "427"
+    },
+    {
+      "id": 15900,
+      "name": "32",
+      "slug": "32"
+    },
+    {
+      "id": 15901,
+      "name": "53",
+      "slug": "53"
+    },
+    {
+      "id": 18654,
+      "name": "CONSTRUCCIONES INDUSTRIALES EL-AR, S.A. DE C.V.",
+      "slug": "construcciones-industriales-el-ar-s-a-de-c-v"
+    },
+    {
+      "id": 19259,
+      "name": "CLASSIC (Buccaneer from SSR Motorsports)",
+      "slug": "classic-buccaneer-from-ssr-motorsports"
+    },
+    {
+      "id": 19260,
+      "name": "CAFE (Buccaneer from SSR Motorsports)",
+      "slug": "cafe-buccaneer-from-ssr-motorsports"
+    },
+    {
+      "id": 19261,
+      "name": "Buccaneer (Longjia)",
+      "slug": "buccaneer-longjia"
+    },
+    {
+      "id": 21249,
+      "name": "Verucci Motorcycles LLC",
+      "slug": "verucci-motorcycles-llc"
+    }
+  ]
+}

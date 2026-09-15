@@ -1,0 +1,18 @@
+{
+  "id": 13756,
+  "name": "AXIOS",
+  "slug": "axios",
+  "logo": "logos/axios.svg",
+  "models": [
+    {
+      "id": 36836,
+      "name": "Arion",
+      "slug": "arion"
+    },
+    {
+      "id": 36837,
+      "name": "Eclipse",
+      "slug": "eclipse"
+    }
+  ]
+}

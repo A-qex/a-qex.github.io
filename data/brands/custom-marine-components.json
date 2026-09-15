@@ -1,0 +1,13 @@
+{
+  "id": 651,
+  "name": "CUSTOM MARINE COMPONENTS",
+  "slug": "custom-marine-components",
+  "logo": "logos/custom-marine-components.svg",
+  "models": [
+    {
+      "id": 3725,
+      "name": "Custom Marine Components",
+      "slug": "custom-marine-components"
+    }
+  ]
+}

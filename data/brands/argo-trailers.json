@@ -1,0 +1,98 @@
+{
+  "id": 5128,
+  "name": "ARGO TRAILERS",
+  "slug": "argo-trailers",
+  "logo": "logos/argo-trailers.svg",
+  "models": [
+    {
+      "id": 10599,
+      "name": "Empire Cargo Trailers",
+      "slug": "empire-cargo-trailers"
+    },
+    {
+      "id": 12711,
+      "name": "DEEP SOUTH CARGO TRAILERS LLC",
+      "slug": "deep-south-cargo-trailers-llc"
+    },
+    {
+      "id": 12845,
+      "name": "ARGO Trailers",
+      "slug": "argo-trailers"
+    },
+    {
+      "id": 17770,
+      "name": "Aluminum Cargo Trailers Inc",
+      "slug": "aluminum-cargo-trailers-inc"
+    },
+    {
+      "id": 17967,
+      "name": "Arch Cargo Trailers",
+      "slug": "arch-cargo-trailers"
+    },
+    {
+      "id": 19528,
+      "name": "WOW CARGO TRAILERS LLC",
+      "slug": "wow-cargo-trailers-llc"
+    },
+    {
+      "id": 20493,
+      "name": "Discovery Cargo Trailers, Inc.",
+      "slug": "discovery-cargo-trailers-inc"
+    },
+    {
+      "id": 27322,
+      "name": "ITI Cargo Trailers",
+      "slug": "iti-cargo-trailers"
+    },
+    {
+      "id": 28223,
+      "name": "Maximum Cargo Trailers",
+      "slug": "maximum-cargo-trailers"
+    },
+    {
+      "id": 28990,
+      "name": "ARMOR CARGO TRAILERS, LLC",
+      "slug": "armor-cargo-trailers-llc"
+    },
+    {
+      "id": 29446,
+      "name": "Elite Cargo Trailers",
+      "slug": "elite-cargo-trailers"
+    },
+    {
+      "id": 29529,
+      "name": "Titanium Cargo Trailers",
+      "slug": "titanium-cargo-trailers"
+    },
+    {
+      "id": 29646,
+      "name": "Argo Trailers GA",
+      "slug": "argo-trailers-ga"
+    },
+    {
+      "id": 30186,
+      "name": "A&R Economy Cargo Trailers",
+      "slug": "a-r-economy-cargo-trailers"
+    },
+    {
+      "id": 30746,
+      "name": "Alpha Cargo Trailers LLC",
+      "slug": "alpha-cargo-trailers-llc"
+    },
+    {
+      "id": 31476,
+      "name": "WARE CARGO TRAILERS",
+      "slug": "ware-cargo-trailers"
+    },
+    {
+      "id": 34072,
+      "name": "WAGS PET & CARGO TRAILERS LLC",
+      "slug": "wags-pet-cargo-trailers-llc"
+    },
+    {
+      "id": 38492,
+      "name": "Lightning Cargo Trailers",
+      "slug": "lightning-cargo-trailers"
+    }
+  ]
+}

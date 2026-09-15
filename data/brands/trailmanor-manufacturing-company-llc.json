@@ -1,0 +1,13 @@
+{
+  "id": 3468,
+  "name": "TRAILMANOR MANUFACTURING COMPANY, LLC",
+  "slug": "trailmanor-manufacturing-company-llc",
+  "logo": "logos/trailmanor-manufacturing-company-llc.svg",
+  "models": [
+    {
+      "id": 7762,
+      "name": "TRAILMANOR , LLC",
+      "slug": "trailmanor-llc"
+    }
+  ]
+}

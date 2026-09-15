@@ -1,0 +1,13 @@
+{
+  "id": 10840,
+  "name": "CVR",
+  "slug": "cvr",
+  "logo": "logos/cvr.svg",
+  "models": [
+    {
+      "id": 28381,
+      "name": "CVR",
+      "slug": "cvr"
+    }
+  ]
+}

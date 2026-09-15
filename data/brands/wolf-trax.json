@@ -1,0 +1,13 @@
+{
+  "id": 7495,
+  "name": "WOLF-TRAX",
+  "slug": "wolf-trax",
+  "logo": "logos/wolf-trax.svg",
+  "models": [
+    {
+      "id": 20349,
+      "name": "Wolf-Trax Trailer",
+      "slug": "wolf-trax-trailer"
+    }
+  ]
+}

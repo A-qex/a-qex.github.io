@@ -1,0 +1,23 @@
+{
+  "id": 11111,
+  "name": "TEXAN",
+  "slug": "texan",
+  "logo": "logos/texan.svg",
+  "models": [
+    {
+      "id": 11956,
+      "name": "True Texan Manufacturing",
+      "slug": "true-texan-manufacturing"
+    },
+    {
+      "id": 19614,
+      "name": "FLATBED",
+      "slug": "flatbed"
+    },
+    {
+      "id": 28945,
+      "name": "Texan",
+      "slug": "texan"
+    }
+  ]
+}

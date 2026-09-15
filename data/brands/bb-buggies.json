@@ -1,0 +1,53 @@
+{
+  "id": 1810,
+  "name": "BB BUGGIES",
+  "slug": "bb-buggies",
+  "logo": "logos/bb-buggies.svg",
+  "models": [
+    {
+      "id": 5278,
+      "name": "LT",
+      "slug": "lt"
+    },
+    {
+      "id": 5279,
+      "name": "XTO",
+      "slug": "xto"
+    },
+    {
+      "id": 5280,
+      "name": "LTO G",
+      "slug": "lto-g"
+    },
+    {
+      "id": 5281,
+      "name": "LTO EL",
+      "slug": "lto-el"
+    },
+    {
+      "id": 5282,
+      "name": "LD EL",
+      "slug": "ld-el"
+    },
+    {
+      "id": 5283,
+      "name": "LD G",
+      "slug": "ld-g"
+    },
+    {
+      "id": 5284,
+      "name": "HD EL",
+      "slug": "hd-el"
+    },
+    {
+      "id": 5285,
+      "name": "HD G",
+      "slug": "hd-g"
+    },
+    {
+      "id": 5286,
+      "name": "XD",
+      "slug": "xd"
+    }
+  ]
+}

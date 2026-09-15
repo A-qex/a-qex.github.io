@@ -1,0 +1,13 @@
+{
+  "id": 13423,
+  "name": "RMF",
+  "slug": "rmf",
+  "logo": "logos/rmf.svg",
+  "models": [
+    {
+      "id": 35562,
+      "name": "RMF",
+      "slug": "rmf"
+    }
+  ]
+}

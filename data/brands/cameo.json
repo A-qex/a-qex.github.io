@@ -1,0 +1,13 @@
+{
+  "id": 11089,
+  "name": "CAMEO",
+  "slug": "cameo",
+  "logo": "logos/cameo.svg",
+  "models": [
+    {
+      "id": 28923,
+      "name": "Cameo",
+      "slug": "cameo"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4712,
+  "name": "TOWER TRIKES",
+  "slug": "tower-trikes",
+  "logo": "logos/tower-trikes.svg",
+  "models": [
+    {
+      "id": 9974,
+      "name": "Tower Trikes Inc.",
+      "slug": "tower-trikes-inc"
+    }
+  ]
+}

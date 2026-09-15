@@ -1,0 +1,68 @@
+{
+  "id": 12701,
+  "name": "TEXAS TRAILER",
+  "slug": "texas-trailer",
+  "logo": "logos/texas-trailer.svg",
+  "models": [
+    {
+      "id": 4701,
+      "name": "East Texas Trailers",
+      "slug": "east-texas-trailers"
+    },
+    {
+      "id": 7446,
+      "name": "Texas Trailers Sales and Service",
+      "slug": "texas-trailers-sales-and-service"
+    },
+    {
+      "id": 17768,
+      "name": "Texas Trailer Cabin",
+      "slug": "texas-trailer-cabin"
+    },
+    {
+      "id": 18281,
+      "name": "TEXAS TRAILER COMPANY",
+      "slug": "texas-trailer-company"
+    },
+    {
+      "id": 18283,
+      "name": "TEXAS TRAILERS INC.",
+      "slug": "texas-trailers-inc"
+    },
+    {
+      "id": 18284,
+      "name": "TEXAS TRAILER SERVICE",
+      "slug": "texas-trailer-service"
+    },
+    {
+      "id": 19613,
+      "name": "Texas Trailer Corporation",
+      "slug": "texas-trailer-corporation"
+    },
+    {
+      "id": 19713,
+      "name": "Texas Trailers",
+      "slug": "texas-trailers"
+    },
+    {
+      "id": 30122,
+      "name": "MJ TEXAS TRAILERS LLC",
+      "slug": "mj-texas-trailers-llc"
+    },
+    {
+      "id": 30757,
+      "name": "EAST TEXAS TRAILERS S.A. DE C.V.",
+      "slug": "east-texas-trailers-s-a-de-c-v"
+    },
+    {
+      "id": 33273,
+      "name": "TEXAS TRAILER",
+      "slug": "texas-trailer"
+    },
+    {
+      "id": 37378,
+      "name": "Texas Trailer Ranch",
+      "slug": "texas-trailer-ranch"
+    }
+  ]
+}

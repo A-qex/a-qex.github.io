@@ -1,0 +1,18 @@
+{
+  "id": 9325,
+  "name": "BOSS TRAILERS",
+  "slug": "boss-trailers",
+  "logo": "logos/boss-trailers.svg",
+  "models": [
+    {
+      "id": 23561,
+      "name": "Boss Trailers",
+      "slug": "boss-trailers"
+    },
+    {
+      "id": 23689,
+      "name": "Road Boss Trailers, Inc.",
+      "slug": "road-boss-trailers-inc"
+    }
+  ]
+}

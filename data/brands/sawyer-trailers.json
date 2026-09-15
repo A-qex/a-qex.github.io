@@ -1,0 +1,18 @@
+{
+  "id": 13530,
+  "name": "SAWYER TRAILERS",
+  "slug": "sawyer-trailers",
+  "logo": "logos/sawyer-trailers.svg",
+  "models": [
+    {
+      "id": 29479,
+      "name": "SAWYER TRAILERS LLC",
+      "slug": "sawyer-trailers-llc"
+    },
+    {
+      "id": 36053,
+      "name": "Sawyer Trailers",
+      "slug": "sawyer-trailers"
+    }
+  ]
+}

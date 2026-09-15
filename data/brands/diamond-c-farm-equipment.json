@@ -1,0 +1,13 @@
+{
+  "id": 8513,
+  "name": "DIAMOND C FARM EQUIPMENT",
+  "slug": "diamond-c-farm-equipment",
+  "logo": "logos/diamond-c-farm-equipment.svg",
+  "models": [
+    {
+      "id": 22455,
+      "name": "Diamond C Farm Equipment",
+      "slug": "diamond-c-farm-equipment"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10705,
+  "name": "TUB HAND",
+  "slug": "tub-hand",
+  "logo": "logos/tub-hand.svg",
+  "models": [
+    {
+      "id": 28141,
+      "name": "Tub Hand",
+      "slug": "tub-hand"
+    }
+  ]
+}

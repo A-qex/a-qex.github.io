@@ -1,0 +1,13 @@
+{
+  "id": 11520,
+  "name": "ENERGY LINK TRAILER",
+  "slug": "energy-link-trailer",
+  "logo": "logos/energy-link-trailer.svg",
+  "models": [
+    {
+      "id": 29765,
+      "name": "Energy Link Trailer",
+      "slug": "energy-link-trailer"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": 9669,
+  "name": "ARMOR LITE EXCEL, LLC",
+  "slug": "armor-lite-excel-llc",
+  "logo": "logos/armor-lite-excel-llc.svg",
+  "models": [
+    {
+      "id": 24495,
+      "name": "Non-Code",
+      "slug": "non-code"
+    },
+    {
+      "id": 24496,
+      "name": "DOT-407",
+      "slug": "dot-407"
+    },
+    {
+      "id": 24497,
+      "name": "End Dump",
+      "slug": "end-dump"
+    },
+    {
+      "id": 24498,
+      "name": "3A Sanitary Tank",
+      "slug": "3a-sanitary-tank"
+    },
+    {
+      "id": 24499,
+      "name": "MC-331",
+      "slug": "mc-331"
+    },
+    {
+      "id": 24500,
+      "name": "Tipper",
+      "slug": "tipper"
+    },
+    {
+      "id": 24501,
+      "name": "Straight Truck",
+      "slug": "straight-truck"
+    },
+    {
+      "id": 24502,
+      "name": "DOT-406",
+      "slug": "dot-406"
+    },
+    {
+      "id": 24503,
+      "name": "DOT-412",
+      "slug": "dot-412"
+    },
+    {
+      "id": 24504,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    },
+    {
+      "id": 24505,
+      "name": "Frac Tank",
+      "slug": "frac-tank"
+    },
+    {
+      "id": 24506,
+      "name": "MC-338",
+      "slug": "mc-338"
+    },
+    {
+      "id": 24507,
+      "name": "Walking Floor",
+      "slug": "walking-floor"
+    },
+    {
+      "id": 24508,
+      "name": "Dry Bulk Pneumatic",
+      "slug": "dry-bulk-pneumatic"
+    }
+  ]
+}

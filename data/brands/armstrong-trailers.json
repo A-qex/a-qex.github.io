@@ -1,0 +1,13 @@
+{
+  "id": 5129,
+  "name": "ARMSTRONG TRAILERS",
+  "slug": "armstrong-trailers",
+  "logo": "logos/armstrong-trailers.svg",
+  "models": [
+    {
+      "id": 12846,
+      "name": "Armstrong Trailers",
+      "slug": "armstrong-trailers"
+    }
+  ]
+}

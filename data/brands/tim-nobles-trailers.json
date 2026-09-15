@@ -1,0 +1,13 @@
+{
+  "id": 3500,
+  "name": "TIM NOBLES TRAILERS",
+  "slug": "tim-nobles-trailers",
+  "logo": "logos/tim-nobles-trailers.svg",
+  "models": [
+    {
+      "id": 7807,
+      "name": "Tim Nobles Trailers",
+      "slug": "tim-nobles-trailers"
+    }
+  ]
+}

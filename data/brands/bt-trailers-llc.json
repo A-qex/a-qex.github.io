@@ -1,0 +1,13 @@
+{
+  "id": 11967,
+  "name": "BT TRAILERS LLC",
+  "slug": "bt-trailers-llc",
+  "logo": "logos/bt-trailers-llc.svg",
+  "models": [
+    {
+      "id": 30919,
+      "name": "BT Trailers LLC",
+      "slug": "bt-trailers-llc"
+    }
+  ]
+}

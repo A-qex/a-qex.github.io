@@ -1,0 +1,13 @@
+{
+  "id": 8902,
+  "name": "POTOMAC RV",
+  "slug": "potomac-rv",
+  "logo": "logos/potomac-rv.svg",
+  "models": [
+    {
+      "id": 23010,
+      "name": "Potomac RV",
+      "slug": "potomac-rv"
+    }
+  ]
+}

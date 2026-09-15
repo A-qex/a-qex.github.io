@@ -1,0 +1,13 @@
+{
+  "id": 7522,
+  "name": "EXPERIMENTAL FABRICATION INC",
+  "slug": "experimental-fabrication-inc",
+  "logo": "logos/experimental-fabrication-inc.svg",
+  "models": [
+    {
+      "id": 20390,
+      "name": "Experimental Fabrication Inc Trailer",
+      "slug": "experimental-fabrication-inc-trailer"
+    }
+  ]
+}

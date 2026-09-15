@@ -1,0 +1,13 @@
+{
+  "id": 10599,
+  "name": "SUNNYSIDE OFFROAD",
+  "slug": "sunnyside-offroad",
+  "logo": "logos/sunnyside-offroad.svg",
+  "models": [
+    {
+      "id": 27851,
+      "name": "Sunnyside OffRoad",
+      "slug": "sunnyside-offroad"
+    }
+  ]
+}

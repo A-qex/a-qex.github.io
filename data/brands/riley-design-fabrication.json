@@ -1,0 +1,13 @@
+{
+  "id": 7523,
+  "name": "RILEY DESIGN & FABRICATION",
+  "slug": "riley-design-fabrication",
+  "logo": "logos/riley-design-fabrication.svg",
+  "models": [
+    {
+      "id": 20391,
+      "name": "Riley Design & Fabrication Trailer",
+      "slug": "riley-design-fabrication-trailer"
+    }
+  ]
+}

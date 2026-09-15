@@ -1,0 +1,13 @@
+{
+  "id": 13584,
+  "name": "ZURC TRAILERS",
+  "slug": "zurc-trailers",
+  "logo": "logos/zurc-trailers.svg",
+  "models": [
+    {
+      "id": 36129,
+      "name": "Zurc Trailers",
+      "slug": "zurc-trailers"
+    }
+  ]
+}

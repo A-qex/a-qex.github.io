@@ -1,0 +1,13 @@
+{
+  "id": 13799,
+  "name": "BAY EQUIPMENT RENTALS",
+  "slug": "bay-equipment-rentals",
+  "logo": "logos/bay-equipment-rentals.svg",
+  "models": [
+    {
+      "id": 36970,
+      "name": "Bay Equipment Rentals",
+      "slug": "bay-equipment-rentals"
+    }
+  ]
+}

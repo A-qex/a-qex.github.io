@@ -1,0 +1,13 @@
+{
+  "id": 6934,
+  "name": "WHITE'S WELDING & BODY SHOP",
+  "slug": "white-s-welding-body-shop",
+  "logo": "logos/white-s-welding-body-shop.svg",
+  "models": [
+    {
+      "id": 18494,
+      "name": "White's Welding & Body Shop",
+      "slug": "white-s-welding-body-shop"
+    }
+  ]
+}

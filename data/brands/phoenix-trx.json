@@ -1,0 +1,13 @@
+{
+  "id": 13578,
+  "name": "PHOENIX TRX",
+  "slug": "phoenix-trx",
+  "logo": "logos/phoenix-trx.svg",
+  "models": [
+    {
+      "id": 27489,
+      "name": "Phoenix TRX",
+      "slug": "phoenix-trx"
+    }
+  ]
+}

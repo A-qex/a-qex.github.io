@@ -1,0 +1,13 @@
+{
+  "id": 3327,
+  "name": "SHANGHAI HOWHIT MACHINERY MANUFACTURE",
+  "slug": "shanghai-howhit-machinery-manufacture",
+  "logo": "logos/shanghai-howhit-machinery-manufacture.svg",
+  "models": [
+    {
+      "id": 7510,
+      "name": "Hammerhead",
+      "slug": "hammerhead"
+    }
+  ]
+}

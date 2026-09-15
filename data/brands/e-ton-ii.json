@@ -1,0 +1,13 @@
+{
+  "id": 6224,
+  "name": "E-TON II",
+  "slug": "e-ton-ii",
+  "logo": "logos/e-ton-ii.svg",
+  "models": [
+    {
+      "id": 4132,
+      "name": "SF1 / Matrix Scooter",
+      "slug": "sf1-matrix-scooter"
+    }
+  ]
+}

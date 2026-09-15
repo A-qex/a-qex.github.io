@@ -1,0 +1,13 @@
+{
+  "id": 10348,
+  "name": "EXPLORER FORWARD FOLD",
+  "slug": "explorer-forward-fold",
+  "logo": "logos/explorer-forward-fold.svg",
+  "models": [
+    {
+      "id": 27341,
+      "name": "Explorer Forward Fold",
+      "slug": "explorer-forward-fold"
+    }
+  ]
+}

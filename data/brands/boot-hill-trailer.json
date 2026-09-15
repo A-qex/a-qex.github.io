@@ -1,0 +1,13 @@
+{
+  "id": 1465,
+  "name": "BOOT HILL TRAILER",
+  "slug": "boot-hill-trailer",
+  "logo": "logos/boot-hill-trailer.svg",
+  "models": [
+    {
+      "id": 5673,
+      "name": "Boot Hill Trailer",
+      "slug": "boot-hill-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11118,
+  "name": "VETTED",
+  "slug": "vetted",
+  "logo": "logos/vetted.svg",
+  "models": [
+    {
+      "id": 28992,
+      "name": "VETTED",
+      "slug": "vetted"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5670,
+  "name": "ADAM TRAILERS",
+  "slug": "adam-trailers",
+  "logo": "logos/adam-trailers.svg",
+  "models": [
+    {
+      "id": 14778,
+      "name": "Adam Trailers",
+      "slug": "adam-trailers"
+    }
+  ]
+}

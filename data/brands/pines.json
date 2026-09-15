@@ -1,0 +1,23 @@
+{
+  "id": 7047,
+  "name": "PINES",
+  "slug": "pines",
+  "logo": "logos/pines.svg",
+  "models": [
+    {
+      "id": 18791,
+      "name": "PINES TRAILER LIMITED PARTNERSHIP",
+      "slug": "pines-trailer-limited-partnership"
+    },
+    {
+      "id": 19526,
+      "name": "Whispering Pines Fabricating",
+      "slug": "whispering-pines-fabricating"
+    },
+    {
+      "id": 30036,
+      "name": "Pines Trailers",
+      "slug": "pines-trailers"
+    }
+  ]
+}

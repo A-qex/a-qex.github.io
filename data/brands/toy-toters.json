@@ -1,0 +1,13 @@
+{
+  "id": 4462,
+  "name": "TOY TOTERS",
+  "slug": "toy-toters",
+  "logo": "logos/toy-toters.svg",
+  "models": [
+    {
+      "id": 9322,
+      "name": "Toy Toters Inc.",
+      "slug": "toy-toters-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4582,
+  "name": "TEXOMA TRAILERS",
+  "slug": "texoma-trailers",
+  "logo": "logos/texoma-trailers.svg",
+  "models": [
+    {
+      "id": 9742,
+      "name": "Texoma Trailers",
+      "slug": "texoma-trailers"
+    }
+  ]
+}

@@ -1,0 +1,1813 @@
+{
+  "id": 13930,
+  "name": "STAR",
+  "slug": "star",
+  "logo": "logos/star.svg",
+  "models": [
+    {
+      "id": 4280,
+      "name": "Five Star Trailers",
+      "slug": "five-star-trailers"
+    },
+    {
+      "id": 4282,
+      "name": "Five Stars Trailers",
+      "slug": "five-stars-trailers"
+    },
+    {
+      "id": 4795,
+      "name": "All Star Carts & Vehicles, Inc.",
+      "slug": "all-star-carts-vehicles-inc"
+    },
+    {
+      "id": 4796,
+      "name": "All Star Trailers",
+      "slug": "all-star-trailers"
+    },
+    {
+      "id": 5171,
+      "name": "Central Star Manufacturing",
+      "slug": "central-star-manufacturing"
+    },
+    {
+      "id": 5235,
+      "name": "Bazooka Farmstar Trailers",
+      "slug": "bazooka-farmstar-trailers"
+    },
+    {
+      "id": 5889,
+      "name": "Lone Star Oryogenics",
+      "slug": "lone-star-oryogenics"
+    },
+    {
+      "id": 5890,
+      "name": "Lone Star Grillz",
+      "slug": "lone-star-grillz"
+    },
+    {
+      "id": 5891,
+      "name": "Lone Star Trailer",
+      "slug": "lone-star-trailer"
+    },
+    {
+      "id": 5892,
+      "name": "Lone Star Trailer Services",
+      "slug": "lone-star-trailer-services"
+    },
+    {
+      "id": 6003,
+      "name": "Haulstar, Inc.",
+      "slug": "haulstar-inc"
+    },
+    {
+      "id": 6379,
+      "name": "Prostar",
+      "slug": "prostar"
+    },
+    {
+      "id": 6815,
+      "name": "Gold Star Custom Trailers",
+      "slug": "gold-star-custom-trailers"
+    },
+    {
+      "id": 6853,
+      "name": "Gold Star Communications",
+      "slug": "gold-star-communications"
+    },
+    {
+      "id": 7079,
+      "name": "JH Global Services Inc. dba Star",
+      "slug": "jh-global-services-inc-dba-star"
+    },
+    {
+      "id": 7293,
+      "name": "Rollingstar Manufacturing, Inc.",
+      "slug": "rollingstar-manufacturing-inc"
+    },
+    {
+      "id": 7437,
+      "name": "Texas Star Fabrication",
+      "slug": "texas-star-fabrication"
+    },
+    {
+      "id": 7456,
+      "name": "Texstar RV and Trailers",
+      "slug": "texstar-rv-and-trailers"
+    },
+    {
+      "id": 7717,
+      "name": "SHANGHAI JMSTAR MOTORCYCLE",
+      "slug": "shanghai-jmstar-motorcycle"
+    },
+    {
+      "id": 7751,
+      "name": "Star Fabrication LLC",
+      "slug": "star-fabrication-llc"
+    },
+    {
+      "id": 7755,
+      "name": "Starfire Trailer Systems",
+      "slug": "starfire-trailer-systems"
+    },
+    {
+      "id": 7809,
+      "name": "JSD50QT-2/JSD150T-2/JDS250T-2",
+      "slug": "jsd50qt-2-jsd150t-2-jds250t-2"
+    },
+    {
+      "id": 7810,
+      "name": "JSD250T",
+      "slug": "jsd250t"
+    },
+    {
+      "id": 7811,
+      "name": "JSD50QT-3/JSD150T-3",
+      "slug": "jsd50qt-3-jsd150t-3"
+    },
+    {
+      "id": 7812,
+      "name": "JSD50QT-4/JSD150T-4",
+      "slug": "jsd50qt-4-jsd150t-4"
+    },
+    {
+      "id": 7813,
+      "name": "JSD50QT-5/JSD125T-5/JSD250T-5",
+      "slug": "jsd50qt-5-jsd125t-5-jsd250t-5"
+    },
+    {
+      "id": 7814,
+      "name": "JSD50QT-6/JSD125T-6/JSD250T-6",
+      "slug": "jsd50qt-6-jsd125t-6-jsd250t-6"
+    },
+    {
+      "id": 7815,
+      "name": "JSD125T-7",
+      "slug": "jsd125t-7"
+    },
+    {
+      "id": 7816,
+      "name": "JSD125T-8/JSD150T-8",
+      "slug": "jsd125t-8-jsd150t-8"
+    },
+    {
+      "id": 7817,
+      "name": "JSD50QT-9A/JSD125T-9/JSD150T-9",
+      "slug": "jsd50qt-9a-jsd125t-9-jsd150t-9"
+    },
+    {
+      "id": 7818,
+      "name": "JSD50QT-11/JSD125T-11/JSD150T-11",
+      "slug": "jsd50qt-11-jsd125t-11-jsd150t-11"
+    },
+    {
+      "id": 7819,
+      "name": "JSD50QT-13",
+      "slug": "jsd50qt-13"
+    },
+    {
+      "id": 7821,
+      "name": "JSD50QT-14",
+      "slug": "jsd50qt-14"
+    },
+    {
+      "id": 7822,
+      "name": "JSD50QT-15/JSD150T-15",
+      "slug": "jsd50qt-15-jsd150t-15"
+    },
+    {
+      "id": 7823,
+      "name": "JSD50QT-16/JSD150T-16",
+      "slug": "jsd50qt-16-jsd150t-16"
+    },
+    {
+      "id": 7824,
+      "name": "JSD50QT-17/JSD125T-17/",
+      "slug": "jsd50qt-17-jsd125t-17"
+    },
+    {
+      "id": 7825,
+      "name": "JSD50QT-18/JSD125T-18/JSD150T-18/SD250T-18",
+      "slug": "jsd50qt-18-jsd125t-18-jsd150t-18-sd250t-18"
+    },
+    {
+      "id": 7826,
+      "name": "JSD50QT-19/JSD125T-19/JSD150T-19",
+      "slug": "jsd50qt-19-jsd125t-19-jsd150t-19"
+    },
+    {
+      "id": 7827,
+      "name": "JSD50QT-20/JSD125-20/JSD150T-20",
+      "slug": "jsd50qt-20-jsd125-20-jsd150t-20"
+    },
+    {
+      "id": 7828,
+      "name": "JSD50QT-21/JSD150T-21/JSD125T-21",
+      "slug": "jsd50qt-21-jsd150t-21-jsd125t-21"
+    },
+    {
+      "id": 7830,
+      "name": "JSD50QT-23",
+      "slug": "jsd50qt-23"
+    },
+    {
+      "id": 7831,
+      "name": "JSD125T-22/JSD150T-22",
+      "slug": "jsd125t-22-jsd150t-22"
+    },
+    {
+      "id": 7917,
+      "name": "TRI-STAR TRAILER MFG.",
+      "slug": "tri-star-trailer-mfg"
+    },
+    {
+      "id": 7982,
+      "name": "SILVER STAR TRAILERS",
+      "slug": "silver-star-trailers"
+    },
+    {
+      "id": 8216,
+      "name": "Westar Manufacturing",
+      "slug": "westar-manufacturing"
+    },
+    {
+      "id": 8276,
+      "name": "Club Car",
+      "slug": "club-car"
+    },
+    {
+      "id": 8277,
+      "name": "EZGo",
+      "slug": "ezgo"
+    },
+    {
+      "id": 8278,
+      "name": "other",
+      "slug": "other"
+    },
+    {
+      "id": 8281,
+      "name": "American Custom Golf Cars",
+      "slug": "american-custom-golf-cars"
+    },
+    {
+      "id": 8282,
+      "name": "Cruise Car",
+      "slug": "cruise-car"
+    },
+    {
+      "id": 8432,
+      "name": "ZHEJIANG JMSTAR SHENKE MOTORCYCLE CO",
+      "slug": "zhejiang-jmstar-shenke-motorcycle-co"
+    },
+    {
+      "id": 8433,
+      "name": "YY150T/YY250T/YY150/YY250",
+      "slug": "yy150t-yy250t-yy150-yy250"
+    },
+    {
+      "id": 8434,
+      "name": "YY150T-2/YY250T-2/YY150-2/YY250-2",
+      "slug": "yy150t-2-yy250t-2-yy150-2-yy250-2"
+    },
+    {
+      "id": 8435,
+      "name": "YY50QT-3/YY150T-3/YY250T-3",
+      "slug": "yy50qt-3-yy150t-3-yy250t-3"
+    },
+    {
+      "id": 8436,
+      "name": "YY150T-4",
+      "slug": "yy150t-4"
+    },
+    {
+      "id": 8437,
+      "name": "YY50QT-5/YY150T-5",
+      "slug": "yy50qt-5-yy150t-5"
+    },
+    {
+      "id": 8438,
+      "name": "YY50QT-6",
+      "slug": "yy50qt-6"
+    },
+    {
+      "id": 8439,
+      "name": "YY50QT-7",
+      "slug": "yy50qt-7"
+    },
+    {
+      "id": 8440,
+      "name": "YY50QT-8/YY150T-8/YY250T-8",
+      "slug": "yy50qt-8-yy150t-8-yy250t-8"
+    },
+    {
+      "id": 8441,
+      "name": "YY50QT-10/YY150T-10",
+      "slug": "yy50qt-10-yy150t-10"
+    },
+    {
+      "id": 8442,
+      "name": "YY50QT-12/YY150T-12/YY250T-12",
+      "slug": "yy50qt-12-yy150t-12-yy250t-12"
+    },
+    {
+      "id": 8443,
+      "name": "YY50QT-16",
+      "slug": "yy50qt-16"
+    },
+    {
+      "id": 8444,
+      "name": "YY50QT-21/YY150T-21",
+      "slug": "yy50qt-21-yy150t-21"
+    },
+    {
+      "id": 8445,
+      "name": "YY50QT-28/YY150T-28",
+      "slug": "yy50qt-28-yy150t-28"
+    },
+    {
+      "id": 8446,
+      "name": "YY50QT-29/YY150T-29",
+      "slug": "yy50qt-29-yy150t-29"
+    },
+    {
+      "id": 8447,
+      "name": "YY50QT-30/YY150T-30",
+      "slug": "yy50qt-30-yy150t-30"
+    },
+    {
+      "id": 8448,
+      "name": "YY150T-19/YY250T-19",
+      "slug": "yy150t-19-yy250t-19"
+    },
+    {
+      "id": 8449,
+      "name": "YY250T-2A",
+      "slug": "yy250t-2a"
+    },
+    {
+      "id": 8789,
+      "name": "Five Star Custom Trailer",
+      "slug": "five-star-custom-trailer"
+    },
+    {
+      "id": 9084,
+      "name": "Lonestar Manufacturing",
+      "slug": "lonestar-manufacturing"
+    },
+    {
+      "id": 9123,
+      "name": "NorthStar Fabrication & Machine",
+      "slug": "northstar-fabrication-machine"
+    },
+    {
+      "id": 9209,
+      "name": "Star-Trans Equipment Manufacturing Inc.",
+      "slug": "star-trans-equipment-manufacturing-inc"
+    },
+    {
+      "id": 9571,
+      "name": "4900",
+      "slug": "4900"
+    },
+    {
+      "id": 9572,
+      "name": "5900",
+      "slug": "5900"
+    },
+    {
+      "id": 9573,
+      "name": "6900",
+      "slug": "6900"
+    },
+    {
+      "id": 9574,
+      "name": "4700",
+      "slug": "4700"
+    },
+    {
+      "id": 9575,
+      "name": "4800",
+      "slug": "4800"
+    },
+    {
+      "id": 9576,
+      "name": "5700",
+      "slug": "5700"
+    },
+    {
+      "id": 9743,
+      "name": "Norstar Trailers",
+      "slug": "norstar-trailers"
+    },
+    {
+      "id": 9999,
+      "name": "Lonestar Dock Products, LLC",
+      "slug": "lonestar-dock-products-llc"
+    },
+    {
+      "id": 10504,
+      "name": "YY350S or YY350L To YY800S or YY800L",
+      "slug": "yy350s-or-yy350l-to-yy800s-or-yy800l"
+    },
+    {
+      "id": 10505,
+      "name": "YY350S-2 or YY350L-2 To YY8000S-2 or YY8000L-2",
+      "slug": "yy350s-2-or-yy350l-2-to-yy8000s-2-or-yy8000l-2"
+    },
+    {
+      "id": 10506,
+      "name": "YY305S-3 or YY350L-3 To YY8000S-3 or YY8000L-3",
+      "slug": "yy305s-3-or-yy350l-3-to-yy8000s-3-or-yy8000l-3"
+    },
+    {
+      "id": 10508,
+      "name": "YY350S-4 or YY350L-4 To YY8000S-4 or YY8000L-4",
+      "slug": "yy350s-4-or-yy350l-4-to-yy8000s-4-or-yy8000l-4"
+    },
+    {
+      "id": 10509,
+      "name": "YY350S-5 or YY350L-5 To YY8000S-5 or YY8000L-5",
+      "slug": "yy350s-5-or-yy350l-5-to-yy8000s-5-or-yy8000l-5"
+    },
+    {
+      "id": 10510,
+      "name": "YY350S-6 or YY350L-6 To YY8000S-6 or YY8000L-6",
+      "slug": "yy350s-6-or-yy350l-6-to-yy8000s-6-or-yy8000l-6"
+    },
+    {
+      "id": 10511,
+      "name": "YY350S-7 or YY350L-7 To YY8000S-7 or YY8000L-7",
+      "slug": "yy350s-7-or-yy350l-7-to-yy8000s-7-or-yy8000l-7"
+    },
+    {
+      "id": 10512,
+      "name": "YY350S-8 or YY350L-8 To YY8000S-8 or YY8000L-8",
+      "slug": "yy350s-8-or-yy350l-8-to-yy8000s-8-or-yy8000l-8"
+    },
+    {
+      "id": 10513,
+      "name": "YY350S-10 or YY350L-10 To YY8000S-10 or YY8000L-10",
+      "slug": "yy350s-10-or-yy350l-10-to-yy8000s-10-or-yy8000l-10"
+    },
+    {
+      "id": 10514,
+      "name": "YY350S-12 or YY350L-12 To YY8000S-10 or YY8000L-12",
+      "slug": "yy350s-12-or-yy350l-12-to-yy8000s-10-or-yy8000l-12"
+    },
+    {
+      "id": 10515,
+      "name": "YY350S-16 or YY350L-16 To YY8000S-16 or YY8000L-16",
+      "slug": "yy350s-16-or-yy350l-16-to-yy8000s-16-or-yy8000l-16"
+    },
+    {
+      "id": 10516,
+      "name": "YY350S-19 or YY350L-19 To YY8000S-19 or YY8000L-19",
+      "slug": "yy350s-19-or-yy350l-19-to-yy8000s-19-or-yy8000l-19"
+    },
+    {
+      "id": 10517,
+      "name": "YY350S-21 or YY350L-21 To YY8000S-21 or YY8000L-21",
+      "slug": "yy350s-21-or-yy350l-21-to-yy8000s-21-or-yy8000l-21"
+    },
+    {
+      "id": 10518,
+      "name": "YY350S-28 or YY350L-28 To YY8000S-28 or YY8000L-28",
+      "slug": "yy350s-28-or-yy350l-28-to-yy8000s-28-or-yy8000l-28"
+    },
+    {
+      "id": 10519,
+      "name": "YY350S-29 or YY350L-29 To YY8000S-29 or YY8000L-29",
+      "slug": "yy350s-29-or-yy350l-29-to-yy8000s-29-or-yy8000l-29"
+    },
+    {
+      "id": 10520,
+      "name": "YY350S-30 or YY350L-30 To YY8000S-30 or YY8000L-30",
+      "slug": "yy350s-30-or-yy350l-30-to-yy8000s-30-or-yy8000l-30"
+    },
+    {
+      "id": 11151,
+      "name": "3700",
+      "slug": "3700"
+    },
+    {
+      "id": 11152,
+      "name": "4900E",
+      "slug": "4900e"
+    },
+    {
+      "id": 11153,
+      "name": "3800",
+      "slug": "3800"
+    },
+    {
+      "id": 11154,
+      "name": "5800",
+      "slug": "5800"
+    },
+    {
+      "id": 11155,
+      "name": "LSVW",
+      "slug": "lsvw"
+    },
+    {
+      "id": 11156,
+      "name": "Warrior",
+      "slug": "warrior"
+    },
+    {
+      "id": 12862,
+      "name": "WISTAR EQUIPMENT",
+      "slug": "wistar-equipment"
+    },
+    {
+      "id": 12985,
+      "name": "DayStar Motorcycles of America, Inc.",
+      "slug": "daystar-motorcycles-of-america-inc"
+    },
+    {
+      "id": 14141,
+      "name": "Loadcraft Trailers",
+      "slug": "loadcraft-trailers"
+    },
+    {
+      "id": 14163,
+      "name": "Trail Star",
+      "slug": "trail-star"
+    },
+    {
+      "id": 14172,
+      "name": "Transtar Trailers",
+      "slug": "transtar-trailers"
+    },
+    {
+      "id": 14788,
+      "name": "4-Star Trailers Inc.",
+      "slug": "4-star-trailers-inc"
+    },
+    {
+      "id": 15139,
+      "name": "Starlite 14",
+      "slug": "starlite-14"
+    },
+    {
+      "id": 15140,
+      "name": "Starlite 16",
+      "slug": "starlite-16"
+    },
+    {
+      "id": 15141,
+      "name": "Starlite 17",
+      "slug": "starlite-17"
+    },
+    {
+      "id": 15142,
+      "name": "Starlite 19",
+      "slug": "starlite-19"
+    },
+    {
+      "id": 15143,
+      "name": "Starlite 21",
+      "slug": "starlite-21"
+    },
+    {
+      "id": 15144,
+      "name": "Starlite 21 TD",
+      "slug": "starlite-21-td"
+    },
+    {
+      "id": 15145,
+      "name": "Starlite 21 SD",
+      "slug": "starlite-21-sd"
+    },
+    {
+      "id": 15146,
+      "name": "2000",
+      "slug": "2000"
+    },
+    {
+      "id": 15147,
+      "name": "2001",
+      "slug": "2001"
+    },
+    {
+      "id": 15148,
+      "name": "2002",
+      "slug": "2002"
+    },
+    {
+      "id": 15149,
+      "name": "2300",
+      "slug": "2300"
+    },
+    {
+      "id": 15150,
+      "name": "2301",
+      "slug": "2301"
+    },
+    {
+      "id": 15151,
+      "name": "Aerostar 700",
+      "slug": "aerostar-700"
+    },
+    {
+      "id": 15152,
+      "name": "Aerostar 800",
+      "slug": "aerostar-800"
+    },
+    {
+      "id": 15153,
+      "name": "Aerostar 1000",
+      "slug": "aerostar-1000"
+    },
+    {
+      "id": 15157,
+      "name": "750",
+      "slug": "750"
+    },
+    {
+      "id": 15296,
+      "name": "Starlight Trailer",
+      "slug": "starlight-trailer"
+    },
+    {
+      "id": 15391,
+      "name": "Star Custom",
+      "slug": "star-custom"
+    },
+    {
+      "id": 15642,
+      "name": "TrailStar Manufacturing Corp",
+      "slug": "trailstar-manufacturing-corp"
+    },
+    {
+      "id": 16036,
+      "name": "CO",
+      "slug": "co"
+    },
+    {
+      "id": 16037,
+      "name": "COF",
+      "slug": "cof"
+    },
+    {
+      "id": 16039,
+      "name": "1654",
+      "slug": "1654"
+    },
+    {
+      "id": 16040,
+      "name": "1724",
+      "slug": "1724"
+    },
+    {
+      "id": 16041,
+      "name": "1754",
+      "slug": "1754"
+    },
+    {
+      "id": 16042,
+      "name": "1954",
+      "slug": "1954"
+    },
+    {
+      "id": 16043,
+      "name": "1824",
+      "slug": "1824"
+    },
+    {
+      "id": 16044,
+      "name": "1854",
+      "slug": "1854"
+    },
+    {
+      "id": 16045,
+      "name": "G-1904",
+      "slug": "g-1904"
+    },
+    {
+      "id": 16046,
+      "name": "G-1954",
+      "slug": "g-1954"
+    },
+    {
+      "id": 16047,
+      "name": "F-1924",
+      "slug": "f-1924"
+    },
+    {
+      "id": 16049,
+      "name": "F-1954",
+      "slug": "f-1954"
+    },
+    {
+      "id": 16050,
+      "name": "1723",
+      "slug": "1723"
+    },
+    {
+      "id": 16051,
+      "name": "1853",
+      "slug": "1853"
+    },
+    {
+      "id": 16052,
+      "name": "G-1723",
+      "slug": "g-1723"
+    },
+    {
+      "id": 16053,
+      "name": "1853FC",
+      "slug": "1853fc"
+    },
+    {
+      "id": 16054,
+      "name": "1955",
+      "slug": "1955"
+    },
+    {
+      "id": 16055,
+      "name": "2155",
+      "slug": "2155"
+    },
+    {
+      "id": 16056,
+      "name": "F- 2155",
+      "slug": "f-2155"
+    },
+    {
+      "id": 16057,
+      "name": "G-2105",
+      "slug": "g-2105"
+    },
+    {
+      "id": 16058,
+      "name": "2275",
+      "slug": "2275"
+    },
+    {
+      "id": 16059,
+      "name": "F-2275",
+      "slug": "f-2275"
+    },
+    {
+      "id": 16060,
+      "name": "G-2275",
+      "slug": "g-2275"
+    },
+    {
+      "id": 16061,
+      "name": "2375",
+      "slug": "2375"
+    },
+    {
+      "id": 16062,
+      "name": "F-2375",
+      "slug": "f-2375"
+    },
+    {
+      "id": 16063,
+      "name": "G-2375",
+      "slug": "g-2375"
+    },
+    {
+      "id": 16064,
+      "name": "2675",
+      "slug": "2675"
+    },
+    {
+      "id": 16065,
+      "name": "F2675",
+      "slug": "f2675"
+    },
+    {
+      "id": 16066,
+      "name": "2554",
+      "slug": "2554"
+    },
+    {
+      "id": 16067,
+      "name": "2574",
+      "slug": "2574"
+    },
+    {
+      "id": 16068,
+      "name": "F-2554",
+      "slug": "f-2554"
+    },
+    {
+      "id": 16069,
+      "name": "F-2574",
+      "slug": "f-2574"
+    },
+    {
+      "id": 16070,
+      "name": "G-2504",
+      "slug": "g-2504"
+    },
+    {
+      "id": 16072,
+      "name": "2654",
+      "slug": "2654"
+    },
+    {
+      "id": 16073,
+      "name": "2674",
+      "slug": "2674"
+    },
+    {
+      "id": 16074,
+      "name": "F-2654",
+      "slug": "f-2654"
+    },
+    {
+      "id": 16075,
+      "name": "F-2674",
+      "slug": "f-2674"
+    },
+    {
+      "id": 16076,
+      "name": "G-2604",
+      "slug": "g-2604"
+    },
+    {
+      "id": 16077,
+      "name": "1724RHD",
+      "slug": "1724rhd"
+    },
+    {
+      "id": 16078,
+      "name": "1754RHD",
+      "slug": "1754rhd"
+    },
+    {
+      "id": 16079,
+      "name": "F-1954 RHD",
+      "slug": "f-1954-rhd"
+    },
+    {
+      "id": 16088,
+      "name": "F-5050",
+      "slug": "f-5050"
+    },
+    {
+      "id": 16094,
+      "name": "1753",
+      "slug": "1753"
+    },
+    {
+      "id": 16095,
+      "name": "G-2155",
+      "slug": "g-2155"
+    },
+    {
+      "id": 16096,
+      "name": "2276",
+      "slug": "2276"
+    },
+    {
+      "id": 16097,
+      "name": "F-2276",
+      "slug": "f-2276"
+    },
+    {
+      "id": 16098,
+      "name": "2575",
+      "slug": "2575"
+    },
+    {
+      "id": 16099,
+      "name": "F-2575",
+      "slug": "f-2575"
+    },
+    {
+      "id": 16100,
+      "name": "G-2575",
+      "slug": "g-2575"
+    },
+    {
+      "id": 17323,
+      "name": "Starboard Trailer",
+      "slug": "starboard-trailer"
+    },
+    {
+      "id": 17890,
+      "name": "All Star Solutions",
+      "slug": "all-star-solutions"
+    },
+    {
+      "id": 18346,
+      "name": "TRACKSTAR INC.",
+      "slug": "trackstar-inc"
+    },
+    {
+      "id": 18401,
+      "name": "TRI-STAR TRAILERS",
+      "slug": "tri-star-trailers"
+    },
+    {
+      "id": 18579,
+      "name": "STUDIO TRAILER",
+      "slug": "studio-trailer"
+    },
+    {
+      "id": 18830,
+      "name": "Leisurestar 22D",
+      "slug": "leisurestar-22d"
+    },
+    {
+      "id": 18831,
+      "name": "Leisurestar 26S",
+      "slug": "leisurestar-26s"
+    },
+    {
+      "id": 18832,
+      "name": "Leisurestar 26K",
+      "slug": "leisurestar-26k"
+    },
+    {
+      "id": 18834,
+      "name": "Meteor",
+      "slug": "meteor"
+    },
+    {
+      "id": 18835,
+      "name": "Starmate",
+      "slug": "starmate"
+    },
+    {
+      "id": 18836,
+      "name": "Starmaster",
+      "slug": "starmaster"
+    },
+    {
+      "id": 18837,
+      "name": "Starflyer",
+      "slug": "starflyer"
+    },
+    {
+      "id": 18838,
+      "name": "Starstream",
+      "slug": "starstream"
+    },
+    {
+      "id": 18839,
+      "name": "Nova",
+      "slug": "nova"
+    },
+    {
+      "id": 18840,
+      "name": "Constellation",
+      "slug": "constellation"
+    },
+    {
+      "id": 18841,
+      "name": "Starliner (BSMT)",
+      "slug": "starliner-bsmt"
+    },
+    {
+      "id": 18842,
+      "name": "Meteorite",
+      "slug": "meteorite"
+    },
+    {
+      "id": 18843,
+      "name": "Starburst",
+      "slug": "starburst"
+    },
+    {
+      "id": 18844,
+      "name": "Starmaster Vista",
+      "slug": "starmaster-vista"
+    },
+    {
+      "id": 18845,
+      "name": "Starflyer Vista",
+      "slug": "starflyer-vista"
+    },
+    {
+      "id": 18846,
+      "name": "Starflite",
+      "slug": "starflite"
+    },
+    {
+      "id": 18847,
+      "name": "Sportstar",
+      "slug": "sportstar"
+    },
+    {
+      "id": 18848,
+      "name": "Roadstar",
+      "slug": "roadstar"
+    },
+    {
+      "id": 18849,
+      "name": "Lonestar",
+      "slug": "lonestar"
+    },
+    {
+      "id": 18850,
+      "name": "Leisurestar 850",
+      "slug": "leisurestar-850"
+    },
+    {
+      "id": 18851,
+      "name": "Leisurestar 851",
+      "slug": "leisurestar-851"
+    },
+    {
+      "id": 18852,
+      "name": "Leisurestar 852",
+      "slug": "leisurestar-852"
+    },
+    {
+      "id": 18853,
+      "name": "Leisurestar 950",
+      "slug": "leisurestar-950"
+    },
+    {
+      "id": 18854,
+      "name": "Leisurestar 1050",
+      "slug": "leisurestar-1050"
+    },
+    {
+      "id": 18855,
+      "name": "Leisurestar 951",
+      "slug": "leisurestar-951"
+    },
+    {
+      "id": 18856,
+      "name": "Leisurestar 30K",
+      "slug": "leisurestar-30k"
+    },
+    {
+      "id": 19012,
+      "name": "NORTH STAR MFG",
+      "slug": "north-star-mfg"
+    },
+    {
+      "id": 19147,
+      "name": "FIVE STAR TRAILER AND EQUIPMENT",
+      "slug": "five-star-trailer-and-equipment"
+    },
+    {
+      "id": 19622,
+      "name": "Gold Star",
+      "slug": "gold-star"
+    },
+    {
+      "id": 19673,
+      "name": "Fourstar Trailers",
+      "slug": "fourstar-trailers"
+    },
+    {
+      "id": 19737,
+      "name": "5 Starr Trailer Company, Inc",
+      "slug": "5-starr-trailer-company-inc"
+    },
+    {
+      "id": 19789,
+      "name": "Classic/Magellan/Sirius",
+      "slug": "classic-magellan-sirius"
+    },
+    {
+      "id": 19790,
+      "name": "BN/AP",
+      "slug": "bn-ap"
+    },
+    {
+      "id": 19791,
+      "name": "People Mover/Roadster",
+      "slug": "people-mover-roadster"
+    },
+    {
+      "id": 19792,
+      "name": "Lifted Cars/Diablo/Sport",
+      "slug": "lifted-cars-diablo-sport"
+    },
+    {
+      "id": 19793,
+      "name": "Utility/AK/AC",
+      "slug": "utility-ak-ac"
+    },
+    {
+      "id": 19845,
+      "name": "DiamondStar Trailer Industries, Inc.",
+      "slug": "diamondstar-trailer-industries-inc"
+    },
+    {
+      "id": 20525,
+      "name": "DMC Five Star Trailers",
+      "slug": "dmc-five-star-trailers"
+    },
+    {
+      "id": 20833,
+      "name": "Star Custom Creations, LLC",
+      "slug": "star-custom-creations-llc"
+    },
+    {
+      "id": 21678,
+      "name": "American Homestar Corporation",
+      "slug": "american-homestar-corporation"
+    },
+    {
+      "id": 21859,
+      "name": "4 Star Fabrication Trailer",
+      "slug": "4-star-fabrication-trailer"
+    },
+    {
+      "id": 21933,
+      "name": "Passenger",
+      "slug": "passenger"
+    },
+    {
+      "id": 21934,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 21946,
+      "name": "HI-WAY STAR, INC.",
+      "slug": "hi-way-star-inc"
+    },
+    {
+      "id": 22280,
+      "name": "Rising Star Trailers",
+      "slug": "rising-star-trailers"
+    },
+    {
+      "id": 22284,
+      "name": "Starlite Trailers",
+      "slug": "starlite-trailers"
+    },
+    {
+      "id": 22414,
+      "name": "Lone Star Roaster Trailer",
+      "slug": "lone-star-roaster-trailer"
+    },
+    {
+      "id": 22527,
+      "name": "Southern Star Trailers, Inc.",
+      "slug": "southern-star-trailers-inc"
+    },
+    {
+      "id": 22875,
+      "name": "Starr Manufacturing",
+      "slug": "starr-manufacturing"
+    },
+    {
+      "id": 22901,
+      "name": "Lone Star",
+      "slug": "lone-star"
+    },
+    {
+      "id": 23108,
+      "name": "Northstar Mfg., Inc. of Aitkin, MN.",
+      "slug": "northstar-mfg-inc-of-aitkin-mn"
+    },
+    {
+      "id": 23124,
+      "name": "K & W Load Star",
+      "slug": "k-w-load-star"
+    },
+    {
+      "id": 23225,
+      "name": "EZCS",
+      "slug": "ezcs"
+    },
+    {
+      "id": 23226,
+      "name": "TEZCS",
+      "slug": "tezcs"
+    },
+    {
+      "id": 23227,
+      "name": "EZY",
+      "slug": "ezy"
+    },
+    {
+      "id": 23228,
+      "name": "EZS",
+      "slug": "ezs"
+    },
+    {
+      "id": 23229,
+      "name": "STCB80/STCLE80",
+      "slug": "stcb80-stcle80"
+    },
+    {
+      "id": 23230,
+      "name": "STC",
+      "slug": "stc"
+    },
+    {
+      "id": 23231,
+      "name": "STC80",
+      "slug": "stc80"
+    },
+    {
+      "id": 23232,
+      "name": "STC90",
+      "slug": "stc90"
+    },
+    {
+      "id": 23234,
+      "name": "STC102",
+      "slug": "stc102"
+    },
+    {
+      "id": 23235,
+      "name": "TSTC96",
+      "slug": "tstc96"
+    },
+    {
+      "id": 23236,
+      "name": "TSTCL96",
+      "slug": "tstcl96"
+    },
+    {
+      "id": 23269,
+      "name": "EZCSX",
+      "slug": "ezcsx"
+    },
+    {
+      "id": 23280,
+      "name": "Star City Teardrops",
+      "slug": "star-city-teardrops"
+    },
+    {
+      "id": 23552,
+      "name": "Tex Star Mfg.",
+      "slug": "tex-star-mfg"
+    },
+    {
+      "id": 25261,
+      "name": "New 4700 Chassis",
+      "slug": "new-4700-chassis"
+    },
+    {
+      "id": 25262,
+      "name": "New 4800 Chassis",
+      "slug": "new-4800-chassis"
+    },
+    {
+      "id": 25263,
+      "name": "New 4900 Chassis",
+      "slug": "new-4900-chassis"
+    },
+    {
+      "id": 25407,
+      "name": "Daystar Utility Trailers",
+      "slug": "daystar-utility-trailers"
+    },
+    {
+      "id": 26020,
+      "name": "TriStar Welding LLC",
+      "slug": "tristar-welding-llc"
+    },
+    {
+      "id": 26071,
+      "name": "Kingstar",
+      "slug": "kingstar"
+    },
+    {
+      "id": 26801,
+      "name": "Polestar 1",
+      "slug": "polestar-1"
+    },
+    {
+      "id": 26901,
+      "name": "Star Lake Fabrication, LLC",
+      "slug": "star-lake-fabrication-llc"
+    },
+    {
+      "id": 27149,
+      "name": "NT",
+      "slug": "nt"
+    },
+    {
+      "id": 27150,
+      "name": "NS",
+      "slug": "ns"
+    },
+    {
+      "id": 27157,
+      "name": "NB",
+      "slug": "nb"
+    },
+    {
+      "id": 27421,
+      "name": "NEUSTAR MANUFACTURING INC",
+      "slug": "neustar-manufacturing-inc"
+    },
+    {
+      "id": 27554,
+      "name": "Polestar 2",
+      "slug": "polestar-2"
+    },
+    {
+      "id": 27975,
+      "name": "Lone Star Body Systems LLC",
+      "slug": "lone-star-body-systems-llc"
+    },
+    {
+      "id": 28018,
+      "name": "Willow",
+      "slug": "willow"
+    },
+    {
+      "id": 28165,
+      "name": "Polestar Trailers, Inc.",
+      "slug": "polestar-trailers-inc"
+    },
+    {
+      "id": 28213,
+      "name": "STAR TRAILERS",
+      "slug": "star-trailers"
+    },
+    {
+      "id": 28752,
+      "name": "AMERICAN SUPERSTAR",
+      "slug": "american-superstar"
+    },
+    {
+      "id": 29205,
+      "name": "ALL STAR TRAILERS FABRICATION",
+      "slug": "all-star-trailers-fabrication"
+    },
+    {
+      "id": 29282,
+      "name": "3 STAR MFG LTD",
+      "slug": "3-star-mfg-ltd"
+    },
+    {
+      "id": 29500,
+      "name": "Harvest",
+      "slug": "harvest"
+    },
+    {
+      "id": 29501,
+      "name": "Everest",
+      "slug": "everest"
+    },
+    {
+      "id": 29502,
+      "name": "Sycamore",
+      "slug": "sycamore"
+    },
+    {
+      "id": 29870,
+      "name": "NORTH STAR LOGISTICS",
+      "slug": "north-star-logistics"
+    },
+    {
+      "id": 30472,
+      "name": "Iron Star",
+      "slug": "iron-star"
+    },
+    {
+      "id": 30717,
+      "name": "47X Chassis",
+      "slug": "47x-chassis"
+    },
+    {
+      "id": 30718,
+      "name": "49X Chassis",
+      "slug": "49x-chassis"
+    },
+    {
+      "id": 30719,
+      "name": "57X Chassis",
+      "slug": "57x-chassis"
+    },
+    {
+      "id": 30720,
+      "name": "47X RHD Chassis",
+      "slug": "47x-rhd-chassis"
+    },
+    {
+      "id": 30721,
+      "name": "49X RHD Chassis",
+      "slug": "49x-rhd-chassis"
+    },
+    {
+      "id": 30722,
+      "name": "48X RHD Chassis",
+      "slug": "48x-rhd-chassis"
+    },
+    {
+      "id": 30895,
+      "name": "J&J Trailer Star",
+      "slug": "j-j-trailer-star"
+    },
+    {
+      "id": 30917,
+      "name": "Black Star",
+      "slug": "black-star"
+    },
+    {
+      "id": 31254,
+      "name": "322RLS",
+      "slug": "322rls"
+    },
+    {
+      "id": 31255,
+      "name": "330BHS",
+      "slug": "330bhs"
+    },
+    {
+      "id": 31256,
+      "name": "338BHS",
+      "slug": "338bhs"
+    },
+    {
+      "id": 31257,
+      "name": "371MBH",
+      "slug": "371mbh"
+    },
+    {
+      "id": 31258,
+      "name": "376FBH",
+      "slug": "376fbh"
+    },
+    {
+      "id": 31259,
+      "name": "373RBS",
+      "slug": "373rbs"
+    },
+    {
+      "id": 31260,
+      "name": "395BHS",
+      "slug": "395bhs"
+    },
+    {
+      "id": 31261,
+      "name": "379FBS",
+      "slug": "379fbs"
+    },
+    {
+      "id": 31262,
+      "name": "264RLS",
+      "slug": "264rls"
+    },
+    {
+      "id": 31263,
+      "name": "354MBH",
+      "slug": "354mbh"
+    },
+    {
+      "id": 31264,
+      "name": "364BHS",
+      "slug": "364bhs"
+    },
+    {
+      "id": 31265,
+      "name": "234RLS",
+      "slug": "234rls"
+    },
+    {
+      "id": 31266,
+      "name": "304BHS",
+      "slug": "304bhs"
+    },
+    {
+      "id": 31267,
+      "name": "274BHS",
+      "slug": "274bhs"
+    },
+    {
+      "id": 31268,
+      "name": "244BHS",
+      "slug": "244bhs"
+    },
+    {
+      "id": 31583,
+      "name": "NORSTAR TRAILERS MEXICO S DE RL DE CV",
+      "slug": "norstar-trailers-mexico-s-de-rl-de-cv"
+    },
+    {
+      "id": 31852,
+      "name": "JSD50QT - 12",
+      "slug": "jsd50qt-12"
+    },
+    {
+      "id": 31918,
+      "name": "TRYSTAR LLC",
+      "slug": "trystar-llc"
+    },
+    {
+      "id": 32033,
+      "name": "Superstar",
+      "slug": "superstar"
+    },
+    {
+      "id": 32121,
+      "name": "286RLS",
+      "slug": "286rls"
+    },
+    {
+      "id": 32228,
+      "name": "FIVE STAR",
+      "slug": "five-star"
+    },
+    {
+      "id": 32255,
+      "name": "STARK",
+      "slug": "stark"
+    },
+    {
+      "id": 32355,
+      "name": "S12",
+      "slug": "s12"
+    },
+    {
+      "id": 32361,
+      "name": "S22",
+      "slug": "s22"
+    },
+    {
+      "id": 32388,
+      "name": "Polestar 3",
+      "slug": "polestar-3"
+    },
+    {
+      "id": 32452,
+      "name": "TX12",
+      "slug": "tx12"
+    },
+    {
+      "id": 32453,
+      "name": "TX22",
+      "slug": "tx22"
+    },
+    {
+      "id": 33003,
+      "name": "LONE STAR TRAILERS LLC",
+      "slug": "lone-star-trailers-llc"
+    },
+    {
+      "id": 33328,
+      "name": "Flistar",
+      "slug": "flistar"
+    },
+    {
+      "id": 33331,
+      "name": "Desert Star",
+      "slug": "desert-star"
+    },
+    {
+      "id": 33802,
+      "name": "Starfire",
+      "slug": "starfire"
+    },
+    {
+      "id": 33962,
+      "name": "FIVE STAR FABRICATIONS, INC",
+      "slug": "five-star-fabrications-inc"
+    },
+    {
+      "id": 34206,
+      "name": "25 TH",
+      "slug": "25-th"
+    },
+    {
+      "id": 34207,
+      "name": "20 FBS",
+      "slug": "20-fbs"
+    },
+    {
+      "id": 34208,
+      "name": "182 RB",
+      "slug": "182-rb"
+    },
+    {
+      "id": 34209,
+      "name": "26 BH",
+      "slug": "26-bh"
+    },
+    {
+      "id": 34210,
+      "name": "19 BH",
+      "slug": "19-bh"
+    },
+    {
+      "id": 34211,
+      "name": "26 BHS",
+      "slug": "26-bhs"
+    },
+    {
+      "id": 34212,
+      "name": "180 BHS",
+      "slug": "180-bhs"
+    },
+    {
+      "id": 34213,
+      "name": "20 MB",
+      "slug": "20-mb"
+    },
+    {
+      "id": 34214,
+      "name": "26 RLS",
+      "slug": "26-rls"
+    },
+    {
+      "id": 34215,
+      "name": "27 BH",
+      "slug": "27-bh"
+    },
+    {
+      "id": 34216,
+      "name": "28 BHS",
+      "slug": "28-bhs"
+    },
+    {
+      "id": 34217,
+      "name": "263 TH",
+      "slug": "263-th"
+    },
+    {
+      "id": 34218,
+      "name": "188 BHS",
+      "slug": "188-bhs"
+    },
+    {
+      "id": 34219,
+      "name": "22 MLS",
+      "slug": "22-mls"
+    },
+    {
+      "id": 34220,
+      "name": "27 BHP",
+      "slug": "27-bhp"
+    },
+    {
+      "id": 34765,
+      "name": "Iron Star",
+      "slug": "iron-star"
+    },
+    {
+      "id": 34853,
+      "name": "Polestar 4",
+      "slug": "polestar-4"
+    },
+    {
+      "id": 34882,
+      "name": "Commander",
+      "slug": "commander"
+    },
+    {
+      "id": 34883,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 34902,
+      "name": "Lone Star",
+      "slug": "lone-star"
+    },
+    {
+      "id": 35027,
+      "name": "X-STAR TRAILERS LLC",
+      "slug": "x-star-trailers-llc"
+    },
+    {
+      "id": 35108,
+      "name": "STAR MANUFACTURING INC",
+      "slug": "star-manufacturing-inc"
+    },
+    {
+      "id": 35110,
+      "name": "Starfire",
+      "slug": "starfire"
+    },
+    {
+      "id": 35139,
+      "name": "Silver Star Mfg",
+      "slug": "silver-star-mfg"
+    },
+    {
+      "id": 35173,
+      "name": "Gold Star Trailer",
+      "slug": "gold-star-trailer"
+    },
+    {
+      "id": 35518,
+      "name": "Platinumstar",
+      "slug": "platinumstar"
+    },
+    {
+      "id": 35725,
+      "name": "Varg 1",
+      "slug": "varg-1"
+    },
+    {
+      "id": 36469,
+      "name": "Raystar",
+      "slug": "raystar"
+    },
+    {
+      "id": 36690,
+      "name": "Black Star Trading",
+      "slug": "black-star-trading"
+    },
+    {
+      "id": 36995,
+      "name": "Star Manufacturing",
+      "slug": "star-manufacturing"
+    },
+    {
+      "id": 37208,
+      "name": "Telstar",
+      "slug": "telstar"
+    },
+    {
+      "id": 37333,
+      "name": "Leo",
+      "slug": "leo"
+    },
+    {
+      "id": 37598,
+      "name": "Twin Star Equipment & Mfg.",
+      "slug": "twin-star-equipment-mfg"
+    },
+    {
+      "id": 37644,
+      "name": "North Star Electric Vehicles LLC",
+      "slug": "north-star-electric-vehicles-llc"
+    },
+    {
+      "id": 37972,
+      "name": "Polestar 5",
+      "slug": "polestar-5"
+    },
+    {
+      "id": 37993,
+      "name": "Arbor",
+      "slug": "arbor"
+    },
+    {
+      "id": 37994,
+      "name": "Haven",
+      "slug": "haven"
+    },
+    {
+      "id": 37995,
+      "name": "Pod",
+      "slug": "pod"
+    },
+    {
+      "id": 38370,
+      "name": "SRS",
+      "slug": "srs"
+    },
+    {
+      "id": 38371,
+      "name": "SRC",
+      "slug": "src"
+    },
+    {
+      "id": 38372,
+      "name": "SRD",
+      "slug": "srd"
+    },
+    {
+      "id": 38373,
+      "name": "SQS",
+      "slug": "sqs"
+    },
+    {
+      "id": 38374,
+      "name": "SQD",
+      "slug": "sqd"
+    },
+    {
+      "id": 38375,
+      "name": "SAS",
+      "slug": "sas"
+    },
+    {
+      "id": 38376,
+      "name": "SAD",
+      "slug": "sad"
+    },
+    {
+      "id": 38377,
+      "name": "SGS",
+      "slug": "sgs"
+    },
+    {
+      "id": 38378,
+      "name": "SE",
+      "slug": "se"
+    },
+    {
+      "id": 38379,
+      "name": "ST",
+      "slug": "st"
+    },
+    {
+      "id": 38446,
+      "name": "Winstar Road Supply LLC",
+      "slug": "winstar-road-supply-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4374,
+  "name": "TAYLOR TRAILERS",
+  "slug": "taylor-trailers",
+  "logo": "logos/taylor-trailers.svg",
+  "models": [
+    {
+      "id": 9179,
+      "name": "Taylor Trailers",
+      "slug": "taylor-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12218,
+  "name": "TEXAS METAL WORKS",
+  "slug": "texas-metal-works",
+  "logo": "logos/texas-metal-works.svg",
+  "models": [
+    {
+      "id": 31854,
+      "name": "TEXAS METAL WORKS",
+      "slug": "texas-metal-works"
+    }
+  ]
+}

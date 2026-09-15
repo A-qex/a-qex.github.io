@@ -1,0 +1,13 @@
+{
+  "id": 2712,
+  "name": "QUALITY INDUSTRIAL CONSTRUCTION",
+  "slug": "quality-industrial-construction",
+  "logo": "logos/quality-industrial-construction.svg",
+  "models": [
+    {
+      "id": 6630,
+      "name": "Quality Industrial Construction",
+      "slug": "quality-industrial-construction"
+    }
+  ]
+}

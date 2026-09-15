@@ -1,0 +1,13 @@
+{
+  "id": 6146,
+  "name": "DYNAMIC AIR SYSTEMS",
+  "slug": "dynamic-air-systems",
+  "logo": "logos/dynamic-air-systems.svg",
+  "models": [
+    {
+      "id": 16273,
+      "name": "Dynamic Air Systems",
+      "slug": "dynamic-air-systems"
+    }
+  ]
+}

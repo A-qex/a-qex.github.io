@@ -1,0 +1,13 @@
+{
+  "id": 12026,
+  "name": "BLITZ MOTORS",
+  "slug": "blitz-motors",
+  "logo": "logos/blitz-motors.svg",
+  "models": [
+    {
+      "id": 31162,
+      "name": "B3000X",
+      "slug": "b3000x"
+    }
+  ]
+}

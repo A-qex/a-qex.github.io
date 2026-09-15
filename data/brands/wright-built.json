@@ -1,0 +1,13 @@
+{
+  "id": 7530,
+  "name": "WRIGHT BUILT",
+  "slug": "wright-built",
+  "logo": "logos/wright-built.svg",
+  "models": [
+    {
+      "id": 20422,
+      "name": "Wright Built Trailer",
+      "slug": "wright-built-trailer"
+    }
+  ]
+}

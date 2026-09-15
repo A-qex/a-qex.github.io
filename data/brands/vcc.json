@@ -1,0 +1,13 @@
+{
+  "id": 13625,
+  "name": "VCC",
+  "slug": "vcc",
+  "logo": "logos/vcc.svg",
+  "models": [
+    {
+      "id": 36361,
+      "name": "VCC",
+      "slug": "vcc"
+    }
+  ]
+}

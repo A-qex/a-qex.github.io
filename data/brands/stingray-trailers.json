@@ -1,0 +1,13 @@
+{
+  "id": 13283,
+  "name": "STINGRAY TRAILERS",
+  "slug": "stingray-trailers",
+  "logo": "logos/stingray-trailers.svg",
+  "models": [
+    {
+      "id": 35246,
+      "name": "Stingray Trailers",
+      "slug": "stingray-trailers"
+    }
+  ]
+}

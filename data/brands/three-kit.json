@@ -1,0 +1,13 @@
+{
+  "id": 9096,
+  "name": "THREE KIT",
+  "slug": "three-kit",
+  "logo": "logos/three-kit.svg",
+  "models": [
+    {
+      "id": 23329,
+      "name": "Three Kit",
+      "slug": "three-kit"
+    }
+  ]
+}

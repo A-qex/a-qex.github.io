@@ -1,0 +1,13 @@
+{
+  "id": 5703,
+  "name": "BILDON INC",
+  "slug": "bildon-inc",
+  "logo": "logos/bildon-inc.svg",
+  "models": [
+    {
+      "id": 14922,
+      "name": "Bildon Trailer",
+      "slug": "bildon-trailer"
+    }
+  ]
+}

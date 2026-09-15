@@ -1,0 +1,13 @@
+{
+  "id": 2502,
+  "name": "OREGON TRAILER",
+  "slug": "oregon-trailer",
+  "logo": "logos/oregon-trailer.svg",
+  "models": [
+    {
+      "id": 6326,
+      "name": "Oregon Trailer Model",
+      "slug": "oregon-trailer-model"
+    }
+  ]
+}

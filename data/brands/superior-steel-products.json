@@ -1,0 +1,13 @@
+{
+  "id": 5419,
+  "name": "SUPERIOR STEEL PRODUCTS",
+  "slug": "superior-steel-products",
+  "logo": "logos/superior-steel-products.svg",
+  "models": [
+    {
+      "id": 13987,
+      "name": "Superior Steel Products",
+      "slug": "superior-steel-products"
+    }
+  ]
+}

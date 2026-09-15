@@ -1,0 +1,38 @@
+{
+  "id": 7947,
+  "name": "TERMINAL SERVICE CO",
+  "slug": "terminal-service-co",
+  "logo": "logos/terminal-service-co.svg",
+  "models": [
+    {
+      "id": 21243,
+      "name": "Stainless Steel Non-Code",
+      "slug": "stainless-steel-non-code"
+    },
+    {
+      "id": 21244,
+      "name": "Mild Steel Non-Code",
+      "slug": "mild-steel-non-code"
+    },
+    {
+      "id": 21245,
+      "name": "Stainless Steel MC-307",
+      "slug": "stainless-steel-mc-307"
+    },
+    {
+      "id": 21246,
+      "name": "Stainless Steel MC-312",
+      "slug": "stainless-steel-mc-312"
+    },
+    {
+      "id": 21247,
+      "name": "Stainless Steel DOT -407",
+      "slug": "stainless-steel-dot-407"
+    },
+    {
+      "id": 21248,
+      "name": "Stainless Steel DOT-412",
+      "slug": "stainless-steel-dot-412"
+    }
+  ]
+}

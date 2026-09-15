@@ -1,0 +1,13 @@
+{
+  "id": 7337,
+  "name": "ANTIOCH",
+  "slug": "antioch",
+  "logo": "logos/antioch.svg",
+  "models": [
+    {
+      "id": 19680,
+      "name": "Antioch",
+      "slug": "antioch"
+    }
+  ]
+}

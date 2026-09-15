@@ -1,0 +1,13 @@
+{
+  "id": 2550,
+  "name": "PARK LINER",
+  "slug": "park-liner",
+  "logo": "logos/park-liner.svg",
+  "models": [
+    {
+      "id": 6382,
+      "name": "Park Liner",
+      "slug": "park-liner"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8356,
+  "name": "EIGHT MILE CHOPPERS",
+  "slug": "eight-mile-choppers",
+  "logo": "logos/eight-mile-choppers.svg",
+  "models": [
+    {
+      "id": 22199,
+      "name": "Eight Mile Choppers",
+      "slug": "eight-mile-choppers"
+    }
+  ]
+}

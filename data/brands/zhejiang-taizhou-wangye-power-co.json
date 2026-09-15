@@ -1,0 +1,48 @@
+{
+  "id": 3956,
+  "name": "ZHEJIANG TAIZHOU WANGYE POWER CO",
+  "slug": "zhejiang-taizhou-wangye-power-co",
+  "logo": "logos/zhejiang-taizhou-wangye-power-co.svg",
+  "models": [
+    {
+      "id": 8610,
+      "name": "Wangye",
+      "slug": "wangye"
+    },
+    {
+      "id": 8611,
+      "name": "Sanben",
+      "slug": "sanben"
+    },
+    {
+      "id": 8612,
+      "name": "United Motors",
+      "slug": "united-motors"
+    },
+    {
+      "id": 8613,
+      "name": "Motofino",
+      "slug": "motofino"
+    },
+    {
+      "id": 22574,
+      "name": "Roadpower 50",
+      "slug": "roadpower-50"
+    },
+    {
+      "id": 22575,
+      "name": "Roadpower 125",
+      "slug": "roadpower-125"
+    },
+    {
+      "id": 22576,
+      "name": "Retro 50",
+      "slug": "retro-50"
+    },
+    {
+      "id": 22577,
+      "name": "VX150",
+      "slug": "vx150"
+    }
+  ]
+}

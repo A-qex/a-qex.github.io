@@ -1,0 +1,13 @@
+{
+  "id": 13267,
+  "name": "REGAL RAPTOR",
+  "slug": "regal-raptor",
+  "logo": "logos/regal-raptor.svg",
+  "models": [
+    {
+      "id": 35218,
+      "name": "REGAL RAPTOR",
+      "slug": "regal-raptor"
+    }
+  ]
+}

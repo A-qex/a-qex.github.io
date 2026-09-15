@@ -1,0 +1,13 @@
+{
+  "id": 3559,
+  "name": "SHOWHAULER TRUCKS",
+  "slug": "showhauler-trucks",
+  "logo": "logos/showhauler-trucks.svg",
+  "models": [
+    {
+      "id": 7912,
+      "name": "SHOWHAULER TRUCKS",
+      "slug": "showhauler-trucks"
+    }
+  ]
+}

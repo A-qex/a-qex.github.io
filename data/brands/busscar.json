@@ -1,0 +1,53 @@
+{
+  "id": 599,
+  "name": "BUSSCAR",
+  "slug": "busscar",
+  "logo": "logos/busscar.svg",
+  "models": [
+    {
+      "id": 3550,
+      "name": "Ecoss",
+      "slug": "ecoss"
+    },
+    {
+      "id": 3551,
+      "name": "Jum Buss",
+      "slug": "jum-buss"
+    },
+    {
+      "id": 3552,
+      "name": "Micruss",
+      "slug": "micruss"
+    },
+    {
+      "id": 3553,
+      "name": "Miduss",
+      "slug": "miduss"
+    },
+    {
+      "id": 3554,
+      "name": "Minimicruss",
+      "slug": "minimicruss"
+    },
+    {
+      "id": 3555,
+      "name": "Panoramico DD",
+      "slug": "panoramico-dd"
+    },
+    {
+      "id": 3556,
+      "name": "Urbanuss",
+      "slug": "urbanuss"
+    },
+    {
+      "id": 3557,
+      "name": "Urbanuss Pluss",
+      "slug": "urbanuss-pluss"
+    },
+    {
+      "id": 3558,
+      "name": "Vissta Buss",
+      "slug": "vissta-buss"
+    }
+  ]
+}

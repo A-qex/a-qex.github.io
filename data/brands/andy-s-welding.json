@@ -1,0 +1,13 @@
+{
+  "id": 8337,
+  "name": "ANDY'S WELDING",
+  "slug": "andy-s-welding",
+  "logo": "logos/andy-s-welding.svg",
+  "models": [
+    {
+      "id": 22161,
+      "name": "Andy's Welding",
+      "slug": "andy-s-welding"
+    }
+  ]
+}

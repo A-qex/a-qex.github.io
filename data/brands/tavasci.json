@@ -1,0 +1,13 @@
+{
+  "id": 3261,
+  "name": "TAVASCI",
+  "slug": "tavasci",
+  "logo": "logos/tavasci.svg",
+  "models": [
+    {
+      "id": 7399,
+      "name": "Tavasci",
+      "slug": "tavasci"
+    }
+  ]
+}

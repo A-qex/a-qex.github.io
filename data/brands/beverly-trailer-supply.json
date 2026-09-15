@@ -1,0 +1,13 @@
+{
+  "id": 8464,
+  "name": "BEVERLY TRAILER SUPPLY",
+  "slug": "beverly-trailer-supply",
+  "logo": "logos/beverly-trailer-supply.svg",
+  "models": [
+    {
+      "id": 22397,
+      "name": "Beverly Trailer Supply",
+      "slug": "beverly-trailer-supply"
+    }
+  ]
+}

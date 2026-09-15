@@ -1,0 +1,13 @@
+{
+  "id": 1806,
+  "name": "BEAMCO",
+  "slug": "beamco",
+  "logo": "logos/beamco.svg",
+  "models": [
+    {
+      "id": 5271,
+      "name": "Beamco",
+      "slug": "beamco"
+    }
+  ]
+}

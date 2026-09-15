@@ -1,0 +1,13 @@
+{
+  "id": 12455,
+  "name": "CITROEN",
+  "slug": "citroen",
+  "logo": "logos/citroen.svg",
+  "models": [
+    {
+      "id": 32437,
+      "name": "Citroen",
+      "slug": "citroen"
+    }
+  ]
+}

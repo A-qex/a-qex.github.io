@@ -1,0 +1,13 @@
+{
+  "id": 8670,
+  "name": "THE FAB SHOP",
+  "slug": "the-fab-shop",
+  "logo": "logos/the-fab-shop.svg",
+  "models": [
+    {
+      "id": 22722,
+      "name": "The Fab Shop",
+      "slug": "the-fab-shop"
+    }
+  ]
+}

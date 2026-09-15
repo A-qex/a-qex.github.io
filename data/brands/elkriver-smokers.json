@@ -1,0 +1,13 @@
+{
+  "id": 11046,
+  "name": "ELKRIVER SMOKERS",
+  "slug": "elkriver-smokers",
+  "logo": "logos/elkriver-smokers.svg",
+  "models": [
+    {
+      "id": 28834,
+      "name": "Elkriver Smokers",
+      "slug": "elkriver-smokers"
+    }
+  ]
+}

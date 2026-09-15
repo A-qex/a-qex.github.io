@@ -1,0 +1,13 @@
+{
+  "id": 725,
+  "name": "CROSS CLEANING SOLUTIONS",
+  "slug": "cross-cleaning-solutions",
+  "logo": "logos/cross-cleaning-solutions.svg",
+  "models": [
+    {
+      "id": 3863,
+      "name": "Cross Cleaning Solutions",
+      "slug": "cross-cleaning-solutions"
+    }
+  ]
+}

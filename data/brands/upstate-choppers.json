@@ -1,0 +1,13 @@
+{
+  "id": 8504,
+  "name": "UPSTATE CHOPPERS",
+  "slug": "upstate-choppers",
+  "logo": "logos/upstate-choppers.svg",
+  "models": [
+    {
+      "id": 22447,
+      "name": "Upstate Choppers",
+      "slug": "upstate-choppers"
+    }
+  ]
+}

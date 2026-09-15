@@ -1,0 +1,13 @@
+{
+  "id": 7772,
+  "name": "TERRADYNE EQUIPMENT COMPANY",
+  "slug": "terradyne-equipment-company",
+  "logo": "logos/terradyne-equipment-company.svg",
+  "models": [
+    {
+      "id": 20832,
+      "name": "TERRADYNE EQUIPMENT COMPANY TRAILER",
+      "slug": "terradyne-equipment-company-trailer"
+    }
+  ]
+}

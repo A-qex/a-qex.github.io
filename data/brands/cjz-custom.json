@@ -1,0 +1,13 @@
+{
+  "id": 12937,
+  "name": "CJZ CUSTOM",
+  "slug": "cjz-custom",
+  "logo": "logos/cjz-custom.svg",
+  "models": [
+    {
+      "id": 34009,
+      "name": "CJZ Custom",
+      "slug": "cjz-custom"
+    }
+  ]
+}

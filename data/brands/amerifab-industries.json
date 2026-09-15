@@ -1,0 +1,13 @@
+{
+  "id": 3935,
+  "name": "AMERIFAB INDUSTRIES",
+  "slug": "amerifab-industries",
+  "logo": "logos/amerifab-industries.svg",
+  "models": [
+    {
+      "id": 8565,
+      "name": "AmeriFab Industries",
+      "slug": "amerifab-industries"
+    }
+  ]
+}

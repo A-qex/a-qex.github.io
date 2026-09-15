@@ -1,0 +1,13 @@
+{
+  "id": 3378,
+  "name": "TERRAFUGIA",
+  "slug": "terrafugia",
+  "logo": "logos/terrafugia.svg",
+  "models": [
+    {
+      "id": 7644,
+      "name": "Transition",
+      "slug": "transition"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": 10960,
+  "name": "CONQUEROR",
+  "slug": "conqueror",
+  "logo": "logos/conqueror.svg",
+  "models": [
+    {
+      "id": 11475,
+      "name": "UEV 310 Trailer",
+      "slug": "uev-310-trailer"
+    },
+    {
+      "id": 11476,
+      "name": "UEV 330 Trailer",
+      "slug": "uev-330-trailer"
+    },
+    {
+      "id": 11477,
+      "name": "UEV 345 Trailer",
+      "slug": "uev-345-trailer"
+    },
+    {
+      "id": 11478,
+      "name": "UEV 390 Trailer",
+      "slug": "uev-390-trailer"
+    },
+    {
+      "id": 11479,
+      "name": "Companion S Caravan",
+      "slug": "companion-s-caravan"
+    },
+    {
+      "id": 11480,
+      "name": "Commander S Caravan",
+      "slug": "commander-s-caravan"
+    },
+    {
+      "id": 11481,
+      "name": "UEV 440 Caravan",
+      "slug": "uev-440-caravan"
+    },
+    {
+      "id": 11482,
+      "name": "UEV 490 Caravan",
+      "slug": "uev-490-caravan"
+    },
+    {
+      "id": 28672,
+      "name": "Dweller",
+      "slug": "dweller"
+    },
+    {
+      "id": 28676,
+      "name": "Graveler",
+      "slug": "graveler"
+    },
+    {
+      "id": 28680,
+      "name": "Graveler XT",
+      "slug": "graveler-xt"
+    },
+    {
+      "id": 28684,
+      "name": "Summit",
+      "slug": "summit"
+    },
+    {
+      "id": 28688,
+      "name": "UEV",
+      "slug": "uev"
+    },
+    {
+      "id": 29576,
+      "name": "Conqueror Trans",
+      "slug": "conqueror-trans"
+    }
+  ]
+}

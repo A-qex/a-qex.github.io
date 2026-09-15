@@ -1,0 +1,13 @@
+{
+  "id": 11414,
+  "name": "ETS MFG",
+  "slug": "ets-mfg",
+  "logo": "logos/ets-mfg.svg",
+  "models": [
+    {
+      "id": 29541,
+      "name": "ETS MFG",
+      "slug": "ets-mfg"
+    }
+  ]
+}

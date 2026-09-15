@@ -1,0 +1,18 @@
+{
+  "id": 10065,
+  "name": "THACO",
+  "slug": "thaco",
+  "logo": "logos/thaco.svg",
+  "models": [
+    {
+      "id": 26016,
+      "name": "THACO",
+      "slug": "thaco"
+    },
+    {
+      "id": 32435,
+      "name": "THACO TRAILERS",
+      "slug": "thaco-trailers"
+    }
+  ]
+}

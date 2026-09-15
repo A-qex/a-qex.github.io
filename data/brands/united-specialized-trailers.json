@@ -1,0 +1,13 @@
+{
+  "id": 3654,
+  "name": "UNITED SPECIALIZED TRAILERS",
+  "slug": "united-specialized-trailers",
+  "logo": "logos/united-specialized-trailers.svg",
+  "models": [
+    {
+      "id": 8042,
+      "name": "United Specialized Trailers",
+      "slug": "united-specialized-trailers"
+    }
+  ]
+}

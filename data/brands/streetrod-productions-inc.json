@@ -1,0 +1,23 @@
+{
+  "id": 7890,
+  "name": "STREETROD PRODUCTIONS INC",
+  "slug": "streetrod-productions-inc",
+  "logo": "logos/streetrod-productions-inc.svg",
+  "models": [
+    {
+      "id": 21141,
+      "name": "1934 Ford",
+      "slug": "1934-ford"
+    },
+    {
+      "id": 21142,
+      "name": "Model A",
+      "slug": "model-a"
+    },
+    {
+      "id": 21143,
+      "name": "1935 Chevrolet",
+      "slug": "1935-chevrolet"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1488,
+  "name": "AVANTI MOTORCYCLES",
+  "slug": "avanti-motorcycles",
+  "logo": "logos/avanti-motorcycles.svg",
+  "models": [
+    {
+      "id": 4857,
+      "name": "Beta",
+      "slug": "beta"
+    },
+    {
+      "id": 8977,
+      "name": "Lambda",
+      "slug": "lambda"
+    },
+    {
+      "id": 8978,
+      "name": "Upsilon",
+      "slug": "upsilon"
+    },
+    {
+      "id": 8980,
+      "name": "Epsilon",
+      "slug": "epsilon"
+    },
+    {
+      "id": 8981,
+      "name": "Delta",
+      "slug": "delta"
+    },
+    {
+      "id": 8982,
+      "name": "Diablo",
+      "slug": "diablo"
+    }
+  ]
+}

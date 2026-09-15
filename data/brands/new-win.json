@@ -1,0 +1,53 @@
+{
+  "id": 14044,
+  "name": "NEW WIN",
+  "slug": "new-win",
+  "logo": "logos/new-win.svg",
+  "models": [
+    {
+      "id": 37659,
+      "name": "NWR-S01, NWR-S02, NWR-S03, NWR-S04, NWR-S05",
+      "slug": "nwr-s01-nwr-s02-nwr-s03-nwr-s04-nwr-s05"
+    },
+    {
+      "id": 37660,
+      "name": "NWR-M01, NWR-M02, NWR-M03, NWR-M04, NWR-M05",
+      "slug": "nwr-m01-nwr-m02-nwr-m03-nwr-m04-nwr-m05"
+    },
+    {
+      "id": 37661,
+      "name": "NWB-S01, NWB-S02, NWB-S03, NWB-S04, NWB-S05, NWBS06, NWB-S07, NWB-S08, NWB-S09, NWB-S10, NWB-S11, NWB-S12",
+      "slug": "nwb-s01-nwb-s02-nwb-s03-nwb-s04-nwb-s05-nwbs06-nwb-s07-nwb-s08-nwb-s09-nwb-s10-nwb-s11-nwb-s12"
+    },
+    {
+      "id": 37662,
+      "name": "NWB-M01, NWB-M02, NWB-M03, NWB-M04, NWB-M05, NWBM06, NWB-M07, NWB-M08, NWB-M09, NWB-M10, NWB-M11, NWB-M12",
+      "slug": "nwb-m01-nwb-m02-nwb-m03-nwb-m04-nwb-m05-nwbm06-nwb-m07-nwb-m08-nwb-m09-nwb-m10-nwb-m11-nwb-m12"
+    },
+    {
+      "id": 37663,
+      "name": "NWB-L01, NWB-L02, NWB-L03, NWB-L04, NWB-L05, NWB-L06 NWB-L07, NWB-L08, NWB-L09, NWB-L10, NWB-L11, NWB-L12",
+      "slug": "nwb-l01-nwb-l02-nwb-l03-nwb-l04-nwb-l05-nwb-l06-nwb-l07-nwb-l08-nwb-l09-nwb-l10-nwb-l11-nwb-l12"
+    },
+    {
+      "id": 37664,
+      "name": "NWA-01, NWA-02, NWA-03, NWA-04, NWA-05, NWA-06, NWA07",
+      "slug": "nwa-01-nwa-02-nwa-03-nwa-04-nwa-05-nwa-06-nwa07"
+    },
+    {
+      "id": 37665,
+      "name": "NWC-01, NWC-02, NBC-03, NWC-04, NBC-05, NWC-06, NWC07",
+      "slug": "nwc-01-nwc-02-nbc-03-nwc-04-nbc-05-nwc-06-nwc07"
+    },
+    {
+      "id": 37666,
+      "name": "NWV-01, NWV-02, NWV-03, NWV-04, NWV-05, NWV-06, NWV07",
+      "slug": "nwv-01-nwv-02-nwv-03-nwv-04-nwv-05-nwv-06-nwv07"
+    },
+    {
+      "id": 37667,
+      "name": "NWI-01, NWI-02, NWI-03, NWI-04, NWI-05, NWI-06, NWI-07",
+      "slug": "nwi-01-nwi-02-nwi-03-nwi-04-nwi-05-nwi-06-nwi-07"
+    }
+  ]
+}

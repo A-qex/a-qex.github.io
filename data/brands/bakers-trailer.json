@@ -1,0 +1,13 @@
+{
+  "id": 1680,
+  "name": "BAKERS TRAILER",
+  "slug": "bakers-trailer",
+  "logo": "logos/bakers-trailer.svg",
+  "models": [
+    {
+      "id": 5089,
+      "name": "Bakers Trailer",
+      "slug": "bakers-trailer"
+    }
+  ]
+}

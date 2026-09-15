@@ -1,0 +1,13 @@
+{
+  "id": 7851,
+  "name": "ESARATI ELECTRIC TECHNOLOGIES CORP",
+  "slug": "esarati-electric-technologies-corp",
+  "logo": "logos/esarati-electric-technologies-corp.svg",
+  "models": [
+    {
+      "id": 21035,
+      "name": "Esarati 300",
+      "slug": "esarati-300"
+    }
+  ]
+}

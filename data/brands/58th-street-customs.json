@@ -1,0 +1,13 @@
+{
+  "id": 673,
+  "name": "58TH STREET CUSTOMS",
+  "slug": "58th-street-customs",
+  "logo": "logos/58th-street-customs.svg",
+  "models": [
+    {
+      "id": 3784,
+      "name": "58th Street Customs",
+      "slug": "58th-street-customs"
+    }
+  ]
+}

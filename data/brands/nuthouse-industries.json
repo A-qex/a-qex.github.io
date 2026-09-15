@@ -1,0 +1,13 @@
+{
+  "id": 9604,
+  "name": "NUTHOUSE INDUSTRIES",
+  "slug": "nuthouse-industries",
+  "logo": "logos/nuthouse-industries.svg",
+  "models": [
+    {
+      "id": 24053,
+      "name": "Nuthouse Industries",
+      "slug": "nuthouse-industries"
+    }
+  ]
+}

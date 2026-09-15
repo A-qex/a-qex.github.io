@@ -1,0 +1,28 @@
+{
+  "id": 4633,
+  "name": "WORLDWIDE TRAILER",
+  "slug": "worldwide-trailer",
+  "logo": "logos/worldwide-trailer.svg",
+  "models": [
+    {
+      "id": 8934,
+      "name": "WorldWide Trailer Manufacturing, Inc.",
+      "slug": "worldwide-trailer-manufacturing-inc"
+    },
+    {
+      "id": 9819,
+      "name": "Worldwide Trailer Services Inc.",
+      "slug": "worldwide-trailer-services-inc"
+    },
+    {
+      "id": 9831,
+      "name": "Worldwide Trailer LLC",
+      "slug": "worldwide-trailer-llc"
+    },
+    {
+      "id": 37620,
+      "name": "Worldwide Trailers USA",
+      "slug": "worldwide-trailers-usa"
+    }
+  ]
+}

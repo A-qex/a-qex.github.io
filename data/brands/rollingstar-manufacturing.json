@@ -1,0 +1,13 @@
+{
+  "id": 3192,
+  "name": "ROLLINGSTAR MANUFACTURING",
+  "slug": "rollingstar-manufacturing",
+  "logo": "logos/rollingstar-manufacturing.svg",
+  "models": [
+    {
+      "id": 7293,
+      "name": "Rollingstar Manufacturing, Inc.",
+      "slug": "rollingstar-manufacturing-inc"
+    }
+  ]
+}

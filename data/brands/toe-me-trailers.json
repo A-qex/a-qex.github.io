@@ -1,0 +1,13 @@
+{
+  "id": 8102,
+  "name": "TOE-ME TRAILERS",
+  "slug": "toe-me-trailers",
+  "logo": "logos/toe-me-trailers.svg",
+  "models": [
+    {
+      "id": 21632,
+      "name": "Toe-me Trailers",
+      "slug": "toe-me-trailers"
+    }
+  ]
+}

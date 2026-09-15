@@ -1,0 +1,13 @@
+{
+  "id": 4641,
+  "name": "TRAMONT MANUFACTURING",
+  "slug": "tramont-manufacturing",
+  "logo": "logos/tramont-manufacturing.svg",
+  "models": [
+    {
+      "id": 9844,
+      "name": "Tramont Manufacturing LLC",
+      "slug": "tramont-manufacturing-llc"
+    }
+  ]
+}

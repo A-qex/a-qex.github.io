@@ -1,0 +1,28 @@
+{
+  "id": 8416,
+  "name": "ZZ TRAILERS",
+  "slug": "zz-trailers",
+  "logo": "logos/zz-trailers.svg",
+  "models": [
+    {
+      "id": 22308,
+      "name": "Legacy",
+      "slug": "legacy"
+    },
+    {
+      "id": 22309,
+      "name": "Winger",
+      "slug": "winger"
+    },
+    {
+      "id": 22310,
+      "name": "Escalade",
+      "slug": "escalade"
+    },
+    {
+      "id": 22311,
+      "name": "Timber Wolf",
+      "slug": "timber-wolf"
+    }
+  ]
+}

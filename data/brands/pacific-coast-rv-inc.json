@@ -1,0 +1,13 @@
+{
+  "id": 7676,
+  "name": "PACIFIC COAST RV INC",
+  "slug": "pacific-coast-rv-inc",
+  "logo": "logos/pacific-coast-rv-inc.svg",
+  "models": [
+    {
+      "id": 20671,
+      "name": "Pacific Coast RV Inc",
+      "slug": "pacific-coast-rv-inc"
+    }
+  ]
+}

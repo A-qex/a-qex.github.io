@@ -1,0 +1,13 @@
+{
+  "id": 4048,
+  "name": "DEBRIS SYSTEMS PLUS",
+  "slug": "debris-systems-plus",
+  "logo": "logos/debris-systems-plus.svg",
+  "models": [
+    {
+      "id": 8718,
+      "name": "Debris Systems Plus",
+      "slug": "debris-systems-plus"
+    }
+  ]
+}

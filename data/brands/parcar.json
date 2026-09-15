@@ -1,0 +1,23 @@
+{
+  "id": 5305,
+  "name": "PARCAR",
+  "slug": "parcar",
+  "logo": "logos/parcar.svg",
+  "models": [
+    {
+      "id": 13558,
+      "name": "Legacy",
+      "slug": "legacy"
+    },
+    {
+      "id": 13559,
+      "name": "Eagle",
+      "slug": "eagle"
+    },
+    {
+      "id": 26987,
+      "name": "E-Merge",
+      "slug": "e-merge"
+    }
+  ]
+}

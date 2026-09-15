@@ -1,0 +1,13 @@
+{
+  "id": 3245,
+  "name": "TANKKO LLC",
+  "slug": "tankko-llc",
+  "logo": "logos/tankko-llc.svg",
+  "models": [
+    {
+      "id": 7380,
+      "name": "Tankko LLC",
+      "slug": "tankko-llc"
+    }
+  ]
+}

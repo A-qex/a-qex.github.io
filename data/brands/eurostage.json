@@ -1,0 +1,13 @@
+{
+  "id": 10930,
+  "name": "EUROSTAGE",
+  "slug": "eurostage",
+  "logo": "logos/eurostage.svg",
+  "models": [
+    {
+      "id": 28623,
+      "name": "EUROSTAGE",
+      "slug": "eurostage"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11614,
+  "name": "PINES TRAILERS",
+  "slug": "pines-trailers",
+  "logo": "logos/pines-trailers.svg",
+  "models": [
+    {
+      "id": 30036,
+      "name": "Pines Trailers",
+      "slug": "pines-trailers"
+    }
+  ]
+}

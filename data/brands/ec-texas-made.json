@@ -1,0 +1,13 @@
+{
+  "id": 14126,
+  "name": "EC TEXAS MADE",
+  "slug": "ec-texas-made",
+  "logo": "logos/ec-texas-made.svg",
+  "models": [
+    {
+      "id": 38042,
+      "name": "EC Texas Made",
+      "slug": "ec-texas-made"
+    }
+  ]
+}

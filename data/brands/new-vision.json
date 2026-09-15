@@ -1,0 +1,13 @@
+{
+  "id": 11273,
+  "name": "NEW VISION",
+  "slug": "new-vision",
+  "logo": "logos/new-vision.svg",
+  "models": [
+    {
+      "id": 29317,
+      "name": "NEW VISION",
+      "slug": "new-vision"
+    }
+  ]
+}

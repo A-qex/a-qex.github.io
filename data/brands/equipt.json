@@ -1,0 +1,18 @@
+{
+  "id": 1273,
+  "name": "EQUIPT",
+  "slug": "equipt",
+  "logo": "logos/equipt.svg",
+  "models": [
+    {
+      "id": 4608,
+      "name": "EQUIPT",
+      "slug": "equipt"
+    },
+    {
+      "id": 33541,
+      "name": "Equipter",
+      "slug": "equipter"
+    }
+  ]
+}

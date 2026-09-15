@@ -1,0 +1,13 @@
+{
+  "id": 4348,
+  "name": "RUN ROADER",
+  "slug": "run-roader",
+  "logo": "logos/run-roader.svg",
+  "models": [
+    {
+      "id": 9165,
+      "name": "Run Roader",
+      "slug": "run-roader"
+    }
+  ]
+}

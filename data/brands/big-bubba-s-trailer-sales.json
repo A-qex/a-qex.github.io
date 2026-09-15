@@ -1,0 +1,13 @@
+{
+  "id": 3931,
+  "name": "BIG BUBBA'S TRAILER SALES",
+  "slug": "big-bubba-s-trailer-sales",
+  "logo": "logos/big-bubba-s-trailer-sales.svg",
+  "models": [
+    {
+      "id": 8558,
+      "name": "Big Bubba's Trailer Sales, Inc.",
+      "slug": "big-bubba-s-trailer-sales-inc"
+    }
+  ]
+}

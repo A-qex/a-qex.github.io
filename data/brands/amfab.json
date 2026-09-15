@@ -1,0 +1,13 @@
+{
+  "id": 5986,
+  "name": "AMFAB",
+  "slug": "amfab",
+  "logo": "logos/amfab.svg",
+  "models": [
+    {
+      "id": 35026,
+      "name": "Amfab",
+      "slug": "amfab"
+    }
+  ]
+}

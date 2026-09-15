@@ -1,0 +1,13 @@
+{
+  "id": 6935,
+  "name": "WHITEHEAD WELDING AND TRAILER SALES",
+  "slug": "whitehead-welding-and-trailer-sales",
+  "logo": "logos/whitehead-welding-and-trailer-sales.svg",
+  "models": [
+    {
+      "id": 18495,
+      "name": "Whitehead Welding and Trailer Sales",
+      "slug": "whitehead-welding-and-trailer-sales"
+    }
+  ]
+}

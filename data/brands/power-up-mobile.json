@@ -1,0 +1,13 @@
+{
+  "id": 2993,
+  "name": "POWER UP MOBILE",
+  "slug": "power-up-mobile",
+  "logo": "logos/power-up-mobile.svg",
+  "models": [
+    {
+      "id": 6998,
+      "name": "Power Up Mobile",
+      "slug": "power-up-mobile"
+    }
+  ]
+}

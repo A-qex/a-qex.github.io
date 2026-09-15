@@ -1,0 +1,13 @@
+{
+  "id": 5334,
+  "name": "DRIFTA OFFROAD TOURER",
+  "slug": "drifta-offroad-tourer",
+  "logo": "logos/drifta-offroad-tourer.svg",
+  "models": [
+    {
+      "id": 13638,
+      "name": "Drifta Offroad Tourer",
+      "slug": "drifta-offroad-tourer"
+    }
+  ]
+}

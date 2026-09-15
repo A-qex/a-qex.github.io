@@ -1,0 +1,23 @@
+{
+  "id": 3536,
+  "name": "WALTON TRAILERS",
+  "slug": "walton-trailers",
+  "logo": "logos/walton-trailers.svg",
+  "models": [
+    {
+      "id": 7883,
+      "name": "Walton Trailers, LLC",
+      "slug": "walton-trailers-llc"
+    },
+    {
+      "id": 29442,
+      "name": "WALTON TRAILERS, LLC",
+      "slug": "walton-trailers-llc"
+    },
+    {
+      "id": 34030,
+      "name": "Walton Trailers",
+      "slug": "walton-trailers"
+    }
+  ]
+}

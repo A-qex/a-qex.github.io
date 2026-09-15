@@ -1,0 +1,13 @@
+{
+  "id": 9426,
+  "name": "S&S CUSTOM TRAILERS",
+  "slug": "s-s-custom-trailers",
+  "logo": "logos/s-s-custom-trailers.svg",
+  "models": [
+    {
+      "id": 23687,
+      "name": "S&S Custom Trailers",
+      "slug": "s-s-custom-trailers"
+    }
+  ]
+}

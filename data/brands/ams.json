@@ -1,0 +1,98 @@
+{
+  "id": 6193,
+  "name": "AMS",
+  "slug": "ams",
+  "logo": "logos/ams.svg",
+  "models": [
+    {
+      "id": 3951,
+      "name": "Adams MFG",
+      "slug": "adams-mfg"
+    },
+    {
+      "id": 3992,
+      "name": "AMS Global",
+      "slug": "ams-global"
+    },
+    {
+      "id": 5964,
+      "name": "Hank Williams Trailer Manufacturing",
+      "slug": "hank-williams-trailer-manufacturing"
+    },
+    {
+      "id": 6623,
+      "name": "Montana Dreams",
+      "slug": "montana-dreams"
+    },
+    {
+      "id": 6781,
+      "name": "Ramsey Fabrication",
+      "slug": "ramsey-fabrication"
+    },
+    {
+      "id": 8394,
+      "name": "Williamson Ocean-Trailers",
+      "slug": "williamson-ocean-trailers"
+    },
+    {
+      "id": 15294,
+      "name": "Williams Trailer",
+      "slug": "williams-trailer"
+    },
+    {
+      "id": 15339,
+      "name": "Samson Steel Corp Trailer",
+      "slug": "samson-steel-corp-trailer"
+    },
+    {
+      "id": 17008,
+      "name": "Allen Manufacturing Systems Inc",
+      "slug": "allen-manufacturing-systems-inc"
+    },
+    {
+      "id": 17690,
+      "name": "RAMSHORN WELDING",
+      "slug": "ramshorn-welding"
+    },
+    {
+      "id": 20567,
+      "name": "SAMSON TRAILERS INC",
+      "slug": "samson-trailers-inc"
+    },
+    {
+      "id": 21308,
+      "name": "Log Trailer",
+      "slug": "log-trailer"
+    },
+    {
+      "id": 21799,
+      "name": "Adams Equipment Trailer",
+      "slug": "adams-equipment-trailer"
+    },
+    {
+      "id": 22584,
+      "name": "Williams Fire and Hazard Control, Inc.",
+      "slug": "williams-fire-and-hazard-control-inc"
+    },
+    {
+      "id": 27614,
+      "name": "AGAMS, CO. LTD",
+      "slug": "agams-co-ltd"
+    },
+    {
+      "id": 27637,
+      "name": "J.W. Williams, Inc.",
+      "slug": "j-w-williams-inc"
+    },
+    {
+      "id": 32583,
+      "name": "RAMSA",
+      "slug": "ramsa"
+    },
+    {
+      "id": 33657,
+      "name": "PortaCams",
+      "slug": "portacams"
+    }
+  ]
+}

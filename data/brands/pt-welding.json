@@ -1,0 +1,13 @@
+{
+  "id": 4321,
+  "name": "PT WELDING",
+  "slug": "pt-welding",
+  "logo": "logos/pt-welding.svg",
+  "models": [
+    {
+      "id": 9114,
+      "name": "PT WELDING",
+      "slug": "pt-welding"
+    }
+  ]
+}

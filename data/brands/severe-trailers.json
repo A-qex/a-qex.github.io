@@ -1,0 +1,13 @@
+{
+  "id": 3219,
+  "name": "SEVERE TRAILERS",
+  "slug": "severe-trailers",
+  "logo": "logos/severe-trailers.svg",
+  "models": [
+    {
+      "id": 7323,
+      "name": "Severe Trailers",
+      "slug": "severe-trailers"
+    }
+  ]
+}

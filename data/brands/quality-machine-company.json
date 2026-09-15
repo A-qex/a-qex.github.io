@@ -1,0 +1,13 @@
+{
+  "id": 2713,
+  "name": "QUALITY MACHINE COMPANY",
+  "slug": "quality-machine-company",
+  "logo": "logos/quality-machine-company.svg",
+  "models": [
+    {
+      "id": 6631,
+      "name": "Quality Machine Company",
+      "slug": "quality-machine-company"
+    }
+  ]
+}

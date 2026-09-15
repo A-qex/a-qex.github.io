@@ -1,0 +1,18 @@
+{
+  "id": 6199,
+  "name": "ESTEREL",
+  "slug": "esterel",
+  "logo": "logos/esterel.svg",
+  "models": [
+    {
+      "id": 17197,
+      "name": "Supermatic",
+      "slug": "supermatic"
+    },
+    {
+      "id": 17198,
+      "name": "Caramatic",
+      "slug": "caramatic"
+    }
+  ]
+}

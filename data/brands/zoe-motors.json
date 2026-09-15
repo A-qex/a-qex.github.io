@@ -1,0 +1,18 @@
+{
+  "id": 6057,
+  "name": "ZOE MOTORS",
+  "slug": "zoe-motors",
+  "logo": "logos/zoe-motors.svg",
+  "models": [
+    {
+      "id": 15840,
+      "name": "501",
+      "slug": "501"
+    },
+    {
+      "id": 15841,
+      "name": "502",
+      "slug": "502"
+    }
+  ]
+}

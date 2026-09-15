@@ -1,0 +1,13 @@
+{
+  "id": 8296,
+  "name": "BLACKWATER TARGET SYSTEMS",
+  "slug": "blackwater-target-systems",
+  "logo": "logos/blackwater-target-systems.svg",
+  "models": [
+    {
+      "id": 22083,
+      "name": "Blackwater Target Systems Trailer",
+      "slug": "blackwater-target-systems-trailer"
+    }
+  ]
+}

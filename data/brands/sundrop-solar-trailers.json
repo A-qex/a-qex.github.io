@@ -1,0 +1,13 @@
+{
+  "id": 4922,
+  "name": "SUNDROP SOLAR TRAILERS",
+  "slug": "sundrop-solar-trailers",
+  "logo": "logos/sundrop-solar-trailers.svg",
+  "models": [
+    {
+      "id": 12028,
+      "name": "SunDrop Solar Trailers",
+      "slug": "sundrop-solar-trailers"
+    }
+  ]
+}

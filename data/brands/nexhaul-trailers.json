@@ -1,0 +1,13 @@
+{
+  "id": 6599,
+  "name": "NEXHAUL TRAILERS",
+  "slug": "nexhaul-trailers",
+  "logo": "logos/nexhaul-trailers.svg",
+  "models": [
+    {
+      "id": 37266,
+      "name": "Nexhaul Trailers",
+      "slug": "nexhaul-trailers"
+    }
+  ]
+}

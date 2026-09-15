@@ -1,0 +1,18 @@
+{
+  "id": 719,
+  "name": "AMERICAN SCOOTER MANUFACTURING",
+  "slug": "american-scooter-manufacturing",
+  "logo": "logos/american-scooter-manufacturing.svg",
+  "models": [
+    {
+      "id": 3855,
+      "name": "Kong50",
+      "slug": "kong50"
+    },
+    {
+      "id": 3856,
+      "name": "Dragstah",
+      "slug": "dragstah"
+    }
+  ]
+}

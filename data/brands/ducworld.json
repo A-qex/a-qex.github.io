@@ -1,0 +1,13 @@
+{
+  "id": 1323,
+  "name": "DUCWORLD",
+  "slug": "ducworld",
+  "logo": "logos/ducworld.svg",
+  "models": [
+    {
+      "id": 27094,
+      "name": "Monoshock Rear",
+      "slug": "monoshock-rear"
+    }
+  ]
+}

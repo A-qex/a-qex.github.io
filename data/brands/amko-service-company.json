@@ -1,0 +1,13 @@
+{
+  "id": 8924,
+  "name": "AMKO SERVICE COMPANY",
+  "slug": "amko-service-company",
+  "logo": "logos/amko-service-company.svg",
+  "models": [
+    {
+      "id": 23040,
+      "name": "Amko Service Company",
+      "slug": "amko-service-company"
+    }
+  ]
+}

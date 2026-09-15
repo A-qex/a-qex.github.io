@@ -1,0 +1,13 @@
+{
+  "id": 12340,
+  "name": "TRAIL MAXX",
+  "slug": "trail-maxx",
+  "logo": "logos/trail-maxx.svg",
+  "models": [
+    {
+      "id": 32208,
+      "name": "Trail Maxx",
+      "slug": "trail-maxx"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12944,
+  "name": "ALEMAN",
+  "slug": "aleman",
+  "logo": "logos/aleman.svg",
+  "models": [
+    {
+      "id": 34017,
+      "name": "Aleman",
+      "slug": "aleman"
+    }
+  ]
+}

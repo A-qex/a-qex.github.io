@@ -1,0 +1,13 @@
+{
+  "id": 4577,
+  "name": "BIG SUR",
+  "slug": "big-sur",
+  "logo": "logos/big-sur.svg",
+  "models": [
+    {
+      "id": 9725,
+      "name": "Big Sur",
+      "slug": "big-sur"
+    }
+  ]
+}

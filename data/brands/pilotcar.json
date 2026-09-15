@@ -1,0 +1,53 @@
+{
+  "id": 11262,
+  "name": "PILOTCAR",
+  "slug": "pilotcar",
+  "logo": "logos/pilotcar.svg",
+  "models": [
+    {
+      "id": 29299,
+      "name": "PC-2",
+      "slug": "pc-2"
+    },
+    {
+      "id": 29300,
+      "name": "PC-2+2",
+      "slug": "pc-2-2"
+    },
+    {
+      "id": 29301,
+      "name": "PC-4+2",
+      "slug": "pc-4-2"
+    },
+    {
+      "id": 29303,
+      "name": "PC-6+2",
+      "slug": "pc-6-2"
+    },
+    {
+      "id": 29304,
+      "name": "PC-W",
+      "slug": "pc-w"
+    },
+    {
+      "id": 29305,
+      "name": "PC-A",
+      "slug": "pc-a"
+    },
+    {
+      "id": 29306,
+      "name": "PC-H",
+      "slug": "pc-h"
+    },
+    {
+      "id": 29313,
+      "name": "PC-4",
+      "slug": "pc-4"
+    },
+    {
+      "id": 33672,
+      "name": "PC-6",
+      "slug": "pc-6"
+    }
+  ]
+}

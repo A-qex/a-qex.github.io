@@ -1,0 +1,13 @@
+{
+  "id": 10925,
+  "name": "TITAN ELECTRIC VEHICLES",
+  "slug": "titan-electric-vehicles",
+  "logo": "logos/titan-electric-vehicles.svg",
+  "models": [
+    {
+      "id": 28598,
+      "name": "TITAN",
+      "slug": "titan"
+    }
+  ]
+}

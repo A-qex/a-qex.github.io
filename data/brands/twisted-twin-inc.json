@@ -1,0 +1,13 @@
+{
+  "id": 8441,
+  "name": "TWISTED TWIN INC",
+  "slug": "twisted-twin-inc",
+  "logo": "logos/twisted-twin-inc.svg",
+  "models": [
+    {
+      "id": 22371,
+      "name": "Twisted Twin Custom Motorcycles",
+      "slug": "twisted-twin-custom-motorcycles"
+    }
+  ]
+}

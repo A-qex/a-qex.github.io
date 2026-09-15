@@ -1,0 +1,13 @@
+{
+  "id": 10646,
+  "name": "VLC TRAILERS",
+  "slug": "vlc-trailers",
+  "logo": "logos/vlc-trailers.svg",
+  "models": [
+    {
+      "id": 27993,
+      "name": "VLC Trailers",
+      "slug": "vlc-trailers"
+    }
+  ]
+}

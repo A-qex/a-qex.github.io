@@ -1,0 +1,13 @@
+{
+  "id": 1072,
+  "name": "BROYHILL",
+  "slug": "broyhill",
+  "logo": "logos/broyhill.svg",
+  "models": [
+    {
+      "id": 4352,
+      "name": "Broyhill",
+      "slug": "broyhill"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": 12836,
+  "name": "BC",
+  "slug": "bc",
+  "logo": "logos/bc.svg",
+  "models": [
+    {
+      "id": 7540,
+      "name": "TEBCO of KY, Inc",
+      "slug": "tebco-of-ky-inc"
+    },
+    {
+      "id": 8380,
+      "name": "ABC Enterprises",
+      "slug": "abc-enterprises"
+    },
+    {
+      "id": 8381,
+      "name": "ABC Manufacturing",
+      "slug": "abc-manufacturing"
+    },
+    {
+      "id": 13930,
+      "name": "Fabco Trailer",
+      "slug": "fabco-trailer"
+    },
+    {
+      "id": 14214,
+      "name": "BCI Trailers",
+      "slug": "bci-trailers"
+    },
+    {
+      "id": 15681,
+      "name": "Webco Pacific Trailer",
+      "slug": "webco-pacific-trailer"
+    },
+    {
+      "id": 17846,
+      "name": "Heartland Trailers of BC",
+      "slug": "heartland-trailers-of-bc"
+    },
+    {
+      "id": 17975,
+      "name": "BC Trailers",
+      "slug": "bc-trailers"
+    },
+    {
+      "id": 18164,
+      "name": "DABCO FABRICATION",
+      "slug": "dabco-fabrication"
+    },
+    {
+      "id": 18335,
+      "name": "HBC GROUP LLC",
+      "slug": "hbc-group-llc"
+    },
+    {
+      "id": 18459,
+      "name": "ROBCOL, INC.",
+      "slug": "robcol-inc"
+    },
+    {
+      "id": 18923,
+      "name": "BCA INDUSTRIES",
+      "slug": "bca-industries"
+    },
+    {
+      "id": 20623,
+      "name": "BCA Fabrication LLC",
+      "slug": "bca-fabrication-llc"
+    },
+    {
+      "id": 21119,
+      "name": "2x2",
+      "slug": "2x2"
+    },
+    {
+      "id": 21252,
+      "name": "SPA DOLLY",
+      "slug": "spa-dolly"
+    },
+    {
+      "id": 21253,
+      "name": "MULTI SPA",
+      "slug": "multi-spa"
+    },
+    {
+      "id": 22608,
+      "name": "BBC Passenger Car",
+      "slug": "bbc-passenger-car"
+    },
+    {
+      "id": 22609,
+      "name": "BBC Motorcycle",
+      "slug": "bbc-motorcycle"
+    },
+    {
+      "id": 23713,
+      "name": "Bobcat Trailer Company, Inc.",
+      "slug": "bobcat-trailer-company-inc"
+    },
+    {
+      "id": 23809,
+      "name": "PBCLV Inc.",
+      "slug": "pbclv-inc"
+    },
+    {
+      "id": 27089,
+      "name": "BCL Fabrication",
+      "slug": "bcl-fabrication"
+    },
+    {
+      "id": 27733,
+      "name": "2x2 ADV",
+      "slug": "2x2-adv"
+    },
+    {
+      "id": 28452,
+      "name": "2x1",
+      "slug": "2x1"
+    },
+    {
+      "id": 28709,
+      "name": "BCD TRAILER LLC",
+      "slug": "bcd-trailer-llc"
+    },
+    {
+      "id": 29744,
+      "name": "ABCMFG, Inc",
+      "slug": "abcmfg-inc"
+    },
+    {
+      "id": 30319,
+      "name": "E-bicycle",
+      "slug": "e-bicycle"
+    },
+    {
+      "id": 32314,
+      "name": "Bulldog Canyon",
+      "slug": "bulldog-canyon"
+    },
+    {
+      "id": 32315,
+      "name": "Box Canyon",
+      "slug": "box-canyon"
+    },
+    {
+      "id": 32316,
+      "name": "Grand Canyon",
+      "slug": "grand-canyon"
+    },
+    {
+      "id": 33767,
+      "name": "BC",
+      "slug": "bc"
+    },
+    {
+      "id": 36392,
+      "name": "Blue Collar Trailers (BCTR)",
+      "slug": "blue-collar-trailers-bctr"
+    },
+    {
+      "id": 38542,
+      "name": "BCT Trailers",
+      "slug": "bct-trailers"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 3916,
+  "name": "AMAZE-N-TOW",
+  "slug": "amaze-n-tow",
+  "logo": "logos/amaze-n-tow.svg",
+  "models": [
+    {
+      "id": 4903,
+      "name": "Amaze-N-Tow, LLC.",
+      "slug": "amaze-n-tow-llc"
+    },
+    {
+      "id": 8546,
+      "name": "AMAZE-N-TOW",
+      "slug": "amaze-n-tow"
+    }
+  ]
+}

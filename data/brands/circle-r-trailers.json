@@ -1,0 +1,13 @@
+{
+  "id": 4969,
+  "name": "CIRCLE R TRAILERS",
+  "slug": "circle-r-trailers",
+  "logo": "logos/circle-r-trailers.svg",
+  "models": [
+    {
+      "id": 12138,
+      "name": "Circle R Trailers",
+      "slug": "circle-r-trailers"
+    }
+  ]
+}

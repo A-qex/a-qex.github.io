@@ -1,0 +1,13 @@
+{
+  "id": 12790,
+  "name": "TEXAS SIDECAR",
+  "slug": "texas-sidecar",
+  "logo": "logos/texas-sidecar.svg",
+  "models": [
+    {
+      "id": 33666,
+      "name": "Texas Sidecar",
+      "slug": "texas-sidecar"
+    }
+  ]
+}

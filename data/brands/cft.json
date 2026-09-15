@@ -1,0 +1,23 @@
+{
+  "id": 11148,
+  "name": "CFT",
+  "slug": "cft",
+  "logo": "logos/cft.svg",
+  "models": [
+    {
+      "id": 29084,
+      "name": "CFT",
+      "slug": "cft"
+    },
+    {
+      "id": 29393,
+      "name": "CFT Trailers",
+      "slug": "cft-trailers"
+    },
+    {
+      "id": 29394,
+      "name": "ECO2 CFT Trailers",
+      "slug": "eco2-cft-trailers"
+    }
+  ]
+}

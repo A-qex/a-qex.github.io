@@ -1,0 +1,13 @@
+{
+  "id": 9741,
+  "name": "UNIFIED TRAILER COMPANY",
+  "slug": "unified-trailer-company",
+  "logo": "logos/unified-trailer-company.svg",
+  "models": [
+    {
+      "id": 24950,
+      "name": "Unified Trailer Company",
+      "slug": "unified-trailer-company"
+    }
+  ]
+}

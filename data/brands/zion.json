@@ -1,0 +1,83 @@
+{
+  "id": 13375,
+  "name": "ZION",
+  "slug": "zion",
+  "logo": "logos/zion.svg",
+  "models": [
+    {
+      "id": 4198,
+      "name": "Economy",
+      "slug": "economy"
+    },
+    {
+      "id": 4199,
+      "name": "Family",
+      "slug": "family"
+    },
+    {
+      "id": 4200,
+      "name": "Green",
+      "slug": "green"
+    },
+    {
+      "id": 4201,
+      "name": "Performance",
+      "slug": "performance"
+    },
+    {
+      "id": 4202,
+      "name": "Luxury",
+      "slug": "luxury"
+    },
+    {
+      "id": 4203,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 4204,
+      "name": "Commercial",
+      "slug": "commercial"
+    },
+    {
+      "id": 4205,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 4206,
+      "name": "Off Road",
+      "slug": "off-road"
+    },
+    {
+      "id": 4207,
+      "name": "Racing",
+      "slug": "racing"
+    },
+    {
+      "id": 4208,
+      "name": "Specialty",
+      "slug": "specialty"
+    },
+    {
+      "id": 23798,
+      "name": "Zion's Tiny Homes",
+      "slug": "zion-s-tiny-homes"
+    },
+    {
+      "id": 28929,
+      "name": "Fuzion",
+      "slug": "fuzion"
+    },
+    {
+      "id": 29739,
+      "name": "ZION OFF-ROAD",
+      "slug": "zion-off-road"
+    },
+    {
+      "id": 35439,
+      "name": "Zion",
+      "slug": "zion"
+    }
+  ]
+}

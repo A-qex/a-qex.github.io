@@ -1,0 +1,13 @@
+{
+  "id": 13880,
+  "name": "SOPILOTES TRAILERS",
+  "slug": "sopilotes-trailers",
+  "logo": "logos/sopilotes-trailers.svg",
+  "models": [
+    {
+      "id": 37259,
+      "name": "SOPILOTES TRAILERS",
+      "slug": "sopilotes-trailers"
+    }
+  ]
+}

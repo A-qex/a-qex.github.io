@@ -1,0 +1,13 @@
+{
+  "id": 726,
+  "name": "COYOTE MFG LLC TRAILERS",
+  "slug": "coyote-mfg-llc-trailers",
+  "logo": "logos/coyote-mfg-llc-trailers.svg",
+  "models": [
+    {
+      "id": 3864,
+      "name": "Coyote MFG LLC Trailers",
+      "slug": "coyote-mfg-llc-trailers"
+    }
+  ]
+}

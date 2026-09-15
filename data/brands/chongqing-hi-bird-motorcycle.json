@@ -1,0 +1,13 @@
+{
+  "id": 1372,
+  "name": "CHONGQING HI-BIRD MOTORCYCLE",
+  "slug": "chongqing-hi-bird-motorcycle",
+  "logo": "logos/chongqing-hi-bird-motorcycle.svg",
+  "models": [
+    {
+      "id": 4715,
+      "name": "Chongqing Hi-Bird Motorcycle",
+      "slug": "chongqing-hi-bird-motorcycle"
+    }
+  ]
+}

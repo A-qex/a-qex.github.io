@@ -1,0 +1,88 @@
+{
+  "id": 5939,
+  "name": "THOMSEN",
+  "slug": "thomsen",
+  "logo": "logos/thomsen.svg",
+  "models": [
+    {
+      "id": 15610,
+      "name": "Thomsen Equipment",
+      "slug": "thomsen-equipment"
+    },
+    {
+      "id": 15611,
+      "name": "A-3.10 Tag",
+      "slug": "a-3-10-tag"
+    },
+    {
+      "id": 15612,
+      "name": "A-3.10 Mobil",
+      "slug": "a-3-10-mobil"
+    },
+    {
+      "id": 15613,
+      "name": "A-3.75 Tag",
+      "slug": "a-3-75-tag"
+    },
+    {
+      "id": 15614,
+      "name": "A-3.75 Mobil",
+      "slug": "a-3-75-mobil"
+    },
+    {
+      "id": 15615,
+      "name": "TTS 1802-D",
+      "slug": "tts-1802-d"
+    },
+    {
+      "id": 15616,
+      "name": "TTS 2003-D",
+      "slug": "tts-2003-d"
+    },
+    {
+      "id": 15617,
+      "name": "TTS 2045-D",
+      "slug": "tts-2045-d"
+    },
+    {
+      "id": 15618,
+      "name": "TTS 2060-D",
+      "slug": "tts-2060-d"
+    },
+    {
+      "id": 15619,
+      "name": "TTS 4001-D",
+      "slug": "tts-4001-d"
+    },
+    {
+      "id": 15620,
+      "name": "TTS 4002-D",
+      "slug": "tts-4002-d"
+    },
+    {
+      "id": 15622,
+      "name": "TTS 4803-D",
+      "slug": "tts-4803-d"
+    },
+    {
+      "id": 15623,
+      "name": "TTS 5001-D",
+      "slug": "tts-5001-d"
+    },
+    {
+      "id": 15624,
+      "name": "TTS 5002-D",
+      "slug": "tts-5002-d"
+    },
+    {
+      "id": 15625,
+      "name": "TTS 12002-D",
+      "slug": "tts-12002-d"
+    },
+    {
+      "id": 15626,
+      "name": "TTS 12003-D",
+      "slug": "tts-12003-d"
+    }
+  ]
+}

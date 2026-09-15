@@ -1,0 +1,13 @@
+{
+  "id": 13568,
+  "name": "PROMATEC",
+  "slug": "promatec",
+  "logo": "logos/promatec.svg",
+  "models": [
+    {
+      "id": 36112,
+      "name": "Promatec",
+      "slug": "promatec"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 3247,
+  "name": "TANQUES Y EQUIPOS INDUSTRIALES",
+  "slug": "tanques-y-equipos-industriales",
+  "logo": "logos/tanques-y-equipos-industriales.svg",
+  "models": [
+    {
+      "id": 7382,
+      "name": "Elk",
+      "slug": "elk"
+    },
+    {
+      "id": 7383,
+      "name": "Petrobahn",
+      "slug": "petrobahn"
+    }
+  ]
+}

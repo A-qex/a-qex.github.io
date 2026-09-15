@@ -1,0 +1,13 @@
+{
+  "id": 1455,
+  "name": "BOATHOUSE DISCOUNT MARINE DBA CAPTAIN'S CHOICE TRAILERS",
+  "slug": "boathouse-discount-marine-dba-captain-s-choice-trailers",
+  "logo": "logos/boathouse-discount-marine-dba-captain-s-choice-trailers.svg",
+  "models": [
+    {
+      "id": 5666,
+      "name": "Boathouse Discount Marine dba Captain's Choice Trailers",
+      "slug": "boathouse-discount-marine-dba-captain-s-choice-trailers"
+    }
+  ]
+}

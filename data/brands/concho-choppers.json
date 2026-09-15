@@ -1,0 +1,13 @@
+{
+  "id": 4540,
+  "name": "CONCHO CHOPPERS",
+  "slug": "concho-choppers",
+  "logo": "logos/concho-choppers.svg",
+  "models": [
+    {
+      "id": 9630,
+      "name": "Concho Choppers",
+      "slug": "concho-choppers"
+    }
+  ]
+}

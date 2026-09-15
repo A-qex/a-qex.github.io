@@ -1,0 +1,13 @@
+{
+  "id": 5585,
+  "name": "SUPERIOR MANUFACTURING & ENGINEERING COR",
+  "slug": "superior-manufacturing-engineering-cor",
+  "logo": "logos/superior-manufacturing-engineering-cor.svg",
+  "models": [
+    {
+      "id": 14477,
+      "name": "Superior Manufacturing",
+      "slug": "superior-manufacturing"
+    }
+  ]
+}

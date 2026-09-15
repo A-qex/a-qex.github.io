@@ -1,0 +1,18 @@
+{
+  "id": 4670,
+  "name": "OH DEER AUTO BODY LLC",
+  "slug": "oh-deer-auto-body-llc",
+  "logo": "logos/oh-deer-auto-body-llc.svg",
+  "models": [
+    {
+      "id": 9922,
+      "name": "UAV Custom Fabrication",
+      "slug": "uav-custom-fabrication"
+    },
+    {
+      "id": 12805,
+      "name": "Sherpa Trailer",
+      "slug": "sherpa-trailer"
+    }
+  ]
+}

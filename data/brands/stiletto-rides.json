@@ -1,0 +1,13 @@
+{
+  "id": 3664,
+  "name": "STILETTO RIDES",
+  "slug": "stiletto-rides",
+  "logo": "logos/stiletto-rides.svg",
+  "models": [
+    {
+      "id": 8062,
+      "name": "Stiletto Rides",
+      "slug": "stiletto-rides"
+    }
+  ]
+}

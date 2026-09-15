@@ -1,0 +1,13 @@
+{
+  "id": 5001,
+  "name": "SPECIALTY PERFORMANCE LLC",
+  "slug": "specialty-performance-llc",
+  "logo": "logos/specialty-performance-llc.svg",
+  "models": [
+    {
+      "id": 12266,
+      "name": "Specialty Performance LLC",
+      "slug": "specialty-performance-llc"
+    }
+  ]
+}

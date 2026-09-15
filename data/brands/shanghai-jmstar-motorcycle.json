@@ -1,0 +1,123 @@
+{
+  "id": 3430,
+  "name": "SHANGHAI JMSTAR MOTORCYCLE",
+  "slug": "shanghai-jmstar-motorcycle",
+  "logo": "logos/shanghai-jmstar-motorcycle.svg",
+  "models": [
+    {
+      "id": 7717,
+      "name": "SHANGHAI JMSTAR MOTORCYCLE",
+      "slug": "shanghai-jmstar-motorcycle"
+    },
+    {
+      "id": 7809,
+      "name": "JSD50QT-2/JSD150T-2/JDS250T-2",
+      "slug": "jsd50qt-2-jsd150t-2-jds250t-2"
+    },
+    {
+      "id": 7810,
+      "name": "JSD250T",
+      "slug": "jsd250t"
+    },
+    {
+      "id": 7811,
+      "name": "JSD50QT-3/JSD150T-3",
+      "slug": "jsd50qt-3-jsd150t-3"
+    },
+    {
+      "id": 7812,
+      "name": "JSD50QT-4/JSD150T-4",
+      "slug": "jsd50qt-4-jsd150t-4"
+    },
+    {
+      "id": 7813,
+      "name": "JSD50QT-5/JSD125T-5/JSD250T-5",
+      "slug": "jsd50qt-5-jsd125t-5-jsd250t-5"
+    },
+    {
+      "id": 7814,
+      "name": "JSD50QT-6/JSD125T-6/JSD250T-6",
+      "slug": "jsd50qt-6-jsd125t-6-jsd250t-6"
+    },
+    {
+      "id": 7815,
+      "name": "JSD125T-7",
+      "slug": "jsd125t-7"
+    },
+    {
+      "id": 7816,
+      "name": "JSD125T-8/JSD150T-8",
+      "slug": "jsd125t-8-jsd150t-8"
+    },
+    {
+      "id": 7817,
+      "name": "JSD50QT-9A/JSD125T-9/JSD150T-9",
+      "slug": "jsd50qt-9a-jsd125t-9-jsd150t-9"
+    },
+    {
+      "id": 7818,
+      "name": "JSD50QT-11/JSD125T-11/JSD150T-11",
+      "slug": "jsd50qt-11-jsd125t-11-jsd150t-11"
+    },
+    {
+      "id": 7819,
+      "name": "JSD50QT-13",
+      "slug": "jsd50qt-13"
+    },
+    {
+      "id": 7821,
+      "name": "JSD50QT-14",
+      "slug": "jsd50qt-14"
+    },
+    {
+      "id": 7822,
+      "name": "JSD50QT-15/JSD150T-15",
+      "slug": "jsd50qt-15-jsd150t-15"
+    },
+    {
+      "id": 7823,
+      "name": "JSD50QT-16/JSD150T-16",
+      "slug": "jsd50qt-16-jsd150t-16"
+    },
+    {
+      "id": 7824,
+      "name": "JSD50QT-17/JSD125T-17/",
+      "slug": "jsd50qt-17-jsd125t-17"
+    },
+    {
+      "id": 7825,
+      "name": "JSD50QT-18/JSD125T-18/JSD150T-18/SD250T-18",
+      "slug": "jsd50qt-18-jsd125t-18-jsd150t-18-sd250t-18"
+    },
+    {
+      "id": 7826,
+      "name": "JSD50QT-19/JSD125T-19/JSD150T-19",
+      "slug": "jsd50qt-19-jsd125t-19-jsd150t-19"
+    },
+    {
+      "id": 7827,
+      "name": "JSD50QT-20/JSD125-20/JSD150T-20",
+      "slug": "jsd50qt-20-jsd125-20-jsd150t-20"
+    },
+    {
+      "id": 7828,
+      "name": "JSD50QT-21/JSD150T-21/JSD125T-21",
+      "slug": "jsd50qt-21-jsd150t-21-jsd125t-21"
+    },
+    {
+      "id": 7830,
+      "name": "JSD50QT-23",
+      "slug": "jsd50qt-23"
+    },
+    {
+      "id": 7831,
+      "name": "JSD125T-22/JSD150T-22",
+      "slug": "jsd125t-22-jsd150t-22"
+    },
+    {
+      "id": 31852,
+      "name": "JSD50QT - 12",
+      "slug": "jsd50qt-12"
+    }
+  ]
+}

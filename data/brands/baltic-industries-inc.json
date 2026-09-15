@@ -1,0 +1,23 @@
+{
+  "id": 7542,
+  "name": "BALTIC INDUSTRIES INC",
+  "slug": "baltic-industries-inc",
+  "logo": "logos/baltic-industries-inc.svg",
+  "models": [
+    {
+      "id": 20438,
+      "name": "Heavy Duty",
+      "slug": "heavy-duty"
+    },
+    {
+      "id": 20439,
+      "name": "Medium Duty",
+      "slug": "medium-duty"
+    },
+    {
+      "id": 20440,
+      "name": "Light Duty",
+      "slug": "light-duty"
+    }
+  ]
+}

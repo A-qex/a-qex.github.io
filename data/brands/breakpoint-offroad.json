@@ -1,0 +1,13 @@
+{
+  "id": 10742,
+  "name": "BREAKPOINT OFFROAD",
+  "slug": "breakpoint-offroad",
+  "logo": "logos/breakpoint-offroad.svg",
+  "models": [
+    {
+      "id": 28187,
+      "name": "Breakpoint Offroad",
+      "slug": "breakpoint-offroad"
+    }
+  ]
+}

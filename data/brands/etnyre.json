@@ -1,0 +1,13 @@
+{
+  "id": 9133,
+  "name": "ETNYRE",
+  "slug": "etnyre",
+  "logo": "logos/etnyre.svg",
+  "models": [
+    {
+      "id": 23367,
+      "name": "Etnyre",
+      "slug": "etnyre"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12314,
+  "name": "CARGO UNITED, LLC",
+  "slug": "cargo-united-llc",
+  "logo": "logos/cargo-united-llc.svg",
+  "models": [
+    {
+      "id": 32071,
+      "name": "Cargo United, LLC",
+      "slug": "cargo-united-llc"
+    }
+  ]
+}

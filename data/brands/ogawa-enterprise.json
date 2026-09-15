@@ -1,0 +1,13 @@
+{
+  "id": 7036,
+  "name": "OGAWA ENTERPRISE",
+  "slug": "ogawa-enterprise",
+  "logo": "logos/ogawa-enterprise.svg",
+  "models": [
+    {
+      "id": 18676,
+      "name": "OGAWA ENTERPRISE",
+      "slug": "ogawa-enterprise"
+    }
+  ]
+}

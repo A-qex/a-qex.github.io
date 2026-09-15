@@ -1,0 +1,73 @@
+{
+  "id": 11094,
+  "name": "CRUISER",
+  "slug": "cruiser",
+  "logo": "logos/cruiser.svg",
+  "models": [
+    {
+      "id": 6904,
+      "name": "Riverside Cruiser",
+      "slug": "riverside-cruiser"
+    },
+    {
+      "id": 12894,
+      "name": "Catamaran Cruisers",
+      "slug": "catamaran-cruisers"
+    },
+    {
+      "id": 19728,
+      "name": "XJ",
+      "slug": "xj"
+    },
+    {
+      "id": 23547,
+      "name": "Vista Cruiser Mfg.",
+      "slug": "vista-cruiser-mfg"
+    },
+    {
+      "id": 25898,
+      "name": "LC79-R",
+      "slug": "lc79-r"
+    },
+    {
+      "id": 25899,
+      "name": "LC78-R",
+      "slug": "lc78-r"
+    },
+    {
+      "id": 25904,
+      "name": "LC40-R",
+      "slug": "lc40-r"
+    },
+    {
+      "id": 25905,
+      "name": "LC44-R",
+      "slug": "lc44-r"
+    },
+    {
+      "id": 25906,
+      "name": "LC45-R",
+      "slug": "lc45-r"
+    },
+    {
+      "id": 25907,
+      "name": "LC47-R",
+      "slug": "lc47-r"
+    },
+    {
+      "id": 27488,
+      "name": "Phoenix Cruiser",
+      "slug": "phoenix-cruiser"
+    },
+    {
+      "id": 28928,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 35736,
+      "name": "Shadow Cruiser",
+      "slug": "shadow-cruiser"
+    }
+  ]
+}

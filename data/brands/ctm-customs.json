@@ -1,0 +1,13 @@
+{
+  "id": 1355,
+  "name": "CTM CUSTOMS",
+  "slug": "ctm-customs",
+  "logo": "logos/ctm-customs.svg",
+  "models": [
+    {
+      "id": 5945,
+      "name": "CTM Customs",
+      "slug": "ctm-customs"
+    }
+  ]
+}

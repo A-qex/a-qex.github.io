@@ -1,0 +1,13 @@
+{
+  "id": 12284,
+  "name": "URAL (IMZ-KAZAKHSTAN, LLC)",
+  "slug": "ural-imz-kazakhstan-llc",
+  "logo": "logos/ural-imz-kazakhstan-llc.svg",
+  "models": [
+    {
+      "id": 32014,
+      "name": "Ural",
+      "slug": "ural"
+    }
+  ]
+}

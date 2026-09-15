@@ -1,0 +1,13 @@
+{
+  "id": 13257,
+  "name": "WEST POINT",
+  "slug": "west-point",
+  "logo": "logos/west-point.svg",
+  "models": [
+    {
+      "id": 35196,
+      "name": "West Point",
+      "slug": "west-point"
+    }
+  ]
+}

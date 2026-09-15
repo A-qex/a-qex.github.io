@@ -1,0 +1,13 @@
+{
+  "id": 2617,
+  "name": "QUANTUM LEAP",
+  "slug": "quantum-leap",
+  "logo": "logos/quantum-leap.svg",
+  "models": [
+    {
+      "id": 6453,
+      "name": "Quantum Leap",
+      "slug": "quantum-leap"
+    }
+  ]
+}

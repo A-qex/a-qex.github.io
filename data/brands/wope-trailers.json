@@ -1,0 +1,13 @@
+{
+  "id": 8644,
+  "name": "WOPE TRAILERS",
+  "slug": "wope-trailers",
+  "logo": "logos/wope-trailers.svg",
+  "models": [
+    {
+      "id": 22681,
+      "name": "WOPE Trailers",
+      "slug": "wope-trailers"
+    }
+  ]
+}

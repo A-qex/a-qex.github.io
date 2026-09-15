@@ -1,0 +1,2608 @@
+{
+  "id": 12839,
+  "name": "EV",
+  "slug": "ev",
+  "logo": "logos/ev.svg",
+  "models": [
+    {
+      "id": 1828,
+      "name": "Aveo",
+      "slug": "aveo"
+    },
+    {
+      "id": 1829,
+      "name": "Camaro",
+      "slug": "camaro"
+    },
+    {
+      "id": 1830,
+      "name": "Caprice Police Vehicle",
+      "slug": "caprice-police-vehicle"
+    },
+    {
+      "id": 1831,
+      "name": "Corvette",
+      "slug": "corvette"
+    },
+    {
+      "id": 1832,
+      "name": "Cruze",
+      "slug": "cruze"
+    },
+    {
+      "id": 1833,
+      "name": "Impala",
+      "slug": "impala"
+    },
+    {
+      "id": 1834,
+      "name": "Malibu",
+      "slug": "malibu"
+    },
+    {
+      "id": 1835,
+      "name": "Sonic",
+      "slug": "sonic"
+    },
+    {
+      "id": 1836,
+      "name": "Spark",
+      "slug": "spark"
+    },
+    {
+      "id": 1837,
+      "name": "SS",
+      "slug": "ss"
+    },
+    {
+      "id": 1838,
+      "name": "Volt",
+      "slug": "volt"
+    },
+    {
+      "id": 1846,
+      "name": "Captiva Sport",
+      "slug": "captiva-sport"
+    },
+    {
+      "id": 1847,
+      "name": "Equinox",
+      "slug": "equinox"
+    },
+    {
+      "id": 1848,
+      "name": "Express",
+      "slug": "express"
+    },
+    {
+      "id": 1849,
+      "name": "Orlando",
+      "slug": "orlando"
+    },
+    {
+      "id": 1850,
+      "name": "Silverado",
+      "slug": "silverado"
+    },
+    {
+      "id": 1851,
+      "name": "Suburban",
+      "slug": "suburban"
+    },
+    {
+      "id": 1852,
+      "name": "Tahoe",
+      "slug": "tahoe"
+    },
+    {
+      "id": 1853,
+      "name": "Traverse",
+      "slug": "traverse"
+    },
+    {
+      "id": 1854,
+      "name": "Tracker",
+      "slug": "tracker"
+    },
+    {
+      "id": 1921,
+      "name": "City Express",
+      "slug": "city-express"
+    },
+    {
+      "id": 3531,
+      "name": "Geo Prizm",
+      "slug": "geo-prizm"
+    },
+    {
+      "id": 3876,
+      "name": "Avalanche",
+      "slug": "avalanche"
+    },
+    {
+      "id": 3983,
+      "name": "Deviant Design",
+      "slug": "deviant-design"
+    },
+    {
+      "id": 3984,
+      "name": "Devil Dawg",
+      "slug": "devil-dawg"
+    },
+    {
+      "id": 4047,
+      "name": "Matiz",
+      "slug": "matiz"
+    },
+    {
+      "id": 4086,
+      "name": "Colorado",
+      "slug": "colorado"
+    },
+    {
+      "id": 4165,
+      "name": "Bus",
+      "slug": "bus"
+    },
+    {
+      "id": 4209,
+      "name": "2 Door Wave",
+      "slug": "2-door-wave"
+    },
+    {
+      "id": 4212,
+      "name": "EVAC",
+      "slug": "evac"
+    },
+    {
+      "id": 4215,
+      "name": "4 Door Wave",
+      "slug": "4-door-wave"
+    },
+    {
+      "id": 4216,
+      "name": "2 Door Inizio Sports Car",
+      "slug": "2-door-inizio-sports-car"
+    },
+    {
+      "id": 4217,
+      "name": "2 Door Wave Truck",
+      "slug": "2-door-wave-truck"
+    },
+    {
+      "id": 4218,
+      "name": "4 Door Wave Truck",
+      "slug": "4-door-wave-truck"
+    },
+    {
+      "id": 4219,
+      "name": "Motorcycle Wave",
+      "slug": "motorcycle-wave"
+    },
+    {
+      "id": 4220,
+      "name": "Custom Vehicle",
+      "slug": "custom-vehicle"
+    },
+    {
+      "id": 4221,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 4222,
+      "name": "Liv Wise",
+      "slug": "liv-wise"
+    },
+    {
+      "id": 4232,
+      "name": "Evaco Acquisition",
+      "slug": "evaco-acquisition"
+    },
+    {
+      "id": 4234,
+      "name": "Cobalt",
+      "slug": "cobalt"
+    },
+    {
+      "id": 4235,
+      "name": "EVCOR",
+      "slug": "evcor"
+    },
+    {
+      "id": 4240,
+      "name": "EverGreen Recreational Vehicles",
+      "slug": "evergreen-recreational-vehicles"
+    },
+    {
+      "id": 4251,
+      "name": "Optra",
+      "slug": "optra"
+    },
+    {
+      "id": 4252,
+      "name": "Evergreen Trailer",
+      "slug": "evergreen-trailer"
+    },
+    {
+      "id": 4255,
+      "name": "Kalos",
+      "slug": "kalos"
+    },
+    {
+      "id": 4281,
+      "name": "Evil Empire Choppers",
+      "slug": "evil-empire-choppers"
+    },
+    {
+      "id": 4284,
+      "name": "Titanium",
+      "slug": "titanium"
+    },
+    {
+      "id": 4285,
+      "name": "Neon",
+      "slug": "neon"
+    },
+    {
+      "id": 4286,
+      "name": "Helium",
+      "slug": "helium"
+    },
+    {
+      "id": 4312,
+      "name": "Elevated Security",
+      "slug": "elevated-security"
+    },
+    {
+      "id": 4481,
+      "name": "Foss Developing",
+      "slug": "foss-developing"
+    },
+    {
+      "id": 4502,
+      "name": "Solar Bug",
+      "slug": "solar-bug"
+    },
+    {
+      "id": 4548,
+      "name": "Trailblazer",
+      "slug": "trailblazer"
+    },
+    {
+      "id": 4586,
+      "name": "HHR",
+      "slug": "hhr"
+    },
+    {
+      "id": 4588,
+      "name": "Uplander",
+      "slug": "uplander"
+    },
+    {
+      "id": 4687,
+      "name": "W4",
+      "slug": "w4"
+    },
+    {
+      "id": 4688,
+      "name": "W5",
+      "slug": "w5"
+    },
+    {
+      "id": 4773,
+      "name": "Monte Carlo",
+      "slug": "monte-carlo"
+    },
+    {
+      "id": 4889,
+      "name": "SSR",
+      "slug": "ssr"
+    },
+    {
+      "id": 4992,
+      "name": "Epica",
+      "slug": "epica"
+    },
+    {
+      "id": 5158,
+      "name": "CLEVELAND CYCLEWERKS",
+      "slug": "cleveland-cyclewerks"
+    },
+    {
+      "id": 5303,
+      "name": "Retriever Trailers",
+      "slug": "retriever-trailers"
+    },
+    {
+      "id": 5405,
+      "name": "Stinger XXT",
+      "slug": "stinger-xxt"
+    },
+    {
+      "id": 5406,
+      "name": "Stinger SS1",
+      "slug": "stinger-ss1"
+    },
+    {
+      "id": 5407,
+      "name": "Stinger SX1",
+      "slug": "stinger-sx1"
+    },
+    {
+      "id": 5408,
+      "name": "Stinger KR7",
+      "slug": "stinger-kr7"
+    },
+    {
+      "id": 5409,
+      "name": "LEVEL TRAILERS",
+      "slug": "level-trailers"
+    },
+    {
+      "id": 5622,
+      "name": "Dream Ridge Development Corporation",
+      "slug": "dream-ridge-development-corporation"
+    },
+    {
+      "id": 5801,
+      "name": "Kev's Welding & Manufacturing",
+      "slug": "kev-s-welding-manufacturing"
+    },
+    {
+      "id": 5936,
+      "name": "Neville Welding, Neville Built",
+      "slug": "neville-welding-neville-built"
+    },
+    {
+      "id": 5937,
+      "name": "Hahm EV",
+      "slug": "hahm-ev"
+    },
+    {
+      "id": 6027,
+      "name": "Mcadus US Product Development, LLC",
+      "slug": "mcadus-us-product-development-llc"
+    },
+    {
+      "id": 6100,
+      "name": "Left Coast Development",
+      "slug": "left-coast-development"
+    },
+    {
+      "id": 6988,
+      "name": "Nevada Department of Corrections",
+      "slug": "nevada-department-of-corrections"
+    },
+    {
+      "id": 7315,
+      "name": "Seven Custom Cycles",
+      "slug": "seven-custom-cycles"
+    },
+    {
+      "id": 7323,
+      "name": "Severe Trailers",
+      "slug": "severe-trailers"
+    },
+    {
+      "id": 7458,
+      "name": "GL1800",
+      "slug": "gl1800"
+    },
+    {
+      "id": 7685,
+      "name": "Model 1",
+      "slug": "model-1"
+    },
+    {
+      "id": 7686,
+      "name": "Model 2",
+      "slug": "model-2"
+    },
+    {
+      "id": 7687,
+      "name": "Model 3",
+      "slug": "model-3"
+    },
+    {
+      "id": 7688,
+      "name": "Model 4",
+      "slug": "model-4"
+    },
+    {
+      "id": 7693,
+      "name": "Spraying Devices, Inc.",
+      "slug": "spraying-devices-inc"
+    },
+    {
+      "id": 7892,
+      "name": "Steves Welding",
+      "slug": "steves-welding"
+    },
+    {
+      "id": 8738,
+      "name": "Evergreen Off Road Campers, LLC",
+      "slug": "evergreen-off-road-campers-llc"
+    },
+    {
+      "id": 8834,
+      "name": "Cavalier",
+      "slug": "cavalier"
+    },
+    {
+      "id": 8835,
+      "name": "U100",
+      "slug": "u100"
+    },
+    {
+      "id": 8881,
+      "name": "3 ton",
+      "slug": "3-ton"
+    },
+    {
+      "id": 8882,
+      "name": "Astro Van",
+      "slug": "astro-van"
+    },
+    {
+      "id": 8883,
+      "name": "Venture",
+      "slug": "venture"
+    },
+    {
+      "id": 8906,
+      "name": "H3 Coach",
+      "slug": "h3-coach"
+    },
+    {
+      "id": 8907,
+      "name": "XL Coach",
+      "slug": "xl-coach"
+    },
+    {
+      "id": 8911,
+      "name": "XL2 Coach",
+      "slug": "xl2-coach"
+    },
+    {
+      "id": 8913,
+      "name": "X3 Coach (Passenger & Commuter)",
+      "slug": "x3-coach-passenger-commuter"
+    },
+    {
+      "id": 9016,
+      "name": "B7",
+      "slug": "b7"
+    },
+    {
+      "id": 9064,
+      "name": "Lumina",
+      "slug": "lumina"
+    },
+    {
+      "id": 9088,
+      "name": "Alero",
+      "slug": "alero"
+    },
+    {
+      "id": 9115,
+      "name": "Caprice",
+      "slug": "caprice"
+    },
+    {
+      "id": 9116,
+      "name": "Corsica",
+      "slug": "corsica"
+    },
+    {
+      "id": 9117,
+      "name": "Beretta",
+      "slug": "beretta"
+    },
+    {
+      "id": 9139,
+      "name": "Hearse/Limo",
+      "slug": "hearse-limo"
+    },
+    {
+      "id": 9799,
+      "name": "Villmow Racing Developments",
+      "slug": "villmow-racing-developments"
+    },
+    {
+      "id": 10043,
+      "name": "Metro",
+      "slug": "metro"
+    },
+    {
+      "id": 10474,
+      "name": "Big Twin",
+      "slug": "big-twin"
+    },
+    {
+      "id": 10475,
+      "name": "Sporty",
+      "slug": "sporty"
+    },
+    {
+      "id": 10575,
+      "name": "Forever Concession Trailers LLC",
+      "slug": "forever-concession-trailers-llc"
+    },
+    {
+      "id": 10978,
+      "name": "GMT-400",
+      "slug": "gmt-400"
+    },
+    {
+      "id": 10979,
+      "name": "Military Truck",
+      "slug": "military-truck"
+    },
+    {
+      "id": 10983,
+      "name": "Forward Control",
+      "slug": "forward-control"
+    },
+    {
+      "id": 10988,
+      "name": "Trax",
+      "slug": "trax"
+    },
+    {
+      "id": 11160,
+      "name": "M6466",
+      "slug": "m6466"
+    },
+    {
+      "id": 11246,
+      "name": "150",
+      "slug": "150"
+    },
+    {
+      "id": 11247,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 11248,
+      "name": "250",
+      "slug": "250"
+    },
+    {
+      "id": 11249,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 11250,
+      "name": "330",
+      "slug": "330"
+    },
+    {
+      "id": 11483,
+      "name": "S-10 Pickup",
+      "slug": "s-10-pickup"
+    },
+    {
+      "id": 11489,
+      "name": "C/K Pickup",
+      "slug": "c-k-pickup"
+    },
+    {
+      "id": 11491,
+      "name": "P - Series",
+      "slug": "p-series"
+    },
+    {
+      "id": 11497,
+      "name": "Lumina APV",
+      "slug": "lumina-apv"
+    },
+    {
+      "id": 11502,
+      "name": "Blazer",
+      "slug": "blazer"
+    },
+    {
+      "id": 12187,
+      "name": "John Evans Manufacturing",
+      "slug": "john-evans-manufacturing"
+    },
+    {
+      "id": 12273,
+      "name": "Evergreen",
+      "slug": "evergreen"
+    },
+    {
+      "id": 12582,
+      "name": "TEVCO MANUFACTURING LLC",
+      "slug": "tevco-manufacturing-llc"
+    },
+    {
+      "id": 13606,
+      "name": "X3 Passenger Coach",
+      "slug": "x3-passenger-coach"
+    },
+    {
+      "id": 13607,
+      "name": "X3 Commuter Coach",
+      "slug": "x3-commuter-coach"
+    },
+    {
+      "id": 13634,
+      "name": "Impala Limited",
+      "slug": "impala-limited"
+    },
+    {
+      "id": 13672,
+      "name": "Bolt EV",
+      "slug": "bolt-ev"
+    },
+    {
+      "id": 13737,
+      "name": "3500HD",
+      "slug": "3500hd"
+    },
+    {
+      "id": 13738,
+      "name": "5500HD",
+      "slug": "5500hd"
+    },
+    {
+      "id": 13739,
+      "name": "3500/4500",
+      "slug": "3500-4500"
+    },
+    {
+      "id": 13740,
+      "name": "4500HD",
+      "slug": "4500hd"
+    },
+    {
+      "id": 13741,
+      "name": "4500XD",
+      "slug": "4500xd"
+    },
+    {
+      "id": 13742,
+      "name": "5500XD",
+      "slug": "5500xd"
+    },
+    {
+      "id": 14032,
+      "name": "T-Series",
+      "slug": "t-series"
+    },
+    {
+      "id": 14033,
+      "name": "C4",
+      "slug": "c4"
+    },
+    {
+      "id": 14034,
+      "name": "C5",
+      "slug": "c5"
+    },
+    {
+      "id": 14035,
+      "name": "C6",
+      "slug": "c6"
+    },
+    {
+      "id": 14036,
+      "name": "C7",
+      "slug": "c7"
+    },
+    {
+      "id": 14037,
+      "name": "C8",
+      "slug": "c8"
+    },
+    {
+      "id": 14040,
+      "name": "W7",
+      "slug": "w7"
+    },
+    {
+      "id": 14166,
+      "name": "Hearse/Limo Commercial Chassis",
+      "slug": "hearse-limo-commercial-chassis"
+    },
+    {
+      "id": 14206,
+      "name": "W3",
+      "slug": "w3"
+    },
+    {
+      "id": 14450,
+      "name": "W6",
+      "slug": "w6"
+    },
+    {
+      "id": 14451,
+      "name": "D7",
+      "slug": "d7"
+    },
+    {
+      "id": 14452,
+      "name": "P6S",
+      "slug": "p6s"
+    },
+    {
+      "id": 14457,
+      "name": "S-10 Blazer",
+      "slug": "s-10-blazer"
+    },
+    {
+      "id": 14458,
+      "name": "P Truck Forward",
+      "slug": "p-truck-forward"
+    },
+    {
+      "id": 14460,
+      "name": "Celebrity",
+      "slug": "celebrity"
+    },
+    {
+      "id": 14461,
+      "name": "Geo Spectrum",
+      "slug": "geo-spectrum"
+    },
+    {
+      "id": 14462,
+      "name": "G-Series",
+      "slug": "g-series"
+    },
+    {
+      "id": 14464,
+      "name": "Cutaway Chassis",
+      "slug": "cutaway-chassis"
+    },
+    {
+      "id": 14465,
+      "name": "Motorhome Chassis",
+      "slug": "motorhome-chassis"
+    },
+    {
+      "id": 14475,
+      "name": "Chevette",
+      "slug": "chevette"
+    },
+    {
+      "id": 14501,
+      "name": "Hi-Cube",
+      "slug": "hi-cube"
+    },
+    {
+      "id": 14502,
+      "name": "Cutaway Van",
+      "slug": "cutaway-van"
+    },
+    {
+      "id": 14506,
+      "name": "S7",
+      "slug": "s7"
+    },
+    {
+      "id": 14513,
+      "name": "Geo Sprint",
+      "slug": "geo-sprint"
+    },
+    {
+      "id": 14515,
+      "name": "Nova",
+      "slug": "nova"
+    },
+    {
+      "id": 14544,
+      "name": "S6",
+      "slug": "s6"
+    },
+    {
+      "id": 14545,
+      "name": "R Conventional",
+      "slug": "r-conventional"
+    },
+    {
+      "id": 14546,
+      "name": "V Conventional",
+      "slug": "v-conventional"
+    },
+    {
+      "id": 14547,
+      "name": "Citation",
+      "slug": "citation"
+    },
+    {
+      "id": 14616,
+      "name": "Bus Chassis",
+      "slug": "bus-chassis"
+    },
+    {
+      "id": 14617,
+      "name": "Heavy Conventional",
+      "slug": "heavy-conventional"
+    },
+    {
+      "id": 14619,
+      "name": "Aluminum Tilt",
+      "slug": "aluminum-tilt"
+    },
+    {
+      "id": 14637,
+      "name": "El Camino",
+      "slug": "el-camino"
+    },
+    {
+      "id": 15219,
+      "name": "T-Series Pure Electric Terminal Truck",
+      "slug": "t-series-pure-electric-terminal-truck"
+    },
+    {
+      "id": 15381,
+      "name": "Shreveport Rod Specialties",
+      "slug": "shreveport-rod-specialties"
+    },
+    {
+      "id": 15634,
+      "name": "LUV",
+      "slug": "luv"
+    },
+    {
+      "id": 15824,
+      "name": "Tag-A-Longs",
+      "slug": "tag-a-longs"
+    },
+    {
+      "id": 17302,
+      "name": "Ridgeview Racing Inc",
+      "slug": "ridgeview-racing-inc"
+    },
+    {
+      "id": 17528,
+      "name": "Malibu Classic",
+      "slug": "malibu-classic"
+    },
+    {
+      "id": 17641,
+      "name": "Cleveland",
+      "slug": "cleveland"
+    },
+    {
+      "id": 17642,
+      "name": "Tornado",
+      "slug": "tornado"
+    },
+    {
+      "id": 17643,
+      "name": "Century",
+      "slug": "century"
+    },
+    {
+      "id": 17681,
+      "name": "Revel 42",
+      "slug": "revel-42"
+    },
+    {
+      "id": 17801,
+      "name": "ACME",
+      "slug": "acme"
+    },
+    {
+      "id": 17907,
+      "name": "H3 Passenger Coach",
+      "slug": "h3-passenger-coach"
+    },
+    {
+      "id": 17909,
+      "name": "X3 Incomplete Passenger Coach",
+      "slug": "x3-incomplete-passenger-coach"
+    },
+    {
+      "id": 17986,
+      "name": "CLEVELAND T-TRIKE MANUFACTURING, INC.",
+      "slug": "cleveland-t-trike-manufacturing-inc"
+    },
+    {
+      "id": 18013,
+      "name": "Lucky Devil Metal Works",
+      "slug": "lucky-devil-metal-works"
+    },
+    {
+      "id": 18080,
+      "name": "Park Trailer",
+      "slug": "park-trailer"
+    },
+    {
+      "id": 18274,
+      "name": "EV100",
+      "slug": "ev100"
+    },
+    {
+      "id": 18275,
+      "name": "EV150",
+      "slug": "ev150"
+    },
+    {
+      "id": 18289,
+      "name": "LEVON VENDING CARTS CO.",
+      "slug": "levon-vending-carts-co"
+    },
+    {
+      "id": 18321,
+      "name": "TRU LEVEL TRAILERS",
+      "slug": "tru-level-trailers"
+    },
+    {
+      "id": 18808,
+      "name": "FIBERGLASS PROTOTYPES DEVELOPMENT MANUFACTURING COMPANY",
+      "slug": "fiberglass-prototypes-development-manufacturing-company"
+    },
+    {
+      "id": 19271,
+      "name": "M & T RESEARCH AND DEVELOPMENT",
+      "slug": "m-t-research-and-development"
+    },
+    {
+      "id": 19597,
+      "name": "Technology Development Group Inc",
+      "slug": "technology-development-group-inc"
+    },
+    {
+      "id": 19789,
+      "name": "Classic/Magellan/Sirius",
+      "slug": "classic-magellan-sirius"
+    },
+    {
+      "id": 19790,
+      "name": "BN/AP",
+      "slug": "bn-ap"
+    },
+    {
+      "id": 19791,
+      "name": "People Mover/Roadster",
+      "slug": "people-mover-roadster"
+    },
+    {
+      "id": 19792,
+      "name": "Lifted Cars/Diablo/Sport",
+      "slug": "lifted-cars-diablo-sport"
+    },
+    {
+      "id": 19793,
+      "name": "Utility/AK/AC",
+      "slug": "utility-ak-ac"
+    },
+    {
+      "id": 20445,
+      "name": "STEVENSON'S CYCLE",
+      "slug": "stevenson-s-cycle"
+    },
+    {
+      "id": 20500,
+      "name": "I20",
+      "slug": "i20"
+    },
+    {
+      "id": 20501,
+      "name": "i20L",
+      "slug": "i20l"
+    },
+    {
+      "id": 20502,
+      "name": "i20U",
+      "slug": "i20u"
+    },
+    {
+      "id": 20503,
+      "name": "I40",
+      "slug": "i40"
+    },
+    {
+      "id": 20504,
+      "name": "i40L",
+      "slug": "i40l"
+    },
+    {
+      "id": 20505,
+      "name": "i40F",
+      "slug": "i40f"
+    },
+    {
+      "id": 20506,
+      "name": "I60",
+      "slug": "i60"
+    },
+    {
+      "id": 20507,
+      "name": "i60L",
+      "slug": "i60l"
+    },
+    {
+      "id": 20508,
+      "name": "i60F",
+      "slug": "i60f"
+    },
+    {
+      "id": 20509,
+      "name": "I80",
+      "slug": "i80"
+    },
+    {
+      "id": 20510,
+      "name": "i80C",
+      "slug": "i80c"
+    },
+    {
+      "id": 20511,
+      "name": "m20",
+      "slug": "m20"
+    },
+    {
+      "id": 20512,
+      "name": "m40",
+      "slug": "m40"
+    },
+    {
+      "id": 20530,
+      "name": "Lakeview Mfg Trailer",
+      "slug": "lakeview-mfg-trailer"
+    },
+    {
+      "id": 20619,
+      "name": "Revolution Cycle Company",
+      "slug": "revolution-cycle-company"
+    },
+    {
+      "id": 20626,
+      "name": "Race Trailers",
+      "slug": "race-trailers"
+    },
+    {
+      "id": 20627,
+      "name": "Utility Trailers",
+      "slug": "utility-trailers"
+    },
+    {
+      "id": 20628,
+      "name": "Recreational Trailers",
+      "slug": "recreational-trailers"
+    },
+    {
+      "id": 20629,
+      "name": "Race Stacker Trailers",
+      "slug": "race-stacker-trailers"
+    },
+    {
+      "id": 20672,
+      "name": "Transcor International Development Corpo",
+      "slug": "transcor-international-development-corpo"
+    },
+    {
+      "id": 20720,
+      "name": "Stewart & Stevenson Services Inc.",
+      "slug": "stewart-stevenson-services-inc"
+    },
+    {
+      "id": 20750,
+      "name": "BK Developments Ltd.",
+      "slug": "bk-developments-ltd"
+    },
+    {
+      "id": 20996,
+      "name": "Daredevil Choppers, Inc Motorcycle",
+      "slug": "daredevil-choppers-inc-motorcycle"
+    },
+    {
+      "id": 21629,
+      "name": "Strict Development",
+      "slug": "strict-development"
+    },
+    {
+      "id": 21839,
+      "name": "M & M Development Ltd Trailer",
+      "slug": "m-m-development-ltd-trailer"
+    },
+    {
+      "id": 21933,
+      "name": "Passenger",
+      "slug": "passenger"
+    },
+    {
+      "id": 21934,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 22244,
+      "name": "Base",
+      "slug": "base"
+    },
+    {
+      "id": 22245,
+      "name": "Deluxe",
+      "slug": "deluxe"
+    },
+    {
+      "id": 22287,
+      "name": "Associated Side Dump Development, Inc.",
+      "slug": "associated-side-dump-development-inc"
+    },
+    {
+      "id": 22397,
+      "name": "Beverly Trailer Supply",
+      "slug": "beverly-trailer-supply"
+    },
+    {
+      "id": 22511,
+      "name": "3500",
+      "slug": "3500"
+    },
+    {
+      "id": 22512,
+      "name": "4500",
+      "slug": "4500"
+    },
+    {
+      "id": 22857,
+      "name": "Kevin Mc Ardle",
+      "slug": "kevin-mc-ardle"
+    },
+    {
+      "id": 22960,
+      "name": "Nevada Utility Trailor",
+      "slug": "nevada-utility-trailor"
+    },
+    {
+      "id": 22962,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 23036,
+      "name": "Evans Steel Fabrications, Inc.",
+      "slug": "evans-steel-fabrications-inc"
+    },
+    {
+      "id": 23052,
+      "name": "Burly Beever",
+      "slug": "burly-beever"
+    },
+    {
+      "id": 23066,
+      "name": "Eeger",
+      "slug": "eeger"
+    },
+    {
+      "id": 23107,
+      "name": "Steve's Welding & Fabrication",
+      "slug": "steve-s-welding-fabrication"
+    },
+    {
+      "id": 23363,
+      "name": "EVO-NTS Trailers",
+      "slug": "evo-nts-trailers"
+    },
+    {
+      "id": 23475,
+      "name": "Coffeeville Trailer Manufacturing, Inc.",
+      "slug": "coffeeville-trailer-manufacturing-inc"
+    },
+    {
+      "id": 23651,
+      "name": "EZ Beever",
+      "slug": "ez-beever"
+    },
+    {
+      "id": 23695,
+      "name": "Steve's Welding Service & Machine Shop",
+      "slug": "steve-s-welding-service-machine-shop"
+    },
+    {
+      "id": 24257,
+      "name": "Bolt Incomplete",
+      "slug": "bolt-incomplete"
+    },
+    {
+      "id": 24759,
+      "name": "FTR / 6500XD",
+      "slug": "ftr-6500xd"
+    },
+    {
+      "id": 24868,
+      "name": "6500XD",
+      "slug": "6500xd"
+    },
+    {
+      "id": 24906,
+      "name": "Silverado HD",
+      "slug": "silverado-hd"
+    },
+    {
+      "id": 25009,
+      "name": "Urban",
+      "slug": "urban"
+    },
+    {
+      "id": 25010,
+      "name": "Logistic",
+      "slug": "logistic"
+    },
+    {
+      "id": 25013,
+      "name": "Evans Metal Fab",
+      "slug": "evans-metal-fab"
+    },
+    {
+      "id": 25215,
+      "name": "Ezy Approach",
+      "slug": "ezy-approach"
+    },
+    {
+      "id": 25216,
+      "name": "Conventional",
+      "slug": "conventional"
+    },
+    {
+      "id": 25217,
+      "name": "Ezy Load",
+      "slug": "ezy-load"
+    },
+    {
+      "id": 25258,
+      "name": "Elevate Trailers",
+      "slug": "elevate-trailers"
+    },
+    {
+      "id": 25279,
+      "name": "Silverado LD",
+      "slug": "silverado-ld"
+    },
+    {
+      "id": 25541,
+      "name": "Sun Devil Trailer Manufacturing LLC",
+      "slug": "sun-devil-trailer-manufacturing-llc"
+    },
+    {
+      "id": 25609,
+      "name": "7500XD",
+      "slug": "7500xd"
+    },
+    {
+      "id": 25658,
+      "name": "Evco Service Co., Inc.",
+      "slug": "evco-service-co-inc"
+    },
+    {
+      "id": 25888,
+      "name": "H3 Incomplete Passenger Coach",
+      "slug": "h3-incomplete-passenger-coach"
+    },
+    {
+      "id": 26046,
+      "name": "Forever",
+      "slug": "forever"
+    },
+    {
+      "id": 26251,
+      "name": "Evolution Trailer Technologies Inc.",
+      "slug": "evolution-trailer-technologies-inc"
+    },
+    {
+      "id": 26255,
+      "name": "Low Speed Cargo",
+      "slug": "low-speed-cargo"
+    },
+    {
+      "id": 26645,
+      "name": "Low Speed Car",
+      "slug": "low-speed-car"
+    },
+    {
+      "id": 26646,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 26647,
+      "name": "Golf Cargo",
+      "slug": "golf-cargo"
+    },
+    {
+      "id": 26648,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 26978,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 26979,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 26985,
+      "name": "T-Bucket",
+      "slug": "t-bucket"
+    },
+    {
+      "id": 27018,
+      "name": "W3500/W4500",
+      "slug": "w3500-w4500"
+    },
+    {
+      "id": 27019,
+      "name": "W5500/W5500 HD",
+      "slug": "w5500-w5500-hd"
+    },
+    {
+      "id": 27054,
+      "name": "ICART EV LLC",
+      "slug": "icart-ev-llc"
+    },
+    {
+      "id": 27102,
+      "name": "Delivery Van",
+      "slug": "delivery-van"
+    },
+    {
+      "id": 27103,
+      "name": "Shuttle Bus",
+      "slug": "shuttle-bus"
+    },
+    {
+      "id": 27104,
+      "name": "Passenger Van",
+      "slug": "passenger-van"
+    },
+    {
+      "id": 27235,
+      "name": "EVA 406",
+      "slug": "eva-406"
+    },
+    {
+      "id": 27306,
+      "name": "MVT-MOBILEVISION",
+      "slug": "mvt-mobilevision"
+    },
+    {
+      "id": 27387,
+      "name": "REEVES WELDING",
+      "slug": "reeves-welding"
+    },
+    {
+      "id": 27445,
+      "name": "Onix",
+      "slug": "onix"
+    },
+    {
+      "id": 27477,
+      "name": "Cargo Trailers",
+      "slug": "cargo-trailers"
+    },
+    {
+      "id": 27478,
+      "name": "EG Trailers",
+      "slug": "eg-trailers"
+    },
+    {
+      "id": 27479,
+      "name": "Special Order Trailer",
+      "slug": "special-order-trailer"
+    },
+    {
+      "id": 27480,
+      "name": "Small Tilts",
+      "slug": "small-tilts"
+    },
+    {
+      "id": 27481,
+      "name": "Tag-a-Long Tilts",
+      "slug": "tag-a-long-tilts"
+    },
+    {
+      "id": 27482,
+      "name": "LBF",
+      "slug": "lbf"
+    },
+    {
+      "id": 27483,
+      "name": "LBS",
+      "slug": "lbs"
+    },
+    {
+      "id": 27484,
+      "name": "105A",
+      "slug": "105a"
+    },
+    {
+      "id": 27735,
+      "name": "SomEV",
+      "slug": "somev"
+    },
+    {
+      "id": 28296,
+      "name": "EVLABS",
+      "slug": "evlabs"
+    },
+    {
+      "id": 28355,
+      "name": "CITY Cobra",
+      "slug": "city-cobra"
+    },
+    {
+      "id": 28356,
+      "name": "CITY Cruiser",
+      "slug": "city-cruiser"
+    },
+    {
+      "id": 28357,
+      "name": "CITY Light",
+      "slug": "city-light"
+    },
+    {
+      "id": 28394,
+      "name": "KLEVENITE",
+      "slug": "klevenite"
+    },
+    {
+      "id": 28636,
+      "name": "X3 Converted Coach Shell",
+      "slug": "x3-converted-coach-shell"
+    },
+    {
+      "id": 28637,
+      "name": "XL Converted Coach Shell",
+      "slug": "xl-converted-coach-shell"
+    },
+    {
+      "id": 28638,
+      "name": "H3 Converted Coach Shell",
+      "slug": "h3-converted-coach-shell"
+    },
+    {
+      "id": 28639,
+      "name": "XL2 Converted Coach Shell",
+      "slug": "xl2-converted-coach-shell"
+    },
+    {
+      "id": 28642,
+      "name": "Astral XL",
+      "slug": "astral-xl"
+    },
+    {
+      "id": 28643,
+      "name": "Prevost XL",
+      "slug": "prevost-xl"
+    },
+    {
+      "id": 28644,
+      "name": "Motorhome Shell",
+      "slug": "motorhome-shell"
+    },
+    {
+      "id": 28645,
+      "name": "Bus Shell",
+      "slug": "bus-shell"
+    },
+    {
+      "id": 28773,
+      "name": "i20UL",
+      "slug": "i20ul"
+    },
+    {
+      "id": 28790,
+      "name": "Eventure",
+      "slug": "eventure"
+    },
+    {
+      "id": 28910,
+      "name": "Revel Off Grid",
+      "slug": "revel-off-grid"
+    },
+    {
+      "id": 29076,
+      "name": "Silverado LTD",
+      "slug": "silverado-ltd"
+    },
+    {
+      "id": 29198,
+      "name": "VIVID EV",
+      "slug": "vivid-ev"
+    },
+    {
+      "id": 29336,
+      "name": "TROJAN EV",
+      "slug": "trojan-ev"
+    },
+    {
+      "id": 29483,
+      "name": "MOKEE",
+      "slug": "mokee"
+    },
+    {
+      "id": 29484,
+      "name": "EV Luxe",
+      "slug": "ev-luxe"
+    },
+    {
+      "id": 29485,
+      "name": "1939 Roadster",
+      "slug": "1939-roadster"
+    },
+    {
+      "id": 29486,
+      "name": "1932 California Roadster",
+      "slug": "1932-california-roadster"
+    },
+    {
+      "id": 29487,
+      "name": "EV Wagon",
+      "slug": "ev-wagon"
+    },
+    {
+      "id": 29488,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 29552,
+      "name": "GEM",
+      "slug": "gem"
+    },
+    {
+      "id": 29553,
+      "name": "Asphalt",
+      "slug": "asphalt"
+    },
+    {
+      "id": 29642,
+      "name": "EV TITAN",
+      "slug": "ev-titan"
+    },
+    {
+      "id": 29647,
+      "name": "ELEVATION PARK",
+      "slug": "elevation-park"
+    },
+    {
+      "id": 29683,
+      "name": "Kodiak EV",
+      "slug": "kodiak-ev"
+    },
+    {
+      "id": 29719,
+      "name": "E20",
+      "slug": "e20"
+    },
+    {
+      "id": 29720,
+      "name": "E40",
+      "slug": "e40"
+    },
+    {
+      "id": 29721,
+      "name": "E60",
+      "slug": "e60"
+    },
+    {
+      "id": 29722,
+      "name": "E80",
+      "slug": "e80"
+    },
+    {
+      "id": 29737,
+      "name": "Tourrider Business",
+      "slug": "tourrider-business"
+    },
+    {
+      "id": 29738,
+      "name": "Tourrider Premium",
+      "slug": "tourrider-premium"
+    },
+    {
+      "id": 29741,
+      "name": "Model 5",
+      "slug": "model-5"
+    },
+    {
+      "id": 29742,
+      "name": "Model 6",
+      "slug": "model-6"
+    },
+    {
+      "id": 29822,
+      "name": "EverLite, Inc",
+      "slug": "everlite-inc"
+    },
+    {
+      "id": 29858,
+      "name": "Lakeview",
+      "slug": "lakeview"
+    },
+    {
+      "id": 29873,
+      "name": "HIGH LEVEL ENTERPRISES",
+      "slug": "high-level-enterprises"
+    },
+    {
+      "id": 30005,
+      "name": "Bolt EUV",
+      "slug": "bolt-euv"
+    },
+    {
+      "id": 30032,
+      "name": "Everlite Trailers",
+      "slug": "everlite-trailers"
+    },
+    {
+      "id": 30037,
+      "name": "Nevco Trailers",
+      "slug": "nevco-trailers"
+    },
+    {
+      "id": 30120,
+      "name": "Windcatcher",
+      "slug": "windcatcher"
+    },
+    {
+      "id": 30121,
+      "name": "Viper",
+      "slug": "viper"
+    },
+    {
+      "id": 30532,
+      "name": "E Go",
+      "slug": "e-go"
+    },
+    {
+      "id": 30533,
+      "name": "Bumble Bee",
+      "slug": "bumble-bee"
+    },
+    {
+      "id": 30534,
+      "name": "E 1000",
+      "slug": "e-1000"
+    },
+    {
+      "id": 30535,
+      "name": "E 2000",
+      "slug": "e-2000"
+    },
+    {
+      "id": 30706,
+      "name": "Hawk",
+      "slug": "hawk"
+    },
+    {
+      "id": 30749,
+      "name": "GEVC",
+      "slug": "gevc"
+    },
+    {
+      "id": 30797,
+      "name": "C20",
+      "slug": "c20"
+    },
+    {
+      "id": 30798,
+      "name": "C40",
+      "slug": "c40"
+    },
+    {
+      "id": 30799,
+      "name": "C60",
+      "slug": "c60"
+    },
+    {
+      "id": 30800,
+      "name": "C80",
+      "slug": "c80"
+    },
+    {
+      "id": 31165,
+      "name": "Dash EV",
+      "slug": "dash-ev"
+    },
+    {
+      "id": 31378,
+      "name": "Model 5",
+      "slug": "model-5"
+    },
+    {
+      "id": 31379,
+      "name": "Model 6",
+      "slug": "model-6"
+    },
+    {
+      "id": 31497,
+      "name": "MEV",
+      "slug": "mev"
+    },
+    {
+      "id": 31572,
+      "name": "EV PORTABLE",
+      "slug": "ev-portable"
+    },
+    {
+      "id": 31579,
+      "name": "Edge-EV",
+      "slug": "edge-ev"
+    },
+    {
+      "id": 31672,
+      "name": "3500HG",
+      "slug": "3500hg"
+    },
+    {
+      "id": 31673,
+      "name": "4500HG",
+      "slug": "4500hg"
+    },
+    {
+      "id": 31674,
+      "name": "5500HG",
+      "slug": "5500hg"
+    },
+    {
+      "id": 31675,
+      "name": "5500XG",
+      "slug": "5500xg"
+    },
+    {
+      "id": 31915,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 31916,
+      "name": "Nexus",
+      "slug": "nexus"
+    },
+    {
+      "id": 31917,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 32016,
+      "name": "Evolution",
+      "slug": "evolution"
+    },
+    {
+      "id": 32060,
+      "name": "M1",
+      "slug": "m1"
+    },
+    {
+      "id": 32061,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 32062,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 32063,
+      "name": "M4",
+      "slug": "m4"
+    },
+    {
+      "id": 32064,
+      "name": "M5",
+      "slug": "m5"
+    },
+    {
+      "id": 32065,
+      "name": "M6",
+      "slug": "m6"
+    },
+    {
+      "id": 32066,
+      "name": "M7",
+      "slug": "m7"
+    },
+    {
+      "id": 32261,
+      "name": "Cobra Gyro",
+      "slug": "cobra-gyro"
+    },
+    {
+      "id": 32295,
+      "name": "E-Series Pure Electric Terminal Truck",
+      "slug": "e-series-pure-electric-terminal-truck"
+    },
+    {
+      "id": 32397,
+      "name": "Swift EV",
+      "slug": "swift-ev"
+    },
+    {
+      "id": 32416,
+      "name": "Rev",
+      "slug": "rev"
+    },
+    {
+      "id": 32455,
+      "name": "Next Level",
+      "slug": "next-level"
+    },
+    {
+      "id": 32533,
+      "name": "REVOLUTION BUILT",
+      "slug": "revolution-built"
+    },
+    {
+      "id": 32551,
+      "name": "JOY RIDE EV",
+      "slug": "joy-ride-ev"
+    },
+    {
+      "id": 32655,
+      "name": "Husk-e",
+      "slug": "husk-e"
+    },
+    {
+      "id": 33086,
+      "name": "FR",
+      "slug": "fr"
+    },
+    {
+      "id": 33087,
+      "name": "FS",
+      "slug": "fs"
+    },
+    {
+      "id": 33088,
+      "name": "SS",
+      "slug": "ss"
+    },
+    {
+      "id": 33089,
+      "name": "FSR",
+      "slug": "fsr"
+    },
+    {
+      "id": 33090,
+      "name": "HS",
+      "slug": "hs"
+    },
+    {
+      "id": 33091,
+      "name": "FRWG",
+      "slug": "frwg"
+    },
+    {
+      "id": 33092,
+      "name": "FN",
+      "slug": "fn"
+    },
+    {
+      "id": 33093,
+      "name": "FM",
+      "slug": "fm"
+    },
+    {
+      "id": 33094,
+      "name": "FL",
+      "slug": "fl"
+    },
+    {
+      "id": 33095,
+      "name": "FT",
+      "slug": "ft"
+    },
+    {
+      "id": 33270,
+      "name": "FireVent",
+      "slug": "firevent"
+    },
+    {
+      "id": 33545,
+      "name": "RM1",
+      "slug": "rm1"
+    },
+    {
+      "id": 33546,
+      "name": "RM1S",
+      "slug": "rm1s"
+    },
+    {
+      "id": 33549,
+      "name": "Nomad",
+      "slug": "nomad"
+    },
+    {
+      "id": 33550,
+      "name": "Nomad XL",
+      "slug": "nomad-xl"
+    },
+    {
+      "id": 33551,
+      "name": "Rover",
+      "slug": "rover"
+    },
+    {
+      "id": 33552,
+      "name": "Rover XL",
+      "slug": "rover-xl"
+    },
+    {
+      "id": 33684,
+      "name": "Traverse Limited",
+      "slug": "traverse-limited"
+    },
+    {
+      "id": 33686,
+      "name": "Evos",
+      "slug": "evos"
+    },
+    {
+      "id": 33742,
+      "name": "Evolution (EVOLUTION WELDING & FABRICATION LLC)",
+      "slug": "evolution-evolution-welding-fabrication-llc"
+    },
+    {
+      "id": 33770,
+      "name": "Neighborhood Cruiser",
+      "slug": "neighborhood-cruiser"
+    },
+    {
+      "id": 33852,
+      "name": "Advent",
+      "slug": "advent"
+    },
+    {
+      "id": 33853,
+      "name": "Advent HD",
+      "slug": "advent-hd"
+    },
+    {
+      "id": 33854,
+      "name": "FORM EV",
+      "slug": "form-ev"
+    },
+    {
+      "id": 33857,
+      "name": "Pulse",
+      "slug": "pulse"
+    },
+    {
+      "id": 33864,
+      "name": "GHOSTEV",
+      "slug": "ghostev"
+    },
+    {
+      "id": 34006,
+      "name": "NEXT LEVEL",
+      "slug": "next-level"
+    },
+    {
+      "id": 34069,
+      "name": "Cruze Limited",
+      "slug": "cruze-limited"
+    },
+    {
+      "id": 34071,
+      "name": "NEVO",
+      "slug": "nevo"
+    },
+    {
+      "id": 34272,
+      "name": "Malibu Limited",
+      "slug": "malibu-limited"
+    },
+    {
+      "id": 34316,
+      "name": "E20",
+      "slug": "e20"
+    },
+    {
+      "id": 34317,
+      "name": "E40",
+      "slug": "e40"
+    },
+    {
+      "id": 34318,
+      "name": "E60",
+      "slug": "e60"
+    },
+    {
+      "id": 34319,
+      "name": "E80",
+      "slug": "e80"
+    },
+    {
+      "id": 34625,
+      "name": "HUMEV20",
+      "slug": "humev20"
+    },
+    {
+      "id": 34626,
+      "name": "HUM8S",
+      "slug": "hum8s"
+    },
+    {
+      "id": 34627,
+      "name": "HB3A-24",
+      "slug": "hb3a-24"
+    },
+    {
+      "id": 34707,
+      "name": "e-Triever",
+      "slug": "e-triever"
+    },
+    {
+      "id": 34732,
+      "name": "Shelby",
+      "slug": "shelby"
+    },
+    {
+      "id": 34740,
+      "name": "BrightDrop",
+      "slug": "brightdrop"
+    },
+    {
+      "id": 34756,
+      "name": "RREV",
+      "slug": "rrev"
+    },
+    {
+      "id": 34784,
+      "name": "KEVIN'S REPAIR & AUTO BODY",
+      "slug": "kevin-s-repair-auto-body"
+    },
+    {
+      "id": 34844,
+      "name": "Bolt EV",
+      "slug": "bolt-ev"
+    },
+    {
+      "id": 34888,
+      "name": "Revue",
+      "slug": "revue"
+    },
+    {
+      "id": 35053,
+      "name": "Suburban HD",
+      "slug": "suburban-hd"
+    },
+    {
+      "id": 35137,
+      "name": "ZROX EV, INC.",
+      "slug": "zrox-ev-inc"
+    },
+    {
+      "id": 35174,
+      "name": "NXT1",
+      "slug": "nxt1"
+    },
+    {
+      "id": 35175,
+      "name": "NXT2",
+      "slug": "nxt2"
+    },
+    {
+      "id": 35193,
+      "name": "Cheval Liberte",
+      "slug": "cheval-liberte"
+    },
+    {
+      "id": 35244,
+      "name": "Rover XXL",
+      "slug": "rover-xxl"
+    },
+    {
+      "id": 35245,
+      "name": "Rover XL 6",
+      "slug": "rover-xl-6"
+    },
+    {
+      "id": 35382,
+      "name": "Evans Machinery",
+      "slug": "evans-machinery"
+    },
+    {
+      "id": 35397,
+      "name": "H3 Battery Electric Coach",
+      "slug": "h3-battery-electric-coach"
+    },
+    {
+      "id": 35529,
+      "name": "Verse EV",
+      "slug": "verse-ev"
+    },
+    {
+      "id": 35530,
+      "name": "G20",
+      "slug": "g20"
+    },
+    {
+      "id": 35531,
+      "name": "G40",
+      "slug": "g40"
+    },
+    {
+      "id": 35532,
+      "name": "G60",
+      "slug": "g60"
+    },
+    {
+      "id": 35533,
+      "name": "C70W",
+      "slug": "c70w"
+    },
+    {
+      "id": 35534,
+      "name": "I20-HD",
+      "slug": "i20-hd"
+    },
+    {
+      "id": 35535,
+      "name": "I40-HD",
+      "slug": "i40-hd"
+    },
+    {
+      "id": 35536,
+      "name": "I60-HD",
+      "slug": "i60-hd"
+    },
+    {
+      "id": 35537,
+      "name": "I80-HD",
+      "slug": "i80-hd"
+    },
+    {
+      "id": 35538,
+      "name": "C20-L",
+      "slug": "c20-l"
+    },
+    {
+      "id": 35539,
+      "name": "C40-L",
+      "slug": "c40-l"
+    },
+    {
+      "id": 35540,
+      "name": "C60-L",
+      "slug": "c60-l"
+    },
+    {
+      "id": 35541,
+      "name": "I20-HD-L",
+      "slug": "i20-hd-l"
+    },
+    {
+      "id": 35542,
+      "name": "I40-HD-L",
+      "slug": "i40-hd-l"
+    },
+    {
+      "id": 35543,
+      "name": "I60-HD-L",
+      "slug": "i60-hd-l"
+    },
+    {
+      "id": 35868,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 35869,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 35875,
+      "name": "EM02",
+      "slug": "em02"
+    },
+    {
+      "id": 35876,
+      "name": "EM02",
+      "slug": "em02"
+    },
+    {
+      "id": 35882,
+      "name": "EM03",
+      "slug": "em03"
+    },
+    {
+      "id": 35883,
+      "name": "EM03",
+      "slug": "em03"
+    },
+    {
+      "id": 35889,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 35890,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 35896,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 35897,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 35903,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 35904,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 35910,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 35911,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 35917,
+      "name": "EM08",
+      "slug": "em08"
+    },
+    {
+      "id": 35918,
+      "name": "EM08",
+      "slug": "em08"
+    },
+    {
+      "id": 35924,
+      "name": "EM09",
+      "slug": "em09"
+    },
+    {
+      "id": 35925,
+      "name": "EM09",
+      "slug": "em09"
+    },
+    {
+      "id": 35931,
+      "name": "EM10",
+      "slug": "em10"
+    },
+    {
+      "id": 35932,
+      "name": "EM10",
+      "slug": "em10"
+    },
+    {
+      "id": 35938,
+      "name": "EM11",
+      "slug": "em11"
+    },
+    {
+      "id": 35939,
+      "name": "EM11",
+      "slug": "em11"
+    },
+    {
+      "id": 35945,
+      "name": "EM12",
+      "slug": "em12"
+    },
+    {
+      "id": 35946,
+      "name": "EM12",
+      "slug": "em12"
+    },
+    {
+      "id": 35952,
+      "name": "EM13",
+      "slug": "em13"
+    },
+    {
+      "id": 35953,
+      "name": "EM13",
+      "slug": "em13"
+    },
+    {
+      "id": 35959,
+      "name": "EM14",
+      "slug": "em14"
+    },
+    {
+      "id": 35960,
+      "name": "EM14",
+      "slug": "em14"
+    },
+    {
+      "id": 35966,
+      "name": "EM15",
+      "slug": "em15"
+    },
+    {
+      "id": 35967,
+      "name": "EM15",
+      "slug": "em15"
+    },
+    {
+      "id": 35973,
+      "name": "EM16",
+      "slug": "em16"
+    },
+    {
+      "id": 35974,
+      "name": "EM16",
+      "slug": "em16"
+    },
+    {
+      "id": 35980,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 35981,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 35987,
+      "name": "EM18",
+      "slug": "em18"
+    },
+    {
+      "id": 35988,
+      "name": "EM18",
+      "slug": "em18"
+    },
+    {
+      "id": 35994,
+      "name": "EM19",
+      "slug": "em19"
+    },
+    {
+      "id": 35995,
+      "name": "EM19",
+      "slug": "em19"
+    },
+    {
+      "id": 36001,
+      "name": "EM20",
+      "slug": "em20"
+    },
+    {
+      "id": 36002,
+      "name": "EM20",
+      "slug": "em20"
+    },
+    {
+      "id": 36017,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 36018,
+      "name": "M4",
+      "slug": "m4"
+    },
+    {
+      "id": 36070,
+      "name": "Warthog EV",
+      "slug": "warthog-ev"
+    },
+    {
+      "id": 36838,
+      "name": "Bolt",
+      "slug": "bolt"
+    },
+    {
+      "id": 36902,
+      "name": "RM2",
+      "slug": "rm2"
+    },
+    {
+      "id": 36972,
+      "name": "City",
+      "slug": "city"
+    },
+    {
+      "id": 36973,
+      "name": "Scout 2",
+      "slug": "scout-2"
+    },
+    {
+      "id": 36974,
+      "name": "Scout 4",
+      "slug": "scout-4"
+    },
+    {
+      "id": 36975,
+      "name": "Oxen",
+      "slug": "oxen"
+    },
+    {
+      "id": 37234,
+      "name": "M6",
+      "slug": "m6"
+    },
+    {
+      "id": 37235,
+      "name": "M8",
+      "slug": "m8"
+    },
+    {
+      "id": 37292,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 37293,
+      "name": "RV",
+      "slug": "rv"
+    },
+    {
+      "id": 37296,
+      "name": "SV",
+      "slug": "sv"
+    },
+    {
+      "id": 37297,
+      "name": "MG",
+      "slug": "mg"
+    },
+    {
+      "id": 37298,
+      "name": "FT",
+      "slug": "ft"
+    },
+    {
+      "id": 37314,
+      "name": "Evolution",
+      "slug": "evolution"
+    },
+    {
+      "id": 37404,
+      "name": "Thunderbird",
+      "slug": "thunderbird"
+    },
+    {
+      "id": 37405,
+      "name": "SuperLow",
+      "slug": "superlow"
+    },
+    {
+      "id": 37433,
+      "name": "Unleashed EV",
+      "slug": "unleashed-ev"
+    },
+    {
+      "id": 37599,
+      "name": "Boca EV",
+      "slug": "boca-ev"
+    },
+    {
+      "id": 37906,
+      "name": "C2",
+      "slug": "c2"
+    },
+    {
+      "id": 37907,
+      "name": "C4",
+      "slug": "c4"
+    },
+    {
+      "id": 37908,
+      "name": "C6",
+      "slug": "c6"
+    },
+    {
+      "id": 37909,
+      "name": "C8",
+      "slug": "c8"
+    },
+    {
+      "id": 37910,
+      "name": "C2XL",
+      "slug": "c2xl"
+    },
+    {
+      "id": 37911,
+      "name": "C4XL",
+      "slug": "c4xl"
+    },
+    {
+      "id": 37912,
+      "name": "C4FXL",
+      "slug": "c4fxl"
+    },
+    {
+      "id": 37913,
+      "name": "C6XL",
+      "slug": "c6xl"
+    },
+    {
+      "id": 37914,
+      "name": "C6FXL",
+      "slug": "c6fxl"
+    },
+    {
+      "id": 37915,
+      "name": "C4F",
+      "slug": "c4f"
+    },
+    {
+      "id": 37916,
+      "name": "C6F",
+      "slug": "c6f"
+    },
+    {
+      "id": 37999,
+      "name": "S4",
+      "slug": "s4"
+    },
+    {
+      "id": 38006,
+      "name": "Bruce Transporters / Evolve",
+      "slug": "bruce-transporters-evolve"
+    },
+    {
+      "id": 38345,
+      "name": "GH3",
+      "slug": "gh3"
+    },
+    {
+      "id": 38346,
+      "name": "GH4",
+      "slug": "gh4"
+    },
+    {
+      "id": 38347,
+      "name": "GH5",
+      "slug": "gh5"
+    },
+    {
+      "id": 38348,
+      "name": "GH6",
+      "slug": "gh6"
+    },
+    {
+      "id": 38349,
+      "name": "GH7",
+      "slug": "gh7"
+    },
+    {
+      "id": 38350,
+      "name": "GH8",
+      "slug": "gh8"
+    },
+    {
+      "id": 38387,
+      "name": "Islander EV",
+      "slug": "islander-ev"
+    },
+    {
+      "id": 38518,
+      "name": "Galaxy EV",
+      "slug": "galaxy-ev"
+    },
+    {
+      "id": 38553,
+      "name": "R109",
+      "slug": "r109"
+    }
+  ]
+}

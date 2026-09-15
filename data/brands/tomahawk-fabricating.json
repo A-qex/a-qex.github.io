@@ -1,0 +1,13 @@
+{
+  "id": 7804,
+  "name": "TOMAHAWK FABRICATING",
+  "slug": "tomahawk-fabricating",
+  "logo": "logos/tomahawk-fabricating.svg",
+  "models": [
+    {
+      "id": 20962,
+      "name": "Tomahawk Fabricating Trailer",
+      "slug": "tomahawk-fabricating-trailer"
+    }
+  ]
+}

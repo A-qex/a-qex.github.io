@@ -1,0 +1,18 @@
+{
+  "id": 4562,
+  "name": "CLIFF'S WELDING SERVICE",
+  "slug": "cliff-s-welding-service",
+  "logo": "logos/cliff-s-welding-service.svg",
+  "models": [
+    {
+      "id": 9670,
+      "name": "Cliff's Welding Service, Inc.",
+      "slug": "cliff-s-welding-service-inc"
+    },
+    {
+      "id": 17989,
+      "name": "CLIFF'S WELDING SERVICE, LLC",
+      "slug": "cliff-s-welding-service-llc"
+    }
+  ]
+}

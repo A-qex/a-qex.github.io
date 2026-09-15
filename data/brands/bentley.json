@@ -1,0 +1,83 @@
+{
+  "id": 583,
+  "name": "BENTLEY",
+  "slug": "bentley",
+  "logo": "logos/bentley.svg",
+  "models": [
+    {
+      "id": 5607,
+      "name": "Bentley Trailers & Custom Coaches",
+      "slug": "bentley-trailers-custom-coaches"
+    },
+    {
+      "id": 9788,
+      "name": "Brooklands",
+      "slug": "brooklands"
+    },
+    {
+      "id": 9789,
+      "name": "Azure",
+      "slug": "azure"
+    },
+    {
+      "id": 9791,
+      "name": "Turbo",
+      "slug": "turbo"
+    },
+    {
+      "id": 9822,
+      "name": "Mulsanne",
+      "slug": "mulsanne"
+    },
+    {
+      "id": 9823,
+      "name": "Flying Spur",
+      "slug": "flying-spur"
+    },
+    {
+      "id": 9824,
+      "name": "Eight",
+      "slug": "eight"
+    },
+    {
+      "id": 9829,
+      "name": "Arnage",
+      "slug": "arnage"
+    },
+    {
+      "id": 13081,
+      "name": "ARMOURED ARNAGE",
+      "slug": "armoured-arnage"
+    },
+    {
+      "id": 13192,
+      "name": "Roll Royce Silver Seraph",
+      "slug": "roll-royce-silver-seraph"
+    },
+    {
+      "id": 13193,
+      "name": "Rolls-Royce Park Ward",
+      "slug": "rolls-royce-park-ward"
+    },
+    {
+      "id": 13351,
+      "name": "A Smith GT Bentley",
+      "slug": "a-smith-gt-bentley"
+    },
+    {
+      "id": 14006,
+      "name": "Bentayga",
+      "slug": "bentayga"
+    },
+    {
+      "id": 20756,
+      "name": "Bentley Industries, LLC",
+      "slug": "bentley-industries-llc"
+    },
+    {
+      "id": 33783,
+      "name": "Continental",
+      "slug": "continental"
+    }
+  ]
+}

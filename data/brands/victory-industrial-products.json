@@ -1,0 +1,13 @@
+{
+  "id": 576,
+  "name": "VICTORY INDUSTRIAL PRODUCTS",
+  "slug": "victory-industrial-products",
+  "logo": "logos/victory-industrial-products.svg",
+  "models": [
+    {
+      "id": 3002,
+      "name": "Victory Industrial Products",
+      "slug": "victory-industrial-products"
+    }
+  ]
+}

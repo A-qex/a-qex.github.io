@@ -1,0 +1,18 @@
+{
+  "id": 2631,
+  "name": "NEWMAR CORPORATION",
+  "slug": "newmar-corporation",
+  "logo": "logos/newmar-corporation.svg",
+  "models": [
+    {
+      "id": 6473,
+      "name": "Newmar Corporation",
+      "slug": "newmar-corporation"
+    },
+    {
+      "id": 22917,
+      "name": "Newco",
+      "slug": "newco"
+    }
+  ]
+}

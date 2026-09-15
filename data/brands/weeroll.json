@@ -1,0 +1,13 @@
+{
+  "id": 11939,
+  "name": "WEEROLL",
+  "slug": "weeroll",
+  "logo": "logos/weeroll.svg",
+  "models": [
+    {
+      "id": 30838,
+      "name": "WEEROLL",
+      "slug": "weeroll"
+    }
+  ]
+}

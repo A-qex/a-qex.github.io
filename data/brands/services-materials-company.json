@@ -1,0 +1,18 @@
+{
+  "id": 7066,
+  "name": "SERVICES & MATERIALS COMPANY",
+  "slug": "services-materials-company",
+  "logo": "logos/services-materials-company.svg",
+  "models": [
+    {
+      "id": 18821,
+      "name": "1955",
+      "slug": "1955"
+    },
+    {
+      "id": 18822,
+      "name": "1956",
+      "slug": "1956"
+    }
+  ]
+}

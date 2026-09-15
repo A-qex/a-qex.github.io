@@ -1,0 +1,73 @@
+{
+  "id": 14118,
+  "name": "RAY-TECH INFRARED",
+  "slug": "ray-tech-infrared",
+  "logo": "logos/ray-tech-infrared.svg",
+  "models": [
+    {
+      "id": 38016,
+      "name": "2 Ton Combo",
+      "slug": "2-ton-combo"
+    },
+    {
+      "id": 38017,
+      "name": "4 Ton Combo",
+      "slug": "4-ton-combo"
+    },
+    {
+      "id": 38018,
+      "name": "RC4000",
+      "slug": "rc4000"
+    },
+    {
+      "id": 38019,
+      "name": "RC8000",
+      "slug": "rc8000"
+    },
+    {
+      "id": 38020,
+      "name": "Tech 24",
+      "slug": "tech-24"
+    },
+    {
+      "id": 38021,
+      "name": "Tech 36",
+      "slug": "tech-36"
+    },
+    {
+      "id": 38022,
+      "name": "Tech 48",
+      "slug": "tech-48"
+    },
+    {
+      "id": 38023,
+      "name": "Tech 108",
+      "slug": "tech-108"
+    },
+    {
+      "id": 38024,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    },
+    {
+      "id": 38025,
+      "name": "RC6000",
+      "slug": "rc6000"
+    },
+    {
+      "id": 38026,
+      "name": "Fusion",
+      "slug": "fusion"
+    },
+    {
+      "id": 38027,
+      "name": "3 Ton Combo",
+      "slug": "3-ton-combo"
+    },
+    {
+      "id": 38028,
+      "name": "Dump Trailer",
+      "slug": "dump-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6240,
+  "name": "BARTLEY CORPORATION",
+  "slug": "bartley-corporation",
+  "logo": "logos/bartley-corporation.svg",
+  "models": [
+    {
+      "id": 17316,
+      "name": "Bartley Corporation",
+      "slug": "bartley-corporation"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1085,
+  "name": "BUCK DANDY",
+  "slug": "buck-dandy",
+  "logo": "logos/buck-dandy.svg",
+  "models": [
+    {
+      "id": 4365,
+      "name": "Buck Dandy",
+      "slug": "buck-dandy"
+    }
+  ]
+}

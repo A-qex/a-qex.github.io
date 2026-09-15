@@ -1,0 +1,13 @@
+{
+  "id": 3640,
+  "name": "ULTRA HAULERS",
+  "slug": "ultra-haulers",
+  "logo": "logos/ultra-haulers.svg",
+  "models": [
+    {
+      "id": 8024,
+      "name": "Ultra Haulers",
+      "slug": "ultra-haulers"
+    }
+  ]
+}

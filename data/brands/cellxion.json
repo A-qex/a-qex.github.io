@@ -1,0 +1,13 @@
+{
+  "id": 3999,
+  "name": "CELLXION",
+  "slug": "cellxion",
+  "logo": "logos/cellxion.svg",
+  "models": [
+    {
+      "id": 8643,
+      "name": "Cellxion, LLC",
+      "slug": "cellxion-llc"
+    }
+  ]
+}

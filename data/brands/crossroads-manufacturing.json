@@ -1,0 +1,13 @@
+{
+  "id": 6515,
+  "name": "CROSSROADS MANUFACTURING",
+  "slug": "crossroads-manufacturing",
+  "logo": "logos/crossroads-manufacturing.svg",
+  "models": [
+    {
+      "id": 17836,
+      "name": "Crossroads Manufacturing",
+      "slug": "crossroads-manufacturing"
+    }
+  ]
+}

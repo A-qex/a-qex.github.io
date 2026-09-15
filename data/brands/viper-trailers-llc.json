@@ -1,0 +1,13 @@
+{
+  "id": 6573,
+  "name": "VIPER TRAILERS LLC",
+  "slug": "viper-trailers-llc",
+  "logo": "logos/viper-trailers-llc.svg",
+  "models": [
+    {
+      "id": 17902,
+      "name": "Viper Trailers LLC",
+      "slug": "viper-trailers-llc"
+    }
+  ]
+}

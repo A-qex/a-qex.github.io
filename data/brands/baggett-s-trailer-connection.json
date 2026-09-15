@@ -1,0 +1,13 @@
+{
+  "id": 3981,
+  "name": "BAGGETT'S TRAILER CONNECTION",
+  "slug": "baggett-s-trailer-connection",
+  "logo": "logos/baggett-s-trailer-connection.svg",
+  "models": [
+    {
+      "id": 8638,
+      "name": "Baggett's Trailer Connection",
+      "slug": "baggett-s-trailer-connection"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 7300,
+  "name": "SLIP STREAM",
+  "slug": "slip-stream",
+  "logo": "logos/slip-stream.svg",
+  "models": [
+    {
+      "id": 19632,
+      "name": "Shadow",
+      "slug": "shadow"
+    },
+    {
+      "id": 19633,
+      "name": "Silhouette",
+      "slug": "silhouette"
+    },
+    {
+      "id": 19634,
+      "name": "Mirage",
+      "slug": "mirage"
+    },
+    {
+      "id": 19635,
+      "name": "Leading Edge",
+      "slug": "leading-edge"
+    }
+  ]
+}

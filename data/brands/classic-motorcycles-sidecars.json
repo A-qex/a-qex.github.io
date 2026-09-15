@@ -1,0 +1,38 @@
+{
+  "id": 1921,
+  "name": "CLASSIC MOTORCYCLES & SIDECARS",
+  "slug": "classic-motorcycles-sidecars",
+  "logo": "logos/classic-motorcycles-sidecars.svg",
+  "models": [
+    {
+      "id": 14708,
+      "name": "Flying Tiger",
+      "slug": "flying-tiger"
+    },
+    {
+      "id": 14709,
+      "name": "Twist N Go (TNG)",
+      "slug": "twist-n-go-tng"
+    },
+    {
+      "id": 14710,
+      "name": "L Series",
+      "slug": "l-series"
+    },
+    {
+      "id": 14713,
+      "name": "TNG Off Road",
+      "slug": "tng-off-road"
+    },
+    {
+      "id": 17775,
+      "name": "Lambretta",
+      "slug": "lambretta"
+    },
+    {
+      "id": 17776,
+      "name": "Ural",
+      "slug": "ural"
+    }
+  ]
+}

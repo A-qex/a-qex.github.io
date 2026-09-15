@@ -1,0 +1,13 @@
+{
+  "id": 11203,
+  "name": "BAY AREA METAL FABRICATION",
+  "slug": "bay-area-metal-fabrication",
+  "logo": "logos/bay-area-metal-fabrication.svg",
+  "models": [
+    {
+      "id": 29204,
+      "name": "BAY AREA METAL FABRICATION",
+      "slug": "bay-area-metal-fabrication"
+    }
+  ]
+}

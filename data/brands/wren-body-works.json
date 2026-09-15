@@ -1,0 +1,13 @@
+{
+  "id": 9082,
+  "name": "WREN BODY WORKS",
+  "slug": "wren-body-works",
+  "logo": "logos/wren-body-works.svg",
+  "models": [
+    {
+      "id": 23315,
+      "name": "Wren Body Works",
+      "slug": "wren-body-works"
+    }
+  ]
+}

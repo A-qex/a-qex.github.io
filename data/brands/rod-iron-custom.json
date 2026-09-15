@@ -1,0 +1,13 @@
+{
+  "id": 10023,
+  "name": "ROD IRON CUSTOM",
+  "slug": "rod-iron-custom",
+  "logo": "logos/rod-iron-custom.svg",
+  "models": [
+    {
+      "id": 25892,
+      "name": "Rod Iron Custom",
+      "slug": "rod-iron-custom"
+    }
+  ]
+}

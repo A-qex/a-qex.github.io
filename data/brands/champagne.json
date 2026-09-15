@@ -1,0 +1,13 @@
+{
+  "id": 6049,
+  "name": "CHAMPAGNE",
+  "slug": "champagne",
+  "logo": "logos/champagne.svg",
+  "models": [
+    {
+      "id": 15827,
+      "name": "Champagne Trailer Mfg.",
+      "slug": "champagne-trailer-mfg"
+    }
+  ]
+}

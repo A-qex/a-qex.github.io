@@ -1,0 +1,13 @@
+{
+  "id": 14134,
+  "name": "SW & STEEL FABRICATION",
+  "slug": "sw-steel-fabrication",
+  "logo": "logos/sw-steel-fabrication.svg",
+  "models": [
+    {
+      "id": 38097,
+      "name": "SW & Steel Fabrication",
+      "slug": "sw-steel-fabrication"
+    }
+  ]
+}

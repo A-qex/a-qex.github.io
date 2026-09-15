@@ -1,0 +1,13 @@
+{
+  "id": 12357,
+  "name": "SAFTCART",
+  "slug": "saftcart",
+  "logo": "logos/saftcart.svg",
+  "models": [
+    {
+      "id": 32254,
+      "name": "SafTCart",
+      "slug": "saftcart"
+    }
+  ]
+}

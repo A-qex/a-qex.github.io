@@ -1,0 +1,18 @@
+{
+  "id": 5760,
+  "name": "VINTAGE AUTO",
+  "slug": "vintage-auto",
+  "logo": "logos/vintage-auto.svg",
+  "models": [
+    {
+      "id": 15039,
+      "name": "XK120",
+      "slug": "xk120"
+    },
+    {
+      "id": 15040,
+      "name": "SS100",
+      "slug": "ss100"
+    }
+  ]
+}

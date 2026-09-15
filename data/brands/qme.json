@@ -1,0 +1,13 @@
+{
+  "id": 2593,
+  "name": "QME",
+  "slug": "qme",
+  "logo": "logos/qme.svg",
+  "models": [
+    {
+      "id": 6428,
+      "name": "QMe",
+      "slug": "qme"
+    }
+  ]
+}

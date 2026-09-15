@@ -1,0 +1,18 @@
+{
+  "id": 11921,
+  "name": "RIMAC",
+  "slug": "rimac",
+  "logo": "logos/rimac.svg",
+  "models": [
+    {
+      "id": 30772,
+      "name": "Nevera",
+      "slug": "nevera"
+    },
+    {
+      "id": 37326,
+      "name": "Nevera R",
+      "slug": "nevera-r"
+    }
+  ]
+}

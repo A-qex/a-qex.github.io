@@ -1,0 +1,13 @@
+{
+  "id": 10312,
+  "name": "ELITE INDUSTRIES",
+  "slug": "elite-industries",
+  "logo": "logos/elite-industries.svg",
+  "models": [
+    {
+      "id": 27259,
+      "name": "Elite Industries",
+      "slug": "elite-industries"
+    }
+  ]
+}

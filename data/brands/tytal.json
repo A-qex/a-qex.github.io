@@ -1,0 +1,13 @@
+{
+  "id": 3353,
+  "name": "TYTAL",
+  "slug": "tytal",
+  "logo": "logos/tytal.svg",
+  "models": [
+    {
+      "id": 7581,
+      "name": "Tytal",
+      "slug": "tytal"
+    }
+  ]
+}

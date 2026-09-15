@@ -1,0 +1,13 @@
+{
+  "id": 11140,
+  "name": "R&H",
+  "slug": "r-h",
+  "logo": "logos/r-h.svg",
+  "models": [
+    {
+      "id": 29074,
+      "name": "R&H",
+      "slug": "r-h"
+    }
+  ]
+}

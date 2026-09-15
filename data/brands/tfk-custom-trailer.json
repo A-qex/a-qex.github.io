@@ -1,0 +1,13 @@
+{
+  "id": 7101,
+  "name": "TFK CUSTOM TRAILER",
+  "slug": "tfk-custom-trailer",
+  "logo": "logos/tfk-custom-trailer.svg",
+  "models": [
+    {
+      "id": 18931,
+      "name": "TFK CUSTOM TRAILER",
+      "slug": "tfk-custom-trailer"
+    }
+  ]
+}

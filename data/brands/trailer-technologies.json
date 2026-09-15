@@ -1,0 +1,23 @@
+{
+  "id": 11916,
+  "name": "TRAILER TECHNOLOGIES",
+  "slug": "trailer-technologies",
+  "logo": "logos/trailer-technologies.svg",
+  "models": [
+    {
+      "id": 18062,
+      "name": "BOXED UTILITY TRAILER TECHNOLOGIES",
+      "slug": "boxed-utility-trailer-technologies"
+    },
+    {
+      "id": 26251,
+      "name": "Evolution Trailer Technologies Inc.",
+      "slug": "evolution-trailer-technologies-inc"
+    },
+    {
+      "id": 30758,
+      "name": "Trailer Technologies",
+      "slug": "trailer-technologies"
+    }
+  ]
+}

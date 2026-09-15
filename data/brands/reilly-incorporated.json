@@ -1,0 +1,13 @@
+{
+  "id": 9030,
+  "name": "REILLY INCORPORATED",
+  "slug": "reilly-incorporated",
+  "logo": "logos/reilly-incorporated.svg",
+  "models": [
+    {
+      "id": 23173,
+      "name": "Reilly Incorporated",
+      "slug": "reilly-incorporated"
+    }
+  ]
+}

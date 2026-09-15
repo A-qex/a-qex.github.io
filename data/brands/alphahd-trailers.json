@@ -1,0 +1,13 @@
+{
+  "id": 10369,
+  "name": "ALPHAHD TRAILERS",
+  "slug": "alphahd-trailers",
+  "logo": "logos/alphahd-trailers.svg",
+  "models": [
+    {
+      "id": 27379,
+      "name": "AlphaHD Trailers",
+      "slug": "alphahd-trailers"
+    }
+  ]
+}

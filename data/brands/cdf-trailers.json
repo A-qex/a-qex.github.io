@@ -1,0 +1,13 @@
+{
+  "id": 8750,
+  "name": "CDF TRAILERS",
+  "slug": "cdf-trailers",
+  "logo": "logos/cdf-trailers.svg",
+  "models": [
+    {
+      "id": 22843,
+      "name": "CDF Trailers",
+      "slug": "cdf-trailers"
+    }
+  ]
+}

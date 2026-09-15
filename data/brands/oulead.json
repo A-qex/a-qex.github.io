@@ -1,0 +1,33 @@
+{
+  "id": 13889,
+  "name": "OULEAD",
+  "slug": "oulead",
+  "logo": "logos/oulead.svg",
+  "models": [
+    {
+      "id": 37281,
+      "name": "300ST, 400ST, 500ST, 600ST, CST",
+      "slug": "300st-400st-500st-600st-cst"
+    },
+    {
+      "id": 37286,
+      "name": "300MCT, 400MCT, 500MCT, 600MCT, SMCT",
+      "slug": "300mct-400mct-500mct-600mct-smct"
+    },
+    {
+      "id": 37289,
+      "name": "SRV, MRV, LRV, FWC",
+      "slug": "srv-mrv-lrv-fwc"
+    },
+    {
+      "id": 37290,
+      "name": "CVWT, CRFT, PCT, SCT",
+      "slug": "cvwt-crft-pct-sct"
+    },
+    {
+      "id": 37291,
+      "name": "RCT, MRCT",
+      "slug": "rct-mrct"
+    }
+  ]
+}

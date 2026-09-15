@@ -1,0 +1,13 @@
+{
+  "id": 4408,
+  "name": "STAGECOACH TRAILERS",
+  "slug": "stagecoach-trailers",
+  "logo": "logos/stagecoach-trailers.svg",
+  "models": [
+    {
+      "id": 9208,
+      "name": "Stagecoach Trailers",
+      "slug": "stagecoach-trailers"
+    }
+  ]
+}

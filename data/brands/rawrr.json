@@ -1,0 +1,33 @@
+{
+  "id": 11983,
+  "name": "RAWRR",
+  "slug": "rawrr",
+  "logo": "logos/rawrr.svg",
+  "models": [
+    {
+      "id": 31080,
+      "name": "Mantis",
+      "slug": "mantis"
+    },
+    {
+      "id": 37001,
+      "name": "Mantis X",
+      "slug": "mantis-x"
+    },
+    {
+      "id": 37002,
+      "name": "Mantis X Pro",
+      "slug": "mantis-x-pro"
+    },
+    {
+      "id": 37003,
+      "name": "Mantis Mini",
+      "slug": "mantis-mini"
+    },
+    {
+      "id": 37004,
+      "name": "Mantis Mini R/R17",
+      "slug": "mantis-mini-r-r17"
+    }
+  ]
+}

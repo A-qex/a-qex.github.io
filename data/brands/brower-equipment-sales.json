@@ -1,0 +1,13 @@
+{
+  "id": 1070,
+  "name": "BROWER EQUIPMENT SALES",
+  "slug": "brower-equipment-sales",
+  "logo": "logos/brower-equipment-sales.svg",
+  "models": [
+    {
+      "id": 4350,
+      "name": "Brower Equipment Sales",
+      "slug": "brower-equipment-sales"
+    }
+  ]
+}

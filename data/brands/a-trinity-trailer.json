@@ -1,0 +1,13 @@
+{
+  "id": 4614,
+  "name": "A TRINITY TRAILER",
+  "slug": "a-trinity-trailer",
+  "logo": "logos/a-trinity-trailer.svg",
+  "models": [
+    {
+      "id": 9803,
+      "name": "A Trinity Trailer",
+      "slug": "a-trinity-trailer"
+    }
+  ]
+}

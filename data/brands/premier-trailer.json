@@ -1,0 +1,33 @@
+{
+  "id": 3095,
+  "name": "PREMIER TRAILER",
+  "slug": "premier-trailer",
+  "logo": "logos/premier-trailer.svg",
+  "models": [
+    {
+      "id": 7120,
+      "name": "Premier Trailer",
+      "slug": "premier-trailer"
+    },
+    {
+      "id": 18360,
+      "name": "Premier Trailer Manufacturing, Inc.",
+      "slug": "premier-trailer-manufacturing-inc"
+    },
+    {
+      "id": 21315,
+      "name": "Premier Trailers",
+      "slug": "premier-trailers"
+    },
+    {
+      "id": 29169,
+      "name": "PREMIER",
+      "slug": "premier"
+    },
+    {
+      "id": 32029,
+      "name": "PREMIER TRAILER SOLUTIONS LLC",
+      "slug": "premier-trailer-solutions-llc"
+    }
+  ]
+}

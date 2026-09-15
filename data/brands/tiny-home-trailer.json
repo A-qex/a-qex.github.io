@@ -1,0 +1,13 @@
+{
+  "id": 5501,
+  "name": "TINY HOME TRAILER",
+  "slug": "tiny-home-trailer",
+  "logo": "logos/tiny-home-trailer.svg",
+  "models": [
+    {
+      "id": 14265,
+      "name": "Tiny Home",
+      "slug": "tiny-home"
+    }
+  ]
+}

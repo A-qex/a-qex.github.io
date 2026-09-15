@@ -1,0 +1,13 @@
+{
+  "id": 2833,
+  "name": "SNOWBEAR",
+  "slug": "snowbear",
+  "logo": "logos/snowbear.svg",
+  "models": [
+    {
+      "id": 6778,
+      "name": "SnowBear Trailer",
+      "slug": "snowbear-trailer"
+    }
+  ]
+}

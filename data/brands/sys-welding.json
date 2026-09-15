@@ -1,0 +1,13 @@
+{
+  "id": 10900,
+  "name": "SYS WELDING",
+  "slug": "sys-welding",
+  "logo": "logos/sys-welding.svg",
+  "models": [
+    {
+      "id": 28494,
+      "name": "SyS Welding",
+      "slug": "sys-welding"
+    }
+  ]
+}

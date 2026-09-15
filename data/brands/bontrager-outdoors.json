@@ -1,0 +1,13 @@
+{
+  "id": 13080,
+  "name": "BONTRAGER OUTDOORS",
+  "slug": "bontrager-outdoors",
+  "logo": "logos/bontrager-outdoors.svg",
+  "models": [
+    {
+      "id": 34709,
+      "name": "Bontrager Outdoors",
+      "slug": "bontrager-outdoors"
+    }
+  ]
+}

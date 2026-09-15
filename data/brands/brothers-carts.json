@@ -1,0 +1,13 @@
+{
+  "id": 13906,
+  "name": "BROTHERS CARTS",
+  "slug": "brothers-carts",
+  "logo": "logos/brothers-carts.svg",
+  "models": [
+    {
+      "id": 37302,
+      "name": "Brothers Carts",
+      "slug": "brothers-carts"
+    }
+  ]
+}

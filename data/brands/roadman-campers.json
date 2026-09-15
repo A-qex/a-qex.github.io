@@ -1,0 +1,13 @@
+{
+  "id": 3061,
+  "name": "ROADMAN CAMPERS",
+  "slug": "roadman-campers",
+  "logo": "logos/roadman-campers.svg",
+  "models": [
+    {
+      "id": 7084,
+      "name": "Roadman Campers",
+      "slug": "roadman-campers"
+    }
+  ]
+}

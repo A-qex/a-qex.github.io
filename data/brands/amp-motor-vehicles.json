@@ -1,0 +1,18 @@
+{
+  "id": 892,
+  "name": "AMP MOTOR VEHICLES",
+  "slug": "amp-motor-vehicles",
+  "logo": "logos/amp-motor-vehicles.svg",
+  "models": [
+    {
+      "id": 4067,
+      "name": "Plug in Electric",
+      "slug": "plug-in-electric"
+    },
+    {
+      "id": 26589,
+      "name": "Plug in Hybrid Electric",
+      "slug": "plug-in-hybrid-electric"
+    }
+  ]
+}

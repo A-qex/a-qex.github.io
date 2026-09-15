@@ -1,0 +1,13 @@
+{
+  "id": 8896,
+  "name": "SUN SET TRAILER MANUFACTORY",
+  "slug": "sun-set-trailer-manufactory",
+  "logo": "logos/sun-set-trailer-manufactory.svg",
+  "models": [
+    {
+      "id": 23003,
+      "name": "Sun Set Trailer Manufactory",
+      "slug": "sun-set-trailer-manufactory"
+    }
+  ]
+}

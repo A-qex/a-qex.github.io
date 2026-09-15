@@ -1,0 +1,13 @@
+{
+  "id": 8228,
+  "name": "ARROW DUMP TRAILERS",
+  "slug": "arrow-dump-trailers",
+  "logo": "logos/arrow-dump-trailers.svg",
+  "models": [
+    {
+      "id": 21913,
+      "name": "Arrow Dump Trailers",
+      "slug": "arrow-dump-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9787,
+  "name": "OREGON CORRECTIONS ENTERPRISES (OCE)",
+  "slug": "oregon-corrections-enterprises-oce",
+  "logo": "logos/oregon-corrections-enterprises-oce.svg",
+  "models": [
+    {
+      "id": 25129,
+      "name": "Oregon Corrections Enterprises (OCE)",
+      "slug": "oregon-corrections-enterprises-oce"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 8006,
+  "name": "TETON HOMES",
+  "slug": "teton-homes",
+  "logo": "logos/teton-homes.svg",
+  "models": [
+    {
+      "id": 21417,
+      "name": "Teton Homes",
+      "slug": "teton-homes"
+    },
+    {
+      "id": 21418,
+      "name": "Summit Homes",
+      "slug": "summit-homes"
+    },
+    {
+      "id": 21419,
+      "name": "Grand",
+      "slug": "grand"
+    },
+    {
+      "id": 21420,
+      "name": "Prestige",
+      "slug": "prestige"
+    }
+  ]
+}

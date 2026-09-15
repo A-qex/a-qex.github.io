@@ -1,0 +1,13 @@
+{
+  "id": 11038,
+  "name": "ENCORE HPG",
+  "slug": "encore-hpg",
+  "logo": "logos/encore-hpg.svg",
+  "models": [
+    {
+      "id": 28819,
+      "name": "ENCORE HPG",
+      "slug": "encore-hpg"
+    }
+  ]
+}

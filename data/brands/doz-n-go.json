@@ -1,0 +1,13 @@
+{
+  "id": 1385,
+  "name": "DOZ N GO",
+  "slug": "doz-n-go",
+  "logo": "logos/doz-n-go.svg",
+  "models": [
+    {
+      "id": 4729,
+      "name": "Doz N Go",
+      "slug": "doz-n-go"
+    }
+  ]
+}

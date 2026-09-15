@@ -1,0 +1,53 @@
+{
+  "id": 11682,
+  "name": "CARMONA PRESTIGE HOMES",
+  "slug": "carmona-prestige-homes",
+  "logo": "logos/carmona-prestige-homes.svg",
+  "models": [
+    {
+      "id": 30212,
+      "name": "Dream",
+      "slug": "dream"
+    },
+    {
+      "id": 30213,
+      "name": "Discovery",
+      "slug": "discovery"
+    },
+    {
+      "id": 30214,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 30215,
+      "name": "Illusion",
+      "slug": "illusion"
+    },
+    {
+      "id": 30216,
+      "name": "Vision",
+      "slug": "vision"
+    },
+    {
+      "id": 30217,
+      "name": "Agave",
+      "slug": "agave"
+    },
+    {
+      "id": 30218,
+      "name": "Horizon",
+      "slug": "horizon"
+    },
+    {
+      "id": 30219,
+      "name": "Encanto",
+      "slug": "encanto"
+    },
+    {
+      "id": 30220,
+      "name": "Prestige",
+      "slug": "prestige"
+    }
+  ]
+}

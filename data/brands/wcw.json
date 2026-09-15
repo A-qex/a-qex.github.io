@@ -1,0 +1,13 @@
+{
+  "id": 5754,
+  "name": "WCW",
+  "slug": "wcw",
+  "logo": "logos/wcw.svg",
+  "models": [
+    {
+      "id": 34738,
+      "name": "WCW",
+      "slug": "wcw"
+    }
+  ]
+}

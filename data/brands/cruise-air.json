@@ -1,0 +1,13 @@
+{
+  "id": 8457,
+  "name": "CRUISE AIR",
+  "slug": "cruise-air",
+  "logo": "logos/cruise-air.svg",
+  "models": [
+    {
+      "id": 22390,
+      "name": "Cruise Air",
+      "slug": "cruise-air"
+    }
+  ]
+}

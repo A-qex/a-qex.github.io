@@ -1,0 +1,78 @@
+{
+  "id": 5275,
+  "name": "ED TRAILERS",
+  "slug": "ed-trailers",
+  "logo": "logos/ed-trailers.svg",
+  "models": [
+    {
+      "id": 3691,
+      "name": "Matrixx Specialized Trailers",
+      "slug": "matrixx-specialized-trailers"
+    },
+    {
+      "id": 4573,
+      "name": "Airbagged Trailers, Inc.",
+      "slug": "airbagged-trailers-inc"
+    },
+    {
+      "id": 5053,
+      "name": "American Crafted Trailers, Inc.",
+      "slug": "american-crafted-trailers-inc"
+    },
+    {
+      "id": 6471,
+      "name": "National Customized Trailers",
+      "slug": "national-customized-trailers"
+    },
+    {
+      "id": 8042,
+      "name": "United Specialized Trailers",
+      "slug": "united-specialized-trailers"
+    },
+    {
+      "id": 8047,
+      "name": "United Trailers",
+      "slug": "united-trailers"
+    },
+    {
+      "id": 13363,
+      "name": "Ed Trailers",
+      "slug": "ed-trailers"
+    },
+    {
+      "id": 18367,
+      "name": "X-L SPECIALIZED TRAILERS INC",
+      "slug": "x-l-specialized-trailers-inc"
+    },
+    {
+      "id": 20621,
+      "name": "Specialized Trailers",
+      "slug": "specialized-trailers"
+    },
+    {
+      "id": 23569,
+      "name": "Tailored Trailers",
+      "slug": "tailored-trailers"
+    },
+    {
+      "id": 28009,
+      "name": "Indigo Galvanized Trailers",
+      "slug": "indigo-galvanized-trailers"
+    },
+    {
+      "id": 29339,
+      "name": "RUGGED TRAILERS",
+      "slug": "rugged-trailers"
+    },
+    {
+      "id": 30918,
+      "name": "SPECIALIZED TRAILERS",
+      "slug": "specialized-trailers"
+    },
+    {
+      "id": 37596,
+      "name": "Redeemed Trailers",
+      "slug": "redeemed-trailers"
+    }
+  ]
+}

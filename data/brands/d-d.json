@@ -1,0 +1,23 @@
+{
+  "id": 13140,
+  "name": "D&D",
+  "slug": "d-d",
+  "logo": "logos/d-d.svg",
+  "models": [
+    {
+      "id": 3824,
+      "name": "D&D Trailers",
+      "slug": "d-d-trailers"
+    },
+    {
+      "id": 22772,
+      "name": "D&D Machine and Welding",
+      "slug": "d-d-machine-and-welding"
+    },
+    {
+      "id": 34845,
+      "name": "D&D",
+      "slug": "d-d"
+    }
+  ]
+}

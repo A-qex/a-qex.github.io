@@ -1,0 +1,13 @@
+{
+  "id": 2011,
+  "name": "CHARMAC TRAILERS",
+  "slug": "charmac-trailers",
+  "logo": "logos/charmac-trailers.svg",
+  "models": [
+    {
+      "id": 5746,
+      "name": "Charmac Trailers",
+      "slug": "charmac-trailers"
+    }
+  ]
+}

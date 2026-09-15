@@ -1,0 +1,13 @@
+{
+  "id": 8600,
+  "name": "PIPELINE MANUFACTURING",
+  "slug": "pipeline-manufacturing",
+  "logo": "logos/pipeline-manufacturing.svg",
+  "models": [
+    {
+      "id": 22603,
+      "name": "Pipeline Manufacturing",
+      "slug": "pipeline-manufacturing"
+    }
+  ]
+}

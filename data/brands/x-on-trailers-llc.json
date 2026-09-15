@@ -1,0 +1,13 @@
+{
+  "id": 10037,
+  "name": "X-ON TRAILERS LLC",
+  "slug": "x-on-trailers-llc",
+  "logo": "logos/x-on-trailers-llc.svg",
+  "models": [
+    {
+      "id": 25922,
+      "name": "X-On Trailers LLC",
+      "slug": "x-on-trailers-llc"
+    }
+  ]
+}

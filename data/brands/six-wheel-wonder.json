@@ -1,0 +1,13 @@
+{
+  "id": 6025,
+  "name": "SIX WHEEL WONDER",
+  "slug": "six-wheel-wonder",
+  "logo": "logos/six-wheel-wonder.svg",
+  "models": [
+    {
+      "id": 15797,
+      "name": "DRI Industries Trailer",
+      "slug": "dri-industries-trailer"
+    }
+  ]
+}

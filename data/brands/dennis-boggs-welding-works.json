@@ -1,0 +1,13 @@
+{
+  "id": 766,
+  "name": "DENNIS BOGGS WELDING WORKS",
+  "slug": "dennis-boggs-welding-works",
+  "logo": "logos/dennis-boggs-welding-works.svg",
+  "models": [
+    {
+      "id": 3933,
+      "name": "Dennis Boggs Welding Works",
+      "slug": "dennis-boggs-welding-works"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1627,
+  "name": "CARROCERIAS GALLEGOS",
+  "slug": "carrocerias-gallegos",
+  "logo": "logos/carrocerias-gallegos.svg",
+  "models": [
+    {
+      "id": 5049,
+      "name": "Carrocerias Gallegos",
+      "slug": "carrocerias-gallegos"
+    }
+  ]
+}

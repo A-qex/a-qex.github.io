@@ -1,0 +1,13 @@
+{
+  "id": 13938,
+  "name": "RSRCT",
+  "slug": "rsrct",
+  "logo": "logos/rsrct.svg",
+  "models": [
+    {
+      "id": 37339,
+      "name": "RSRCT",
+      "slug": "rsrct"
+    }
+  ]
+}

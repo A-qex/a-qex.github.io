@@ -1,0 +1,13 @@
+{
+  "id": 7876,
+  "name": "CYCLE PRODUCTS",
+  "slug": "cycle-products",
+  "logo": "logos/cycle-products.svg",
+  "models": [
+    {
+      "id": 21103,
+      "name": "Standard",
+      "slug": "standard"
+    }
+  ]
+}

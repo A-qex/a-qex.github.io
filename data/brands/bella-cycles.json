@@ -1,0 +1,23 @@
+{
+  "id": 799,
+  "name": "BELLA CYCLES",
+  "slug": "bella-cycles",
+  "logo": "logos/bella-cycles.svg",
+  "models": [
+    {
+      "id": 11180,
+      "name": "Bella",
+      "slug": "bella"
+    },
+    {
+      "id": 11181,
+      "name": "Phatfanny",
+      "slug": "phatfanny"
+    },
+    {
+      "id": 11182,
+      "name": "Custom",
+      "slug": "custom"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9103,
+  "name": "CLASSIC WELDING",
+  "slug": "classic-welding",
+  "logo": "logos/classic-welding.svg",
+  "models": [
+    {
+      "id": 23336,
+      "name": "Classic Welding",
+      "slug": "classic-welding"
+    }
+  ]
+}

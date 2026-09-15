@@ -1,0 +1,23 @@
+{
+  "id": 12635,
+  "name": "WUXI SINOTECH",
+  "slug": "wuxi-sinotech",
+  "logo": "logos/wuxi-sinotech.svg",
+  "models": [
+    {
+      "id": 33147,
+      "name": "ES",
+      "slug": "es"
+    },
+    {
+      "id": 33151,
+      "name": "EM",
+      "slug": "em"
+    },
+    {
+      "id": 33155,
+      "name": "EB",
+      "slug": "eb"
+    }
+  ]
+}

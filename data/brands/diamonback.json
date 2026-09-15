@@ -1,0 +1,13 @@
+{
+  "id": 5028,
+  "name": "DIAMONBACK",
+  "slug": "diamonback",
+  "logo": "logos/diamonback.svg",
+  "models": [
+    {
+      "id": 12305,
+      "name": "Diamonback Series",
+      "slug": "diamonback-series"
+    }
+  ]
+}

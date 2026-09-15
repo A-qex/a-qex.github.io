@@ -1,0 +1,13 @@
+{
+  "id": 3185,
+  "name": "ROEHR MOTORCYCLES",
+  "slug": "roehr-motorcycles",
+  "logo": "logos/roehr-motorcycles.svg",
+  "models": [
+    {
+      "id": 7286,
+      "name": "Roehr Motorcycles LLC",
+      "slug": "roehr-motorcycles-llc"
+    }
+  ]
+}

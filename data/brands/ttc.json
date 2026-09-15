@@ -1,0 +1,13 @@
+{
+  "id": 10260,
+  "name": "TTC",
+  "slug": "ttc",
+  "logo": "logos/ttc.svg",
+  "models": [
+    {
+      "id": 27056,
+      "name": "TTC",
+      "slug": "ttc"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 10922,
+  "name": "PROPEL",
+  "slug": "propel",
+  "logo": "logos/propel.svg",
+  "models": [
+    {
+      "id": 28596,
+      "name": "PROPEL",
+      "slug": "propel"
+    },
+    {
+      "id": 32641,
+      "name": "Propell",
+      "slug": "propell"
+    }
+  ]
+}

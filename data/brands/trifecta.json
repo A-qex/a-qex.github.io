@@ -1,0 +1,13 @@
+{
+  "id": 9066,
+  "name": "TRIFECTA",
+  "slug": "trifecta",
+  "logo": "logos/trifecta.svg",
+  "models": [
+    {
+      "id": 23295,
+      "name": "Trifecta",
+      "slug": "trifecta"
+    }
+  ]
+}

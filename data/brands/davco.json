@@ -1,0 +1,13 @@
+{
+  "id": 10899,
+  "name": "DAVCO",
+  "slug": "davco",
+  "logo": "logos/davco.svg",
+  "models": [
+    {
+      "id": 28493,
+      "name": "DAVCO",
+      "slug": "davco"
+    }
+  ]
+}

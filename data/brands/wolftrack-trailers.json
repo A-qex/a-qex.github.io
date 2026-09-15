@@ -1,0 +1,13 @@
+{
+  "id": 14040,
+  "name": "WOLFTRACK TRAILERS",
+  "slug": "wolftrack-trailers",
+  "logo": "logos/wolftrack-trailers.svg",
+  "models": [
+    {
+      "id": 37656,
+      "name": "Wolftrack Trailers",
+      "slug": "wolftrack-trailers"
+    }
+  ]
+}

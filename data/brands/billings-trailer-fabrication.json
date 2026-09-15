@@ -1,0 +1,13 @@
+{
+  "id": 7442,
+  "name": "BILLINGS TRAILER FABRICATION",
+  "slug": "billings-trailer-fabrication",
+  "logo": "logos/billings-trailer-fabrication.svg",
+  "models": [
+    {
+      "id": 19834,
+      "name": "Billings Trailer Fabrication",
+      "slug": "billings-trailer-fabrication"
+    }
+  ]
+}

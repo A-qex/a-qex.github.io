@@ -1,0 +1,13 @@
+{
+  "id": 11608,
+  "name": "CARGO EXPRESS TRAILERS",
+  "slug": "cargo-express-trailers",
+  "logo": "logos/cargo-express-trailers.svg",
+  "models": [
+    {
+      "id": 30031,
+      "name": "Cargo Express Trailers",
+      "slug": "cargo-express-trailers"
+    }
+  ]
+}

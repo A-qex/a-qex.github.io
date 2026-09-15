@@ -1,0 +1,23 @@
+{
+  "id": 13062,
+  "name": "CITIVIEW",
+  "slug": "citiview",
+  "logo": "logos/citiview.svg",
+  "models": [
+    {
+      "id": 34617,
+      "name": "CST650A",
+      "slug": "cst650a"
+    },
+    {
+      "id": 34618,
+      "name": "CST1200A",
+      "slug": "cst1200a"
+    },
+    {
+      "id": 34619,
+      "name": "CST650B",
+      "slug": "cst650b"
+    }
+  ]
+}

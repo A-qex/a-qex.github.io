@@ -1,0 +1,13 @@
+{
+  "id": 12498,
+  "name": "VELECO",
+  "slug": "veleco",
+  "logo": "logos/veleco.svg",
+  "models": [
+    {
+      "id": 32598,
+      "name": "BN Series",
+      "slug": "bn-series"
+    }
+  ]
+}

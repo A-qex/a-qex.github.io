@@ -1,0 +1,23 @@
+{
+  "id": 3720,
+  "name": "TOUR DE TAVERNS",
+  "slug": "tour-de-taverns",
+  "logo": "logos/tour-de-taverns.svg",
+  "models": [
+    {
+      "id": 8161,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 8162,
+      "name": "Tour",
+      "slug": "tour"
+    },
+    {
+      "id": 8163,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

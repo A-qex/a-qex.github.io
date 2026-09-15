@@ -1,0 +1,13 @@
+{
+  "id": 8942,
+  "name": "NORTHCUTT",
+  "slug": "northcutt",
+  "logo": "logos/northcutt.svg",
+  "models": [
+    {
+      "id": 23069,
+      "name": "Northcutt",
+      "slug": "northcutt"
+    }
+  ]
+}

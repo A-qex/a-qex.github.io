@@ -1,0 +1,18 @@
+{
+  "id": 5286,
+  "name": "RACE TRAILERS",
+  "slug": "race-trailers",
+  "logo": "logos/race-trailers.svg",
+  "models": [
+    {
+      "id": 13476,
+      "name": "RACE TRAILERS",
+      "slug": "race-trailers"
+    },
+    {
+      "id": 35675,
+      "name": "KING RACE TRAILERS",
+      "slug": "king-race-trailers"
+    }
+  ]
+}

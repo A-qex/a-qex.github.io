@@ -1,0 +1,13 @@
+{
+  "id": 3705,
+  "name": "WOLVERINE CUSTOM",
+  "slug": "wolverine-custom",
+  "logo": "logos/wolverine-custom.svg",
+  "models": [
+    {
+      "id": 8142,
+      "name": "Wolverine custom",
+      "slug": "wolverine-custom"
+    }
+  ]
+}

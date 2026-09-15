@@ -1,0 +1,13 @@
+{
+  "id": 5371,
+  "name": "WALSH AUTO & FABRICATION",
+  "slug": "walsh-auto-fabrication",
+  "logo": "logos/walsh-auto-fabrication.svg",
+  "models": [
+    {
+      "id": 13790,
+      "name": "Walsh's Auto & Fabrication",
+      "slug": "walsh-s-auto-fabrication"
+    }
+  ]
+}

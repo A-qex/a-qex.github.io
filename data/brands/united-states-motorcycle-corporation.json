@@ -1,0 +1,23 @@
+{
+  "id": 6382,
+  "name": "UNITED STATES MOTORCYCLE CORPORATION",
+  "slug": "united-states-motorcycle-corporation",
+  "logo": "logos/united-states-motorcycle-corporation.svg",
+  "models": [
+    {
+      "id": 27143,
+      "name": "Rigid",
+      "slug": "rigid"
+    },
+    {
+      "id": 27144,
+      "name": "Softail",
+      "slug": "softail"
+    },
+    {
+      "id": 27145,
+      "name": "Dynamic Swing Arm",
+      "slug": "dynamic-swing-arm"
+    }
+  ]
+}

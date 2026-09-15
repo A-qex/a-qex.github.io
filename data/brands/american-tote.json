@@ -1,0 +1,13 @@
+{
+  "id": 6135,
+  "name": "AMERICAN TOTE",
+  "slug": "american-tote",
+  "logo": "logos/american-tote.svg",
+  "models": [
+    {
+      "id": 16262,
+      "name": "American Tote",
+      "slug": "american-tote"
+    }
+  ]
+}

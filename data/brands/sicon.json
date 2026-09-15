@@ -1,0 +1,13 @@
+{
+  "id": 3568,
+  "name": "SICON",
+  "slug": "sicon",
+  "logo": "logos/sicon.svg",
+  "models": [
+    {
+      "id": 7921,
+      "name": "SICON",
+      "slug": "sicon"
+    }
+  ]
+}

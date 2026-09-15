@@ -1,0 +1,13 @@
+{
+  "id": 5988,
+  "name": "ANDERSON TRUCK BODY & EQUIPMENT",
+  "slug": "anderson-truck-body-equipment",
+  "logo": "logos/anderson-truck-body-equipment.svg",
+  "models": [
+    {
+      "id": 15715,
+      "name": "Anderson Truck Body & Equipment",
+      "slug": "anderson-truck-body-equipment"
+    }
+  ]
+}

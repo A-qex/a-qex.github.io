@@ -1,0 +1,13 @@
+{
+  "id": 6317,
+  "name": "SHORELAND'R",
+  "slug": "shoreland-r",
+  "logo": "logos/shoreland-r.svg",
+  "models": [
+    {
+      "id": 24784,
+      "name": "ShoreLand'r",
+      "slug": "shoreland-r"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10880,
+  "name": "BLUEFIN TRAILERS",
+  "slug": "bluefin-trailers",
+  "logo": "logos/bluefin-trailers.svg",
+  "models": [
+    {
+      "id": 28457,
+      "name": "BlueFin Trailers",
+      "slug": "bluefin-trailers"
+    }
+  ]
+}

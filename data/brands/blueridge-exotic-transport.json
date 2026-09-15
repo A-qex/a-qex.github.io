@@ -1,0 +1,13 @@
+{
+  "id": 1453,
+  "name": "BLUERIDGE EXOTIC TRANSPORT",
+  "slug": "blueridge-exotic-transport",
+  "logo": "logos/blueridge-exotic-transport.svg",
+  "models": [
+    {
+      "id": 5664,
+      "name": "Blueridge Exotic Transport",
+      "slug": "blueridge-exotic-transport"
+    }
+  ]
+}

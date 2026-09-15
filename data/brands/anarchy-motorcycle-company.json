@@ -1,0 +1,13 @@
+{
+  "id": 8606,
+  "name": "ANARCHY MOTORCYCLE COMPANY",
+  "slug": "anarchy-motorcycle-company",
+  "logo": "logos/anarchy-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 22610,
+      "name": "Anarchy Motorcycle Company, LLC",
+      "slug": "anarchy-motorcycle-company-llc"
+    }
+  ]
+}

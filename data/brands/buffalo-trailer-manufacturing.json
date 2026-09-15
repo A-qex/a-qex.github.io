@@ -1,0 +1,13 @@
+{
+  "id": 4703,
+  "name": "BUFFALO TRAILER MANUFACTURING",
+  "slug": "buffalo-trailer-manufacturing",
+  "logo": "logos/buffalo-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 9970,
+      "name": "Buffalo Trailer Manufacturing Inc.",
+      "slug": "buffalo-trailer-manufacturing-inc"
+    }
+  ]
+}

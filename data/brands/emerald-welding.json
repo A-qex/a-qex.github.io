@@ -1,0 +1,13 @@
+{
+  "id": 1144,
+  "name": "EMERALD WELDING",
+  "slug": "emerald-welding",
+  "logo": "logos/emerald-welding.svg",
+  "models": [
+    {
+      "id": 4450,
+      "name": "EMERALD WELDING",
+      "slug": "emerald-welding"
+    }
+  ]
+}

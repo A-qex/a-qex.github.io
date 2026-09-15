@@ -1,0 +1,13 @@
+{
+  "id": 11076,
+  "name": "CALMOTORS",
+  "slug": "calmotors",
+  "logo": "logos/calmotors.svg",
+  "models": [
+    {
+      "id": 28987,
+      "name": "CA1",
+      "slug": "ca1"
+    }
+  ]
+}

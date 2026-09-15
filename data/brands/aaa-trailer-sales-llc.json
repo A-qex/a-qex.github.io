@@ -1,0 +1,13 @@
+{
+  "id": 9877,
+  "name": "AAA TRAILER SALES LLC",
+  "slug": "aaa-trailer-sales-llc",
+  "logo": "logos/aaa-trailer-sales-llc.svg",
+  "models": [
+    {
+      "id": 25402,
+      "name": "AAA Trailer Sales LLC",
+      "slug": "aaa-trailer-sales-llc"
+    }
+  ]
+}

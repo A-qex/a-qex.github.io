@@ -1,0 +1,13 @@
+{
+  "id": 11113,
+  "name": "VOLTAGE",
+  "slug": "voltage",
+  "logo": "logos/voltage.svg",
+  "models": [
+    {
+      "id": 28947,
+      "name": "Voltage",
+      "slug": "voltage"
+    }
+  ]
+}

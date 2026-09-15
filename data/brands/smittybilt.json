@@ -1,0 +1,13 @@
+{
+  "id": 9887,
+  "name": "SMITTYBILT",
+  "slug": "smittybilt",
+  "logo": "logos/smittybilt.svg",
+  "models": [
+    {
+      "id": 25416,
+      "name": "Smittybilt",
+      "slug": "smittybilt"
+    }
+  ]
+}

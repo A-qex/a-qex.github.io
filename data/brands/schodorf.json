@@ -1,0 +1,13 @@
+{
+  "id": 5066,
+  "name": "SCHODORF",
+  "slug": "schodorf",
+  "logo": "logos/schodorf.svg",
+  "models": [
+    {
+      "id": 12473,
+      "name": "Schodorf",
+      "slug": "schodorf"
+    }
+  ]
+}

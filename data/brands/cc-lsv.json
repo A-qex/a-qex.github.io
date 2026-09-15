@@ -1,0 +1,13 @@
+{
+  "id": 11270,
+  "name": "CC LSV",
+  "slug": "cc-lsv",
+  "logo": "logos/cc-lsv.svg",
+  "models": [
+    {
+      "id": 29312,
+      "name": "CC LSV",
+      "slug": "cc-lsv"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3432,
+  "name": "SHAVER MANUFACTURING",
+  "slug": "shaver-manufacturing",
+  "logo": "logos/shaver-manufacturing.svg",
+  "models": [
+    {
+      "id": 7719,
+      "name": "SHAVER MANUFACTURING",
+      "slug": "shaver-manufacturing"
+    }
+  ]
+}

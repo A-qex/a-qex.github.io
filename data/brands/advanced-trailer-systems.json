@@ -1,0 +1,13 @@
+{
+  "id": 8083,
+  "name": "ADVANCED TRAILER SYSTEMS",
+  "slug": "advanced-trailer-systems",
+  "logo": "logos/advanced-trailer-systems.svg",
+  "models": [
+    {
+      "id": 21560,
+      "name": "Enclosed/Unenclosed",
+      "slug": "enclosed-unenclosed"
+    }
+  ]
+}

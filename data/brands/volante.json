@@ -1,0 +1,13 @@
+{
+  "id": 11112,
+  "name": "VOLANTE",
+  "slug": "volante",
+  "logo": "logos/volante.svg",
+  "models": [
+    {
+      "id": 28946,
+      "name": "Volante",
+      "slug": "volante"
+    }
+  ]
+}

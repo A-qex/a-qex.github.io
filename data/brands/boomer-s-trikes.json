@@ -1,0 +1,13 @@
+{
+  "id": 1463,
+  "name": "BOOMER'S TRIKES",
+  "slug": "boomer-s-trikes",
+  "logo": "logos/boomer-s-trikes.svg",
+  "models": [
+    {
+      "id": 11758,
+      "name": "Boomer",
+      "slug": "boomer"
+    }
+  ]
+}

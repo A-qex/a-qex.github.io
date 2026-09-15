@@ -1,0 +1,13 @@
+{
+  "id": 7767,
+  "name": "TROTTERS MANUFACTURING, INC",
+  "slug": "trotters-manufacturing-inc",
+  "logo": "logos/trotters-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 20827,
+      "name": "Trotters Manufacturing, Inc Trailer",
+      "slug": "trotters-manufacturing-inc-trailer"
+    }
+  ]
+}

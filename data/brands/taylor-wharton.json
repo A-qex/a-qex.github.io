@@ -1,0 +1,13 @@
+{
+  "id": 9885,
+  "name": "TAYLOR-WHARTON",
+  "slug": "taylor-wharton",
+  "logo": "logos/taylor-wharton.svg",
+  "models": [
+    {
+      "id": 25414,
+      "name": "Taylor-Wharton",
+      "slug": "taylor-wharton"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10234,
+  "name": "STAR LAKE FABRICATION, LLC",
+  "slug": "star-lake-fabrication-llc",
+  "logo": "logos/star-lake-fabrication-llc.svg",
+  "models": [
+    {
+      "id": 26901,
+      "name": "Star Lake Fabrication, LLC",
+      "slug": "star-lake-fabrication-llc"
+    }
+  ]
+}

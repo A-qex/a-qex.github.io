@@ -1,0 +1,28 @@
+{
+  "id": 1613,
+  "name": "BAD BOY ENTERPRISES",
+  "slug": "bad-boy-enterprises",
+  "logo": "logos/bad-boy-enterprises.svg",
+  "models": [
+    {
+      "id": 5027,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 26638,
+      "name": "Stretch",
+      "slug": "stretch"
+    },
+    {
+      "id": 26639,
+      "name": "XT",
+      "slug": "xt"
+    },
+    {
+      "id": 26640,
+      "name": "LT",
+      "slug": "lt"
+    }
+  ]
+}

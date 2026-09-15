@@ -1,0 +1,13 @@
+{
+  "id": 12375,
+  "name": "CAROLINA CLASSIC",
+  "slug": "carolina-classic",
+  "logo": "logos/carolina-classic.svg",
+  "models": [
+    {
+      "id": 32282,
+      "name": "CAROLINA CLASSIC",
+      "slug": "carolina-classic"
+    }
+  ]
+}

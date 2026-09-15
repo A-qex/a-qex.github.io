@@ -1,0 +1,13 @@
+{
+  "id": 870,
+  "name": "BERGKAMP",
+  "slug": "bergkamp",
+  "logo": "logos/bergkamp.svg",
+  "models": [
+    {
+      "id": 5610,
+      "name": "Bergkamp",
+      "slug": "bergkamp"
+    }
+  ]
+}

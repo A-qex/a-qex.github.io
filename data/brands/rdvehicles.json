@@ -1,0 +1,13 @@
+{
+  "id": 2925,
+  "name": "RDVEHICLES",
+  "slug": "rdvehicles",
+  "logo": "logos/rdvehicles.svg",
+  "models": [
+    {
+      "id": 6878,
+      "name": "RDVehicles",
+      "slug": "rdvehicles"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 8510,
+  "name": "EMPIRE CHOPPERS",
+  "slug": "empire-choppers",
+  "logo": "logos/empire-choppers.svg",
+  "models": [
+    {
+      "id": 4281,
+      "name": "Evil Empire Choppers",
+      "slug": "evil-empire-choppers"
+    },
+    {
+      "id": 17709,
+      "name": "INLAND EMPIRE CHOPPERS",
+      "slug": "inland-empire-choppers"
+    },
+    {
+      "id": 22453,
+      "name": "Empire Choppers",
+      "slug": "empire-choppers"
+    }
+  ]
+}

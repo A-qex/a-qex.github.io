@@ -1,0 +1,63 @@
+{
+  "id": 1084,
+  "name": "ULTRA",
+  "slug": "ultra",
+  "logo": "logos/ultra.svg",
+  "models": [
+    {
+      "id": 4364,
+      "name": "Ultra",
+      "slug": "ultra"
+    },
+    {
+      "id": 8024,
+      "name": "Ultra Haulers",
+      "slug": "ultra-haulers"
+    },
+    {
+      "id": 8026,
+      "name": "Ultra Trailer",
+      "slug": "ultra-trailer"
+    },
+    {
+      "id": 13323,
+      "name": "Groundpounder",
+      "slug": "groundpounder"
+    },
+    {
+      "id": 13324,
+      "name": "Fat Pounder",
+      "slug": "fat-pounder"
+    },
+    {
+      "id": 14051,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 15661,
+      "name": "Ultra Lite Trailer",
+      "slug": "ultra-lite-trailer"
+    },
+    {
+      "id": 18540,
+      "name": "ULTRA-LIGHT TRAILERS, L.L.C.",
+      "slug": "ultra-light-trailers-l-l-c"
+    },
+    {
+      "id": 19769,
+      "name": "Ultra Acquisition Corporation Motorcycle",
+      "slug": "ultra-acquisition-corporation-motorcycle"
+    },
+    {
+      "id": 32335,
+      "name": "Ultra Steel",
+      "slug": "ultra-steel"
+    },
+    {
+      "id": 33187,
+      "name": "Prime Manufacturing",
+      "slug": "prime-manufacturing"
+    }
+  ]
+}

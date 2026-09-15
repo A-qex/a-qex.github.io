@@ -1,0 +1,13 @@
+{
+  "id": 6297,
+  "name": "SANDPOINT CUSTOM IRON",
+  "slug": "sandpoint-custom-iron",
+  "logo": "logos/sandpoint-custom-iron.svg",
+  "models": [
+    {
+      "id": 17418,
+      "name": "Sandpoint Custom Iron",
+      "slug": "sandpoint-custom-iron"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12244,
+  "name": "DR FOOD TRUCKS",
+  "slug": "dr-food-trucks",
+  "logo": "logos/dr-food-trucks.svg",
+  "models": [
+    {
+      "id": 31925,
+      "name": "DR FOOD TRUCKS",
+      "slug": "dr-food-trucks"
+    }
+  ]
+}

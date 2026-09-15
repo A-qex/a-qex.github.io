@@ -1,0 +1,13 @@
+{
+  "id": 1364,
+  "name": "EL TIRON CUSTOM TRAILERS",
+  "slug": "el-tiron-custom-trailers",
+  "logo": "logos/el-tiron-custom-trailers.svg",
+  "models": [
+    {
+      "id": 4705,
+      "name": "El Tiron Custom Trailers",
+      "slug": "el-tiron-custom-trailers"
+    }
+  ]
+}

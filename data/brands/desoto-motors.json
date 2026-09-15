@@ -1,0 +1,28 @@
+{
+  "id": 4919,
+  "name": "DESOTO MOTORS",
+  "slug": "desoto-motors",
+  "logo": "logos/desoto-motors.svg",
+  "models": [
+    {
+      "id": 11999,
+      "name": "D3",
+      "slug": "d3"
+    },
+    {
+      "id": 12000,
+      "name": "D4",
+      "slug": "d4"
+    },
+    {
+      "id": 12001,
+      "name": "D3T",
+      "slug": "d3t"
+    },
+    {
+      "id": 12002,
+      "name": "D4T",
+      "slug": "d4t"
+    }
+  ]
+}

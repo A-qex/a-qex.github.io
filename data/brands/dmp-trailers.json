@@ -1,0 +1,13 @@
+{
+  "id": 8345,
+  "name": "DMP TRAILERS",
+  "slug": "dmp-trailers",
+  "logo": "logos/dmp-trailers.svg",
+  "models": [
+    {
+      "id": 22169,
+      "name": "DMP TRAILERS",
+      "slug": "dmp-trailers"
+    }
+  ]
+}

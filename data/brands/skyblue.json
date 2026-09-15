@@ -1,0 +1,68 @@
+{
+  "id": 12269,
+  "name": "SKYBLUE",
+  "slug": "skyblue",
+  "logo": "logos/skyblue.svg",
+  "models": [
+    {
+      "id": 31977,
+      "name": "EA",
+      "slug": "ea"
+    },
+    {
+      "id": 31979,
+      "name": "EB",
+      "slug": "eb"
+    },
+    {
+      "id": 31981,
+      "name": "EC",
+      "slug": "ec"
+    },
+    {
+      "id": 31983,
+      "name": "ED",
+      "slug": "ed"
+    },
+    {
+      "id": 31985,
+      "name": "EE",
+      "slug": "ee"
+    },
+    {
+      "id": 31987,
+      "name": "EF",
+      "slug": "ef"
+    },
+    {
+      "id": 31989,
+      "name": "EG",
+      "slug": "eg"
+    },
+    {
+      "id": 31991,
+      "name": "EH",
+      "slug": "eh"
+    },
+    {
+      "id": 31993,
+      "name": "EP",
+      "slug": "ep"
+    },
+    {
+      "id": 31995,
+      "name": "EM",
+      "slug": "em"
+    },
+    {
+      "id": 31997,
+      "name": "EL",
+      "slug": "el"
+    },
+    {
+      "id": 31999,
+      "name": "ET",
+      "slug": "et"
+    }
+  ]
+}

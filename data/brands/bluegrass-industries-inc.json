@@ -1,0 +1,38 @@
+{
+  "id": 7609,
+  "name": "BLUEGRASS INDUSTRIES, INC",
+  "slug": "bluegrass-industries-inc",
+  "logo": "logos/bluegrass-industries-inc.svg",
+  "models": [
+    {
+      "id": 21229,
+      "name": "Van Trailer",
+      "slug": "van-trailer"
+    },
+    {
+      "id": 21230,
+      "name": "TOFC Van",
+      "slug": "tofc-van"
+    },
+    {
+      "id": 21231,
+      "name": "Platform",
+      "slug": "platform"
+    },
+    {
+      "id": 21232,
+      "name": "Converter",
+      "slug": "converter"
+    },
+    {
+      "id": 21233,
+      "name": "Chassis",
+      "slug": "chassis"
+    },
+    {
+      "id": 21234,
+      "name": "Softside Flat",
+      "slug": "softside-flat"
+    }
+  ]
+}

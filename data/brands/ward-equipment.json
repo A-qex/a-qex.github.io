@@ -1,0 +1,13 @@
+{
+  "id": 8151,
+  "name": "WARD EQUIPMENT",
+  "slug": "ward-equipment",
+  "logo": "logos/ward-equipment.svg",
+  "models": [
+    {
+      "id": 21795,
+      "name": "Ward Equipment Trailer",
+      "slug": "ward-equipment-trailer"
+    }
+  ]
+}

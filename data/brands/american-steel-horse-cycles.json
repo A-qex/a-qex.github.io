@@ -1,0 +1,13 @@
+{
+  "id": 730,
+  "name": "AMERICAN STEEL HORSE CYCLES",
+  "slug": "american-steel-horse-cycles",
+  "logo": "logos/american-steel-horse-cycles.svg",
+  "models": [
+    {
+      "id": 3868,
+      "name": "American Steel Horse Cycles",
+      "slug": "american-steel-horse-cycles"
+    }
+  ]
+}

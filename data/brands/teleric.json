@@ -1,0 +1,13 @@
+{
+  "id": 11661,
+  "name": "TELERIC",
+  "slug": "teleric",
+  "logo": "logos/teleric.svg",
+  "models": [
+    {
+      "id": 30193,
+      "name": "Teleric",
+      "slug": "teleric"
+    }
+  ]
+}

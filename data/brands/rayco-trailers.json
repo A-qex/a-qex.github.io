@@ -1,0 +1,13 @@
+{
+  "id": 11396,
+  "name": "RAYCO TRAILERS",
+  "slug": "rayco-trailers",
+  "logo": "logos/rayco-trailers.svg",
+  "models": [
+    {
+      "id": 29513,
+      "name": "RAYCO TRAILERS",
+      "slug": "rayco-trailers"
+    }
+  ]
+}

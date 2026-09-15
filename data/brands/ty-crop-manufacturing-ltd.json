@@ -1,0 +1,13 @@
+{
+  "id": 7193,
+  "name": "TY-CROP MANUFACTURING LTD",
+  "slug": "ty-crop-manufacturing-ltd",
+  "logo": "logos/ty-crop-manufacturing-ltd.svg",
+  "models": [
+    {
+      "id": 19287,
+      "name": "TYCROP",
+      "slug": "tycrop"
+    }
+  ]
+}

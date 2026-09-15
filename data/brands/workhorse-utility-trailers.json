@@ -1,0 +1,13 @@
+{
+  "id": 5546,
+  "name": "WORKHORSE UTILITY TRAILERS",
+  "slug": "workhorse-utility-trailers",
+  "logo": "logos/workhorse-utility-trailers.svg",
+  "models": [
+    {
+      "id": 14315,
+      "name": "Workhorse Utility Trailers",
+      "slug": "workhorse-utility-trailers"
+    }
+  ]
+}

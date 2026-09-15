@@ -1,0 +1,13 @@
+{
+  "id": 8383,
+  "name": "WHEELS UNLIMITED",
+  "slug": "wheels-unlimited",
+  "logo": "logos/wheels-unlimited.svg",
+  "models": [
+    {
+      "id": 22259,
+      "name": "Wheels Unlimited",
+      "slug": "wheels-unlimited"
+    }
+  ]
+}

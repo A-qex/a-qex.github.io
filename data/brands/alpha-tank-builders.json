@@ -1,0 +1,13 @@
+{
+  "id": 8972,
+  "name": "ALPHA TANK BUILDERS",
+  "slug": "alpha-tank-builders",
+  "logo": "logos/alpha-tank-builders.svg",
+  "models": [
+    {
+      "id": 23099,
+      "name": "Alpha Tank Builders",
+      "slug": "alpha-tank-builders"
+    }
+  ]
+}

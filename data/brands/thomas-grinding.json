@@ -1,0 +1,13 @@
+{
+  "id": 537,
+  "name": "THOMAS GRINDING",
+  "slug": "thomas-grinding",
+  "logo": "logos/thomas-grinding.svg",
+  "models": [
+    {
+      "id": 2805,
+      "name": "Thomas Grinding",
+      "slug": "thomas-grinding"
+    }
+  ]
+}

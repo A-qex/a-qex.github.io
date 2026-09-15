@@ -1,0 +1,13 @@
+{
+  "id": 7541,
+  "name": "PAIUTE TRAILERS",
+  "slug": "paiute-trailers",
+  "logo": "logos/paiute-trailers.svg",
+  "models": [
+    {
+      "id": 20437,
+      "name": "Paiute Trailers",
+      "slug": "paiute-trailers"
+    }
+  ]
+}

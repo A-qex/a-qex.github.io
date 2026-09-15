@@ -1,0 +1,13 @@
+{
+  "id": 11708,
+  "name": "WURZBACH",
+  "slug": "wurzbach",
+  "logo": "logos/wurzbach.svg",
+  "models": [
+    {
+      "id": 30275,
+      "name": "Wurzbach",
+      "slug": "wurzbach"
+    }
+  ]
+}

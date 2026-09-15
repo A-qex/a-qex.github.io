@@ -1,0 +1,38 @@
+{
+  "id": 11377,
+  "name": "AMERICA EV",
+  "slug": "america-ev",
+  "logo": "logos/america-ev.svg",
+  "models": [
+    {
+      "id": 29483,
+      "name": "MOKEE",
+      "slug": "mokee"
+    },
+    {
+      "id": 29484,
+      "name": "EV Luxe",
+      "slug": "ev-luxe"
+    },
+    {
+      "id": 29485,
+      "name": "1939 Roadster",
+      "slug": "1939-roadster"
+    },
+    {
+      "id": 29486,
+      "name": "1932 California Roadster",
+      "slug": "1932-california-roadster"
+    },
+    {
+      "id": 29487,
+      "name": "EV Wagon",
+      "slug": "ev-wagon"
+    },
+    {
+      "id": 29488,
+      "name": "Other",
+      "slug": "other"
+    }
+  ]
+}

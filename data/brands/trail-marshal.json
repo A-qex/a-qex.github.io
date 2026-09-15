@@ -1,0 +1,13 @@
+{
+  "id": 14036,
+  "name": "TRAIL MARSHAL",
+  "slug": "trail-marshal",
+  "logo": "logos/trail-marshal.svg",
+  "models": [
+    {
+      "id": 37653,
+      "name": "Trail Marshal",
+      "slug": "trail-marshal"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 13334,
+  "name": "CLASSIC LEGENDS",
+  "slug": "classic-legends",
+  "logo": "logos/classic-legends.svg",
+  "models": [
+    {
+      "id": 35350,
+      "name": "Jawa",
+      "slug": "jawa"
+    },
+    {
+      "id": 35351,
+      "name": "Yezdi",
+      "slug": "yezdi"
+    },
+    {
+      "id": 35352,
+      "name": "BSA",
+      "slug": "bsa"
+    }
+  ]
+}

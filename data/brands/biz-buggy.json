@@ -1,0 +1,13 @@
+{
+  "id": 11584,
+  "name": "BIZ BUGGY",
+  "slug": "biz-buggy",
+  "logo": "logos/biz-buggy.svg",
+  "models": [
+    {
+      "id": 29988,
+      "name": "Biz Buggy",
+      "slug": "biz-buggy"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": 4521,
+  "name": "PIONEER",
+  "slug": "pioneer",
+  "logo": "logos/pioneer.svg",
+  "models": [
+    {
+      "id": 6760,
+      "name": "Pioneer Pump",
+      "slug": "pioneer-pump"
+    },
+    {
+      "id": 7428,
+      "name": "XF 200",
+      "slug": "xf-200"
+    },
+    {
+      "id": 7429,
+      "name": "XF 250",
+      "slug": "xf-250"
+    },
+    {
+      "id": 7431,
+      "name": "XF50",
+      "slug": "xf50"
+    },
+    {
+      "id": 9583,
+      "name": "Shandong Pioneer Motorcycle",
+      "slug": "shandong-pioneer-motorcycle"
+    },
+    {
+      "id": 13571,
+      "name": "Pioneer, Prowler, & Prowler Lnyx",
+      "slug": "pioneer-prowler-prowler-lnyx"
+    },
+    {
+      "id": 19590,
+      "name": "PIONEER METAL WORKS, INC",
+      "slug": "pioneer-metal-works-inc"
+    },
+    {
+      "id": 21339,
+      "name": "Dry Bulk Pneumatic",
+      "slug": "dry-bulk-pneumatic"
+    },
+    {
+      "id": 21340,
+      "name": "BBQ Smoker Trailer",
+      "slug": "bbq-smoker-trailer"
+    },
+    {
+      "id": 21341,
+      "name": "Dump Trailer",
+      "slug": "dump-trailer"
+    },
+    {
+      "id": 21342,
+      "name": "Flatbed Trailer",
+      "slug": "flatbed-trailer"
+    },
+    {
+      "id": 21343,
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "id": 21344,
+      "name": "Tank Trailer",
+      "slug": "tank-trailer"
+    },
+    {
+      "id": 21345,
+      "name": "Van Trailer",
+      "slug": "van-trailer"
+    },
+    {
+      "id": 30739,
+      "name": "Elk Ridge, Elk Ridge Focus, & Pioneer FW",
+      "slug": "elk-ridge-elk-ridge-focus-pioneer-fw"
+    },
+    {
+      "id": 31481,
+      "name": "Pioneer Truckweld",
+      "slug": "pioneer-truckweld"
+    }
+  ]
+}

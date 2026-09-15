@@ -1,0 +1,13 @@
+{
+  "id": 9890,
+  "name": "ROSENBAUER MINNESOTA",
+  "slug": "rosenbauer-minnesota",
+  "logo": "logos/rosenbauer-minnesota.svg",
+  "models": [
+    {
+      "id": 25419,
+      "name": "Rosenbauer Minnesota",
+      "slug": "rosenbauer-minnesota"
+    }
+  ]
+}

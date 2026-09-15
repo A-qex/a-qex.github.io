@@ -1,0 +1,13 @@
+{
+  "id": 9794,
+  "name": "SEMIREMOLQUES EL PAISANO",
+  "slug": "semiremolques-el-paisano",
+  "logo": "logos/semiremolques-el-paisano.svg",
+  "models": [
+    {
+      "id": 25167,
+      "name": "Semiremolques el Paisano",
+      "slug": "semiremolques-el-paisano"
+    }
+  ]
+}

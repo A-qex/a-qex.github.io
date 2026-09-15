@@ -1,0 +1,13 @@
+{
+  "id": 3619,
+  "name": "WEBER TRAILER BY MRRES INDUSTRIES",
+  "slug": "weber-trailer-by-mrres-industries",
+  "logo": "logos/weber-trailer-by-mrres-industries.svg",
+  "models": [
+    {
+      "id": 8003,
+      "name": "Weber Trailers By Mrres Industries Inc",
+      "slug": "weber-trailers-by-mrres-industries-inc"
+    }
+  ]
+}

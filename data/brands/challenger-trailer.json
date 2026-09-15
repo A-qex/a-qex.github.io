@@ -1,0 +1,23 @@
+{
+  "id": 1822,
+  "name": "CHALLENGER TRAILER",
+  "slug": "challenger-trailer",
+  "logo": "logos/challenger-trailer.svg",
+  "models": [
+    {
+      "id": 5306,
+      "name": "Challenger Trailer",
+      "slug": "challenger-trailer"
+    },
+    {
+      "id": 5312,
+      "name": "Challenger Trailers",
+      "slug": "challenger-trailers"
+    },
+    {
+      "id": 38328,
+      "name": "Witzco Challenger Trailers",
+      "slug": "witzco-challenger-trailers"
+    }
+  ]
+}

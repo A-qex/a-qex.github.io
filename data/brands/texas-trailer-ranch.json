@@ -1,0 +1,13 @@
+{
+  "id": 13961,
+  "name": "TEXAS TRAILER RANCH",
+  "slug": "texas-trailer-ranch",
+  "logo": "logos/texas-trailer-ranch.svg",
+  "models": [
+    {
+      "id": 37378,
+      "name": "Texas Trailer Ranch",
+      "slug": "texas-trailer-ranch"
+    }
+  ]
+}

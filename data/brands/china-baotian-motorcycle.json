@@ -1,0 +1,23 @@
+{
+  "id": 2148,
+  "name": "CHINA BAOTIAN MOTORCYCLE",
+  "slug": "china-baotian-motorcycle",
+  "logo": "logos/china-baotian-motorcycle.svg",
+  "models": [
+    {
+      "id": 5922,
+      "name": "China Baotian Motorcycle",
+      "slug": "china-baotian-motorcycle"
+    },
+    {
+      "id": 21139,
+      "name": "FDS0QT9",
+      "slug": "fds0qt9"
+    },
+    {
+      "id": 22367,
+      "name": "BT50QT-9",
+      "slug": "bt50qt-9"
+    }
+  ]
+}

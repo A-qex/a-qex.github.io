@@ -1,0 +1,13 @@
+{
+  "id": 1789,
+  "name": "COLLA TRAILERS",
+  "slug": "colla-trailers",
+  "logo": "logos/colla-trailers.svg",
+  "models": [
+    {
+      "id": 5230,
+      "name": "COLLA TRAILERS",
+      "slug": "colla-trailers"
+    }
+  ]
+}

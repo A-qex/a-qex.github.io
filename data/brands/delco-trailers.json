@@ -1,0 +1,13 @@
+{
+  "id": 758,
+  "name": "DELCO TRAILERS",
+  "slug": "delco-trailers",
+  "logo": "logos/delco-trailers.svg",
+  "models": [
+    {
+      "id": 3926,
+      "name": "Delco Trailers",
+      "slug": "delco-trailers"
+    }
+  ]
+}

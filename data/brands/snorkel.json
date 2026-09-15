@@ -1,0 +1,13 @@
+{
+  "id": 5702,
+  "name": "SNORKEL",
+  "slug": "snorkel",
+  "logo": "logos/snorkel.svg",
+  "models": [
+    {
+      "id": 14921,
+      "name": "Snorkel",
+      "slug": "snorkel"
+    }
+  ]
+}

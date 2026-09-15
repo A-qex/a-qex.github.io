@@ -1,0 +1,13 @@
+{
+  "id": 2966,
+  "name": "SOUTHERN YANKEE BAR-B-Q",
+  "slug": "southern-yankee-bar-b-q",
+  "logo": "logos/southern-yankee-bar-b-q.svg",
+  "models": [
+    {
+      "id": 6966,
+      "name": "Southern Yankee Bar-B-Q",
+      "slug": "southern-yankee-bar-b-q"
+    }
+  ]
+}

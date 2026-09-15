@@ -1,0 +1,13 @@
+{
+  "id": 2419,
+  "name": "OMEGA RV",
+  "slug": "omega-rv",
+  "logo": "logos/omega-rv.svg",
+  "models": [
+    {
+      "id": 6206,
+      "name": "Omega RV",
+      "slug": "omega-rv"
+    }
+  ]
+}

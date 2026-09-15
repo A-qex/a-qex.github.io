@@ -1,0 +1,13 @@
+{
+  "id": 8925,
+  "name": "SPUR TRAILERS",
+  "slug": "spur-trailers",
+  "logo": "logos/spur-trailers.svg",
+  "models": [
+    {
+      "id": 23041,
+      "name": "Spur Trailers",
+      "slug": "spur-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2885,
+  "name": "RAW IRON CHOPPERS",
+  "slug": "raw-iron-choppers",
+  "logo": "logos/raw-iron-choppers.svg",
+  "models": [
+    {
+      "id": 6836,
+      "name": "Raw Iron Choppers",
+      "slug": "raw-iron-choppers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7506,
+  "name": "ENNIS TRAILER MFG",
+  "slug": "ennis-trailer-mfg",
+  "logo": "logos/ennis-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 20371,
+      "name": "Ennis Trailer Mfg",
+      "slug": "ennis-trailer-mfg"
+    }
+  ]
+}

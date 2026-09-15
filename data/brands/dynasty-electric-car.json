@@ -1,0 +1,13 @@
+{
+  "id": 4087,
+  "name": "DYNASTY ELECTRIC CAR",
+  "slug": "dynasty-electric-car",
+  "logo": "logos/dynasty-electric-car.svg",
+  "models": [
+    {
+      "id": 8795,
+      "name": "Dynasty Electric Car",
+      "slug": "dynasty-electric-car"
+    }
+  ]
+}

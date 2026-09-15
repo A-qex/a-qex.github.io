@@ -1,0 +1,13 @@
+{
+  "id": 9687,
+  "name": "TWISTED PINE TRAILER MANUFACTURING",
+  "slug": "twisted-pine-trailer-manufacturing",
+  "logo": "logos/twisted-pine-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 24723,
+      "name": "Twisted Pine Trailer Manufacturing",
+      "slug": "twisted-pine-trailer-manufacturing"
+    }
+  ]
+}

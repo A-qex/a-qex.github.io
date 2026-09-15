@@ -1,0 +1,13 @@
+{
+  "id": 9171,
+  "name": "VALLEY WELDING & REPAIR",
+  "slug": "valley-welding-repair",
+  "logo": "logos/valley-welding-repair.svg",
+  "models": [
+    {
+      "id": 23407,
+      "name": "Valley Welding & Repair",
+      "slug": "valley-welding-repair"
+    }
+  ]
+}

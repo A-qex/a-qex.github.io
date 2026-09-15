@@ -1,0 +1,13 @@
+{
+  "id": 9458,
+  "name": "CX AUTOMOTIVE",
+  "slug": "cx-automotive",
+  "logo": "logos/cx-automotive.svg",
+  "models": [
+    {
+      "id": 23721,
+      "name": "CX Automotive",
+      "slug": "cx-automotive"
+    }
+  ]
+}

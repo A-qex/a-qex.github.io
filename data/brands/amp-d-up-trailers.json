@@ -1,0 +1,13 @@
+{
+  "id": 9072,
+  "name": "AMP'D UP TRAILERS",
+  "slug": "amp-d-up-trailers",
+  "logo": "logos/amp-d-up-trailers.svg",
+  "models": [
+    {
+      "id": 23301,
+      "name": "Amp'd Up Trailers",
+      "slug": "amp-d-up-trailers"
+    }
+  ]
+}

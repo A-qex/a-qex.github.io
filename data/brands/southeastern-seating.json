@@ -1,0 +1,13 @@
+{
+  "id": 8097,
+  "name": "SOUTHEASTERN SEATING",
+  "slug": "southeastern-seating",
+  "logo": "logos/southeastern-seating.svg",
+  "models": [
+    {
+      "id": 21628,
+      "name": "Southeastern Seating",
+      "slug": "southeastern-seating"
+    }
+  ]
+}

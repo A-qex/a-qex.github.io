@@ -1,0 +1,13 @@
+{
+  "id": 13254,
+  "name": "DACHI GOLF CART",
+  "slug": "dachi-golf-cart",
+  "logo": "logos/dachi-golf-cart.svg",
+  "models": [
+    {
+      "id": 35192,
+      "name": "DACHI GOLF CART",
+      "slug": "dachi-golf-cart"
+    }
+  ]
+}

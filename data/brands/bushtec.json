@@ -1,0 +1,18 @@
+{
+  "id": 8064,
+  "name": "BUSHTEC",
+  "slug": "bushtec",
+  "logo": "logos/bushtec.svg",
+  "models": [
+    {
+      "id": 4391,
+      "name": "Bushtec Products",
+      "slug": "bushtec-products"
+    },
+    {
+      "id": 21537,
+      "name": "Bushtec",
+      "slug": "bushtec"
+    }
+  ]
+}

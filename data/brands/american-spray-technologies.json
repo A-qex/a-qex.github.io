@@ -1,0 +1,13 @@
+{
+  "id": 1725,
+  "name": "AMERICAN SPRAY TECHNOLOGIES",
+  "slug": "american-spray-technologies",
+  "logo": "logos/american-spray-technologies.svg",
+  "models": [
+    {
+      "id": 5173,
+      "name": "American Spray Technologies",
+      "slug": "american-spray-technologies"
+    }
+  ]
+}

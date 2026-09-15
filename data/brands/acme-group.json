@@ -1,0 +1,13 @@
+{
+  "id": 776,
+  "name": "ACME GROUP",
+  "slug": "acme-group",
+  "logo": "logos/acme-group.svg",
+  "models": [
+    {
+      "id": 3943,
+      "name": "Acme Group",
+      "slug": "acme-group"
+    }
+  ]
+}

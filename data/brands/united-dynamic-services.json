@@ -1,0 +1,13 @@
+{
+  "id": 10068,
+  "name": "UNITED DYNAMIC SERVICES",
+  "slug": "united-dynamic-services",
+  "logo": "logos/united-dynamic-services.svg",
+  "models": [
+    {
+      "id": 26019,
+      "name": "United Dynamic Services",
+      "slug": "united-dynamic-services"
+    }
+  ]
+}

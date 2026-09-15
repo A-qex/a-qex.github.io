@@ -1,0 +1,13 @@
+{
+  "id": 13287,
+  "name": "WEISTEC",
+  "slug": "weistec",
+  "logo": "logos/weistec.svg",
+  "models": [
+    {
+      "id": 35250,
+      "name": "Weistec",
+      "slug": "weistec"
+    }
+  ]
+}

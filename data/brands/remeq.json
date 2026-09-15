@@ -1,0 +1,13 @@
+{
+  "id": 11397,
+  "name": "REMEQ",
+  "slug": "remeq",
+  "logo": "logos/remeq.svg",
+  "models": [
+    {
+      "id": 29514,
+      "name": "REMEQ",
+      "slug": "remeq"
+    }
+  ]
+}

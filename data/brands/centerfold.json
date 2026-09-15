@@ -1,0 +1,13 @@
+{
+  "id": 11004,
+  "name": "CENTERFOLD",
+  "slug": "centerfold",
+  "logo": "logos/centerfold.svg",
+  "models": [
+    {
+      "id": 28775,
+      "name": "Centerfold",
+      "slug": "centerfold"
+    }
+  ]
+}

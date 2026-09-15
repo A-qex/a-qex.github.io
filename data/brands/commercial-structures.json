@@ -1,0 +1,13 @@
+{
+  "id": 5804,
+  "name": "COMMERCIAL STRUCTURES",
+  "slug": "commercial-structures",
+  "logo": "logos/commercial-structures.svg",
+  "models": [
+    {
+      "id": 15189,
+      "name": "Commercial Structures Trailer",
+      "slug": "commercial-structures-trailer"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 4933,
+  "name": "CARRY-ON TRAILER",
+  "slug": "carry-on-trailer",
+  "logo": "logos/carry-on-trailer.svg",
+  "models": [
+    {
+      "id": 12040,
+      "name": "Carry-On Trailer",
+      "slug": "carry-on-trailer"
+    },
+    {
+      "id": 21268,
+      "name": "Kit Trailer",
+      "slug": "kit-trailer"
+    }
+  ]
+}

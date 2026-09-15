@@ -1,0 +1,13 @@
+{
+  "id": 9477,
+  "name": "CENTRAL POWER SYSTEMS AND SERVICES",
+  "slug": "central-power-systems-and-services",
+  "logo": "logos/central-power-systems-and-services.svg",
+  "models": [
+    {
+      "id": 23741,
+      "name": "Central Power Systems and Services",
+      "slug": "central-power-systems-and-services"
+    }
+  ]
+}

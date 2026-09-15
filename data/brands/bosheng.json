@@ -1,0 +1,23 @@
+{
+  "id": 12687,
+  "name": "BOSHENG",
+  "slug": "bosheng",
+  "logo": "logos/bosheng.svg",
+  "models": [
+    {
+      "id": 33252,
+      "name": "BSS50EG",
+      "slug": "bss50eg"
+    },
+    {
+      "id": 33253,
+      "name": "BSR50EG",
+      "slug": "bsr50eg"
+    },
+    {
+      "id": 33254,
+      "name": "BSP50EG",
+      "slug": "bsp50eg"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13984,
+  "name": "BRIKAR",
+  "slug": "brikar",
+  "logo": "logos/brikar.svg",
+  "models": [
+    {
+      "id": 37459,
+      "name": "Brikar",
+      "slug": "brikar"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": 11596,
+  "name": "SUNSHINE",
+  "slug": "sunshine",
+  "logo": "logos/sunshine.svg",
+  "models": [
+    {
+      "id": 15395,
+      "name": "Sunshine Stainless Tank",
+      "slug": "sunshine-stainless-tank"
+    },
+    {
+      "id": 20536,
+      "name": "SUNSHINE PIPING , INC.",
+      "slug": "sunshine-piping-inc"
+    },
+    {
+      "id": 20651,
+      "name": "RRHT",
+      "slug": "rrht"
+    },
+    {
+      "id": 20652,
+      "name": "RRHTS",
+      "slug": "rrhts"
+    },
+    {
+      "id": 20653,
+      "name": "RRHTC",
+      "slug": "rrhtc"
+    },
+    {
+      "id": 20654,
+      "name": "RRHT1",
+      "slug": "rrht1"
+    },
+    {
+      "id": 20655,
+      "name": "HRST",
+      "slug": "hrst"
+    },
+    {
+      "id": 20656,
+      "name": "HRSTS",
+      "slug": "hrsts"
+    },
+    {
+      "id": 20657,
+      "name": "HRSTC",
+      "slug": "hrstc"
+    },
+    {
+      "id": 20658,
+      "name": "HRST1",
+      "slug": "hrst1"
+    },
+    {
+      "id": 23442,
+      "name": "Sunshine Wholesale",
+      "slug": "sunshine-wholesale"
+    },
+    {
+      "id": 30003,
+      "name": "Sunshine",
+      "slug": "sunshine"
+    },
+    {
+      "id": 37231,
+      "name": "L9",
+      "slug": "l9"
+    }
+  ]
+}

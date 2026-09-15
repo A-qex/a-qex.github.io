@@ -1,0 +1,18 @@
+{
+  "id": 4864,
+  "name": "DURUXX",
+  "slug": "duruxx",
+  "logo": "logos/duruxx.svg",
+  "models": [
+    {
+      "id": 11350,
+      "name": "DRX2",
+      "slug": "drx2"
+    },
+    {
+      "id": 11351,
+      "name": "DRX4",
+      "slug": "drx4"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7680,
+  "name": "SCORPION CUSTOMS",
+  "slug": "scorpion-customs",
+  "logo": "logos/scorpion-customs.svg",
+  "models": [
+    {
+      "id": 20677,
+      "name": "Scorpion Customs",
+      "slug": "scorpion-customs"
+    }
+  ]
+}

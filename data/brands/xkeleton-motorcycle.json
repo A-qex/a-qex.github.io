@@ -1,0 +1,13 @@
+{
+  "id": 4440,
+  "name": "XKELETON MOTORCYCLE",
+  "slug": "xkeleton-motorcycle",
+  "logo": "logos/xkeleton-motorcycle.svg",
+  "models": [
+    {
+      "id": 9280,
+      "name": "Xkeleton Motorcycle",
+      "slug": "xkeleton-motorcycle"
+    }
+  ]
+}

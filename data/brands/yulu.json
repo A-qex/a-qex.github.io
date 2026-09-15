@@ -1,0 +1,13 @@
+{
+  "id": 14080,
+  "name": "YULU",
+  "slug": "yulu",
+  "logo": "logos/yulu.svg",
+  "models": [
+    {
+      "id": 37940,
+      "name": "YJ-Series",
+      "slug": "yj-series"
+    }
+  ]
+}

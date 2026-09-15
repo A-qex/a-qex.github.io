@@ -1,0 +1,13 @@
+{
+  "id": 3196,
+  "name": "ROLLZ FABRICATION",
+  "slug": "rollz-fabrication",
+  "logo": "logos/rollz-fabrication.svg",
+  "models": [
+    {
+      "id": 7297,
+      "name": "Rollz Fabrication",
+      "slug": "rollz-fabrication"
+    }
+  ]
+}

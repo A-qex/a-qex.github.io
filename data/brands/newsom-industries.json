@@ -1,0 +1,13 @@
+{
+  "id": 9182,
+  "name": "NEWSOM INDUSTRIES",
+  "slug": "newsom-industries",
+  "logo": "logos/newsom-industries.svg",
+  "models": [
+    {
+      "id": 23418,
+      "name": "Newsom Industries",
+      "slug": "newsom-industries"
+    }
+  ]
+}

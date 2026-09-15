@@ -1,0 +1,13 @@
+{
+  "id": 3811,
+  "name": "ZAKS CUSTOM PITS",
+  "slug": "zaks-custom-pits",
+  "logo": "logos/zaks-custom-pits.svg",
+  "models": [
+    {
+      "id": 8314,
+      "name": "ZAKS CUSTOM PITS",
+      "slug": "zaks-custom-pits"
+    }
+  ]
+}

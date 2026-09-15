@@ -1,0 +1,23 @@
+{
+  "id": 6066,
+  "name": "SUNDANCE GOLF CARS",
+  "slug": "sundance-golf-cars",
+  "logo": "logos/sundance-golf-cars.svg",
+  "models": [
+    {
+      "id": 15865,
+      "name": "Sundance",
+      "slug": "sundance"
+    },
+    {
+      "id": 26667,
+      "name": "Utility Cart",
+      "slug": "utility-cart"
+    },
+    {
+      "id": 26668,
+      "name": "Golf Cart",
+      "slug": "golf-cart"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14216,
+  "name": "EX TRAILERS OPERATIONS",
+  "slug": "ex-trailers-operations",
+  "logo": "logos/ex-trailers-operations.svg",
+  "models": [
+    {
+      "id": 38511,
+      "name": "EX Trailers Operations",
+      "slug": "ex-trailers-operations"
+    }
+  ]
+}

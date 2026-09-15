@@ -1,0 +1,18 @@
+{
+  "id": 3460,
+  "name": "THUNDERSTRUCK CUSTOM BIKES",
+  "slug": "thunderstruck-custom-bikes",
+  "logo": "logos/thunderstruck-custom-bikes.svg",
+  "models": [
+    {
+      "id": 7747,
+      "name": "Regular",
+      "slug": "regular"
+    },
+    {
+      "id": 7748,
+      "name": "Wide Body",
+      "slug": "wide-body"
+    }
+  ]
+}

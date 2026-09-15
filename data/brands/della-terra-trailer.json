@@ -1,0 +1,13 @@
+{
+  "id": 9766,
+  "name": "DELLA TERRA TRAILER",
+  "slug": "della-terra-trailer",
+  "logo": "logos/della-terra-trailer.svg",
+  "models": [
+    {
+      "id": 25006,
+      "name": "Della Terra Trailer",
+      "slug": "della-terra-trailer"
+    }
+  ]
+}

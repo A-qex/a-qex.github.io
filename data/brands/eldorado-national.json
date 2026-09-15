@@ -1,0 +1,43 @@
+{
+  "id": 553,
+  "name": "ELDORADO NATIONAL",
+  "slug": "eldorado-national",
+  "logo": "logos/eldorado-national.svg",
+  "models": [
+    {
+      "id": 2857,
+      "name": "Axess",
+      "slug": "axess"
+    },
+    {
+      "id": 2858,
+      "name": "Escort RE",
+      "slug": "escort-re"
+    },
+    {
+      "id": 2859,
+      "name": "EZ - Rider",
+      "slug": "ez-rider"
+    },
+    {
+      "id": 2860,
+      "name": "Transmark",
+      "slug": "transmark"
+    },
+    {
+      "id": 11504,
+      "name": "EZ - Rider II",
+      "slug": "ez-rider-ii"
+    },
+    {
+      "id": 11505,
+      "name": "EZ - Rider II MAX",
+      "slug": "ez-rider-ii-max"
+    },
+    {
+      "id": 16192,
+      "name": "Escort",
+      "slug": "escort"
+    }
+  ]
+}

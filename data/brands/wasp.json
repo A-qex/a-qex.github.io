@@ -1,0 +1,13 @@
+{
+  "id": 9352,
+  "name": "WASP",
+  "slug": "wasp",
+  "logo": "logos/wasp.svg",
+  "models": [
+    {
+      "id": 23589,
+      "name": "WASP",
+      "slug": "wasp"
+    }
+  ]
+}

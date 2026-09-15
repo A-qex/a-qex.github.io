@@ -1,0 +1,13 @@
+{
+  "id": 10936,
+  "name": "CAMPWORKS",
+  "slug": "campworks",
+  "logo": "logos/campworks.svg",
+  "models": [
+    {
+      "id": 28631,
+      "name": "CAMPWORKS",
+      "slug": "campworks"
+    }
+  ]
+}

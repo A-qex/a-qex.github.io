@@ -1,0 +1,18 @@
+{
+  "id": 13038,
+  "name": "TOMAHAWK TRAILERS",
+  "slug": "tomahawk-trailers",
+  "logo": "logos/tomahawk-trailers.svg",
+  "models": [
+    {
+      "id": 19579,
+      "name": "TOMAHAWK TRAILERS INC",
+      "slug": "tomahawk-trailers-inc"
+    },
+    {
+      "id": 34331,
+      "name": "TOMAHAWK TRAILERS",
+      "slug": "tomahawk-trailers"
+    }
+  ]
+}

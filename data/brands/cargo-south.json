@@ -1,0 +1,13 @@
+{
+  "id": 878,
+  "name": "CARGO SOUTH",
+  "slug": "cargo-south",
+  "logo": "logos/cargo-south.svg",
+  "models": [
+    {
+      "id": 4054,
+      "name": "Cargo South",
+      "slug": "cargo-south"
+    }
+  ]
+}

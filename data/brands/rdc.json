@@ -1,0 +1,33 @@
+{
+  "id": 14232,
+  "name": "RDC",
+  "slug": "rdc",
+  "logo": "logos/rdc.svg",
+  "models": [
+    {
+      "id": 7882,
+      "name": "Walz Hardcore Cycles USA",
+      "slug": "walz-hardcore-cycles-usa"
+    },
+    {
+      "id": 18001,
+      "name": "HARDCORE CHOPPERS",
+      "slug": "hardcore-choppers"
+    },
+    {
+      "id": 38546,
+      "name": "LSV",
+      "slug": "lsv"
+    },
+    {
+      "id": 38547,
+      "name": "Street",
+      "slug": "street"
+    },
+    {
+      "id": 38548,
+      "name": "Sport",
+      "slug": "sport"
+    }
+  ]
+}

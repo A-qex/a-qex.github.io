@@ -1,0 +1,13 @@
+{
+  "id": 4601,
+  "name": "COBRA MFG",
+  "slug": "cobra-mfg",
+  "logo": "logos/cobra-mfg.svg",
+  "models": [
+    {
+      "id": 9771,
+      "name": "Cobra",
+      "slug": "cobra"
+    }
+  ]
+}

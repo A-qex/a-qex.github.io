@@ -1,0 +1,23 @@
+{
+  "id": 3505,
+  "name": "TIMBERY LLC",
+  "slug": "timbery-llc",
+  "logo": "logos/timbery-llc.svg",
+  "models": [
+    {
+      "id": 7836,
+      "name": "200 Series",
+      "slug": "200-series"
+    },
+    {
+      "id": 7838,
+      "name": "300 Series",
+      "slug": "300-series"
+    },
+    {
+      "id": 7839,
+      "name": "400 Series",
+      "slug": "400-series"
+    }
+  ]
+}

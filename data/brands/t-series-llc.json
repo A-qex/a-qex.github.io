@@ -1,0 +1,13 @@
+{
+  "id": 12823,
+  "name": "T SERIES LLC",
+  "slug": "t-series-llc",
+  "logo": "logos/t-series-llc.svg",
+  "models": [
+    {
+      "id": 33738,
+      "name": "Yard Boss",
+      "slug": "yard-boss"
+    }
+  ]
+}

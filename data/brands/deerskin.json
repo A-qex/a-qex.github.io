@@ -1,0 +1,13 @@
+{
+  "id": 6425,
+  "name": "DEERSKIN",
+  "slug": "deerskin",
+  "logo": "logos/deerskin.svg",
+  "models": [
+    {
+      "id": 17680,
+      "name": "DEERSKIN",
+      "slug": "deerskin"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8195,
+  "name": "4 STAR FABRICATION",
+  "slug": "4-star-fabrication",
+  "logo": "logos/4-star-fabrication.svg",
+  "models": [
+    {
+      "id": 21859,
+      "name": "4 Star Fabrication Trailer",
+      "slug": "4-star-fabrication-trailer"
+    }
+  ]
+}

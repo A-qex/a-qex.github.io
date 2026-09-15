@@ -1,0 +1,178 @@
+{
+  "id": 6032,
+  "name": "UTILITY",
+  "slug": "utility",
+  "logo": "logos/utility.svg",
+  "models": [
+    {
+      "id": 3893,
+      "name": "Dejana Truck and Utility Equipment",
+      "slug": "dejana-truck-and-utility-equipment"
+    },
+    {
+      "id": 5604,
+      "name": "Benchmark Motorcycles and Utility Trailers",
+      "slug": "benchmark-motorcycles-and-utility-trailers"
+    },
+    {
+      "id": 5781,
+      "name": "Little D's Utility Trailers",
+      "slug": "little-d-s-utility-trailers"
+    },
+    {
+      "id": 6342,
+      "name": "Mission Utility Trailers",
+      "slug": "mission-utility-trailers"
+    },
+    {
+      "id": 6397,
+      "name": "Parker Utility Trailer",
+      "slug": "parker-utility-trailer"
+    },
+    {
+      "id": 6837,
+      "name": "Raymond's Utility Trailers",
+      "slug": "raymond-s-utility-trailers"
+    },
+    {
+      "id": 7086,
+      "name": "Roadway Utility Trailers",
+      "slug": "roadway-utility-trailers"
+    },
+    {
+      "id": 8167,
+      "name": "Utility Tent Trailers",
+      "slug": "utility-tent-trailers"
+    },
+    {
+      "id": 8169,
+      "name": "UtilityMate",
+      "slug": "utilitymate"
+    },
+    {
+      "id": 9469,
+      "name": "Yoder Utility Trailer",
+      "slug": "yoder-utility-trailer"
+    },
+    {
+      "id": 11399,
+      "name": "Utility Buddy",
+      "slug": "utility-buddy"
+    },
+    {
+      "id": 14046,
+      "name": "Shivers Utility Trailer",
+      "slug": "shivers-utility-trailer"
+    },
+    {
+      "id": 14315,
+      "name": "Workhorse Utility Trailers",
+      "slug": "workhorse-utility-trailers"
+    },
+    {
+      "id": 14399,
+      "name": "Leonard Aluminum Utility Buildings",
+      "slug": "leonard-aluminum-utility-buildings"
+    },
+    {
+      "id": 14540,
+      "name": "Neel's Utility Trailer Mfg",
+      "slug": "neel-s-utility-trailer-mfg"
+    },
+    {
+      "id": 15806,
+      "name": "Trailer In A Trunk",
+      "slug": "trailer-in-a-trunk"
+    },
+    {
+      "id": 18062,
+      "name": "BOXED UTILITY TRAILER TECHNOLOGIES",
+      "slug": "boxed-utility-trailer-technologies"
+    },
+    {
+      "id": 18455,
+      "name": "DEWALT UTILITY TRAILERS",
+      "slug": "dewalt-utility-trailers"
+    },
+    {
+      "id": 18969,
+      "name": "E & T UTILITY TRAILERS",
+      "slug": "e-t-utility-trailers"
+    },
+    {
+      "id": 21885,
+      "name": "Utility Van",
+      "slug": "utility-van"
+    },
+    {
+      "id": 21949,
+      "name": "Customized Utility Trailers",
+      "slug": "customized-utility-trailers"
+    },
+    {
+      "id": 22836,
+      "name": "Badger Utility Inc.",
+      "slug": "badger-utility-inc"
+    },
+    {
+      "id": 22960,
+      "name": "Nevada Utility Trailor",
+      "slug": "nevada-utility-trailor"
+    },
+    {
+      "id": 22964,
+      "name": "Moffett Utility Trailers",
+      "slug": "moffett-utility-trailers"
+    },
+    {
+      "id": 23879,
+      "name": "Utility Equipment, Inc.",
+      "slug": "utility-equipment-inc"
+    },
+    {
+      "id": 24762,
+      "name": "J&E Custom Utility Trailers LLC",
+      "slug": "j-e-custom-utility-trailers-llc"
+    },
+    {
+      "id": 26222,
+      "name": "Utility Trailer Manufacturer",
+      "slug": "utility-trailer-manufacturer"
+    },
+    {
+      "id": 28098,
+      "name": "G & G UTILITY TRAILERS, LLC",
+      "slug": "g-g-utility-trailers-llc"
+    },
+    {
+      "id": 28793,
+      "name": "SOUTHERN UTILITY TRAILERS",
+      "slug": "southern-utility-trailers"
+    },
+    {
+      "id": 34271,
+      "name": "PRATT UTILITY TRAILERS",
+      "slug": "pratt-utility-trailers"
+    },
+    {
+      "id": 36424,
+      "name": "2X2 Adventure",
+      "slug": "2x2-adventure"
+    },
+    {
+      "id": 36425,
+      "name": "2x2 Work",
+      "slug": "2x2-work"
+    },
+    {
+      "id": 36480,
+      "name": "FAMILY FORGE UTILITY TRAILERS ,LLC",
+      "slug": "family-forge-utility-trailers-llc"
+    },
+    {
+      "id": 38165,
+      "name": "Utility Truck Equipment Mfg.",
+      "slug": "utility-truck-equipment-mfg"
+    }
+  ]
+}

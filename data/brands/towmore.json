@@ -1,0 +1,13 @@
+{
+  "id": 6616,
+  "name": "TOWMORE",
+  "slug": "towmore",
+  "logo": "logos/towmore.svg",
+  "models": [
+    {
+      "id": 17979,
+      "name": "TOWMORE",
+      "slug": "towmore"
+    }
+  ]
+}

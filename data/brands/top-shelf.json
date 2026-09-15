@@ -1,0 +1,18 @@
+{
+  "id": 13245,
+  "name": "TOP SHELF",
+  "slug": "top-shelf",
+  "logo": "logos/top-shelf.svg",
+  "models": [
+    {
+      "id": 25196,
+      "name": "Top Shelf Mfg.",
+      "slug": "top-shelf-mfg"
+    },
+    {
+      "id": 35157,
+      "name": "Top Shelf",
+      "slug": "top-shelf"
+    }
+  ]
+}

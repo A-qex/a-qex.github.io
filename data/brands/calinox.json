@@ -1,0 +1,13 @@
+{
+  "id": 13725,
+  "name": "CALINOX",
+  "slug": "calinox",
+  "logo": "logos/calinox.svg",
+  "models": [
+    {
+      "id": 36676,
+      "name": "Calinox",
+      "slug": "calinox"
+    }
+  ]
+}

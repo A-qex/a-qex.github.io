@@ -1,0 +1,28 @@
+{
+  "id": 4436,
+  "name": "WICKED WOMEN CHOPPERS",
+  "slug": "wicked-women-choppers",
+  "logo": "logos/wicked-women-choppers.svg",
+  "models": [
+    {
+      "id": 11518,
+      "name": "Shady Lady",
+      "slug": "shady-lady"
+    },
+    {
+      "id": 11519,
+      "name": "Gun Slinger",
+      "slug": "gun-slinger"
+    },
+    {
+      "id": 11520,
+      "name": "Vixen",
+      "slug": "vixen"
+    },
+    {
+      "id": 11521,
+      "name": "Black Mariah",
+      "slug": "black-mariah"
+    }
+  ]
+}

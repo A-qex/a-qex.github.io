@@ -1,0 +1,13 @@
+{
+  "id": 5694,
+  "name": "BIENVILLE",
+  "slug": "bienville",
+  "logo": "logos/bienville.svg",
+  "models": [
+    {
+      "id": 14913,
+      "name": "Bienville Steel Trailers",
+      "slug": "bienville-steel-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8310,
+  "name": "CAMP N BOAT",
+  "slug": "camp-n-boat",
+  "logo": "logos/camp-n-boat.svg",
+  "models": [
+    {
+      "id": 22097,
+      "name": "Camp N Boat",
+      "slug": "camp-n-boat"
+    }
+  ]
+}

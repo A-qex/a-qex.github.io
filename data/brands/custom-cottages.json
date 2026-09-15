@@ -1,0 +1,13 @@
+{
+  "id": 8765,
+  "name": "CUSTOM COTTAGES",
+  "slug": "custom-cottages",
+  "logo": "logos/custom-cottages.svg",
+  "models": [
+    {
+      "id": 22859,
+      "name": "Custom Cottages",
+      "slug": "custom-cottages"
+    }
+  ]
+}

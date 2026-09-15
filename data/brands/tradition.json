@@ -1,0 +1,18 @@
+{
+  "id": 12418,
+  "name": "TRADITION",
+  "slug": "tradition",
+  "logo": "logos/tradition.svg",
+  "models": [
+    {
+      "id": 10787,
+      "name": "Tradition",
+      "slug": "tradition"
+    },
+    {
+      "id": 12087,
+      "name": "Game Day Traditions",
+      "slug": "game-day-traditions"
+    }
+  ]
+}

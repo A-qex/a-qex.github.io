@@ -1,0 +1,13 @@
+{
+  "id": 1187,
+  "name": "ARTECH PARTS FABRICATION",
+  "slug": "artech-parts-fabrication",
+  "logo": "logos/artech-parts-fabrication.svg",
+  "models": [
+    {
+      "id": 4499,
+      "name": "ArTech Parts Fabrication",
+      "slug": "artech-parts-fabrication"
+    }
+  ]
+}

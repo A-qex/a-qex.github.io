@@ -1,0 +1,13 @@
+{
+  "id": 9967,
+  "name": "SOWAL BEACH BUGGYS",
+  "slug": "sowal-beach-buggys",
+  "logo": "logos/sowal-beach-buggys.svg",
+  "models": [
+    {
+      "id": 25768,
+      "name": "LVT LSV",
+      "slug": "lvt-lsv"
+    }
+  ]
+}

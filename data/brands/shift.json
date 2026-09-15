@@ -1,0 +1,23 @@
+{
+  "id": 7149,
+  "name": "SHIFT",
+  "slug": "shift",
+  "logo": "logos/shift.svg",
+  "models": [
+    {
+      "id": 19015,
+      "name": "RL1100",
+      "slug": "rl1100"
+    },
+    {
+      "id": 19016,
+      "name": "RL1500",
+      "slug": "rl1500"
+    },
+    {
+      "id": 19017,
+      "name": "RL1500-4",
+      "slug": "rl1500-4"
+    }
+  ]
+}

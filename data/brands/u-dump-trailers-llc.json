@@ -1,0 +1,13 @@
+{
+  "id": 7023,
+  "name": "U-DUMP TRAILERS LLC",
+  "slug": "u-dump-trailers-llc",
+  "logo": "logos/u-dump-trailers-llc.svg",
+  "models": [
+    {
+      "id": 18655,
+      "name": "U-Dump Trailers LLC",
+      "slug": "u-dump-trailers-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3170,
+  "name": "ROBINSON VACUUM TANKS",
+  "slug": "robinson-vacuum-tanks",
+  "logo": "logos/robinson-vacuum-tanks.svg",
+  "models": [
+    {
+      "id": 7271,
+      "name": "Robinson Vacuum Tanks Inc.",
+      "slug": "robinson-vacuum-tanks-inc"
+    }
+  ]
+}

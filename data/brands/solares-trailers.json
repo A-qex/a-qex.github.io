@@ -1,0 +1,13 @@
+{
+  "id": 2838,
+  "name": "SOLARES TRAILERS",
+  "slug": "solares-trailers",
+  "logo": "logos/solares-trailers.svg",
+  "models": [
+    {
+      "id": 6782,
+      "name": "Solares Trailers",
+      "slug": "solares-trailers"
+    }
+  ]
+}

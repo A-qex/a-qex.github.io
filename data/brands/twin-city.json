@@ -1,0 +1,28 @@
+{
+  "id": 5789,
+  "name": "TWIN CITY",
+  "slug": "twin-city",
+  "logo": "logos/twin-city.svg",
+  "models": [
+    {
+      "id": 15167,
+      "name": "Twin City Trailer",
+      "slug": "twin-city-trailer"
+    },
+    {
+      "id": 18472,
+      "name": "CENTURION",
+      "slug": "centurion"
+    },
+    {
+      "id": 18473,
+      "name": "MARAUDER",
+      "slug": "marauder"
+    },
+    {
+      "id": 18474,
+      "name": "MILLENIUM",
+      "slug": "millenium"
+    }
+  ]
+}

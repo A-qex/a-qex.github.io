@@ -1,0 +1,38 @@
+{
+  "id": 11443,
+  "name": "PREMIER CRYOGENIC SERVICES",
+  "slug": "premier-cryogenic-services",
+  "logo": "logos/premier-cryogenic-services.svg",
+  "models": [
+    {
+      "id": 29587,
+      "name": "CGA 341",
+      "slug": "cga-341"
+    },
+    {
+      "id": 33792,
+      "name": "MC-338",
+      "slug": "mc-338"
+    },
+    {
+      "id": 33793,
+      "name": "TC-331",
+      "slug": "tc-331"
+    },
+    {
+      "id": 33794,
+      "name": "TC-338",
+      "slug": "tc-338"
+    },
+    {
+      "id": 33795,
+      "name": "TC-341",
+      "slug": "tc-341"
+    },
+    {
+      "id": 33796,
+      "name": "MC-331",
+      "slug": "mc-331"
+    }
+  ]
+}

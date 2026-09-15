@@ -1,0 +1,13 @@
+{
+  "id": 11363,
+  "name": "CORTES",
+  "slug": "cortes",
+  "logo": "logos/cortes.svg",
+  "models": [
+    {
+      "id": 29456,
+      "name": "Cortes",
+      "slug": "cortes"
+    }
+  ]
+}

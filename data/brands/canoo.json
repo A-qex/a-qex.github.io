@@ -1,0 +1,33 @@
+{
+  "id": 12144,
+  "name": "CANOO",
+  "slug": "canoo",
+  "logo": "logos/canoo.svg",
+  "models": [
+    {
+      "id": 31558,
+      "name": "LV",
+      "slug": "lv"
+    },
+    {
+      "id": 33211,
+      "name": "LDV 130",
+      "slug": "ldv-130"
+    },
+    {
+      "id": 33212,
+      "name": "LDV 190",
+      "slug": "ldv-190"
+    },
+    {
+      "id": 33217,
+      "name": "LTV - S",
+      "slug": "ltv-s"
+    },
+    {
+      "id": 33218,
+      "name": "LTV - Q",
+      "slug": "ltv-q"
+    }
+  ]
+}

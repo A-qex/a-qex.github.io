@@ -1,0 +1,83 @@
+{
+  "id": 4761,
+  "name": "TAIZHOU CHUANL MOTORCYCLE MANUFACTURING",
+  "slug": "taizhou-chuanl-motorcycle-manufacturing",
+  "logo": "logos/taizhou-chuanl-motorcycle-manufacturing.svg",
+  "models": [
+    {
+      "id": 10188,
+      "name": "Pedal",
+      "slug": "pedal"
+    },
+    {
+      "id": 10189,
+      "name": "Common",
+      "slug": "common"
+    },
+    {
+      "id": 10190,
+      "name": "Off-Road",
+      "slug": "off-road"
+    },
+    {
+      "id": 12864,
+      "name": "LB150T",
+      "slug": "lb150t"
+    },
+    {
+      "id": 12867,
+      "name": "LB200Y-4",
+      "slug": "lb200y-4"
+    },
+    {
+      "id": 12868,
+      "name": "LB150T-26",
+      "slug": "lb150t-26"
+    },
+    {
+      "id": 12869,
+      "name": "LB150T-12",
+      "slug": "lb150t-12"
+    },
+    {
+      "id": 12871,
+      "name": "LB50QT-4",
+      "slug": "lb50qt-4"
+    },
+    {
+      "id": 12872,
+      "name": "LB250T-2",
+      "slug": "lb250t-2"
+    },
+    {
+      "id": 12874,
+      "name": "LB50QT-6",
+      "slug": "lb50qt-6"
+    },
+    {
+      "id": 12875,
+      "name": "LB150T-19",
+      "slug": "lb150t-19"
+    },
+    {
+      "id": 12876,
+      "name": "LB250-3",
+      "slug": "lb250-3"
+    },
+    {
+      "id": 12878,
+      "name": "LB200-2",
+      "slug": "lb200-2"
+    },
+    {
+      "id": 12880,
+      "name": "LB50QT-3",
+      "slug": "lb50qt-3"
+    },
+    {
+      "id": 12892,
+      "name": "LB50QT-23",
+      "slug": "lb50qt-23"
+    }
+  ]
+}

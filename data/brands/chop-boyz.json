@@ -1,0 +1,13 @@
+{
+  "id": 9726,
+  "name": "CHOP BOYZ",
+  "slug": "chop-boyz",
+  "logo": "logos/chop-boyz.svg",
+  "models": [
+    {
+      "id": 24898,
+      "name": "Chop Boyz",
+      "slug": "chop-boyz"
+    }
+  ]
+}

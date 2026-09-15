@@ -1,0 +1,13 @@
+{
+  "id": 494,
+  "name": "CHAIRIOT MOBILITY",
+  "slug": "chairiot-mobility",
+  "logo": "logos/chairiot-mobility.svg",
+  "models": [
+    {
+      "id": 2036,
+      "name": "Chairiot Solo",
+      "slug": "chairiot-solo"
+    }
+  ]
+}

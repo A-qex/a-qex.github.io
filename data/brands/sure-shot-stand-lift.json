@@ -1,0 +1,13 @@
+{
+  "id": 14187,
+  "name": "SURE SHOT STAND LIFT",
+  "slug": "sure-shot-stand-lift",
+  "logo": "logos/sure-shot-stand-lift.svg",
+  "models": [
+    {
+      "id": 38368,
+      "name": "Sure Shot Stand Lift",
+      "slug": "sure-shot-stand-lift"
+    }
+  ]
+}

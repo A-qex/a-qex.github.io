@@ -1,0 +1,13 @@
+{
+  "id": 10137,
+  "name": "SATELLITE INDUSTRIES DBA SATELLITE SUITES",
+  "slug": "satellite-industries-dba-satellite-suites",
+  "logo": "logos/satellite-industries-dba-satellite-suites.svg",
+  "models": [
+    {
+      "id": 26221,
+      "name": "Satellite Industries dba Satellite Suites",
+      "slug": "satellite-industries-dba-satellite-suites"
+    }
+  ]
+}

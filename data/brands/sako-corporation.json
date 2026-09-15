@@ -1,0 +1,13 @@
+{
+  "id": 6222,
+  "name": "SAKO CORPORATION",
+  "slug": "sako-corporation",
+  "logo": "logos/sako-corporation.svg",
+  "models": [
+    {
+      "id": 35316,
+      "name": "Sako Corporation",
+      "slug": "sako-corporation"
+    }
+  ]
+}

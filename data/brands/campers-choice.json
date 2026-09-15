@@ -1,0 +1,13 @@
+{
+  "id": 1163,
+  "name": "CAMPERS CHOICE",
+  "slug": "campers-choice",
+  "logo": "logos/campers-choice.svg",
+  "models": [
+    {
+      "id": 4472,
+      "name": "Campers Choice",
+      "slug": "campers-choice"
+    }
+  ]
+}

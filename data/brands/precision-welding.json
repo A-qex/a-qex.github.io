@@ -1,0 +1,18 @@
+{
+  "id": 7182,
+  "name": "PRECISION WELDING",
+  "slug": "precision-welding",
+  "logo": "logos/precision-welding.svg",
+  "models": [
+    {
+      "id": 7099,
+      "name": "Precision Welding and Fabrication",
+      "slug": "precision-welding-and-fabrication"
+    },
+    {
+      "id": 19272,
+      "name": "PRECISION WELDING",
+      "slug": "precision-welding"
+    }
+  ]
+}

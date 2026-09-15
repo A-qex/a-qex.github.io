@@ -1,0 +1,13 @@
+{
+  "id": 7234,
+  "name": "B-LINE CORPORATION",
+  "slug": "b-line-corporation",
+  "logo": "logos/b-line-corporation.svg",
+  "models": [
+    {
+      "id": 19554,
+      "name": "B-Line Corporation",
+      "slug": "b-line-corporation"
+    }
+  ]
+}

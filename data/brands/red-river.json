@@ -1,0 +1,23 @@
+{
+  "id": 5886,
+  "name": "RED RIVER",
+  "slug": "red-river",
+  "logo": "logos/red-river.svg",
+  "models": [
+    {
+      "id": 15333,
+      "name": "Red River Trailer",
+      "slug": "red-river-trailer"
+    },
+    {
+      "id": 19555,
+      "name": "RED RIVER M TRAILER SALES",
+      "slug": "red-river-m-trailer-sales"
+    },
+    {
+      "id": 30249,
+      "name": "Red River Fabrication",
+      "slug": "red-river-fabrication"
+    }
+  ]
+}

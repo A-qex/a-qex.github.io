@@ -1,0 +1,13 @@
+{
+  "id": 13798,
+  "name": "VINRUS",
+  "slug": "vinrus",
+  "logo": "logos/vinrus.svg",
+  "models": [
+    {
+      "id": 36969,
+      "name": "Vinrus",
+      "slug": "vinrus"
+    }
+  ]
+}

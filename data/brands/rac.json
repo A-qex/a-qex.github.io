@@ -1,0 +1,408 @@
+{
+  "id": 10418,
+  "name": "RAC",
+  "slug": "rac",
+  "logo": "logos/rac.svg",
+  "models": [
+    {
+      "id": 3712,
+      "name": "ABASTECEDORA DE TRACTOPARTES Y REFACCIONES",
+      "slug": "abastecedora-de-tractopartes-y-refacciones"
+    },
+    {
+      "id": 4195,
+      "name": "Fastrack Engineering",
+      "slug": "fastrack-engineering"
+    },
+    {
+      "id": 4197,
+      "name": "Fat Daddy Racing",
+      "slug": "fat-daddy-racing"
+    },
+    {
+      "id": 5360,
+      "name": "CONTRACT MANUFACTURER",
+      "slug": "contract-manufacturer"
+    },
+    {
+      "id": 5362,
+      "name": "CONTRACT WELDING AND FABRICATING",
+      "slug": "contract-welding-and-fabricating"
+    },
+    {
+      "id": 5695,
+      "name": "Cary Faas Racing dba Cfrinc",
+      "slug": "cary-faas-racing-dba-cfrinc"
+    },
+    {
+      "id": 5927,
+      "name": "CRP RACING",
+      "slug": "crp-racing"
+    },
+    {
+      "id": 6193,
+      "name": "Sure-Trac Trailers",
+      "slug": "sure-trac-trailers"
+    },
+    {
+      "id": 6711,
+      "name": "Raceport Custom Trailers",
+      "slug": "raceport-custom-trailers"
+    },
+    {
+      "id": 6713,
+      "name": "Racing Lizard Chopper",
+      "slug": "racing-lizard-chopper"
+    },
+    {
+      "id": 6802,
+      "name": "Grace Industries",
+      "slug": "grace-industries"
+    },
+    {
+      "id": 6832,
+      "name": "Rat Race Trikes",
+      "slug": "rat-race-trikes"
+    },
+    {
+      "id": 6851,
+      "name": "Southern Frac, LLC",
+      "slug": "southern-frac-llc"
+    },
+    {
+      "id": 7300,
+      "name": "Rondar Raceboats Ltd.",
+      "slug": "rondar-raceboats-ltd"
+    },
+    {
+      "id": 7357,
+      "name": "TRACTO DE MONTERREY Y ASOCIADOS SA DE CV",
+      "slug": "tracto-de-monterrey-y-asociados-sa-de-cv"
+    },
+    {
+      "id": 7363,
+      "name": "RWN Contractors",
+      "slug": "rwn-contractors"
+    },
+    {
+      "id": 7365,
+      "name": "TRACTOREMOLQUES Y ADAPTACIONES, SA DE CV",
+      "slug": "tractoremolques-y-adaptaciones-sa-de-cv"
+    },
+    {
+      "id": 7366,
+      "name": "Tamarack Ind.",
+      "slug": "tamarack-ind"
+    },
+    {
+      "id": 8063,
+      "name": "Base model",
+      "slug": "base-model"
+    },
+    {
+      "id": 8064,
+      "name": "Custom model",
+      "slug": "custom-model"
+    },
+    {
+      "id": 8542,
+      "name": "Bear Track Products, Inc.",
+      "slug": "bear-track-products-inc"
+    },
+    {
+      "id": 8634,
+      "name": "Back Track Trailers",
+      "slug": "back-track-trailers"
+    },
+    {
+      "id": 9799,
+      "name": "Villmow Racing Developments",
+      "slug": "villmow-racing-developments"
+    },
+    {
+      "id": 11904,
+      "name": "Duraco Inc",
+      "slug": "duraco-inc"
+    },
+    {
+      "id": 12057,
+      "name": "Trackmaster",
+      "slug": "trackmaster"
+    },
+    {
+      "id": 13476,
+      "name": "RACE TRAILERS",
+      "slug": "race-trailers"
+    },
+    {
+      "id": 14221,
+      "name": "GENERAC MOBILE PRODUCTS, LLC",
+      "slug": "generac-mobile-products-llc"
+    },
+    {
+      "id": 14252,
+      "name": "EZ Trac Trailers",
+      "slug": "ez-trac-trailers"
+    },
+    {
+      "id": 15130,
+      "name": "Race Tech Trailers",
+      "slug": "race-tech-trailers"
+    },
+    {
+      "id": 17302,
+      "name": "Ridgeview Racing Inc",
+      "slug": "ridgeview-racing-inc"
+    },
+    {
+      "id": 18052,
+      "name": "SPECTRAC",
+      "slug": "spectrac"
+    },
+    {
+      "id": 18189,
+      "name": "CONTRACTORS SPECIALTIES COMPANY/WATER WORKS",
+      "slug": "contractors-specialties-company-water-works"
+    },
+    {
+      "id": 18346,
+      "name": "TRACKSTAR INC.",
+      "slug": "trackstar-inc"
+    },
+    {
+      "id": 18353,
+      "name": "EAST COAST RACE CARS, INC.",
+      "slug": "east-coast-race-cars-inc"
+    },
+    {
+      "id": 18369,
+      "name": "PULVER RACE FAB",
+      "slug": "pulver-race-fab"
+    },
+    {
+      "id": 18475,
+      "name": "RACEMASTER ENGINEERING TIRE AND PERFORMANCE",
+      "slug": "racemaster-engineering-tire-and-performance"
+    },
+    {
+      "id": 18527,
+      "name": "RACE COACHES LLC",
+      "slug": "race-coaches-llc"
+    },
+    {
+      "id": 18820,
+      "name": "FARMERS & CONTRACTORS SUPPLY CO.",
+      "slug": "farmers-contractors-supply-co"
+    },
+    {
+      "id": 18828,
+      "name": "T & R RACING AND FABRICATION",
+      "slug": "t-r-racing-and-fabrication"
+    },
+    {
+      "id": 18958,
+      "name": "FRAMTRAC MANUFACTURING CO. LTD",
+      "slug": "framtrac-manufacturing-co-ltd"
+    },
+    {
+      "id": 19265,
+      "name": "Trac Vac",
+      "slug": "trac-vac"
+    },
+    {
+      "id": 19394,
+      "name": "CHEETAH",
+      "slug": "cheetah"
+    },
+    {
+      "id": 19396,
+      "name": "SUPER CHEETAH",
+      "slug": "super-cheetah"
+    },
+    {
+      "id": 19707,
+      "name": "Trackmaster Trailers",
+      "slug": "trackmaster-trailers"
+    },
+    {
+      "id": 19857,
+      "name": "Port -O-John Trailer",
+      "slug": "port-o-john-trailer"
+    },
+    {
+      "id": 20436,
+      "name": "Generac Power Systems Inc Trailer",
+      "slug": "generac-power-systems-inc-trailer"
+    },
+    {
+      "id": 20541,
+      "name": "Norac Systems International Inc",
+      "slug": "norac-systems-international-inc"
+    },
+    {
+      "id": 20819,
+      "name": "J & S Contractors",
+      "slug": "j-s-contractors"
+    },
+    {
+      "id": 20995,
+      "name": "Rowing Trailer",
+      "slug": "rowing-trailer"
+    },
+    {
+      "id": 21028,
+      "name": "Race Rigs & Trailers, L.L.C",
+      "slug": "race-rigs-trailers-l-l-c"
+    },
+    {
+      "id": 21031,
+      "name": "WOLVERINE RACING",
+      "slug": "wolverine-racing"
+    },
+    {
+      "id": 21048,
+      "name": "Mathews Mechanical Contractors Inc Trailer",
+      "slug": "mathews-mechanical-contractors-inc-trailer"
+    },
+    {
+      "id": 21548,
+      "name": "Cobra Racing Products Inc Trailer",
+      "slug": "cobra-racing-products-inc-trailer"
+    },
+    {
+      "id": 22735,
+      "name": "Fraco Products Ltd",
+      "slug": "fraco-products-ltd"
+    },
+    {
+      "id": 22876,
+      "name": "Fast Trac Manufacturing, Inc.",
+      "slug": "fast-trac-manufacturing-inc"
+    },
+    {
+      "id": 22941,
+      "name": "Rackley Bilt Custom Trailers, Inc.",
+      "slug": "rackley-bilt-custom-trailers-inc"
+    },
+    {
+      "id": 23399,
+      "name": "M & L Racing Enterprises",
+      "slug": "m-l-racing-enterprises"
+    },
+    {
+      "id": 23626,
+      "name": "Braco Trailers",
+      "slug": "braco-trailers"
+    },
+    {
+      "id": 23806,
+      "name": "Gregory Racing Fabrications",
+      "slug": "gregory-racing-fabrications"
+    },
+    {
+      "id": 23900,
+      "name": "Retract-O-Craft, Inc.",
+      "slug": "retract-o-craft-inc"
+    },
+    {
+      "id": 25595,
+      "name": "Blastrac NA Inc.",
+      "slug": "blastrac-na-inc"
+    },
+    {
+      "id": 25838,
+      "name": "RacersRig",
+      "slug": "racersrig"
+    },
+    {
+      "id": 26008,
+      "name": "Safari Explorer",
+      "slug": "safari-explorer"
+    },
+    {
+      "id": 26009,
+      "name": "Safari Extenda",
+      "slug": "safari-extenda"
+    },
+    {
+      "id": 26511,
+      "name": "Tracker",
+      "slug": "tracker"
+    },
+    {
+      "id": 27490,
+      "name": "RAC",
+      "slug": "rac"
+    },
+    {
+      "id": 27648,
+      "name": "Brown & Hubert Contracting LLC",
+      "slug": "brown-hubert-contracting-llc"
+    },
+    {
+      "id": 28665,
+      "name": "TerraCraft Outdoors",
+      "slug": "terracraft-outdoors"
+    },
+    {
+      "id": 29254,
+      "name": "TRACTOCAMIONES Y CARROCERIAS \"REMADA\"",
+      "slug": "tractocamiones-y-carrocerias-remada"
+    },
+    {
+      "id": 29996,
+      "name": "Racetek",
+      "slug": "racetek"
+    },
+    {
+      "id": 30510,
+      "name": "Fractal",
+      "slug": "fractal"
+    },
+    {
+      "id": 30835,
+      "name": "Racer Chaser",
+      "slug": "racer-chaser"
+    },
+    {
+      "id": 31532,
+      "name": "CharacterCarts",
+      "slug": "charactercarts"
+    },
+    {
+      "id": 32017,
+      "name": "Track Trailer",
+      "slug": "track-trailer"
+    },
+    {
+      "id": 32037,
+      "name": "TracPac",
+      "slug": "tracpac"
+    },
+    {
+      "id": 32262,
+      "name": "JAY MILLS CONTRACTING, INC.",
+      "slug": "jay-mills-contracting-inc"
+    },
+    {
+      "id": 32674,
+      "name": "TRACTEC",
+      "slug": "tractec"
+    },
+    {
+      "id": 35675,
+      "name": "KING RACE TRAILERS",
+      "slug": "king-race-trailers"
+    },
+    {
+      "id": 35743,
+      "name": "Embrace",
+      "slug": "embrace"
+    },
+    {
+      "id": 37656,
+      "name": "Wolftrack Trailers",
+      "slug": "wolftrack-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8581,
+  "name": "DURABULL TRAILERS",
+  "slug": "durabull-trailers",
+  "logo": "logos/durabull-trailers.svg",
+  "models": [
+    {
+      "id": 22554,
+      "name": "DuraBull Trailers",
+      "slug": "durabull-trailers"
+    }
+  ]
+}

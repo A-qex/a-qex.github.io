@@ -1,0 +1,13 @@
+{
+  "id": 8100,
+  "name": "STORRI",
+  "slug": "storri",
+  "logo": "logos/storri.svg",
+  "models": [
+    {
+      "id": 21630,
+      "name": "Storri",
+      "slug": "storri"
+    }
+  ]
+}

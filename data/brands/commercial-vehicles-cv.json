@@ -1,0 +1,13 @@
+{
+  "id": 9539,
+  "name": "COMMERCIAL VEHICLES CV",
+  "slug": "commercial-vehicles-cv",
+  "logo": "logos/commercial-vehicles-cv.svg",
+  "models": [
+    {
+      "id": 23847,
+      "name": "Commercial Vehicles CV",
+      "slug": "commercial-vehicles-cv"
+    }
+  ]
+}

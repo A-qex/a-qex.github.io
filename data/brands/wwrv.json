@@ -1,0 +1,13 @@
+{
+  "id": 11653,
+  "name": "WWRV",
+  "slug": "wwrv",
+  "logo": "logos/wwrv.svg",
+  "models": [
+    {
+      "id": 30184,
+      "name": "WWRV",
+      "slug": "wwrv"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10639,
+  "name": "SECURITY2GO",
+  "slug": "security2go",
+  "logo": "logos/security2go.svg",
+  "models": [
+    {
+      "id": 27986,
+      "name": "SECURITY2GO",
+      "slug": "security2go"
+    }
+  ]
+}

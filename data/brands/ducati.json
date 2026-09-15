@@ -1,0 +1,313 @@
+{
+  "id": 568,
+  "name": "DUCATI",
+  "slug": "ducati",
+  "logo": "logos/ducati.svg",
+  "models": [
+    {
+      "id": 2926,
+      "name": "Multistrada (MTS)",
+      "slug": "multistrada-mts"
+    },
+    {
+      "id": 2927,
+      "name": "Monster",
+      "slug": "monster"
+    },
+    {
+      "id": 3431,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 3433,
+      "name": "Hypermotard (HYM)",
+      "slug": "hypermotard-hym"
+    },
+    {
+      "id": 3434,
+      "name": "Streetfighter (SFT)",
+      "slug": "streetfighter-sft"
+    },
+    {
+      "id": 3435,
+      "name": "Diavel",
+      "slug": "diavel"
+    },
+    {
+      "id": 3436,
+      "name": "New Superbike (SBK)",
+      "slug": "new-superbike-sbk"
+    },
+    {
+      "id": 3437,
+      "name": "Scrambler 800",
+      "slug": "scrambler-800"
+    },
+    {
+      "id": 10955,
+      "name": "SuperBike",
+      "slug": "superbike"
+    },
+    {
+      "id": 12919,
+      "name": "750SPORT/SS750",
+      "slug": "750sport-ss750"
+    },
+    {
+      "id": 12920,
+      "name": "MH900e",
+      "slug": "mh900e"
+    },
+    {
+      "id": 12923,
+      "name": "SS900/900 SPORT",
+      "slug": "ss900-900-sport"
+    },
+    {
+      "id": 12924,
+      "name": "750SS",
+      "slug": "750ss"
+    },
+    {
+      "id": 12926,
+      "name": "M600",
+      "slug": "m600"
+    },
+    {
+      "id": 12927,
+      "name": "M620",
+      "slug": "m620"
+    },
+    {
+      "id": 12928,
+      "name": "M900S4",
+      "slug": "m900s4"
+    },
+    {
+      "id": 12929,
+      "name": "M750",
+      "slug": "m750"
+    },
+    {
+      "id": 12931,
+      "name": "748",
+      "slug": "748"
+    },
+    {
+      "id": 12932,
+      "name": "998",
+      "slug": "998"
+    },
+    {
+      "id": 12933,
+      "name": "996",
+      "slug": "996"
+    },
+    {
+      "id": 12934,
+      "name": "ST4S",
+      "slug": "st4s"
+    },
+    {
+      "id": 12935,
+      "name": "ST2",
+      "slug": "st2"
+    },
+    {
+      "id": 12936,
+      "name": "ST4",
+      "slug": "st4"
+    },
+    {
+      "id": 12942,
+      "name": "M900",
+      "slug": "m900"
+    },
+    {
+      "id": 12946,
+      "name": "Super Sport (Faired Sport Bike)",
+      "slug": "super-sport-faired-sport-bike"
+    },
+    {
+      "id": 12947,
+      "name": "MONSTER(NAKED STANDARD BIKE)",
+      "slug": "monster-naked-standard-bike"
+    },
+    {
+      "id": 12948,
+      "name": "Sport Touring",
+      "slug": "sport-touring"
+    },
+    {
+      "id": 12949,
+      "name": "SBE",
+      "slug": "sbe"
+    },
+    {
+      "id": 13338,
+      "name": "1199 Panigale",
+      "slug": "1199-panigale"
+    },
+    {
+      "id": 13339,
+      "name": "D16RR",
+      "slug": "d16rr"
+    },
+    {
+      "id": 13341,
+      "name": "Race Only",
+      "slug": "race-only"
+    },
+    {
+      "id": 13342,
+      "name": "Hypersport",
+      "slug": "hypersport"
+    },
+    {
+      "id": 13346,
+      "name": "900FE/900CR",
+      "slug": "900fe-900cr"
+    },
+    {
+      "id": 13348,
+      "name": "900SSCR/900SSSP",
+      "slug": "900sscr-900sssp"
+    },
+    {
+      "id": 13350,
+      "name": "916",
+      "slug": "916"
+    },
+    {
+      "id": 13352,
+      "name": "900SS",
+      "slug": "900ss"
+    },
+    {
+      "id": 20393,
+      "name": "1299 Superleggera",
+      "slug": "1299-superleggera"
+    },
+    {
+      "id": 20395,
+      "name": "Monster 1200",
+      "slug": "monster-1200"
+    },
+    {
+      "id": 20396,
+      "name": "Monster 797",
+      "slug": "monster-797"
+    },
+    {
+      "id": 20397,
+      "name": "Multistrada 950",
+      "slug": "multistrada-950"
+    },
+    {
+      "id": 20398,
+      "name": "Scrambler Desert Sled",
+      "slug": "scrambler-desert-sled"
+    },
+    {
+      "id": 23624,
+      "name": "999",
+      "slug": "999"
+    },
+    {
+      "id": 23625,
+      "name": "749",
+      "slug": "749"
+    },
+    {
+      "id": 23627,
+      "name": "620 Sport",
+      "slug": "620-sport"
+    },
+    {
+      "id": 24743,
+      "name": "1299 Superleggera/Panigale",
+      "slug": "1299-superleggera-panigale"
+    },
+    {
+      "id": 24745,
+      "name": "Monster 1200 / Monster 1200S, Monster 821",
+      "slug": "monster-1200-monster-1200s-monster-821"
+    },
+    {
+      "id": 24746,
+      "name": "Multistrada 950, Multistrada 1260",
+      "slug": "multistrada-950-multistrada-1260"
+    },
+    {
+      "id": 24747,
+      "name": "Scrambler Desert Sled, Ducati Scrambler 1100",
+      "slug": "scrambler-desert-sled-ducati-scrambler-1100"
+    },
+    {
+      "id": 24748,
+      "name": "Panigale V4",
+      "slug": "panigale-v4"
+    },
+    {
+      "id": 27945,
+      "name": "Multistrada",
+      "slug": "multistrada"
+    },
+    {
+      "id": 27946,
+      "name": "Hypermotard",
+      "slug": "hypermotard"
+    },
+    {
+      "id": 27947,
+      "name": "Panigale",
+      "slug": "panigale"
+    },
+    {
+      "id": 27948,
+      "name": "Streetfighter",
+      "slug": "streetfighter"
+    },
+    {
+      "id": 27949,
+      "name": "Diavel/XDiavel",
+      "slug": "diavel-xdiavel"
+    },
+    {
+      "id": 27950,
+      "name": "Scrambler",
+      "slug": "scrambler"
+    },
+    {
+      "id": 27951,
+      "name": "SuperSport",
+      "slug": "supersport"
+    },
+    {
+      "id": 30751,
+      "name": "Desert X",
+      "slug": "desert-x"
+    },
+    {
+      "id": 36091,
+      "name": "Desmo 450 MX",
+      "slug": "desmo-450-mx"
+    },
+    {
+      "id": 37252,
+      "name": "XDiavel",
+      "slug": "xdiavel"
+    },
+    {
+      "id": 37253,
+      "name": "Desmo 450 EDX",
+      "slug": "desmo-450-edx"
+    },
+    {
+      "id": 38298,
+      "name": "Panigale V2",
+      "slug": "panigale-v2"
+    }
+  ]
+}

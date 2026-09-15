@@ -1,0 +1,13 @@
+{
+  "id": 3733,
+  "name": "XTREME LT",
+  "slug": "xtreme-lt",
+  "logo": "logos/xtreme-lt.svg",
+  "models": [
+    {
+      "id": 8175,
+      "name": "Light Tower",
+      "slug": "light-tower"
+    }
+  ]
+}

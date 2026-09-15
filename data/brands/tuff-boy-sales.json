@@ -1,0 +1,13 @@
+{
+  "id": 6231,
+  "name": "TUFF BOY SALES",
+  "slug": "tuff-boy-sales",
+  "logo": "logos/tuff-boy-sales.svg",
+  "models": [
+    {
+      "id": 17296,
+      "name": "Tuff Boy Sales",
+      "slug": "tuff-boy-sales"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4368,
+  "name": "RHINO MARINE",
+  "slug": "rhino-marine",
+  "logo": "logos/rhino-marine.svg",
+  "models": [
+    {
+      "id": 9172,
+      "name": "RHINO MARINE",
+      "slug": "rhino-marine"
+    }
+  ]
+}

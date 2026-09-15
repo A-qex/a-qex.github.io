@@ -1,0 +1,13 @@
+{
+  "id": 7888,
+  "name": "ROCKY TOP TRAILERS",
+  "slug": "rocky-top-trailers",
+  "logo": "logos/rocky-top-trailers.svg",
+  "models": [
+    {
+      "id": 21138,
+      "name": "Rocky Top Trailers",
+      "slug": "rocky-top-trailers"
+    }
+  ]
+}

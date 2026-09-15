@@ -1,0 +1,13 @@
+{
+  "id": 10473,
+  "name": "AMERICAN VACUUM",
+  "slug": "american-vacuum",
+  "logo": "logos/american-vacuum.svg",
+  "models": [
+    {
+      "id": 27584,
+      "name": "American Vacuum",
+      "slug": "american-vacuum"
+    }
+  ]
+}

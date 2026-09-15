@@ -1,0 +1,13 @@
+{
+  "id": 10676,
+  "name": "DUNRAVEN",
+  "slug": "dunraven",
+  "logo": "logos/dunraven.svg",
+  "models": [
+    {
+      "id": 28089,
+      "name": "DUNRAVEN",
+      "slug": "dunraven"
+    }
+  ]
+}

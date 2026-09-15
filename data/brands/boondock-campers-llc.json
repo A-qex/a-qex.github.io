@@ -1,0 +1,13 @@
+{
+  "id": 7620,
+  "name": "BOONDOCK CAMPERS LLC",
+  "slug": "boondock-campers-llc",
+  "logo": "logos/boondock-campers-llc.svg",
+  "models": [
+    {
+      "id": 20560,
+      "name": "Boondock Campers LLC",
+      "slug": "boondock-campers-llc"
+    }
+  ]
+}

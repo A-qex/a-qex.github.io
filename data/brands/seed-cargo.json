@@ -1,0 +1,13 @@
+{
+  "id": 10045,
+  "name": "SEED CARGO",
+  "slug": "seed-cargo",
+  "logo": "logos/seed-cargo.svg",
+  "models": [
+    {
+      "id": 25933,
+      "name": "Seed Cargo",
+      "slug": "seed-cargo"
+    }
+  ]
+}

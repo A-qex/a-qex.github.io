@@ -1,0 +1,13 @@
+{
+  "id": 13139,
+  "name": "BOLT EV",
+  "slug": "bolt-ev",
+  "logo": "logos/bolt-ev.svg",
+  "models": [
+    {
+      "id": 34844,
+      "name": "Bolt EV",
+      "slug": "bolt-ev"
+    }
+  ]
+}

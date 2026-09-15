@@ -1,0 +1,13 @@
+{
+  "id": 13628,
+  "name": "BLACK IRON PRODUCTS",
+  "slug": "black-iron-products",
+  "logo": "logos/black-iron-products.svg",
+  "models": [
+    {
+      "id": 36364,
+      "name": "Black Iron Products",
+      "slug": "black-iron-products"
+    }
+  ]
+}

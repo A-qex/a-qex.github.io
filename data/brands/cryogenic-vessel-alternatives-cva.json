@@ -1,0 +1,13 @@
+{
+  "id": 7551,
+  "name": "CRYOGENIC VESSEL ALTERNATIVES (CVA)",
+  "slug": "cryogenic-vessel-alternatives-cva",
+  "logo": "logos/cryogenic-vessel-alternatives-cva.svg",
+  "models": [
+    {
+      "id": 20452,
+      "name": "Cryogenic Vessel Alternatives (CVA) Trailer",
+      "slug": "cryogenic-vessel-alternatives-cva-trailer"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 13227,
+  "name": "RAWATRON",
+  "slug": "rawatron",
+  "logo": "logos/rawatron.svg",
+  "models": [
+    {
+      "id": 35116,
+      "name": "XY",
+      "slug": "xy"
+    },
+    {
+      "id": 35121,
+      "name": "XYGL",
+      "slug": "xygl"
+    },
+    {
+      "id": 35126,
+      "name": "4M",
+      "slug": "4m"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": 3459,
+  "name": "THULE TRAILERS",
+  "slug": "thule-trailers",
+  "logo": "logos/thule-trailers.svg",
+  "models": [
+    {
+      "id": 7746,
+      "name": "THULE Trailers",
+      "slug": "thule-trailers"
+    },
+    {
+      "id": 9587,
+      "name": "THULE TRAILERS A DIVISION OF THULE TOWING SYSTEMS LLC",
+      "slug": "thule-trailers-a-division-of-thule-towing-systems-llc"
+    },
+    {
+      "id": 22174,
+      "name": "ATV",
+      "slug": "atv"
+    },
+    {
+      "id": 22175,
+      "name": "Destination",
+      "slug": "destination"
+    },
+    {
+      "id": 22176,
+      "name": "Gooseneck",
+      "slug": "gooseneck"
+    },
+    {
+      "id": 22178,
+      "name": "Destination LT",
+      "slug": "destination-lt"
+    },
+    {
+      "id": 22179,
+      "name": "Open Cargo",
+      "slug": "open-cargo"
+    },
+    {
+      "id": 22180,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 22181,
+      "name": "Personal Watercraft",
+      "slug": "personal-watercraft"
+    },
+    {
+      "id": 22182,
+      "name": "Box Flat Front",
+      "slug": "box-flat-front"
+    },
+    {
+      "id": 22183,
+      "name": "Enclosed Snow",
+      "slug": "enclosed-snow"
+    },
+    {
+      "id": 22184,
+      "name": "Harvey",
+      "slug": "harvey"
+    },
+    {
+      "id": 22185,
+      "name": "Motorcycle",
+      "slug": "motorcycle"
+    },
+    {
+      "id": 22186,
+      "name": "Storm",
+      "slug": "storm"
+    },
+    {
+      "id": 22187,
+      "name": "Drive On/Off",
+      "slug": "drive-on-off"
+    },
+    {
+      "id": 22188,
+      "name": "Cargo",
+      "slug": "cargo"
+    },
+    {
+      "id": 22189,
+      "name": "Flat",
+      "slug": "flat"
+    },
+    {
+      "id": 22190,
+      "name": "Destination Cargo",
+      "slug": "destination-cargo"
+    },
+    {
+      "id": 22191,
+      "name": "Knock Down",
+      "slug": "knock-down"
+    },
+    {
+      "id": 22192,
+      "name": "Titan",
+      "slug": "titan"
+    },
+    {
+      "id": 22193,
+      "name": "XR",
+      "slug": "xr"
+    }
+  ]
+}

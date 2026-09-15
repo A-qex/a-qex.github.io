@@ -1,0 +1,13 @@
+{
+  "id": 13674,
+  "name": "PUNCH TRAILERS",
+  "slug": "punch-trailers",
+  "logo": "logos/punch-trailers.svg",
+  "models": [
+    {
+      "id": 36508,
+      "name": "Punch Trailers",
+      "slug": "punch-trailers"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 7974,
+  "name": "PIONEER FABRICATING INC",
+  "slug": "pioneer-fabricating-inc",
+  "logo": "logos/pioneer-fabricating-inc.svg",
+  "models": [
+    {
+      "id": 21339,
+      "name": "Dry Bulk Pneumatic",
+      "slug": "dry-bulk-pneumatic"
+    },
+    {
+      "id": 21340,
+      "name": "BBQ Smoker Trailer",
+      "slug": "bbq-smoker-trailer"
+    },
+    {
+      "id": 21341,
+      "name": "Dump Trailer",
+      "slug": "dump-trailer"
+    },
+    {
+      "id": 21342,
+      "name": "Flatbed Trailer",
+      "slug": "flatbed-trailer"
+    },
+    {
+      "id": 21343,
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "id": 21344,
+      "name": "Tank Trailer",
+      "slug": "tank-trailer"
+    },
+    {
+      "id": 21345,
+      "name": "Van Trailer",
+      "slug": "van-trailer"
+    }
+  ]
+}

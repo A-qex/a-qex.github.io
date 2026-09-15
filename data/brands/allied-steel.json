@@ -1,0 +1,13 @@
+{
+  "id": 1858,
+  "name": "ALLIED STEEL",
+  "slug": "allied-steel",
+  "logo": "logos/allied-steel.svg",
+  "models": [
+    {
+      "id": 5392,
+      "name": "Allied Steel",
+      "slug": "allied-steel"
+    }
+  ]
+}

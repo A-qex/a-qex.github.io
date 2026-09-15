@@ -1,0 +1,83 @@
+{
+  "id": 584,
+  "name": "PORSCHE",
+  "slug": "porsche",
+  "logo": "logos/porsche.svg",
+  "models": [
+    {
+      "id": 7832,
+      "name": "911",
+      "slug": "911"
+    },
+    {
+      "id": 7847,
+      "name": "Boxster",
+      "slug": "boxster"
+    },
+    {
+      "id": 7895,
+      "name": "Cayenne",
+      "slug": "cayenne"
+    },
+    {
+      "id": 7900,
+      "name": "Cayman",
+      "slug": "cayman"
+    },
+    {
+      "id": 7994,
+      "name": "Panamera",
+      "slug": "panamera"
+    },
+    {
+      "id": 8022,
+      "name": "918",
+      "slug": "918"
+    },
+    {
+      "id": 8031,
+      "name": "Macan",
+      "slug": "macan"
+    },
+    {
+      "id": 13846,
+      "name": "944",
+      "slug": "944"
+    },
+    {
+      "id": 13847,
+      "name": "928",
+      "slug": "928"
+    },
+    {
+      "id": 13848,
+      "name": "924",
+      "slug": "924"
+    },
+    {
+      "id": 14080,
+      "name": "968",
+      "slug": "968"
+    },
+    {
+      "id": 28090,
+      "name": "Taycan",
+      "slug": "taycan"
+    },
+    {
+      "id": 31222,
+      "name": "718 Boxster",
+      "slug": "718-boxster"
+    },
+    {
+      "id": 31223,
+      "name": "718 Spyder",
+      "slug": "718-spyder"
+    },
+    {
+      "id": 31224,
+      "name": "718 Cayman",
+      "slug": "718-cayman"
+    }
+  ]
+}

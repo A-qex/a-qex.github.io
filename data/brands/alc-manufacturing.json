@@ -1,0 +1,13 @@
+{
+  "id": 4793,
+  "name": "ALC MANUFACTURING",
+  "slug": "alc-manufacturing",
+  "logo": "logos/alc-manufacturing.svg",
+  "models": [
+    {
+      "id": 10574,
+      "name": "ALC Manufacturing",
+      "slug": "alc-manufacturing"
+    }
+  ]
+}

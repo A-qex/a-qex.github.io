@@ -1,0 +1,13 @@
+{
+  "id": 4574,
+  "name": "OFF THE HOOK TRAILERS CORP",
+  "slug": "off-the-hook-trailers-corp",
+  "logo": "logos/off-the-hook-trailers-corp.svg",
+  "models": [
+    {
+      "id": 9730,
+      "name": "Off The Hook Trailers Corp.",
+      "slug": "off-the-hook-trailers-corp"
+    }
+  ]
+}

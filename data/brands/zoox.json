@@ -1,0 +1,13 @@
+{
+  "id": 11938,
+  "name": "ZOOX",
+  "slug": "zoox",
+  "logo": "logos/zoox.svg",
+  "models": [
+    {
+      "id": 30837,
+      "name": "Zoox",
+      "slug": "zoox"
+    }
+  ]
+}

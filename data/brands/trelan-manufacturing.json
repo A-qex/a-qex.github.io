@@ -1,0 +1,13 @@
+{
+  "id": 7786,
+  "name": "TRELAN MANUFACTURING",
+  "slug": "trelan-manufacturing",
+  "logo": "logos/trelan-manufacturing.svg",
+  "models": [
+    {
+      "id": 20885,
+      "name": "Trelan Manufacturing",
+      "slug": "trelan-manufacturing"
+    }
+  ]
+}

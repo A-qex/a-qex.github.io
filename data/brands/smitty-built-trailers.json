@@ -1,0 +1,13 @@
+{
+  "id": 7503,
+  "name": "SMITTY-BUILT TRAILERS",
+  "slug": "smitty-built-trailers",
+  "logo": "logos/smitty-built-trailers.svg",
+  "models": [
+    {
+      "id": 20368,
+      "name": "Smitty-Built Trailers",
+      "slug": "smitty-built-trailers"
+    }
+  ]
+}

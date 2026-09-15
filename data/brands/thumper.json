@@ -1,0 +1,13 @@
+{
+  "id": 8508,
+  "name": "THUMPER",
+  "slug": "thumper",
+  "logo": "logos/thumper.svg",
+  "models": [
+    {
+      "id": 22451,
+      "name": "Thumper Motorcycle",
+      "slug": "thumper-motorcycle"
+    }
+  ]
+}

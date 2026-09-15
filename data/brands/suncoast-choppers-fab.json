@@ -1,0 +1,13 @@
+{
+  "id": 3089,
+  "name": "SUNCOAST CHOPPERS & FAB",
+  "slug": "suncoast-choppers-fab",
+  "logo": "logos/suncoast-choppers-fab.svg",
+  "models": [
+    {
+      "id": 7114,
+      "name": "Suncoast Choppers & Fab",
+      "slug": "suncoast-choppers-fab"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 724,
+  "name": "CROP MASTER TRAILERS",
+  "slug": "crop-master-trailers",
+  "logo": "logos/crop-master-trailers.svg",
+  "models": [
+    {
+      "id": 3860,
+      "name": "Crop Master Trailers",
+      "slug": "crop-master-trailers"
+    }
+  ]
+}

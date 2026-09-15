@@ -1,0 +1,13 @@
+{
+  "id": 1712,
+  "name": "CATTLE COUNTRY EQUIPMENT",
+  "slug": "cattle-country-equipment",
+  "logo": "logos/cattle-country-equipment.svg",
+  "models": [
+    {
+      "id": 5128,
+      "name": "Cattle Country Equipment",
+      "slug": "cattle-country-equipment"
+    }
+  ]
+}

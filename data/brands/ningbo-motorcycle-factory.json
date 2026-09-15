@@ -1,0 +1,13 @@
+{
+  "id": 4302,
+  "name": "NINGBO MOTORCYCLE FACTORY",
+  "slug": "ningbo-motorcycle-factory",
+  "logo": "logos/ningbo-motorcycle-factory.svg",
+  "models": [
+    {
+      "id": 9097,
+      "name": "Ningbo Motorcycle Factory",
+      "slug": "ningbo-motorcycle-factory"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11895,
+  "name": "ELITE RETREAT HOMES",
+  "slug": "elite-retreat-homes",
+  "logo": "logos/elite-retreat-homes.svg",
+  "models": [
+    {
+      "id": 30723,
+      "name": "Elite Retreat Homes",
+      "slug": "elite-retreat-homes"
+    }
+  ]
+}

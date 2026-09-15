@@ -1,0 +1,28 @@
+{
+  "id": 12817,
+  "name": "VULCAN",
+  "slug": "vulcan",
+  "logo": "logos/vulcan.svg",
+  "models": [
+    {
+      "id": 18413,
+      "name": "Vulcan Works, Inc.",
+      "slug": "vulcan-works-inc"
+    },
+    {
+      "id": 31664,
+      "name": "VULCAN TRAILERS",
+      "slug": "vulcan-trailers"
+    },
+    {
+      "id": 33703,
+      "name": "Vulcan",
+      "slug": "vulcan"
+    },
+    {
+      "id": 37304,
+      "name": "American Vulcan Manufacturing, LLC",
+      "slug": "american-vulcan-manufacturing-llc"
+    }
+  ]
+}

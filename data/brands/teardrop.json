@@ -1,0 +1,183 @@
+{
+  "id": 9832,
+  "name": "TEARDROP",
+  "slug": "teardrop",
+  "logo": "logos/teardrop.svg",
+  "models": [
+    {
+      "id": 3915,
+      "name": "American Teardrop",
+      "slug": "american-teardrop"
+    },
+    {
+      "id": 4011,
+      "name": "Appalachian Teardrop Company",
+      "slug": "appalachian-teardrop-company"
+    },
+    {
+      "id": 4749,
+      "name": "Teardrop Camper",
+      "slug": "teardrop-camper"
+    },
+    {
+      "id": 5998,
+      "name": "NEW WAVE TEARDROP",
+      "slug": "new-wave-teardrop"
+    },
+    {
+      "id": 6779,
+      "name": "So-Cal Teardrops",
+      "slug": "so-cal-teardrops"
+    },
+    {
+      "id": 6805,
+      "name": "Pleasant Valley Teardrop Trailers",
+      "slug": "pleasant-valley-teardrop-trailers"
+    },
+    {
+      "id": 8714,
+      "name": "Dakan Mountain Teardrop Trailers",
+      "slug": "dakan-mountain-teardrop-trailers"
+    },
+    {
+      "id": 9615,
+      "name": "DNM Teardrop Trailers, LLC",
+      "slug": "dnm-teardrop-trailers-llc"
+    },
+    {
+      "id": 9778,
+      "name": "Teardrops NW",
+      "slug": "teardrops-nw"
+    },
+    {
+      "id": 9916,
+      "name": "Colorado Teardrop Trailers, LLC",
+      "slug": "colorado-teardrop-trailers-llc"
+    },
+    {
+      "id": 10964,
+      "name": "Gateway Teardrops",
+      "slug": "gateway-teardrops"
+    },
+    {
+      "id": 12768,
+      "name": "RIVER RIM TEARDROPS, LLC",
+      "slug": "river-rim-teardrops-llc"
+    },
+    {
+      "id": 13353,
+      "name": "Aero Teardrops, LLC",
+      "slug": "aero-teardrops-llc"
+    },
+    {
+      "id": 17852,
+      "name": "PURDY ADVENTURE TEARDROP TRAILERS LLC",
+      "slug": "purdy-adventure-teardrop-trailers-llc"
+    },
+    {
+      "id": 22552,
+      "name": "Altitude Teardrop",
+      "slug": "altitude-teardrop"
+    },
+    {
+      "id": 23280,
+      "name": "Star City Teardrops",
+      "slug": "star-city-teardrops"
+    },
+    {
+      "id": 23734,
+      "name": "Midwest Teardrops",
+      "slug": "midwest-teardrops"
+    },
+    {
+      "id": 24052,
+      "name": "Fox Teardrop",
+      "slug": "fox-teardrop"
+    },
+    {
+      "id": 24863,
+      "name": "Bear Teardrops LLC",
+      "slug": "bear-teardrops-llc"
+    },
+    {
+      "id": 25222,
+      "name": "Teardrop",
+      "slug": "teardrop"
+    },
+    {
+      "id": 25767,
+      "name": "Susitna Teardrops",
+      "slug": "susitna-teardrops"
+    },
+    {
+      "id": 26917,
+      "name": "Fantom Teardrops",
+      "slug": "fantom-teardrops"
+    },
+    {
+      "id": 27990,
+      "name": "Retro Ride Teardrop",
+      "slug": "retro-ride-teardrop"
+    },
+    {
+      "id": 28909,
+      "name": "CENTER CREEK TEARDROPS",
+      "slug": "center-creek-teardrops"
+    },
+    {
+      "id": 29622,
+      "name": "Pebble Teardrops LLC",
+      "slug": "pebble-teardrops-llc"
+    },
+    {
+      "id": 30503,
+      "name": "TAB",
+      "slug": "tab"
+    },
+    {
+      "id": 30504,
+      "name": "TAG",
+      "slug": "tag"
+    },
+    {
+      "id": 30505,
+      "name": "Barefoot",
+      "slug": "barefoot"
+    },
+    {
+      "id": 30506,
+      "name": "AVIA",
+      "slug": "avia"
+    },
+    {
+      "id": 30507,
+      "name": "TADA",
+      "slug": "tada"
+    },
+    {
+      "id": 30508,
+      "name": "510",
+      "slug": "510"
+    },
+    {
+      "id": 30509,
+      "name": "Ultimate Camper",
+      "slug": "ultimate-camper"
+    },
+    {
+      "id": 36572,
+      "name": "Roadrunner Teardrops",
+      "slug": "roadrunner-teardrops"
+    },
+    {
+      "id": 37345,
+      "name": "TCTEARDROPS LLC",
+      "slug": "tcteardrops-llc"
+    },
+    {
+      "id": 37997,
+      "name": "Rapid Deployables",
+      "slug": "rapid-deployables"
+    }
+  ]
+}

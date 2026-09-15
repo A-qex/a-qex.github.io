@@ -1,0 +1,13 @@
+{
+  "id": 7285,
+  "name": "TEXAN TRUCK BODY CO",
+  "slug": "texan-truck-body-co",
+  "logo": "logos/texan-truck-body-co.svg",
+  "models": [
+    {
+      "id": 19614,
+      "name": "FLATBED",
+      "slug": "flatbed"
+    }
+  ]
+}

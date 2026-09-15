@@ -1,0 +1,38 @@
+{
+  "id": 4054,
+  "name": "DIAMONDBACK",
+  "slug": "diamondback",
+  "logo": "logos/diamondback.svg",
+  "models": [
+    {
+      "id": 4674,
+      "name": "Diamondback Choppers LLC",
+      "slug": "diamondback-choppers-llc"
+    },
+    {
+      "id": 4684,
+      "name": "Diamondback Trailers, LLC.",
+      "slug": "diamondback-trailers-llc"
+    },
+    {
+      "id": 8725,
+      "name": "DiamondBack",
+      "slug": "diamondback"
+    },
+    {
+      "id": 8726,
+      "name": "DiamondBack Trailer",
+      "slug": "diamondback-trailer"
+    },
+    {
+      "id": 19820,
+      "name": "Diamondback Trailers",
+      "slug": "diamondback-trailers"
+    },
+    {
+      "id": 23326,
+      "name": "DiamondBack Trailer Mfg.",
+      "slug": "diamondback-trailer-mfg"
+    }
+  ]
+}

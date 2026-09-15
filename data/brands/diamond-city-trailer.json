@@ -1,0 +1,13 @@
+{
+  "id": 1333,
+  "name": "DIAMOND CITY TRAILER",
+  "slug": "diamond-city-trailer",
+  "logo": "logos/diamond-city-trailer.svg",
+  "models": [
+    {
+      "id": 4685,
+      "name": "Diamond City Trailer",
+      "slug": "diamond-city-trailer"
+    }
+  ]
+}

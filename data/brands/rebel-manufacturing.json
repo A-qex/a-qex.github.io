@@ -1,0 +1,18 @@
+{
+  "id": 4655,
+  "name": "REBEL MANUFACTURING",
+  "slug": "rebel-manufacturing",
+  "logo": "logos/rebel-manufacturing.svg",
+  "models": [
+    {
+      "id": 9866,
+      "name": "Rebel Manufacturing",
+      "slug": "rebel-manufacturing"
+    },
+    {
+      "id": 23135,
+      "name": "Rebel Manufacturing Inc.",
+      "slug": "rebel-manufacturing-inc"
+    }
+  ]
+}

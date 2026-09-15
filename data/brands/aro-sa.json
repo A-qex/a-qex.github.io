@@ -1,0 +1,13 @@
+{
+  "id": 6837,
+  "name": "ARO SA",
+  "slug": "aro-sa",
+  "logo": "logos/aro-sa.svg",
+  "models": [
+    {
+      "id": 18320,
+      "name": "ARO 244",
+      "slug": "aro-244"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6266,
+  "name": "SUN RAY MFG",
+  "slug": "sun-ray-mfg",
+  "logo": "logos/sun-ray-mfg.svg",
+  "models": [
+    {
+      "id": 17379,
+      "name": "Sun Ray Mfg",
+      "slug": "sun-ray-mfg"
+    }
+  ]
+}

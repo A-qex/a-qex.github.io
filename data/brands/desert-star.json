@@ -1,0 +1,13 @@
+{
+  "id": 12711,
+  "name": "DESERT STAR",
+  "slug": "desert-star",
+  "logo": "logos/desert-star.svg",
+  "models": [
+    {
+      "id": 33331,
+      "name": "Desert Star",
+      "slug": "desert-star"
+    }
+  ]
+}

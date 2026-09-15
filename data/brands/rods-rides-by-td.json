@@ -1,0 +1,13 @@
+{
+  "id": 3184,
+  "name": "RODS & RIDES BY TD",
+  "slug": "rods-rides-by-td",
+  "logo": "logos/rods-rides-by-td.svg",
+  "models": [
+    {
+      "id": 7285,
+      "name": "Rods & Rides By TD, LLC",
+      "slug": "rods-rides-by-td-llc"
+    }
+  ]
+}

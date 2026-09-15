@@ -1,0 +1,13 @@
+{
+  "id": 13551,
+  "name": "ANDHUM TRAILERS",
+  "slug": "andhum-trailers",
+  "logo": "logos/andhum-trailers.svg",
+  "models": [
+    {
+      "id": 36083,
+      "name": "Andhum Trailers",
+      "slug": "andhum-trailers"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 10507,
+  "name": "NOLAN",
+  "slug": "nolan",
+  "logo": "logos/nolan.svg",
+  "models": [
+    {
+      "id": 23484,
+      "name": "The Nolan Company",
+      "slug": "the-nolan-company"
+    },
+    {
+      "id": 27647,
+      "name": "Nolan",
+      "slug": "nolan"
+    }
+  ]
+}

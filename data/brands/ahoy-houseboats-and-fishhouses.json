@@ -1,0 +1,13 @@
+{
+  "id": 3891,
+  "name": "AHOY! HOUSEBOATS AND FISHHOUSES",
+  "slug": "ahoy-houseboats-and-fishhouses",
+  "logo": "logos/ahoy-houseboats-and-fishhouses.svg",
+  "models": [
+    {
+      "id": 8482,
+      "name": "Ahoy! Houseboats and Fishhouses",
+      "slug": "ahoy-houseboats-and-fishhouses"
+    }
+  ]
+}

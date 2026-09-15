@@ -1,0 +1,13 @@
+{
+  "id": 8822,
+  "name": "PIEDMONT SERVICE TRUCKS",
+  "slug": "piedmont-service-trucks",
+  "logo": "logos/piedmont-service-trucks.svg",
+  "models": [
+    {
+      "id": 22921,
+      "name": "Piedmont Service Trucks",
+      "slug": "piedmont-service-trucks"
+    }
+  ]
+}

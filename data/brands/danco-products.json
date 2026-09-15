@@ -1,0 +1,13 @@
+{
+  "id": 704,
+  "name": "DANCO PRODUCTS",
+  "slug": "danco-products",
+  "logo": "logos/danco-products.svg",
+  "models": [
+    {
+      "id": 3832,
+      "name": "Danco Products",
+      "slug": "danco-products"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1344,
+  "name": "BLACKROCK TRAILERS CORPORATION",
+  "slug": "blackrock-trailers-corporation",
+  "logo": "logos/blackrock-trailers-corporation.svg",
+  "models": [
+    {
+      "id": 5655,
+      "name": "Blackrock Trailers Corporation",
+      "slug": "blackrock-trailers-corporation"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13514,
+  "name": "BLACK MESA MANUFACTURING",
+  "slug": "black-mesa-manufacturing",
+  "logo": "logos/black-mesa-manufacturing.svg",
+  "models": [
+    {
+      "id": 36022,
+      "name": "Black Mesa Manufacturing",
+      "slug": "black-mesa-manufacturing"
+    }
+  ]
+}

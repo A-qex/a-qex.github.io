@@ -1,0 +1,13 @@
+{
+  "id": 9796,
+  "name": "SCHROEDER MACHINE",
+  "slug": "schroeder-machine",
+  "logo": "logos/schroeder-machine.svg",
+  "models": [
+    {
+      "id": 25169,
+      "name": "Schroeder Machine",
+      "slug": "schroeder-machine"
+    }
+  ]
+}

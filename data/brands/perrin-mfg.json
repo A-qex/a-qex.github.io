@@ -1,0 +1,13 @@
+{
+  "id": 2714,
+  "name": "PERRIN MFG",
+  "slug": "perrin-mfg",
+  "logo": "logos/perrin-mfg.svg",
+  "models": [
+    {
+      "id": 6632,
+      "name": "Perrin MFG",
+      "slug": "perrin-mfg"
+    }
+  ]
+}

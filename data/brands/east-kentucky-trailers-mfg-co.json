@@ -1,0 +1,13 @@
+{
+  "id": 7040,
+  "name": "EAST KENTUCKY TRAILERS MFG CO",
+  "slug": "east-kentucky-trailers-mfg-co",
+  "logo": "logos/east-kentucky-trailers-mfg-co.svg",
+  "models": [
+    {
+      "id": 18769,
+      "name": "East Kentucky Trailers Mfg Co",
+      "slug": "east-kentucky-trailers-mfg-co"
+    }
+  ]
+}

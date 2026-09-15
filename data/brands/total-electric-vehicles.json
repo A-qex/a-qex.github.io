@@ -1,0 +1,18 @@
+{
+  "id": 3706,
+  "name": "TOTAL ELECTRIC VEHICLES",
+  "slug": "total-electric-vehicles",
+  "logo": "logos/total-electric-vehicles.svg",
+  "models": [
+    {
+      "id": 8143,
+      "name": "Electric Stinger",
+      "slug": "electric-stinger"
+    },
+    {
+      "id": 8144,
+      "name": "Trilectra XR",
+      "slug": "trilectra-xr"
+    }
+  ]
+}

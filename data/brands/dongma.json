@@ -1,0 +1,18 @@
+{
+  "id": 11970,
+  "name": "DONGMA",
+  "slug": "dongma",
+  "logo": "logos/dongma.svg",
+  "models": [
+    {
+      "id": 30922,
+      "name": "Moped",
+      "slug": "moped"
+    },
+    {
+      "id": 30923,
+      "name": "Motorcycle",
+      "slug": "motorcycle"
+    }
+  ]
+}

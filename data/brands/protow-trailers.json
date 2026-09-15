@@ -1,0 +1,13 @@
+{
+  "id": 7657,
+  "name": "PROTOW TRAILERS",
+  "slug": "protow-trailers",
+  "logo": "logos/protow-trailers.svg",
+  "models": [
+    {
+      "id": 35523,
+      "name": "Protow Trailers",
+      "slug": "protow-trailers"
+    }
+  ]
+}

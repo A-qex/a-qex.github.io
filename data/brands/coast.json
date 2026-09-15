@@ -1,0 +1,243 @@
+{
+  "id": 6041,
+  "name": "COAST",
+  "slug": "coast",
+  "logo": "logos/coast.svg",
+  "models": [
+    {
+      "id": 4675,
+      "name": "East Coast Trailers",
+      "slug": "east-coast-trailers"
+    },
+    {
+      "id": 5176,
+      "name": "COASTAL INDUSTRIES",
+      "slug": "coastal-industries"
+    },
+    {
+      "id": 5183,
+      "name": "COASTAL PRODUCTION SYSTEMS",
+      "slug": "coastal-production-systems"
+    },
+    {
+      "id": 5184,
+      "name": "COASTLINE MANUFACTURING",
+      "slug": "coastline-manufacturing"
+    },
+    {
+      "id": 5203,
+      "name": "COASTLINE TRAILER",
+      "slug": "coastline-trailer"
+    },
+    {
+      "id": 5210,
+      "name": "COASTLINE TRAILER MFG",
+      "slug": "coastline-trailer-mfg"
+    },
+    {
+      "id": 6100,
+      "name": "Left Coast Development",
+      "slug": "left-coast-development"
+    },
+    {
+      "id": 6275,
+      "name": "North Coast Truck Body",
+      "slug": "north-coast-truck-body"
+    },
+    {
+      "id": 6983,
+      "name": "Space Coast Industries, Inc.",
+      "slug": "space-coast-industries-inc"
+    },
+    {
+      "id": 7114,
+      "name": "Suncoast Choppers & Fab",
+      "slug": "suncoast-choppers-fab"
+    },
+    {
+      "id": 8213,
+      "name": "West Coast Trailer, MFG",
+      "slug": "west-coast-trailer-mfg"
+    },
+    {
+      "id": 8817,
+      "name": "Eastcoast Bikeworks",
+      "slug": "eastcoast-bikeworks"
+    },
+    {
+      "id": 8899,
+      "name": "COAST 2 COAST CHOPPERS",
+      "slug": "coast-2-coast-choppers"
+    },
+    {
+      "id": 9147,
+      "name": "Sun Coast Trailer",
+      "slug": "sun-coast-trailer"
+    },
+    {
+      "id": 13014,
+      "name": "East Coast Manufacturing & Design",
+      "slug": "east-coast-manufacturing-design"
+    },
+    {
+      "id": 13231,
+      "name": "South Coast Choppers, Inc.",
+      "slug": "south-coast-choppers-inc"
+    },
+    {
+      "id": 14519,
+      "name": "Gulf Coast Trailer Mfg.",
+      "slug": "gulf-coast-trailer-mfg"
+    },
+    {
+      "id": 15819,
+      "name": "Coast Trailer",
+      "slug": "coast-trailer"
+    },
+    {
+      "id": 18353,
+      "name": "EAST COAST RACE CARS, INC.",
+      "slug": "east-coast-race-cars-inc"
+    },
+    {
+      "id": 20671,
+      "name": "Pacific Coast RV Inc",
+      "slug": "pacific-coast-rv-inc"
+    },
+    {
+      "id": 21438,
+      "name": "Powerboat",
+      "slug": "powerboat"
+    },
+    {
+      "id": 21439,
+      "name": "Sailboat",
+      "slug": "sailboat"
+    },
+    {
+      "id": 21440,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 21441,
+      "name": "Kit",
+      "slug": "kit"
+    },
+    {
+      "id": 22020,
+      "name": "West Coast Carriage Trailer",
+      "slug": "west-coast-carriage-trailer"
+    },
+    {
+      "id": 22625,
+      "name": "Pierre",
+      "slug": "pierre"
+    },
+    {
+      "id": 22698,
+      "name": "Coastal Metal Fab, Inc.",
+      "slug": "coastal-metal-fab-inc"
+    },
+    {
+      "id": 22775,
+      "name": "Coastal Trailers",
+      "slug": "coastal-trailers"
+    },
+    {
+      "id": 22979,
+      "name": "Coast Autonomous",
+      "slug": "coast-autonomous"
+    },
+    {
+      "id": 23138,
+      "name": "Coast Container Corporation",
+      "slug": "coast-container-corporation"
+    },
+    {
+      "id": 25135,
+      "name": "SouthCoast",
+      "slug": "southcoast"
+    },
+    {
+      "id": 25526,
+      "name": "East Coast Oven and Pizza Co.",
+      "slug": "east-coast-oven-and-pizza-co"
+    },
+    {
+      "id": 25897,
+      "name": "Coastal Car",
+      "slug": "coastal-car"
+    },
+    {
+      "id": 27258,
+      "name": "Suncoast Fabrication LLC",
+      "slug": "suncoast-fabrication-llc"
+    },
+    {
+      "id": 28368,
+      "name": "West Coast",
+      "slug": "west-coast"
+    },
+    {
+      "id": 28486,
+      "name": "EAST COAST",
+      "slug": "east-coast"
+    },
+    {
+      "id": 28514,
+      "name": "Coastline Power Solutions",
+      "slug": "coastline-power-solutions"
+    },
+    {
+      "id": 28801,
+      "name": "ICON",
+      "slug": "icon"
+    },
+    {
+      "id": 31834,
+      "name": "Coast 2 Coast",
+      "slug": "coast-2-coast"
+    },
+    {
+      "id": 31942,
+      "name": "ADVENTURE",
+      "slug": "adventure"
+    },
+    {
+      "id": 32263,
+      "name": "Boat Trailer",
+      "slug": "boat-trailer"
+    },
+    {
+      "id": 33561,
+      "name": "Norcoast",
+      "slug": "norcoast"
+    },
+    {
+      "id": 33860,
+      "name": "MARINECOASTALGROUP",
+      "slug": "marinecoastalgroup"
+    },
+    {
+      "id": 34057,
+      "name": "EAST COAST",
+      "slug": "east-coast"
+    },
+    {
+      "id": 35221,
+      "name": "SOUTH COAST TRAILERS",
+      "slug": "south-coast-trailers"
+    },
+    {
+      "id": 35799,
+      "name": "Coastline LSV",
+      "slug": "coastline-lsv"
+    },
+    {
+      "id": 36510,
+      "name": "Gone Coastal",
+      "slug": "gone-coastal"
+    }
+  ]
+}

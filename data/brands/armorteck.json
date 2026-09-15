@@ -1,0 +1,13 @@
+{
+  "id": 12091,
+  "name": "ARMORTECK",
+  "slug": "armorteck",
+  "logo": "logos/armorteck.svg",
+  "models": [
+    {
+      "id": 31441,
+      "name": "ARMORTECK",
+      "slug": "armorteck"
+    }
+  ]
+}

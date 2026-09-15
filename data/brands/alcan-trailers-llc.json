@@ -1,0 +1,13 @@
+{
+  "id": 1294,
+  "name": "ALCAN TRAILERS, LLC",
+  "slug": "alcan-trailers-llc",
+  "logo": "logos/alcan-trailers-llc.svg",
+  "models": [
+    {
+      "id": 4625,
+      "name": "Alcan Trailers, LLC",
+      "slug": "alcan-trailers-llc"
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "id": 6529,
+  "name": "BEAR",
+  "slug": "bear",
+  "logo": "logos/bear.svg",
+  "models": [
+    {
+      "id": 5597,
+      "name": "Bear Steel",
+      "slug": "bear-steel"
+    },
+    {
+      "id": 6778,
+      "name": "SnowBear Trailer",
+      "slug": "snowbear-trailer"
+    },
+    {
+      "id": 8542,
+      "name": "Bear Track Products, Inc.",
+      "slug": "bear-track-products-inc"
+    },
+    {
+      "id": 8560,
+      "name": "Big Bear Trailers",
+      "slug": "big-bear-trailers"
+    },
+    {
+      "id": 9980,
+      "name": "Janssen Welding and Fabrication Big Bear Trailers",
+      "slug": "janssen-welding-and-fabrication-big-bear-trailers"
+    },
+    {
+      "id": 10009,
+      "name": "Screamin Demon",
+      "slug": "screamin-demon"
+    },
+    {
+      "id": 10010,
+      "name": "Devils Advocate",
+      "slug": "devils-advocate"
+    },
+    {
+      "id": 10011,
+      "name": "Merc",
+      "slug": "merc"
+    },
+    {
+      "id": 10012,
+      "name": "Reaper",
+      "slug": "reaper"
+    },
+    {
+      "id": 10013,
+      "name": "The Sled",
+      "slug": "the-sled"
+    },
+    {
+      "id": 10014,
+      "name": "Venom",
+      "slug": "venom"
+    },
+    {
+      "id": 11828,
+      "name": "Athena",
+      "slug": "athena"
+    },
+    {
+      "id": 11829,
+      "name": "GTX",
+      "slug": "gtx"
+    },
+    {
+      "id": 11830,
+      "name": "Miss Behavin",
+      "slug": "miss-behavin"
+    },
+    {
+      "id": 11831,
+      "name": "Paradox",
+      "slug": "paradox"
+    },
+    {
+      "id": 12062,
+      "name": "ECHO Bear Cat",
+      "slug": "echo-bear-cat"
+    },
+    {
+      "id": 17851,
+      "name": "Bear",
+      "slug": "bear"
+    },
+    {
+      "id": 18968,
+      "name": "BAY EQUIPMENT AND REPAIR (BEAR)",
+      "slug": "bay-equipment-and-repair-bear"
+    },
+    {
+      "id": 19530,
+      "name": "Bear Trailer Manufacturing",
+      "slug": "bear-trailer-manufacturing"
+    },
+    {
+      "id": 19724,
+      "name": "Bear Bones",
+      "slug": "bear-bones"
+    },
+    {
+      "id": 19794,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 19795,
+      "name": "Parachute",
+      "slug": "parachute"
+    },
+    {
+      "id": 19796,
+      "name": "Single",
+      "slug": "single"
+    },
+    {
+      "id": 19797,
+      "name": "Double",
+      "slug": "double"
+    },
+    {
+      "id": 19798,
+      "name": "Narrow",
+      "slug": "narrow"
+    },
+    {
+      "id": 20262,
+      "name": "Bear River Fabrication & Machine",
+      "slug": "bear-river-fabrication-machine"
+    },
+    {
+      "id": 22120,
+      "name": "Bear River Trailers LLC",
+      "slug": "bear-river-trailers-llc"
+    },
+    {
+      "id": 22230,
+      "name": "V-Nose",
+      "slug": "v-nose"
+    },
+    {
+      "id": 22231,
+      "name": "Inline",
+      "slug": "inline"
+    },
+    {
+      "id": 22232,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 22233,
+      "name": "ATV",
+      "slug": "atv"
+    },
+    {
+      "id": 22234,
+      "name": "PPT",
+      "slug": "ppt"
+    },
+    {
+      "id": 22235,
+      "name": "Camper",
+      "slug": "camper"
+    },
+    {
+      "id": 22717,
+      "name": "Big Bear Choppers",
+      "slug": "big-bear-choppers"
+    },
+    {
+      "id": 24863,
+      "name": "Bear Teardrops LLC",
+      "slug": "bear-teardrops-llc"
+    },
+    {
+      "id": 25172,
+      "name": "Black Bear Fish House",
+      "slug": "black-bear-fish-house"
+    },
+    {
+      "id": 27672,
+      "name": "Beards",
+      "slug": "beards"
+    },
+    {
+      "id": 28733,
+      "name": "BEAR RIVER TRAILERS",
+      "slug": "bear-river-trailers"
+    },
+    {
+      "id": 32676,
+      "name": "HB1",
+      "slug": "hb1"
+    },
+    {
+      "id": 32683,
+      "name": "B01",
+      "slug": "b01"
+    },
+    {
+      "id": 32689,
+      "name": "C06",
+      "slug": "c06"
+    },
+    {
+      "id": 32696,
+      "name": "NC05",
+      "slug": "nc05"
+    },
+    {
+      "id": 32703,
+      "name": "NC09",
+      "slug": "nc09"
+    },
+    {
+      "id": 32710,
+      "name": "HR7",
+      "slug": "hr7"
+    },
+    {
+      "id": 32717,
+      "name": "HS1",
+      "slug": "hs1"
+    },
+    {
+      "id": 32724,
+      "name": "Q01",
+      "slug": "q01"
+    },
+    {
+      "id": 32731,
+      "name": "Q05",
+      "slug": "q05"
+    },
+    {
+      "id": 32738,
+      "name": "KH01",
+      "slug": "kh01"
+    },
+    {
+      "id": 32745,
+      "name": "HS6",
+      "slug": "hs6"
+    },
+    {
+      "id": 32752,
+      "name": "MH3",
+      "slug": "mh3"
+    },
+    {
+      "id": 32759,
+      "name": "HR4",
+      "slug": "hr4"
+    },
+    {
+      "id": 32766,
+      "name": "HR2",
+      "slug": "hr2"
+    },
+    {
+      "id": 32773,
+      "name": "HR9",
+      "slug": "hr9"
+    },
+    {
+      "id": 32780,
+      "name": "HS2",
+      "slug": "hs2"
+    },
+    {
+      "id": 32787,
+      "name": "HT5",
+      "slug": "ht5"
+    },
+    {
+      "id": 32794,
+      "name": "HR8",
+      "slug": "hr8"
+    },
+    {
+      "id": 32801,
+      "name": "HR10",
+      "slug": "hr10"
+    },
+    {
+      "id": 32808,
+      "name": "MH6",
+      "slug": "mh6"
+    },
+    {
+      "id": 32815,
+      "name": "MX06",
+      "slug": "mx06"
+    },
+    {
+      "id": 32822,
+      "name": "MX09",
+      "slug": "mx09"
+    },
+    {
+      "id": 32829,
+      "name": "MX10",
+      "slug": "mx10"
+    },
+    {
+      "id": 34053,
+      "name": "BIG BEAR",
+      "slug": "big-bear"
+    },
+    {
+      "id": 34130,
+      "name": "BEARCO",
+      "slug": "bearco"
+    },
+    {
+      "id": 35194,
+      "name": "Bearcat",
+      "slug": "bearcat"
+    },
+    {
+      "id": 35437,
+      "name": "Beartrailer",
+      "slug": "beartrailer"
+    }
+  ]
+}

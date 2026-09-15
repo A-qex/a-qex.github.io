@@ -1,0 +1,113 @@
+{
+  "id": 4512,
+  "name": "WESTERN STAR",
+  "slug": "western-star",
+  "logo": "logos/western-star.svg",
+  "models": [
+    {
+      "id": 9571,
+      "name": "4900",
+      "slug": "4900"
+    },
+    {
+      "id": 9572,
+      "name": "5900",
+      "slug": "5900"
+    },
+    {
+      "id": 9573,
+      "name": "6900",
+      "slug": "6900"
+    },
+    {
+      "id": 9574,
+      "name": "4700",
+      "slug": "4700"
+    },
+    {
+      "id": 9575,
+      "name": "4800",
+      "slug": "4800"
+    },
+    {
+      "id": 9576,
+      "name": "5700",
+      "slug": "5700"
+    },
+    {
+      "id": 11151,
+      "name": "3700",
+      "slug": "3700"
+    },
+    {
+      "id": 11152,
+      "name": "4900E",
+      "slug": "4900e"
+    },
+    {
+      "id": 11153,
+      "name": "3800",
+      "slug": "3800"
+    },
+    {
+      "id": 11154,
+      "name": "5800",
+      "slug": "5800"
+    },
+    {
+      "id": 11155,
+      "name": "LSVW",
+      "slug": "lsvw"
+    },
+    {
+      "id": 11156,
+      "name": "Warrior",
+      "slug": "warrior"
+    },
+    {
+      "id": 25261,
+      "name": "New 4700 Chassis",
+      "slug": "new-4700-chassis"
+    },
+    {
+      "id": 25262,
+      "name": "New 4800 Chassis",
+      "slug": "new-4800-chassis"
+    },
+    {
+      "id": 25263,
+      "name": "New 4900 Chassis",
+      "slug": "new-4900-chassis"
+    },
+    {
+      "id": 30717,
+      "name": "47X Chassis",
+      "slug": "47x-chassis"
+    },
+    {
+      "id": 30718,
+      "name": "49X Chassis",
+      "slug": "49x-chassis"
+    },
+    {
+      "id": 30719,
+      "name": "57X Chassis",
+      "slug": "57x-chassis"
+    },
+    {
+      "id": 30720,
+      "name": "47X RHD Chassis",
+      "slug": "47x-rhd-chassis"
+    },
+    {
+      "id": 30721,
+      "name": "49X RHD Chassis",
+      "slug": "49x-rhd-chassis"
+    },
+    {
+      "id": 30722,
+      "name": "48X RHD Chassis",
+      "slug": "48x-rhd-chassis"
+    }
+  ]
+}

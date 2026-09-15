@@ -1,0 +1,13 @@
+{
+  "id": 3958,
+  "name": "B & B ENTERPRISES",
+  "slug": "b-b-enterprises",
+  "logo": "logos/b-b-enterprises.svg",
+  "models": [
+    {
+      "id": 8615,
+      "name": "B & B Enterprises",
+      "slug": "b-b-enterprises"
+    }
+  ]
+}

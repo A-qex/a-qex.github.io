@@ -1,0 +1,13 @@
+{
+  "id": 2739,
+  "name": "PHILLIPS DIVERSIFIED MANUFACTURING",
+  "slug": "phillips-diversified-manufacturing",
+  "logo": "logos/phillips-diversified-manufacturing.svg",
+  "models": [
+    {
+      "id": 6656,
+      "name": "Phillips Diversified Manufacturing",
+      "slug": "phillips-diversified-manufacturing"
+    }
+  ]
+}

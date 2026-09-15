@@ -1,0 +1,13 @@
+{
+  "id": 7918,
+  "name": "CRISMON MOBILE CLASSICS",
+  "slug": "crismon-mobile-classics",
+  "logo": "logos/crismon-mobile-classics.svg",
+  "models": [
+    {
+      "id": 21187,
+      "name": "CMC",
+      "slug": "cmc"
+    }
+  ]
+}

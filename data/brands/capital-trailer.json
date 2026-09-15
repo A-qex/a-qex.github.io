@@ -1,0 +1,13 @@
+{
+  "id": 1261,
+  "name": "CAPITAL TRAILER",
+  "slug": "capital-trailer",
+  "logo": "logos/capital-trailer.svg",
+  "models": [
+    {
+      "id": 4583,
+      "name": "Capital Trailer",
+      "slug": "capital-trailer"
+    }
+  ]
+}

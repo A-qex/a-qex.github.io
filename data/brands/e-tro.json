@@ -1,0 +1,18 @@
+{
+  "id": 12463,
+  "name": "E-TRO",
+  "slug": "e-tro",
+  "logo": "logos/e-tro.svg",
+  "models": [
+    {
+      "id": 32461,
+      "name": "XS",
+      "slug": "xs"
+    },
+    {
+      "id": 32462,
+      "name": "XS Sport",
+      "slug": "xs-sport"
+    }
+  ]
+}

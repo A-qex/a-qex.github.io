@@ -1,0 +1,33 @@
+{
+  "id": 1585,
+  "name": "BRAMMO",
+  "slug": "brammo",
+  "logo": "logos/brammo.svg",
+  "models": [
+    {
+      "id": 25792,
+      "name": "Urban",
+      "slug": "urban"
+    },
+    {
+      "id": 25793,
+      "name": "Dual Sport",
+      "slug": "dual-sport"
+    },
+    {
+      "id": 25794,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 25795,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 26737,
+      "name": "Brammo Street Bikes",
+      "slug": "brammo-street-bikes"
+    }
+  ]
+}

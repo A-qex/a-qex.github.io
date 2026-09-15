@@ -1,0 +1,13 @@
+{
+  "id": 5464,
+  "name": "ASUNA",
+  "slug": "asuna",
+  "logo": "logos/asuna.svg",
+  "models": [
+    {
+      "id": 14194,
+      "name": "Sunfire",
+      "slug": "sunfire"
+    }
+  ]
+}

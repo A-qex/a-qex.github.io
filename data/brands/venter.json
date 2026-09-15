@@ -1,0 +1,13 @@
+{
+  "id": 5374,
+  "name": "VENTER",
+  "slug": "venter",
+  "logo": "logos/venter.svg",
+  "models": [
+    {
+      "id": 13801,
+      "name": "Venter Trailers",
+      "slug": "venter-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9697,
+  "name": "RENNWORKS TRAILERS MANUFACTURING",
+  "slug": "rennworks-trailers-manufacturing",
+  "logo": "logos/rennworks-trailers-manufacturing.svg",
+  "models": [
+    {
+      "id": 24763,
+      "name": "RennWorks Trailers Manufacturing",
+      "slug": "rennworks-trailers-manufacturing"
+    }
+  ]
+}

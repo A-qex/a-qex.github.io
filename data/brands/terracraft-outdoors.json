@@ -1,0 +1,13 @@
+{
+  "id": 10954,
+  "name": "TERRACRAFT OUTDOORS",
+  "slug": "terracraft-outdoors",
+  "logo": "logos/terracraft-outdoors.svg",
+  "models": [
+    {
+      "id": 28665,
+      "name": "TerraCraft Outdoors",
+      "slug": "terracraft-outdoors"
+    }
+  ]
+}

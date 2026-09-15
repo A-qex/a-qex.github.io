@@ -1,0 +1,13 @@
+{
+  "id": 5918,
+  "name": "SUNRISE",
+  "slug": "sunrise",
+  "logo": "logos/sunrise.svg",
+  "models": [
+    {
+      "id": 15394,
+      "name": "Minute Man",
+      "slug": "minute-man"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13964,
+  "name": "DYNAMITE MANUFACTURING",
+  "slug": "dynamite-manufacturing",
+  "logo": "logos/dynamite-manufacturing.svg",
+  "models": [
+    {
+      "id": 37402,
+      "name": "DYNAMITE MANUFACTURING",
+      "slug": "dynamite-manufacturing"
+    }
+  ]
+}

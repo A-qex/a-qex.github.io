@@ -1,0 +1,33 @@
+{
+  "id": 4784,
+  "name": "POP'S LSV'S",
+  "slug": "pop-s-lsv-s",
+  "logo": "logos/pop-s-lsv-s.svg",
+  "models": [
+    {
+      "id": 10551,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 10552,
+      "name": "Luxury",
+      "slug": "luxury"
+    },
+    {
+      "id": 10553,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 10554,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 37860,
+      "name": "Pop's LSV's",
+      "slug": "pop-s-lsv-s"
+    }
+  ]
+}

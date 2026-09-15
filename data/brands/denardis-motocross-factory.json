@@ -1,0 +1,13 @@
+{
+  "id": 7667,
+  "name": "DENARDIS MOTOCROSS FACTORY",
+  "slug": "denardis-motocross-factory",
+  "logo": "logos/denardis-motocross-factory.svg",
+  "models": [
+    {
+      "id": 20662,
+      "name": "DeNardis Motocross Factory",
+      "slug": "denardis-motocross-factory"
+    }
+  ]
+}

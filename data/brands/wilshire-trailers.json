@@ -1,0 +1,13 @@
+{
+  "id": 3853,
+  "name": "WILSHIRE TRAILERS",
+  "slug": "wilshire-trailers",
+  "logo": "logos/wilshire-trailers.svg",
+  "models": [
+    {
+      "id": 8392,
+      "name": "Wilshire Trailers, LLC",
+      "slug": "wilshire-trailers-llc"
+    }
+  ]
+}

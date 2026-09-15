@@ -1,0 +1,38 @@
+{
+  "id": 5567,
+  "name": "SUPERIOR INDUSTRIES",
+  "slug": "superior-industries",
+  "logo": "logos/superior-industries.svg",
+  "models": [
+    {
+      "id": 14378,
+      "name": "Base Model",
+      "slug": "base-model"
+    },
+    {
+      "id": 14379,
+      "name": "Option Package 1",
+      "slug": "option-package-1"
+    },
+    {
+      "id": 14380,
+      "name": "Option Package 2",
+      "slug": "option-package-2"
+    },
+    {
+      "id": 14381,
+      "name": "Option Package 3",
+      "slug": "option-package-3"
+    },
+    {
+      "id": 14382,
+      "name": "Option Package 4",
+      "slug": "option-package-4"
+    },
+    {
+      "id": 14383,
+      "name": "Option Package 5",
+      "slug": "option-package-5"
+    }
+  ]
+}

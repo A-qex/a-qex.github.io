@@ -1,0 +1,38 @@
+{
+  "id": 13170,
+  "name": "VIPER",
+  "slug": "viper",
+  "logo": "logos/viper.svg",
+  "models": [
+    {
+      "id": 7738,
+      "name": "Viper Motorcycle Company",
+      "slug": "viper-motorcycle-company"
+    },
+    {
+      "id": 17902,
+      "name": "Viper Trailers LLC",
+      "slug": "viper-trailers-llc"
+    },
+    {
+      "id": 17906,
+      "name": "Viper Cargo LLC",
+      "slug": "viper-cargo-llc"
+    },
+    {
+      "id": 32030,
+      "name": "VIPER USA, INC.",
+      "slug": "viper-usa-inc"
+    },
+    {
+      "id": 34889,
+      "name": "Viper",
+      "slug": "viper"
+    },
+    {
+      "id": 35667,
+      "name": "Viper",
+      "slug": "viper"
+    }
+  ]
+}

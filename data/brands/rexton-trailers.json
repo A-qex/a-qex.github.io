@@ -1,0 +1,13 @@
+{
+  "id": 13666,
+  "name": "REXTON TRAILERS",
+  "slug": "rexton-trailers",
+  "logo": "logos/rexton-trailers.svg",
+  "models": [
+    {
+      "id": 36476,
+      "name": "Rexton Trailers",
+      "slug": "rexton-trailers"
+    }
+  ]
+}

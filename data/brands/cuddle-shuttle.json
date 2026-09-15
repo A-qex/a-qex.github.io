@@ -1,0 +1,13 @@
+{
+  "id": 4016,
+  "name": "CUDDLE SHUTTLE",
+  "slug": "cuddle-shuttle",
+  "logo": "logos/cuddle-shuttle.svg",
+  "models": [
+    {
+      "id": 8684,
+      "name": "Cuddle Shuttle",
+      "slug": "cuddle-shuttle"
+    }
+  ]
+}

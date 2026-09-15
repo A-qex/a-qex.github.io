@@ -1,0 +1,13 @@
+{
+  "id": 4385,
+  "name": "SMACK TRAILERS",
+  "slug": "smack-trailers",
+  "logo": "logos/smack-trailers.svg",
+  "models": [
+    {
+      "id": 9184,
+      "name": "Smack Trailers, LLC",
+      "slug": "smack-trailers-llc"
+    }
+  ]
+}

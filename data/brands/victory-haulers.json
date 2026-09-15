@@ -1,0 +1,13 @@
+{
+  "id": 5530,
+  "name": "VICTORY HAULERS",
+  "slug": "victory-haulers",
+  "logo": "logos/victory-haulers.svg",
+  "models": [
+    {
+      "id": 14301,
+      "name": "Victory Haulers",
+      "slug": "victory-haulers"
+    }
+  ]
+}

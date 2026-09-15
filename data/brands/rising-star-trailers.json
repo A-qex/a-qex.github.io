@@ -1,0 +1,13 @@
+{
+  "id": 8396,
+  "name": "RISING STAR TRAILERS",
+  "slug": "rising-star-trailers",
+  "logo": "logos/rising-star-trailers.svg",
+  "models": [
+    {
+      "id": 22280,
+      "name": "Rising Star Trailers",
+      "slug": "rising-star-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3748,
+  "name": "WESTAR MANUFACTURING",
+  "slug": "westar-manufacturing",
+  "logo": "logos/westar-manufacturing.svg",
+  "models": [
+    {
+      "id": 8216,
+      "name": "Westar Manufacturing",
+      "slug": "westar-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7436,
+  "name": "TRIPLE J CUSTOM TRAILERS",
+  "slug": "triple-j-custom-trailers",
+  "logo": "logos/triple-j-custom-trailers.svg",
+  "models": [
+    {
+      "id": 35171,
+      "name": "Triple J Custom Trailers",
+      "slug": "triple-j-custom-trailers"
+    }
+  ]
+}

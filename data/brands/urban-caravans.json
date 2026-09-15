@@ -1,0 +1,13 @@
+{
+  "id": 14110,
+  "name": "URBAN CARAVANS",
+  "slug": "urban-caravans",
+  "logo": "logos/urban-caravans.svg",
+  "models": [
+    {
+      "id": 37998,
+      "name": "Urban Caravans",
+      "slug": "urban-caravans"
+    }
+  ]
+}

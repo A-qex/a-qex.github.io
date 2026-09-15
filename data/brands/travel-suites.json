@@ -1,0 +1,13 @@
+{
+  "id": 12419,
+  "name": "TRAVEL SUITES",
+  "slug": "travel-suites",
+  "logo": "logos/travel-suites.svg",
+  "models": [
+    {
+      "id": 32368,
+      "name": "Travel Suites",
+      "slug": "travel-suites"
+    }
+  ]
+}

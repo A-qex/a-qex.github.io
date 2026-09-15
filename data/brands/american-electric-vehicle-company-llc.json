@@ -1,0 +1,23 @@
+{
+  "id": 1639,
+  "name": "AMERICAN ELECTRIC VEHICLE COMPANY, LLC",
+  "slug": "american-electric-vehicle-company-llc",
+  "logo": "logos/american-electric-vehicle-company-llc.svg",
+  "models": [
+    {
+      "id": 5060,
+      "name": "Passenger",
+      "slug": "passenger"
+    },
+    {
+      "id": 5061,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 5062,
+      "name": "Multipurpose",
+      "slug": "multipurpose"
+    }
+  ]
+}

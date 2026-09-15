@@ -1,0 +1,13 @@
+{
+  "id": 5080,
+  "name": "NORWOOD SALES",
+  "slug": "norwood-sales",
+  "logo": "logos/norwood-sales.svg",
+  "models": [
+    {
+      "id": 12563,
+      "name": "Norwood Sales",
+      "slug": "norwood-sales"
+    }
+  ]
+}

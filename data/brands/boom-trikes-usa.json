@@ -1,0 +1,13 @@
+{
+  "id": 1461,
+  "name": "BOOM TRIKES USA",
+  "slug": "boom-trikes-usa",
+  "logo": "logos/boom-trikes-usa.svg",
+  "models": [
+    {
+      "id": 12009,
+      "name": "Boom Trikes",
+      "slug": "boom-trikes"
+    }
+  ]
+}

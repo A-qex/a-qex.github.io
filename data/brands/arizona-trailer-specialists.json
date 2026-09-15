@@ -1,0 +1,13 @@
+{
+  "id": 1143,
+  "name": "ARIZONA TRAILER SPECIALISTS",
+  "slug": "arizona-trailer-specialists",
+  "logo": "logos/arizona-trailer-specialists.svg",
+  "models": [
+    {
+      "id": 4449,
+      "name": "Arizona Trailer Specialists",
+      "slug": "arizona-trailer-specialists"
+    }
+  ]
+}

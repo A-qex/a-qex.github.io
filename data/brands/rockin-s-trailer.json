@@ -1,0 +1,13 @@
+{
+  "id": 12117,
+  "name": "ROCKIN' S TRAILER",
+  "slug": "rockin-s-trailer",
+  "logo": "logos/rockin-s-trailer.svg",
+  "models": [
+    {
+      "id": 31501,
+      "name": "Rockin' S Trailer",
+      "slug": "rockin-s-trailer"
+    }
+  ]
+}

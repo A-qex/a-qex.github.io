@@ -1,0 +1,13 @@
+{
+  "id": 12178,
+  "name": "BEST BUILT TRAILERS",
+  "slug": "best-built-trailers",
+  "logo": "logos/best-built-trailers.svg",
+  "models": [
+    {
+      "id": 31670,
+      "name": "Best Built Trailers",
+      "slug": "best-built-trailers"
+    }
+  ]
+}

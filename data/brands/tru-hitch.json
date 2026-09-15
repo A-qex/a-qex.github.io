@@ -1,0 +1,13 @@
+{
+  "id": 3388,
+  "name": "TRU-HITCH",
+  "slug": "tru-hitch",
+  "logo": "logos/tru-hitch.svg",
+  "models": [
+    {
+      "id": 7675,
+      "name": "Tru-Hitch",
+      "slug": "tru-hitch"
+    }
+  ]
+}

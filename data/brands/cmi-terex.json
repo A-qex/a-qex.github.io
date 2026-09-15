@@ -1,0 +1,13 @@
+{
+  "id": 1750,
+  "name": "CMI TEREX",
+  "slug": "cmi-terex",
+  "logo": "logos/cmi-terex.svg",
+  "models": [
+    {
+      "id": 5170,
+      "name": "CMI TEREX",
+      "slug": "cmi-terex"
+    }
+  ]
+}

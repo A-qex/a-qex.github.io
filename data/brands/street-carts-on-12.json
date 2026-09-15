@@ -1,0 +1,13 @@
+{
+  "id": 4900,
+  "name": "STREET CARTS ON 12",
+  "slug": "street-carts-on-12",
+  "logo": "logos/street-carts-on-12.svg",
+  "models": [
+    {
+      "id": 11936,
+      "name": "Street Carts on 12",
+      "slug": "street-carts-on-12"
+    }
+  ]
+}

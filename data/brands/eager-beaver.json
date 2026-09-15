@@ -1,0 +1,248 @@
+{
+  "id": 6198,
+  "name": "EAGER BEAVER",
+  "slug": "eager-beaver",
+  "logo": "logos/eager-beaver.svg",
+  "models": [
+    {
+      "id": 17196,
+      "name": "TL",
+      "slug": "tl"
+    },
+    {
+      "id": 20630,
+      "name": "AP-8",
+      "slug": "ap-8"
+    },
+    {
+      "id": 20631,
+      "name": "DOW",
+      "slug": "dow"
+    },
+    {
+      "id": 20634,
+      "name": "B6DOW/B9DOW/B12D",
+      "slug": "b6dow-b9dow-b12d"
+    },
+    {
+      "id": 20649,
+      "name": "G6DOW/G9DOW/G10D/G12D",
+      "slug": "g6dow-g9dow-g10d-g12d"
+    },
+    {
+      "id": 20659,
+      "name": "BT6DOW/BT9DOW/BT12D",
+      "slug": "bt6dow-bt9dow-bt12d"
+    },
+    {
+      "id": 20660,
+      "name": "BG6DOW/BG9D/BG12D",
+      "slug": "bg6dow-bg9d-bg12d"
+    },
+    {
+      "id": 20661,
+      "name": "L6L/L7L/L9L/L10L",
+      "slug": "l6l-l7l-l9l-l10l"
+    },
+    {
+      "id": 20749,
+      "name": "HDB",
+      "slug": "hdb"
+    },
+    {
+      "id": 20751,
+      "name": "T10HDB/T12HDB/T15HDB",
+      "slug": "t10hdb-t12hdb-t15hdb"
+    },
+    {
+      "id": 20752,
+      "name": "TXT",
+      "slug": "txt"
+    },
+    {
+      "id": 20753,
+      "name": "Recycler 6",
+      "slug": "recycler-6"
+    },
+    {
+      "id": 20754,
+      "name": "15HA/18HA/20HA",
+      "slug": "15ha-18ha-20ha"
+    },
+    {
+      "id": 20757,
+      "name": "TA",
+      "slug": "ta"
+    },
+    {
+      "id": 20758,
+      "name": "G15HA/G18HA/G20HA",
+      "slug": "g15ha-g18ha-g20ha"
+    },
+    {
+      "id": 20759,
+      "name": "25GLB/35GLB/35GLB-3/40GLB/40GLB-3/50GHG-BR",
+      "slug": "25glb-35glb-35glb-3-40glb-40glb-3-50ghg-br"
+    },
+    {
+      "id": 20760,
+      "name": "25GDB/35GDB/35GDB-3/40GDB/40GDB-3",
+      "slug": "25gdb-35gdb-35gdb-3-40gdb-40gdb-3"
+    },
+    {
+      "id": 20761,
+      "name": "GHG-BR",
+      "slug": "ghg-br"
+    },
+    {
+      "id": 20762,
+      "name": "25GHG-S/35GHG-15GS/35GHG-20SS/35GHG-15GS3/35GHG-20SS-3/40GHG-15GS/40GHG-20SS/40GHG-15GS3/40GHG-20SS-3/50GHG-15GS/50GHG-20SS",
+      "slug": "25ghg-s-35ghg-15gs-35ghg-20ss-35ghg-15gs3-35ghg-20ss-3-40ghg-15gs-40ghg-20ss-40ghg-15gs3-40ghg-20ss-3-50ghg-15gs-50ghg-20ss"
+    },
+    {
+      "id": 20764,
+      "name": "GSL-BR",
+      "slug": "gsl-br"
+    },
+    {
+      "id": 20766,
+      "name": "DSB",
+      "slug": "dsb"
+    },
+    {
+      "id": 20767,
+      "name": "GFG-S",
+      "slug": "gfg-s"
+    },
+    {
+      "id": 20768,
+      "name": "50BDH",
+      "slug": "50bdh"
+    },
+    {
+      "id": 20769,
+      "name": "70BLH",
+      "slug": "70blh"
+    },
+    {
+      "id": 20771,
+      "name": "GHG",
+      "slug": "ghg"
+    },
+    {
+      "id": 20772,
+      "name": "GFG-3",
+      "slug": "gfg-3"
+    },
+    {
+      "id": 36438,
+      "name": "SK5",
+      "slug": "sk5"
+    },
+    {
+      "id": 36439,
+      "name": "SK6",
+      "slug": "sk6"
+    },
+    {
+      "id": 36440,
+      "name": "SK7",
+      "slug": "sk7"
+    },
+    {
+      "id": 36441,
+      "name": "SK8",
+      "slug": "sk8"
+    },
+    {
+      "id": 36442,
+      "name": "SK9",
+      "slug": "sk9"
+    },
+    {
+      "id": 36443,
+      "name": "80BLH",
+      "slug": "80blh"
+    },
+    {
+      "id": 36444,
+      "name": "80BDH",
+      "slug": "80bdh"
+    },
+    {
+      "id": 36445,
+      "name": "JEEP",
+      "slug": "jeep"
+    },
+    {
+      "id": 36446,
+      "name": "T500",
+      "slug": "t500"
+    },
+    {
+      "id": 36447,
+      "name": "B6",
+      "slug": "b6"
+    },
+    {
+      "id": 36448,
+      "name": "B9",
+      "slug": "b9"
+    },
+    {
+      "id": 36449,
+      "name": "HBD",
+      "slug": "hbd"
+    },
+    {
+      "id": 36450,
+      "name": "25XPL",
+      "slug": "25xpl"
+    },
+    {
+      "id": 36451,
+      "name": "20HAL",
+      "slug": "20hal"
+    },
+    {
+      "id": 36452,
+      "name": "SSE",
+      "slug": "sse"
+    },
+    {
+      "id": 36453,
+      "name": "SSA",
+      "slug": "ssa"
+    },
+    {
+      "id": 36454,
+      "name": "HA",
+      "slug": "ha"
+    },
+    {
+      "id": 36455,
+      "name": "HALX",
+      "slug": "halx"
+    },
+    {
+      "id": 36456,
+      "name": "20XPT",
+      "slug": "20xpt"
+    },
+    {
+      "id": 36457,
+      "name": "GLB",
+      "slug": "glb"
+    },
+    {
+      "id": 36458,
+      "name": "GDB",
+      "slug": "gdb"
+    },
+    {
+      "id": 36459,
+      "name": "GSL",
+      "slug": "gsl"
+    }
+  ]
+}

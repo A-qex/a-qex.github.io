@@ -1,0 +1,13 @@
+{
+  "id": 14157,
+  "name": "URBAN X",
+  "slug": "urban-x",
+  "logo": "logos/urban-x.svg",
+  "models": [
+    {
+      "id": 38222,
+      "name": "Urban X",
+      "slug": "urban-x"
+    }
+  ]
+}

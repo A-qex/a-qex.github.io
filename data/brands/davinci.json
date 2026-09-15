@@ -1,0 +1,23 @@
+{
+  "id": 13750,
+  "name": "DAVINCI",
+  "slug": "davinci",
+  "logo": "logos/davinci.svg",
+  "models": [
+    {
+      "id": 36829,
+      "name": "DC20",
+      "slug": "dc20"
+    },
+    {
+      "id": 36830,
+      "name": "DC40",
+      "slug": "dc40"
+    },
+    {
+      "id": 36831,
+      "name": "DC100",
+      "slug": "dc100"
+    }
+  ]
+}

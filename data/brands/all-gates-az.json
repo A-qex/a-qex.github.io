@@ -1,0 +1,13 @@
+{
+  "id": 13942,
+  "name": "ALL GATES AZ",
+  "slug": "all-gates-az",
+  "logo": "logos/all-gates-az.svg",
+  "models": [
+    {
+      "id": 37343,
+      "name": "ALL GATES AZ",
+      "slug": "all-gates-az"
+    }
+  ]
+}

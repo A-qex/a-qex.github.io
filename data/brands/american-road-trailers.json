@@ -1,0 +1,13 @@
+{
+  "id": 9508,
+  "name": "AMERICAN ROAD TRAILERS",
+  "slug": "american-road-trailers",
+  "logo": "logos/american-road-trailers.svg",
+  "models": [
+    {
+      "id": 23775,
+      "name": "American Road Trailers",
+      "slug": "american-road-trailers"
+    }
+  ]
+}

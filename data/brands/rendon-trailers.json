@@ -1,0 +1,13 @@
+{
+  "id": 12574,
+  "name": "RENDON TRAILERS",
+  "slug": "rendon-trailers",
+  "logo": "logos/rendon-trailers.svg",
+  "models": [
+    {
+      "id": 32999,
+      "name": "Rendon Trailers",
+      "slug": "rendon-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9974,
+  "name": "SPORTSCOACH",
+  "slug": "sportscoach",
+  "logo": "logos/sportscoach.svg",
+  "models": [
+    {
+      "id": 25824,
+      "name": "Coachmen",
+      "slug": "coachmen"
+    }
+  ]
+}

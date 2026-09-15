@@ -1,0 +1,33 @@
+{
+  "id": 3773,
+  "name": "STAR ELECTRIC CARS",
+  "slug": "star-electric-cars",
+  "logo": "logos/star-electric-cars.svg",
+  "models": [
+    {
+      "id": 8276,
+      "name": "Club Car",
+      "slug": "club-car"
+    },
+    {
+      "id": 8277,
+      "name": "EZGo",
+      "slug": "ezgo"
+    },
+    {
+      "id": 8278,
+      "name": "other",
+      "slug": "other"
+    },
+    {
+      "id": 8281,
+      "name": "American Custom Golf Cars",
+      "slug": "american-custom-golf-cars"
+    },
+    {
+      "id": 8282,
+      "name": "Cruise Car",
+      "slug": "cruise-car"
+    }
+  ]
+}

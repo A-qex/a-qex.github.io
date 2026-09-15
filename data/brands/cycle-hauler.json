@@ -1,0 +1,13 @@
+{
+  "id": 8678,
+  "name": "CYCLE HAULER",
+  "slug": "cycle-hauler",
+  "logo": "logos/cycle-hauler.svg",
+  "models": [
+    {
+      "id": 22737,
+      "name": "1469466 Ontario Limited Cycle Hauler",
+      "slug": "1469466-ontario-limited-cycle-hauler"
+    }
+  ]
+}

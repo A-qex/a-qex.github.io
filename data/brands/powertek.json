@@ -1,0 +1,13 @@
+{
+  "id": 7176,
+  "name": "POWERTEK",
+  "slug": "powertek",
+  "logo": "logos/powertek.svg",
+  "models": [
+    {
+      "id": 19266,
+      "name": "Powertek",
+      "slug": "powertek"
+    }
+  ]
+}

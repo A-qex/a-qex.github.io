@@ -1,0 +1,13 @@
+{
+  "id": 8715,
+  "name": "AVAILABLE MATERIALS HANDLING",
+  "slug": "available-materials-handling",
+  "logo": "logos/available-materials-handling.svg",
+  "models": [
+    {
+      "id": 22779,
+      "name": "Available Materials Handling",
+      "slug": "available-materials-handling"
+    }
+  ]
+}

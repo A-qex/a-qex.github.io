@@ -1,0 +1,13 @@
+{
+  "id": 12437,
+  "name": "SWIFT EV",
+  "slug": "swift-ev",
+  "logo": "logos/swift-ev.svg",
+  "models": [
+    {
+      "id": 32397,
+      "name": "Swift EV",
+      "slug": "swift-ev"
+    }
+  ]
+}

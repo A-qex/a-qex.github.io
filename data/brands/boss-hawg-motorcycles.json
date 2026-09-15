@@ -1,0 +1,33 @@
+{
+  "id": 1529,
+  "name": "BOSS HAWG MOTORCYCLES",
+  "slug": "boss-hawg-motorcycles",
+  "logo": "logos/boss-hawg-motorcycles.svg",
+  "models": [
+    {
+      "id": 25786,
+      "name": "Boss Hawg",
+      "slug": "boss-hawg"
+    },
+    {
+      "id": 25787,
+      "name": "Boss Bagger",
+      "slug": "boss-bagger"
+    },
+    {
+      "id": 25788,
+      "name": "Fatback",
+      "slug": "fatback"
+    },
+    {
+      "id": 25789,
+      "name": "Swayback",
+      "slug": "swayback"
+    },
+    {
+      "id": 25790,
+      "name": "Razorback",
+      "slug": "razorback"
+    }
+  ]
+}

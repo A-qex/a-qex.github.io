@@ -1,0 +1,13 @@
+{
+  "id": 1115,
+  "name": "C&R METALWORKS",
+  "slug": "c-r-metalworks",
+  "logo": "logos/c-r-metalworks.svg",
+  "models": [
+    {
+      "id": 4404,
+      "name": "C&R Metalworks",
+      "slug": "c-r-metalworks"
+    }
+  ]
+}

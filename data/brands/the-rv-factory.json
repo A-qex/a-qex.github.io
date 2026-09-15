@@ -1,0 +1,18 @@
+{
+  "id": 3380,
+  "name": "THE RV FACTORY",
+  "slug": "the-rv-factory",
+  "logo": "logos/the-rv-factory.svg",
+  "models": [
+    {
+      "id": 7646,
+      "name": "Avion",
+      "slug": "avion"
+    },
+    {
+      "id": 7647,
+      "name": "Weekend Warrior",
+      "slug": "weekend-warrior"
+    }
+  ]
+}

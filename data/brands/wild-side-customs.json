@@ -1,0 +1,13 @@
+{
+  "id": 3842,
+  "name": "WILD SIDE CUSTOMS",
+  "slug": "wild-side-customs",
+  "logo": "logos/wild-side-customs.svg",
+  "models": [
+    {
+      "id": 8402,
+      "name": "Wild Side Customs",
+      "slug": "wild-side-customs"
+    }
+  ]
+}

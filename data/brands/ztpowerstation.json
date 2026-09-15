@@ -1,0 +1,28 @@
+{
+  "id": 3881,
+  "name": "ZTPOWERSTATION",
+  "slug": "ztpowerstation",
+  "logo": "logos/ztpowerstation.svg",
+  "models": [
+    {
+      "id": 14762,
+      "name": "Panther",
+      "slug": "panther"
+    },
+    {
+      "id": 14763,
+      "name": "Condor",
+      "slug": "condor"
+    },
+    {
+      "id": 14764,
+      "name": "Puma",
+      "slug": "puma"
+    },
+    {
+      "id": 14765,
+      "name": "3HW",
+      "slug": "3hw"
+    }
+  ]
+}

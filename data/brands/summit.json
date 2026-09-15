@@ -1,0 +1,43 @@
+{
+  "id": 3078,
+  "name": "SUMMIT",
+  "slug": "summit",
+  "logo": "logos/summit.svg",
+  "models": [
+    {
+      "id": 7100,
+      "name": "Summit",
+      "slug": "summit"
+    },
+    {
+      "id": 7104,
+      "name": "Summit Industries Incorporated",
+      "slug": "summit-industries-incorporated"
+    },
+    {
+      "id": 10595,
+      "name": "Summit Truck Bodies",
+      "slug": "summit-truck-bodies"
+    },
+    {
+      "id": 13893,
+      "name": "Summit Trailer",
+      "slug": "summit-trailer"
+    },
+    {
+      "id": 24313,
+      "name": "Summit Expedition Trailers LLC",
+      "slug": "summit-expedition-trailers-llc"
+    },
+    {
+      "id": 26014,
+      "name": "Summit Sales",
+      "slug": "summit-sales"
+    },
+    {
+      "id": 33938,
+      "name": "SUMMIT TRAILERS",
+      "slug": "summit-trailers"
+    }
+  ]
+}

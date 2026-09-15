@@ -1,0 +1,13 @@
+{
+  "id": 6962,
+  "name": "NEW ENGLAND CHOPPERS",
+  "slug": "new-england-choppers",
+  "logo": "logos/new-england-choppers.svg",
+  "models": [
+    {
+      "id": 18532,
+      "name": "NEW ENGLAND CHOPPERS",
+      "slug": "new-england-choppers"
+    }
+  ]
+}

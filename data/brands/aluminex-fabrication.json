@@ -1,0 +1,13 @@
+{
+  "id": 3915,
+  "name": "ALUMINEX FABRICATION",
+  "slug": "aluminex-fabrication",
+  "logo": "logos/aluminex-fabrication.svg",
+  "models": [
+    {
+      "id": 8545,
+      "name": "Aluminex Fabrication",
+      "slug": "aluminex-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14229,
+  "name": "BCT TRAILERS",
+  "slug": "bct-trailers",
+  "logo": "logos/bct-trailers.svg",
+  "models": [
+    {
+      "id": 38542,
+      "name": "BCT Trailers",
+      "slug": "bct-trailers"
+    }
+  ]
+}

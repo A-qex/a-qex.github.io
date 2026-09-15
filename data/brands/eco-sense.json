@@ -1,0 +1,13 @@
+{
+  "id": 10272,
+  "name": "ECO SENSE",
+  "slug": "eco-sense",
+  "logo": "logos/eco-sense.svg",
+  "models": [
+    {
+      "id": 27081,
+      "name": "Eco Sense",
+      "slug": "eco-sense"
+    }
+  ]
+}

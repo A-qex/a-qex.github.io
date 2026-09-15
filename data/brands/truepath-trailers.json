@@ -1,0 +1,13 @@
+{
+  "id": 12909,
+  "name": "TRUEPATH TRAILERS",
+  "slug": "truepath-trailers",
+  "logo": "logos/truepath-trailers.svg",
+  "models": [
+    {
+      "id": 33949,
+      "name": "TruePath Trailers",
+      "slug": "truepath-trailers"
+    }
+  ]
+}

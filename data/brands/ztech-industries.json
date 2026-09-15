@@ -1,0 +1,13 @@
+{
+  "id": 10276,
+  "name": "ZTECH INDUSTRIES",
+  "slug": "ztech-industries",
+  "logo": "logos/ztech-industries.svg",
+  "models": [
+    {
+      "id": 27090,
+      "name": "ZTech Industries",
+      "slug": "ztech-industries"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13005,
+  "name": "BLACK HORSE FORESTRY TRAILERS",
+  "slug": "black-horse-forestry-trailers",
+  "logo": "logos/black-horse-forestry-trailers.svg",
+  "models": [
+    {
+      "id": 34277,
+      "name": "BLACK HORSE FORESTRY TRAILERS",
+      "slug": "black-horse-forestry-trailers"
+    }
+  ]
+}

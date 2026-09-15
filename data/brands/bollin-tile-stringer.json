@@ -1,0 +1,13 @@
+{
+  "id": 6053,
+  "name": "BOLLIN TILE STRINGER",
+  "slug": "bollin-tile-stringer",
+  "logo": "logos/bollin-tile-stringer.svg",
+  "models": [
+    {
+      "id": 15832,
+      "name": "Bollin Tile Stringer",
+      "slug": "bollin-tile-stringer"
+    }
+  ]
+}

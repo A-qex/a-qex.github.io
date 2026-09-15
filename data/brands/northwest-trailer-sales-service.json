@@ -1,0 +1,13 @@
+{
+  "id": 9253,
+  "name": "NORTHWEST TRAILER SALES & SERVICE",
+  "slug": "northwest-trailer-sales-service",
+  "logo": "logos/northwest-trailer-sales-service.svg",
+  "models": [
+    {
+      "id": 23489,
+      "name": "Northwest Trailer Sales & Service",
+      "slug": "northwest-trailer-sales-service"
+    }
+  ]
+}

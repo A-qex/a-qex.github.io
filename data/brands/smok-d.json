@@ -1,0 +1,13 @@
+{
+  "id": 10089,
+  "name": "SMOK'D",
+  "slug": "smok-d",
+  "logo": "logos/smok-d.svg",
+  "models": [
+    {
+      "id": 26043,
+      "name": "SMOK'D",
+      "slug": "smok-d"
+    }
+  ]
+}

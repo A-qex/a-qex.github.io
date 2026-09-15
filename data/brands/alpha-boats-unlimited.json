@@ -1,0 +1,13 @@
+{
+  "id": 10080,
+  "name": "ALPHA BOATS UNLIMITED",
+  "slug": "alpha-boats-unlimited",
+  "logo": "logos/alpha-boats-unlimited.svg",
+  "models": [
+    {
+      "id": 26035,
+      "name": "Alpha Boats Unlimited",
+      "slug": "alpha-boats-unlimited"
+    }
+  ]
+}

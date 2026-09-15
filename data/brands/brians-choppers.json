@@ -1,0 +1,13 @@
+{
+  "id": 8405,
+  "name": "BRIANS CHOPPERS",
+  "slug": "brians-choppers",
+  "logo": "logos/brians-choppers.svg",
+  "models": [
+    {
+      "id": 22289,
+      "name": "Brians Choppers",
+      "slug": "brians-choppers"
+    }
+  ]
+}

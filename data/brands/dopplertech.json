@@ -1,0 +1,13 @@
+{
+  "id": 13476,
+  "name": "DOPPLERTECH",
+  "slug": "dopplertech",
+  "logo": "logos/dopplertech.svg",
+  "models": [
+    {
+      "id": 35746,
+      "name": "DopplerTech",
+      "slug": "dopplertech"
+    }
+  ]
+}

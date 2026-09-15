@@ -1,0 +1,13 @@
+{
+  "id": 10923,
+  "name": "VALLEY STEEL WORKS",
+  "slug": "valley-steel-works",
+  "logo": "logos/valley-steel-works.svg",
+  "models": [
+    {
+      "id": 28597,
+      "name": "VALLEY STEEL WORKS",
+      "slug": "valley-steel-works"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7777,
+  "name": "TYGAR",
+  "slug": "tygar",
+  "logo": "logos/tygar.svg",
+  "models": [
+    {
+      "id": 20838,
+      "name": "Tygar",
+      "slug": "tygar"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1071,
+  "name": "BROWN INDUSTRIES",
+  "slug": "brown-industries",
+  "logo": "logos/brown-industries.svg",
+  "models": [
+    {
+      "id": 4351,
+      "name": "Brown Industries",
+      "slug": "brown-industries"
+    }
+  ]
+}

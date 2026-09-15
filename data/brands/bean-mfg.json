@@ -1,0 +1,13 @@
+{
+  "id": 14077,
+  "name": "BEAN MFG",
+  "slug": "bean-mfg",
+  "logo": "logos/bean-mfg.svg",
+  "models": [
+    {
+      "id": 37927,
+      "name": "Bean Mfg",
+      "slug": "bean-mfg"
+    }
+  ]
+}

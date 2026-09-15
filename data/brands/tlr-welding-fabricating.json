@@ -1,0 +1,13 @@
+{
+  "id": 3633,
+  "name": "TLR WELDING & FABRICATING",
+  "slug": "tlr-welding-fabricating",
+  "logo": "logos/tlr-welding-fabricating.svg",
+  "models": [
+    {
+      "id": 8016,
+      "name": "TLR Welding & Fabricating",
+      "slug": "tlr-welding-fabricating"
+    }
+  ]
+}

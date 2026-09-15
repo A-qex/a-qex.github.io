@@ -1,0 +1,13 @@
+{
+  "id": 5566,
+  "name": "CROSSMAN",
+  "slug": "crossman",
+  "logo": "logos/crossman.svg",
+  "models": [
+    {
+      "id": 14374,
+      "name": "Crossman Trailer",
+      "slug": "crossman-trailer"
+    }
+  ]
+}

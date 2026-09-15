@@ -1,0 +1,13 @@
+{
+  "id": 9365,
+  "name": "BRACO TRAILERS",
+  "slug": "braco-trailers",
+  "logo": "logos/braco-trailers.svg",
+  "models": [
+    {
+      "id": 23626,
+      "name": "Braco Trailers",
+      "slug": "braco-trailers"
+    }
+  ]
+}

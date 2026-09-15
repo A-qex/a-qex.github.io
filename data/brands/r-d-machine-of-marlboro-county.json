@@ -1,0 +1,13 @@
+{
+  "id": 2763,
+  "name": "R&D MACHINE OF MARLBORO COUNTY",
+  "slug": "r-d-machine-of-marlboro-county",
+  "logo": "logos/r-d-machine-of-marlboro-county.svg",
+  "models": [
+    {
+      "id": 6689,
+      "name": "R&D Machine of Marlboro County",
+      "slug": "r-d-machine-of-marlboro-county"
+    }
+  ]
+}

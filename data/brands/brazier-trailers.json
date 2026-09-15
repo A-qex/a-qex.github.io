@@ -1,0 +1,13 @@
+{
+  "id": 8384,
+  "name": "BRAZIER TRAILERS",
+  "slug": "brazier-trailers",
+  "logo": "logos/brazier-trailers.svg",
+  "models": [
+    {
+      "id": 22260,
+      "name": "Brazier Trailers",
+      "slug": "brazier-trailers"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 6043,
+  "name": "CTM",
+  "slug": "ctm",
+  "logo": "logos/ctm.svg",
+  "models": [
+    {
+      "id": 5945,
+      "name": "CTM Customs",
+      "slug": "ctm-customs"
+    },
+    {
+      "id": 15821,
+      "name": "CTM TRAILER",
+      "slug": "ctm-trailer"
+    }
+  ]
+}

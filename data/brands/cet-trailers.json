@@ -1,0 +1,13 @@
+{
+  "id": 8366,
+  "name": "CET TRAILERS",
+  "slug": "cet-trailers",
+  "logo": "logos/cet-trailers.svg",
+  "models": [
+    {
+      "id": 22209,
+      "name": "CET Trailers",
+      "slug": "cet-trailers"
+    }
+  ]
+}

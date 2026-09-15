@@ -1,0 +1,13 @@
+{
+  "id": 6385,
+  "name": "THUNDERDOME ENTERPRISES",
+  "slug": "thunderdome-enterprises",
+  "logo": "logos/thunderdome-enterprises.svg",
+  "models": [
+    {
+      "id": 17632,
+      "name": "THUNDERDOME ENTERPRISES",
+      "slug": "thunderdome-enterprises"
+    }
+  ]
+}

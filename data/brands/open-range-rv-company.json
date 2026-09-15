@@ -1,0 +1,13 @@
+{
+  "id": 2456,
+  "name": "OPEN RANGE RV COMPANY",
+  "slug": "open-range-rv-company",
+  "logo": "logos/open-range-rv-company.svg",
+  "models": [
+    {
+      "id": 6267,
+      "name": "Open Range RV Model",
+      "slug": "open-range-rv-model"
+    }
+  ]
+}

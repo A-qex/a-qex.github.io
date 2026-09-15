@@ -1,0 +1,18 @@
+{
+  "id": 3929,
+  "name": "BIG BEAR TRAILERS",
+  "slug": "big-bear-trailers",
+  "logo": "logos/big-bear-trailers.svg",
+  "models": [
+    {
+      "id": 8560,
+      "name": "Big Bear Trailers",
+      "slug": "big-bear-trailers"
+    },
+    {
+      "id": 9980,
+      "name": "Janssen Welding and Fabrication Big Bear Trailers",
+      "slug": "janssen-welding-and-fabrication-big-bear-trailers"
+    }
+  ]
+}

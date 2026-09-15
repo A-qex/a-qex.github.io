@@ -1,0 +1,13 @@
+{
+  "id": 6797,
+  "name": "RTM TRAILERS",
+  "slug": "rtm-trailers",
+  "logo": "logos/rtm-trailers.svg",
+  "models": [
+    {
+      "id": 18241,
+      "name": "RTM Trailers",
+      "slug": "rtm-trailers"
+    }
+  ]
+}

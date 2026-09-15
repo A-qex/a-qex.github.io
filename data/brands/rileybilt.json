@@ -1,0 +1,13 @@
+{
+  "id": 11586,
+  "name": "RILEYBILT",
+  "slug": "rileybilt",
+  "logo": "logos/rileybilt.svg",
+  "models": [
+    {
+      "id": 29992,
+      "name": "Rileybilt",
+      "slug": "rileybilt"
+    }
+  ]
+}

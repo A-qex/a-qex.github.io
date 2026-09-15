@@ -1,0 +1,13 @@
+{
+  "id": 3740,
+  "name": "SR PRODUCTS",
+  "slug": "sr-products",
+  "logo": "logos/sr-products.svg",
+  "models": [
+    {
+      "id": 8208,
+      "name": "SR Products",
+      "slug": "sr-products"
+    }
+  ]
+}

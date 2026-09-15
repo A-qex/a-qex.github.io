@@ -1,0 +1,13 @@
+{
+  "id": 8614,
+  "name": "REEL EZ TRAILERS",
+  "slug": "reel-ez-trailers",
+  "logo": "logos/reel-ez-trailers.svg",
+  "models": [
+    {
+      "id": 22621,
+      "name": "Reel EZ Trailers",
+      "slug": "reel-ez-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8254,
+  "name": "TNS TRAILERS",
+  "slug": "tns-trailers",
+  "logo": "logos/tns-trailers.svg",
+  "models": [
+    {
+      "id": 21964,
+      "name": "TNS TRAILERS",
+      "slug": "tns-trailers"
+    }
+  ]
+}

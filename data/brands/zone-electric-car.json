@@ -1,0 +1,23 @@
+{
+  "id": 3883,
+  "name": "ZONE ELECTRIC CAR",
+  "slug": "zone-electric-car",
+  "logo": "logos/zone-electric-car.svg",
+  "models": [
+    {
+      "id": 8470,
+      "name": "Spark",
+      "slug": "spark"
+    },
+    {
+      "id": 27030,
+      "name": "National",
+      "slug": "national"
+    },
+    {
+      "id": 27031,
+      "name": "Ember",
+      "slug": "ember"
+    }
+  ]
+}

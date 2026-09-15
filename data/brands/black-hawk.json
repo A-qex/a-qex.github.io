@@ -1,0 +1,23 @@
+{
+  "id": 7357,
+  "name": "BLACK HAWK",
+  "slug": "black-hawk",
+  "logo": "logos/black-hawk.svg",
+  "models": [
+    {
+      "id": 8555,
+      "name": "Black Hawk Trailers",
+      "slug": "black-hawk-trailers"
+    },
+    {
+      "id": 19712,
+      "name": "Black Hawk Trailer",
+      "slug": "black-hawk-trailer"
+    },
+    {
+      "id": 33204,
+      "name": "BLACK HAWK TRAILER CORPORATION",
+      "slug": "black-hawk-trailer-corporation"
+    }
+  ]
+}

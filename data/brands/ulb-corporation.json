@@ -1,0 +1,53 @@
+{
+  "id": 8259,
+  "name": "ULB CORPORATION",
+  "slug": "ulb-corporation",
+  "logo": "logos/ulb-corporation.svg",
+  "models": [
+    {
+      "id": 21992,
+      "name": "ES",
+      "slug": "es"
+    },
+    {
+      "id": 21993,
+      "name": "EL",
+      "slug": "el"
+    },
+    {
+      "id": 21994,
+      "name": "EUS",
+      "slug": "eus"
+    },
+    {
+      "id": 21995,
+      "name": "EUL",
+      "slug": "eul"
+    },
+    {
+      "id": 21996,
+      "name": "GS",
+      "slug": "gs"
+    },
+    {
+      "id": 21997,
+      "name": "GL",
+      "slug": "gl"
+    },
+    {
+      "id": 21998,
+      "name": "GUS",
+      "slug": "gus"
+    },
+    {
+      "id": 21999,
+      "name": "GUL",
+      "slug": "gul"
+    },
+    {
+      "id": 22000,
+      "name": "ESH",
+      "slug": "esh"
+    }
+  ]
+}

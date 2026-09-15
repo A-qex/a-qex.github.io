@@ -1,0 +1,13 @@
+{
+  "id": 4651,
+  "name": "YORK WELDING AND FABRICATION",
+  "slug": "york-welding-and-fabrication",
+  "logo": "logos/york-welding-and-fabrication.svg",
+  "models": [
+    {
+      "id": 9860,
+      "name": "York Welding and Fabrication LLC",
+      "slug": "york-welding-and-fabrication-llc"
+    }
+  ]
+}

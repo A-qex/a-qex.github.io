@@ -1,0 +1,48 @@
+{
+  "id": 10400,
+  "name": "DRR",
+  "slug": "drr",
+  "logo": "logos/drr.svg",
+  "models": [
+    {
+      "id": 27448,
+      "name": "Stealth",
+      "slug": "stealth"
+    },
+    {
+      "id": 27449,
+      "name": "Safari",
+      "slug": "safari"
+    },
+    {
+      "id": 27450,
+      "name": "Side by Side",
+      "slug": "side-by-side"
+    },
+    {
+      "id": 29038,
+      "name": "Lighting Sport",
+      "slug": "lighting-sport"
+    },
+    {
+      "id": 29039,
+      "name": "Adventure",
+      "slug": "adventure"
+    },
+    {
+      "id": 29040,
+      "name": "Pathfinder",
+      "slug": "pathfinder"
+    },
+    {
+      "id": 30647,
+      "name": "2 Wheel Motorcycle",
+      "slug": "2-wheel-motorcycle"
+    },
+    {
+      "id": 33765,
+      "name": "DRX",
+      "slug": "drx"
+    }
+  ]
+}

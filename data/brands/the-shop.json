@@ -1,0 +1,13 @@
+{
+  "id": 4514,
+  "name": "THE SHOP",
+  "slug": "the-shop",
+  "logo": "logos/the-shop.svg",
+  "models": [
+    {
+      "id": 9579,
+      "name": "The Shop",
+      "slug": "the-shop"
+    }
+  ]
+}

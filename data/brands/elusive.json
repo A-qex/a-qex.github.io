@@ -1,0 +1,13 @@
+{
+  "id": 5590,
+  "name": "ELUSIVE",
+  "slug": "elusive",
+  "logo": "logos/elusive.svg",
+  "models": [
+    {
+      "id": 14489,
+      "name": "Elusive Trailers",
+      "slug": "elusive-trailers"
+    }
+  ]
+}

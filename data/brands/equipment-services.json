@@ -1,0 +1,23 @@
+{
+  "id": 1272,
+  "name": "EQUIPMENT SERVICES",
+  "slug": "equipment-services",
+  "logo": "logos/equipment-services.svg",
+  "models": [
+    {
+      "id": 4607,
+      "name": "EQUIPMENT SERVICES",
+      "slug": "equipment-services"
+    },
+    {
+      "id": 6024,
+      "name": "MB Equipment Services",
+      "slug": "mb-equipment-services"
+    },
+    {
+      "id": 29298,
+      "name": "KANOFF EQUIPMENT SERVICES",
+      "slug": "kanoff-equipment-services"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 9466,
+  "name": "WELCH TRAILER",
+  "slug": "welch-trailer",
+  "logo": "logos/welch-trailer.svg",
+  "models": [
+    {
+      "id": 8008,
+      "name": "Welch Trailers, LLC",
+      "slug": "welch-trailers-llc"
+    },
+    {
+      "id": 23729,
+      "name": "Welch Trailer",
+      "slug": "welch-trailer"
+    }
+  ]
+}

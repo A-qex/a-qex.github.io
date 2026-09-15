@@ -1,0 +1,13 @@
+{
+  "id": 3008,
+  "name": "SPECIAL EQUIPMENT MANUFACTURING",
+  "slug": "special-equipment-manufacturing",
+  "logo": "logos/special-equipment-manufacturing.svg",
+  "models": [
+    {
+      "id": 7019,
+      "name": "Special Equipment Manufacturing",
+      "slug": "special-equipment-manufacturing"
+    }
+  ]
+}

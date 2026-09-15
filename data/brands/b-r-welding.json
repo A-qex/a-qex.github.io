@@ -1,0 +1,13 @@
+{
+  "id": 7244,
+  "name": "B & R WELDING",
+  "slug": "b-r-welding",
+  "logo": "logos/b-r-welding.svg",
+  "models": [
+    {
+      "id": 19564,
+      "name": "B & R WELDING",
+      "slug": "b-r-welding"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13679,
+  "name": "POLAR TEXAS",
+  "slug": "polar-texas",
+  "logo": "logos/polar-texas.svg",
+  "models": [
+    {
+      "id": 36515,
+      "name": "Polar Texas",
+      "slug": "polar-texas"
+    }
+  ]
+}

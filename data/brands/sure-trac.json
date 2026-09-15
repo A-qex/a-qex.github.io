@@ -1,0 +1,13 @@
+{
+  "id": 2410,
+  "name": "SURE-TRAC",
+  "slug": "sure-trac",
+  "logo": "logos/sure-trac.svg",
+  "models": [
+    {
+      "id": 6193,
+      "name": "Sure-Trac Trailers",
+      "slug": "sure-trac-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 555,
+  "name": "CHAMPION TRIKE",
+  "slug": "champion-trike",
+  "logo": "logos/champion-trike.svg",
+  "models": [
+    {
+      "id": 2868,
+      "name": "Champion Trike",
+      "slug": "champion-trike"
+    }
+  ]
+}

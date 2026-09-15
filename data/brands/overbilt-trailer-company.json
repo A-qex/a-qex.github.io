@@ -1,0 +1,13 @@
+{
+  "id": 9761,
+  "name": "OVERBILT TRAILER COMPANY",
+  "slug": "overbilt-trailer-company",
+  "logo": "logos/overbilt-trailer-company.svg",
+  "models": [
+    {
+      "id": 24980,
+      "name": "Overbilt Trailer Company",
+      "slug": "overbilt-trailer-company"
+    }
+  ]
+}

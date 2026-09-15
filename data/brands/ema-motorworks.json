@@ -1,0 +1,23 @@
+{
+  "id": 4699,
+  "name": "EMA MOTORWORKS",
+  "slug": "ema-motorworks",
+  "logo": "logos/ema-motorworks.svg",
+  "models": [
+    {
+      "id": 26998,
+      "name": "Two-wheeled Street Cruiser",
+      "slug": "two-wheeled-street-cruiser"
+    },
+    {
+      "id": 26999,
+      "name": "Three-wheeled Street Cruiser",
+      "slug": "three-wheeled-street-cruiser"
+    },
+    {
+      "id": 27734,
+      "name": "eMa Motorworks LLC",
+      "slug": "ema-motorworks-llc"
+    }
+  ]
+}

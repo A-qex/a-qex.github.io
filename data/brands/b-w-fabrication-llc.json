@@ -1,0 +1,23 @@
+{
+  "id": 11497,
+  "name": "B & W FABRICATION, LLC",
+  "slug": "b-w-fabrication-llc",
+  "logo": "logos/b-w-fabrication-llc.svg",
+  "models": [
+    {
+      "id": 29724,
+      "name": "Red Rhino",
+      "slug": "red-rhino"
+    },
+    {
+      "id": 29725,
+      "name": "Red Ox",
+      "slug": "red-ox"
+    },
+    {
+      "id": 29726,
+      "name": "Poke Tote",
+      "slug": "poke-tote"
+    }
+  ]
+}

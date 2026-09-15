@@ -1,0 +1,13 @@
+{
+  "id": 6591,
+  "name": "CLASSIC MC",
+  "slug": "classic-mc",
+  "logo": "logos/classic-mc.svg",
+  "models": [
+    {
+      "id": 17922,
+      "name": "CLASSIC MC",
+      "slug": "classic-mc"
+    }
+  ]
+}

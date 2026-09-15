@@ -1,0 +1,13 @@
+{
+  "id": 4557,
+  "name": "CHARLESTON TRAILER",
+  "slug": "charleston-trailer",
+  "logo": "logos/charleston-trailer.svg",
+  "models": [
+    {
+      "id": 9660,
+      "name": "Charleston Trailer LLC",
+      "slug": "charleston-trailer-llc"
+    }
+  ]
+}

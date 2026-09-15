@@ -1,0 +1,13 @@
+{
+  "id": 3657,
+  "name": "UNITED SPECIALTIES",
+  "slug": "united-specialties",
+  "logo": "logos/united-specialties.svg",
+  "models": [
+    {
+      "id": 8046,
+      "name": "United Specialties",
+      "slug": "united-specialties"
+    }
+  ]
+}

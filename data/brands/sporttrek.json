@@ -1,0 +1,13 @@
+{
+  "id": 13201,
+  "name": "SPORTTREK",
+  "slug": "sporttrek",
+  "logo": "logos/sporttrek.svg",
+  "models": [
+    {
+      "id": 35087,
+      "name": "SportTrek",
+      "slug": "sporttrek"
+    }
+  ]
+}

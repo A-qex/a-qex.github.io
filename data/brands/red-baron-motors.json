@@ -1,0 +1,48 @@
+{
+  "id": 2990,
+  "name": "RED BARON MOTORS",
+  "slug": "red-baron-motors",
+  "logo": "logos/red-baron-motors.svg",
+  "models": [
+    {
+      "id": 6994,
+      "name": "2 door coupe",
+      "slug": "2-door-coupe"
+    },
+    {
+      "id": 24882,
+      "name": "Convertible",
+      "slug": "convertible"
+    },
+    {
+      "id": 24883,
+      "name": "Enclosed Body",
+      "slug": "enclosed-body"
+    },
+    {
+      "id": 24884,
+      "name": "Fastback Body",
+      "slug": "fastback-body"
+    },
+    {
+      "id": 24885,
+      "name": "Hatchback",
+      "slug": "hatchback"
+    },
+    {
+      "id": 24886,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 24887,
+      "name": "Sedan 4 door",
+      "slug": "sedan-4-door"
+    },
+    {
+      "id": 24888,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

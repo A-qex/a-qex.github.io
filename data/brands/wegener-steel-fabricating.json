@@ -1,0 +1,13 @@
+{
+  "id": 3624,
+  "name": "WEGENER STEEL & FABRICATING",
+  "slug": "wegener-steel-fabricating",
+  "logo": "logos/wegener-steel-fabricating.svg",
+  "models": [
+    {
+      "id": 8006,
+      "name": "Wegener Steel & Fabricating, Inc.",
+      "slug": "wegener-steel-fabricating-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11142,
+  "name": "TRUSS TRAILER",
+  "slug": "truss-trailer",
+  "logo": "logos/truss-trailer.svg",
+  "models": [
+    {
+      "id": 29078,
+      "name": "Truss Trailer",
+      "slug": "truss-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13773,
+  "name": "SPORT HAVEN",
+  "slug": "sport-haven",
+  "logo": "logos/sport-haven.svg",
+  "models": [
+    {
+      "id": 36898,
+      "name": "Sport Haven",
+      "slug": "sport-haven"
+    }
+  ]
+}

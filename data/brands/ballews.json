@@ -1,0 +1,13 @@
+{
+  "id": 7652,
+  "name": "BALLEWS",
+  "slug": "ballews",
+  "logo": "logos/ballews.svg",
+  "models": [
+    {
+      "id": 20617,
+      "name": "Ballews",
+      "slug": "ballews"
+    }
+  ]
+}

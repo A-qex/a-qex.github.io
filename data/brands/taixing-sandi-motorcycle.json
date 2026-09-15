@@ -1,0 +1,13 @@
+{
+  "id": 3215,
+  "name": "TAIXING SANDI MOTORCYCLE",
+  "slug": "taixing-sandi-motorcycle",
+  "logo": "logos/taixing-sandi-motorcycle.svg",
+  "models": [
+    {
+      "id": 7319,
+      "name": "Taixing Sandi Motorcycle",
+      "slug": "taixing-sandi-motorcycle"
+    }
+  ]
+}

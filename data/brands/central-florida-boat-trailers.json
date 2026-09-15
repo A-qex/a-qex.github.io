@@ -1,0 +1,13 @@
+{
+  "id": 9932,
+  "name": "CENTRAL FLORIDA BOAT TRAILERS",
+  "slug": "central-florida-boat-trailers",
+  "logo": "logos/central-florida-boat-trailers.svg",
+  "models": [
+    {
+      "id": 25592,
+      "name": "Central Florida Boat Trailers",
+      "slug": "central-florida-boat-trailers"
+    }
+  ]
+}

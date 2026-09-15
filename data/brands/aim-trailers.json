@@ -1,0 +1,13 @@
+{
+  "id": 12581,
+  "name": "AIM TRAILERS",
+  "slug": "aim-trailers",
+  "logo": "logos/aim-trailers.svg",
+  "models": [
+    {
+      "id": 33006,
+      "name": "AIM Trailers",
+      "slug": "aim-trailers"
+    }
+  ]
+}

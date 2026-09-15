@@ -1,0 +1,63 @@
+{
+  "id": 10266,
+  "name": "XOS",
+  "slug": "xos",
+  "logo": "logos/xos.svg",
+  "models": [
+    {
+      "id": 4060,
+      "name": "Exosent Engineering",
+      "slug": "exosent-engineering"
+    },
+    {
+      "id": 27075,
+      "name": "SV01",
+      "slug": "sv01"
+    },
+    {
+      "id": 30778,
+      "name": "SV05",
+      "slug": "sv05"
+    },
+    {
+      "id": 30779,
+      "name": "SV06",
+      "slug": "sv06"
+    },
+    {
+      "id": 30780,
+      "name": "SA01",
+      "slug": "sa01"
+    },
+    {
+      "id": 30781,
+      "name": "CC",
+      "slug": "cc"
+    },
+    {
+      "id": 30782,
+      "name": "MDXT",
+      "slug": "mdxt"
+    },
+    {
+      "id": 30783,
+      "name": "HDXT",
+      "slug": "hdxt"
+    },
+    {
+      "id": 31494,
+      "name": "SV",
+      "slug": "sv"
+    },
+    {
+      "id": 31495,
+      "name": "SA",
+      "slug": "sa"
+    },
+    {
+      "id": 38304,
+      "name": "Xos",
+      "slug": "xos"
+    }
+  ]
+}

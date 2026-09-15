@@ -1,0 +1,13 @@
+{
+  "id": 3777,
+  "name": "STONEWELL BODIES & MACHINE",
+  "slug": "stonewell-bodies-machine",
+  "logo": "logos/stonewell-bodies-machine.svg",
+  "models": [
+    {
+      "id": 8286,
+      "name": "Stonewell Bodies & Machine",
+      "slug": "stonewell-bodies-machine"
+    }
+  ]
+}

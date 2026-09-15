@@ -1,0 +1,18 @@
+{
+  "id": 12263,
+  "name": "BELYOO",
+  "slug": "belyoo",
+  "logo": "logos/belyoo.svg",
+  "models": [
+    {
+      "id": 31972,
+      "name": "Belyoo",
+      "slug": "belyoo"
+    },
+    {
+      "id": 37287,
+      "name": "TT2, TT3, TT4, TT5, TT6",
+      "slug": "tt2-tt3-tt4-tt5-tt6"
+    }
+  ]
+}

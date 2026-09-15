@@ -1,0 +1,13 @@
+{
+  "id": 7907,
+  "name": "BEST TRAILERS",
+  "slug": "best-trailers",
+  "logo": "logos/best-trailers.svg",
+  "models": [
+    {
+      "id": 21171,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    }
+  ]
+}

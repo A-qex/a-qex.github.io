@@ -1,0 +1,13 @@
+{
+  "id": 13343,
+  "name": "EVANS MACHINERY",
+  "slug": "evans-machinery",
+  "logo": "logos/evans-machinery.svg",
+  "models": [
+    {
+      "id": 35382,
+      "name": "Evans Machinery",
+      "slug": "evans-machinery"
+    }
+  ]
+}

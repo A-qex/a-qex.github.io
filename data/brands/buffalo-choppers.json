@@ -1,0 +1,13 @@
+{
+  "id": 961,
+  "name": "BUFFALO CHOPPERS",
+  "slug": "buffalo-choppers",
+  "logo": "logos/buffalo-choppers.svg",
+  "models": [
+    {
+      "id": 8792,
+      "name": "Buffalo Choppers",
+      "slug": "buffalo-choppers"
+    }
+  ]
+}

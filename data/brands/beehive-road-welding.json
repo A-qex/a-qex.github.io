@@ -1,0 +1,13 @@
+{
+  "id": 6131,
+  "name": "BEEHIVE ROAD WELDING",
+  "slug": "beehive-road-welding",
+  "logo": "logos/beehive-road-welding.svg",
+  "models": [
+    {
+      "id": 16247,
+      "name": "Beehive Road Welding",
+      "slug": "beehive-road-welding"
+    }
+  ]
+}

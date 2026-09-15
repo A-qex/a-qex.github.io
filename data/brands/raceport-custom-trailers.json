@@ -1,0 +1,13 @@
+{
+  "id": 2784,
+  "name": "RACEPORT CUSTOM TRAILERS",
+  "slug": "raceport-custom-trailers",
+  "logo": "logos/raceport-custom-trailers.svg",
+  "models": [
+    {
+      "id": 6711,
+      "name": "Raceport Custom Trailers",
+      "slug": "raceport-custom-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3326,
+  "name": "THE BAG LADY",
+  "slug": "the-bag-lady",
+  "logo": "logos/the-bag-lady.svg",
+  "models": [
+    {
+      "id": 7509,
+      "name": "Megga Bagger 3",
+      "slug": "megga-bagger-3"
+    }
+  ]
+}

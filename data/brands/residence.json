@@ -1,0 +1,13 @@
+{
+  "id": 11106,
+  "name": "RESIDENCE",
+  "slug": "residence",
+  "logo": "logos/residence.svg",
+  "models": [
+    {
+      "id": 28940,
+      "name": "Residence",
+      "slug": "residence"
+    }
+  ]
+}

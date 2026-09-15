@@ -1,0 +1,13 @@
+{
+  "id": 10964,
+  "name": "BG CUSTOM WELDING",
+  "slug": "bg-custom-welding",
+  "logo": "logos/bg-custom-welding.svg",
+  "models": [
+    {
+      "id": 28695,
+      "name": "BG CUSTOM WELDING",
+      "slug": "bg-custom-welding"
+    }
+  ]
+}

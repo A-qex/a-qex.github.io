@@ -1,0 +1,13 @@
+{
+  "id": 10287,
+  "name": "AERO BUILD LLC",
+  "slug": "aero-build-llc",
+  "logo": "logos/aero-build-llc.svg",
+  "models": [
+    {
+      "id": 27210,
+      "name": "Aero Build LLC",
+      "slug": "aero-build-llc"
+    }
+  ]
+}

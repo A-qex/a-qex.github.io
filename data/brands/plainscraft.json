@@ -1,0 +1,13 @@
+{
+  "id": 13593,
+  "name": "PLAINSCRAFT",
+  "slug": "plainscraft",
+  "logo": "logos/plainscraft.svg",
+  "models": [
+    {
+      "id": 36157,
+      "name": "Plainscraft",
+      "slug": "plainscraft"
+    }
+  ]
+}

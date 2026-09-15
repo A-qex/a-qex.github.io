@@ -1,0 +1,13 @@
+{
+  "id": 12494,
+  "name": "CONSOLIDATED",
+  "slug": "consolidated",
+  "logo": "logos/consolidated.svg",
+  "models": [
+    {
+      "id": 32590,
+      "name": "Consolidated",
+      "slug": "consolidated"
+    }
+  ]
+}

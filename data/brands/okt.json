@@ -1,0 +1,13 @@
+{
+  "id": 7251,
+  "name": "OKT",
+  "slug": "okt",
+  "logo": "logos/okt.svg",
+  "models": [
+    {
+      "id": 19571,
+      "name": "OKT TRAILERS",
+      "slug": "okt-trailers"
+    }
+  ]
+}

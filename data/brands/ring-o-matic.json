@@ -1,0 +1,53 @@
+{
+  "id": 2934,
+  "name": "RING-O-MATIC",
+  "slug": "ring-o-matic",
+  "logo": "logos/ring-o-matic.svg",
+  "models": [
+    {
+      "id": 6914,
+      "name": "Ring-O-Matic Manufacturing Co. Inc.",
+      "slug": "ring-o-matic-manufacturing-co-inc"
+    },
+    {
+      "id": 38395,
+      "name": "PIT CLEANER",
+      "slug": "pit-cleaner"
+    },
+    {
+      "id": 38396,
+      "name": "FT",
+      "slug": "ft"
+    },
+    {
+      "id": 38397,
+      "name": "VLX",
+      "slug": "vlx"
+    },
+    {
+      "id": 38398,
+      "name": "JETVAC",
+      "slug": "jetvac"
+    },
+    {
+      "id": 38399,
+      "name": "JETVAC CANBUS",
+      "slug": "jetvac-canbus"
+    },
+    {
+      "id": 38400,
+      "name": "SUPER VAC",
+      "slug": "super-vac"
+    },
+    {
+      "id": 38401,
+      "name": "DEEP VAC",
+      "slug": "deep-vac"
+    },
+    {
+      "id": 38402,
+      "name": "VX",
+      "slug": "vx"
+    }
+  ]
+}

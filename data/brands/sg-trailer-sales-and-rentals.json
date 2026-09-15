@@ -1,0 +1,13 @@
+{
+  "id": 11600,
+  "name": "SG TRAILER SALES AND RENTALS",
+  "slug": "sg-trailer-sales-and-rentals",
+  "logo": "logos/sg-trailer-sales-and-rentals.svg",
+  "models": [
+    {
+      "id": 30015,
+      "name": "SG Trailer Sales and Rentals",
+      "slug": "sg-trailer-sales-and-rentals"
+    }
+  ]
+}

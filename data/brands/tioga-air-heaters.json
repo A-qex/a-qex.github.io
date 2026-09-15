@@ -1,0 +1,58 @@
+{
+  "id": 3511,
+  "name": "TIOGA AIR HEATERS",
+  "slug": "tioga-air-heaters",
+  "logo": "logos/tioga-air-heaters.svg",
+  "models": [
+    {
+      "id": 7848,
+      "name": "IDF3SCO Portable Heater",
+      "slug": "idf3sco-portable-heater"
+    },
+    {
+      "id": 7849,
+      "name": "IDF4SCO Portable Heater",
+      "slug": "idf4sco-portable-heater"
+    },
+    {
+      "id": 7850,
+      "name": "IDF5SCO Portable Heater",
+      "slug": "idf5sco-portable-heater"
+    },
+    {
+      "id": 7851,
+      "name": "IDF6SCO Portable Heater",
+      "slug": "idf6sco-portable-heater"
+    },
+    {
+      "id": 7852,
+      "name": "IDF7SCO Portable Heater",
+      "slug": "idf7sco-portable-heater"
+    },
+    {
+      "id": 7853,
+      "name": "IDF1.8SCO Portable Heater",
+      "slug": "idf1-8sco-portable-heater"
+    },
+    {
+      "id": 7854,
+      "name": "FL3SCO Portable Heater",
+      "slug": "fl3sco-portable-heater"
+    },
+    {
+      "id": 7855,
+      "name": "FL5SCO Portable Heater",
+      "slug": "fl5sco-portable-heater"
+    },
+    {
+      "id": 7856,
+      "name": "FL7SCO Portable Heater",
+      "slug": "fl7sco-portable-heater"
+    },
+    {
+      "id": 7857,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    }
+  ]
+}

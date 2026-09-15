@@ -1,0 +1,18 @@
+{
+  "id": 7254,
+  "name": "AMERICAN THUNDER TRYKE",
+  "slug": "american-thunder-tryke",
+  "logo": "logos/american-thunder-tryke.svg",
+  "models": [
+    {
+      "id": 19574,
+      "name": "Thunder Tryke",
+      "slug": "thunder-tryke"
+    },
+    {
+      "id": 19575,
+      "name": "Lighting",
+      "slug": "lighting"
+    }
+  ]
+}

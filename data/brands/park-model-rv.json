@@ -1,0 +1,13 @@
+{
+  "id": 12359,
+  "name": "PARK MODEL RV",
+  "slug": "park-model-rv",
+  "logo": "logos/park-model-rv.svg",
+  "models": [
+    {
+      "id": 32256,
+      "name": "Park Model RV",
+      "slug": "park-model-rv"
+    }
+  ]
+}

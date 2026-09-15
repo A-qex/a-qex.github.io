@@ -1,0 +1,208 @@
+{
+  "id": 482,
+  "name": "VOLKSWAGEN",
+  "slug": "volkswagen",
+  "logo": "logos/volkswagen.svg",
+  "models": [
+    {
+      "id": 1951,
+      "name": "Routan",
+      "slug": "routan"
+    },
+    {
+      "id": 3133,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 3134,
+      "name": "Passat",
+      "slug": "passat"
+    },
+    {
+      "id": 3135,
+      "name": "Phaeton",
+      "slug": "phaeton"
+    },
+    {
+      "id": 3136,
+      "name": "Touareg",
+      "slug": "touareg"
+    },
+    {
+      "id": 3137,
+      "name": "Jetta",
+      "slug": "jetta"
+    },
+    {
+      "id": 3140,
+      "name": "GTI",
+      "slug": "gti"
+    },
+    {
+      "id": 3141,
+      "name": "R32",
+      "slug": "r32"
+    },
+    {
+      "id": 3142,
+      "name": "Jetta Wagon",
+      "slug": "jetta-wagon"
+    },
+    {
+      "id": 4084,
+      "name": "Rabbit",
+      "slug": "rabbit"
+    },
+    {
+      "id": 4167,
+      "name": "Eos",
+      "slug": "eos"
+    },
+    {
+      "id": 5059,
+      "name": "Golf SportWagen",
+      "slug": "golf-sportwagen"
+    },
+    {
+      "id": 8051,
+      "name": "Golf III",
+      "slug": "golf-iii"
+    },
+    {
+      "id": 8053,
+      "name": "Corrado",
+      "slug": "corrado"
+    },
+    {
+      "id": 8055,
+      "name": "EuroVan",
+      "slug": "eurovan"
+    },
+    {
+      "id": 8118,
+      "name": "e-Golf",
+      "slug": "e-golf"
+    },
+    {
+      "id": 8119,
+      "name": "Beetle",
+      "slug": "beetle"
+    },
+    {
+      "id": 8121,
+      "name": "CC",
+      "slug": "cc"
+    },
+    {
+      "id": 8151,
+      "name": "Tiguan",
+      "slug": "tiguan"
+    },
+    {
+      "id": 8364,
+      "name": "Jetta SportWagen",
+      "slug": "jetta-sportwagen"
+    },
+    {
+      "id": 8460,
+      "name": "Cabrio",
+      "slug": "cabrio"
+    },
+    {
+      "id": 13670,
+      "name": "Golf GTI",
+      "slug": "golf-gti"
+    },
+    {
+      "id": 13844,
+      "name": "Golf R",
+      "slug": "golf-r"
+    },
+    {
+      "id": 14216,
+      "name": "CABRIOLET",
+      "slug": "cabriolet"
+    },
+    {
+      "id": 14217,
+      "name": "FOX",
+      "slug": "fox"
+    },
+    {
+      "id": 14261,
+      "name": "Quantum",
+      "slug": "quantum"
+    },
+    {
+      "id": 14262,
+      "name": "Scirocco",
+      "slug": "scirocco"
+    },
+    {
+      "id": 14266,
+      "name": "Vanagon",
+      "slug": "vanagon"
+    },
+    {
+      "id": 14568,
+      "name": "Dasher",
+      "slug": "dasher"
+    },
+    {
+      "id": 14569,
+      "name": "KOMBI",
+      "slug": "kombi"
+    },
+    {
+      "id": 17618,
+      "name": "Atlas",
+      "slug": "atlas"
+    },
+    {
+      "id": 24230,
+      "name": "Golf Alltrack",
+      "slug": "golf-alltrack"
+    },
+    {
+      "id": 24247,
+      "name": "Tiguan Limited",
+      "slug": "tiguan-limited"
+    },
+    {
+      "id": 25871,
+      "name": "Arteon",
+      "slug": "arteon"
+    },
+    {
+      "id": 26088,
+      "name": "GLI",
+      "slug": "gli"
+    },
+    {
+      "id": 27124,
+      "name": "Atlas Cross Sport",
+      "slug": "atlas-cross-sport"
+    },
+    {
+      "id": 28219,
+      "name": "ID.4",
+      "slug": "id-4"
+    },
+    {
+      "id": 28652,
+      "name": "Taos",
+      "slug": "taos"
+    },
+    {
+      "id": 29681,
+      "name": "Jetta GLI",
+      "slug": "jetta-gli"
+    },
+    {
+      "id": 35143,
+      "name": "ID. Buzz",
+      "slug": "id-buzz"
+    }
+  ]
+}

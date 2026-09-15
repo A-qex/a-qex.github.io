@@ -1,0 +1,13 @@
+{
+  "id": 1213,
+  "name": "DYNAMAX CORPORATION",
+  "slug": "dynamax-corporation",
+  "logo": "logos/dynamax-corporation.svg",
+  "models": [
+    {
+      "id": 4538,
+      "name": "dynamax",
+      "slug": "dynamax"
+    }
+  ]
+}

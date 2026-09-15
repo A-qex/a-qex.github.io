@@ -1,0 +1,28 @@
+{
+  "id": 949,
+  "name": "EV AMERICA",
+  "slug": "ev-america",
+  "logo": "logos/ev-america.svg",
+  "models": [
+    {
+      "id": 4165,
+      "name": "Bus",
+      "slug": "bus"
+    },
+    {
+      "id": 27102,
+      "name": "Delivery Van",
+      "slug": "delivery-van"
+    },
+    {
+      "id": 27103,
+      "name": "Shuttle Bus",
+      "slug": "shuttle-bus"
+    },
+    {
+      "id": 27104,
+      "name": "Passenger Van",
+      "slug": "passenger-van"
+    }
+  ]
+}

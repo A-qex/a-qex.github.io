@@ -1,0 +1,18 @@
+{
+  "id": 3176,
+  "name": "ROCKET SLED MOTORS",
+  "slug": "rocket-sled-motors",
+  "logo": "logos/rocket-sled-motors.svg",
+  "models": [
+    {
+      "id": 11512,
+      "name": "Roadster ZR",
+      "slug": "roadster-zr"
+    },
+    {
+      "id": 11513,
+      "name": "GTM Coupe",
+      "slug": "gtm-coupe"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7129,
+  "name": "ARC MANUFACTURING",
+  "slug": "arc-manufacturing",
+  "logo": "logos/arc-manufacturing.svg",
+  "models": [
+    {
+      "id": 18982,
+      "name": "ARC Manufacturing",
+      "slug": "arc-manufacturing"
+    }
+  ]
+}

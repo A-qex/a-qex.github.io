@@ -1,0 +1,13 @@
+{
+  "id": 8471,
+  "name": "ALUMINATOR TRAILERS LLC",
+  "slug": "aluminator-trailers-llc",
+  "logo": "logos/aluminator-trailers-llc.svg",
+  "models": [
+    {
+      "id": 22404,
+      "name": "Aluminum",
+      "slug": "aluminum"
+    }
+  ]
+}

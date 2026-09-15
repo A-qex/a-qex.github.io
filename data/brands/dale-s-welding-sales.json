@@ -1,0 +1,13 @@
+{
+  "id": 7923,
+  "name": "DALE'S WELDING SALES",
+  "slug": "dale-s-welding-sales",
+  "logo": "logos/dale-s-welding-sales.svg",
+  "models": [
+    {
+      "id": 21192,
+      "name": "Dale's Welding Sales",
+      "slug": "dale-s-welding-sales"
+    }
+  ]
+}

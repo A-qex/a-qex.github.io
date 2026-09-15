@@ -1,0 +1,13 @@
+{
+  "id": 12369,
+  "name": "WHITE KNUCKLE FAB",
+  "slug": "white-knuckle-fab",
+  "logo": "logos/white-knuckle-fab.svg",
+  "models": [
+    {
+      "id": 32274,
+      "name": "White Knuckle Fab",
+      "slug": "white-knuckle-fab"
+    }
+  ]
+}

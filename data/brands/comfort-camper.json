@@ -1,0 +1,13 @@
+{
+  "id": 1804,
+  "name": "COMFORT CAMPER",
+  "slug": "comfort-camper",
+  "logo": "logos/comfort-camper.svg",
+  "models": [
+    {
+      "id": 5268,
+      "name": "COMFORT CAMPER",
+      "slug": "comfort-camper"
+    }
+  ]
+}

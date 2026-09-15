@@ -1,0 +1,48 @@
+{
+  "id": 5441,
+  "name": "ALINER",
+  "slug": "aliner",
+  "logo": "logos/aliner.svg",
+  "models": [
+    {
+      "id": 5247,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 5248,
+      "name": "Expedition",
+      "slug": "expedition"
+    },
+    {
+      "id": 5249,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 5251,
+      "name": "Ranger",
+      "slug": "ranger"
+    },
+    {
+      "id": 5252,
+      "name": "Scout",
+      "slug": "scout"
+    },
+    {
+      "id": 14158,
+      "name": "Aliner",
+      "slug": "aliner"
+    },
+    {
+      "id": 14159,
+      "name": "Somerset",
+      "slug": "somerset"
+    },
+    {
+      "id": 31178,
+      "name": "Ascape",
+      "slug": "ascape"
+    }
+  ]
+}

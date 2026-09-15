@@ -1,0 +1,58 @@
+{
+  "id": 12627,
+  "name": "DIABLO",
+  "slug": "diablo",
+  "logo": "logos/diablo.svg",
+  "models": [
+    {
+      "id": 4664,
+      "name": "Diablo Performance",
+      "slug": "diablo-performance"
+    },
+    {
+      "id": 33143,
+      "name": "Demon",
+      "slug": "demon"
+    },
+    {
+      "id": 34863,
+      "name": "Custom Classic",
+      "slug": "custom-classic"
+    },
+    {
+      "id": 34894,
+      "name": "Outlaw",
+      "slug": "outlaw"
+    },
+    {
+      "id": 34895,
+      "name": "Reaper",
+      "slug": "reaper"
+    },
+    {
+      "id": 34896,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 34897,
+      "name": "Fury",
+      "slug": "fury"
+    },
+    {
+      "id": 34898,
+      "name": "Renegade",
+      "slug": "renegade"
+    },
+    {
+      "id": 36012,
+      "name": "Rokit",
+      "slug": "rokit"
+    },
+    {
+      "id": 37416,
+      "name": "Custom",
+      "slug": "custom"
+    }
+  ]
+}

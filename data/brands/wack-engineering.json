@@ -1,0 +1,13 @@
+{
+  "id": 9107,
+  "name": "WACK ENGINEERING",
+  "slug": "wack-engineering",
+  "logo": "logos/wack-engineering.svg",
+  "models": [
+    {
+      "id": 23340,
+      "name": "Wack Engineering",
+      "slug": "wack-engineering"
+    }
+  ]
+}

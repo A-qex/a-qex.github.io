@@ -1,0 +1,28 @@
+{
+  "id": 13988,
+  "name": "SIGMA",
+  "slug": "sigma",
+  "logo": "logos/sigma.svg",
+  "models": [
+    {
+      "id": 12380,
+      "name": "Sigma Metals, Inc.",
+      "slug": "sigma-metals-inc"
+    },
+    {
+      "id": 37464,
+      "name": "First Design",
+      "slug": "first-design"
+    },
+    {
+      "id": 37468,
+      "name": "Second Design",
+      "slug": "second-design"
+    },
+    {
+      "id": 37471,
+      "name": "Third Design",
+      "slug": "third-design"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": 522,
+  "name": "CATERPILLAR",
+  "slug": "caterpillar",
+  "logo": "logos/caterpillar.svg",
+  "models": [
+    {
+      "id": 2611,
+      "name": "CF7AA",
+      "slug": "cf7aa"
+    },
+    {
+      "id": 2612,
+      "name": "CZ7AA",
+      "slug": "cz7aa"
+    },
+    {
+      "id": 2614,
+      "name": "CF7AB",
+      "slug": "cf7ab"
+    },
+    {
+      "id": 2616,
+      "name": "CZ7AB",
+      "slug": "cz7ab"
+    },
+    {
+      "id": 2618,
+      "name": "CR7AA",
+      "slug": "cr7aa"
+    },
+    {
+      "id": 2620,
+      "name": "CX7AA",
+      "slug": "cx7aa"
+    },
+    {
+      "id": 2622,
+      "name": "NF1AA",
+      "slug": "nf1aa"
+    },
+    {
+      "id": 2626,
+      "name": "CF6AA",
+      "slug": "cf6aa"
+    },
+    {
+      "id": 2629,
+      "name": "CF6AB",
+      "slug": "cf6ab"
+    },
+    {
+      "id": 2631,
+      "name": "CR6AA",
+      "slug": "cr6aa"
+    },
+    {
+      "id": 2633,
+      "name": "CX6AA",
+      "slug": "cx6aa"
+    },
+    {
+      "id": 2634,
+      "name": "CZ6AA",
+      "slug": "cz6aa"
+    },
+    {
+      "id": 2635,
+      "name": "CZ6AB",
+      "slug": "cz6ab"
+    },
+    {
+      "id": 9471,
+      "name": "CZ7AR",
+      "slug": "cz7ar"
+    },
+    {
+      "id": 9472,
+      "name": "CF7AR",
+      "slug": "cf7ar"
+    },
+    {
+      "id": 9475,
+      "name": "NF1AD",
+      "slug": "nf1ad"
+    },
+    {
+      "id": 11468,
+      "name": "CZ6AR",
+      "slug": "cz6ar"
+    },
+    {
+      "id": 11471,
+      "name": "CF6AR",
+      "slug": "cf6ar"
+    },
+    {
+      "id": 12317,
+      "name": "CT660L",
+      "slug": "ct660l"
+    },
+    {
+      "id": 12328,
+      "name": "CT630S",
+      "slug": "ct630s"
+    },
+    {
+      "id": 26509,
+      "name": "Caterpillar",
+      "slug": "caterpillar"
+    }
+  ]
+}

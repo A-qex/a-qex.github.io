@@ -1,0 +1,13 @@
+{
+  "id": 10193,
+  "name": "WHITE LABEL - OTHER",
+  "slug": "white-label-other",
+  "logo": "logos/white-label-other.svg",
+  "models": [
+    {
+      "id": 26513,
+      "name": "White label - other",
+      "slug": "white-label-other"
+    }
+  ]
+}

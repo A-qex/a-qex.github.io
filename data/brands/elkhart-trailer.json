@@ -1,0 +1,13 @@
+{
+  "id": 12680,
+  "name": "ELKHART TRAILER",
+  "slug": "elkhart-trailer",
+  "logo": "logos/elkhart-trailer.svg",
+  "models": [
+    {
+      "id": 33238,
+      "name": "ELKHART TRAILER",
+      "slug": "elkhart-trailer"
+    }
+  ]
+}

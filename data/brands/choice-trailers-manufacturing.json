@@ -1,0 +1,13 @@
+{
+  "id": 2153,
+  "name": "CHOICE TRAILERS MANUFACTURING",
+  "slug": "choice-trailers-manufacturing",
+  "logo": "logos/choice-trailers-manufacturing.svg",
+  "models": [
+    {
+      "id": 5928,
+      "name": "Choice Trailers Manufacturing",
+      "slug": "choice-trailers-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": 13198,
+  "name": "DREAM FLY",
+  "slug": "dream-fly",
+  "logo": "logos/dream-fly.svg",
+  "models": [
+    {
+      "id": 35075,
+      "name": "FN-210A, FN-210AS, FN-210AA, FN-210AC, FN-210AM",
+      "slug": "fn-210a-fn-210as-fn-210aa-fn-210ac-fn-210am"
+    },
+    {
+      "id": 35076,
+      "name": "FN-200S, FN-165SM, FN-200SA, FN-200SP, FN-200SC",
+      "slug": "fn-200s-fn-165sm-fn-200sa-fn-200sp-fn-200sc"
+    },
+    {
+      "id": 35077,
+      "name": "FN-190DZ, FN-190DM, FN-190DH, FN-190DL",
+      "slug": "fn-190dz-fn-190dm-fn-190dh-fn-190dl"
+    },
+    {
+      "id": 35078,
+      "name": "FN-190CT, FN-190CS, FN-190WHL",
+      "slug": "fn-190ct-fn-190cs-fn-190whl"
+    },
+    {
+      "id": 35079,
+      "name": "FN-200DT",
+      "slug": "fn-200dt"
+    },
+    {
+      "id": 35080,
+      "name": "FN-165HT, FN-165HR, FN-180HT, FN-200HT",
+      "slug": "fn-165ht-fn-165hr-fn-180ht-fn-200ht"
+    },
+    {
+      "id": 35081,
+      "name": "FN-165TW, FN-400PG, FN-500PG",
+      "slug": "fn-165tw-fn-400pg-fn-500pg"
+    },
+    {
+      "id": 35082,
+      "name": "FN-160TT, FN-200TT, FN-180TT",
+      "slug": "fn-160tt-fn-200tt-fn-180tt"
+    },
+    {
+      "id": 35083,
+      "name": "FLAT",
+      "slug": "flat"
+    },
+    {
+      "id": 35084,
+      "name": "FN-RV1, FN-RV2, FN-RV10",
+      "slug": "fn-rv1-fn-rv2-fn-rv10"
+    },
+    {
+      "id": 35085,
+      "name": "FN-DD, FN-AT, FN-BT, FN-PT, FN-BOX, FNCAR, FN-HTT, FN-MT, FN-FT, FN-FTT, FN-CT",
+      "slug": "fn-dd-fn-at-fn-bt-fn-pt-fn-box-fncar-fn-htt-fn-mt-fn-ft-fn-ftt-fn-ct"
+    }
+  ]
+}

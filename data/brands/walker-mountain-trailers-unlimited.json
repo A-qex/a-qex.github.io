@@ -1,0 +1,13 @@
+{
+  "id": 8768,
+  "name": "WALKER MOUNTAIN TRAILERS UNLIMITED",
+  "slug": "walker-mountain-trailers-unlimited",
+  "logo": "logos/walker-mountain-trailers-unlimited.svg",
+  "models": [
+    {
+      "id": 22862,
+      "name": "Walker Mountain Trailers Unlimited",
+      "slug": "walker-mountain-trailers-unlimited"
+    }
+  ]
+}

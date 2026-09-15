@@ -1,0 +1,13 @@
+{
+  "id": 9448,
+  "name": "ELECTRIC CAR COMPANY",
+  "slug": "electric-car-company",
+  "logo": "logos/electric-car-company.svg",
+  "models": [
+    {
+      "id": 23710,
+      "name": "MI-6",
+      "slug": "mi-6"
+    }
+  ]
+}

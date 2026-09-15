@@ -1,0 +1,18 @@
+{
+  "id": 12163,
+  "name": "SWF",
+  "slug": "swf",
+  "logo": "logos/swf.svg",
+  "models": [
+    {
+      "id": 31656,
+      "name": "SWF",
+      "slug": "swf"
+    },
+    {
+      "id": 36435,
+      "name": "SWFL Trailers",
+      "slug": "swfl-trailers"
+    }
+  ]
+}

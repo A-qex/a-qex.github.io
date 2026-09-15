@@ -1,0 +1,13 @@
+{
+  "id": 3612,
+  "name": "TITAN IMPORTS",
+  "slug": "titan-imports",
+  "logo": "logos/titan-imports.svg",
+  "models": [
+    {
+      "id": 33192,
+      "name": "Titan Imports",
+      "slug": "titan-imports"
+    }
+  ]
+}

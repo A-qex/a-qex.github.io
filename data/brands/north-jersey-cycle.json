@@ -1,0 +1,13 @@
+{
+  "id": 705,
+  "name": "NORTH JERSEY CYCLE",
+  "slug": "north-jersey-cycle",
+  "logo": "logos/north-jersey-cycle.svg",
+  "models": [
+    {
+      "id": 3833,
+      "name": "North Jersey Cycle",
+      "slug": "north-jersey-cycle"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4049,
+  "name": "DELTA SCIENTIFIC CORPORATION",
+  "slug": "delta-scientific-corporation",
+  "logo": "logos/delta-scientific-corporation.svg",
+  "models": [
+    {
+      "id": 8720,
+      "name": "Delta Scientific Corporation",
+      "slug": "delta-scientific-corporation"
+    }
+  ]
+}

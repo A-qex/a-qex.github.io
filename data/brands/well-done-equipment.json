@@ -1,0 +1,13 @@
+{
+  "id": 3741,
+  "name": "WELL DONE EQUIPMENT",
+  "slug": "well-done-equipment",
+  "logo": "logos/well-done-equipment.svg",
+  "models": [
+    {
+      "id": 8209,
+      "name": "Well Done Equipment, LLC",
+      "slug": "well-done-equipment-llc"
+    }
+  ]
+}

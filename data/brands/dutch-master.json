@@ -1,0 +1,13 @@
+{
+  "id": 857,
+  "name": "DUTCH MASTER",
+  "slug": "dutch-master",
+  "logo": "logos/dutch-master.svg",
+  "models": [
+    {
+      "id": 4041,
+      "name": "Dutch Master",
+      "slug": "dutch-master"
+    }
+  ]
+}

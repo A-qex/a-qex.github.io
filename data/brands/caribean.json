@@ -1,0 +1,13 @@
+{
+  "id": 895,
+  "name": "CARIBEAN",
+  "slug": "caribean",
+  "logo": "logos/caribean.svg",
+  "models": [
+    {
+      "id": 4070,
+      "name": "Caribean",
+      "slug": "caribean"
+    }
+  ]
+}

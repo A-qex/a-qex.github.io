@@ -1,0 +1,13 @@
+{
+  "id": 13189,
+  "name": "REANSOL",
+  "slug": "reansol",
+  "logo": "logos/reansol.svg",
+  "models": [
+    {
+      "id": 35021,
+      "name": "Reansol",
+      "slug": "reansol"
+    }
+  ]
+}

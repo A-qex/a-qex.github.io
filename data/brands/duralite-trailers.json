@@ -1,0 +1,13 @@
+{
+  "id": 854,
+  "name": "DURALITE TRAILERS",
+  "slug": "duralite-trailers",
+  "logo": "logos/duralite-trailers.svg",
+  "models": [
+    {
+      "id": 4038,
+      "name": "Duralite Trailers",
+      "slug": "duralite-trailers"
+    }
+  ]
+}

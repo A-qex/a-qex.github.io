@@ -1,0 +1,43 @@
+{
+  "id": 11072,
+  "name": "SONDORS",
+  "slug": "sondors",
+  "logo": "logos/sondors.svg",
+  "models": [
+    {
+      "id": 28974,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 28975,
+      "name": "MetaCycle X",
+      "slug": "metacycle-x"
+    },
+    {
+      "id": 29554,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31754,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31759,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31765,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    },
+    {
+      "id": 31770,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    }
+  ]
+}

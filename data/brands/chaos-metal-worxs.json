@@ -1,0 +1,13 @@
+{
+  "id": 9876,
+  "name": "CHAOS METAL WORXS",
+  "slug": "chaos-metal-worxs",
+  "logo": "logos/chaos-metal-worxs.svg",
+  "models": [
+    {
+      "id": 25401,
+      "name": "Chaos Metal Worxs",
+      "slug": "chaos-metal-worxs"
+    }
+  ]
+}

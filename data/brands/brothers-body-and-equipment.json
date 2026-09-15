@@ -1,0 +1,13 @@
+{
+  "id": 1767,
+  "name": "BROTHERS BODY AND EQUIPMENT",
+  "slug": "brothers-body-and-equipment",
+  "logo": "logos/brothers-body-and-equipment.svg",
+  "models": [
+    {
+      "id": 5202,
+      "name": "Brothers Body and Equipment",
+      "slug": "brothers-body-and-equipment"
+    }
+  ]
+}

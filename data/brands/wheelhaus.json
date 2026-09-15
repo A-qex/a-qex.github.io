@@ -1,0 +1,18 @@
+{
+  "id": 3802,
+  "name": "WHEELHAUS",
+  "slug": "wheelhaus",
+  "logo": "logos/wheelhaus.svg",
+  "models": [
+    {
+      "id": 8300,
+      "name": "Wheelhaus Trailer",
+      "slug": "wheelhaus-trailer"
+    },
+    {
+      "id": 19280,
+      "name": "Wheelhaus RV",
+      "slug": "wheelhaus-rv"
+    }
+  ]
+}

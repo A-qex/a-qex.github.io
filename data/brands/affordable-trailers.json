@@ -1,0 +1,13 @@
+{
+  "id": 10240,
+  "name": "AFFORDABLE TRAILERS",
+  "slug": "affordable-trailers",
+  "logo": "logos/affordable-trailers.svg",
+  "models": [
+    {
+      "id": 26910,
+      "name": "Affordable Trailers",
+      "slug": "affordable-trailers"
+    }
+  ]
+}

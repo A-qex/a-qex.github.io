@@ -1,0 +1,18 @@
+{
+  "id": 13616,
+  "name": "ACS",
+  "slug": "acs",
+  "logo": "logos/acs.svg",
+  "models": [
+    {
+      "id": 22205,
+      "name": "Amacsa",
+      "slug": "amacsa"
+    },
+    {
+      "id": 36285,
+      "name": "ACS",
+      "slug": "acs"
+    }
+  ]
+}

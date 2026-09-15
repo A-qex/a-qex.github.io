@@ -1,0 +1,28 @@
+{
+  "id": 7467,
+  "name": "CUSTOM METAL PROJECTS",
+  "slug": "custom-metal-projects",
+  "logo": "logos/custom-metal-projects.svg",
+  "models": [
+    {
+      "id": 20275,
+      "name": "150",
+      "slug": "150"
+    },
+    {
+      "id": 20276,
+      "name": "250",
+      "slug": "250"
+    },
+    {
+      "id": 20277,
+      "name": "500",
+      "slug": "500"
+    },
+    {
+      "id": 20278,
+      "name": "Custom build",
+      "slug": "custom-build"
+    }
+  ]
+}

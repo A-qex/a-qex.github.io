@@ -1,0 +1,23 @@
+{
+  "id": 8191,
+  "name": "BRAUN",
+  "slug": "braun",
+  "logo": "logos/braun.svg",
+  "models": [
+    {
+      "id": 5684,
+      "name": "Braun Northwest",
+      "slug": "braun-northwest"
+    },
+    {
+      "id": 21847,
+      "name": "Braun",
+      "slug": "braun"
+    },
+    {
+      "id": 27847,
+      "name": "New Braunfels Trailer Company",
+      "slug": "new-braunfels-trailer-company"
+    }
+  ]
+}

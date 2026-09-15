@@ -1,0 +1,13 @@
+{
+  "id": 3391,
+  "name": "RAMP CHAMP",
+  "slug": "ramp-champ",
+  "logo": "logos/ramp-champ.svg",
+  "models": [
+    {
+      "id": 7678,
+      "name": "Ramp Champ",
+      "slug": "ramp-champ"
+    }
+  ]
+}

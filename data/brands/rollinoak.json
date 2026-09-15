@@ -1,0 +1,13 @@
+{
+  "id": 3193,
+  "name": "ROLLINOAK",
+  "slug": "rollinoak",
+  "logo": "logos/rollinoak.svg",
+  "models": [
+    {
+      "id": 7294,
+      "name": "Rollinoak, LLC",
+      "slug": "rollinoak-llc"
+    }
+  ]
+}

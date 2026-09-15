@@ -1,0 +1,13 @@
+{
+  "id": 9708,
+  "name": "THE DOG HOUSE",
+  "slug": "the-dog-house",
+  "logo": "logos/the-dog-house.svg",
+  "models": [
+    {
+      "id": 24862,
+      "name": "The Dog House",
+      "slug": "the-dog-house"
+    }
+  ]
+}

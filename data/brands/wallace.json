@@ -1,0 +1,18 @@
+{
+  "id": 11815,
+  "name": "WALLACE",
+  "slug": "wallace",
+  "logo": "logos/wallace.svg",
+  "models": [
+    {
+      "id": 7885,
+      "name": "Wallace Lowboys, Inc.",
+      "slug": "wallace-lowboys-inc"
+    },
+    {
+      "id": 30543,
+      "name": "WALLACE",
+      "slug": "wallace"
+    }
+  ]
+}

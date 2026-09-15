@@ -1,0 +1,13 @@
+{
+  "id": 10736,
+  "name": "TRAILERS4TWO LLC",
+  "slug": "trailers4two-llc",
+  "logo": "logos/trailers4two-llc.svg",
+  "models": [
+    {
+      "id": 28181,
+      "name": "Trailers4Two LLC",
+      "slug": "trailers4two-llc"
+    }
+  ]
+}

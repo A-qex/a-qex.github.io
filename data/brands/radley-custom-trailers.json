@@ -1,0 +1,13 @@
+{
+  "id": 7231,
+  "name": "RADLEY CUSTOM TRAILERS",
+  "slug": "radley-custom-trailers",
+  "logo": "logos/radley-custom-trailers.svg",
+  "models": [
+    {
+      "id": 19552,
+      "name": "Radley Custom Trailers",
+      "slug": "radley-custom-trailers"
+    }
+  ]
+}

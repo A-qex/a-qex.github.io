@@ -1,0 +1,13 @@
+{
+  "id": 5090,
+  "name": "SOONER TRAILER MFG",
+  "slug": "sooner-trailer-mfg",
+  "logo": "logos/sooner-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 12652,
+      "name": "Sooner Trailer Mfg",
+      "slug": "sooner-trailer-mfg"
+    }
+  ]
+}

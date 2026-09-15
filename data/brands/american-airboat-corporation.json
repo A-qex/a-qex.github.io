@@ -1,0 +1,13 @@
+{
+  "id": 1517,
+  "name": "AMERICAN AIRBOAT CORPORATION",
+  "slug": "american-airboat-corporation",
+  "logo": "logos/american-airboat-corporation.svg",
+  "models": [
+    {
+      "id": 4909,
+      "name": "American Airboat Corporation",
+      "slug": "american-airboat-corporation"
+    }
+  ]
+}

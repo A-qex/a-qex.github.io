@@ -1,0 +1,13 @@
+{
+  "id": 13134,
+  "name": "OVERLAND VEHICLE SYSTEMS",
+  "slug": "overland-vehicle-systems",
+  "logo": "logos/overland-vehicle-systems.svg",
+  "models": [
+    {
+      "id": 34810,
+      "name": "OVERLAND VEHICLE SYSTEMS",
+      "slug": "overland-vehicle-systems"
+    }
+  ]
+}

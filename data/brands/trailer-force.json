@@ -1,0 +1,18 @@
+{
+  "id": 7880,
+  "name": "TRAILER FORCE",
+  "slug": "trailer-force",
+  "logo": "logos/trailer-force.svg",
+  "models": [
+    {
+      "id": 21107,
+      "name": "Standard Open Trailer",
+      "slug": "standard-open-trailer"
+    },
+    {
+      "id": 21108,
+      "name": "Enclosed Trailer",
+      "slug": "enclosed-trailer"
+    }
+  ]
+}

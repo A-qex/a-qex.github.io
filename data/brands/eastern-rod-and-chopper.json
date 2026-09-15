@@ -1,0 +1,13 @@
+{
+  "id": 1366,
+  "name": "EASTERN ROD AND CHOPPER",
+  "slug": "eastern-rod-and-chopper",
+  "logo": "logos/eastern-rod-and-chopper.svg",
+  "models": [
+    {
+      "id": 4707,
+      "name": "Eastern Rod and Chopper",
+      "slug": "eastern-rod-and-chopper"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7629,
+  "name": "DEMON MOTORCYCLE COMPANY",
+  "slug": "demon-motorcycle-company",
+  "logo": "logos/demon-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 20569,
+      "name": "Demon Motorcycle",
+      "slug": "demon-motorcycle"
+    }
+  ]
+}

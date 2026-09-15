@@ -1,0 +1,13 @@
+{
+  "id": 8916,
+  "name": "TRAM POWER CAR",
+  "slug": "tram-power-car",
+  "logo": "logos/tram-power-car.svg",
+  "models": [
+    {
+      "id": 23033,
+      "name": "Tram Power Car",
+      "slug": "tram-power-car"
+    }
+  ]
+}

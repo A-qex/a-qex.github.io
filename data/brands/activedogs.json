@@ -1,0 +1,13 @@
+{
+  "id": 11323,
+  "name": "ACTIVEDOGS",
+  "slug": "activedogs",
+  "logo": "logos/activedogs.svg",
+  "models": [
+    {
+      "id": 29387,
+      "name": "ACTIVEDOGS",
+      "slug": "activedogs"
+    }
+  ]
+}

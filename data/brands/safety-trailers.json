@@ -1,0 +1,13 @@
+{
+  "id": 3336,
+  "name": "SAFETY TRAILERS",
+  "slug": "safety-trailers",
+  "logo": "logos/safety-trailers.svg",
+  "models": [
+    {
+      "id": 7528,
+      "name": "Safety Trailers",
+      "slug": "safety-trailers"
+    }
+  ]
+}

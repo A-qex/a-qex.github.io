@@ -1,0 +1,128 @@
+{
+  "id": 3860,
+  "name": "TMC",
+  "slug": "tmc",
+  "logo": "logos/tmc.svg",
+  "models": [
+    {
+      "id": 8017,
+      "name": "TMC",
+      "slug": "tmc"
+    },
+    {
+      "id": 8405,
+      "name": "MC-9 Intercity",
+      "slug": "mc-9-intercity"
+    },
+    {
+      "id": 8410,
+      "name": "102A2",
+      "slug": "102a2"
+    },
+    {
+      "id": 8411,
+      "name": "102B3",
+      "slug": "102b3"
+    },
+    {
+      "id": 8414,
+      "name": "96B3",
+      "slug": "96b3"
+    },
+    {
+      "id": 8415,
+      "name": "96A2",
+      "slug": "96a2"
+    },
+    {
+      "id": 9197,
+      "name": "TMC Design",
+      "slug": "tmc-design"
+    },
+    {
+      "id": 9933,
+      "name": "TMCO Inc.",
+      "slug": "tmco-inc"
+    },
+    {
+      "id": 15644,
+      "name": "MC-9",
+      "slug": "mc-9"
+    },
+    {
+      "id": 15645,
+      "name": "T-30",
+      "slug": "t-30"
+    },
+    {
+      "id": 15646,
+      "name": "96A3",
+      "slug": "96a3"
+    },
+    {
+      "id": 15647,
+      "name": "102A3",
+      "slug": "102a3"
+    },
+    {
+      "id": 20986,
+      "name": "102C3",
+      "slug": "102c3"
+    },
+    {
+      "id": 20987,
+      "name": "T806",
+      "slug": "t806"
+    },
+    {
+      "id": 20989,
+      "name": "T802",
+      "slug": "t802"
+    },
+    {
+      "id": 20990,
+      "name": "T706",
+      "slug": "t706"
+    },
+    {
+      "id": 20992,
+      "name": "Highway Long Haul",
+      "slug": "highway-long-haul"
+    },
+    {
+      "id": 22930,
+      "name": "TMC Trailers, LLC",
+      "slug": "tmc-trailers-llc"
+    },
+    {
+      "id": 24075,
+      "name": "T80608",
+      "slug": "t80608"
+    },
+    {
+      "id": 24076,
+      "name": "T70206",
+      "slug": "t70206"
+    },
+    {
+      "id": 24077,
+      "name": "T80208",
+      "slug": "t80208"
+    },
+    {
+      "id": 24078,
+      "name": "T70608",
+      "slug": "t70608"
+    },
+    {
+      "id": 24079,
+      "name": "T70208",
+      "slug": "t70208"
+    },
+    {
+      "id": 24207,
+      "name": "96AP3",
+      "slug": "96ap3"
+    }
+  ]
+}

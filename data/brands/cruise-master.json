@@ -1,0 +1,13 @@
+{
+  "id": 8461,
+  "name": "CRUISE MASTER",
+  "slug": "cruise-master",
+  "logo": "logos/cruise-master.svg",
+  "models": [
+    {
+      "id": 22394,
+      "name": "Cruise Master",
+      "slug": "cruise-master"
+    }
+  ]
+}

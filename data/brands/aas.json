@@ -1,0 +1,48 @@
+{
+  "id": 1288,
+  "name": "AAS",
+  "slug": "aas",
+  "logo": "logos/aas.svg",
+  "models": [
+    {
+      "id": 4613,
+      "name": "Trophy Edition",
+      "slug": "trophy-edition"
+    },
+    {
+      "id": 4614,
+      "name": "Sport Edition",
+      "slug": "sport-edition"
+    },
+    {
+      "id": 4615,
+      "name": "Performance Edition",
+      "slug": "performance-edition"
+    },
+    {
+      "id": 4616,
+      "name": "Race Edition",
+      "slug": "race-edition"
+    },
+    {
+      "id": 4617,
+      "name": "Euro Edition",
+      "slug": "euro-edition"
+    },
+    {
+      "id": 4618,
+      "name": "Gt Malan",
+      "slug": "gt-malan"
+    },
+    {
+      "id": 5591,
+      "name": "Kaase Trailers, LLC.",
+      "slug": "kaase-trailers-llc"
+    },
+    {
+      "id": 5695,
+      "name": "Cary Faas Racing dba Cfrinc",
+      "slug": "cary-faas-racing-dba-cfrinc"
+    }
+  ]
+}

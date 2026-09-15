@@ -1,0 +1,133 @@
+{
+  "id": 5773,
+  "name": "BOOM",
+  "slug": "boom",
+  "logo": "logos/boom.svg",
+  "models": [
+    {
+      "id": 11758,
+      "name": "Boomer",
+      "slug": "boomer"
+    },
+    {
+      "id": 12009,
+      "name": "Boom Trikes",
+      "slug": "boom-trikes"
+    },
+    {
+      "id": 15092,
+      "name": "1 line",
+      "slug": "1-line"
+    },
+    {
+      "id": 15094,
+      "name": "2 lines",
+      "slug": "2-lines"
+    },
+    {
+      "id": 15096,
+      "name": "3 lines",
+      "slug": "3-lines"
+    },
+    {
+      "id": 15098,
+      "name": "4 lines",
+      "slug": "4-lines"
+    },
+    {
+      "id": 15100,
+      "name": "5 lines",
+      "slug": "5-lines"
+    },
+    {
+      "id": 15102,
+      "name": "6 lines",
+      "slug": "6-lines"
+    },
+    {
+      "id": 15104,
+      "name": "7 lines",
+      "slug": "7-lines"
+    },
+    {
+      "id": 15106,
+      "name": "8 lines",
+      "slug": "8-lines"
+    },
+    {
+      "id": 15108,
+      "name": "9 lines",
+      "slug": "9-lines"
+    },
+    {
+      "id": 15110,
+      "name": "10 lines",
+      "slug": "10-lines"
+    },
+    {
+      "id": 15112,
+      "name": "11 lines",
+      "slug": "11-lines"
+    },
+    {
+      "id": 15114,
+      "name": "12 lines",
+      "slug": "12-lines"
+    },
+    {
+      "id": 15116,
+      "name": "13 lines",
+      "slug": "13-lines"
+    },
+    {
+      "id": 15118,
+      "name": "14 lines",
+      "slug": "14-lines"
+    },
+    {
+      "id": 15120,
+      "name": "15 lines",
+      "slug": "15-lines"
+    },
+    {
+      "id": 15122,
+      "name": "16 lines",
+      "slug": "16-lines"
+    },
+    {
+      "id": 25446,
+      "name": "SL2/SL2H - Boom Mustang",
+      "slug": "sl2-sl2h-boom-mustang"
+    },
+    {
+      "id": 36692,
+      "name": "BOM200T",
+      "slug": "bom200t"
+    },
+    {
+      "id": 36693,
+      "name": "BOM250",
+      "slug": "bom250"
+    },
+    {
+      "id": 36694,
+      "name": "BOM150T",
+      "slug": "bom150t"
+    },
+    {
+      "id": 36695,
+      "name": "BOM125",
+      "slug": "bom125"
+    },
+    {
+      "id": 36696,
+      "name": "BOM50QT",
+      "slug": "bom50qt"
+    },
+    {
+      "id": 36956,
+      "name": "Boomerang Marine Trailers",
+      "slug": "boomerang-marine-trailers"
+    }
+  ]
+}

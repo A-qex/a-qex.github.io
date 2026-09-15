@@ -1,0 +1,13 @@
+{
+  "id": 4447,
+  "name": "WILKENS MANUFACTURING",
+  "slug": "wilkens-manufacturing",
+  "logo": "logos/wilkens-manufacturing.svg",
+  "models": [
+    {
+      "id": 9273,
+      "name": "Wilkens Manufacturing",
+      "slug": "wilkens-manufacturing"
+    }
+  ]
+}

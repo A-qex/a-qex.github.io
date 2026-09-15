@@ -1,0 +1,33 @@
+{
+  "id": 11088,
+  "name": "BULLET",
+  "slug": "bullet",
+  "logo": "logos/bullet.svg",
+  "models": [
+    {
+      "id": 4385,
+      "name": "Bulletproof Trailers",
+      "slug": "bulletproof-trailers"
+    },
+    {
+      "id": 12666,
+      "name": "Fun Machine",
+      "slug": "fun-machine"
+    },
+    {
+      "id": 12667,
+      "name": "Bullet",
+      "slug": "bullet"
+    },
+    {
+      "id": 27745,
+      "name": "SILVER BULLET MFG.",
+      "slug": "silver-bullet-mfg"
+    },
+    {
+      "id": 28922,
+      "name": "Bullet",
+      "slug": "bullet"
+    }
+  ]
+}

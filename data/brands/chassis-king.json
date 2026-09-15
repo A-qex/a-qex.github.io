@@ -1,0 +1,13 @@
+{
+  "id": 13167,
+  "name": "CHASSIS KING",
+  "slug": "chassis-king",
+  "logo": "logos/chassis-king.svg",
+  "models": [
+    {
+      "id": 34885,
+      "name": "Chassis King",
+      "slug": "chassis-king"
+    }
+  ]
+}

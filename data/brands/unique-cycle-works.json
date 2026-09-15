@@ -1,0 +1,13 @@
+{
+  "id": 4421,
+  "name": "UNIQUE CYCLE WORKS",
+  "slug": "unique-cycle-works",
+  "logo": "logos/unique-cycle-works.svg",
+  "models": [
+    {
+      "id": 9248,
+      "name": "Unique Cycle Works Inc.",
+      "slug": "unique-cycle-works-inc"
+    }
+  ]
+}

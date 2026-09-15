@@ -1,0 +1,13 @@
+{
+  "id": 2867,
+  "name": "SOUTH SIDE KUSTOMS",
+  "slug": "south-side-kustoms",
+  "logo": "logos/south-side-kustoms.svg",
+  "models": [
+    {
+      "id": 6820,
+      "name": "South Side Kustoms",
+      "slug": "south-side-kustoms"
+    }
+  ]
+}

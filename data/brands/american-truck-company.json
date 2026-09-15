@@ -1,0 +1,23 @@
+{
+  "id": 8853,
+  "name": "AMERICAN TRUCK COMPANY",
+  "slug": "american-truck-company",
+  "logo": "logos/american-truck-company.svg",
+  "models": [
+    {
+      "id": 22957,
+      "name": "Crew Cab",
+      "slug": "crew-cab"
+    },
+    {
+      "id": 26584,
+      "name": "Extended Cab",
+      "slug": "extended-cab"
+    },
+    {
+      "id": 26585,
+      "name": "Standard Cab",
+      "slug": "standard-cab"
+    }
+  ]
+}

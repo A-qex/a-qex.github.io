@@ -1,0 +1,13 @@
+{
+  "id": 14031,
+  "name": "THOMPSON TRAILERS",
+  "slug": "thompson-trailers",
+  "logo": "logos/thompson-trailers.svg",
+  "models": [
+    {
+      "id": 37648,
+      "name": "Thompson Trailers",
+      "slug": "thompson-trailers"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": 4535,
+  "name": "YONGFU",
+  "slug": "yongfu",
+  "logo": "logos/yongfu.svg",
+  "models": [
+    {
+      "id": 9635,
+      "name": "YN50QT / YN125 / YN150T / YN250T / YN300 etc.",
+      "slug": "yn50qt-yn125-yn150t-yn250t-yn300-etc"
+    },
+    {
+      "id": 9671,
+      "name": "YN50QT-2 / YN125-2 / YN150T-2 / YN250T-2 / YN300-2 etc.",
+      "slug": "yn50qt-2-yn125-2-yn150t-2-yn250t-2-yn300-2-etc"
+    },
+    {
+      "id": 9672,
+      "name": "YN50QT-3 / YN125-3 / YN150T-3 / YN250T-3 / YN300-3 etc.",
+      "slug": "yn50qt-3-yn125-3-yn150t-3-yn250t-3-yn300-3-etc"
+    },
+    {
+      "id": 9673,
+      "name": "YN50QT-4 / YN125-4 / YN150T-4 / YN250T-4 / YN300-4 etc.",
+      "slug": "yn50qt-4-yn125-4-yn150t-4-yn250t-4-yn300-4-etc"
+    },
+    {
+      "id": 9674,
+      "name": "YN50QT-5 / YN125-5 / YN150T-5 / YN250T-5 / YN300-5 etc.",
+      "slug": "yn50qt-5-yn125-5-yn150t-5-yn250t-5-yn300-5-etc"
+    },
+    {
+      "id": 9675,
+      "name": "YN50QT-6 / YN125-6 / YN150T-6 / YN250T-6 / YN300-6 etc.",
+      "slug": "yn50qt-6-yn125-6-yn150t-6-yn250t-6-yn300-6-etc"
+    },
+    {
+      "id": 9676,
+      "name": "YN50QT-7 / YN125-7 / YN150T-7 / YN250T-7 / YN300-7 etc.",
+      "slug": "yn50qt-7-yn125-7-yn150t-7-yn250t-7-yn300-7-etc"
+    },
+    {
+      "id": 9677,
+      "name": "YN50QT-8 / YN125-8 / YN150T-8 / YN250T-8 / YN300-8 etc.",
+      "slug": "yn50qt-8-yn125-8-yn150t-8-yn250t-8-yn300-8-etc"
+    },
+    {
+      "id": 9678,
+      "name": "YN50QT-10 / YN125-10 / YN150T-10 / YN250T-10 / YN300-10 etc.",
+      "slug": "yn50qt-10-yn125-10-yn150t-10-yn250t-10-yn300-10-etc"
+    },
+    {
+      "id": 9679,
+      "name": "YN50QT-12 / YN125-12 / YN150T-12 / YN250T-12 / YN300-12 etc.",
+      "slug": "yn50qt-12-yn125-12-yn150t-12-yn250t-12-yn300-12-etc"
+    },
+    {
+      "id": 9680,
+      "name": "YN50QT-16 / YN125-16 / YN150T-16 / YN250T-16 / YN300-16 etc.",
+      "slug": "yn50qt-16-yn125-16-yn150t-16-yn250t-16-yn300-16-etc"
+    },
+    {
+      "id": 9681,
+      "name": "YN50QT-19 / YN125-19 / YN150T-19 / YN250T-19 / YN300-19 etc.",
+      "slug": "yn50qt-19-yn125-19-yn150t-19-yn250t-19-yn300-19-etc"
+    },
+    {
+      "id": 9682,
+      "name": "YN50QT-21 / YN125-21 / YN150T-21 / YN250T-21 / YN300-21 etc.",
+      "slug": "yn50qt-21-yn125-21-yn150t-21-yn250t-21-yn300-21-etc"
+    },
+    {
+      "id": 9683,
+      "name": "YN50QT-28 / YN125-28 / YN150T-28 / YN250T-28 / YN300-28 etc.",
+      "slug": "yn50qt-28-yn125-28-yn150t-28-yn250t-28-yn300-28-etc"
+    },
+    {
+      "id": 9684,
+      "name": "YN50QT-29 / YN125-29 / YN150T-29 / YN250T-29 / YN300-29 etc.",
+      "slug": "yn50qt-29-yn125-29-yn150t-29-yn250t-29-yn300-29-etc"
+    },
+    {
+      "id": 9685,
+      "name": "YN50QT-30 / YN125-30 / YN150T-30 / YN250T-30 / YN300-30 etc.",
+      "slug": "yn50qt-30-yn125-30-yn150t-30-yn250t-30-yn300-30-etc"
+    },
+    {
+      "id": 9686,
+      "name": "YN50QT-2A / YN125-2A / YN150T-2A / YN250T-2A / YN300-2A etc.",
+      "slug": "yn50qt-2a-yn125-2a-yn150t-2a-yn250t-2a-yn300-2a-etc"
+    },
+    {
+      "id": 9687,
+      "name": "YN350S / YN350L to YN8000S / YN8000L",
+      "slug": "yn350s-yn350l-to-yn8000s-yn8000l"
+    },
+    {
+      "id": 9688,
+      "name": "YN350S-2 / YN350L-2 to YN8000S-2 / YN8000L-2",
+      "slug": "yn350s-2-yn350l-2-to-yn8000s-2-yn8000l-2"
+    },
+    {
+      "id": 9689,
+      "name": "YN350S-3 / YN350L-3 to YN8000S-3 / YN8000L-3",
+      "slug": "yn350s-3-yn350l-3-to-yn8000s-3-yn8000l-3"
+    },
+    {
+      "id": 9690,
+      "name": "YN350S-4 / YN350L-4 to YN8000S-4 / YN8000L-4",
+      "slug": "yn350s-4-yn350l-4-to-yn8000s-4-yn8000l-4"
+    },
+    {
+      "id": 9691,
+      "name": "YN350S-5 / YN350L-5 to YN8000S-5 / YN8000L-5",
+      "slug": "yn350s-5-yn350l-5-to-yn8000s-5-yn8000l-5"
+    },
+    {
+      "id": 9692,
+      "name": "YN350S-6 / YN350L-6 to YN8000S-6 / YN8000L-6",
+      "slug": "yn350s-6-yn350l-6-to-yn8000s-6-yn8000l-6"
+    },
+    {
+      "id": 9693,
+      "name": "YN350S-7 / YN350L-7 to YN8000S-7 / YN8000L-7",
+      "slug": "yn350s-7-yn350l-7-to-yn8000s-7-yn8000l-7"
+    },
+    {
+      "id": 9694,
+      "name": "YN350S-8 / YN350L-8 to YN8000S-8 / YN8000L-8",
+      "slug": "yn350s-8-yn350l-8-to-yn8000s-8-yn8000l-8"
+    },
+    {
+      "id": 9695,
+      "name": "YN350S-10 / YN350L-10 to YN8000S-10 / YN8000L-10",
+      "slug": "yn350s-10-yn350l-10-to-yn8000s-10-yn8000l-10"
+    },
+    {
+      "id": 9696,
+      "name": "YN350S-12 / YN350L-12 to YN8000S-12 / YN8000L-12",
+      "slug": "yn350s-12-yn350l-12-to-yn8000s-12-yn8000l-12"
+    },
+    {
+      "id": 9697,
+      "name": "YN350S-16 / YN350L-16 to YN8000S-16 / YN8000L-16",
+      "slug": "yn350s-16-yn350l-16-to-yn8000s-16-yn8000l-16"
+    },
+    {
+      "id": 9698,
+      "name": "YN350S-19 / YN350L-19 to YN8000S-19 / YN8000L-19",
+      "slug": "yn350s-19-yn350l-19-to-yn8000s-19-yn8000l-19"
+    },
+    {
+      "id": 9699,
+      "name": "YN350S-21 / YN350L-21 to YN8000S-21 / YN8000L-21",
+      "slug": "yn350s-21-yn350l-21-to-yn8000s-21-yn8000l-21"
+    },
+    {
+      "id": 9700,
+      "name": "YN350S-28 / YN350L-28 to YN8000S-28 / YN8000L-28",
+      "slug": "yn350s-28-yn350l-28-to-yn8000s-28-yn8000l-28"
+    },
+    {
+      "id": 9701,
+      "name": "YN350S-29 / YN350L-29 to YN8000S-29 / YN8000L-29",
+      "slug": "yn350s-29-yn350l-29-to-yn8000s-29-yn8000l-29"
+    },
+    {
+      "id": 9702,
+      "name": "YN350S-30 / YN350L-30 to YN8000S-30 / YN8000L-30",
+      "slug": "yn350s-30-yn350l-30-to-yn8000s-30-yn8000l-30"
+    },
+    {
+      "id": 11472,
+      "name": "YN50QT-9 / YN150T-9 / YN250T-9 / YN125-9 / YN300-9",
+      "slug": "yn50qt-9-yn150t-9-yn250t-9-yn125-9-yn300-9"
+    },
+    {
+      "id": 11473,
+      "name": "YN50QT-11 / YN150T-11 / YN250T-11 / YN125-11 / YN300-11",
+      "slug": "yn50qt-11-yn150t-11-yn250t-11-yn125-11-yn300-11"
+    },
+    {
+      "id": 30478,
+      "name": "YN50QT; YN150T; YN250T",
+      "slug": "yn50qt-yn150t-yn250t"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": 8292,
+  "name": "TRIPLE E INDUSTRIES",
+  "slug": "triple-e-industries",
+  "logo": "logos/triple-e-industries.svg",
+  "models": [
+    {
+      "id": 22063,
+      "name": "Steel Grain Trailer",
+      "slug": "steel-grain-trailer"
+    },
+    {
+      "id": 22064,
+      "name": "Double Drop",
+      "slug": "double-drop"
+    },
+    {
+      "id": 22065,
+      "name": "Platform - 600 Model",
+      "slug": "platform-600-model"
+    },
+    {
+      "id": 22068,
+      "name": "Platform -800 Model",
+      "slug": "platform-800-model"
+    },
+    {
+      "id": 22069,
+      "name": "Platform - 900 Model",
+      "slug": "platform-900-model"
+    },
+    {
+      "id": 22071,
+      "name": "Drop Deck",
+      "slug": "drop-deck"
+    },
+    {
+      "id": 22074,
+      "name": "Hopper Grain Trailer",
+      "slug": "hopper-grain-trailer"
+    },
+    {
+      "id": 22076,
+      "name": "Container Chassis",
+      "slug": "container-chassis"
+    },
+    {
+      "id": 22077,
+      "name": "Platform",
+      "slug": "platform"
+    },
+    {
+      "id": 22078,
+      "name": "Lead Platform Trailer",
+      "slug": "lead-platform-trailer"
+    },
+    {
+      "id": 22079,
+      "name": "Platform 500 Model",
+      "slug": "platform-500-model"
+    },
+    {
+      "id": 22080,
+      "name": "Hopper Trailer",
+      "slug": "hopper-trailer"
+    },
+    {
+      "id": 22081,
+      "name": "Single Drop",
+      "slug": "single-drop"
+    },
+    {
+      "id": 28282,
+      "name": "Dry Bulk Hopper in Aluminum",
+      "slug": "dry-bulk-hopper-in-aluminum"
+    }
+  ]
+}

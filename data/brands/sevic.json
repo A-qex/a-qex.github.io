@@ -1,0 +1,18 @@
+{
+  "id": 13250,
+  "name": "SEVIC",
+  "slug": "sevic",
+  "logo": "logos/sevic.svg",
+  "models": [
+    {
+      "id": 35174,
+      "name": "NXT1",
+      "slug": "nxt1"
+    },
+    {
+      "id": 35175,
+      "name": "NXT2",
+      "slug": "nxt2"
+    }
+  ]
+}

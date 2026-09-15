@@ -1,0 +1,13 @@
+{
+  "id": 2812,
+  "name": "RICHWAY INDUSTRIES",
+  "slug": "richway-industries",
+  "logo": "logos/richway-industries.svg",
+  "models": [
+    {
+      "id": 6753,
+      "name": "Richway Industries",
+      "slug": "richway-industries"
+    }
+  ]
+}

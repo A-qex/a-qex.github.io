@@ -1,0 +1,18 @@
+{
+  "id": 13582,
+  "name": "BOTERO",
+  "slug": "botero",
+  "logo": "logos/botero.svg",
+  "models": [
+    {
+      "id": 30389,
+      "name": "Botero Carts",
+      "slug": "botero-carts"
+    },
+    {
+      "id": 36126,
+      "name": "Botero",
+      "slug": "botero"
+    }
+  ]
+}

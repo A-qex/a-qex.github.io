@@ -1,0 +1,13 @@
+{
+  "id": 1275,
+  "name": "BITTER END - OLD SCHOOL CHOPPERS",
+  "slug": "bitter-end-old-school-choppers",
+  "logo": "logos/bitter-end-old-school-choppers.svg",
+  "models": [
+    {
+      "id": 5126,
+      "name": "Bitter End - Old School Choppers",
+      "slug": "bitter-end-old-school-choppers"
+    }
+  ]
+}

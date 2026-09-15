@@ -1,0 +1,13 @@
+{
+  "id": 11476,
+  "name": "ZERBE MFG",
+  "slug": "zerbe-mfg",
+  "logo": "logos/zerbe-mfg.svg",
+  "models": [
+    {
+      "id": 29688,
+      "name": "Zerbe Mfg",
+      "slug": "zerbe-mfg"
+    }
+  ]
+}

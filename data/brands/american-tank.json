@@ -1,0 +1,18 @@
+{
+  "id": 10718,
+  "name": "AMERICAN TANK",
+  "slug": "american-tank",
+  "logo": "logos/american-tank.svg",
+  "models": [
+    {
+      "id": 9864,
+      "name": "North American Tank LLC",
+      "slug": "north-american-tank-llc"
+    },
+    {
+      "id": 28160,
+      "name": "American Tank",
+      "slug": "american-tank"
+    }
+  ]
+}

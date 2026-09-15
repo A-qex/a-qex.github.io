@@ -1,0 +1,18 @@
+{
+  "id": 3928,
+  "name": "BEYOND EXTREME, LLC DBA EXTREME CYCLE WORKS",
+  "slug": "beyond-extreme-llc-dba-extreme-cycle-works",
+  "logo": "logos/beyond-extreme-llc-dba-extreme-cycle-works.svg",
+  "models": [
+    {
+      "id": 11281,
+      "name": "Scorpion",
+      "slug": "scorpion"
+    },
+    {
+      "id": 11282,
+      "name": "Venom",
+      "slug": "venom"
+    }
+  ]
+}

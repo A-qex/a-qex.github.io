@@ -1,0 +1,13 @@
+{
+  "id": 12054,
+  "name": "ARCTIC BLAST",
+  "slug": "arctic-blast",
+  "logo": "logos/arctic-blast.svg",
+  "models": [
+    {
+      "id": 31350,
+      "name": "Arctic Blast",
+      "slug": "arctic-blast"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 5777,
+  "name": "COLLINS",
+  "slug": "collins",
+  "logo": "logos/collins.svg",
+  "models": [
+    {
+      "id": 2856,
+      "name": "Collins Welding",
+      "slug": "collins-welding"
+    },
+    {
+      "id": 15133,
+      "name": "Custom Pumper",
+      "slug": "custom-pumper"
+    },
+    {
+      "id": 19596,
+      "name": "E.A. Collins and Sons",
+      "slug": "e-a-collins-and-sons"
+    },
+    {
+      "id": 20535,
+      "name": "Collins Trailers",
+      "slug": "collins-trailers"
+    },
+    {
+      "id": 26148,
+      "name": "Cab-Chassis",
+      "slug": "cab-chassis"
+    }
+  ]
+}

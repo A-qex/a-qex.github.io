@@ -1,0 +1,13 @@
+{
+  "id": 11777,
+  "name": "BRANDS BUILT",
+  "slug": "brands-built",
+  "logo": "logos/brands-built.svg",
+  "models": [
+    {
+      "id": 30419,
+      "name": "Brands Built",
+      "slug": "brands-built"
+    }
+  ]
+}

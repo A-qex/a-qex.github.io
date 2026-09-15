@@ -1,0 +1,48 @@
+{
+  "id": 4599,
+  "name": "SPIRA",
+  "slug": "spira",
+  "logo": "logos/spira.svg",
+  "models": [
+    {
+      "id": 11148,
+      "name": "4U",
+      "slug": "4u"
+    },
+    {
+      "id": 11149,
+      "name": "4UEV",
+      "slug": "4uev"
+    },
+    {
+      "id": 11150,
+      "name": "Wangye",
+      "slug": "wangye"
+    },
+    {
+      "id": 15370,
+      "name": "City",
+      "slug": "city"
+    },
+    {
+      "id": 15371,
+      "name": "Easy Rider",
+      "slug": "easy-rider"
+    },
+    {
+      "id": 15372,
+      "name": "Rough Rider",
+      "slug": "rough-rider"
+    },
+    {
+      "id": 15373,
+      "name": "Street Rider",
+      "slug": "street-rider"
+    },
+    {
+      "id": 15374,
+      "name": "Wild West",
+      "slug": "wild-west"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": 619,
+  "name": "CRAZY DAGO CUSTOMS",
+  "slug": "crazy-dago-customs",
+  "logo": "logos/crazy-dago-customs.svg",
+  "models": [
+    {
+      "id": 21122,
+      "name": "Bagger",
+      "slug": "bagger"
+    },
+    {
+      "id": 21123,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 21124,
+      "name": "Destroyer",
+      "slug": "destroyer"
+    },
+    {
+      "id": 21125,
+      "name": "Hefty",
+      "slug": "hefty"
+    },
+    {
+      "id": 21126,
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "id": 21127,
+      "name": "Low Rider",
+      "slug": "low-rider"
+    },
+    {
+      "id": 21128,
+      "name": "Reverse Tike",
+      "slug": "reverse-tike"
+    },
+    {
+      "id": 21129,
+      "name": "Skyliner",
+      "slug": "skyliner"
+    },
+    {
+      "id": 21130,
+      "name": "Three Wheeler",
+      "slug": "three-wheeler"
+    },
+    {
+      "id": 21132,
+      "name": "Side Hack Utility",
+      "slug": "side-hack-utility"
+    },
+    {
+      "id": 21133,
+      "name": "Vintage 20",
+      "slug": "vintage-20"
+    },
+    {
+      "id": 21134,
+      "name": "Vintage 30",
+      "slug": "vintage-30"
+    },
+    {
+      "id": 21135,
+      "name": "Vintage 40",
+      "slug": "vintage-40"
+    },
+    {
+      "id": 21136,
+      "name": "Vintage 50",
+      "slug": "vintage-50"
+    },
+    {
+      "id": 21137,
+      "name": "Side car",
+      "slug": "side-car"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1095,
+  "name": "BULLETPROOF TRAILERS",
+  "slug": "bulletproof-trailers",
+  "logo": "logos/bulletproof-trailers.svg",
+  "models": [
+    {
+      "id": 4385,
+      "name": "Bulletproof Trailers",
+      "slug": "bulletproof-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3015,
+  "name": "PRATT INDUSTRIES",
+  "slug": "pratt-industries",
+  "logo": "logos/pratt-industries.svg",
+  "models": [
+    {
+      "id": 7027,
+      "name": "Pratt Industries",
+      "slug": "pratt-industries"
+    }
+  ]
+}

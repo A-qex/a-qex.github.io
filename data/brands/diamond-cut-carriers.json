@@ -1,0 +1,13 @@
+{
+  "id": 4052,
+  "name": "DIAMOND CUT CARRIERS",
+  "slug": "diamond-cut-carriers",
+  "logo": "logos/diamond-cut-carriers.svg",
+  "models": [
+    {
+      "id": 8723,
+      "name": "Diamond Cut Carriers",
+      "slug": "diamond-cut-carriers"
+    }
+  ]
+}

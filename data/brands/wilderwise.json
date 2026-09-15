@@ -1,0 +1,13 @@
+{
+  "id": 11029,
+  "name": "WILDERWISE",
+  "slug": "wilderwise",
+  "logo": "logos/wilderwise.svg",
+  "models": [
+    {
+      "id": 28808,
+      "name": "WILDERWISE",
+      "slug": "wilderwise"
+    }
+  ]
+}

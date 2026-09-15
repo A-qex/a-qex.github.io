@@ -1,0 +1,13 @@
+{
+  "id": 14210,
+  "name": "BIG DEAL TRAILERS",
+  "slug": "big-deal-trailers",
+  "logo": "logos/big-deal-trailers.svg",
+  "models": [
+    {
+      "id": 38473,
+      "name": "Big Deal Trailers",
+      "slug": "big-deal-trailers"
+    }
+  ]
+}

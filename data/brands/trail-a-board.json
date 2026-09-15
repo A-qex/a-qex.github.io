@@ -1,0 +1,13 @@
+{
+  "id": 5996,
+  "name": "TRAIL A BOARD",
+  "slug": "trail-a-board",
+  "logo": "logos/trail-a-board.svg",
+  "models": [
+    {
+      "id": 15743,
+      "name": "Trail A Board Trailer",
+      "slug": "trail-a-board-trailer"
+    }
+  ]
+}

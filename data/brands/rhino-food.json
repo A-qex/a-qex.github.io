@@ -1,0 +1,13 @@
+{
+  "id": 11066,
+  "name": "RHINO FOOD",
+  "slug": "rhino-food",
+  "logo": "logos/rhino-food.svg",
+  "models": [
+    {
+      "id": 28956,
+      "name": "RHINO FOOD",
+      "slug": "rhino-food"
+    }
+  ]
+}

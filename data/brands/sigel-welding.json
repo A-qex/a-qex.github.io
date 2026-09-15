@@ -1,0 +1,13 @@
+{
+  "id": 3590,
+  "name": "SIGEL WELDING",
+  "slug": "sigel-welding",
+  "logo": "logos/sigel-welding.svg",
+  "models": [
+    {
+      "id": 7972,
+      "name": "SIGEL WELDING",
+      "slug": "sigel-welding"
+    }
+  ]
+}

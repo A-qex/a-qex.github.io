@@ -1,0 +1,13 @@
+{
+  "id": 12992,
+  "name": "CUMBERLAND CAMPER",
+  "slug": "cumberland-camper",
+  "logo": "logos/cumberland-camper.svg",
+  "models": [
+    {
+      "id": 34133,
+      "name": "Cumberland Camper",
+      "slug": "cumberland-camper"
+    }
+  ]
+}

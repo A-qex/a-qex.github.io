@@ -1,0 +1,13 @@
+{
+  "id": 9178,
+  "name": "ROBISON MANUFACTURING TRAILER SALES",
+  "slug": "robison-manufacturing-trailer-sales",
+  "logo": "logos/robison-manufacturing-trailer-sales.svg",
+  "models": [
+    {
+      "id": 23414,
+      "name": "Robison Manufacturing Trailer Sales",
+      "slug": "robison-manufacturing-trailer-sales"
+    }
+  ]
+}

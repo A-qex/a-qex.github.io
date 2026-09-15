@@ -1,0 +1,13 @@
+{
+  "id": 9681,
+  "name": "AREA 51",
+  "slug": "area-51",
+  "logo": "logos/area-51.svg",
+  "models": [
+    {
+      "id": 24717,
+      "name": "Area 51",
+      "slug": "area-51"
+    }
+  ]
+}

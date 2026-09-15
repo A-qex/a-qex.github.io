@@ -1,0 +1,13 @@
+{
+  "id": 12833,
+  "name": "BULLSTON",
+  "slug": "bullston",
+  "logo": "logos/bullston.svg",
+  "models": [
+    {
+      "id": 33762,
+      "name": "BULLSTON",
+      "slug": "bullston"
+    }
+  ]
+}

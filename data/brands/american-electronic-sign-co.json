@@ -1,0 +1,23 @@
+{
+  "id": 7361,
+  "name": "AMERICAN ELECTRONIC SIGN CO",
+  "slug": "american-electronic-sign-co",
+  "logo": "logos/american-electronic-sign-co.svg",
+  "models": [
+    {
+      "id": 19715,
+      "name": "Flatbed Mount",
+      "slug": "flatbed-mount"
+    },
+    {
+      "id": 19716,
+      "name": "Mast Mount",
+      "slug": "mast-mount"
+    },
+    {
+      "id": 19717,
+      "name": "Utility Mount/Bed",
+      "slug": "utility-mount-bed"
+    }
+  ]
+}

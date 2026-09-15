@@ -1,0 +1,13 @@
+{
+  "id": 5637,
+  "name": "SAN-JO TRAILER",
+  "slug": "san-jo-trailer",
+  "logo": "logos/san-jo-trailer.svg",
+  "models": [
+    {
+      "id": 14532,
+      "name": "San-Jo Trailer",
+      "slug": "san-jo-trailer"
+    }
+  ]
+}

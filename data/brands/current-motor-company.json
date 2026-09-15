@@ -1,0 +1,18 @@
+{
+  "id": 1369,
+  "name": "CURRENT MOTOR COMPANY",
+  "slug": "current-motor-company",
+  "logo": "logos/current-motor-company.svg",
+  "models": [
+    {
+      "id": 14700,
+      "name": "Modern",
+      "slug": "modern"
+    },
+    {
+      "id": 14701,
+      "name": "Retro",
+      "slug": "retro"
+    }
+  ]
+}

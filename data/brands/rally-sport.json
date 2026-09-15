@@ -1,0 +1,18 @@
+{
+  "id": 6265,
+  "name": "RALLY SPORT",
+  "slug": "rally-sport",
+  "logo": "logos/rally-sport.svg",
+  "models": [
+    {
+      "id": 17376,
+      "name": "RS Cosworth",
+      "slug": "rs-cosworth"
+    },
+    {
+      "id": 17377,
+      "name": "RS 200",
+      "slug": "rs-200"
+    }
+  ]
+}

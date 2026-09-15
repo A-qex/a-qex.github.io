@@ -1,0 +1,13 @@
+{
+  "id": 3894,
+  "name": "ALL SEASONS MANUFACTURING",
+  "slug": "all-seasons-manufacturing",
+  "logo": "logos/all-seasons-manufacturing.svg",
+  "models": [
+    {
+      "id": 8485,
+      "name": "All Seasons Manufacturing",
+      "slug": "all-seasons-manufacturing"
+    }
+  ]
+}

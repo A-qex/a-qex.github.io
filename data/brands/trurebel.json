@@ -1,0 +1,43 @@
+{
+  "id": 12966,
+  "name": "TRUREBEL",
+  "slug": "trurebel",
+  "logo": "logos/trurebel.svg",
+  "models": [
+    {
+      "id": 34059,
+      "name": "Willie",
+      "slug": "willie"
+    },
+    {
+      "id": 34723,
+      "name": "Johnny Pro, Johnny Pro +",
+      "slug": "johnny-pro-johnny-pro"
+    },
+    {
+      "id": 34724,
+      "name": "Waylon",
+      "slug": "waylon"
+    },
+    {
+      "id": 34725,
+      "name": "Waylon Pro",
+      "slug": "waylon-pro"
+    },
+    {
+      "id": 34726,
+      "name": "Johnny Max",
+      "slug": "johnny-max"
+    },
+    {
+      "id": 34727,
+      "name": "Johnny Max +",
+      "slug": "johnny-max"
+    },
+    {
+      "id": 37371,
+      "name": "Miranda",
+      "slug": "miranda"
+    }
+  ]
+}

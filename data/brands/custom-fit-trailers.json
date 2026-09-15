@@ -1,0 +1,13 @@
+{
+  "id": 5549,
+  "name": "CUSTOM FIT TRAILERS",
+  "slug": "custom-fit-trailers",
+  "logo": "logos/custom-fit-trailers.svg",
+  "models": [
+    {
+      "id": 14318,
+      "name": "Custom Fit Trailers",
+      "slug": "custom-fit-trailers"
+    }
+  ]
+}

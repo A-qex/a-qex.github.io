@@ -1,0 +1,23 @@
+{
+  "id": 7705,
+  "name": "BLACK IRON CHOPPERS LTD",
+  "slug": "black-iron-choppers-ltd",
+  "logo": "logos/black-iron-choppers-ltd.svg",
+  "models": [
+    {
+      "id": 20707,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 20709,
+      "name": "Sporty",
+      "slug": "sporty"
+    },
+    {
+      "id": 20710,
+      "name": "Low Rider",
+      "slug": "low-rider"
+    }
+  ]
+}

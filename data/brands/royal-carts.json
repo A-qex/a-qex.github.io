@@ -1,0 +1,13 @@
+{
+  "id": 12143,
+  "name": "ROYAL CARTS",
+  "slug": "royal-carts",
+  "logo": "logos/royal-carts.svg",
+  "models": [
+    {
+      "id": 31556,
+      "name": "Royal Carts",
+      "slug": "royal-carts"
+    }
+  ]
+}

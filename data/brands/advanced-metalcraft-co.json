@@ -1,0 +1,13 @@
+{
+  "id": 8242,
+  "name": "ADVANCED METALCRAFT & CO",
+  "slug": "advanced-metalcraft-co",
+  "logo": "logos/advanced-metalcraft-co.svg",
+  "models": [
+    {
+      "id": 21938,
+      "name": "Advanced Metalcraft & Co Trailer",
+      "slug": "advanced-metalcraft-co-trailer"
+    }
+  ]
+}

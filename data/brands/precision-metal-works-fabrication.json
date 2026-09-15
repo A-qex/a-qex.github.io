@@ -1,0 +1,13 @@
+{
+  "id": 7423,
+  "name": "PRECISION METAL WORKS & FABRICATION",
+  "slug": "precision-metal-works-fabrication",
+  "logo": "logos/precision-metal-works-fabrication.svg",
+  "models": [
+    {
+      "id": 19805,
+      "name": "Precision Metal Works & Fabrication",
+      "slug": "precision-metal-works-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 12286,
+  "name": "TRACK TRAILER",
+  "slug": "track-trailer",
+  "logo": "logos/track-trailer.svg",
+  "models": [
+    {
+      "id": 8634,
+      "name": "Back Track Trailers",
+      "slug": "back-track-trailers"
+    },
+    {
+      "id": 32017,
+      "name": "Track Trailer",
+      "slug": "track-trailer"
+    },
+    {
+      "id": 37656,
+      "name": "Wolftrack Trailers",
+      "slug": "wolftrack-trailers"
+    }
+  ]
+}

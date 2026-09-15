@@ -1,0 +1,13 @@
+{
+  "id": 1745,
+  "name": "BARRO AG WELDING AND TRAILER REPAIR",
+  "slug": "barro-ag-welding-and-trailer-repair",
+  "logo": "logos/barro-ag-welding-and-trailer-repair.svg",
+  "models": [
+    {
+      "id": 5165,
+      "name": "Barro Ag Welding and Trailer Repair",
+      "slug": "barro-ag-welding-and-trailer-repair"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10545,
+  "name": "ROYCO",
+  "slug": "royco",
+  "logo": "logos/royco.svg",
+  "models": [
+    {
+      "id": 27730,
+      "name": "Royco",
+      "slug": "royco"
+    }
+  ]
+}

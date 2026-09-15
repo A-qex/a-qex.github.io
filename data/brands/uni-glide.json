@@ -1,0 +1,13 @@
+{
+  "id": 12999,
+  "name": "UNI-GLIDE",
+  "slug": "uni-glide",
+  "logo": "logos/uni-glide.svg",
+  "models": [
+    {
+      "id": 34268,
+      "name": "UNI-GLIDE",
+      "slug": "uni-glide"
+    }
+  ]
+}

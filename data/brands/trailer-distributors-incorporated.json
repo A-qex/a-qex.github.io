@@ -1,0 +1,18 @@
+{
+  "id": 9599,
+  "name": "TRAILER DISTRIBUTORS INCORPORATED",
+  "slug": "trailer-distributors-incorporated",
+  "logo": "logos/trailer-distributors-incorporated.svg",
+  "models": [
+    {
+      "id": 24031,
+      "name": "Model RTC",
+      "slug": "model-rtc"
+    },
+    {
+      "id": 24032,
+      "name": "Model RTDF",
+      "slug": "model-rtdf"
+    }
+  ]
+}

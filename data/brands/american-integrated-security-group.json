@@ -1,0 +1,13 @@
+{
+  "id": 11929,
+  "name": "AMERICAN INTEGRATED SECURITY GROUP",
+  "slug": "american-integrated-security-group",
+  "logo": "logos/american-integrated-security-group.svg",
+  "models": [
+    {
+      "id": 30787,
+      "name": "American Integrated Security Group",
+      "slug": "american-integrated-security-group"
+    }
+  ]
+}

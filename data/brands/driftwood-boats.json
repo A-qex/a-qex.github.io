@@ -1,0 +1,13 @@
+{
+  "id": 10503,
+  "name": "DRIFTWOOD BOATS",
+  "slug": "driftwood-boats",
+  "logo": "logos/driftwood-boats.svg",
+  "models": [
+    {
+      "id": 27643,
+      "name": "Driftwood Boats",
+      "slug": "driftwood-boats"
+    }
+  ]
+}

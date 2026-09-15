@@ -1,0 +1,48 @@
+{
+  "id": 3360,
+  "name": "VANDERHALL MOTOR WORKS",
+  "slug": "vanderhall-motor-works",
+  "logo": "logos/vanderhall-motor-works.svg",
+  "models": [
+    {
+      "id": 7617,
+      "name": "Vanderhall Motor Works, Inc.",
+      "slug": "vanderhall-motor-works-inc"
+    },
+    {
+      "id": 23575,
+      "name": "Venice",
+      "slug": "venice"
+    },
+    {
+      "id": 25235,
+      "name": "Dublin",
+      "slug": "dublin"
+    },
+    {
+      "id": 25239,
+      "name": "Edison",
+      "slug": "edison"
+    },
+    {
+      "id": 25242,
+      "name": "Catalina",
+      "slug": "catalina"
+    },
+    {
+      "id": 26003,
+      "name": "Carmel",
+      "slug": "carmel"
+    },
+    {
+      "id": 26006,
+      "name": "Laguna",
+      "slug": "laguna"
+    },
+    {
+      "id": 29041,
+      "name": "Brawley",
+      "slug": "brawley"
+    }
+  ]
+}

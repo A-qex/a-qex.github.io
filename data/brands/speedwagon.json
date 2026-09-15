@@ -1,0 +1,18 @@
+{
+  "id": 12421,
+  "name": "SPEEDWAGON",
+  "slug": "speedwagon",
+  "logo": "logos/speedwagon.svg",
+  "models": [
+    {
+      "id": 7255,
+      "name": "SpeedWagon Manufacturing",
+      "slug": "speedwagon-manufacturing"
+    },
+    {
+      "id": 32372,
+      "name": "SPEEDWAGON",
+      "slug": "speedwagon"
+    }
+  ]
+}

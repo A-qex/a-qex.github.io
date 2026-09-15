@@ -1,0 +1,18 @@
+{
+  "id": 12087,
+  "name": "USHI",
+  "slug": "ushi",
+  "logo": "logos/ushi.svg",
+  "models": [
+    {
+      "id": 23161,
+      "name": "TBG Equipment Division of Cushion Cut",
+      "slug": "tbg-equipment-division-of-cushion-cut"
+    },
+    {
+      "id": 31437,
+      "name": "USHI",
+      "slug": "ushi"
+    }
+  ]
+}

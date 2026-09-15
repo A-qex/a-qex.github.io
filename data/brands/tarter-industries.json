@@ -1,0 +1,18 @@
+{
+  "id": 3256,
+  "name": "TARTER INDUSTRIES",
+  "slug": "tarter-industries",
+  "logo": "logos/tarter-industries.svg",
+  "models": [
+    {
+      "id": 7393,
+      "name": "Tarter Industries",
+      "slug": "tarter-industries"
+    },
+    {
+      "id": 7394,
+      "name": "Tarter Industries (Tarter West)",
+      "slug": "tarter-industries-tarter-west"
+    }
+  ]
+}

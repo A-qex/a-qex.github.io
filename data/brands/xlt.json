@@ -1,0 +1,13 @@
+{
+  "id": 5922,
+  "name": "XLT",
+  "slug": "xlt",
+  "logo": "logos/xlt.svg",
+  "models": [
+    {
+      "id": 15397,
+      "name": "XLT",
+      "slug": "xlt"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11215,
+  "name": "EATON COMPRESSOR AND FABRICATION",
+  "slug": "eaton-compressor-and-fabrication",
+  "logo": "logos/eaton-compressor-and-fabrication.svg",
+  "models": [
+    {
+      "id": 29220,
+      "name": "EATON COMPRESSOR AND FABRICATION",
+      "slug": "eaton-compressor-and-fabrication"
+    }
+  ]
+}

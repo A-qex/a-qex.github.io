@@ -1,0 +1,13 @@
+{
+  "id": 8892,
+  "name": "SHORTSTOP ENTERPRISES",
+  "slug": "shortstop-enterprises",
+  "logo": "logos/shortstop-enterprises.svg",
+  "models": [
+    {
+      "id": 22999,
+      "name": "Shortstop Enterprises",
+      "slug": "shortstop-enterprises"
+    }
+  ]
+}

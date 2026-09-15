@@ -1,0 +1,13 @@
+{
+  "id": 9922,
+  "name": "BRENON CUSTOM CYCLES",
+  "slug": "brenon-custom-cycles",
+  "logo": "logos/brenon-custom-cycles.svg",
+  "models": [
+    {
+      "id": 25559,
+      "name": "Brenon Custom Cycles",
+      "slug": "brenon-custom-cycles"
+    }
+  ]
+}

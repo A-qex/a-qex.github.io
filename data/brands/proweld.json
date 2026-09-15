@@ -1,0 +1,13 @@
+{
+  "id": 4320,
+  "name": "PROWELD",
+  "slug": "proweld",
+  "logo": "logos/proweld.svg",
+  "models": [
+    {
+      "id": 9113,
+      "name": "PROWELD",
+      "slug": "proweld"
+    }
+  ]
+}

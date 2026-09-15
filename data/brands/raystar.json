@@ -1,0 +1,13 @@
+{
+  "id": 13661,
+  "name": "RAYSTAR",
+  "slug": "raystar",
+  "logo": "logos/raystar.svg",
+  "models": [
+    {
+      "id": 36469,
+      "name": "Raystar",
+      "slug": "raystar"
+    }
+  ]
+}

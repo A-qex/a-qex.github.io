@@ -1,0 +1,18 @@
+{
+  "id": 2961,
+  "name": "RON'S TRAILERS",
+  "slug": "ron-s-trailers",
+  "logo": "logos/ron-s-trailers.svg",
+  "models": [
+    {
+      "id": 6951,
+      "name": "Ron's Trailers",
+      "slug": "ron-s-trailers"
+    },
+    {
+      "id": 27967,
+      "name": "RON'S TRAILERS, INC.",
+      "slug": "ron-s-trailers-inc"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 7350,
+  "name": "CASTLE MOTORCYCLE",
+  "slug": "castle-motorcycle",
+  "logo": "logos/castle-motorcycle.svg",
+  "models": [
+    {
+      "id": 19703,
+      "name": "KR-1 Supersportt",
+      "slug": "kr-1-supersportt"
+    },
+    {
+      "id": 19704,
+      "name": "KR-2 Supersportt",
+      "slug": "kr-2-supersportt"
+    },
+    {
+      "id": 19705,
+      "name": "KR-3 Supersportt",
+      "slug": "kr-3-supersportt"
+    }
+  ]
+}

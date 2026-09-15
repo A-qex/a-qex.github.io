@@ -1,0 +1,13 @@
+{
+  "id": 4498,
+  "name": "XTREME TRAILERS AND MFG",
+  "slug": "xtreme-trailers-and-mfg",
+  "logo": "logos/xtreme-trailers-and-mfg.svg",
+  "models": [
+    {
+      "id": 9462,
+      "name": "Xtreme Trailers and MFG, LLC",
+      "slug": "xtreme-trailers-and-mfg-llc"
+    }
+  ]
+}

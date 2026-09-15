@@ -1,0 +1,13 @@
+{
+  "id": 13888,
+  "name": "CUSTOMPRO TRAILERS",
+  "slug": "custompro-trailers",
+  "logo": "logos/custompro-trailers.svg",
+  "models": [
+    {
+      "id": 37280,
+      "name": "CustomPro Trailers",
+      "slug": "custompro-trailers"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 10243,
+  "name": "THE TOY BARN",
+  "slug": "the-toy-barn",
+  "logo": "logos/the-toy-barn.svg",
+  "models": [
+    {
+      "id": 26915,
+      "name": "ETR",
+      "slug": "etr"
+    },
+    {
+      "id": 27084,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 27085,
+      "name": "Z6",
+      "slug": "z6"
+    }
+  ]
+}

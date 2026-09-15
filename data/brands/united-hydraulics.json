@@ -1,0 +1,13 @@
+{
+  "id": 3650,
+  "name": "UNITED HYDRAULICS",
+  "slug": "united-hydraulics",
+  "logo": "logos/united-hydraulics.svg",
+  "models": [
+    {
+      "id": 8034,
+      "name": "United Hydraulics",
+      "slug": "united-hydraulics"
+    }
+  ]
+}

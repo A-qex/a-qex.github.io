@@ -1,0 +1,158 @@
+{
+  "id": 5320,
+  "name": "SANYOU",
+  "slug": "sanyou",
+  "logo": "logos/sanyou.svg",
+  "models": [
+    {
+      "id": 13608,
+      "name": "SANYOU MOTORCYCLE",
+      "slug": "sanyou-motorcycle"
+    },
+    {
+      "id": 26097,
+      "name": "Amstar Explore 50; Amstar Explor 150",
+      "slug": "amstar-explore-50-amstar-explor-150"
+    },
+    {
+      "id": 26098,
+      "name": "Amstar Puma 50; Amstar Puma 150",
+      "slug": "amstar-puma-50-amstar-puma-150"
+    },
+    {
+      "id": 26099,
+      "name": "Amstar Beyond 50; Amstar Beyond 150",
+      "slug": "amstar-beyond-50-amstar-beyond-150"
+    },
+    {
+      "id": 26100,
+      "name": "Amstar Eagle 50; Amstar Beyond 150",
+      "slug": "amstar-eagle-50-amstar-beyond-150"
+    },
+    {
+      "id": 26101,
+      "name": "Amstar Sunny 50; Amstar Sunny 150",
+      "slug": "amstar-sunny-50-amstar-sunny-150"
+    },
+    {
+      "id": 26102,
+      "name": "SY50QT-6; SY150T-6",
+      "slug": "sy50qt-6-sy150t-6"
+    },
+    {
+      "id": 26103,
+      "name": "Amstar Speedy 50; Amstar Speedy 150",
+      "slug": "amstar-speedy-50-amstar-speedy-150"
+    },
+    {
+      "id": 26104,
+      "name": "Amstar Kaiser 50; Amstar Kaiser 150",
+      "slug": "amstar-kaiser-50-amstar-kaiser-150"
+    },
+    {
+      "id": 26105,
+      "name": "Amstar Valention 50; Amstar Valention 150",
+      "slug": "amstar-valention-50-amstar-valention-150"
+    },
+    {
+      "id": 26106,
+      "name": "Amstar Vintage 50",
+      "slug": "amstar-vintage-50"
+    },
+    {
+      "id": 26107,
+      "name": "Amstar Rock n/Roll 50; Amstar Rock n/Roll 150",
+      "slug": "amstar-rock-n-roll-50-amstar-rock-n-roll-150"
+    },
+    {
+      "id": 26108,
+      "name": "Amstar Nostalgia 50",
+      "slug": "amstar-nostalgia-50"
+    },
+    {
+      "id": 26109,
+      "name": "Amstar Rocky 50",
+      "slug": "amstar-rocky-50"
+    },
+    {
+      "id": 26110,
+      "name": "Amstar Jupiter 50",
+      "slug": "amstar-jupiter-50"
+    },
+    {
+      "id": 26111,
+      "name": "Amstar Crossfire 50",
+      "slug": "amstar-crossfire-50"
+    },
+    {
+      "id": 26112,
+      "name": "Amstar Pretador 50",
+      "slug": "amstar-pretador-50"
+    },
+    {
+      "id": 26113,
+      "name": "Amstar Retro 200",
+      "slug": "amstar-retro-200"
+    },
+    {
+      "id": 26114,
+      "name": "Amstar Thriller 200",
+      "slug": "amstar-thriller-200"
+    },
+    {
+      "id": 26115,
+      "name": "Amstar Explorer 200",
+      "slug": "amstar-explorer-200"
+    },
+    {
+      "id": 26116,
+      "name": "SY50QT-21; SY150T-21",
+      "slug": "sy50qt-21-sy150t-21"
+    },
+    {
+      "id": 26117,
+      "name": "SY50QT-22;SY150T-22",
+      "slug": "sy50qt-22-sy150t-22"
+    },
+    {
+      "id": 26118,
+      "name": "SY50QT-23;SY150T-23",
+      "slug": "sy50qt-23-sy150t-23"
+    },
+    {
+      "id": 26119,
+      "name": "SY50QT-24;SY150T-24",
+      "slug": "sy50qt-24-sy150t-24"
+    },
+    {
+      "id": 26120,
+      "name": "SY50QT-25;SY150T-25",
+      "slug": "sy50qt-25-sy150t-25"
+    },
+    {
+      "id": 26121,
+      "name": "SY1000E-1;SY1500E-2",
+      "slug": "sy1000e-1-sy1500e-2"
+    },
+    {
+      "id": 26122,
+      "name": "SY2000E-3;SY2500E-4",
+      "slug": "sy2000e-3-sy2500e-4"
+    },
+    {
+      "id": 26123,
+      "name": "SY3000E-5;SY3500E-6",
+      "slug": "sy3000e-5-sy3500e-6"
+    },
+    {
+      "id": 26124,
+      "name": "SY4000E-7;SY5000E-8",
+      "slug": "sy4000e-7-sy5000e-8"
+    },
+    {
+      "id": 26125,
+      "name": "SY6000E-9",
+      "slug": "sy6000e-9"
+    }
+  ]
+}

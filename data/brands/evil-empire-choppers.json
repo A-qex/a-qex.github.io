@@ -1,0 +1,13 @@
+{
+  "id": 1038,
+  "name": "EVIL EMPIRE CHOPPERS",
+  "slug": "evil-empire-choppers",
+  "logo": "logos/evil-empire-choppers.svg",
+  "models": [
+    {
+      "id": 4281,
+      "name": "Evil Empire Choppers",
+      "slug": "evil-empire-choppers"
+    }
+  ]
+}

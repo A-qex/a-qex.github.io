@@ -1,0 +1,13 @@
+{
+  "id": 1873,
+  "name": "CONTREE SPRAYER AND EQUIPMENT",
+  "slug": "contree-sprayer-and-equipment",
+  "logo": "logos/contree-sprayer-and-equipment.svg",
+  "models": [
+    {
+      "id": 5363,
+      "name": "CONTREE SPRAYER AND EQUIPMENT",
+      "slug": "contree-sprayer-and-equipment"
+    }
+  ]
+}

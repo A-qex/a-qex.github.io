@@ -1,0 +1,13 @@
+{
+  "id": 5505,
+  "name": "SUPERIOR TRAILER MANUFACTURING",
+  "slug": "superior-trailer-manufacturing",
+  "logo": "logos/superior-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 14269,
+      "name": "Superior Trailer Manufacturing",
+      "slug": "superior-trailer-manufacturing"
+    }
+  ]
+}

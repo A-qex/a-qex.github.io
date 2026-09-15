@@ -1,0 +1,13 @@
+{
+  "id": 5145,
+  "name": "CARRON TRUCK REPAIR LTD",
+  "slug": "carron-truck-repair-ltd",
+  "logo": "logos/carron-truck-repair-ltd.svg",
+  "models": [
+    {
+      "id": 12891,
+      "name": "Carron Truck Repair LTD",
+      "slug": "carron-truck-repair-ltd"
+    }
+  ]
+}

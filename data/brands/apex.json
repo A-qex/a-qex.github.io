@@ -1,0 +1,188 @@
+{
+  "id": 13330,
+  "name": "APEX",
+  "slug": "apex",
+  "logo": "logos/apex.svg",
+  "models": [
+    {
+      "id": 4006,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 20331,
+      "name": "Aapex Trailers Inc",
+      "slug": "aapex-trailers-inc"
+    },
+    {
+      "id": 22728,
+      "name": "Apex Custom Trailers",
+      "slug": "apex-custom-trailers"
+    },
+    {
+      "id": 23536,
+      "name": "Apex Manufacturing Co.",
+      "slug": "apex-manufacturing-co"
+    },
+    {
+      "id": 32660,
+      "name": "Apex Energy Svc",
+      "slug": "apex-energy-svc"
+    },
+    {
+      "id": 35342,
+      "name": "Apex",
+      "slug": "apex"
+    },
+    {
+      "id": 36466,
+      "name": "Apex Trailers",
+      "slug": "apex-trailers"
+    },
+    {
+      "id": 37736,
+      "name": "APX6000D",
+      "slug": "apx6000d"
+    },
+    {
+      "id": 37737,
+      "name": "APX5000D",
+      "slug": "apx5000d"
+    },
+    {
+      "id": 37738,
+      "name": "APX3000D",
+      "slug": "apx3000d"
+    },
+    {
+      "id": 37739,
+      "name": "APX2000D",
+      "slug": "apx2000d"
+    },
+    {
+      "id": 37740,
+      "name": "APX1500D",
+      "slug": "apx1500d"
+    },
+    {
+      "id": 37741,
+      "name": "APX1200D",
+      "slug": "apx1200d"
+    },
+    {
+      "id": 37742,
+      "name": "APX1000D",
+      "slug": "apx1000d"
+    },
+    {
+      "id": 37743,
+      "name": "APX800D",
+      "slug": "apx800d"
+    },
+    {
+      "id": 37744,
+      "name": "APX500D",
+      "slug": "apx500d"
+    },
+    {
+      "id": 37745,
+      "name": "APX350D",
+      "slug": "apx350d"
+    },
+    {
+      "id": 37746,
+      "name": "APX800YS",
+      "slug": "apx800ys"
+    },
+    {
+      "id": 37747,
+      "name": "APX700YS",
+      "slug": "apx700ys"
+    },
+    {
+      "id": 37748,
+      "name": "APX600YS",
+      "slug": "apx600ys"
+    },
+    {
+      "id": 37749,
+      "name": "APX500YS",
+      "slug": "apx500ys"
+    },
+    {
+      "id": 37750,
+      "name": "APX350YS",
+      "slug": "apx350ys"
+    },
+    {
+      "id": 37751,
+      "name": "APX300YS",
+      "slug": "apx300ys"
+    },
+    {
+      "id": 37752,
+      "name": "APX250YS",
+      "slug": "apx250ys"
+    },
+    {
+      "id": 37753,
+      "name": "APX200YS",
+      "slug": "apx200ys"
+    },
+    {
+      "id": 37754,
+      "name": "APX150YS",
+      "slug": "apx150ys"
+    },
+    {
+      "id": 37755,
+      "name": "APX125YS",
+      "slug": "apx125ys"
+    },
+    {
+      "id": 37756,
+      "name": "APX800GY",
+      "slug": "apx800gy"
+    },
+    {
+      "id": 37757,
+      "name": "APX700GY",
+      "slug": "apx700gy"
+    },
+    {
+      "id": 37758,
+      "name": "APX500GY",
+      "slug": "apx500gy"
+    },
+    {
+      "id": 37759,
+      "name": "APX350GY",
+      "slug": "apx350gy"
+    },
+    {
+      "id": 37760,
+      "name": "APX300GY",
+      "slug": "apx300gy"
+    },
+    {
+      "id": 37761,
+      "name": "APX250GY",
+      "slug": "apx250gy"
+    },
+    {
+      "id": 37762,
+      "name": "APX200GY",
+      "slug": "apx200gy"
+    },
+    {
+      "id": 37763,
+      "name": "APX150GY",
+      "slug": "apx150gy"
+    },
+    {
+      "id": 37764,
+      "name": "APX125GY",
+      "slug": "apx125gy"
+    }
+  ]
+}

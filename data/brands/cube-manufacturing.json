@@ -1,0 +1,13 @@
+{
+  "id": 6807,
+  "name": "CUBE MANUFACTURING",
+  "slug": "cube-manufacturing",
+  "logo": "logos/cube-manufacturing.svg",
+  "models": [
+    {
+      "id": 18251,
+      "name": "CUBE MANUFACTURING",
+      "slug": "cube-manufacturing"
+    }
+  ]
+}

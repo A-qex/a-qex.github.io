@@ -1,0 +1,48 @@
+{
+  "id": 1622,
+  "name": "CARRIAGE",
+  "slug": "carriage",
+  "logo": "logos/carriage.svg",
+  "models": [
+    {
+      "id": 5042,
+      "name": "Carriage",
+      "slug": "carriage"
+    },
+    {
+      "id": 10631,
+      "name": "Carri-Lite",
+      "slug": "carri-lite"
+    },
+    {
+      "id": 10632,
+      "name": "Cameo",
+      "slug": "cameo"
+    },
+    {
+      "id": 10633,
+      "name": "C-Force",
+      "slug": "c-force"
+    },
+    {
+      "id": 22020,
+      "name": "West Coast Carriage Trailer",
+      "slug": "west-coast-carriage-trailer"
+    },
+    {
+      "id": 23002,
+      "name": "Buckeye Carriage",
+      "slug": "buckeye-carriage"
+    },
+    {
+      "id": 28624,
+      "name": "CAROLINA CARRIAGE",
+      "slug": "carolina-carriage"
+    },
+    {
+      "id": 34330,
+      "name": "Carriages",
+      "slug": "carriages"
+    }
+  ]
+}

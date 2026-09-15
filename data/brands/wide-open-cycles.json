@@ -1,0 +1,13 @@
+{
+  "id": 3793,
+  "name": "WIDE OPEN CYCLES",
+  "slug": "wide-open-cycles",
+  "logo": "logos/wide-open-cycles.svg",
+  "models": [
+    {
+      "id": 8311,
+      "name": "Wide Open Cycles",
+      "slug": "wide-open-cycles"
+    }
+  ]
+}

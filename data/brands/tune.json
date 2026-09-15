@@ -1,0 +1,38 @@
+{
+  "id": 11572,
+  "name": "TUNE",
+  "slug": "tune",
+  "logo": "logos/tune.svg",
+  "models": [
+    {
+      "id": 4460,
+      "name": "Rt.C",
+      "slug": "rt-c"
+    },
+    {
+      "id": 4461,
+      "name": "Rk.S",
+      "slug": "rk-s"
+    },
+    {
+      "id": 4462,
+      "name": "Rt.S",
+      "slug": "rt-s"
+    },
+    {
+      "id": 4463,
+      "name": "Rt.V",
+      "slug": "rt-v"
+    },
+    {
+      "id": 4464,
+      "name": "Rt.X",
+      "slug": "rt-x"
+    },
+    {
+      "id": 29872,
+      "name": "Tune",
+      "slug": "tune"
+    }
+  ]
+}

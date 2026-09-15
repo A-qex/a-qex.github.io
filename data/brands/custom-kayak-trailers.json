@@ -1,0 +1,13 @@
+{
+  "id": 8620,
+  "name": "CUSTOM KAYAK TRAILERS",
+  "slug": "custom-kayak-trailers",
+  "logo": "logos/custom-kayak-trailers.svg",
+  "models": [
+    {
+      "id": 22627,
+      "name": "Custom Kayak Trailers",
+      "slug": "custom-kayak-trailers"
+    }
+  ]
+}

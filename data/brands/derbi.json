@@ -1,0 +1,48 @@
+{
+  "id": 5036,
+  "name": "DERBI",
+  "slug": "derbi",
+  "logo": "logos/derbi.svg",
+  "models": [
+    {
+      "id": 12378,
+      "name": "Derbi",
+      "slug": "derbi"
+    },
+    {
+      "id": 21851,
+      "name": "Paddock",
+      "slug": "paddock"
+    },
+    {
+      "id": 21852,
+      "name": "Hunter",
+      "slug": "hunter"
+    },
+    {
+      "id": 21853,
+      "name": "GPF50R",
+      "slug": "gpf50r"
+    },
+    {
+      "id": 21854,
+      "name": "Senda",
+      "slug": "senda"
+    },
+    {
+      "id": 21855,
+      "name": "Predator",
+      "slug": "predator"
+    },
+    {
+      "id": 21856,
+      "name": "Variant",
+      "slug": "variant"
+    },
+    {
+      "id": 29814,
+      "name": "VANDERBILT TRAILERS",
+      "slug": "vanderbilt-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3172,
+  "name": "ROCK CITY TRAILERS",
+  "slug": "rock-city-trailers",
+  "logo": "logos/rock-city-trailers.svg",
+  "models": [
+    {
+      "id": 7273,
+      "name": "Rock City Trailers",
+      "slug": "rock-city-trailers"
+    }
+  ]
+}

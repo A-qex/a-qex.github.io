@@ -1,0 +1,13 @@
+{
+  "id": 1092,
+  "name": "BULK TANK INTERNATIONAL",
+  "slug": "bulk-tank-international",
+  "logo": "logos/bulk-tank-international.svg",
+  "models": [
+    {
+      "id": 4372,
+      "name": "Bulk Tank International",
+      "slug": "bulk-tank-international"
+    }
+  ]
+}

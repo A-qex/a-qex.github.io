@@ -1,0 +1,18 @@
+{
+  "id": 12077,
+  "name": "PARTNER",
+  "slug": "partner",
+  "logo": "logos/partner.svg",
+  "models": [
+    {
+      "id": 10083,
+      "name": "Liquid Partners",
+      "slug": "liquid-partners"
+    },
+    {
+      "id": 31421,
+      "name": "Partner",
+      "slug": "partner"
+    }
+  ]
+}

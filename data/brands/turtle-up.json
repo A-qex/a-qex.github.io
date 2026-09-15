@@ -1,0 +1,13 @@
+{
+  "id": 5469,
+  "name": "TURTLE UP",
+  "slug": "turtle-up",
+  "logo": "logos/turtle-up.svg",
+  "models": [
+    {
+      "id": 14207,
+      "name": "Turtle Up Trailers",
+      "slug": "turtle-up-trailers"
+    }
+  ]
+}

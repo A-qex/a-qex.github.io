@@ -1,0 +1,13 @@
+{
+  "id": 3248,
+  "name": "TRAIL ONE LLC",
+  "slug": "trail-one-llc",
+  "logo": "logos/trail-one-llc.svg",
+  "models": [
+    {
+      "id": 7397,
+      "name": "Trail One",
+      "slug": "trail-one"
+    }
+  ]
+}

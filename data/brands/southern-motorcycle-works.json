@@ -1,0 +1,13 @@
+{
+  "id": 2903,
+  "name": "SOUTHERN MOTORCYCLE WORKS",
+  "slug": "southern-motorcycle-works",
+  "logo": "logos/southern-motorcycle-works.svg",
+  "models": [
+    {
+      "id": 6865,
+      "name": "Southern Motorcycle Works",
+      "slug": "southern-motorcycle-works"
+    }
+  ]
+}

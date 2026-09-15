@@ -1,0 +1,213 @@
+{
+  "id": 567,
+  "name": "VICTORY",
+  "slug": "victory",
+  "logo": "logos/victory.svg",
+  "models": [
+    {
+      "id": 2912,
+      "name": "Cross Roads",
+      "slug": "cross-roads"
+    },
+    {
+      "id": 2913,
+      "name": "Cross Country",
+      "slug": "cross-country"
+    },
+    {
+      "id": 2914,
+      "name": "Vegas",
+      "slug": "vegas"
+    },
+    {
+      "id": 2916,
+      "name": "Gunner",
+      "slug": "gunner"
+    },
+    {
+      "id": 2917,
+      "name": "Judge",
+      "slug": "judge"
+    },
+    {
+      "id": 2918,
+      "name": "Boardwalk",
+      "slug": "boardwalk"
+    },
+    {
+      "id": 2919,
+      "name": "Vision Tour",
+      "slug": "vision-tour"
+    },
+    {
+      "id": 2920,
+      "name": "Cross Country Tour",
+      "slug": "cross-country-tour"
+    },
+    {
+      "id": 2921,
+      "name": "Magnum",
+      "slug": "magnum"
+    },
+    {
+      "id": 2922,
+      "name": "High-Ball",
+      "slug": "high-ball"
+    },
+    {
+      "id": 2923,
+      "name": "Jackpot",
+      "slug": "jackpot"
+    },
+    {
+      "id": 2924,
+      "name": "Ness Magnum",
+      "slug": "ness-magnum"
+    },
+    {
+      "id": 3001,
+      "name": "Victory Sweepers",
+      "slug": "victory-sweepers"
+    },
+    {
+      "id": 3002,
+      "name": "Victory Industrial Products",
+      "slug": "victory-industrial-products"
+    },
+    {
+      "id": 3003,
+      "name": "Victory Trailers",
+      "slug": "victory-trailers"
+    },
+    {
+      "id": 3004,
+      "name": "Rocket Rogers Victory Old 97 Choppers",
+      "slug": "rocket-rogers-victory-old-97-choppers"
+    },
+    {
+      "id": 3493,
+      "name": "Vegas Eight Ball",
+      "slug": "vegas-eight-ball"
+    },
+    {
+      "id": 3494,
+      "name": "Ness Jackpot",
+      "slug": "ness-jackpot"
+    },
+    {
+      "id": 3495,
+      "name": "Kingpin",
+      "slug": "kingpin"
+    },
+    {
+      "id": 3496,
+      "name": "Hammer",
+      "slug": "hammer"
+    },
+    {
+      "id": 3497,
+      "name": "Vegas Low",
+      "slug": "vegas-low"
+    },
+    {
+      "id": 3498,
+      "name": "Kingpin Eight Ball",
+      "slug": "kingpin-eight-ball"
+    },
+    {
+      "id": 3499,
+      "name": "Vision",
+      "slug": "vision"
+    },
+    {
+      "id": 3500,
+      "name": "Hammer Eight Ball",
+      "slug": "hammer-eight-ball"
+    },
+    {
+      "id": 3501,
+      "name": "Vision Eight Ball",
+      "slug": "vision-eight-ball"
+    },
+    {
+      "id": 3505,
+      "name": "Ness Vision",
+      "slug": "ness-vision"
+    },
+    {
+      "id": 3512,
+      "name": "Ness Cross Country",
+      "slug": "ness-cross-country"
+    },
+    {
+      "id": 3513,
+      "name": "Ness Vegas",
+      "slug": "ness-vegas"
+    },
+    {
+      "id": 3516,
+      "name": "Cross Roads Classic",
+      "slug": "cross-roads-classic"
+    },
+    {
+      "id": 3517,
+      "name": "Cross Roads Hard-Ball",
+      "slug": "cross-roads-hard-ball"
+    },
+    {
+      "id": 3518,
+      "name": "Cross Country LE",
+      "slug": "cross-country-le"
+    },
+    {
+      "id": 3519,
+      "name": "Magnum X-1",
+      "slug": "magnum-x-1"
+    },
+    {
+      "id": 13599,
+      "name": "Empulse TT",
+      "slug": "empulse-tt"
+    },
+    {
+      "id": 13873,
+      "name": "Octane",
+      "slug": "octane"
+    },
+    {
+      "id": 14044,
+      "name": "Ness",
+      "slug": "ness"
+    },
+    {
+      "id": 14045,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 14301,
+      "name": "Victory Haulers",
+      "slug": "victory-haulers"
+    },
+    {
+      "id": 16201,
+      "name": "Victory",
+      "slug": "victory"
+    },
+    {
+      "id": 20684,
+      "name": "Victory Custom Trailers",
+      "slug": "victory-custom-trailers"
+    },
+    {
+      "id": 23814,
+      "name": "ANSS Kingpin",
+      "slug": "anss-kingpin"
+    },
+    {
+      "id": 23815,
+      "name": "CNSS Vegas",
+      "slug": "cnss-vegas"
+    }
+  ]
+}

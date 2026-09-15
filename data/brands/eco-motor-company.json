@@ -1,0 +1,13 @@
+{
+  "id": 1425,
+  "name": "ECO MOTOR COMPANY",
+  "slug": "eco-motor-company",
+  "logo": "logos/eco-motor-company.svg",
+  "models": [
+    {
+      "id": 4774,
+      "name": "Eco Motor Company",
+      "slug": "eco-motor-company"
+    }
+  ]
+}

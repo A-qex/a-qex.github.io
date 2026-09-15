@@ -1,0 +1,13 @@
+{
+  "id": 2066,
+  "name": "CHIMERA KUSTOM CARTS",
+  "slug": "chimera-kustom-carts",
+  "logo": "logos/chimera-kustom-carts.svg",
+  "models": [
+    {
+      "id": 5820,
+      "name": "Chimera Kustom Carts",
+      "slug": "chimera-kustom-carts"
+    }
+  ]
+}

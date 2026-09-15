@@ -1,0 +1,18 @@
+{
+  "id": 10242,
+  "name": "PATHWAY TRAILER",
+  "slug": "pathway-trailer",
+  "logo": "logos/pathway-trailer.svg",
+  "models": [
+    {
+      "id": 26912,
+      "name": "Pathway Trailer",
+      "slug": "pathway-trailer"
+    },
+    {
+      "id": 26913,
+      "name": "Other",
+      "slug": "other"
+    }
+  ]
+}

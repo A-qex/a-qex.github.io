@@ -1,0 +1,13 @@
+{
+  "id": 841,
+  "name": "APPALACHIAN TRAILER SALES",
+  "slug": "appalachian-trailer-sales",
+  "logo": "logos/appalachian-trailer-sales.svg",
+  "models": [
+    {
+      "id": 4013,
+      "name": "Appalachian Trailer Sales",
+      "slug": "appalachian-trailer-sales"
+    }
+  ]
+}

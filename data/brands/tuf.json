@@ -1,0 +1,128 @@
+{
+  "id": 6551,
+  "name": "TUF",
+  "slug": "tuf",
+  "logo": "logos/tuf.svg",
+  "models": [
+    {
+      "id": 7225,
+      "name": "Ruff & Tuff Electric Vehicles",
+      "slug": "ruff-tuff-electric-vehicles"
+    },
+    {
+      "id": 7763,
+      "name": "Tuff Trailer",
+      "slug": "tuff-trailer"
+    },
+    {
+      "id": 7765,
+      "name": "Tuff-Built Trailers",
+      "slug": "tuff-built-trailers"
+    },
+    {
+      "id": 7766,
+      "name": "Tuff-Go",
+      "slug": "tuff-go"
+    },
+    {
+      "id": 9236,
+      "name": "Tuff Built Trailers of Oklahoma",
+      "slug": "tuff-built-trailers-of-oklahoma"
+    },
+    {
+      "id": 10566,
+      "name": "Alumituff Manufacturing",
+      "slug": "alumituff-manufacturing"
+    },
+    {
+      "id": 10593,
+      "name": "Tuff Built Products Inc.",
+      "slug": "tuff-built-products-inc"
+    },
+    {
+      "id": 10712,
+      "name": "Tuff Manufacturing LLC",
+      "slug": "tuff-manufacturing-llc"
+    },
+    {
+      "id": 17296,
+      "name": "Tuff Boy Sales",
+      "slug": "tuff-boy-sales"
+    },
+    {
+      "id": 17878,
+      "name": "T(TUF)",
+      "slug": "t-tuf"
+    },
+    {
+      "id": 20998,
+      "name": "Tuff-E-Nuff Mfg Trailer",
+      "slug": "tuff-e-nuff-mfg-trailer"
+    },
+    {
+      "id": 21797,
+      "name": "Tuff Mfg.",
+      "slug": "tuff-mfg"
+    },
+    {
+      "id": 21923,
+      "name": "Standard A Frame Trailer",
+      "slug": "standard-a-frame-trailer"
+    },
+    {
+      "id": 21924,
+      "name": "Special Design",
+      "slug": "special-design"
+    },
+    {
+      "id": 21925,
+      "name": "Camper Frame",
+      "slug": "camper-frame"
+    },
+    {
+      "id": 22927,
+      "name": "Tuf-Manufacturing, Inc.",
+      "slug": "tuf-manufacturing-inc"
+    },
+    {
+      "id": 25562,
+      "name": "Tuff Stuff",
+      "slug": "tuff-stuff"
+    },
+    {
+      "id": 25857,
+      "name": "Tuffr Trailer Co.",
+      "slug": "tuffr-trailer-co"
+    },
+    {
+      "id": 26877,
+      "name": "Tuffy Tilt Tables",
+      "slug": "tuffy-tilt-tables"
+    },
+    {
+      "id": 27678,
+      "name": "Tuff Dawg",
+      "slug": "tuff-dawg"
+    },
+    {
+      "id": 27738,
+      "name": "TuffDump",
+      "slug": "tuffdump"
+    },
+    {
+      "id": 33173,
+      "name": "Tuffy",
+      "slug": "tuffy"
+    },
+    {
+      "id": 34875,
+      "name": "Tuffshitrailers, LLC",
+      "slug": "tuffshitrailers-llc"
+    },
+    {
+      "id": 35166,
+      "name": "J-D's Motorcycle Stuff",
+      "slug": "j-d-s-motorcycle-stuff"
+    }
+  ]
+}

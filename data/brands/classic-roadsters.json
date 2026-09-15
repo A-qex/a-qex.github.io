@@ -1,0 +1,43 @@
+{
+  "id": 6880,
+  "name": "CLASSIC ROADSTERS",
+  "slug": "classic-roadsters",
+  "logo": "logos/classic-roadsters.svg",
+  "models": [
+    {
+      "id": 18380,
+      "name": "Duchess",
+      "slug": "duchess"
+    },
+    {
+      "id": 18381,
+      "name": "Duke",
+      "slug": "duke"
+    },
+    {
+      "id": 18382,
+      "name": "Marlene",
+      "slug": "marlene"
+    },
+    {
+      "id": 18386,
+      "name": "Saxon",
+      "slug": "saxon"
+    },
+    {
+      "id": 18387,
+      "name": "Sebring",
+      "slug": "sebring"
+    },
+    {
+      "id": 18388,
+      "name": "MX",
+      "slug": "mx"
+    },
+    {
+      "id": 18389,
+      "name": "Cobra",
+      "slug": "cobra"
+    }
+  ]
+}

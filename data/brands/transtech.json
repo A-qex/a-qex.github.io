@@ -1,0 +1,13 @@
+{
+  "id": 5948,
+  "name": "TRANSTECH",
+  "slug": "transtech",
+  "logo": "logos/transtech.svg",
+  "models": [
+    {
+      "id": 15648,
+      "name": "Transtech Ltd Trailer",
+      "slug": "transtech-ltd-trailer"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 12580,
+  "name": "BISON",
+  "slug": "bison",
+  "logo": "logos/bison.svg",
+  "models": [
+    {
+      "id": 5642,
+      "name": "Bison Coach",
+      "slug": "bison-coach"
+    },
+    {
+      "id": 23414,
+      "name": "Robison Manufacturing Trailer Sales",
+      "slug": "robison-manufacturing-trailer-sales"
+    },
+    {
+      "id": 26739,
+      "name": "Bison Hooklift Systems",
+      "slug": "bison-hooklift-systems"
+    },
+    {
+      "id": 27451,
+      "name": "Bison Trailers",
+      "slug": "bison-trailers"
+    },
+    {
+      "id": 28519,
+      "name": "BISON FABRICATION LLC",
+      "slug": "bison-fabrication-llc"
+    },
+    {
+      "id": 33005,
+      "name": "Bison",
+      "slug": "bison"
+    },
+    {
+      "id": 36003,
+      "name": "BM860",
+      "slug": "bm860"
+    }
+  ]
+}

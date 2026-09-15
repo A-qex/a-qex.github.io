@@ -1,0 +1,13 @@
+{
+  "id": 7278,
+  "name": "STEELWRIGHT",
+  "slug": "steelwright",
+  "logo": "logos/steelwright.svg",
+  "models": [
+    {
+      "id": 19602,
+      "name": "TANK TRAILER",
+      "slug": "tank-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5868,
+  "name": "PATENT PRODUCTS, INC",
+  "slug": "patent-products-inc",
+  "logo": "logos/patent-products-inc.svg",
+  "models": [
+    {
+      "id": 15311,
+      "name": "Tow & Sow/Trailers",
+      "slug": "tow-sow-trailers"
+    }
+  ]
+}

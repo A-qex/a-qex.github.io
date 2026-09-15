@@ -1,0 +1,13 @@
+{
+  "id": 3448,
+  "name": "VT HACKNEY",
+  "slug": "vt-hackney",
+  "logo": "logos/vt-hackney.svg",
+  "models": [
+    {
+      "id": 7729,
+      "name": "VT Hackney, Inc.",
+      "slug": "vt-hackney-inc"
+    }
+  ]
+}

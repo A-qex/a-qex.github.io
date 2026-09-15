@@ -1,0 +1,28 @@
+{
+  "id": 10171,
+  "name": "URAL SIDECARS & SOLOS",
+  "slug": "ural-sidecars-solos",
+  "logo": "logos/ural-sidecars-solos.svg",
+  "models": [
+    {
+      "id": 26458,
+      "name": "Flying Tiger",
+      "slug": "flying-tiger"
+    },
+    {
+      "id": 26459,
+      "name": "Twist N Go (TNG)",
+      "slug": "twist-n-go-tng"
+    },
+    {
+      "id": 26462,
+      "name": "Lambretta",
+      "slug": "lambretta"
+    },
+    {
+      "id": 26463,
+      "name": "Ural",
+      "slug": "ural"
+    }
+  ]
+}

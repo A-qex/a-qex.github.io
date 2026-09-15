@@ -1,0 +1,18 @@
+{
+  "id": 4962,
+  "name": "BRAZOS",
+  "slug": "brazos",
+  "logo": "logos/brazos.svg",
+  "models": [
+    {
+      "id": 12121,
+      "name": "Brazos",
+      "slug": "brazos"
+    },
+    {
+      "id": 27257,
+      "name": "BrazosIronWorks",
+      "slug": "brazosironworks"
+    }
+  ]
+}

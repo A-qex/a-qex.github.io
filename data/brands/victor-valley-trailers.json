@@ -1,0 +1,13 @@
+{
+  "id": 7407,
+  "name": "VICTOR VALLEY TRAILERS",
+  "slug": "victor-valley-trailers",
+  "logo": "logos/victor-valley-trailers.svg",
+  "models": [
+    {
+      "id": 19781,
+      "name": "Victor Valley Trailers",
+      "slug": "victor-valley-trailers"
+    }
+  ]
+}

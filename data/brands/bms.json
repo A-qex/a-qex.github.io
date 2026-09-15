@@ -1,0 +1,28 @@
+{
+  "id": 1485,
+  "name": "BMS",
+  "slug": "bms",
+  "logo": "logos/bms.svg",
+  "models": [
+    {
+      "id": 4851,
+      "name": "Bi-Metro XLT110/ Cougar XLT 125",
+      "slug": "bi-metro-xlt110-cougar-xlt-125"
+    },
+    {
+      "id": 33477,
+      "name": "CR250",
+      "slug": "cr250"
+    },
+    {
+      "id": 33808,
+      "name": "Stallion 600 RX-EFI",
+      "slug": "stallion-600-rx-efi"
+    },
+    {
+      "id": 33809,
+      "name": "Pro X-200",
+      "slug": "pro-x-200"
+    }
+  ]
+}

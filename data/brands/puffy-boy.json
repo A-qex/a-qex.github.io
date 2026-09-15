@@ -1,0 +1,13 @@
+{
+  "id": 7252,
+  "name": "PUFFY BOY",
+  "slug": "puffy-boy",
+  "logo": "logos/puffy-boy.svg",
+  "models": [
+    {
+      "id": 19573,
+      "name": "Puffy Boy",
+      "slug": "puffy-boy"
+    }
+  ]
+}

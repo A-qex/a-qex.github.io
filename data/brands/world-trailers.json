@@ -1,0 +1,18 @@
+{
+  "id": 8923,
+  "name": "WORLD TRAILERS",
+  "slug": "world-trailers",
+  "logo": "logos/world-trailers.svg",
+  "models": [
+    {
+      "id": 23039,
+      "name": "World Trailers",
+      "slug": "world-trailers"
+    },
+    {
+      "id": 30599,
+      "name": "All World Trailers LLC",
+      "slug": "all-world-trailers-llc"
+    }
+  ]
+}

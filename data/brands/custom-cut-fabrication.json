@@ -1,0 +1,13 @@
+{
+  "id": 640,
+  "name": "CUSTOM CUT FABRICATION",
+  "slug": "custom-cut-fabrication",
+  "logo": "logos/custom-cut-fabrication.svg",
+  "models": [
+    {
+      "id": 10521,
+      "name": "Custom Cut Fabrication",
+      "slug": "custom-cut-fabrication"
+    }
+  ]
+}

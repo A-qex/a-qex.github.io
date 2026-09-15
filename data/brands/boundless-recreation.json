@@ -1,0 +1,13 @@
+{
+  "id": 14087,
+  "name": "BOUNDLESS RECREATION",
+  "slug": "boundless-recreation",
+  "logo": "logos/boundless-recreation.svg",
+  "models": [
+    {
+      "id": 37945,
+      "name": "Boundless Recreation",
+      "slug": "boundless-recreation"
+    }
+  ]
+}

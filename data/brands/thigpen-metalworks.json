@@ -1,0 +1,13 @@
+{
+  "id": 3400,
+  "name": "THIGPEN METALWORKS",
+  "slug": "thigpen-metalworks",
+  "logo": "logos/thigpen-metalworks.svg",
+  "models": [
+    {
+      "id": 7691,
+      "name": "Thigpen Metalworks",
+      "slug": "thigpen-metalworks"
+    }
+  ]
+}

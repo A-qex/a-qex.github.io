@@ -1,0 +1,13 @@
+{
+  "id": 2589,
+  "name": "PATRIOT MOTORCYCLES",
+  "slug": "patriot-motorcycles",
+  "logo": "logos/patriot-motorcycles.svg",
+  "models": [
+    {
+      "id": 6423,
+      "name": "Patriot Motorcycles",
+      "slug": "patriot-motorcycles"
+    }
+  ]
+}

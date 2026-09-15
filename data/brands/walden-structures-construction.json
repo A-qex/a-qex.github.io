@@ -1,0 +1,13 @@
+{
+  "id": 4432,
+  "name": "WALDEN STRUCTURES CONSTRUCTION",
+  "slug": "walden-structures-construction",
+  "logo": "logos/walden-structures-construction.svg",
+  "models": [
+    {
+      "id": 9260,
+      "name": "Walden Structures Construction",
+      "slug": "walden-structures-construction"
+    }
+  ]
+}

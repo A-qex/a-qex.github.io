@@ -1,0 +1,13 @@
+{
+  "id": 1161,
+  "name": "ARMOR LITE TRAILER",
+  "slug": "armor-lite-trailer",
+  "logo": "logos/armor-lite-trailer.svg",
+  "models": [
+    {
+      "id": 4470,
+      "name": "Armor Lite Trailer",
+      "slug": "armor-lite-trailer"
+    }
+  ]
+}

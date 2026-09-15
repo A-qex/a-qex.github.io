@@ -1,0 +1,13 @@
+{
+  "id": 4609,
+  "name": "AG WORKS INTERNATIONAL",
+  "slug": "ag-works-international",
+  "logo": "logos/ag-works-international.svg",
+  "models": [
+    {
+      "id": 9782,
+      "name": "AG Works International",
+      "slug": "ag-works-international"
+    }
+  ]
+}

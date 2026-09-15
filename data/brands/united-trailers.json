@@ -1,0 +1,13 @@
+{
+  "id": 3658,
+  "name": "UNITED TRAILERS",
+  "slug": "united-trailers",
+  "logo": "logos/united-trailers.svg",
+  "models": [
+    {
+      "id": 8047,
+      "name": "United Trailers",
+      "slug": "united-trailers"
+    }
+  ]
+}

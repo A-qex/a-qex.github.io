@@ -1,0 +1,13 @@
+{
+  "id": 11753,
+  "name": "CTS TRAILERS",
+  "slug": "cts-trailers",
+  "logo": "logos/cts-trailers.svg",
+  "models": [
+    {
+      "id": 30392,
+      "name": "CTS Trailers",
+      "slug": "cts-trailers"
+    }
+  ]
+}

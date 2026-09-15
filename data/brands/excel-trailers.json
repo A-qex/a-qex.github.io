@@ -1,0 +1,28 @@
+{
+  "id": 6471,
+  "name": "EXCEL TRAILERS",
+  "slug": "excel-trailers",
+  "logo": "logos/excel-trailers.svg",
+  "models": [
+    {
+      "id": 17777,
+      "name": "EXCEL TRAILERS",
+      "slug": "excel-trailers"
+    },
+    {
+      "id": 22025,
+      "name": "Car Hauler",
+      "slug": "car-hauler"
+    },
+    {
+      "id": 22026,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 22027,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    }
+  ]
+}

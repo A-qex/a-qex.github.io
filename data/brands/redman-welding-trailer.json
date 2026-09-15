@@ -1,0 +1,13 @@
+{
+  "id": 3000,
+  "name": "REDMAN WELDING & TRAILER",
+  "slug": "redman-welding-trailer",
+  "logo": "logos/redman-welding-trailer.svg",
+  "models": [
+    {
+      "id": 7012,
+      "name": "Redman Welding & Trailer",
+      "slug": "redman-welding-trailer"
+    }
+  ]
+}

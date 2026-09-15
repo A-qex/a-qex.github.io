@@ -1,0 +1,123 @@
+{
+  "id": 12767,
+  "name": "DENAGO",
+  "slug": "denago",
+  "logo": "logos/denago.svg",
+  "models": [
+    {
+      "id": 32497,
+      "name": "TRAILHAWK10 FI",
+      "slug": "trailhawk10-fi"
+    },
+    {
+      "id": 32503,
+      "name": "MUDHAWK200 FI",
+      "slug": "mudhawk200-fi"
+    },
+    {
+      "id": 33549,
+      "name": "Nomad",
+      "slug": "nomad"
+    },
+    {
+      "id": 33550,
+      "name": "Nomad XL",
+      "slug": "nomad-xl"
+    },
+    {
+      "id": 33551,
+      "name": "Rover",
+      "slug": "rover"
+    },
+    {
+      "id": 33552,
+      "name": "Rover XL",
+      "slug": "rover-xl"
+    },
+    {
+      "id": 33609,
+      "name": "MUDHAWK6",
+      "slug": "mudhawk6"
+    },
+    {
+      "id": 33611,
+      "name": "MUDHAWK10 FI",
+      "slug": "mudhawk10-fi"
+    },
+    {
+      "id": 33613,
+      "name": "MX",
+      "slug": "mx"
+    },
+    {
+      "id": 33614,
+      "name": "MX1",
+      "slug": "mx1"
+    },
+    {
+      "id": 33615,
+      "name": "MX2",
+      "slug": "mx2"
+    },
+    {
+      "id": 33616,
+      "name": "MX4",
+      "slug": "mx4"
+    },
+    {
+      "id": 33617,
+      "name": "EHAWK6",
+      "slug": "ehawk6"
+    },
+    {
+      "id": 33618,
+      "name": "MX3",
+      "slug": "mx3"
+    },
+    {
+      "id": 33619,
+      "name": "DAYTONA250 FI",
+      "slug": "daytona250-fi"
+    },
+    {
+      "id": 33620,
+      "name": "FREELANDER 300FI",
+      "slug": "freelander-300fi"
+    },
+    {
+      "id": 33821,
+      "name": "MUDHAWK6 FI",
+      "slug": "mudhawk6-fi"
+    },
+    {
+      "id": 35244,
+      "name": "Rover XXL",
+      "slug": "rover-xxl"
+    },
+    {
+      "id": 35245,
+      "name": "Rover XL 6",
+      "slug": "rover-xl-6"
+    },
+    {
+      "id": 36972,
+      "name": "City",
+      "slug": "city"
+    },
+    {
+      "id": 36973,
+      "name": "Scout 2",
+      "slug": "scout-2"
+    },
+    {
+      "id": 36974,
+      "name": "Scout 4",
+      "slug": "scout-4"
+    },
+    {
+      "id": 36975,
+      "name": "Oxen",
+      "slug": "oxen"
+    }
+  ]
+}

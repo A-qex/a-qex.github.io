@@ -1,0 +1,18 @@
+{
+  "id": 2773,
+  "name": "PILGRIM INTERNATIONAL",
+  "slug": "pilgrim-international",
+  "logo": "logos/pilgrim-international.svg",
+  "models": [
+    {
+      "id": 6699,
+      "name": "Pilgrim International",
+      "slug": "pilgrim-international"
+    },
+    {
+      "id": 20841,
+      "name": "Pilgrim International, Inc.",
+      "slug": "pilgrim-international-inc"
+    }
+  ]
+}

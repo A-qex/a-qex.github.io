@@ -1,0 +1,13 @@
+{
+  "id": 7814,
+  "name": "PROJECT X CHOPPERS",
+  "slug": "project-x-choppers",
+  "logo": "logos/project-x-choppers.svg",
+  "models": [
+    {
+      "id": 20980,
+      "name": "Project X Choppers",
+      "slug": "project-x-choppers"
+    }
+  ]
+}

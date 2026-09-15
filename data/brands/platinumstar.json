@@ -1,0 +1,13 @@
+{
+  "id": 13403,
+  "name": "PLATINUMSTAR",
+  "slug": "platinumstar",
+  "logo": "logos/platinumstar.svg",
+  "models": [
+    {
+      "id": 35518,
+      "name": "Platinumstar",
+      "slug": "platinumstar"
+    }
+  ]
+}

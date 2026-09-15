@@ -1,0 +1,13 @@
+{
+  "id": 13409,
+  "name": "CARISMA TRAILERS",
+  "slug": "carisma-trailers",
+  "logo": "logos/carisma-trailers.svg",
+  "models": [
+    {
+      "id": 35525,
+      "name": "Carisma Trailers",
+      "slug": "carisma-trailers"
+    }
+  ]
+}

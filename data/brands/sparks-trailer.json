@@ -1,0 +1,13 @@
+{
+  "id": 14119,
+  "name": "SPARKS TRAILER",
+  "slug": "sparks-trailer",
+  "logo": "logos/sparks-trailer.svg",
+  "models": [
+    {
+      "id": 38029,
+      "name": "Sparks Trailer",
+      "slug": "sparks-trailer"
+    }
+  ]
+}

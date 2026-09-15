@@ -1,0 +1,13 @@
+{
+  "id": 2450,
+  "name": "OAKLAND COUNTY CHOPPER MOTORCYCLE",
+  "slug": "oakland-county-chopper-motorcycle",
+  "logo": "logos/oakland-county-chopper-motorcycle.svg",
+  "models": [
+    {
+      "id": 6261,
+      "name": "Oakland County Chopper Motorcycle",
+      "slug": "oakland-county-chopper-motorcycle"
+    }
+  ]
+}

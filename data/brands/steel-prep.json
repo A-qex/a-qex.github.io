@@ -1,0 +1,13 @@
+{
+  "id": 4405,
+  "name": "STEEL PREP",
+  "slug": "steel-prep",
+  "logo": "logos/steel-prep.svg",
+  "models": [
+    {
+      "id": 9211,
+      "name": "Steel Prep LLC",
+      "slug": "steel-prep-llc"
+    }
+  ]
+}

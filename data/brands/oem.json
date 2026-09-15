@@ -1,0 +1,118 @@
+{
+  "id": 9048,
+  "name": "OEM",
+  "slug": "oem",
+  "logo": "logos/oem.svg",
+  "models": [
+    {
+      "id": 22831,
+      "name": "OEM Fabricators, Inc.",
+      "slug": "oem-fabricators-inc"
+    },
+    {
+      "id": 23246,
+      "name": "TIMSRC/EZNRB/EZ102NRB",
+      "slug": "timsrc-eznrb-ez102nrb"
+    },
+    {
+      "id": 23247,
+      "name": "TASB/TIATNB/TABCG",
+      "slug": "tasb-tiatnb-tabcg"
+    },
+    {
+      "id": 23248,
+      "name": "TIAMSF/TIARBS",
+      "slug": "tiamsf-tiarbs"
+    },
+    {
+      "id": 23249,
+      "name": "TAACB",
+      "slug": "taacb"
+    },
+    {
+      "id": 23250,
+      "name": "TAOTH",
+      "slug": "taoth"
+    },
+    {
+      "id": 23251,
+      "name": "TIUSB/TIASB",
+      "slug": "tiusb-tiasb"
+    },
+    {
+      "id": 23252,
+      "name": "TIA102SB",
+      "slug": "tia102sb"
+    },
+    {
+      "id": 23254,
+      "name": "TEZSB",
+      "slug": "tezsb"
+    },
+    {
+      "id": 23255,
+      "name": "TEZGB",
+      "slug": "tezgb"
+    },
+    {
+      "id": 23256,
+      "name": "TIEZSB/TIEZ102SB",
+      "slug": "tiezsb-tiez102sb"
+    },
+    {
+      "id": 23257,
+      "name": "TEZCD",
+      "slug": "tezcd"
+    },
+    {
+      "id": 23258,
+      "name": "AL102BTV/TALBTV",
+      "slug": "al102btv-talbtv"
+    },
+    {
+      "id": 23259,
+      "name": "TEZTP/TIEZTP",
+      "slug": "teztp-tieztp"
+    },
+    {
+      "id": 23260,
+      "name": "AWL80B/AWB",
+      "slug": "awl80b-awb"
+    },
+    {
+      "id": 23270,
+      "name": "EZTRJ",
+      "slug": "eztrj"
+    },
+    {
+      "id": 23271,
+      "name": "YWR",
+      "slug": "ywr"
+    },
+    {
+      "id": 23272,
+      "name": "YWVR",
+      "slug": "ywvr"
+    },
+    {
+      "id": 23273,
+      "name": "WVR",
+      "slug": "wvr"
+    },
+    {
+      "id": 23274,
+      "name": "JSR",
+      "slug": "jsr"
+    },
+    {
+      "id": 23275,
+      "name": "EZR",
+      "slug": "ezr"
+    },
+    {
+      "id": 23276,
+      "name": "EZWR",
+      "slug": "ezwr"
+    }
+  ]
+}

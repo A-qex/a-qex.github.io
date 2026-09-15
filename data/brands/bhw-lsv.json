@@ -1,0 +1,13 @@
+{
+  "id": 10052,
+  "name": "BHW LSV",
+  "slug": "bhw-lsv",
+  "logo": "logos/bhw-lsv.svg",
+  "models": [
+    {
+      "id": 25942,
+      "name": "BHW LSV",
+      "slug": "bhw-lsv"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5156,
+  "name": "CUSTOM BIKES OF LAUDERDALE",
+  "slug": "custom-bikes-of-lauderdale",
+  "logo": "logos/custom-bikes-of-lauderdale.svg",
+  "models": [
+    {
+      "id": 12950,
+      "name": "Custom Bikes of Lauderdale",
+      "slug": "custom-bikes-of-lauderdale"
+    }
+  ]
+}

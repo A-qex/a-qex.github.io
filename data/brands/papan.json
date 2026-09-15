@@ -1,0 +1,13 @@
+{
+  "id": 12734,
+  "name": "PAPAN",
+  "slug": "papan",
+  "logo": "logos/papan.svg",
+  "models": [
+    {
+      "id": 33538,
+      "name": "Papan",
+      "slug": "papan"
+    }
+  ]
+}

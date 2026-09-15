@@ -1,0 +1,13 @@
+{
+  "id": 8364,
+  "name": "SPORT TRAILERS, INC",
+  "slug": "sport-trailers-inc",
+  "logo": "logos/sport-trailers-inc.svg",
+  "models": [
+    {
+      "id": 21810,
+      "name": "Motorsport Trailers, Inc",
+      "slug": "motorsport-trailers-inc"
+    }
+  ]
+}

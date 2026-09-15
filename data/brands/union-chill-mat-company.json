@@ -1,0 +1,13 @@
+{
+  "id": 9541,
+  "name": "UNION CHILL MAT COMPANY",
+  "slug": "union-chill-mat-company",
+  "logo": "logos/union-chill-mat-company.svg",
+  "models": [
+    {
+      "id": 23849,
+      "name": "Union Chill Mat Company",
+      "slug": "union-chill-mat-company"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 5030,
+  "name": "EXOTIX CYCLE & MOTOR WERX",
+  "slug": "exotix-cycle-motor-werx",
+  "logo": "logos/exotix-cycle-motor-werx.svg",
+  "models": [
+    {
+      "id": 12307,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 12308,
+      "name": "Street Sweeper",
+      "slug": "street-sweeper"
+    },
+    {
+      "id": 12309,
+      "name": "Vision",
+      "slug": "vision"
+    },
+    {
+      "id": 12310,
+      "name": "Monster",
+      "slug": "monster"
+    },
+    {
+      "id": 12311,
+      "name": "Gladiator",
+      "slug": "gladiator"
+    },
+    {
+      "id": 12312,
+      "name": "Punisher",
+      "slug": "punisher"
+    },
+    {
+      "id": 12313,
+      "name": "Mugger",
+      "slug": "mugger"
+    },
+    {
+      "id": 12314,
+      "name": "Executioner",
+      "slug": "executioner"
+    },
+    {
+      "id": 14278,
+      "name": "X Rod",
+      "slug": "x-rod"
+    }
+  ]
+}

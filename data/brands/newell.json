@@ -1,0 +1,18 @@
+{
+  "id": 10084,
+  "name": "NEWELL",
+  "slug": "newell",
+  "logo": "logos/newell.svg",
+  "models": [
+    {
+      "id": 8286,
+      "name": "Stonewell Bodies & Machine",
+      "slug": "stonewell-bodies-machine"
+    },
+    {
+      "id": 27215,
+      "name": "Motorhome",
+      "slug": "motorhome"
+    }
+  ]
+}

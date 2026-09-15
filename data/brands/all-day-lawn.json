@@ -1,0 +1,13 @@
+{
+  "id": 1439,
+  "name": "ALL DAY LAWN",
+  "slug": "all-day-lawn",
+  "logo": "logos/all-day-lawn.svg",
+  "models": [
+    {
+      "id": 4788,
+      "name": "All Day Lawn",
+      "slug": "all-day-lawn"
+    }
+  ]
+}

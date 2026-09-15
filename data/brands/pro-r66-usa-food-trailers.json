@@ -1,0 +1,13 @@
+{
+  "id": 13424,
+  "name": "PRO R66 USA FOOD TRAILERS",
+  "slug": "pro-r66-usa-food-trailers",
+  "logo": "logos/pro-r66-usa-food-trailers.svg",
+  "models": [
+    {
+      "id": 35563,
+      "name": "Pro R66 USA Food Trailers",
+      "slug": "pro-r66-usa-food-trailers"
+    }
+  ]
+}

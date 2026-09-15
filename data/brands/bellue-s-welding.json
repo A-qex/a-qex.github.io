@@ -1,0 +1,13 @@
+{
+  "id": 5690,
+  "name": "BELLUE'S WELDING",
+  "slug": "bellue-s-welding",
+  "logo": "logos/bellue-s-welding.svg",
+  "models": [
+    {
+      "id": 14909,
+      "name": "BELLUE'S WELDING TRAILER",
+      "slug": "bellue-s-welding-trailer"
+    }
+  ]
+}

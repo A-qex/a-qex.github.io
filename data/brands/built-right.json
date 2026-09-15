@@ -1,0 +1,13 @@
+{
+  "id": 8352,
+  "name": "BUILT RIGHT",
+  "slug": "built-right",
+  "logo": "logos/built-right.svg",
+  "models": [
+    {
+      "id": 22194,
+      "name": "Built Right Trailer",
+      "slug": "built-right-trailer"
+    }
+  ]
+}

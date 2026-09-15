@@ -1,0 +1,198 @@
+{
+  "id": 477,
+  "name": "CHRYSLER",
+  "slug": "chrysler",
+  "logo": "logos/chrysler.svg",
+  "models": [
+    {
+      "id": 1876,
+      "name": "Cirrus",
+      "slug": "cirrus"
+    },
+    {
+      "id": 1877,
+      "name": "Sebring",
+      "slug": "sebring"
+    },
+    {
+      "id": 1878,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 1936,
+      "name": "Town and Country",
+      "slug": "town-and-country"
+    },
+    {
+      "id": 1937,
+      "name": "Grand Voyager",
+      "slug": "grand-voyager"
+    },
+    {
+      "id": 2053,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 3595,
+      "name": "PT Cruiser",
+      "slug": "pt-cruiser"
+    },
+    {
+      "id": 3598,
+      "name": "Crossfire",
+      "slug": "crossfire"
+    },
+    {
+      "id": 3628,
+      "name": "Pacifica",
+      "slug": "pacifica"
+    },
+    {
+      "id": 3629,
+      "name": "Aspen",
+      "slug": "aspen"
+    },
+    {
+      "id": 5875,
+      "name": "Concorde",
+      "slug": "concorde"
+    },
+    {
+      "id": 5876,
+      "name": "Intrepid",
+      "slug": "intrepid"
+    },
+    {
+      "id": 6470,
+      "name": "New Yorker",
+      "slug": "new-yorker"
+    },
+    {
+      "id": 6475,
+      "name": "LHS",
+      "slug": "lhs"
+    },
+    {
+      "id": 6476,
+      "name": "Vision",
+      "slug": "vision"
+    },
+    {
+      "id": 6480,
+      "name": "Stratus",
+      "slug": "stratus"
+    },
+    {
+      "id": 6483,
+      "name": "Viper",
+      "slug": "viper"
+    },
+    {
+      "id": 6485,
+      "name": "Neon",
+      "slug": "neon"
+    },
+    {
+      "id": 6488,
+      "name": "Shadow",
+      "slug": "shadow"
+    },
+    {
+      "id": 6813,
+      "name": "Prowler",
+      "slug": "prowler"
+    },
+    {
+      "id": 7053,
+      "name": "Caravan",
+      "slug": "caravan"
+    },
+    {
+      "id": 14338,
+      "name": "TC",
+      "slug": "tc"
+    },
+    {
+      "id": 14344,
+      "name": "LeBaron",
+      "slug": "lebaron"
+    },
+    {
+      "id": 14345,
+      "name": "Concorde/LHS",
+      "slug": "concorde-lhs"
+    },
+    {
+      "id": 14371,
+      "name": "Daytona",
+      "slug": "daytona"
+    },
+    {
+      "id": 14372,
+      "name": "Dynasty",
+      "slug": "dynasty"
+    },
+    {
+      "id": 14373,
+      "name": "Imperial",
+      "slug": "imperial"
+    },
+    {
+      "id": 14400,
+      "name": "SALON",
+      "slug": "salon"
+    },
+    {
+      "id": 14411,
+      "name": "Laser",
+      "slug": "laser"
+    },
+    {
+      "id": 14412,
+      "name": "NEWPORT",
+      "slug": "newport"
+    },
+    {
+      "id": 14413,
+      "name": "FIFTH AVENUE",
+      "slug": "fifth-avenue"
+    },
+    {
+      "id": 14439,
+      "name": "Conquest",
+      "slug": "conquest"
+    },
+    {
+      "id": 14574,
+      "name": "EXECUTIVE",
+      "slug": "executive"
+    },
+    {
+      "id": 14575,
+      "name": "E-CLASS",
+      "slug": "e-class"
+    },
+    {
+      "id": 14699,
+      "name": "Cordoba",
+      "slug": "cordoba"
+    },
+    {
+      "id": 15131,
+      "name": "Voyager",
+      "slug": "voyager"
+    },
+    {
+      "id": 25754,
+      "name": "300C",
+      "slug": "300c"
+    },
+    {
+      "id": 27830,
+      "name": "Grand Caravan",
+      "slug": "grand-caravan"
+    }
+  ]
+}

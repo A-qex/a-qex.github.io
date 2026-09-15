@@ -1,0 +1,13 @@
+{
+  "id": 10253,
+  "name": "PHOENIX GARAGE",
+  "slug": "phoenix-garage",
+  "logo": "logos/phoenix-garage.svg",
+  "models": [
+    {
+      "id": 15318,
+      "name": "Phoenix Garage Trailer",
+      "slug": "phoenix-garage-trailer"
+    }
+  ]
+}

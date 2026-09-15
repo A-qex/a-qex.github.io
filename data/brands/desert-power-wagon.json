@@ -1,0 +1,33 @@
+{
+  "id": 12049,
+  "name": "DESERT POWER WAGON",
+  "slug": "desert-power-wagon",
+  "logo": "logos/desert-power-wagon.svg",
+  "models": [
+    {
+      "id": 31343,
+      "name": "2DPW",
+      "slug": "2dpw"
+    },
+    {
+      "id": 31344,
+      "name": "4DPW",
+      "slug": "4dpw"
+    },
+    {
+      "id": 31345,
+      "name": "WC53",
+      "slug": "wc53"
+    },
+    {
+      "id": 31346,
+      "name": "Mega Cab",
+      "slug": "mega-cab"
+    },
+    {
+      "id": 37975,
+      "name": "4DPW-LB",
+      "slug": "4dpw-lb"
+    }
+  ]
+}

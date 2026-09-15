@@ -1,0 +1,13 @@
+{
+  "id": 5544,
+  "name": "STEEL BONE TRAILER MFG",
+  "slug": "steel-bone-trailer-mfg",
+  "logo": "logos/steel-bone-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 14313,
+      "name": "Steel Bone Trailer",
+      "slug": "steel-bone-trailer"
+    }
+  ]
+}

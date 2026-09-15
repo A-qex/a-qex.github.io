@@ -1,0 +1,13 @@
+{
+  "id": 5046,
+  "name": "ART'S PORTABLE WELDING",
+  "slug": "art-s-portable-welding",
+  "logo": "logos/art-s-portable-welding.svg",
+  "models": [
+    {
+      "id": 12427,
+      "name": "Art's Portable Welding",
+      "slug": "art-s-portable-welding"
+    }
+  ]
+}

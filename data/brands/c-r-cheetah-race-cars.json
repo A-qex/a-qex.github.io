@@ -1,0 +1,18 @@
+{
+  "id": 7207,
+  "name": "C-R CHEETAH RACE CARS",
+  "slug": "c-r-cheetah-race-cars",
+  "logo": "logos/c-r-cheetah-race-cars.svg",
+  "models": [
+    {
+      "id": 19394,
+      "name": "CHEETAH",
+      "slug": "cheetah"
+    },
+    {
+      "id": 19396,
+      "name": "SUPER CHEETAH",
+      "slug": "super-cheetah"
+    }
+  ]
+}

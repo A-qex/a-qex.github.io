@@ -1,0 +1,13 @@
+{
+  "id": 5806,
+  "name": "ADMIRATION HOMES",
+  "slug": "admiration-homes",
+  "logo": "logos/admiration-homes.svg",
+  "models": [
+    {
+      "id": 15191,
+      "name": "ADMIRATION HOMES TRAILER",
+      "slug": "admiration-homes-trailer"
+    }
+  ]
+}

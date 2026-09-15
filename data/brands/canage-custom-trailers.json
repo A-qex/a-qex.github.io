@@ -1,0 +1,13 @@
+{
+  "id": 4742,
+  "name": "CANAGE CUSTOM TRAILERS",
+  "slug": "canage-custom-trailers",
+  "logo": "logos/canage-custom-trailers.svg",
+  "models": [
+    {
+      "id": 10006,
+      "name": "Canage Custom Trailers, Inc.",
+      "slug": "canage-custom-trailers-inc"
+    }
+  ]
+}

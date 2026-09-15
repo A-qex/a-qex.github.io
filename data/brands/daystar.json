@@ -1,0 +1,18 @@
+{
+  "id": 9879,
+  "name": "DAYSTAR",
+  "slug": "daystar",
+  "logo": "logos/daystar.svg",
+  "models": [
+    {
+      "id": 12985,
+      "name": "DayStar Motorcycles of America, Inc.",
+      "slug": "daystar-motorcycles-of-america-inc"
+    },
+    {
+      "id": 25407,
+      "name": "Daystar Utility Trailers",
+      "slug": "daystar-utility-trailers"
+    }
+  ]
+}

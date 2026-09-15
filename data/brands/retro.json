@@ -1,0 +1,28 @@
+{
+  "id": 11749,
+  "name": "RETRO",
+  "slug": "retro",
+  "logo": "logos/retro.svg",
+  "models": [
+    {
+      "id": 27990,
+      "name": "Retro Ride Teardrop",
+      "slug": "retro-ride-teardrop"
+    },
+    {
+      "id": 30386,
+      "name": "Retro",
+      "slug": "retro"
+    },
+    {
+      "id": 32992,
+      "name": "HY-VL886",
+      "slug": "hy-vl886"
+    },
+    {
+      "id": 33470,
+      "name": "RetroRide",
+      "slug": "retroride"
+    }
+  ]
+}

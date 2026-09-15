@@ -1,0 +1,58 @@
+{
+  "id": 13429,
+  "name": "YONGXIN",
+  "slug": "yongxin",
+  "logo": "logos/yongxin.svg",
+  "models": [
+    {
+      "id": 35581,
+      "name": "H2",
+      "slug": "h2"
+    },
+    {
+      "id": 35589,
+      "name": "H3",
+      "slug": "h3"
+    },
+    {
+      "id": 35597,
+      "name": "Zorex",
+      "slug": "zorex"
+    },
+    {
+      "id": 35605,
+      "name": "PA6",
+      "slug": "pa6"
+    },
+    {
+      "id": 35613,
+      "name": "Plus",
+      "slug": "plus"
+    },
+    {
+      "id": 35621,
+      "name": "G500",
+      "slug": "g500"
+    },
+    {
+      "id": 35629,
+      "name": "G300",
+      "slug": "g300"
+    },
+    {
+      "id": 35637,
+      "name": "Stage",
+      "slug": "stage"
+    },
+    {
+      "id": 35645,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 35653,
+      "name": "Votex",
+      "slug": "votex"
+    }
+  ]
+}

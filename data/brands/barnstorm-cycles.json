@@ -1,0 +1,23 @@
+{
+  "id": 5362,
+  "name": "BARNSTORM CYCLES",
+  "slug": "barnstorm-cycles",
+  "logo": "logos/barnstorm-cycles.svg",
+  "models": [
+    {
+      "id": 13747,
+      "name": "Hard tail",
+      "slug": "hard-tail"
+    },
+    {
+      "id": 13748,
+      "name": "Soft tail",
+      "slug": "soft-tail"
+    },
+    {
+      "id": 13749,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

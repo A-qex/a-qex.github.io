@@ -1,0 +1,143 @@
+{
+  "id": 468,
+  "name": "BUICK",
+  "slug": "buick",
+  "logo": "logos/buick.svg",
+  "models": [
+    {
+      "id": 1821,
+      "name": "LaCrosse",
+      "slug": "lacrosse"
+    },
+    {
+      "id": 1822,
+      "name": "Regal",
+      "slug": "regal"
+    },
+    {
+      "id": 1823,
+      "name": "Verano",
+      "slug": "verano"
+    },
+    {
+      "id": 1841,
+      "name": "Enclave",
+      "slug": "enclave"
+    },
+    {
+      "id": 1842,
+      "name": "Encore",
+      "slug": "encore"
+    },
+    {
+      "id": 4267,
+      "name": "Lucerne",
+      "slug": "lucerne"
+    },
+    {
+      "id": 4287,
+      "name": "Allure",
+      "slug": "allure"
+    },
+    {
+      "id": 4953,
+      "name": "Terraza",
+      "slug": "terraza"
+    },
+    {
+      "id": 4954,
+      "name": "Rainier",
+      "slug": "rainier"
+    },
+    {
+      "id": 4955,
+      "name": "Rendezvous",
+      "slug": "rendezvous"
+    },
+    {
+      "id": 8841,
+      "name": "Park Avenue",
+      "slug": "park-avenue"
+    },
+    {
+      "id": 8842,
+      "name": "LeSabre",
+      "slug": "lesabre"
+    },
+    {
+      "id": 8843,
+      "name": "Century",
+      "slug": "century"
+    },
+    {
+      "id": 9026,
+      "name": "Incomplete",
+      "slug": "incomplete"
+    },
+    {
+      "id": 9069,
+      "name": "Riviera",
+      "slug": "riviera"
+    },
+    {
+      "id": 9090,
+      "name": "Skylark",
+      "slug": "skylark"
+    },
+    {
+      "id": 9119,
+      "name": "Coachbuilder",
+      "slug": "coachbuilder"
+    },
+    {
+      "id": 9120,
+      "name": "Roadmaster",
+      "slug": "roadmaster"
+    },
+    {
+      "id": 10290,
+      "name": "Cascada",
+      "slug": "cascada"
+    },
+    {
+      "id": 11438,
+      "name": "Envision",
+      "slug": "envision"
+    },
+    {
+      "id": 14362,
+      "name": "Reatta",
+      "slug": "reatta"
+    },
+    {
+      "id": 14422,
+      "name": "Electra",
+      "slug": "electra"
+    },
+    {
+      "id": 14466,
+      "name": "Skyhawk",
+      "slug": "skyhawk"
+    },
+    {
+      "id": 14486,
+      "name": "Somerset",
+      "slug": "somerset"
+    },
+    {
+      "id": 17844,
+      "name": "Regal TourX",
+      "slug": "regal-tourx"
+    },
+    {
+      "id": 26604,
+      "name": "Encore GX",
+      "slug": "encore-gx"
+    },
+    {
+      "id": 32036,
+      "name": "Envista",
+      "slug": "envista"
+    }
+  ]
+}

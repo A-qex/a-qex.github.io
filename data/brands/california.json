@@ -1,0 +1,248 @@
+{
+  "id": 2940,
+  "name": "CALIFORNIA",
+  "slug": "california",
+  "logo": "logos/california.svg",
+  "models": [
+    {
+      "id": 2838,
+      "name": "Tahoe/Fury",
+      "slug": "tahoe-fury"
+    },
+    {
+      "id": 2839,
+      "name": "Wanderer/Sonoma",
+      "slug": "wanderer-sonoma"
+    },
+    {
+      "id": 2840,
+      "name": "Mirage",
+      "slug": "mirage"
+    },
+    {
+      "id": 2841,
+      "name": "Jazz",
+      "slug": "jazz"
+    },
+    {
+      "id": 2842,
+      "name": "Vortex",
+      "slug": "vortex"
+    },
+    {
+      "id": 2843,
+      "name": "Wave",
+      "slug": "wave"
+    },
+    {
+      "id": 2844,
+      "name": "Summit",
+      "slug": "summit"
+    },
+    {
+      "id": 4254,
+      "name": "California Performance Iron",
+      "slug": "california-performance-iron"
+    },
+    {
+      "id": 4288,
+      "name": "Classic 150 US",
+      "slug": "classic-150-us"
+    },
+    {
+      "id": 4289,
+      "name": "Vintage 150 US",
+      "slug": "vintage-150-us"
+    },
+    {
+      "id": 4290,
+      "name": "Greaser 150 US",
+      "slug": "greaser-150-us"
+    },
+    {
+      "id": 4291,
+      "name": "Babydoll 150 US",
+      "slug": "babydoll-150-us"
+    },
+    {
+      "id": 4292,
+      "name": "Custom 150 US",
+      "slug": "custom-150-us"
+    },
+    {
+      "id": 4297,
+      "name": "Military 150 US",
+      "slug": "military-150-us"
+    },
+    {
+      "id": 4298,
+      "name": "Classic 250 US",
+      "slug": "classic-250-us"
+    },
+    {
+      "id": 4299,
+      "name": "Greaser 250 US",
+      "slug": "greaser-250-us"
+    },
+    {
+      "id": 4301,
+      "name": "Babydoll 250 US",
+      "slug": "babydoll-250-us"
+    },
+    {
+      "id": 4302,
+      "name": "Custom 250 US",
+      "slug": "custom-250-us"
+    },
+    {
+      "id": 4304,
+      "name": "Military 250 US",
+      "slug": "military-250-us"
+    },
+    {
+      "id": 4305,
+      "name": "Thoroughbred",
+      "slug": "thoroughbred"
+    },
+    {
+      "id": 4306,
+      "name": "Delivery Cycle",
+      "slug": "delivery-cycle"
+    },
+    {
+      "id": 4369,
+      "name": "California Trailer Works",
+      "slug": "california-trailer-works"
+    },
+    {
+      "id": 6450,
+      "name": "MVP RV INC. (THOR CALIFORNIA)",
+      "slug": "mvp-rv-inc-thor-california"
+    },
+    {
+      "id": 6889,
+      "name": "MB",
+      "slug": "mb"
+    },
+    {
+      "id": 6890,
+      "name": "LR",
+      "slug": "lr"
+    },
+    {
+      "id": 6891,
+      "name": "SA",
+      "slug": "sa"
+    },
+    {
+      "id": 6892,
+      "name": "TR",
+      "slug": "tr"
+    },
+    {
+      "id": 6893,
+      "name": "SQ",
+      "slug": "sq"
+    },
+    {
+      "id": 6894,
+      "name": "QX",
+      "slug": "qx"
+    },
+    {
+      "id": 6895,
+      "name": "FD",
+      "slug": "fd"
+    },
+    {
+      "id": 8651,
+      "name": "California Live Floors Inc.",
+      "slug": "california-live-floors-inc"
+    },
+    {
+      "id": 9626,
+      "name": "Thunder/Tahoe",
+      "slug": "thunder-tahoe"
+    },
+    {
+      "id": 14923,
+      "name": "California Sidecar",
+      "slug": "california-sidecar"
+    },
+    {
+      "id": 17577,
+      "name": "CALIFORNIA METAL WORKS",
+      "slug": "california-metal-works"
+    },
+    {
+      "id": 19749,
+      "name": "Cabrillo King",
+      "slug": "cabrillo-king"
+    },
+    {
+      "id": 19750,
+      "name": "Diablo",
+      "slug": "diablo"
+    },
+    {
+      "id": 19751,
+      "name": "Rocket 88",
+      "slug": "rocket-88"
+    },
+    {
+      "id": 19752,
+      "name": "Stingrey",
+      "slug": "stingrey"
+    },
+    {
+      "id": 19753,
+      "name": "Vaquero",
+      "slug": "vaquero"
+    },
+    {
+      "id": 19754,
+      "name": "Ventana",
+      "slug": "ventana"
+    },
+    {
+      "id": 19814,
+      "name": "Popper Chopper",
+      "slug": "popper-chopper"
+    },
+    {
+      "id": 19815,
+      "name": "Captain America",
+      "slug": "captain-america"
+    },
+    {
+      "id": 19816,
+      "name": "The Billy Bike",
+      "slug": "the-billy-bike"
+    },
+    {
+      "id": 23281,
+      "name": "California's Custom Concession Trailers",
+      "slug": "california-s-custom-concession-trailers"
+    },
+    {
+      "id": 28755,
+      "name": "CALIFORNIA CONCESSION INNOVATIONS",
+      "slug": "california-concession-innovations"
+    },
+    {
+      "id": 30231,
+      "name": "California Custom Concession Trailers LLC",
+      "slug": "california-custom-concession-trailers-llc"
+    },
+    {
+      "id": 32035,
+      "name": "CALIFORNIA TINY HOUSE, INC.",
+      "slug": "california-tiny-house-inc"
+    },
+    {
+      "id": 37337,
+      "name": "California Solution Trailers LLC",
+      "slug": "california-solution-trailers-llc"
+    }
+  ]
+}

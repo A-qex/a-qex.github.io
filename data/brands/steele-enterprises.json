@@ -1,0 +1,13 @@
+{
+  "id": 4333,
+  "name": "STEELE ENTERPRISES",
+  "slug": "steele-enterprises",
+  "logo": "logos/steele-enterprises.svg",
+  "models": [
+    {
+      "id": 9135,
+      "name": "Steele Enterprises",
+      "slug": "steele-enterprises"
+    }
+  ]
+}

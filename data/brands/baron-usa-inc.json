@@ -1,0 +1,13 @@
+{
+  "id": 5132,
+  "name": "BARON USA INC",
+  "slug": "baron-usa-inc",
+  "logo": "logos/baron-usa-inc.svg",
+  "models": [
+    {
+      "id": 12855,
+      "name": "Baron USA Inc",
+      "slug": "baron-usa-inc"
+    }
+  ]
+}

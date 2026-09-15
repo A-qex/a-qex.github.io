@@ -1,0 +1,13 @@
+{
+  "id": 6811,
+  "name": "DAVE'S WELDING SERVICE",
+  "slug": "dave-s-welding-service",
+  "logo": "logos/dave-s-welding-service.svg",
+  "models": [
+    {
+      "id": 18255,
+      "name": "DAVE'S WELDING SERVICE",
+      "slug": "dave-s-welding-service"
+    }
+  ]
+}

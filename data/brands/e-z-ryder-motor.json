@@ -1,0 +1,13 @@
+{
+  "id": 4090,
+  "name": "E Z RYDER MOTOR",
+  "slug": "e-z-ryder-motor",
+  "logo": "logos/e-z-ryder-motor.svg",
+  "models": [
+    {
+      "id": 8801,
+      "name": "E Z Ryder Motor",
+      "slug": "e-z-ryder-motor"
+    }
+  ]
+}

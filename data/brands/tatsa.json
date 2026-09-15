@@ -1,0 +1,13 @@
+{
+  "id": 5595,
+  "name": "TATSA",
+  "slug": "tatsa",
+  "logo": "logos/tatsa.svg",
+  "models": [
+    {
+      "id": 14496,
+      "name": "Puma",
+      "slug": "puma"
+    }
+  ]
+}

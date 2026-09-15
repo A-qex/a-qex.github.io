@@ -1,0 +1,13 @@
+{
+  "id": 4994,
+  "name": "DIAMOND K MANUFACTURING",
+  "slug": "diamond-k-manufacturing",
+  "logo": "logos/diamond-k-manufacturing.svg",
+  "models": [
+    {
+      "id": 12250,
+      "name": "Diamond K Manufacturing",
+      "slug": "diamond-k-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1269,
+  "name": "EO TRAILER",
+  "slug": "eo-trailer",
+  "logo": "logos/eo-trailer.svg",
+  "models": [
+    {
+      "id": 4604,
+      "name": "EO TRAILER",
+      "slug": "eo-trailer"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 12391,
+  "name": "BCT",
+  "slug": "bct",
+  "logo": "logos/bct.svg",
+  "models": [
+    {
+      "id": 32314,
+      "name": "Bulldog Canyon",
+      "slug": "bulldog-canyon"
+    },
+    {
+      "id": 32315,
+      "name": "Box Canyon",
+      "slug": "box-canyon"
+    },
+    {
+      "id": 32316,
+      "name": "Grand Canyon",
+      "slug": "grand-canyon"
+    },
+    {
+      "id": 36392,
+      "name": "Blue Collar Trailers (BCTR)",
+      "slug": "blue-collar-trailers-bctr"
+    },
+    {
+      "id": 38542,
+      "name": "BCT Trailers",
+      "slug": "bct-trailers"
+    }
+  ]
+}

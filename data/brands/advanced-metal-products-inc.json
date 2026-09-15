@@ -1,0 +1,13 @@
+{
+  "id": 12000,
+  "name": "ADVANCED METAL PRODUCTS, INC",
+  "slug": "advanced-metal-products-inc",
+  "logo": "logos/advanced-metal-products-inc.svg",
+  "models": [
+    {
+      "id": 31112,
+      "name": "Advanced Metal Products, Inc",
+      "slug": "advanced-metal-products-inc"
+    }
+  ]
+}

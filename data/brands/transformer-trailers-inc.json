@@ -1,0 +1,13 @@
+{
+  "id": 8070,
+  "name": "TRANSFORMER TRAILERS, INC",
+  "slug": "transformer-trailers-inc",
+  "logo": "logos/transformer-trailers-inc.svg",
+  "models": [
+    {
+      "id": 21545,
+      "name": "Transformer",
+      "slug": "transformer"
+    }
+  ]
+}

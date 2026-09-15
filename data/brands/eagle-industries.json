@@ -1,0 +1,13 @@
+{
+  "id": 7801,
+  "name": "EAGLE INDUSTRIES",
+  "slug": "eagle-industries",
+  "logo": "logos/eagle-industries.svg",
+  "models": [
+    {
+      "id": 20955,
+      "name": "EAGLE INDUSTRIES TRAILER",
+      "slug": "eagle-industries-trailer"
+    }
+  ]
+}

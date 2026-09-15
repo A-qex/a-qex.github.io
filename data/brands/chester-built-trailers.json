@@ -1,0 +1,13 @@
+{
+  "id": 2056,
+  "name": "CHESTER BUILT TRAILERS",
+  "slug": "chester-built-trailers",
+  "logo": "logos/chester-built-trailers.svg",
+  "models": [
+    {
+      "id": 5807,
+      "name": "Chester Built Trailers",
+      "slug": "chester-built-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14033,
+  "name": "SUPERIOR TRAILERS & PARTS",
+  "slug": "superior-trailers-parts",
+  "logo": "logos/superior-trailers-parts.svg",
+  "models": [
+    {
+      "id": 37649,
+      "name": "Superior",
+      "slug": "superior"
+    }
+  ]
+}

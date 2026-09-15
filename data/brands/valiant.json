@@ -1,0 +1,18 @@
+{
+  "id": 11855,
+  "name": "VALIANT",
+  "slug": "valiant",
+  "logo": "logos/valiant.svg",
+  "models": [
+    {
+      "id": 25399,
+      "name": "Valiant Expedition Trailers, LLC",
+      "slug": "valiant-expedition-trailers-llc"
+    },
+    {
+      "id": 30612,
+      "name": "Valiant",
+      "slug": "valiant"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8274,
+  "name": "ECM",
+  "slug": "ecm",
+  "logo": "logos/ecm.svg",
+  "models": [
+    {
+      "id": 22019,
+      "name": "Eagle Custom Motorcycles",
+      "slug": "eagle-custom-motorcycles"
+    }
+  ]
+}

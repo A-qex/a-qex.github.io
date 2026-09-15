@@ -1,0 +1,53 @@
+{
+  "id": 986,
+  "name": "EV INNOVATIONS",
+  "slug": "ev-innovations",
+  "logo": "logos/ev-innovations.svg",
+  "models": [
+    {
+      "id": 4209,
+      "name": "2 Door Wave",
+      "slug": "2-door-wave"
+    },
+    {
+      "id": 4215,
+      "name": "4 Door Wave",
+      "slug": "4-door-wave"
+    },
+    {
+      "id": 4216,
+      "name": "2 Door Inizio Sports Car",
+      "slug": "2-door-inizio-sports-car"
+    },
+    {
+      "id": 4217,
+      "name": "2 Door Wave Truck",
+      "slug": "2-door-wave-truck"
+    },
+    {
+      "id": 4218,
+      "name": "4 Door Wave Truck",
+      "slug": "4-door-wave-truck"
+    },
+    {
+      "id": 4219,
+      "name": "Motorcycle Wave",
+      "slug": "motorcycle-wave"
+    },
+    {
+      "id": 4220,
+      "name": "Custom Vehicle",
+      "slug": "custom-vehicle"
+    },
+    {
+      "id": 4221,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 4222,
+      "name": "Liv Wise",
+      "slug": "liv-wise"
+    }
+  ]
+}

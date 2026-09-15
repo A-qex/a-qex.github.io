@@ -1,0 +1,13 @@
+{
+  "id": 4371,
+  "name": "TEXAS TRUCK AND TRAILER",
+  "slug": "texas-truck-and-trailer",
+  "logo": "logos/texas-truck-and-trailer.svg",
+  "models": [
+    {
+      "id": 9176,
+      "name": "Texas Truck and Trailer",
+      "slug": "texas-truck-and-trailer"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 11823,
+  "name": "SMARDA SCOOTER",
+  "slug": "smarda-scooter",
+  "logo": "logos/smarda-scooter.svg",
+  "models": [
+    {
+      "id": 30555,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30556,
+      "name": "SMD",
+      "slug": "smd"
+    },
+    {
+      "id": 30563,
+      "name": "H1",
+      "slug": "h1"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12717,
+  "name": "SPARTAN TRAILERS",
+  "slug": "spartan-trailers",
+  "logo": "logos/spartan-trailers.svg",
+  "models": [
+    {
+      "id": 33469,
+      "name": "SPARTAN TRAILERS",
+      "slug": "spartan-trailers"
+    }
+  ]
+}

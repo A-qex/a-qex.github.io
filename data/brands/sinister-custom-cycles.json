@@ -1,0 +1,18 @@
+{
+  "id": 3680,
+  "name": "SINISTER CUSTOM CYCLES",
+  "slug": "sinister-custom-cycles",
+  "logo": "logos/sinister-custom-cycles.svg",
+  "models": [
+    {
+      "id": 8089,
+      "name": "Candyass",
+      "slug": "candyass"
+    },
+    {
+      "id": 20261,
+      "name": "Hardass",
+      "slug": "hardass"
+    }
+  ]
+}

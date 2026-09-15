@@ -1,0 +1,18 @@
+{
+  "id": 4012,
+  "name": "CRIMINALISTICS",
+  "slug": "criminalistics",
+  "logo": "logos/criminalistics.svg",
+  "models": [
+    {
+      "id": 8681,
+      "name": "Criminalistics",
+      "slug": "criminalistics"
+    },
+    {
+      "id": 23868,
+      "name": "Innovative Control dba Criminalistics, Inc.",
+      "slug": "innovative-control-dba-criminalistics-inc"
+    }
+  ]
+}

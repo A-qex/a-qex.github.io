@@ -1,0 +1,13 @@
+{
+  "id": 5976,
+  "name": "WESTERN RV",
+  "slug": "western-rv",
+  "logo": "logos/western-rv.svg",
+  "models": [
+    {
+      "id": 15684,
+      "name": "Western RV",
+      "slug": "western-rv"
+    }
+  ]
+}

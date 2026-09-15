@@ -1,0 +1,13 @@
+{
+  "id": 10844,
+  "name": "TYEE",
+  "slug": "tyee",
+  "logo": "logos/tyee.svg",
+  "models": [
+    {
+      "id": 28392,
+      "name": "TYEE",
+      "slug": "tyee"
+    }
+  ]
+}

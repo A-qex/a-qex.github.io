@@ -1,0 +1,13 @@
+{
+  "id": 9434,
+  "name": "STEVE'S WELDING SERVICE & MACHINE SHOP",
+  "slug": "steve-s-welding-service-machine-shop",
+  "logo": "logos/steve-s-welding-service-machine-shop.svg",
+  "models": [
+    {
+      "id": 23695,
+      "name": "Steve's Welding Service & Machine Shop",
+      "slug": "steve-s-welding-service-machine-shop"
+    }
+  ]
+}

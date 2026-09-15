@@ -1,0 +1,23 @@
+{
+  "id": 7564,
+  "name": "REDLINE",
+  "slug": "redline",
+  "logo": "logos/redline.svg",
+  "models": [
+    {
+      "id": 20476,
+      "name": "Redline",
+      "slug": "redline"
+    },
+    {
+      "id": 30375,
+      "name": "REDLINE",
+      "slug": "redline"
+    },
+    {
+      "id": 30377,
+      "name": "Crownline",
+      "slug": "crownline"
+    }
+  ]
+}

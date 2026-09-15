@@ -1,0 +1,98 @@
+{
+  "id": 683,
+  "name": "AMERICAN MADE",
+  "slug": "american-made",
+  "logo": "logos/american-made.svg",
+  "models": [
+    {
+      "id": 3803,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 3804,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 3805,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 3806,
+      "name": "Street Rod",
+      "slug": "street-rod"
+    },
+    {
+      "id": 10009,
+      "name": "Screamin Demon",
+      "slug": "screamin-demon"
+    },
+    {
+      "id": 10010,
+      "name": "Devils Advocate",
+      "slug": "devils-advocate"
+    },
+    {
+      "id": 10011,
+      "name": "Merc",
+      "slug": "merc"
+    },
+    {
+      "id": 10012,
+      "name": "Reaper",
+      "slug": "reaper"
+    },
+    {
+      "id": 10013,
+      "name": "The Sled",
+      "slug": "the-sled"
+    },
+    {
+      "id": 10014,
+      "name": "Venom",
+      "slug": "venom"
+    },
+    {
+      "id": 11828,
+      "name": "Athena",
+      "slug": "athena"
+    },
+    {
+      "id": 11829,
+      "name": "GTX",
+      "slug": "gtx"
+    },
+    {
+      "id": 11830,
+      "name": "Miss Behavin",
+      "slug": "miss-behavin"
+    },
+    {
+      "id": 11831,
+      "name": "Paradox",
+      "slug": "paradox"
+    },
+    {
+      "id": 22717,
+      "name": "Big Bear Choppers",
+      "slug": "big-bear-choppers"
+    },
+    {
+      "id": 29510,
+      "name": "American Made Chassis",
+      "slug": "american-made-chassis"
+    },
+    {
+      "id": 36037,
+      "name": "AMERICAN MADE QUALITY ALUMINUM TRAILERS",
+      "slug": "american-made-quality-aluminum-trailers"
+    },
+    {
+      "id": 36056,
+      "name": "American Made Products",
+      "slug": "american-made-products"
+    }
+  ]
+}

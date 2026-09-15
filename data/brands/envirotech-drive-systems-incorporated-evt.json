@@ -1,0 +1,38 @@
+{
+  "id": 11811,
+  "name": "ENVIROTECH DRIVE SYSTEMS INCORPORATED (EVT)",
+  "slug": "envirotech-drive-systems-incorporated-evt",
+  "logo": "logos/envirotech-drive-systems-incorporated-evt.svg",
+  "models": [
+    {
+      "id": 25009,
+      "name": "Urban",
+      "slug": "urban"
+    },
+    {
+      "id": 25010,
+      "name": "Logistic",
+      "slug": "logistic"
+    },
+    {
+      "id": 30532,
+      "name": "E Go",
+      "slug": "e-go"
+    },
+    {
+      "id": 30533,
+      "name": "Bumble Bee",
+      "slug": "bumble-bee"
+    },
+    {
+      "id": 30534,
+      "name": "E 1000",
+      "slug": "e-1000"
+    },
+    {
+      "id": 30535,
+      "name": "E 2000",
+      "slug": "e-2000"
+    }
+  ]
+}

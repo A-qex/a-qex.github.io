@@ -1,0 +1,13 @@
+{
+  "id": 7382,
+  "name": "TWISTER TRAILER MFG INC",
+  "slug": "twister-trailer-mfg-inc",
+  "logo": "logos/twister-trailer-mfg-inc.svg",
+  "models": [
+    {
+      "id": 19745,
+      "name": "Twister Trailer Mfg Inc",
+      "slug": "twister-trailer-mfg-inc"
+    }
+  ]
+}

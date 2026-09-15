@@ -1,0 +1,13 @@
+{
+  "id": 14056,
+  "name": "EARTH FIRST",
+  "slug": "earth-first",
+  "logo": "logos/earth-first.svg",
+  "models": [
+    {
+      "id": 37857,
+      "name": "Earth First",
+      "slug": "earth-first"
+    }
+  ]
+}

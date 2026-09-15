@@ -1,0 +1,138 @@
+{
+  "id": 523,
+  "name": "SUBARU",
+  "slug": "subaru",
+  "logo": "logos/subaru.svg",
+  "models": [
+    {
+      "id": 2232,
+      "name": "Legacy",
+      "slug": "legacy"
+    },
+    {
+      "id": 2233,
+      "name": "Outback",
+      "slug": "outback"
+    },
+    {
+      "id": 2234,
+      "name": "Forester",
+      "slug": "forester"
+    },
+    {
+      "id": 2235,
+      "name": "Impreza",
+      "slug": "impreza"
+    },
+    {
+      "id": 2236,
+      "name": "XV CrossTrek",
+      "slug": "xv-crosstrek"
+    },
+    {
+      "id": 2237,
+      "name": "WRX",
+      "slug": "wrx"
+    },
+    {
+      "id": 2238,
+      "name": "BRZ",
+      "slug": "brz"
+    },
+    {
+      "id": 2319,
+      "name": "Baja",
+      "slug": "baja"
+    },
+    {
+      "id": 2320,
+      "name": "B9 Tribeca",
+      "slug": "b9-tribeca"
+    },
+    {
+      "id": 6093,
+      "name": "SVX",
+      "slug": "svx"
+    },
+    {
+      "id": 13580,
+      "name": "Crosstrek",
+      "slug": "crosstrek"
+    },
+    {
+      "id": 14213,
+      "name": "Justy",
+      "slug": "justy"
+    },
+    {
+      "id": 14226,
+      "name": "Loyale",
+      "slug": "loyale"
+    },
+    {
+      "id": 14245,
+      "name": "Brat",
+      "slug": "brat"
+    },
+    {
+      "id": 17873,
+      "name": "XT",
+      "slug": "xt"
+    },
+    {
+      "id": 17874,
+      "name": "XT6",
+      "slug": "xt6"
+    },
+    {
+      "id": 18054,
+      "name": "DL",
+      "slug": "dl"
+    },
+    {
+      "id": 18055,
+      "name": "GL",
+      "slug": "gl"
+    },
+    {
+      "id": 18056,
+      "name": "GL-10",
+      "slug": "gl-10"
+    },
+    {
+      "id": 18059,
+      "name": "RX",
+      "slug": "rx"
+    },
+    {
+      "id": 18081,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 18099,
+      "name": "GLF",
+      "slug": "glf"
+    },
+    {
+      "id": 24836,
+      "name": "Ascent",
+      "slug": "ascent"
+    },
+    {
+      "id": 30191,
+      "name": "Solterra",
+      "slug": "solterra"
+    },
+    {
+      "id": 37354,
+      "name": "Trailseeker",
+      "slug": "trailseeker"
+    },
+    {
+      "id": 37418,
+      "name": "Uncharted",
+      "slug": "uncharted"
+    }
+  ]
+}

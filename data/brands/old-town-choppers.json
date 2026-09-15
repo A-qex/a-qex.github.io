@@ -1,0 +1,13 @@
+{
+  "id": 2494,
+  "name": "OLD TOWN CHOPPERS",
+  "slug": "old-town-choppers",
+  "logo": "logos/old-town-choppers.svg",
+  "models": [
+    {
+      "id": 6317,
+      "name": "Old town Choppers Motorcycle",
+      "slug": "old-town-choppers-motorcycle"
+    }
+  ]
+}

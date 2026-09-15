@@ -1,0 +1,13 @@
+{
+  "id": 3754,
+  "name": "SMI & HYDRAULICS",
+  "slug": "smi-hydraulics",
+  "logo": "logos/smi-hydraulics.svg",
+  "models": [
+    {
+      "id": 8221,
+      "name": "SMI & HYDRAULICS",
+      "slug": "smi-hydraulics"
+    }
+  ]
+}

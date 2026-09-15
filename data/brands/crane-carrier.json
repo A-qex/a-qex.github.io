@@ -1,0 +1,163 @@
+{
+  "id": 739,
+  "name": "CRANE CARRIER",
+  "slug": "crane-carrier",
+  "logo": "logos/crane-carrier.svg",
+  "models": [
+    {
+      "id": 3883,
+      "name": "Centurion",
+      "slug": "centurion"
+    },
+    {
+      "id": 3884,
+      "name": "Low Entry",
+      "slug": "low-entry"
+    },
+    {
+      "id": 3885,
+      "name": "Drill Rig",
+      "slug": "drill-rig"
+    },
+    {
+      "id": 3886,
+      "name": "Equipment Carrier",
+      "slug": "equipment-carrier"
+    },
+    {
+      "id": 3887,
+      "name": "Glider Kit",
+      "slug": "glider-kit"
+    },
+    {
+      "id": 3924,
+      "name": "Century III",
+      "slug": "century-iii"
+    },
+    {
+      "id": 12429,
+      "name": "Century II",
+      "slug": "century-ii"
+    },
+    {
+      "id": 12430,
+      "name": "Corsair",
+      "slug": "corsair"
+    },
+    {
+      "id": 12431,
+      "name": "Integrated Front Loader",
+      "slug": "integrated-front-loader"
+    },
+    {
+      "id": 12432,
+      "name": "Integrated Rear Loader",
+      "slug": "integrated-rear-loader"
+    },
+    {
+      "id": 12433,
+      "name": "Integrated Side Loader",
+      "slug": "integrated-side-loader"
+    },
+    {
+      "id": 17398,
+      "name": "Recycle Equipment",
+      "slug": "recycle-equipment"
+    },
+    {
+      "id": 17399,
+      "name": "School Bus",
+      "slug": "school-bus"
+    },
+    {
+      "id": 26303,
+      "name": "LET2",
+      "slug": "let2"
+    },
+    {
+      "id": 26304,
+      "name": "LET2CC",
+      "slug": "let2cc"
+    },
+    {
+      "id": 26305,
+      "name": "LDT2",
+      "slug": "ldt2"
+    },
+    {
+      "id": 26306,
+      "name": "LDT2CC",
+      "slug": "ldt2cc"
+    },
+    {
+      "id": 26307,
+      "name": "COE2",
+      "slug": "coe2"
+    },
+    {
+      "id": 26308,
+      "name": "COE3",
+      "slug": "coe3"
+    },
+    {
+      "id": 26309,
+      "name": "DR",
+      "slug": "dr"
+    },
+    {
+      "id": 26310,
+      "name": "WS",
+      "slug": "ws"
+    },
+    {
+      "id": 26311,
+      "name": "AG",
+      "slug": "ag"
+    },
+    {
+      "id": 26312,
+      "name": "C3100",
+      "slug": "c3100"
+    },
+    {
+      "id": 26313,
+      "name": "KF3200C",
+      "slug": "kf3200c"
+    },
+    {
+      "id": 26314,
+      "name": "C3300",
+      "slug": "c3300"
+    },
+    {
+      "id": 26315,
+      "name": "C6000",
+      "slug": "c6000"
+    },
+    {
+      "id": 26317,
+      "name": "Crane Carrier Company",
+      "slug": "crane-carrier-company"
+    },
+    {
+      "id": 28055,
+      "name": "OEM",
+      "slug": "oem"
+    },
+    {
+      "id": 28056,
+      "name": "LNT",
+      "slug": "lnt"
+    },
+    {
+      "id": 28057,
+      "name": "LETOE",
+      "slug": "letoe"
+    },
+    {
+      "id": 29589,
+      "name": "COE4",
+      "slug": "coe4"
+    }
+  ]
+}

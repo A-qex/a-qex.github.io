@@ -1,0 +1,13 @@
+{
+  "id": 11719,
+  "name": "TINY HOME RV",
+  "slug": "tiny-home-rv",
+  "logo": "logos/tiny-home-rv.svg",
+  "models": [
+    {
+      "id": 30313,
+      "name": "Tiny Home RV",
+      "slug": "tiny-home-rv"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 9607,
+  "name": "AMERICAN TRAILER MFG",
+  "slug": "american-trailer-mfg",
+  "logo": "logos/american-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 24056,
+      "name": "American Trailer MFG",
+      "slug": "american-trailer-mfg"
+    },
+    {
+      "id": 35677,
+      "name": "American Trailer Mfg. Co",
+      "slug": "american-trailer-mfg-co"
+    }
+  ]
+}

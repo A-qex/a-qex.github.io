@@ -1,0 +1,13 @@
+{
+  "id": 3474,
+  "name": "TULSA RIG IRON",
+  "slug": "tulsa-rig-iron",
+  "logo": "logos/tulsa-rig-iron.svg",
+  "models": [
+    {
+      "id": 7767,
+      "name": "Tulsa Rig Iron",
+      "slug": "tulsa-rig-iron"
+    }
+  ]
+}

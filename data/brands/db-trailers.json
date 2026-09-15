@@ -1,0 +1,13 @@
+{
+  "id": 2844,
+  "name": "DB TRAILERS",
+  "slug": "db-trailers",
+  "logo": "logos/db-trailers.svg",
+  "models": [
+    {
+      "id": 6787,
+      "name": "DB Trailers",
+      "slug": "db-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4381,
+  "name": "SIDE KICK RV",
+  "slug": "side-kick-rv",
+  "logo": "logos/side-kick-rv.svg",
+  "models": [
+    {
+      "id": 9186,
+      "name": "Side Kick RV Inc.",
+      "slug": "side-kick-rv-inc"
+    }
+  ]
+}

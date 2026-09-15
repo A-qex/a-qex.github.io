@@ -1,0 +1,13 @@
+{
+  "id": 10173,
+  "name": "PDQ TRAILERS",
+  "slug": "pdq-trailers",
+  "logo": "logos/pdq-trailers.svg",
+  "models": [
+    {
+      "id": 26478,
+      "name": "PDQ Trailers",
+      "slug": "pdq-trailers"
+    }
+  ]
+}

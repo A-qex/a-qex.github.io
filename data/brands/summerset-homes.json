@@ -1,0 +1,13 @@
+{
+  "id": 5916,
+  "name": "SUMMERSET HOMES",
+  "slug": "summerset-homes",
+  "logo": "logos/summerset-homes.svg",
+  "models": [
+    {
+      "id": 15392,
+      "name": "Summerset Homes",
+      "slug": "summerset-homes"
+    }
+  ]
+}

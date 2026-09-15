@@ -1,0 +1,13 @@
+{
+  "id": 8101,
+  "name": "5R RANCH TRAILERS",
+  "slug": "5r-ranch-trailers",
+  "logo": "logos/5r-ranch-trailers.svg",
+  "models": [
+    {
+      "id": 21631,
+      "name": "5R Ranch Trailers",
+      "slug": "5r-ranch-trailers"
+    }
+  ]
+}

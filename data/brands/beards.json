@@ -1,0 +1,13 @@
+{
+  "id": 10521,
+  "name": "BEARDS",
+  "slug": "beards",
+  "logo": "logos/beards.svg",
+  "models": [
+    {
+      "id": 27672,
+      "name": "Beards",
+      "slug": "beards"
+    }
+  ]
+}

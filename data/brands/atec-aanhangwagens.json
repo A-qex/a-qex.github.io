@@ -1,0 +1,13 @@
+{
+  "id": 1236,
+  "name": "ATEC AANHANGWAGENS",
+  "slug": "atec-aanhangwagens",
+  "logo": "logos/atec-aanhangwagens.svg",
+  "models": [
+    {
+      "id": 4562,
+      "name": "Atec Aanhangwagens",
+      "slug": "atec-aanhangwagens"
+    }
+  ]
+}

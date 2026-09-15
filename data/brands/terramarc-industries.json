@@ -1,0 +1,13 @@
+{
+  "id": 8825,
+  "name": "TERRAMARC INDUSTRIES",
+  "slug": "terramarc-industries",
+  "logo": "logos/terramarc-industries.svg",
+  "models": [
+    {
+      "id": 22924,
+      "name": "TerraMarc Industries",
+      "slug": "terramarc-industries"
+    }
+  ]
+}

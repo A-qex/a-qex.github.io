@@ -1,0 +1,43 @@
+{
+  "id": 5254,
+  "name": "TRAILER & TRUCK",
+  "slug": "trailer-truck",
+  "logo": "logos/trailer-truck.svg",
+  "models": [
+    {
+      "id": 7385,
+      "name": "S & S Trailer & Truck Equipment",
+      "slug": "s-s-trailer-truck-equipment"
+    },
+    {
+      "id": 8640,
+      "name": "Cascade Trailer & Truck",
+      "slug": "cascade-trailer-truck"
+    },
+    {
+      "id": 13320,
+      "name": "Trailer & Truck",
+      "slug": "trailer-truck"
+    },
+    {
+      "id": 20375,
+      "name": "MP Trailer & Truck Bodies Inc",
+      "slug": "mp-trailer-truck-bodies-inc"
+    },
+    {
+      "id": 20683,
+      "name": "Hoosier Trailer & Truck Equipment, Inc.",
+      "slug": "hoosier-trailer-truck-equipment-inc"
+    },
+    {
+      "id": 21358,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 21359,
+      "name": "Special",
+      "slug": "special"
+    }
+  ]
+}

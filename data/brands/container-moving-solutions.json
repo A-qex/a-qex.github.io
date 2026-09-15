@@ -1,0 +1,13 @@
+{
+  "id": 10590,
+  "name": "CONTAINER MOVING SOLUTIONS",
+  "slug": "container-moving-solutions",
+  "logo": "logos/container-moving-solutions.svg",
+  "models": [
+    {
+      "id": 27831,
+      "name": "Container Moving Solutions",
+      "slug": "container-moving-solutions"
+    }
+  ]
+}

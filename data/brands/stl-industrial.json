@@ -1,0 +1,13 @@
+{
+  "id": 12350,
+  "name": "STL INDUSTRIAL",
+  "slug": "stl-industrial",
+  "logo": "logos/stl-industrial.svg",
+  "models": [
+    {
+      "id": 32234,
+      "name": "STL INDUSTRIAL",
+      "slug": "stl-industrial"
+    }
+  ]
+}

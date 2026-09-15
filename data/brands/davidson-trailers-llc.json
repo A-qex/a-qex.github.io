@@ -1,0 +1,13 @@
+{
+  "id": 10212,
+  "name": "DAVIDSON TRAILERS, LLC",
+  "slug": "davidson-trailers-llc",
+  "logo": "logos/davidson-trailers-llc.svg",
+  "models": [
+    {
+      "id": 26720,
+      "name": "Davidson Trailers, LLC",
+      "slug": "davidson-trailers-llc"
+    }
+  ]
+}

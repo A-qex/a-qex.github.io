@@ -1,0 +1,13 @@
+{
+  "id": 9269,
+  "name": "C & O MANUFACTURING",
+  "slug": "c-o-manufacturing",
+  "logo": "logos/c-o-manufacturing.svg",
+  "models": [
+    {
+      "id": 23503,
+      "name": "C & O Manufacturing",
+      "slug": "c-o-manufacturing"
+    }
+  ]
+}

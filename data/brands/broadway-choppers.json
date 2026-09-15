@@ -1,0 +1,13 @@
+{
+  "id": 9525,
+  "name": "BROADWAY CHOPPERS",
+  "slug": "broadway-choppers",
+  "logo": "logos/broadway-choppers.svg",
+  "models": [
+    {
+      "id": 23807,
+      "name": "Broadway Choppers",
+      "slug": "broadway-choppers"
+    }
+  ]
+}

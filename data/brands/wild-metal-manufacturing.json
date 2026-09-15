@@ -1,0 +1,13 @@
+{
+  "id": 3841,
+  "name": "WILD METAL MANUFACTURING",
+  "slug": "wild-metal-manufacturing",
+  "logo": "logos/wild-metal-manufacturing.svg",
+  "models": [
+    {
+      "id": 8403,
+      "name": "Wild Metal Manufacturing",
+      "slug": "wild-metal-manufacturing"
+    }
+  ]
+}

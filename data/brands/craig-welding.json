@@ -1,0 +1,13 @@
+{
+  "id": 734,
+  "name": "CRAIG WELDING",
+  "slug": "craig-welding",
+  "logo": "logos/craig-welding.svg",
+  "models": [
+    {
+      "id": 3875,
+      "name": "Craig Welding",
+      "slug": "craig-welding"
+    }
+  ]
+}

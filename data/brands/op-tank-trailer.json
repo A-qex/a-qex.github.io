@@ -1,0 +1,13 @@
+{
+  "id": 2446,
+  "name": "OP TANK TRAILER",
+  "slug": "op-tank-trailer",
+  "logo": "logos/op-tank-trailer.svg",
+  "models": [
+    {
+      "id": 6248,
+      "name": "OP Tank Trailer Model",
+      "slug": "op-tank-trailer-model"
+    }
+  ]
+}

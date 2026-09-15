@@ -1,0 +1,13 @@
+{
+  "id": 12616,
+  "name": "ECOCAMPOR",
+  "slug": "ecocampor",
+  "logo": "logos/ecocampor.svg",
+  "models": [
+    {
+      "id": 33122,
+      "name": "ECOCAMPOR",
+      "slug": "ecocampor"
+    }
+  ]
+}

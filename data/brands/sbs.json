@@ -1,0 +1,13 @@
+{
+  "id": 13266,
+  "name": "SBS",
+  "slug": "sbs",
+  "logo": "logos/sbs.svg",
+  "models": [
+    {
+      "id": 35212,
+      "name": "SBS",
+      "slug": "sbs"
+    }
+  ]
+}

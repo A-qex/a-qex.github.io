@@ -1,0 +1,13 @@
+{
+  "id": 8238,
+  "name": "NOBLES INC",
+  "slug": "nobles-inc",
+  "logo": "logos/nobles-inc.svg",
+  "models": [
+    {
+      "id": 21928,
+      "name": "Nobles, Inc Trailer",
+      "slug": "nobles-inc-trailer"
+    }
+  ]
+}

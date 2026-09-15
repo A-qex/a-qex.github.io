@@ -1,0 +1,13 @@
+{
+  "id": 11754,
+  "name": "AIR-FLO",
+  "slug": "air-flo",
+  "logo": "logos/air-flo.svg",
+  "models": [
+    {
+      "id": 30393,
+      "name": "Air-Flo",
+      "slug": "air-flo"
+    }
+  ]
+}

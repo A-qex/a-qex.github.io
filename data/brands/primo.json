@@ -1,0 +1,18 @@
+{
+  "id": 13951,
+  "name": "PRIMO",
+  "slug": "primo",
+  "logo": "logos/primo.svg",
+  "models": [
+    {
+      "id": 21935,
+      "name": "PRIMO TRAILERS",
+      "slug": "primo-trailers"
+    },
+    {
+      "id": 37369,
+      "name": "PRIMO",
+      "slug": "primo"
+    }
+  ]
+}

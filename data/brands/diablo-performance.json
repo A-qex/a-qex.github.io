@@ -1,0 +1,13 @@
+{
+  "id": 1315,
+  "name": "DIABLO PERFORMANCE",
+  "slug": "diablo-performance",
+  "logo": "logos/diablo-performance.svg",
+  "models": [
+    {
+      "id": 4664,
+      "name": "Diablo Performance",
+      "slug": "diablo-performance"
+    }
+  ]
+}

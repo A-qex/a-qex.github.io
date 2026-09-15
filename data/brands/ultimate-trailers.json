@@ -1,0 +1,13 @@
+{
+  "id": 3586,
+  "name": "ULTIMATE TRAILERS",
+  "slug": "ultimate-trailers",
+  "logo": "logos/ultimate-trailers.svg",
+  "models": [
+    {
+      "id": 7964,
+      "name": "Ultimate Trailers",
+      "slug": "ultimate-trailers"
+    }
+  ]
+}

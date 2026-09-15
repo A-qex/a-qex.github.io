@@ -1,0 +1,23 @@
+{
+  "id": 3553,
+  "name": "SHILOH CUSTOM KARTS",
+  "slug": "shiloh-custom-karts",
+  "logo": "logos/shiloh-custom-karts.svg",
+  "models": [
+    {
+      "id": 7904,
+      "name": "Crusier 2 passenger",
+      "slug": "crusier-2-passenger"
+    },
+    {
+      "id": 7905,
+      "name": "Crusier 4 passenger",
+      "slug": "crusier-4-passenger"
+    },
+    {
+      "id": 7906,
+      "name": "Crusier 6 passenger",
+      "slug": "crusier-6-passenger"
+    }
+  ]
+}

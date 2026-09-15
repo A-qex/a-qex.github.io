@@ -1,0 +1,13 @@
+{
+  "id": 681,
+  "name": "WESTSIDE TRAILERS",
+  "slug": "westside-trailers",
+  "logo": "logos/westside-trailers.svg",
+  "models": [
+    {
+      "id": 3801,
+      "name": "Westside Trailers",
+      "slug": "westside-trailers"
+    }
+  ]
+}

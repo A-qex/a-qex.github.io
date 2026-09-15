@@ -1,0 +1,13 @@
+{
+  "id": 2960,
+  "name": "SCHLAGEL MANUFACTURING INC",
+  "slug": "schlagel-manufacturing-inc",
+  "logo": "logos/schlagel-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 6950,
+      "name": "SCHLAGEL MANUFACTURING",
+      "slug": "schlagel-manufacturing"
+    }
+  ]
+}

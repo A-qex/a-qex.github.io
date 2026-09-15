@@ -1,0 +1,33 @@
+{
+  "id": 7635,
+  "name": "RANGER",
+  "slug": "ranger",
+  "logo": "logos/ranger.svg",
+  "models": [
+    {
+      "id": 6783,
+      "name": "Ranger Boat",
+      "slug": "ranger-boat"
+    },
+    {
+      "id": 16108,
+      "name": "AMPHI-RANGER",
+      "slug": "amphi-ranger"
+    },
+    {
+      "id": 20575,
+      "name": "Ranger",
+      "slug": "ranger"
+    },
+    {
+      "id": 29251,
+      "name": "Ranger Trailer",
+      "slug": "ranger-trailer"
+    },
+    {
+      "id": 29466,
+      "name": "FreeRanger",
+      "slug": "freeranger"
+    }
+  ]
+}

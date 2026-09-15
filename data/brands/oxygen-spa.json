@@ -1,0 +1,23 @@
+{
+  "id": 2529,
+  "name": "OXYGEN SPA",
+  "slug": "oxygen-spa",
+  "logo": "logos/oxygen-spa.svg",
+  "models": [
+    {
+      "id": 6353,
+      "name": "CargoScooter S",
+      "slug": "cargoscooter-s"
+    },
+    {
+      "id": 6354,
+      "name": "PostScooter",
+      "slug": "postscooter"
+    },
+    {
+      "id": 15337,
+      "name": "CargoScooter",
+      "slug": "cargoscooter"
+    }
+  ]
+}

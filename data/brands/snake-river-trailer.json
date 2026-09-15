@@ -1,0 +1,13 @@
+{
+  "id": 3765,
+  "name": "SNAKE RIVER TRAILER",
+  "slug": "snake-river-trailer",
+  "logo": "logos/snake-river-trailer.svg",
+  "models": [
+    {
+      "id": 8250,
+      "name": "SNAKE RIVER TRAILER",
+      "slug": "snake-river-trailer"
+    }
+  ]
+}

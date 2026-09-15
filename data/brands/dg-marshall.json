@@ -1,0 +1,13 @@
+{
+  "id": 11733,
+  "name": "DG MARSHALL",
+  "slug": "dg-marshall",
+  "logo": "logos/dg-marshall.svg",
+  "models": [
+    {
+      "id": 30363,
+      "name": "DG Marshall",
+      "slug": "dg-marshall"
+    }
+  ]
+}

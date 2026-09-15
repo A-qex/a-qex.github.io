@@ -1,0 +1,13 @@
+{
+  "id": 2457,
+  "name": "OHALEE TRAILERS",
+  "slug": "ohalee-trailers",
+  "logo": "logos/ohalee-trailers.svg",
+  "models": [
+    {
+      "id": 6270,
+      "name": "Ohalee Trailer",
+      "slug": "ohalee-trailer"
+    }
+  ]
+}

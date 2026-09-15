@@ -1,0 +1,18 @@
+{
+  "id": 3412,
+  "name": "THOROUGHBRED MOTORSPORTS INC",
+  "slug": "thoroughbred-motorsports-inc",
+  "logo": "logos/thoroughbred-motorsports-inc.svg",
+  "models": [
+    {
+      "id": 7698,
+      "name": "Stallion",
+      "slug": "stallion"
+    },
+    {
+      "id": 7699,
+      "name": "Thoroughbred Trailer",
+      "slug": "thoroughbred-trailer"
+    }
+  ]
+}

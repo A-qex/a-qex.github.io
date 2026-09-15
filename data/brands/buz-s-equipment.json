@@ -1,0 +1,13 @@
+{
+  "id": 9977,
+  "name": "BUZ'S EQUIPMENT",
+  "slug": "buz-s-equipment",
+  "logo": "logos/buz-s-equipment.svg",
+  "models": [
+    {
+      "id": 25829,
+      "name": "Buz's Equipment",
+      "slug": "buz-s-equipment"
+    }
+  ]
+}

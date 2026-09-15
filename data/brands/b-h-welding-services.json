@@ -1,0 +1,13 @@
+{
+  "id": 9117,
+  "name": "B & H WELDING SERVICES",
+  "slug": "b-h-welding-services",
+  "logo": "logos/b-h-welding-services.svg",
+  "models": [
+    {
+      "id": 23350,
+      "name": "B & H Welding Services",
+      "slug": "b-h-welding-services"
+    }
+  ]
+}

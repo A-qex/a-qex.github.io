@@ -1,0 +1,18 @@
+{
+  "id": 655,
+  "name": "CUSTOM SERVICES",
+  "slug": "custom-services",
+  "logo": "logos/custom-services.svg",
+  "models": [
+    {
+      "id": 6144,
+      "name": "Custom Services",
+      "slug": "custom-services"
+    },
+    {
+      "id": 33278,
+      "name": "PRECISION CUSTOM SERVICES LLC",
+      "slug": "precision-custom-services-llc"
+    }
+  ]
+}

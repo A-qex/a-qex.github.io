@@ -1,0 +1,13 @@
+{
+  "id": 5985,
+  "name": "AMERICAN BOS CORP",
+  "slug": "american-bos-corp",
+  "logo": "logos/american-bos-corp.svg",
+  "models": [
+    {
+      "id": 15712,
+      "name": "American Bos Corp",
+      "slug": "american-bos-corp"
+    }
+  ]
+}

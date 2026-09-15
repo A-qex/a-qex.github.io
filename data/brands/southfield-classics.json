@@ -1,0 +1,13 @@
+{
+  "id": 13341,
+  "name": "SOUTHFIELD CLASSICS",
+  "slug": "southfield-classics",
+  "logo": "logos/southfield-classics.svg",
+  "models": [
+    {
+      "id": 35368,
+      "name": "SC31T",
+      "slug": "sc31t"
+    }
+  ]
+}

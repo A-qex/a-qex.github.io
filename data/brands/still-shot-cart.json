@@ -1,0 +1,13 @@
+{
+  "id": 11290,
+  "name": "STILL SHOT CART",
+  "slug": "still-shot-cart",
+  "logo": "logos/still-shot-cart.svg",
+  "models": [
+    {
+      "id": 29337,
+      "name": "Still Shot Cart",
+      "slug": "still-shot-cart"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5143,
+  "name": "CARDER'S CUSTOM CYCLES",
+  "slug": "carder-s-custom-cycles",
+  "logo": "logos/carder-s-custom-cycles.svg",
+  "models": [
+    {
+      "id": 12889,
+      "name": "Carder's Custom Cycles",
+      "slug": "carder-s-custom-cycles"
+    }
+  ]
+}

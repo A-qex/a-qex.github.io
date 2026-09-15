@@ -1,0 +1,18 @@
+{
+  "id": 4413,
+  "name": "TRI STATE INDUSTRIES",
+  "slug": "tri-state-industries",
+  "logo": "logos/tri-state-industries.svg",
+  "models": [
+    {
+      "id": 9240,
+      "name": "Tri State Industries",
+      "slug": "tri-state-industries"
+    },
+    {
+      "id": 20333,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

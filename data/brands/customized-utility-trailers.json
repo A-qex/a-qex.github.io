@@ -1,0 +1,13 @@
+{
+  "id": 8253,
+  "name": "CUSTOMIZED UTILITY TRAILERS",
+  "slug": "customized-utility-trailers",
+  "logo": "logos/customized-utility-trailers.svg",
+  "models": [
+    {
+      "id": 21949,
+      "name": "Customized Utility Trailers",
+      "slug": "customized-utility-trailers"
+    }
+  ]
+}

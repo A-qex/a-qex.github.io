@@ -1,0 +1,18 @@
+{
+  "id": 11707,
+  "name": "UNITED TINY HOMES",
+  "slug": "united-tiny-homes",
+  "logo": "logos/united-tiny-homes.svg",
+  "models": [
+    {
+      "id": 30274,
+      "name": "United Tiny Homes",
+      "slug": "united-tiny-homes"
+    },
+    {
+      "id": 32276,
+      "name": "Tiny Home",
+      "slug": "tiny-home"
+    }
+  ]
+}

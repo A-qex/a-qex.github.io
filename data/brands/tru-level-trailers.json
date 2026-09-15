@@ -1,0 +1,13 @@
+{
+  "id": 6838,
+  "name": "TRU LEVEL TRAILERS",
+  "slug": "tru-level-trailers",
+  "logo": "logos/tru-level-trailers.svg",
+  "models": [
+    {
+      "id": 18321,
+      "name": "TRU LEVEL TRAILERS",
+      "slug": "tru-level-trailers"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 7384,
+  "name": "STAR MANUFACTURING INC",
+  "slug": "star-manufacturing-inc",
+  "logo": "logos/star-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 27421,
+      "name": "NEUSTAR MANUFACTURING INC",
+      "slug": "neustar-manufacturing-inc"
+    },
+    {
+      "id": 35108,
+      "name": "STAR MANUFACTURING INC",
+      "slug": "star-manufacturing-inc"
+    }
+  ]
+}

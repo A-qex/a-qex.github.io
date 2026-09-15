@@ -1,0 +1,58 @@
+{
+  "id": 13987,
+  "name": "DELTA",
+  "slug": "delta",
+  "logo": "logos/delta.svg",
+  "models": [
+    {
+      "id": 3928,
+      "name": "Delta Oilfield Tank Co.",
+      "slug": "delta-oilfield-tank-co"
+    },
+    {
+      "id": 3929,
+      "name": "Delta Waseca Mini",
+      "slug": "delta-waseca-mini"
+    },
+    {
+      "id": 7890,
+      "name": "TRIDELTA SYSTEMS, L.L.C.",
+      "slug": "tridelta-systems-l-l-c"
+    },
+    {
+      "id": 8720,
+      "name": "Delta Scientific Corporation",
+      "slug": "delta-scientific-corporation"
+    },
+    {
+      "id": 15488,
+      "name": "Vermeer - Delta",
+      "slug": "vermeer-delta"
+    },
+    {
+      "id": 21014,
+      "name": "Autodelta USA Inc",
+      "slug": "autodelta-usa-inc"
+    },
+    {
+      "id": 23438,
+      "name": "Delta Manufacturing, Inc.",
+      "slug": "delta-manufacturing-inc"
+    },
+    {
+      "id": 37463,
+      "name": "First Design",
+      "slug": "first-design"
+    },
+    {
+      "id": 37466,
+      "name": "Second Design",
+      "slug": "second-design"
+    },
+    {
+      "id": 37469,
+      "name": "Third Design",
+      "slug": "third-design"
+    }
+  ]
+}

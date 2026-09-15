@@ -1,0 +1,13 @@
+{
+  "id": 5368,
+  "name": "TMP TRUCK & TRAILER",
+  "slug": "tmp-truck-trailer",
+  "logo": "logos/tmp-truck-trailer.svg",
+  "models": [
+    {
+      "id": 13787,
+      "name": "TMP Truck & Trailer",
+      "slug": "tmp-truck-trailer"
+    }
+  ]
+}

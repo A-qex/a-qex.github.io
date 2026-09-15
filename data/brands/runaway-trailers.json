@@ -1,0 +1,13 @@
+{
+  "id": 3143,
+  "name": "RUNAWAY TRAILERS",
+  "slug": "runaway-trailers",
+  "logo": "logos/runaway-trailers.svg",
+  "models": [
+    {
+      "id": 7241,
+      "name": "Runaway Trailers",
+      "slug": "runaway-trailers"
+    }
+  ]
+}

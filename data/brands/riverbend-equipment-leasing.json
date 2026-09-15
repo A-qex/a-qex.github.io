@@ -1,0 +1,13 @@
+{
+  "id": 2941,
+  "name": "RIVERBEND EQUIPMENT LEASING",
+  "slug": "riverbend-equipment-leasing",
+  "logo": "logos/riverbend-equipment-leasing.svg",
+  "models": [
+    {
+      "id": 6906,
+      "name": "Riverbend Equipment Leasing, Inc.",
+      "slug": "riverbend-equipment-leasing-inc"
+    }
+  ]
+}

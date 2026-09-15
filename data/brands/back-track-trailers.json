@@ -1,0 +1,13 @@
+{
+  "id": 3977,
+  "name": "BACK TRACK TRAILERS",
+  "slug": "back-track-trailers",
+  "logo": "logos/back-track-trailers.svg",
+  "models": [
+    {
+      "id": 8634,
+      "name": "Back Track Trailers",
+      "slug": "back-track-trailers"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 6015,
+  "name": "CUSTOM HAULER",
+  "slug": "custom-hauler",
+  "logo": "logos/custom-hauler.svg",
+  "models": [
+    {
+      "id": 15781,
+      "name": "Custom Hauler",
+      "slug": "custom-hauler"
+    },
+    {
+      "id": 19550,
+      "name": "Hodges Custom Haulers",
+      "slug": "hodges-custom-haulers"
+    },
+    {
+      "id": 20453,
+      "name": "Hamlet Custom Haulers LLC Trailer",
+      "slug": "hamlet-custom-haulers-llc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": 11170,
+  "name": "URAL",
+  "slug": "ural",
+  "logo": "logos/ural.svg",
+  "models": [
+    {
+      "id": 3780,
+      "name": "Crary Agricultural Solutions",
+      "slug": "crary-agricultural-solutions"
+    },
+    {
+      "id": 4037,
+      "name": "DuraLast Trailers",
+      "slug": "duralast-trailers"
+    },
+    {
+      "id": 4038,
+      "name": "Duralite Trailers",
+      "slug": "duralite-trailers"
+    },
+    {
+      "id": 7055,
+      "name": "Structural Metal Fabricators",
+      "slug": "structural-metal-fabricators"
+    },
+    {
+      "id": 11357,
+      "name": "Wolf",
+      "slug": "wolf"
+    },
+    {
+      "id": 11358,
+      "name": "Retro",
+      "slug": "retro"
+    },
+    {
+      "id": 12526,
+      "name": "Duralite Truck Body & Container",
+      "slug": "duralite-truck-body-container"
+    },
+    {
+      "id": 18615,
+      "name": "DURALITE, INC",
+      "slug": "duralite-inc"
+    },
+    {
+      "id": 20694,
+      "name": "Structural Steel Supply Inc",
+      "slug": "structural-steel-supply-inc"
+    },
+    {
+      "id": 23709,
+      "name": "Architectural Welding & Design",
+      "slug": "architectural-welding-design"
+    },
+    {
+      "id": 26458,
+      "name": "Flying Tiger",
+      "slug": "flying-tiger"
+    },
+    {
+      "id": 26459,
+      "name": "Twist N Go (TNG)",
+      "slug": "twist-n-go-tng"
+    },
+    {
+      "id": 26462,
+      "name": "Lambretta",
+      "slug": "lambretta"
+    },
+    {
+      "id": 26463,
+      "name": "Ural",
+      "slug": "ural"
+    },
+    {
+      "id": 29161,
+      "name": "Tourist, Patrol, Gear Up",
+      "slug": "tourist-patrol-gear-up"
+    },
+    {
+      "id": 32014,
+      "name": "Ural",
+      "slug": "ural"
+    },
+    {
+      "id": 38099,
+      "name": "Neo 500",
+      "slug": "neo-500"
+    }
+  ]
+}

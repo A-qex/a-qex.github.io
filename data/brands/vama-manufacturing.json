@@ -1,0 +1,13 @@
+{
+  "id": 7702,
+  "name": "VAMA MANUFACTURING",
+  "slug": "vama-manufacturing",
+  "logo": "logos/vama-manufacturing.svg",
+  "models": [
+    {
+      "id": 20699,
+      "name": "VAMA Manufacturing",
+      "slug": "vama-manufacturing"
+    }
+  ]
+}

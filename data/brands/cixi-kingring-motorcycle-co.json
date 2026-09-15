@@ -1,0 +1,33 @@
+{
+  "id": 4120,
+  "name": "CIXI KINGRING MOTORCYCLE CO",
+  "slug": "cixi-kingring-motorcycle-co",
+  "logo": "logos/cixi-kingring-motorcycle-co.svg",
+  "models": [
+    {
+      "id": 8851,
+      "name": "Pedal Style",
+      "slug": "pedal-style"
+    },
+    {
+      "id": 15199,
+      "name": "Suspended Style",
+      "slug": "suspended-style"
+    },
+    {
+      "id": 15200,
+      "name": "JL125 Series",
+      "slug": "jl125-series"
+    },
+    {
+      "id": 15201,
+      "name": "JL150 Series",
+      "slug": "jl150-series"
+    },
+    {
+      "id": 15202,
+      "name": "JL250 Series",
+      "slug": "jl250-series"
+    }
+  ]
+}

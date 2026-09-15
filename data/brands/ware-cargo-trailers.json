@@ -1,0 +1,13 @@
+{
+  "id": 12100,
+  "name": "WARE CARGO TRAILERS",
+  "slug": "ware-cargo-trailers",
+  "logo": "logos/ware-cargo-trailers.svg",
+  "models": [
+    {
+      "id": 31476,
+      "name": "WARE CARGO TRAILERS",
+      "slug": "ware-cargo-trailers"
+    }
+  ]
+}

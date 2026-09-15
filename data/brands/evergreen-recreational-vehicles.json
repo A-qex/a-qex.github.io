@@ -1,0 +1,13 @@
+{
+  "id": 1010,
+  "name": "EVERGREEN RECREATIONAL VEHICLES",
+  "slug": "evergreen-recreational-vehicles",
+  "logo": "logos/evergreen-recreational-vehicles.svg",
+  "models": [
+    {
+      "id": 4240,
+      "name": "EverGreen Recreational Vehicles",
+      "slug": "evergreen-recreational-vehicles"
+    }
+  ]
+}

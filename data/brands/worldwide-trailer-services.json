@@ -1,0 +1,13 @@
+{
+  "id": 4622,
+  "name": "WORLDWIDE TRAILER SERVICES",
+  "slug": "worldwide-trailer-services",
+  "logo": "logos/worldwide-trailer-services.svg",
+  "models": [
+    {
+      "id": 9819,
+      "name": "Worldwide Trailer Services Inc.",
+      "slug": "worldwide-trailer-services-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10389,
+  "name": "ROTAIR",
+  "slug": "rotair",
+  "logo": "logos/rotair.svg",
+  "models": [
+    {
+      "id": 27420,
+      "name": "Rotair",
+      "slug": "rotair"
+    }
+  ]
+}

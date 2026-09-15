@@ -1,0 +1,18 @@
+{
+  "id": 7998,
+  "name": "CHUCK WAGON INDUSTRIES",
+  "slug": "chuck-wagon-industries",
+  "logo": "logos/chuck-wagon-industries.svg",
+  "models": [
+    {
+      "id": 21397,
+      "name": "Chuck Wagon",
+      "slug": "chuck-wagon"
+    },
+    {
+      "id": 21398,
+      "name": "Standard",
+      "slug": "standard"
+    }
+  ]
+}

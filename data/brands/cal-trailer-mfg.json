@@ -1,0 +1,18 @@
+{
+  "id": 8213,
+  "name": "CAL-TRAILER MFG",
+  "slug": "cal-trailer-mfg",
+  "logo": "logos/cal-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 21892,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 21893,
+      "name": "Carrier",
+      "slug": "carrier"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": 11354,
+  "name": "SUPERIOR",
+  "slug": "superior",
+  "logo": "logos/superior.svg",
+  "models": [
+    {
+      "id": 7121,
+      "name": "Superior Steel Sales, LLC",
+      "slug": "superior-steel-sales-llc"
+    },
+    {
+      "id": 7123,
+      "name": "Superior Trailers of Georgia",
+      "slug": "superior-trailers-of-georgia"
+    },
+    {
+      "id": 7139,
+      "name": "Nitro Stinger",
+      "slug": "nitro-stinger"
+    },
+    {
+      "id": 13761,
+      "name": "Cadillac Funeral Car",
+      "slug": "cadillac-funeral-car"
+    },
+    {
+      "id": 13762,
+      "name": "Cadillac First Call",
+      "slug": "cadillac-first-call"
+    },
+    {
+      "id": 13763,
+      "name": "Cadillac Limousine",
+      "slug": "cadillac-limousine"
+    },
+    {
+      "id": 13764,
+      "name": "Cadillac Ski Cruiser",
+      "slug": "cadillac-ski-cruiser"
+    },
+    {
+      "id": 13773,
+      "name": "Mercedes Funeral Car",
+      "slug": "mercedes-funeral-car"
+    },
+    {
+      "id": 13774,
+      "name": "Mercedes First Call",
+      "slug": "mercedes-first-call"
+    },
+    {
+      "id": 13776,
+      "name": "Mercedes Limousine",
+      "slug": "mercedes-limousine"
+    },
+    {
+      "id": 13777,
+      "name": "Mercedes Ski Cruiser",
+      "slug": "mercedes-ski-cruiser"
+    },
+    {
+      "id": 13987,
+      "name": "Superior Steel Products",
+      "slug": "superior-steel-products"
+    },
+    {
+      "id": 14269,
+      "name": "Superior Trailer Manufacturing",
+      "slug": "superior-trailer-manufacturing"
+    },
+    {
+      "id": 14378,
+      "name": "Base Model",
+      "slug": "base-model"
+    },
+    {
+      "id": 14379,
+      "name": "Option Package 1",
+      "slug": "option-package-1"
+    },
+    {
+      "id": 14380,
+      "name": "Option Package 2",
+      "slug": "option-package-2"
+    },
+    {
+      "id": 14381,
+      "name": "Option Package 3",
+      "slug": "option-package-3"
+    },
+    {
+      "id": 14382,
+      "name": "Option Package 4",
+      "slug": "option-package-4"
+    },
+    {
+      "id": 14383,
+      "name": "Option Package 5",
+      "slug": "option-package-5"
+    },
+    {
+      "id": 14477,
+      "name": "Superior Manufacturing",
+      "slug": "superior-manufacturing"
+    },
+    {
+      "id": 15780,
+      "name": "Mobile Speed Lift",
+      "slug": "mobile-speed-lift"
+    },
+    {
+      "id": 20386,
+      "name": "Superior Metal Works",
+      "slug": "superior-metal-works"
+    },
+    {
+      "id": 20564,
+      "name": "Superior Welding and Manufacturing, Inc.",
+      "slug": "superior-welding-and-manufacturing-inc"
+    },
+    {
+      "id": 21671,
+      "name": "DOT 406",
+      "slug": "dot-406"
+    },
+    {
+      "id": 21672,
+      "name": "DOT 407",
+      "slug": "dot-407"
+    },
+    {
+      "id": 21673,
+      "name": "DOT 412",
+      "slug": "dot-412"
+    },
+    {
+      "id": 21674,
+      "name": "DOT 407/412",
+      "slug": "dot-407-412"
+    },
+    {
+      "id": 21675,
+      "name": "Non DOT",
+      "slug": "non-dot"
+    },
+    {
+      "id": 23081,
+      "name": "Superior Mfg.",
+      "slug": "superior-mfg"
+    },
+    {
+      "id": 23179,
+      "name": "Superior Aluminum Trailer Mfg.",
+      "slug": "superior-aluminum-trailer-mfg"
+    },
+    {
+      "id": 23494,
+      "name": "Superior Trailer Works",
+      "slug": "superior-trailer-works"
+    },
+    {
+      "id": 24094,
+      "name": "Superior Coaches",
+      "slug": "superior-coaches"
+    },
+    {
+      "id": 26601,
+      "name": "Superior Trailers LLC",
+      "slug": "superior-trailers-llc"
+    },
+    {
+      "id": 27958,
+      "name": "Superior Mfg., Inc.",
+      "slug": "superior-mfg-inc"
+    },
+    {
+      "id": 29444,
+      "name": "Superior",
+      "slug": "superior"
+    },
+    {
+      "id": 30571,
+      "name": "Superior",
+      "slug": "superior"
+    },
+    {
+      "id": 32376,
+      "name": "SUPERIOR FLATDECKS",
+      "slug": "superior-flatdecks"
+    },
+    {
+      "id": 32545,
+      "name": "SUPERIOR CHASSIS",
+      "slug": "superior-chassis"
+    },
+    {
+      "id": 33650,
+      "name": "SUPERIOR STORAGE TANKS & TRAILERS",
+      "slug": "superior-storage-tanks-trailers"
+    },
+    {
+      "id": 35019,
+      "name": "Superior Transport Inc",
+      "slug": "superior-transport-inc"
+    },
+    {
+      "id": 37649,
+      "name": "Superior",
+      "slug": "superior"
+    }
+  ]
+}

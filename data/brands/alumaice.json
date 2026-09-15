@@ -1,0 +1,13 @@
+{
+  "id": 9216,
+  "name": "ALUMAICE",
+  "slug": "alumaice",
+  "logo": "logos/alumaice.svg",
+  "models": [
+    {
+      "id": 23451,
+      "name": "AlumaIce",
+      "slug": "alumaice"
+    }
+  ]
+}

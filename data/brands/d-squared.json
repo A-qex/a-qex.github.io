@@ -1,0 +1,13 @@
+{
+  "id": 11343,
+  "name": "D SQUARED",
+  "slug": "d-squared",
+  "logo": "logos/d-squared.svg",
+  "models": [
+    {
+      "id": 29418,
+      "name": "D SQUARED",
+      "slug": "d-squared"
+    }
+  ]
+}

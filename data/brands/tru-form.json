@@ -1,0 +1,13 @@
+{
+  "id": 13872,
+  "name": "TRU FORM",
+  "slug": "tru-form",
+  "logo": "logos/tru-form.svg",
+  "models": [
+    {
+      "id": 37242,
+      "name": "Tru Form",
+      "slug": "tru-form"
+    }
+  ]
+}

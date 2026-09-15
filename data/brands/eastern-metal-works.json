@@ -1,0 +1,13 @@
+{
+  "id": 6788,
+  "name": "EASTERN METAL WORKS",
+  "slug": "eastern-metal-works",
+  "logo": "logos/eastern-metal-works.svg",
+  "models": [
+    {
+      "id": 18226,
+      "name": "EASTERN METAL WORKS",
+      "slug": "eastern-metal-works"
+    }
+  ]
+}

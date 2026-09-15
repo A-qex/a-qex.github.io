@@ -1,0 +1,13 @@
+{
+  "id": 6916,
+  "name": "WAYNE WHEELED VEHICLES",
+  "slug": "wayne-wheeled-vehicles",
+  "logo": "logos/wayne-wheeled-vehicles.svg",
+  "models": [
+    {
+      "id": 18457,
+      "name": "Lifestar",
+      "slug": "lifestar"
+    }
+  ]
+}

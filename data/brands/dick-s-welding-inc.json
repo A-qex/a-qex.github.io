@@ -1,0 +1,13 @@
+{
+  "id": 7721,
+  "name": "DICK'S WELDING, INC",
+  "slug": "dick-s-welding-inc",
+  "logo": "logos/dick-s-welding-inc.svg",
+  "models": [
+    {
+      "id": 20745,
+      "name": "Dick's Welding, Inc Trailer",
+      "slug": "dick-s-welding-inc-trailer"
+    }
+  ]
+}

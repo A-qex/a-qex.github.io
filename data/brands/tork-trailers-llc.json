@@ -1,0 +1,13 @@
+{
+  "id": 10547,
+  "name": "TORK TRAILERS LLC",
+  "slug": "tork-trailers-llc",
+  "logo": "logos/tork-trailers-llc.svg",
+  "models": [
+    {
+      "id": 27732,
+      "name": "Tork Trailers LLC",
+      "slug": "tork-trailers-llc"
+    }
+  ]
+}

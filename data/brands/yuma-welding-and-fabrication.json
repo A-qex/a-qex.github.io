@@ -1,0 +1,13 @@
+{
+  "id": 9320,
+  "name": "YUMA WELDING AND FABRICATION",
+  "slug": "yuma-welding-and-fabrication",
+  "logo": "logos/yuma-welding-and-fabrication.svg",
+  "models": [
+    {
+      "id": 23556,
+      "name": "Yuma Welding and Fabrication",
+      "slug": "yuma-welding-and-fabrication"
+    }
+  ]
+}

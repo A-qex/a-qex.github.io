@@ -1,0 +1,13 @@
+{
+  "id": 3302,
+  "name": "TRAILER MANUFACTURERS OF TOLEDO, LLC",
+  "slug": "trailer-manufacturers-of-toledo-llc",
+  "logo": "logos/trailer-manufacturers-of-toledo-llc.svg",
+  "models": [
+    {
+      "id": 7452,
+      "name": "TMT OHIO",
+      "slug": "tmt-ohio"
+    }
+  ]
+}

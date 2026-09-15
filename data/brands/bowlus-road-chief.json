@@ -1,0 +1,38 @@
+{
+  "id": 1576,
+  "name": "BOWLUS ROAD CHIEF",
+  "slug": "bowlus-road-chief",
+  "logo": "logos/bowlus-road-chief.svg",
+  "models": [
+    {
+      "id": 5679,
+      "name": "Bowlus Road Chief",
+      "slug": "bowlus-road-chief"
+    },
+    {
+      "id": 32524,
+      "name": "Bowlus",
+      "slug": "bowlus"
+    },
+    {
+      "id": 32525,
+      "name": "Endless Highways",
+      "slug": "endless-highways"
+    },
+    {
+      "id": 32526,
+      "name": "Terra Firma",
+      "slug": "terra-firma"
+    },
+    {
+      "id": 32527,
+      "name": "Volterra",
+      "slug": "volterra"
+    },
+    {
+      "id": 33675,
+      "name": "Rivet",
+      "slug": "rivet"
+    }
+  ]
+}

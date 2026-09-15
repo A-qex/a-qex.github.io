@@ -1,0 +1,13 @@
+{
+  "id": 13788,
+  "name": "TITAONE",
+  "slug": "titaone",
+  "logo": "logos/titaone.svg",
+  "models": [
+    {
+      "id": 36950,
+      "name": "Titaone",
+      "slug": "titaone"
+    }
+  ]
+}

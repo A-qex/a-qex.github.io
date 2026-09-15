@@ -1,0 +1,13 @@
+{
+  "id": 8098,
+  "name": "STRICT DEVELOPMENT",
+  "slug": "strict-development",
+  "logo": "logos/strict-development.svg",
+  "models": [
+    {
+      "id": 21629,
+      "name": "Strict Development",
+      "slug": "strict-development"
+    }
+  ]
+}

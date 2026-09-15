@@ -1,0 +1,13 @@
+{
+  "id": 13577,
+  "name": "PHOENIX CRUISER",
+  "slug": "phoenix-cruiser",
+  "logo": "logos/phoenix-cruiser.svg",
+  "models": [
+    {
+      "id": 27488,
+      "name": "Phoenix Cruiser",
+      "slug": "phoenix-cruiser"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10330,
+  "name": "WTT",
+  "slug": "wtt",
+  "logo": "logos/wtt.svg",
+  "models": [
+    {
+      "id": 27470,
+      "name": "WTT",
+      "slug": "wtt"
+    }
+  ]
+}

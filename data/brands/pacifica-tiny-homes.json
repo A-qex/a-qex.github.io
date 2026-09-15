@@ -1,0 +1,13 @@
+{
+  "id": 10265,
+  "name": "PACIFICA TINY HOMES",
+  "slug": "pacifica-tiny-homes",
+  "logo": "logos/pacifica-tiny-homes.svg",
+  "models": [
+    {
+      "id": 27073,
+      "name": "Pacifica Tiny Home",
+      "slug": "pacifica-tiny-home"
+    }
+  ]
+}

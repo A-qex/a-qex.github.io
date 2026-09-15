@@ -1,0 +1,13 @@
+{
+  "id": 748,
+  "name": "DAN'S GOLF CAR AND TRAILER SALES",
+  "slug": "dan-s-golf-car-and-trailer-sales",
+  "logo": "logos/dan-s-golf-car-and-trailer-sales.svg",
+  "models": [
+    {
+      "id": 3903,
+      "name": "Road Car",
+      "slug": "road-car"
+    }
+  ]
+}

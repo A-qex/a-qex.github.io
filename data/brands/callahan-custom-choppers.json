@@ -1,0 +1,13 @@
+{
+  "id": 1096,
+  "name": "CALLAHAN CUSTOM CHOPPERS",
+  "slug": "callahan-custom-choppers",
+  "logo": "logos/callahan-custom-choppers.svg",
+  "models": [
+    {
+      "id": 4386,
+      "name": "Callahan Custom Choppers",
+      "slug": "callahan-custom-choppers"
+    }
+  ]
+}

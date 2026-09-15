@@ -1,0 +1,13 @@
+{
+  "id": 9170,
+  "name": "PATRIOT TRAILER SALES",
+  "slug": "patriot-trailer-sales",
+  "logo": "logos/patriot-trailer-sales.svg",
+  "models": [
+    {
+      "id": 23406,
+      "name": "Patriot Trailer Sales",
+      "slug": "patriot-trailer-sales"
+    }
+  ]
+}

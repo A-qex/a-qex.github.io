@@ -1,0 +1,268 @@
+{
+  "id": 13520,
+  "name": "SMI",
+  "slug": "smi",
+  "logo": "logos/smi.svg",
+  "models": [
+    {
+      "id": 3831,
+      "name": "Z-Frame",
+      "slug": "z-frame"
+    },
+    {
+      "id": 4994,
+      "name": "Base",
+      "slug": "base"
+    },
+    {
+      "id": 5429,
+      "name": "Blacksmith Trailers",
+      "slug": "blacksmith-trailers"
+    },
+    {
+      "id": 8221,
+      "name": "SMI & HYDRAULICS",
+      "slug": "smi-hydraulics"
+    },
+    {
+      "id": 8222,
+      "name": "SMILEY RILEY'S TRAILER",
+      "slug": "smiley-riley-s-trailer"
+    },
+    {
+      "id": 8224,
+      "name": "SMITH ELECTRIC VEHICLES",
+      "slug": "smith-electric-vehicles"
+    },
+    {
+      "id": 13351,
+      "name": "A Smith GT Bentley",
+      "slug": "a-smith-gt-bentley"
+    },
+    {
+      "id": 14781,
+      "name": "Wagner-Smith Equipment Co",
+      "slug": "wagner-smith-equipment-co"
+    },
+    {
+      "id": 16181,
+      "name": "Big Smith Sales & Service",
+      "slug": "big-smith-sales-service"
+    },
+    {
+      "id": 18238,
+      "name": "H.J. SMITH WELDING INC.",
+      "slug": "h-j-smith-welding-inc"
+    },
+    {
+      "id": 18395,
+      "name": "SMITH TRAILERS",
+      "slug": "smith-trailers"
+    },
+    {
+      "id": 18396,
+      "name": "SMITHCO MANUFACTURING",
+      "slug": "smithco-manufacturing"
+    },
+    {
+      "id": 19889,
+      "name": "Smith Farm Equipment Co Trailer",
+      "slug": "smith-farm-equipment-co-trailer"
+    },
+    {
+      "id": 20368,
+      "name": "Smitty-Built Trailers",
+      "slug": "smitty-built-trailers"
+    },
+    {
+      "id": 21167,
+      "name": "Boat Trailer Kit",
+      "slug": "boat-trailer-kit"
+    },
+    {
+      "id": 21168,
+      "name": "Utility Trailer Kit",
+      "slug": "utility-trailer-kit"
+    },
+    {
+      "id": 21770,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 21771,
+      "name": "Rescue",
+      "slug": "rescue"
+    },
+    {
+      "id": 21772,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 21773,
+      "name": "Airport",
+      "slug": "airport"
+    },
+    {
+      "id": 21774,
+      "name": "Ambulance",
+      "slug": "ambulance"
+    },
+    {
+      "id": 21775,
+      "name": "Concrete",
+      "slug": "concrete"
+    },
+    {
+      "id": 21776,
+      "name": "Refuse",
+      "slug": "refuse"
+    },
+    {
+      "id": 21777,
+      "name": "H-Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 21778,
+      "name": "Tractor",
+      "slug": "tractor"
+    },
+    {
+      "id": 21779,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 21781,
+      "name": "Defense - Light",
+      "slug": "defense-light"
+    },
+    {
+      "id": 21782,
+      "name": "Defense - Medium",
+      "slug": "defense-medium"
+    },
+    {
+      "id": 21783,
+      "name": "Defense - Heavy",
+      "slug": "defense-heavy"
+    },
+    {
+      "id": 22258,
+      "name": "Smith-McDaniel Inc.",
+      "slug": "smith-mcdaniel-inc"
+    },
+    {
+      "id": 22702,
+      "name": "SmitBuilt Mfg.",
+      "slug": "smitbuilt-mfg"
+    },
+    {
+      "id": 25416,
+      "name": "Smittybilt",
+      "slug": "smittybilt"
+    },
+    {
+      "id": 25571,
+      "name": "Hill and Smith, Inc.",
+      "slug": "hill-and-smith-inc"
+    },
+    {
+      "id": 27048,
+      "name": "Tour",
+      "slug": "tour"
+    },
+    {
+      "id": 27646,
+      "name": "Newsmith Trailers",
+      "slug": "newsmith-trailers"
+    },
+    {
+      "id": 29207,
+      "name": "SMITH INDUSTRIES LLC",
+      "slug": "smith-industries-llc"
+    },
+    {
+      "id": 31022,
+      "name": "4113",
+      "slug": "4113"
+    },
+    {
+      "id": 31023,
+      "name": "3512",
+      "slug": "3512"
+    },
+    {
+      "id": 31024,
+      "name": "3815",
+      "slug": "3815"
+    },
+    {
+      "id": 31025,
+      "name": "403",
+      "slug": "403"
+    },
+    {
+      "id": 31026,
+      "name": "405",
+      "slug": "405"
+    },
+    {
+      "id": 31027,
+      "name": "359",
+      "slug": "359"
+    },
+    {
+      "id": 31028,
+      "name": "395",
+      "slug": "395"
+    },
+    {
+      "id": 31081,
+      "name": "COSMI",
+      "slug": "cosmi"
+    },
+    {
+      "id": 34193,
+      "name": "399",
+      "slug": "399"
+    },
+    {
+      "id": 35317,
+      "name": "C.E. Smith Company",
+      "slug": "c-e-smith-company"
+    },
+    {
+      "id": 36035,
+      "name": "SMI",
+      "slug": "smi"
+    },
+    {
+      "id": 36267,
+      "name": "413",
+      "slug": "413"
+    },
+    {
+      "id": 36923,
+      "name": "214",
+      "slug": "214"
+    },
+    {
+      "id": 36924,
+      "name": "264",
+      "slug": "264"
+    },
+    {
+      "id": 36925,
+      "name": "286",
+      "slug": "286"
+    },
+    {
+      "id": 37509,
+      "name": "265",
+      "slug": "265"
+    }
+  ]
+}

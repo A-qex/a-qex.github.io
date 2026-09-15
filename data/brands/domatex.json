@@ -1,0 +1,13 @@
+{
+  "id": 5164,
+  "name": "DOMATEX",
+  "slug": "domatex",
+  "logo": "logos/domatex.svg",
+  "models": [
+    {
+      "id": 12999,
+      "name": "Domatex",
+      "slug": "domatex"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8667,
+  "name": "OTTO'S CUSTOM TRAILERS",
+  "slug": "otto-s-custom-trailers",
+  "logo": "logos/otto-s-custom-trailers.svg",
+  "models": [
+    {
+      "id": 22719,
+      "name": "Otto's Custom Trailers",
+      "slug": "otto-s-custom-trailers"
+    }
+  ]
+}

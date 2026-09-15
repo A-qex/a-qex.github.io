@@ -1,0 +1,13 @@
+{
+  "id": 10634,
+  "name": "ELK CREEK",
+  "slug": "elk-creek",
+  "logo": "logos/elk-creek.svg",
+  "models": [
+    {
+      "id": 27976,
+      "name": "Elk Creek",
+      "slug": "elk-creek"
+    }
+  ]
+}

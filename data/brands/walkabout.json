@@ -1,0 +1,13 @@
+{
+  "id": 13726,
+  "name": "WALKABOUT",
+  "slug": "walkabout",
+  "logo": "logos/walkabout.svg",
+  "models": [
+    {
+      "id": 36687,
+      "name": "Walkabout",
+      "slug": "walkabout"
+    }
+  ]
+}

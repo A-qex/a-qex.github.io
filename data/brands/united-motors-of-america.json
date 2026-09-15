@@ -1,0 +1,18 @@
+{
+  "id": 4168,
+  "name": "UNITED MOTORS OF AMERICA",
+  "slug": "united-motors-of-america",
+  "logo": "logos/united-motors-of-america.svg",
+  "models": [
+    {
+      "id": 16299,
+      "name": "On Road Motorcycle",
+      "slug": "on-road-motorcycle"
+    },
+    {
+      "id": 16300,
+      "name": "Scooter",
+      "slug": "scooter"
+    }
+  ]
+}

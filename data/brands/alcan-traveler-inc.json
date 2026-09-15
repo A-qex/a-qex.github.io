@@ -1,0 +1,23 @@
+{
+  "id": 7161,
+  "name": "ALCAN TRAVELER, INC",
+  "slug": "alcan-traveler-inc",
+  "logo": "logos/alcan-traveler-inc.svg",
+  "models": [
+    {
+      "id": 19169,
+      "name": "Tent/Sleeper",
+      "slug": "tent-sleeper"
+    },
+    {
+      "id": 19615,
+      "name": "Van/Cargo",
+      "slug": "van-cargo"
+    },
+    {
+      "id": 22994,
+      "name": "Alcan Traveler Inc.",
+      "slug": "alcan-traveler-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13785,
+  "name": "TAYLOR AND ARD EQUIPMENT",
+  "slug": "taylor-and-ard-equipment",
+  "logo": "logos/taylor-and-ard-equipment.svg",
+  "models": [
+    {
+      "id": 36947,
+      "name": "Taylor and Ard Equipment",
+      "slug": "taylor-and-ard-equipment"
+    }
+  ]
+}

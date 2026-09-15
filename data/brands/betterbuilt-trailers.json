@@ -1,0 +1,13 @@
+{
+  "id": 5134,
+  "name": "BETTERBUILT TRAILERS",
+  "slug": "betterbuilt-trailers",
+  "logo": "logos/betterbuilt-trailers.svg",
+  "models": [
+    {
+      "id": 12857,
+      "name": "Betterbuilt Trailers",
+      "slug": "betterbuilt-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9770,
+  "name": "ALLOUTHUNTING",
+  "slug": "allouthunting",
+  "logo": "logos/allouthunting.svg",
+  "models": [
+    {
+      "id": 25012,
+      "name": "ALLOUTHUNTING",
+      "slug": "allouthunting"
+    }
+  ]
+}

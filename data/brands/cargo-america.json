@@ -1,0 +1,13 @@
+{
+  "id": 3993,
+  "name": "CARGO AMERICA",
+  "slug": "cargo-america",
+  "logo": "logos/cargo-america.svg",
+  "models": [
+    {
+      "id": 8655,
+      "name": "Cargo America",
+      "slug": "cargo-america"
+    }
+  ]
+}

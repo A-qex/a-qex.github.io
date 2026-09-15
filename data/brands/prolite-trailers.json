@@ -1,0 +1,13 @@
+{
+  "id": 7313,
+  "name": "PROLITE TRAILERS",
+  "slug": "prolite-trailers",
+  "logo": "logos/prolite-trailers.svg",
+  "models": [
+    {
+      "id": 19649,
+      "name": "Prolite Trailers",
+      "slug": "prolite-trailers"
+    }
+  ]
+}

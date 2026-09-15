@@ -1,0 +1,13 @@
+{
+  "id": 6737,
+  "name": "B & M HI-LITE",
+  "slug": "b-m-hi-lite",
+  "logo": "logos/b-m-hi-lite.svg",
+  "models": [
+    {
+      "id": 18155,
+      "name": "B & M HI-LITE",
+      "slug": "b-m-hi-lite"
+    }
+  ]
+}

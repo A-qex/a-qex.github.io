@@ -1,0 +1,33 @@
+{
+  "id": 10713,
+  "name": "SPARTAN RV CHASSIS",
+  "slug": "spartan-rv-chassis",
+  "logo": "logos/spartan-rv-chassis.svg",
+  "models": [
+    {
+      "id": 28148,
+      "name": "K2",
+      "slug": "k2"
+    },
+    {
+      "id": 28149,
+      "name": "K1",
+      "slug": "k1"
+    },
+    {
+      "id": 28150,
+      "name": "K3",
+      "slug": "k3"
+    },
+    {
+      "id": 28151,
+      "name": "K4",
+      "slug": "k4"
+    },
+    {
+      "id": 28152,
+      "name": "Travel Ride III",
+      "slug": "travel-ride-iii"
+    }
+  ]
+}

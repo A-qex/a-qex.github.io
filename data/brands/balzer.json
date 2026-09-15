@@ -1,0 +1,13 @@
+{
+  "id": 4626,
+  "name": "BALZER",
+  "slug": "balzer",
+  "logo": "logos/balzer.svg",
+  "models": [
+    {
+      "id": 9815,
+      "name": "Balzer Inc.",
+      "slug": "balzer-inc"
+    }
+  ]
+}

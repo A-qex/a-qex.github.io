@@ -1,0 +1,6158 @@
+{
+  "id": 8524,
+  "name": "NU",
+  "slug": "nu",
+  "logo": "logos/nu.svg",
+  "models": [
+    {
+      "id": 1885,
+      "name": "Quest Manufacturing",
+      "slug": "quest-manufacturing"
+    },
+    {
+      "id": 2063,
+      "name": "Gooseneck",
+      "slug": "gooseneck"
+    },
+    {
+      "id": 2064,
+      "name": "Fifth Wheel",
+      "slug": "fifth-wheel"
+    },
+    {
+      "id": 2065,
+      "name": "Ball Type Pull",
+      "slug": "ball-type-pull"
+    },
+    {
+      "id": 2845,
+      "name": "Thor Manufacturing LLC",
+      "slug": "thor-manufacturing-llc"
+    },
+    {
+      "id": 2873,
+      "name": "Arrow XT",
+      "slug": "arrow-xt"
+    },
+    {
+      "id": 2874,
+      "name": "Custom Contender",
+      "slug": "custom-contender"
+    },
+    {
+      "id": 2875,
+      "name": "Enforcer",
+      "slug": "enforcer"
+    },
+    {
+      "id": 2876,
+      "name": "Dash",
+      "slug": "dash"
+    },
+    {
+      "id": 2877,
+      "name": "Impel",
+      "slug": "impel"
+    },
+    {
+      "id": 2878,
+      "name": "Lance",
+      "slug": "lance"
+    },
+    {
+      "id": 2879,
+      "name": "Saber",
+      "slug": "saber"
+    },
+    {
+      "id": 2880,
+      "name": "Quantum",
+      "slug": "quantum"
+    },
+    {
+      "id": 2881,
+      "name": "Velocity",
+      "slug": "velocity"
+    },
+    {
+      "id": 2931,
+      "name": "BLUR 150",
+      "slug": "blur-150"
+    },
+    {
+      "id": 3532,
+      "name": "Genuine Jacks",
+      "slug": "genuine-jacks"
+    },
+    {
+      "id": 3685,
+      "name": "A & A Manufacturing",
+      "slug": "a-a-manufacturing"
+    },
+    {
+      "id": 3688,
+      "name": "A.Q. Manufacturing",
+      "slug": "a-q-manufacturing"
+    },
+    {
+      "id": 3783,
+      "name": "Magnum Choppers",
+      "slug": "magnum-choppers"
+    },
+    {
+      "id": 3786,
+      "name": "3D Custom Aluminum",
+      "slug": "3d-custom-aluminum"
+    },
+    {
+      "id": 3807,
+      "name": "American Manufacturing Operations",
+      "slug": "american-manufacturing-operations"
+    },
+    {
+      "id": 3808,
+      "name": "AMERICAN MANUFACTURING SUPPORT",
+      "slug": "american-manufacturing-support"
+    },
+    {
+      "id": 3811,
+      "name": "Cornerstone Manufacturing",
+      "slug": "cornerstone-manufacturing"
+    },
+    {
+      "id": 3829,
+      "name": "Dakota Manufacturing Co.",
+      "slug": "dakota-manufacturing-co"
+    },
+    {
+      "id": 3836,
+      "name": "CRESCENT MANUFACTURING",
+      "slug": "crescent-manufacturing"
+    },
+    {
+      "id": 3855,
+      "name": "Kong50",
+      "slug": "kong50"
+    },
+    {
+      "id": 3856,
+      "name": "Dragstah",
+      "slug": "dragstah"
+    },
+    {
+      "id": 3895,
+      "name": "Detachable Gooseneck",
+      "slug": "detachable-gooseneck"
+    },
+    {
+      "id": 3896,
+      "name": "Folding Gooseneck",
+      "slug": "folding-gooseneck"
+    },
+    {
+      "id": 3897,
+      "name": "Rigid Gooseneck",
+      "slug": "rigid-gooseneck"
+    },
+    {
+      "id": 3898,
+      "name": "Hydraulic Trail",
+      "slug": "hydraulic-trail"
+    },
+    {
+      "id": 3899,
+      "name": "Ramp",
+      "slug": "ramp"
+    },
+    {
+      "id": 3900,
+      "name": "Slide Axle",
+      "slug": "slide-axle"
+    },
+    {
+      "id": 3901,
+      "name": "Tilt",
+      "slug": "tilt"
+    },
+    {
+      "id": 3902,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 3916,
+      "name": "Jeep",
+      "slug": "jeep"
+    },
+    {
+      "id": 3917,
+      "name": "Arch Neck Hitch",
+      "slug": "arch-neck-hitch"
+    },
+    {
+      "id": 3918,
+      "name": "Tag Dolly",
+      "slug": "tag-dolly"
+    },
+    {
+      "id": 3919,
+      "name": "Tag Hitch",
+      "slug": "tag-hitch"
+    },
+    {
+      "id": 3932,
+      "name": "Denbeste Manufacturing",
+      "slug": "denbeste-manufacturing"
+    },
+    {
+      "id": 3961,
+      "name": "Aerobilt Manufacturing",
+      "slug": "aerobilt-manufacturing"
+    },
+    {
+      "id": 4143,
+      "name": "Design Concepts Manufacturing",
+      "slug": "design-concepts-manufacturing"
+    },
+    {
+      "id": 4230,
+      "name": "Fehr Industrial Manufacturing",
+      "slug": "fehr-industrial-manufacturing"
+    },
+    {
+      "id": 4354,
+      "name": "Brumley Manufacturing",
+      "slug": "brumley-manufacturing"
+    },
+    {
+      "id": 4359,
+      "name": "Bruton Manufacturing",
+      "slug": "bruton-manufacturing"
+    },
+    {
+      "id": 4366,
+      "name": "Elite Trailer Manufacturing",
+      "slug": "elite-trailer-manufacturing"
+    },
+    {
+      "id": 4383,
+      "name": "Bulk Tek Manufacturing",
+      "slug": "bulk-tek-manufacturing"
+    },
+    {
+      "id": 4384,
+      "name": "Bull Stout Manufacturing",
+      "slug": "bull-stout-manufacturing"
+    },
+    {
+      "id": 4401,
+      "name": "C & C Trailer Manufacturing",
+      "slug": "c-c-trailer-manufacturing"
+    },
+    {
+      "id": 4403,
+      "name": "C & P Engineering and Manufacturing",
+      "slug": "c-p-engineering-and-manufacturing"
+    },
+    {
+      "id": 4406,
+      "name": "C&W Manufacturing and Sales Co.",
+      "slug": "c-w-manufacturing-and-sales-co"
+    },
+    {
+      "id": 4412,
+      "name": "C & B Manufacturing",
+      "slug": "c-b-manufacturing"
+    },
+    {
+      "id": 4413,
+      "name": "ZBM",
+      "slug": "zbm"
+    },
+    {
+      "id": 4427,
+      "name": "Arizona Trailer Manufacturing",
+      "slug": "arizona-trailer-manufacturing"
+    },
+    {
+      "id": 4456,
+      "name": "Forrest City Manufacturing",
+      "slug": "forrest-city-manufacturing"
+    },
+    {
+      "id": 4457,
+      "name": "Fortitude Manufacturing",
+      "slug": "fortitude-manufacturing"
+    },
+    {
+      "id": 4466,
+      "name": "Foshan Fosti Motorcycle Manufacturing Co.",
+      "slug": "foshan-fosti-motorcycle-manufacturing-co"
+    },
+    {
+      "id": 4495,
+      "name": "Canada Trailers Manufacturing",
+      "slug": "canada-trailers-manufacturing"
+    },
+    {
+      "id": 4531,
+      "name": "ENGINEERED MANUFACTURING",
+      "slug": "engineered-manufacturing"
+    },
+    {
+      "id": 4563,
+      "name": "Affordable Aluminum",
+      "slug": "affordable-aluminum"
+    },
+    {
+      "id": 4605,
+      "name": "E-PAK MANUFACTURING",
+      "slug": "e-pak-manufacturing"
+    },
+    {
+      "id": 4652,
+      "name": "ERIE ALUMINUM",
+      "slug": "erie-aluminum"
+    },
+    {
+      "id": 4661,
+      "name": "All American Manufacturing, Inc.",
+      "slug": "all-american-manufacturing-inc"
+    },
+    {
+      "id": 4663,
+      "name": "Eagle Trailer Manufacturing",
+      "slug": "eagle-trailer-manufacturing"
+    },
+    {
+      "id": 4673,
+      "name": "Diamond E Manufacturing, LLC",
+      "slug": "diamond-e-manufacturing-llc"
+    },
+    {
+      "id": 4686,
+      "name": "East Manufacturing Corp",
+      "slug": "east-manufacturing-corp"
+    },
+    {
+      "id": 4699,
+      "name": "EFL Manufacturing",
+      "slug": "efl-manufacturing"
+    },
+    {
+      "id": 4730,
+      "name": "Dp Manufacturing LLC",
+      "slug": "dp-manufacturing-llc"
+    },
+    {
+      "id": 4739,
+      "name": "All American Trailer Manufacturers",
+      "slug": "all-american-trailer-manufacturers"
+    },
+    {
+      "id": 4754,
+      "name": "Echo Manufacturing, LLC",
+      "slug": "echo-manufacturing-llc"
+    },
+    {
+      "id": 4769,
+      "name": "Gap Hill Aluminum Shop",
+      "slug": "gap-hill-aluminum-shop"
+    },
+    {
+      "id": 4771,
+      "name": "Eclipse Aluminum Trailers",
+      "slug": "eclipse-aluminum-trailers"
+    },
+    {
+      "id": 4786,
+      "name": "All Boat Manufacturing",
+      "slug": "all-boat-manufacturing"
+    },
+    {
+      "id": 4810,
+      "name": "Allied Manufacturing, Inc.",
+      "slug": "allied-manufacturing-inc"
+    },
+    {
+      "id": 4847,
+      "name": "GREEN VALLEY MANUFACTURING",
+      "slug": "green-valley-manufacturing"
+    },
+    {
+      "id": 4895,
+      "name": "Aluminum Trailer Co.",
+      "slug": "aluminum-trailer-co"
+    },
+    {
+      "id": 4899,
+      "name": "Aluminum Trailers, Inc.",
+      "slug": "aluminum-trailers-inc"
+    },
+    {
+      "id": 4956,
+      "name": "B & M Manufacturing",
+      "slug": "b-m-manufacturing"
+    },
+    {
+      "id": 4979,
+      "name": "ECHELBERRY MANUFACTURING, LLC",
+      "slug": "echelberry-manufacturing-llc"
+    },
+    {
+      "id": 5073,
+      "name": "Hoopester Chopper",
+      "slug": "hoopester-chopper"
+    },
+    {
+      "id": 5118,
+      "name": "Road Ranger",
+      "slug": "road-ranger"
+    },
+    {
+      "id": 5119,
+      "name": "Lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 5120,
+      "name": "Fireball",
+      "slug": "fireball"
+    },
+    {
+      "id": 5121,
+      "name": "Wildfire",
+      "slug": "wildfire"
+    },
+    {
+      "id": 5122,
+      "name": "Road Ranger II",
+      "slug": "road-ranger-ii"
+    },
+    {
+      "id": 5123,
+      "name": "Lightning II",
+      "slug": "lightning-ii"
+    },
+    {
+      "id": 5124,
+      "name": "Fireball II",
+      "slug": "fireball-ii"
+    },
+    {
+      "id": 5125,
+      "name": "Wildfire II",
+      "slug": "wildfire-ii"
+    },
+    {
+      "id": 5140,
+      "name": "Bare Knuckle Choppers",
+      "slug": "bare-knuckle-choppers"
+    },
+    {
+      "id": 5146,
+      "name": "Barreto Manufacturing",
+      "slug": "barreto-manufacturing"
+    },
+    {
+      "id": 5171,
+      "name": "Central Star Manufacturing",
+      "slug": "central-star-manufacturing"
+    },
+    {
+      "id": 5184,
+      "name": "COASTLINE MANUFACTURING",
+      "slug": "coastline-manufacturing"
+    },
+    {
+      "id": 5221,
+      "name": "Bay Bridge Manufacturing",
+      "slug": "bay-bridge-manufacturing"
+    },
+    {
+      "id": 5231,
+      "name": "Bay Manufacturing",
+      "slug": "bay-manufacturing"
+    },
+    {
+      "id": 5266,
+      "name": "Integrity Manufacturing",
+      "slug": "integrity-manufacturing"
+    },
+    {
+      "id": 5270,
+      "name": "Iowa Trailer",
+      "slug": "iowa-trailer"
+    },
+    {
+      "id": 5314,
+      "name": "Chance Trailer Manufacturing & Sales",
+      "slug": "chance-trailer-manufacturing-sales"
+    },
+    {
+      "id": 5352,
+      "name": "Identity Motors Manufacturing & Assembly",
+      "slug": "identity-motors-manufacturing-assembly"
+    },
+    {
+      "id": 5360,
+      "name": "CONTRACT MANUFACTURER",
+      "slug": "contract-manufacturer"
+    },
+    {
+      "id": 5371,
+      "name": "Jinhua Regard Manufacturing Company USA",
+      "slug": "jinhua-regard-manufacturing-company-usa"
+    },
+    {
+      "id": 5385,
+      "name": "CON-WAY MANUFACTURING",
+      "slug": "con-way-manufacturing"
+    },
+    {
+      "id": 5503,
+      "name": "Lake Manufacturing",
+      "slug": "lake-manufacturing"
+    },
+    {
+      "id": 5519,
+      "name": "JV Manufacturing",
+      "slug": "jv-manufacturing"
+    },
+    {
+      "id": 5538,
+      "name": "Lighthouse RV Manufacturing",
+      "slug": "lighthouse-rv-manufacturing"
+    },
+    {
+      "id": 5580,
+      "name": "L & J Manufacturing",
+      "slug": "l-j-manufacturing"
+    },
+    {
+      "id": 5583,
+      "name": "Scooterbilt Manufacturing",
+      "slug": "scooterbilt-manufacturing"
+    },
+    {
+      "id": 5592,
+      "name": "K & M Manufacturing Co., Inc.",
+      "slug": "k-m-manufacturing-co-inc"
+    },
+    {
+      "id": 5608,
+      "name": "Dutchmen Manufacturing",
+      "slug": "dutchmen-manufacturing"
+    },
+    {
+      "id": 5618,
+      "name": "Big Boy Manufacturing",
+      "slug": "big-boy-manufacturing"
+    },
+    {
+      "id": 5635,
+      "name": "Crysteel Manufacturing",
+      "slug": "crysteel-manufacturing"
+    },
+    {
+      "id": 5644,
+      "name": "BJN Manufacturing",
+      "slug": "bjn-manufacturing"
+    },
+    {
+      "id": 5651,
+      "name": "Duffer's Manufacturing",
+      "slug": "duffer-s-manufacturing"
+    },
+    {
+      "id": 5654,
+      "name": "Black Tie Manufacturing",
+      "slug": "black-tie-manufacturing"
+    },
+    {
+      "id": 5693,
+      "name": "Horizon Manufacturing",
+      "slug": "horizon-manufacturing"
+    },
+    {
+      "id": 5698,
+      "name": "Horse Creek Manufacturing",
+      "slug": "horse-creek-manufacturing"
+    },
+    {
+      "id": 5716,
+      "name": "Icon Manufacturing",
+      "slug": "icon-manufacturing"
+    },
+    {
+      "id": 5728,
+      "name": "J & E Manufacturing Inc.",
+      "slug": "j-e-manufacturing-inc"
+    },
+    {
+      "id": 5742,
+      "name": "Chariot Manufacturing",
+      "slug": "chariot-manufacturing"
+    },
+    {
+      "id": 5745,
+      "name": "Limousine Manufacturing",
+      "slug": "limousine-manufacturing"
+    },
+    {
+      "id": 5788,
+      "name": "Lagoon Manufacturing",
+      "slug": "lagoon-manufacturing"
+    },
+    {
+      "id": 5801,
+      "name": "Kev's Welding & Manufacturing",
+      "slug": "kev-s-welding-manufacturing"
+    },
+    {
+      "id": 5817,
+      "name": "Chilton Manufacturing Corp.",
+      "slug": "chilton-manufacturing-corp"
+    },
+    {
+      "id": 5825,
+      "name": "Lakeside Trailer Manufacturing",
+      "slug": "lakeside-trailer-manufacturing"
+    },
+    {
+      "id": 5839,
+      "name": "Kimbel Manufacturing, LLC",
+      "slug": "kimbel-manufacturing-llc"
+    },
+    {
+      "id": 5888,
+      "name": "HI-Ride Manufacturing",
+      "slug": "hi-ride-manufacturing"
+    },
+    {
+      "id": 5900,
+      "name": "Matrix Manufacturing, Inc.",
+      "slug": "matrix-manufacturing-inc"
+    },
+    {
+      "id": 5901,
+      "name": "Matrix Manufacturing Company",
+      "slug": "matrix-manufacturing-company"
+    },
+    {
+      "id": 5914,
+      "name": "Manufacturas Industriales Gami, S.A. de C.V",
+      "slug": "manufacturas-industriales-gami-s-a-de-c-v"
+    },
+    {
+      "id": 5928,
+      "name": "Choice Trailers Manufacturing",
+      "slug": "choice-trailers-manufacturing"
+    },
+    {
+      "id": 5954,
+      "name": "Hamlin Trailer Manufacturer",
+      "slug": "hamlin-trailer-manufacturer"
+    },
+    {
+      "id": 5964,
+      "name": "Hank Williams Trailer Manufacturing",
+      "slug": "hank-williams-trailer-manufacturing"
+    },
+    {
+      "id": 5996,
+      "name": "Lark United Manufacturing",
+      "slug": "lark-united-manufacturing"
+    },
+    {
+      "id": 6000,
+      "name": "Lugo Manufacturing",
+      "slug": "lugo-manufacturing"
+    },
+    {
+      "id": 6058,
+      "name": "Hayvan Manufacturing",
+      "slug": "hayvan-manufacturing"
+    },
+    {
+      "id": 6085,
+      "name": "Lawrimore Manufacturing",
+      "slug": "lawrimore-manufacturing"
+    },
+    {
+      "id": 6089,
+      "name": "LDJ MANUFACTURING, INC.",
+      "slug": "ldj-manufacturing-inc"
+    },
+    {
+      "id": 6090,
+      "name": "NICHOLSON MANUFACTURING, INC.",
+      "slug": "nicholson-manufacturing-inc"
+    },
+    {
+      "id": 6103,
+      "name": "Heavybilt Manufacturing, Inc.",
+      "slug": "heavybilt-manufacturing-inc"
+    },
+    {
+      "id": 6104,
+      "name": "NJF MANUFACTURING LLC",
+      "slug": "njf-manufacturing-llc"
+    },
+    {
+      "id": 6125,
+      "name": "Menard Manufacturing Company, Inc.",
+      "slug": "menard-manufacturing-company-inc"
+    },
+    {
+      "id": 6130,
+      "name": "Mertz Manufacturing, LLC",
+      "slug": "mertz-manufacturing-llc"
+    },
+    {
+      "id": 6131,
+      "name": "Metal Craft Manufacturing LLC",
+      "slug": "metal-craft-manufacturing-llc"
+    },
+    {
+      "id": 6140,
+      "name": "Hedererbuilt Manufacturing, Inc.",
+      "slug": "hedererbuilt-manufacturing-inc"
+    },
+    {
+      "id": 6207,
+      "name": "Snowbird SE",
+      "slug": "snowbird-se"
+    },
+    {
+      "id": 6208,
+      "name": "Snowbird SE 102",
+      "slug": "snowbird-se-102"
+    },
+    {
+      "id": 6209,
+      "name": "Champagne",
+      "slug": "champagne"
+    },
+    {
+      "id": 6210,
+      "name": "Discovery",
+      "slug": "discovery"
+    },
+    {
+      "id": 6211,
+      "name": "Sport Utility",
+      "slug": "sport-utility"
+    },
+    {
+      "id": 6212,
+      "name": "Snowbird LS",
+      "slug": "snowbird-ls"
+    },
+    {
+      "id": 6213,
+      "name": "Hitchiker",
+      "slug": "hitchiker"
+    },
+    {
+      "id": 6214,
+      "name": "Hitchiker II",
+      "slug": "hitchiker-ii"
+    },
+    {
+      "id": 6215,
+      "name": "Premier",
+      "slug": "premier"
+    },
+    {
+      "id": 6216,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 6217,
+      "name": "Park Trailer",
+      "slug": "park-trailer"
+    },
+    {
+      "id": 6218,
+      "name": "Snowbird",
+      "slug": "snowbird"
+    },
+    {
+      "id": 6219,
+      "name": "Travel Trailer",
+      "slug": "travel-trailer"
+    },
+    {
+      "id": 6220,
+      "name": "Shadow",
+      "slug": "shadow"
+    },
+    {
+      "id": 6221,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 6239,
+      "name": "Mighty Lite Aluminum Products",
+      "slug": "mighty-lite-aluminum-products"
+    },
+    {
+      "id": 6243,
+      "name": "Milford Welding & Manufacturing Inc.",
+      "slug": "milford-welding-manufacturing-inc"
+    },
+    {
+      "id": 6278,
+      "name": "Heritage Manufacturing, Inc.",
+      "slug": "heritage-manufacturing-inc"
+    },
+    {
+      "id": 6313,
+      "name": "North park Manufacturing",
+      "slug": "north-park-manufacturing"
+    },
+    {
+      "id": 6315,
+      "name": "NORTH SHORE MANUFACTURING COMPANY INC",
+      "slug": "north-shore-manufacturing-company-inc"
+    },
+    {
+      "id": 6316,
+      "name": "Highland Manufacturing, LLC.",
+      "slug": "highland-manufacturing-llc"
+    },
+    {
+      "id": 6346,
+      "name": "Mirsberger Manufacturing, LLC",
+      "slug": "mirsberger-manufacturing-llc"
+    },
+    {
+      "id": 6359,
+      "name": "Paragon Motorcycles",
+      "slug": "paragon-motorcycles"
+    },
+    {
+      "id": 6391,
+      "name": "Northwest Aluminum Trailers",
+      "slug": "northwest-aluminum-trailers"
+    },
+    {
+      "id": 6402,
+      "name": "Monster Manufacturing",
+      "slug": "monster-manufacturing"
+    },
+    {
+      "id": 6403,
+      "name": "Northwest Custom aluminum Trailers",
+      "slug": "northwest-custom-aluminum-trailers"
+    },
+    {
+      "id": 6404,
+      "name": "NORTHWEST MANUFACTURING, INC.",
+      "slug": "northwest-manufacturing-inc"
+    },
+    {
+      "id": 6410,
+      "name": "Patriot Manufacturing",
+      "slug": "patriot-manufacturing"
+    },
+    {
+      "id": 6498,
+      "name": "Neal Manufacturing",
+      "slug": "neal-manufacturing"
+    },
+    {
+      "id": 6527,
+      "name": "PCI Manufacturing",
+      "slug": "pci-manufacturing"
+    },
+    {
+      "id": 6547,
+      "name": "Peak Manufacturing, LLC",
+      "slug": "peak-manufacturing-llc"
+    },
+    {
+      "id": 6552,
+      "name": "Peck Manufacturing",
+      "slug": "peck-manufacturing"
+    },
+    {
+      "id": 6570,
+      "name": "R & A Manufacturing",
+      "slug": "r-a-manufacturing"
+    },
+    {
+      "id": 6595,
+      "name": "Hillcrest Manufacturing LLC",
+      "slug": "hillcrest-manufacturing-llc"
+    },
+    {
+      "id": 6597,
+      "name": "Peerless Manufacturing Co",
+      "slug": "peerless-manufacturing-co"
+    },
+    {
+      "id": 6605,
+      "name": "Pelletier Manufacturing",
+      "slug": "pelletier-manufacturing"
+    },
+    {
+      "id": 6635,
+      "name": "Quality Manufacturing Corporation",
+      "slug": "quality-manufacturing-corporation"
+    },
+    {
+      "id": 6642,
+      "name": "Quality Rebuilt Autos & Manufacturing",
+      "slug": "quality-rebuilt-autos-manufacturing"
+    },
+    {
+      "id": 6645,
+      "name": "Quality Steel & Aluminum Products",
+      "slug": "quality-steel-aluminum-products"
+    },
+    {
+      "id": 6654,
+      "name": "QualityTrailer Manufactury, Inc.",
+      "slug": "qualitytrailer-manufactury-inc"
+    },
+    {
+      "id": 6656,
+      "name": "Phillips Diversified Manufacturing",
+      "slug": "phillips-diversified-manufacturing"
+    },
+    {
+      "id": 6658,
+      "name": "SALTY'S MANUFACTURING, LTD",
+      "slug": "salty-s-manufacturing-ltd"
+    },
+    {
+      "id": 6664,
+      "name": "Buddy (50, 125, 170i)",
+      "slug": "buddy-50-125-170i"
+    },
+    {
+      "id": 6666,
+      "name": "Blur SS220i",
+      "slug": "blur-ss220i"
+    },
+    {
+      "id": 6667,
+      "name": "Roughhouse 50",
+      "slug": "roughhouse-50"
+    },
+    {
+      "id": 6668,
+      "name": "Hooligan 170i",
+      "slug": "hooligan-170i"
+    },
+    {
+      "id": 6686,
+      "name": "Hobbs Manufacturing LLC",
+      "slug": "hobbs-manufacturing-llc"
+    },
+    {
+      "id": 6716,
+      "name": "Pinnacle Manufacturing",
+      "slug": "pinnacle-manufacturing"
+    },
+    {
+      "id": 6737,
+      "name": "Reinke Manufacturing Company Inc",
+      "slug": "reinke-manufacturing-company-inc"
+    },
+    {
+      "id": 6758,
+      "name": "Rief Design & Manufacturing L.L.C.",
+      "slug": "rief-design-manufacturing-l-l-c"
+    },
+    {
+      "id": 6785,
+      "name": "Sooner Manufacturing, LLC",
+      "slug": "sooner-manufacturing-llc"
+    },
+    {
+      "id": 6789,
+      "name": "SAW MANUFACTURING LLC",
+      "slug": "saw-manufacturing-llc"
+    },
+    {
+      "id": 6790,
+      "name": "Neo Manufacturing",
+      "slug": "neo-manufacturing"
+    },
+    {
+      "id": 6798,
+      "name": "Platinum Cottages",
+      "slug": "platinum-cottages"
+    },
+    {
+      "id": 6800,
+      "name": "Graetz Manufacturing",
+      "slug": "graetz-manufacturing"
+    },
+    {
+      "id": 6804,
+      "name": "Grabill RV Manufacturing",
+      "slug": "grabill-rv-manufacturing"
+    },
+    {
+      "id": 6830,
+      "name": "South Valley Manufacturing",
+      "slug": "south-valley-manufacturing"
+    },
+    {
+      "id": 6868,
+      "name": "MRT Manufacturing",
+      "slug": "mrt-manufacturing"
+    },
+    {
+      "id": 6877,
+      "name": "RB Trailer Manufacturing",
+      "slug": "rb-trailer-manufacturing"
+    },
+    {
+      "id": 6880,
+      "name": "POL-TECH MANUFACTORY",
+      "slug": "pol-tech-manufactory"
+    },
+    {
+      "id": 6897,
+      "name": "Mulligan Manufacturing",
+      "slug": "mulligan-manufacturing"
+    },
+    {
+      "id": 6950,
+      "name": "SCHLAGEL MANUFACTURING",
+      "slug": "schlagel-manufacturing"
+    },
+    {
+      "id": 6962,
+      "name": "SCHNELLER MANUFACTURING INC.",
+      "slug": "schneller-manufacturing-inc"
+    },
+    {
+      "id": 7003,
+      "name": "Redland Manufacturing Company",
+      "slug": "redland-manufacturing-company"
+    },
+    {
+      "id": 7015,
+      "name": "Spaulding Manufacturing, Inc.",
+      "slug": "spaulding-manufacturing-inc"
+    },
+    {
+      "id": 7016,
+      "name": "Reeb Manufacturing",
+      "slug": "reeb-manufacturing"
+    },
+    {
+      "id": 7017,
+      "name": "Spearman Manufacturing",
+      "slug": "spearman-manufacturing"
+    },
+    {
+      "id": 7019,
+      "name": "Special Equipment Manufacturing",
+      "slug": "special-equipment-manufacturing"
+    },
+    {
+      "id": 7025,
+      "name": "Rehme Manufacturing",
+      "slug": "rehme-manufacturing"
+    },
+    {
+      "id": 7034,
+      "name": "Lil-Gyp-C",
+      "slug": "lil-gyp-c"
+    },
+    {
+      "id": 7035,
+      "name": "Groutmate 80",
+      "slug": "groutmate-80"
+    },
+    {
+      "id": 7036,
+      "name": "Spraymate 35C",
+      "slug": "spraymate-35c"
+    },
+    {
+      "id": 7037,
+      "name": "Spraymate 35D",
+      "slug": "spraymate-35d"
+    },
+    {
+      "id": 7038,
+      "name": "Spraymate 60",
+      "slug": "spraymate-60"
+    },
+    {
+      "id": 7039,
+      "name": "Grout-A-Matic IV",
+      "slug": "grout-a-matic-iv"
+    },
+    {
+      "id": 7040,
+      "name": "Placer",
+      "slug": "placer"
+    },
+    {
+      "id": 7041,
+      "name": "Gypcrete",
+      "slug": "gypcrete"
+    },
+    {
+      "id": 7042,
+      "name": "Deckmate D2F",
+      "slug": "deckmate-d2f"
+    },
+    {
+      "id": 7043,
+      "name": "Bulker",
+      "slug": "bulker"
+    },
+    {
+      "id": 7044,
+      "name": "Gyp-C-Matic",
+      "slug": "gyp-c-matic"
+    },
+    {
+      "id": 7045,
+      "name": "Groutmate 420/80",
+      "slug": "groutmate-420-80"
+    },
+    {
+      "id": 7046,
+      "name": "Bulk-A-Matic 3",
+      "slug": "bulk-a-matic-3"
+    },
+    {
+      "id": 7051,
+      "name": "SCOTT MANUFACTURING, INC",
+      "slug": "scott-manufacturing-inc"
+    },
+    {
+      "id": 7067,
+      "name": "Precision Equipment Manufacturing",
+      "slug": "precision-equipment-manufacturing"
+    },
+    {
+      "id": 7074,
+      "name": "SELLNER MANUFACTURING COMPANY",
+      "slug": "sellner-manufacturing-company"
+    },
+    {
+      "id": 7096,
+      "name": "Specialized Truck Equipment Manufacturing, LLC.",
+      "slug": "specialized-truck-equipment-manufacturing-llc"
+    },
+    {
+      "id": 7105,
+      "name": "Specialty Bus Manufacturing, LLC.",
+      "slug": "specialty-bus-manufacturing-llc"
+    },
+    {
+      "id": 7196,
+      "name": "Spectre Manufacturing, Inc.",
+      "slug": "spectre-manufacturing-inc"
+    },
+    {
+      "id": 7205,
+      "name": "Sutter Manufacturing",
+      "slug": "sutter-manufacturing"
+    },
+    {
+      "id": 7223,
+      "name": "Pro-Formance Manufacturing",
+      "slug": "pro-formance-manufacturing"
+    },
+    {
+      "id": 7242,
+      "name": "Rush Creek Welding and Manufacturing",
+      "slug": "rush-creek-welding-and-manufacturing"
+    },
+    {
+      "id": 7255,
+      "name": "SpeedWagon Manufacturing",
+      "slug": "speedwagon-manufacturing"
+    },
+    {
+      "id": 7265,
+      "name": "Globe Trailer Manufacturing",
+      "slug": "globe-trailer-manufacturing"
+    },
+    {
+      "id": 7274,
+      "name": "Rock Island Manufacturing, LLC",
+      "slug": "rock-island-manufacturing-llc"
+    },
+    {
+      "id": 7280,
+      "name": "Rocky Mountain Manufacturing",
+      "slug": "rocky-mountain-manufacturing"
+    },
+    {
+      "id": 7293,
+      "name": "Rollingstar Manufacturing, Inc.",
+      "slug": "rollingstar-manufacturing-inc"
+    },
+    {
+      "id": 7311,
+      "name": "Workover Rig",
+      "slug": "workover-rig"
+    },
+    {
+      "id": 7312,
+      "name": "Drilling Rig",
+      "slug": "drilling-rig"
+    },
+    {
+      "id": 7313,
+      "name": "Trailer Rig",
+      "slug": "trailer-rig"
+    },
+    {
+      "id": 7379,
+      "name": "S & C Trailer Sales & Manufacturer",
+      "slug": "s-c-trailer-sales-manufacturer"
+    },
+    {
+      "id": 7403,
+      "name": "TRAIL-A-TOY MANUFACTURING",
+      "slug": "trail-a-toy-manufacturing"
+    },
+    {
+      "id": 7422,
+      "name": "TRAILER FX CUSTOM MANUFACTURING",
+      "slug": "trailer-fx-custom-manufacturing"
+    },
+    {
+      "id": 7438,
+      "name": "Terco Manufacturing",
+      "slug": "terco-manufacturing"
+    },
+    {
+      "id": 7450,
+      "name": "Teske Manufacturing",
+      "slug": "teske-manufacturing"
+    },
+    {
+      "id": 7452,
+      "name": "TMT OHIO",
+      "slug": "tmt-ohio"
+    },
+    {
+      "id": 7454,
+      "name": "Texmo Manufacturing",
+      "slug": "texmo-manufacturing"
+    },
+    {
+      "id": 7510,
+      "name": "Hammerhead",
+      "slug": "hammerhead"
+    },
+    {
+      "id": 7618,
+      "name": "Vanmar Manufacturing Inc.",
+      "slug": "vanmar-manufacturing-inc"
+    },
+    {
+      "id": 7649,
+      "name": "TICO Standard Terminal Tractor",
+      "slug": "tico-standard-terminal-tractor"
+    },
+    {
+      "id": 7703,
+      "name": "Three Feathers Manufacturing",
+      "slug": "three-feathers-manufacturing"
+    },
+    {
+      "id": 7716,
+      "name": "SHANGHAI HUIZHONG AUTOMOTIVE MANUFACTURING",
+      "slug": "shanghai-huizhong-automotive-manufacturing"
+    },
+    {
+      "id": 7719,
+      "name": "SHAVER MANUFACTURING",
+      "slug": "shaver-manufacturing"
+    },
+    {
+      "id": 7731,
+      "name": "Voyager Aluminum, Inc.",
+      "slug": "voyager-aluminum-inc"
+    },
+    {
+      "id": 7744,
+      "name": "THT Manufacturing",
+      "slug": "tht-manufacturing"
+    },
+    {
+      "id": 7762,
+      "name": "TRAILMANOR , LLC",
+      "slug": "trailmanor-llc"
+    },
+    {
+      "id": 7833,
+      "name": "Timberwolf Manufacturing Corporation",
+      "slug": "timberwolf-manufacturing-corporation"
+    },
+    {
+      "id": 7845,
+      "name": "TRANSWORLD MANUFACTURING CO.",
+      "slug": "transworld-manufacturing-co"
+    },
+    {
+      "id": 7869,
+      "name": "Trax",
+      "slug": "trax"
+    },
+    {
+      "id": 7902,
+      "name": "SHETRON MANUFACTURING",
+      "slug": "shetron-manufacturing"
+    },
+    {
+      "id": 7907,
+      "name": "SHILOH MANUFACTURING",
+      "slug": "shiloh-manufacturing"
+    },
+    {
+      "id": 7949,
+      "name": "TRIUNE MANUFACTURING CO., INC.",
+      "slug": "triune-manufacturing-co-inc"
+    },
+    {
+      "id": 7978,
+      "name": "SILVER EAGLE BUS MANUFACTURING",
+      "slug": "silver-eagle-bus-manufacturing"
+    },
+    {
+      "id": 7979,
+      "name": "SILVER EAGLE MANUFACTURING",
+      "slug": "silver-eagle-manufacturing"
+    },
+    {
+      "id": 7980,
+      "name": "SILVER EAGLE MANUFACTURING COMPANY",
+      "slug": "silver-eagle-manufacturing-company"
+    },
+    {
+      "id": 7991,
+      "name": "Warrior Manufacturing, LLC",
+      "slug": "warrior-manufacturing-llc"
+    },
+    {
+      "id": 7992,
+      "name": "Magnum Fire and Safety Systems",
+      "slug": "magnum-fire-and-safety-systems"
+    },
+    {
+      "id": 7995,
+      "name": "Titan Manufacturing",
+      "slug": "titan-manufacturing"
+    },
+    {
+      "id": 8019,
+      "name": "TMT Manufacturing",
+      "slug": "tmt-manufacturing"
+    },
+    {
+      "id": 8101,
+      "name": "SMART MANUFACTURING",
+      "slug": "smart-manufacturing"
+    },
+    {
+      "id": 8116,
+      "name": "Top Dog Aluminum",
+      "slug": "top-dog-aluminum"
+    },
+    {
+      "id": 8117,
+      "name": "Top Notch Trailers Manufacturing Inc",
+      "slug": "top-notch-trailers-manufacturing-inc"
+    },
+    {
+      "id": 8146,
+      "name": "Magnum Trailers of Austin",
+      "slug": "magnum-trailers-of-austin"
+    },
+    {
+      "id": 8212,
+      "name": "Wes Mor Cryogenic Manufacturing, LTD.",
+      "slug": "wes-mor-cryogenic-manufacturing-ltd"
+    },
+    {
+      "id": 8216,
+      "name": "Westar Manufacturing",
+      "slug": "westar-manufacturing"
+    },
+    {
+      "id": 8308,
+      "name": "Wicked Sick Designs Manufacturing T-Town Chopz Inc.",
+      "slug": "wicked-sick-designs-manufacturing-t-town-chopz-inc"
+    },
+    {
+      "id": 8316,
+      "name": "Wilco Manufacturing",
+      "slug": "wilco-manufacturing"
+    },
+    {
+      "id": 8323,
+      "name": "Pre-mix Heater",
+      "slug": "pre-mix-heater"
+    },
+    {
+      "id": 8324,
+      "name": "Oil Jacketed Kettle",
+      "slug": "oil-jacketed-kettle"
+    },
+    {
+      "id": 8325,
+      "name": "Flue-Fired Kettle",
+      "slug": "flue-fired-kettle"
+    },
+    {
+      "id": 8326,
+      "name": "Bottom Fired Kettle",
+      "slug": "bottom-fired-kettle"
+    },
+    {
+      "id": 8327,
+      "name": "Mini Tank",
+      "slug": "mini-tank"
+    },
+    {
+      "id": 8328,
+      "name": "Master Mix",
+      "slug": "master-mix"
+    },
+    {
+      "id": 8329,
+      "name": "Recycler",
+      "slug": "recycler"
+    },
+    {
+      "id": 8330,
+      "name": "Truck Distributor",
+      "slug": "truck-distributor"
+    },
+    {
+      "id": 8331,
+      "name": "Trailer Distributor",
+      "slug": "trailer-distributor"
+    },
+    {
+      "id": 8332,
+      "name": "Slip-in Distributor",
+      "slug": "slip-in-distributor"
+    },
+    {
+      "id": 8333,
+      "name": "Infared Heater",
+      "slug": "infared-heater"
+    },
+    {
+      "id": 8334,
+      "name": "Street Flusher",
+      "slug": "street-flusher"
+    },
+    {
+      "id": 8335,
+      "name": "Roofing Tank",
+      "slug": "roofing-tank"
+    },
+    {
+      "id": 8336,
+      "name": "Roofing Storage Tank",
+      "slug": "roofing-storage-tank"
+    },
+    {
+      "id": 8337,
+      "name": "Emulsion Storage Tank",
+      "slug": "emulsion-storage-tank"
+    },
+    {
+      "id": 8338,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 8339,
+      "name": "Rescue",
+      "slug": "rescue"
+    },
+    {
+      "id": 8340,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 8341,
+      "name": "Airport",
+      "slug": "airport"
+    },
+    {
+      "id": 8381,
+      "name": "ABC Manufacturing",
+      "slug": "abc-manufacturing"
+    },
+    {
+      "id": 8389,
+      "name": "Wilton Manufacturing LLC",
+      "slug": "wilton-manufacturing-llc"
+    },
+    {
+      "id": 8403,
+      "name": "Wild Metal Manufacturing",
+      "slug": "wild-metal-manufacturing"
+    },
+    {
+      "id": 8472,
+      "name": "ZIMCO MANUFACTURING",
+      "slug": "zimco-manufacturing"
+    },
+    {
+      "id": 8473,
+      "name": "ZIERKE BUILT MANUFACTURING",
+      "slug": "zierke-built-manufacturing"
+    },
+    {
+      "id": 8476,
+      "name": "Advanced Welding and Manufacturing",
+      "slug": "advanced-welding-and-manufacturing"
+    },
+    {
+      "id": 8485,
+      "name": "All Seasons Manufacturing",
+      "slug": "all-seasons-manufacturing"
+    },
+    {
+      "id": 8530,
+      "name": "Manufacturas Hercules S.A.DE C.V.",
+      "slug": "manufacturas-hercules-s-a-de-c-v"
+    },
+    {
+      "id": 8586,
+      "name": "Blueline Manufacturing Company",
+      "slug": "blueline-manufacturing-company"
+    },
+    {
+      "id": 8658,
+      "name": "IRONMAN CUSTOMS TRAILER MANUFACTURING",
+      "slug": "ironman-customs-trailer-manufacturing"
+    },
+    {
+      "id": 8678,
+      "name": "Creative Custom Manufacturing",
+      "slug": "creative-custom-manufacturing"
+    },
+    {
+      "id": 8683,
+      "name": "Sureride Trailer Manufacturing",
+      "slug": "sureride-trailer-manufacturing"
+    },
+    {
+      "id": 8724,
+      "name": "Diamond Trailer Manufacturers",
+      "slug": "diamond-trailer-manufacturers"
+    },
+    {
+      "id": 8742,
+      "name": "MD50QT",
+      "slug": "md50qt"
+    },
+    {
+      "id": 8743,
+      "name": "MD50QT-2",
+      "slug": "md50qt-2"
+    },
+    {
+      "id": 8744,
+      "name": "MD50QT-3",
+      "slug": "md50qt-3"
+    },
+    {
+      "id": 8745,
+      "name": "MD50QT-4",
+      "slug": "md50qt-4"
+    },
+    {
+      "id": 8746,
+      "name": "MD50QT-5",
+      "slug": "md50qt-5"
+    },
+    {
+      "id": 8747,
+      "name": "MD50QT-6",
+      "slug": "md50qt-6"
+    },
+    {
+      "id": 8748,
+      "name": "MD50QT-7",
+      "slug": "md50qt-7"
+    },
+    {
+      "id": 8749,
+      "name": "MD50QT-8",
+      "slug": "md50qt-8"
+    },
+    {
+      "id": 8750,
+      "name": "MD50QT-9",
+      "slug": "md50qt-9"
+    },
+    {
+      "id": 8751,
+      "name": "MD50QT-10",
+      "slug": "md50qt-10"
+    },
+    {
+      "id": 8752,
+      "name": "MD50QT-11",
+      "slug": "md50qt-11"
+    },
+    {
+      "id": 8753,
+      "name": "MD150T",
+      "slug": "md150t"
+    },
+    {
+      "id": 8754,
+      "name": "MD150T-2",
+      "slug": "md150t-2"
+    },
+    {
+      "id": 8755,
+      "name": "MD150T-3",
+      "slug": "md150t-3"
+    },
+    {
+      "id": 8756,
+      "name": "MD150T-4",
+      "slug": "md150t-4"
+    },
+    {
+      "id": 8757,
+      "name": "MD150T-5",
+      "slug": "md150t-5"
+    },
+    {
+      "id": 8758,
+      "name": "MD150T-6",
+      "slug": "md150t-6"
+    },
+    {
+      "id": 8759,
+      "name": "MD150T-7",
+      "slug": "md150t-7"
+    },
+    {
+      "id": 8760,
+      "name": "MD150T-8",
+      "slug": "md150t-8"
+    },
+    {
+      "id": 8762,
+      "name": "MD150T-10",
+      "slug": "md150t-10"
+    },
+    {
+      "id": 8763,
+      "name": "MD250T",
+      "slug": "md250t"
+    },
+    {
+      "id": 8764,
+      "name": "MD250T-2",
+      "slug": "md250t-2"
+    },
+    {
+      "id": 8765,
+      "name": "MD250T-3",
+      "slug": "md250t-3"
+    },
+    {
+      "id": 8766,
+      "name": "MD250T-4",
+      "slug": "md250t-4"
+    },
+    {
+      "id": 8796,
+      "name": "E & W Manufacturing",
+      "slug": "e-w-manufacturing"
+    },
+    {
+      "id": 8816,
+      "name": "CIRCLE R TRAILER MANUFACTURING",
+      "slug": "circle-r-trailer-manufacturing"
+    },
+    {
+      "id": 8846,
+      "name": "Galion Manufacturing Co.",
+      "slug": "galion-manufacturing-co"
+    },
+    {
+      "id": 8880,
+      "name": "Bloomer Trailer Manufacturing, Inc.",
+      "slug": "bloomer-trailer-manufacturing-inc"
+    },
+    {
+      "id": 8895,
+      "name": "Hawes Manufacturing",
+      "slug": "hawes-manufacturing"
+    },
+    {
+      "id": 8901,
+      "name": "Heritage Manufacturing",
+      "slug": "heritage-manufacturing"
+    },
+    {
+      "id": 8934,
+      "name": "WorldWide Trailer Manufacturing, Inc.",
+      "slug": "worldwide-trailer-manufacturing-inc"
+    },
+    {
+      "id": 8945,
+      "name": "Iverson Manufacturing",
+      "slug": "iverson-manufacturing"
+    },
+    {
+      "id": 8954,
+      "name": "JMW Welding & Manufacturing",
+      "slug": "jmw-welding-manufacturing"
+    },
+    {
+      "id": 8968,
+      "name": "Junior Motorcycle Manufacturing Inc.",
+      "slug": "junior-motorcycle-manufacturing-inc"
+    },
+    {
+      "id": 9006,
+      "name": "Magnum Products",
+      "slug": "magnum-products"
+    },
+    {
+      "id": 9014,
+      "name": "Knucklehead Power USA, Inc.",
+      "slug": "knucklehead-power-usa-inc"
+    },
+    {
+      "id": 9041,
+      "name": "Pierce Manufacturing",
+      "slug": "pierce-manufacturing"
+    },
+    {
+      "id": 9059,
+      "name": "Likens Trailer Manufacturing",
+      "slug": "likens-trailer-manufacturing"
+    },
+    {
+      "id": 9060,
+      "name": "Lindsay Manufacturing",
+      "slug": "lindsay-manufacturing"
+    },
+    {
+      "id": 9077,
+      "name": "MTS Manufacturing",
+      "slug": "mts-manufacturing"
+    },
+    {
+      "id": 9084,
+      "name": "Lonestar Manufacturing",
+      "slug": "lonestar-manufacturing"
+    },
+    {
+      "id": 9085,
+      "name": "M P D Trailer Manufacturing, Inc.",
+      "slug": "m-p-d-trailer-manufacturing-inc"
+    },
+    {
+      "id": 9125,
+      "name": "Alpine",
+      "slug": "alpine"
+    },
+    {
+      "id": 9175,
+      "name": "Tarrant Manufacturing Co., Inc.",
+      "slug": "tarrant-manufacturing-co-inc"
+    },
+    {
+      "id": 9178,
+      "name": "Taylor's Manufacturing",
+      "slug": "taylor-s-manufacturing"
+    },
+    {
+      "id": 9206,
+      "name": "Specialty Aluminum Works - Trailers",
+      "slug": "specialty-aluminum-works-trailers"
+    },
+    {
+      "id": 9209,
+      "name": "Star-Trans Equipment Manufacturing Inc.",
+      "slug": "star-trans-equipment-manufacturing-inc"
+    },
+    {
+      "id": 9233,
+      "name": "Spector Manufacturing Inc.",
+      "slug": "spector-manufacturing-inc"
+    },
+    {
+      "id": 9254,
+      "name": "Valley View Custom Trailer Manufacturers",
+      "slug": "valley-view-custom-trailer-manufacturers"
+    },
+    {
+      "id": 9273,
+      "name": "Wilkens Manufacturing",
+      "slug": "wilkens-manufacturing"
+    },
+    {
+      "id": 9277,
+      "name": "Work Horse Manufacturing, LLC",
+      "slug": "work-horse-manufacturing-llc"
+    },
+    {
+      "id": 9332,
+      "name": "Top Notch Manufacturing",
+      "slug": "top-notch-manufacturing"
+    },
+    {
+      "id": 9584,
+      "name": "Ultimate Manufacturing LLC",
+      "slug": "ultimate-manufacturing-llc"
+    },
+    {
+      "id": 9629,
+      "name": "Zanetti Trailer Manufacturing",
+      "slug": "zanetti-trailer-manufacturing"
+    },
+    {
+      "id": 9632,
+      "name": "Redman Manufacturas, S.A. DE C.V.",
+      "slug": "redman-manufacturas-s-a-de-c-v"
+    },
+    {
+      "id": 9641,
+      "name": "Fixed Cab",
+      "slug": "fixed-cab"
+    },
+    {
+      "id": 9642,
+      "name": "Tilt Cab",
+      "slug": "tilt-cab"
+    },
+    {
+      "id": 9652,
+      "name": "Quik Manufacturing DBA QMC",
+      "slug": "quik-manufacturing-dba-qmc"
+    },
+    {
+      "id": 9662,
+      "name": "Minnesota Manufacturing LLC",
+      "slug": "minnesota-manufacturing-llc"
+    },
+    {
+      "id": 9802,
+      "name": "Chapman Custom Manufacturing, LLC",
+      "slug": "chapman-custom-manufacturing-llc"
+    },
+    {
+      "id": 9821,
+      "name": "ET Manufacturing Corp",
+      "slug": "et-manufacturing-corp"
+    },
+    {
+      "id": 9844,
+      "name": "Tramont Manufacturing LLC",
+      "slug": "tramont-manufacturing-llc"
+    },
+    {
+      "id": 9851,
+      "name": "M Series",
+      "slug": "m-series"
+    },
+    {
+      "id": 9852,
+      "name": "S Series",
+      "slug": "s-series"
+    },
+    {
+      "id": 9853,
+      "name": "B Series",
+      "slug": "b-series"
+    },
+    {
+      "id": 9855,
+      "name": "D Series",
+      "slug": "d-series"
+    },
+    {
+      "id": 9856,
+      "name": "R Series",
+      "slug": "r-series"
+    },
+    {
+      "id": 9857,
+      "name": "Millenium",
+      "slug": "millenium"
+    },
+    {
+      "id": 9866,
+      "name": "Rebel Manufacturing",
+      "slug": "rebel-manufacturing"
+    },
+    {
+      "id": 9950,
+      "name": "Wilson Manufacturing",
+      "slug": "wilson-manufacturing"
+    },
+    {
+      "id": 9963,
+      "name": "Muddy Creek Manufacturing Inc.",
+      "slug": "muddy-creek-manufacturing-inc"
+    },
+    {
+      "id": 9970,
+      "name": "Buffalo Trailer Manufacturing Inc.",
+      "slug": "buffalo-trailer-manufacturing-inc"
+    },
+    {
+      "id": 9990,
+      "name": "Francis Trailer Manufacturing Inc.",
+      "slug": "francis-trailer-manufacturing-inc"
+    },
+    {
+      "id": 9997,
+      "name": "Hicks Manufacturing, LLC",
+      "slug": "hicks-manufacturing-llc"
+    },
+    {
+      "id": 10037,
+      "name": "Military Spec. Manufacturing",
+      "slug": "military-spec-manufacturing"
+    },
+    {
+      "id": 10039,
+      "name": "DV Manufacturing, Inc.",
+      "slug": "dv-manufacturing-inc"
+    },
+    {
+      "id": 10040,
+      "name": "Bwise Manufacturing LLC",
+      "slug": "bwise-manufacturing-llc"
+    },
+    {
+      "id": 10188,
+      "name": "Pedal",
+      "slug": "pedal"
+    },
+    {
+      "id": 10189,
+      "name": "Common",
+      "slug": "common"
+    },
+    {
+      "id": 10190,
+      "name": "Off-Road",
+      "slug": "off-road"
+    },
+    {
+      "id": 10566,
+      "name": "Alumituff Manufacturing",
+      "slug": "alumituff-manufacturing"
+    },
+    {
+      "id": 10574,
+      "name": "ALC Manufacturing",
+      "slug": "alc-manufacturing"
+    },
+    {
+      "id": 10578,
+      "name": "AG Shield Manufacturing",
+      "slug": "ag-shield-manufacturing"
+    },
+    {
+      "id": 10583,
+      "name": "Thurston Manufacturing Company",
+      "slug": "thurston-manufacturing-company"
+    },
+    {
+      "id": 10710,
+      "name": "Eretz Trailer Manufacturer",
+      "slug": "eretz-trailer-manufacturer"
+    },
+    {
+      "id": 10712,
+      "name": "Tuff Manufacturing LLC",
+      "slug": "tuff-manufacturing-llc"
+    },
+    {
+      "id": 10786,
+      "name": "All Aluminum Structure",
+      "slug": "all-aluminum-structure"
+    },
+    {
+      "id": 10789,
+      "name": "MCD Manufacturing & Repair",
+      "slug": "mcd-manufacturing-repair"
+    },
+    {
+      "id": 10889,
+      "name": "BQ",
+      "slug": "bq"
+    },
+    {
+      "id": 10893,
+      "name": "GS3000",
+      "slug": "gs3000"
+    },
+    {
+      "id": 10894,
+      "name": "EB02",
+      "slug": "eb02"
+    },
+    {
+      "id": 10895,
+      "name": "EM37",
+      "slug": "em37"
+    },
+    {
+      "id": 10896,
+      "name": "EM44",
+      "slug": "em44"
+    },
+    {
+      "id": 10897,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 10898,
+      "name": "EM55",
+      "slug": "em55"
+    },
+    {
+      "id": 10899,
+      "name": "EM54",
+      "slug": "em54"
+    },
+    {
+      "id": 10900,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 10901,
+      "name": "EM53",
+      "slug": "em53"
+    },
+    {
+      "id": 10902,
+      "name": "EM45",
+      "slug": "em45"
+    },
+    {
+      "id": 10903,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 10904,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 10905,
+      "name": "EM48",
+      "slug": "em48"
+    },
+    {
+      "id": 10906,
+      "name": "EM39",
+      "slug": "em39"
+    },
+    {
+      "id": 10907,
+      "name": "EM36",
+      "slug": "em36"
+    },
+    {
+      "id": 10908,
+      "name": "EM51",
+      "slug": "em51"
+    },
+    {
+      "id": 10909,
+      "name": "EM56",
+      "slug": "em56"
+    },
+    {
+      "id": 10910,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 10911,
+      "name": "EM50",
+      "slug": "em50"
+    },
+    {
+      "id": 10913,
+      "name": "NGY-1",
+      "slug": "ngy-1"
+    },
+    {
+      "id": 10914,
+      "name": "NC12",
+      "slug": "nc12"
+    },
+    {
+      "id": 10915,
+      "name": "FB",
+      "slug": "fb"
+    },
+    {
+      "id": 10916,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 10917,
+      "name": "EM31",
+      "slug": "em31"
+    },
+    {
+      "id": 10918,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 10919,
+      "name": "DLY",
+      "slug": "dly"
+    },
+    {
+      "id": 10920,
+      "name": "LS",
+      "slug": "ls"
+    },
+    {
+      "id": 10921,
+      "name": "SMZY",
+      "slug": "smzy"
+    },
+    {
+      "id": 10922,
+      "name": "SD",
+      "slug": "sd"
+    },
+    {
+      "id": 10923,
+      "name": "XDGW",
+      "slug": "xdgw"
+    },
+    {
+      "id": 10976,
+      "name": "Midwest Trailer Manufacturing",
+      "slug": "midwest-trailer-manufacturing"
+    },
+    {
+      "id": 11178,
+      "name": "Blue Steel Manufacturing",
+      "slug": "blue-steel-manufacturing"
+    },
+    {
+      "id": 11211,
+      "name": "Common",
+      "slug": "common"
+    },
+    {
+      "id": 11212,
+      "name": "Pedal",
+      "slug": "pedal"
+    },
+    {
+      "id": 11213,
+      "name": "Moped",
+      "slug": "moped"
+    },
+    {
+      "id": 11214,
+      "name": "All terrain vehicle",
+      "slug": "all-terrain-vehicle"
+    },
+    {
+      "id": 11246,
+      "name": "150",
+      "slug": "150"
+    },
+    {
+      "id": 11247,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 11248,
+      "name": "250",
+      "slug": "250"
+    },
+    {
+      "id": 11249,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 11250,
+      "name": "330",
+      "slug": "330"
+    },
+    {
+      "id": 11383,
+      "name": "Gryffin",
+      "slug": "gryffin"
+    },
+    {
+      "id": 11384,
+      "name": "Halcyon",
+      "slug": "halcyon"
+    },
+    {
+      "id": 11385,
+      "name": "Phoenix",
+      "slug": "phoenix"
+    },
+    {
+      "id": 11427,
+      "name": "EZ GO 4 Passenger",
+      "slug": "ez-go-4-passenger"
+    },
+    {
+      "id": 11428,
+      "name": "EZ GO 6 Passenger",
+      "slug": "ez-go-6-passenger"
+    },
+    {
+      "id": 11429,
+      "name": "CLUB CAR 4 Passenger",
+      "slug": "club-car-4-passenger"
+    },
+    {
+      "id": 11430,
+      "name": "CLUB CAR 6 Passenger",
+      "slug": "club-car-6-passenger"
+    },
+    {
+      "id": 11431,
+      "name": "RUFF TUFF 4 Passenger",
+      "slug": "ruff-tuff-4-passenger"
+    },
+    {
+      "id": 11432,
+      "name": "RUFF TUFF 6 Passenger",
+      "slug": "ruff-tuff-6-passenger"
+    },
+    {
+      "id": 11433,
+      "name": "YAMAHA 4 Passenger",
+      "slug": "yamaha-4-passenger"
+    },
+    {
+      "id": 11434,
+      "name": "YAMAHA 6 Passenger",
+      "slug": "yamaha-6-passenger"
+    },
+    {
+      "id": 11439,
+      "name": "Kyzer Aluminum Inc.",
+      "slug": "kyzer-aluminum-inc"
+    },
+    {
+      "id": 11866,
+      "name": "Bull Manufacturing LLC",
+      "slug": "bull-manufacturing-llc"
+    },
+    {
+      "id": 11887,
+      "name": "Foreshee Flatbed Ladders and Manufacturing LLC",
+      "slug": "foreshee-flatbed-ladders-and-manufacturing-llc"
+    },
+    {
+      "id": 11890,
+      "name": "Legend Manufacturing Inc",
+      "slug": "legend-manufacturing-inc"
+    },
+    {
+      "id": 11895,
+      "name": "Venture 50, Trevis 50",
+      "slug": "venture-50-trevis-50"
+    },
+    {
+      "id": 11896,
+      "name": "Venture 150",
+      "slug": "venture-150"
+    },
+    {
+      "id": 11897,
+      "name": "H361D",
+      "slug": "h361d"
+    },
+    {
+      "id": 11937,
+      "name": "Impac Manufacturing, Inc",
+      "slug": "impac-manufacturing-inc"
+    },
+    {
+      "id": 11956,
+      "name": "True Texan Manufacturing",
+      "slug": "true-texan-manufacturing"
+    },
+    {
+      "id": 12031,
+      "name": "Kiefer Manufacturing and Sales LLC",
+      "slug": "kiefer-manufacturing-and-sales-llc"
+    },
+    {
+      "id": 12170,
+      "name": "IZA DESIGN & MANUFACTURING",
+      "slug": "iza-design-manufacturing"
+    },
+    {
+      "id": 12187,
+      "name": "John Evans Manufacturing",
+      "slug": "john-evans-manufacturing"
+    },
+    {
+      "id": 12248,
+      "name": "801 Trailer Manufacturing",
+      "slug": "801-trailer-manufacturing"
+    },
+    {
+      "id": 12250,
+      "name": "Diamond K Manufacturing",
+      "slug": "diamond-k-manufacturing"
+    },
+    {
+      "id": 12257,
+      "name": "Big John Manufacturing",
+      "slug": "big-john-manufacturing"
+    },
+    {
+      "id": 12426,
+      "name": "Zimmerman Manufacturing Corp.",
+      "slug": "zimmerman-manufacturing-corp"
+    },
+    {
+      "id": 12452,
+      "name": "Interstate Manufacturing",
+      "slug": "interstate-manufacturing"
+    },
+    {
+      "id": 12475,
+      "name": "H & M Manufacturing, Inc.",
+      "slug": "h-m-manufacturing-inc"
+    },
+    {
+      "id": 12490,
+      "name": "Best Built Manufacturing Inc.",
+      "slug": "best-built-manufacturing-inc"
+    },
+    {
+      "id": 12551,
+      "name": "Marksman Manufacturer",
+      "slug": "marksman-manufacturer"
+    },
+    {
+      "id": 12582,
+      "name": "TEVCO MANUFACTURING LLC",
+      "slug": "tevco-manufacturing-llc"
+    },
+    {
+      "id": 12672,
+      "name": "Hardee Manufacturing Company Inc.",
+      "slug": "hardee-manufacturing-company-inc"
+    },
+    {
+      "id": 12864,
+      "name": "LB150T",
+      "slug": "lb150t"
+    },
+    {
+      "id": 12867,
+      "name": "LB200Y-4",
+      "slug": "lb200y-4"
+    },
+    {
+      "id": 12868,
+      "name": "LB150T-26",
+      "slug": "lb150t-26"
+    },
+    {
+      "id": 12869,
+      "name": "LB150T-12",
+      "slug": "lb150t-12"
+    },
+    {
+      "id": 12871,
+      "name": "LB50QT-4",
+      "slug": "lb50qt-4"
+    },
+    {
+      "id": 12872,
+      "name": "LB250T-2",
+      "slug": "lb250t-2"
+    },
+    {
+      "id": 12874,
+      "name": "LB50QT-6",
+      "slug": "lb50qt-6"
+    },
+    {
+      "id": 12875,
+      "name": "LB150T-19",
+      "slug": "lb150t-19"
+    },
+    {
+      "id": 12876,
+      "name": "LB250-3",
+      "slug": "lb250-3"
+    },
+    {
+      "id": 12878,
+      "name": "LB200-2",
+      "slug": "lb200-2"
+    },
+    {
+      "id": 12880,
+      "name": "LB50QT-3",
+      "slug": "lb50qt-3"
+    },
+    {
+      "id": 12892,
+      "name": "LB50QT-23",
+      "slug": "lb50qt-23"
+    },
+    {
+      "id": 12893,
+      "name": "Cascade Custom Manufacturing Inc.",
+      "slug": "cascade-custom-manufacturing-inc"
+    },
+    {
+      "id": 12908,
+      "name": "Combs Trailer Manufacturing",
+      "slug": "combs-trailer-manufacturing"
+    },
+    {
+      "id": 13007,
+      "name": "Dynamic Manufacturing Corporation",
+      "slug": "dynamic-manufacturing-corporation"
+    },
+    {
+      "id": 13014,
+      "name": "East Coast Manufacturing & Design",
+      "slug": "east-coast-manufacturing-design"
+    },
+    {
+      "id": 13043,
+      "name": "Equip Manufacturing, Inc.",
+      "slug": "equip-manufacturing-inc"
+    },
+    {
+      "id": 13044,
+      "name": "Factory Direct Trailer Sales & Manufacturing",
+      "slug": "factory-direct-trailer-sales-manufacturing"
+    },
+    {
+      "id": 13075,
+      "name": "Industrial Manufacturing Solutions Inc",
+      "slug": "industrial-manufacturing-solutions-inc"
+    },
+    {
+      "id": 13096,
+      "name": "J.P. Trailer Manufacturing",
+      "slug": "j-p-trailer-manufacturing"
+    },
+    {
+      "id": 13134,
+      "name": "Mastercarry Trailer Manufacturing",
+      "slug": "mastercarry-trailer-manufacturing"
+    },
+    {
+      "id": 13204,
+      "name": "Peak Manufacturing Inc.",
+      "slug": "peak-manufacturing-inc"
+    },
+    {
+      "id": 13292,
+      "name": "Still Trailer Manufacturing",
+      "slug": "still-trailer-manufacturing"
+    },
+    {
+      "id": 13360,
+      "name": "Bauss Manufacturing Inc.",
+      "slug": "bauss-manufacturing-inc"
+    },
+    {
+      "id": 13364,
+      "name": "Imperial Trailer Manufacturing",
+      "slug": "imperial-trailer-manufacturing"
+    },
+    {
+      "id": 13601,
+      "name": "Big O's Manufacturing,Inc",
+      "slug": "big-o-s-manufacturing-inc"
+    },
+    {
+      "id": 13635,
+      "name": "Hart Manufacturing",
+      "slug": "hart-manufacturing"
+    },
+    {
+      "id": 13641,
+      "name": "Pierce Mfg",
+      "slug": "pierce-mfg"
+    },
+    {
+      "id": 13752,
+      "name": "Highway Bleacher",
+      "slug": "highway-bleacher"
+    },
+    {
+      "id": 13951,
+      "name": "Lane Trailer",
+      "slug": "lane-trailer"
+    },
+    {
+      "id": 14143,
+      "name": "Nu-Gen",
+      "slug": "nu-gen"
+    },
+    {
+      "id": 14161,
+      "name": "Riverview Manufacturing Inc",
+      "slug": "riverview-manufacturing-inc"
+    },
+    {
+      "id": 14269,
+      "name": "Superior Trailer Manufacturing",
+      "slug": "superior-trailer-manufacturing"
+    },
+    {
+      "id": 14281,
+      "name": "Mobridge Manufacturing, Inc",
+      "slug": "mobridge-manufacturing-inc"
+    },
+    {
+      "id": 14399,
+      "name": "Leonard Aluminum Utility Buildings",
+      "slug": "leonard-aluminum-utility-buildings"
+    },
+    {
+      "id": 14477,
+      "name": "Superior Manufacturing",
+      "slug": "superior-manufacturing"
+    },
+    {
+      "id": 14511,
+      "name": "RTD Manufacturing Trailer",
+      "slug": "rtd-manufacturing-trailer"
+    },
+    {
+      "id": 14516,
+      "name": "Magnum Trailer Manufacturing",
+      "slug": "magnum-trailer-manufacturing"
+    },
+    {
+      "id": 14715,
+      "name": "MD50QT-12",
+      "slug": "md50qt-12"
+    },
+    {
+      "id": 14717,
+      "name": "MD150T-11",
+      "slug": "md150t-11"
+    },
+    {
+      "id": 14718,
+      "name": "MD150T-12",
+      "slug": "md150t-12"
+    },
+    {
+      "id": 14719,
+      "name": "MD250T-5",
+      "slug": "md250t-5"
+    },
+    {
+      "id": 14720,
+      "name": "MD300",
+      "slug": "md300"
+    },
+    {
+      "id": 14732,
+      "name": "HL50 series",
+      "slug": "hl50-series"
+    },
+    {
+      "id": 14733,
+      "name": "HL 100 series",
+      "slug": "hl-100-series"
+    },
+    {
+      "id": 14734,
+      "name": "HL 125 series",
+      "slug": "hl-125-series"
+    },
+    {
+      "id": 14735,
+      "name": "HL 150 series",
+      "slug": "hl-150-series"
+    },
+    {
+      "id": 14736,
+      "name": "HL 200 series",
+      "slug": "hl-200-series"
+    },
+    {
+      "id": 14737,
+      "name": "HL 250 series",
+      "slug": "hl-250-series"
+    },
+    {
+      "id": 14738,
+      "name": "HL 80 series",
+      "slug": "hl-80-series"
+    },
+    {
+      "id": 14739,
+      "name": "HL 90 series",
+      "slug": "hl-90-series"
+    },
+    {
+      "id": 14740,
+      "name": "HL 110 series",
+      "slug": "hl-110-series"
+    },
+    {
+      "id": 14741,
+      "name": "HL 350 series",
+      "slug": "hl-350-series"
+    },
+    {
+      "id": 14742,
+      "name": "HL 650 series",
+      "slug": "hl-650-series"
+    },
+    {
+      "id": 15226,
+      "name": "Lifetime Aluminum Trailer Co Inc",
+      "slug": "lifetime-aluminum-trailer-co-inc"
+    },
+    {
+      "id": 15233,
+      "name": "M&R Manufacturing  Trailer",
+      "slug": "m-r-manufacturing-trailer"
+    },
+    {
+      "id": 15237,
+      "name": "YB",
+      "slug": "yb"
+    },
+    {
+      "id": 15238,
+      "name": "BD",
+      "slug": "bd"
+    },
+    {
+      "id": 15239,
+      "name": "JH",
+      "slug": "jh"
+    },
+    {
+      "id": 15240,
+      "name": "YB",
+      "slug": "yb"
+    },
+    {
+      "id": 15241,
+      "name": "BD",
+      "slug": "bd"
+    },
+    {
+      "id": 15242,
+      "name": "JH",
+      "slug": "jh"
+    },
+    {
+      "id": 15300,
+      "name": "Odom's Manufacturers",
+      "slug": "odom-s-manufacturers"
+    },
+    {
+      "id": 15707,
+      "name": "WR Manufacturing Inc",
+      "slug": "wr-manufacturing-inc"
+    },
+    {
+      "id": 15828,
+      "name": "Champion Manufacturing Inc",
+      "slug": "champion-manufacturing-inc"
+    },
+    {
+      "id": 16102,
+      "name": "Hymer Manufacturing Inc.",
+      "slug": "hymer-manufacturing-inc"
+    },
+    {
+      "id": 16191,
+      "name": "EDGE MANUFACTURING INC.",
+      "slug": "edge-manufacturing-inc"
+    },
+    {
+      "id": 16238,
+      "name": "1ST CHOICE MANUFACTURING INC",
+      "slug": "1st-choice-manufacturing-inc"
+    },
+    {
+      "id": 16291,
+      "name": "Morse Manufacturing Inc",
+      "slug": "morse-manufacturing-inc"
+    },
+    {
+      "id": 17205,
+      "name": "Rance Aluminum Fabrication Inc",
+      "slug": "rance-aluminum-fabrication-inc"
+    },
+    {
+      "id": 17221,
+      "name": "S & S Manufacturing Inc",
+      "slug": "s-s-manufacturing-inc"
+    },
+    {
+      "id": 17236,
+      "name": "S.D.P. Manufacturing Inc",
+      "slug": "s-d-p-manufacturing-inc"
+    },
+    {
+      "id": 17322,
+      "name": "Rocking Chair Manufacturing",
+      "slug": "rocking-chair-manufacturing"
+    },
+    {
+      "id": 17339,
+      "name": "Scranton Manufacturing Company Inc",
+      "slug": "scranton-manufacturing-company-inc"
+    },
+    {
+      "id": 17342,
+      "name": "1STAV810-161I",
+      "slug": "1stav810-161i"
+    },
+    {
+      "id": 17343,
+      "name": "1STA810-161I",
+      "slug": "1sta810-161i"
+    },
+    {
+      "id": 17344,
+      "name": "1STA812-181I",
+      "slug": "1sta812-181i"
+    },
+    {
+      "id": 17345,
+      "name": "1STG810-161I",
+      "slug": "1stg810-161i"
+    },
+    {
+      "id": 17346,
+      "name": "1STS810-161I",
+      "slug": "1sts810-161i"
+    },
+    {
+      "id": 17347,
+      "name": "1STA814-181I",
+      "slug": "1sta814-181i"
+    },
+    {
+      "id": 17348,
+      "name": "1STA814-321E1I",
+      "slug": "1sta814-321e1i"
+    },
+    {
+      "id": 17349,
+      "name": "1STA814-321H1I",
+      "slug": "1sta814-321h1i"
+    },
+    {
+      "id": 17350,
+      "name": "1STA814-322E",
+      "slug": "1sta814-322e"
+    },
+    {
+      "id": 17351,
+      "name": "1STA814-322H",
+      "slug": "1sta814-322h"
+    },
+    {
+      "id": 17352,
+      "name": "1STA814-292I",
+      "slug": "1sta814-292i"
+    },
+    {
+      "id": 17353,
+      "name": "1STA816-292I",
+      "slug": "1sta816-292i"
+    },
+    {
+      "id": 17354,
+      "name": "1STA816-321H1I",
+      "slug": "1sta816-321h1i"
+    },
+    {
+      "id": 17355,
+      "name": "1STG88-151I",
+      "slug": "1stg88-151i"
+    },
+    {
+      "id": 17356,
+      "name": "1STA818-321H1I",
+      "slug": "1sta818-321h1i"
+    },
+    {
+      "id": 17357,
+      "name": "1STA818-322H",
+      "slug": "1sta818-322h"
+    },
+    {
+      "id": 17358,
+      "name": "1STA820-321E1I",
+      "slug": "1sta820-321e1i"
+    },
+    {
+      "id": 17359,
+      "name": "1STA820-321H1I",
+      "slug": "1sta820-321h1i"
+    },
+    {
+      "id": 17360,
+      "name": "1STA820-322E",
+      "slug": "1sta820-322e"
+    },
+    {
+      "id": 17361,
+      "name": "1STA820-322H",
+      "slug": "1sta820-322h"
+    },
+    {
+      "id": 17362,
+      "name": "1STA826-452H1I",
+      "slug": "1sta826-452h1i"
+    },
+    {
+      "id": 17363,
+      "name": "1STA828-452H1I",
+      "slug": "1sta828-452h1i"
+    },
+    {
+      "id": 17364,
+      "name": "1STA826-452E1I",
+      "slug": "1sta826-452e1i"
+    },
+    {
+      "id": 17365,
+      "name": "1STA88-151I",
+      "slug": "1sta88-151i"
+    },
+    {
+      "id": 17366,
+      "name": "1STA812S-181I",
+      "slug": "1sta812s-181i"
+    },
+    {
+      "id": 17367,
+      "name": "1STA812-321H1I",
+      "slug": "1sta812-321h1i"
+    },
+    {
+      "id": 17368,
+      "name": "1STS48-111I",
+      "slug": "1sts48-111i"
+    },
+    {
+      "id": 17369,
+      "name": "1STS812-181I",
+      "slug": "1sts812-181i"
+    },
+    {
+      "id": 17370,
+      "name": "1STS812-321H1",
+      "slug": "1sts812-321h1"
+    },
+    {
+      "id": 17371,
+      "name": "1STS812-322H",
+      "slug": "1sts812-322h"
+    },
+    {
+      "id": 17372,
+      "name": "1STS812-292I",
+      "slug": "1sts812-292i"
+    },
+    {
+      "id": 17373,
+      "name": "1STA828-452E1I",
+      "slug": "1sta828-452e1i"
+    },
+    {
+      "id": 17382,
+      "name": "Nu-Wave Mfg Inc",
+      "slug": "nu-wave-mfg-inc"
+    },
+    {
+      "id": 17383,
+      "name": "Aspen",
+      "slug": "aspen"
+    },
+    {
+      "id": 17405,
+      "name": "L & M MANUFACTURING INC",
+      "slug": "l-m-manufacturing-inc"
+    },
+    {
+      "id": 17413,
+      "name": "MD150T9",
+      "slug": "md150t9"
+    },
+    {
+      "id": 17427,
+      "name": "K-N Manufacturing",
+      "slug": "k-n-manufacturing"
+    },
+    {
+      "id": 17536,
+      "name": "KTM Aluminum Frame",
+      "slug": "ktm-aluminum-frame"
+    },
+    {
+      "id": 17540,
+      "name": "MAY MANUFACTURING & DIST CORP",
+      "slug": "may-manufacturing-dist-corp"
+    },
+    {
+      "id": 17544,
+      "name": "MANUFACTURERS RESOURCES INTERNATIONAL",
+      "slug": "manufacturers-resources-international"
+    },
+    {
+      "id": 17562,
+      "name": "ROADWORKS MANUFACTURING INC",
+      "slug": "roadworks-manufacturing-inc"
+    },
+    {
+      "id": 17585,
+      "name": "KIT Manufacturing Co",
+      "slug": "kit-manufacturing-co"
+    },
+    {
+      "id": 17607,
+      "name": "1STA816-322H",
+      "slug": "1sta816-322h"
+    },
+    {
+      "id": 17608,
+      "name": "1STA48-111I",
+      "slug": "1sta48-111i"
+    },
+    {
+      "id": 17627,
+      "name": "Avila Manufacturing",
+      "slug": "avila-manufacturing"
+    },
+    {
+      "id": 17641,
+      "name": "Cleveland",
+      "slug": "cleveland"
+    },
+    {
+      "id": 17642,
+      "name": "Tornado",
+      "slug": "tornado"
+    },
+    {
+      "id": 17643,
+      "name": "Century",
+      "slug": "century"
+    },
+    {
+      "id": 17645,
+      "name": "FLINT MANUFACTURING",
+      "slug": "flint-manufacturing"
+    },
+    {
+      "id": 17662,
+      "name": "SUBURBAN MANUFACTURING CO.",
+      "slug": "suburban-manufacturing-co"
+    },
+    {
+      "id": 17689,
+      "name": "NILSON MANUFACTURING",
+      "slug": "nilson-manufacturing"
+    },
+    {
+      "id": 17699,
+      "name": "22 Magnum",
+      "slug": "22-magnum"
+    },
+    {
+      "id": 17700,
+      "name": "357 Magnum",
+      "slug": "357-magnum"
+    },
+    {
+      "id": 17701,
+      "name": "44 Magnum",
+      "slug": "44-magnum"
+    },
+    {
+      "id": 17702,
+      "name": "50 Caliber Magnum",
+      "slug": "50-caliber-magnum"
+    },
+    {
+      "id": 17703,
+      "name": "Bazooka",
+      "slug": "bazooka"
+    },
+    {
+      "id": 17715,
+      "name": "Park Models Manufacturing Inc",
+      "slug": "park-models-manufacturing-inc"
+    },
+    {
+      "id": 17757,
+      "name": "SPIRIT TRAILER MANUFACTURING",
+      "slug": "spirit-trailer-manufacturing"
+    },
+    {
+      "id": 17770,
+      "name": "Aluminum Cargo Trailers Inc",
+      "slug": "aluminum-cargo-trailers-inc"
+    },
+    {
+      "id": 17778,
+      "name": "Paradise RV",
+      "slug": "paradise-rv"
+    },
+    {
+      "id": 17786,
+      "name": "C & B TRAILERS MANUFACTURING LLC",
+      "slug": "c-b-trailers-manufacturing-llc"
+    },
+    {
+      "id": 17797,
+      "name": "ACCU-TEK TRAILER MANUFACTURING, INC.",
+      "slug": "accu-tek-trailer-manufacturing-inc"
+    },
+    {
+      "id": 17836,
+      "name": "Crossroads Manufacturing",
+      "slug": "crossroads-manufacturing"
+    },
+    {
+      "id": 17870,
+      "name": "ROPER MANUFACTURING",
+      "slug": "roper-manufacturing"
+    },
+    {
+      "id": 17877,
+      "name": "Anysizer Chassis Manufacturing Co",
+      "slug": "anysizer-chassis-manufacturing-co"
+    },
+    {
+      "id": 17976,
+      "name": "ARMSTRONG TRAILER MANUFACTURING CO., INC.",
+      "slug": "armstrong-trailer-manufacturing-co-inc"
+    },
+    {
+      "id": 17985,
+      "name": "CYGNUS MANUFACTURING COMPANY (CMC)",
+      "slug": "cygnus-manufacturing-company-cmc"
+    },
+    {
+      "id": 17986,
+      "name": "CLEVELAND T-TRIKE MANUFACTURING, INC.",
+      "slug": "cleveland-t-trike-manufacturing-inc"
+    },
+    {
+      "id": 17987,
+      "name": "McCOY Manufacturing, LLC",
+      "slug": "mccoy-manufacturing-llc"
+    },
+    {
+      "id": 18002,
+      "name": "HIGH COUNTRY ALUMINUM PRODUCTS, LLC.",
+      "slug": "high-country-aluminum-products-llc"
+    },
+    {
+      "id": 18032,
+      "name": "Me-Two Manufacturing LLC",
+      "slug": "me-two-manufacturing-llc"
+    },
+    {
+      "id": 18037,
+      "name": "9642",
+      "slug": "9642"
+    },
+    {
+      "id": 18038,
+      "name": "10242",
+      "slug": "10242"
+    },
+    {
+      "id": 18039,
+      "name": "9645",
+      "slug": "9645"
+    },
+    {
+      "id": 18040,
+      "name": "10245",
+      "slug": "10245"
+    },
+    {
+      "id": 18051,
+      "name": "A & W TRAILOR MANUFACTURE",
+      "slug": "a-w-trailor-manufacture"
+    },
+    {
+      "id": 18060,
+      "name": "SPI MANUFACTURING, INC.",
+      "slug": "spi-manufacturing-inc"
+    },
+    {
+      "id": 18090,
+      "name": "CARLIN MANUFACTURING, INC.",
+      "slug": "carlin-manufacturing-inc"
+    },
+    {
+      "id": 18100,
+      "name": "Parkmodel",
+      "slug": "parkmodel"
+    },
+    {
+      "id": 18101,
+      "name": "Modular",
+      "slug": "modular"
+    },
+    {
+      "id": 18107,
+      "name": "DORCHEAT MANUFACTURING COMPANY",
+      "slug": "dorcheat-manufacturing-company"
+    },
+    {
+      "id": 18144,
+      "name": "B&B Micro Manufacturing Inc",
+      "slug": "b-b-micro-manufacturing-inc"
+    },
+    {
+      "id": 18145,
+      "name": "FOGLEMAN MANUFACTLURING, INC.",
+      "slug": "fogleman-manufactluring-inc"
+    },
+    {
+      "id": 18148,
+      "name": "I-85 TRAILER MANUFACTURERS",
+      "slug": "i-85-trailer-manufacturers"
+    },
+    {
+      "id": 18156,
+      "name": "B & T MANUFACTURING DBA XTREME TRAILER",
+      "slug": "b-t-manufacturing-dba-xtreme-trailer"
+    },
+    {
+      "id": 18201,
+      "name": "INDEPENDENT TRAILER MANUFACTURING",
+      "slug": "independent-trailer-manufacturing"
+    },
+    {
+      "id": 18205,
+      "name": "GENIE MANUFACTURING, INC.",
+      "slug": "genie-manufacturing-inc"
+    },
+    {
+      "id": 18229,
+      "name": "GARDEN STATE CHASSIS REMANUFACTURING INC",
+      "slug": "garden-state-chassis-remanufacturing-inc"
+    },
+    {
+      "id": 18248,
+      "name": "BROWN MANUFACTURING",
+      "slug": "brown-manufacturing"
+    },
+    {
+      "id": 18251,
+      "name": "CUBE MANUFACTURING",
+      "slug": "cube-manufacturing"
+    },
+    {
+      "id": 18256,
+      "name": "ALMAR MANUFACTURING",
+      "slug": "almar-manufacturing"
+    },
+    {
+      "id": 18288,
+      "name": "MAC TRAILER MANUFACTURING",
+      "slug": "mac-trailer-manufacturing"
+    },
+    {
+      "id": 18336,
+      "name": "MELISSA MANUFACTURING, INC.",
+      "slug": "melissa-manufacturing-inc"
+    },
+    {
+      "id": 18360,
+      "name": "Premier Trailer Manufacturing, Inc.",
+      "slug": "premier-trailer-manufacturing-inc"
+    },
+    {
+      "id": 18394,
+      "name": "GALPIN MANUFACTURING, INC",
+      "slug": "galpin-manufacturing-inc"
+    },
+    {
+      "id": 18396,
+      "name": "SMITHCO MANUFACTURING",
+      "slug": "smithco-manufacturing"
+    },
+    {
+      "id": 18397,
+      "name": "SNOW MANUFACTURING INC",
+      "slug": "snow-manufacturing-inc"
+    },
+    {
+      "id": 18399,
+      "name": "TRI-COUNTY MANUFACTURING, INC.",
+      "slug": "tri-county-manufacturing-inc"
+    },
+    {
+      "id": 18403,
+      "name": "TRIAD ALUMINUM FABRICATION",
+      "slug": "triad-aluminum-fabrication"
+    },
+    {
+      "id": 18406,
+      "name": "MCCORD MANUFACTURING INC",
+      "slug": "mccord-manufacturing-inc"
+    },
+    {
+      "id": 18453,
+      "name": "Olympic Manufacturing and Sales, Inc.",
+      "slug": "olympic-manufacturing-and-sales-inc"
+    },
+    {
+      "id": 18454,
+      "name": "CR SPECIALTY MANUFACTURING",
+      "slug": "cr-specialty-manufacturing"
+    },
+    {
+      "id": 18498,
+      "name": "Wichita Trailer Manufacturing",
+      "slug": "wichita-trailer-manufacturing"
+    },
+    {
+      "id": 18541,
+      "name": "WARREN MANUFACTURING, INC.",
+      "slug": "warren-manufacturing-inc"
+    },
+    {
+      "id": 18581,
+      "name": "W. JOHN PRICE MANUFACTURING AND REPAIR",
+      "slug": "w-john-price-manufacturing-and-repair"
+    },
+    {
+      "id": 18678,
+      "name": "NORBERT'S MANUFACTURING LTD",
+      "slug": "norbert-s-manufacturing-ltd"
+    },
+    {
+      "id": 18792,
+      "name": "FORCE MANUFACTURING",
+      "slug": "force-manufacturing"
+    },
+    {
+      "id": 18808,
+      "name": "FIBERGLASS PROTOTYPES DEVELOPMENT MANUFACTURING COMPANY",
+      "slug": "fiberglass-prototypes-development-manufacturing-company"
+    },
+    {
+      "id": 18817,
+      "name": "SUGGS MANUFACTURING COMPANY",
+      "slug": "suggs-manufacturing-company"
+    },
+    {
+      "id": 18824,
+      "name": "MICHAEL MANUFACTURING AND REPAIR",
+      "slug": "michael-manufacturing-and-repair"
+    },
+    {
+      "id": 18829,
+      "name": "VALLEY MANUFACTURING, INC",
+      "slug": "valley-manufacturing-inc"
+    },
+    {
+      "id": 18858,
+      "name": "Midsota Manufacturing",
+      "slug": "midsota-manufacturing"
+    },
+    {
+      "id": 18877,
+      "name": "BRESEE MANUFACTURING",
+      "slug": "bresee-manufacturing"
+    },
+    {
+      "id": 18924,
+      "name": "American Trailer and Manufacturing LLC.",
+      "slug": "american-trailer-and-manufacturing-llc"
+    },
+    {
+      "id": 18938,
+      "name": "L & H MANUFACTURING, INC.",
+      "slug": "l-h-manufacturing-inc"
+    },
+    {
+      "id": 18958,
+      "name": "FRAMTRAC MANUFACTURING CO. LTD",
+      "slug": "framtrac-manufacturing-co-ltd"
+    },
+    {
+      "id": 18981,
+      "name": "Gravel Trailer",
+      "slug": "gravel-trailer"
+    },
+    {
+      "id": 18982,
+      "name": "ARC Manufacturing",
+      "slug": "arc-manufacturing"
+    },
+    {
+      "id": 19281,
+      "name": "NATIONAL MANUFACTURING COMPANY",
+      "slug": "national-manufacturing-company"
+    },
+    {
+      "id": 19287,
+      "name": "TYCROP",
+      "slug": "tycrop"
+    },
+    {
+      "id": 19307,
+      "name": "Knutson Engineering",
+      "slug": "knutson-engineering"
+    },
+    {
+      "id": 19436,
+      "name": "HAWK A",
+      "slug": "hawk-a"
+    },
+    {
+      "id": 19437,
+      "name": "HAWK B",
+      "slug": "hawk-b"
+    },
+    {
+      "id": 19438,
+      "name": "GRACE",
+      "slug": "grace"
+    },
+    {
+      "id": 19439,
+      "name": "XJZS",
+      "slug": "xjzs"
+    },
+    {
+      "id": 19440,
+      "name": "LION",
+      "slug": "lion"
+    },
+    {
+      "id": 19441,
+      "name": "D01",
+      "slug": "d01"
+    },
+    {
+      "id": 19442,
+      "name": "C6",
+      "slug": "c6"
+    },
+    {
+      "id": 19443,
+      "name": "V5",
+      "slug": "v5"
+    },
+    {
+      "id": 19444,
+      "name": "DPX",
+      "slug": "dpx"
+    },
+    {
+      "id": 19445,
+      "name": "CRYSTAL",
+      "slug": "crystal"
+    },
+    {
+      "id": 19446,
+      "name": "JAN11",
+      "slug": "jan11"
+    },
+    {
+      "id": 19447,
+      "name": "LMJR",
+      "slug": "lmjr"
+    },
+    {
+      "id": 19448,
+      "name": "T9",
+      "slug": "t9"
+    },
+    {
+      "id": 19449,
+      "name": "HB",
+      "slug": "hb"
+    },
+    {
+      "id": 19450,
+      "name": "GRACE-G",
+      "slug": "grace-g"
+    },
+    {
+      "id": 19530,
+      "name": "Bear Trailer Manufacturing",
+      "slug": "bear-trailer-manufacturing"
+    },
+    {
+      "id": 19556,
+      "name": "Chalet RV Manufacturing",
+      "slug": "chalet-rv-manufacturing"
+    },
+    {
+      "id": 19562,
+      "name": "M & M MANUFACTURING",
+      "slug": "m-m-manufacturing"
+    },
+    {
+      "id": 19580,
+      "name": "Weimer Manufacturing",
+      "slug": "weimer-manufacturing"
+    },
+    {
+      "id": 19594,
+      "name": "G. C, MANUFACTURING, INC",
+      "slug": "g-c-manufacturing-inc"
+    },
+    {
+      "id": 19606,
+      "name": "SCHELL MANUFACTURING",
+      "slug": "schell-manufacturing"
+    },
+    {
+      "id": 19647,
+      "name": "C.R. Warren Manufacturing",
+      "slug": "c-r-warren-manufacturing"
+    },
+    {
+      "id": 19662,
+      "name": "MJT Manufacturing",
+      "slug": "mjt-manufacturing"
+    },
+    {
+      "id": 19666,
+      "name": "Shuffle Floor Trailer",
+      "slug": "shuffle-floor-trailer"
+    },
+    {
+      "id": 19667,
+      "name": "V Bottom Trailer",
+      "slug": "v-bottom-trailer"
+    },
+    {
+      "id": 19668,
+      "name": "Possum Belly Trailer",
+      "slug": "possum-belly-trailer"
+    },
+    {
+      "id": 19669,
+      "name": "Waste Trailer",
+      "slug": "waste-trailer"
+    },
+    {
+      "id": 19670,
+      "name": "Nursery Trailer",
+      "slug": "nursery-trailer"
+    },
+    {
+      "id": 19671,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 19672,
+      "name": "Chain Floor Trailer",
+      "slug": "chain-floor-trailer"
+    },
+    {
+      "id": 19761,
+      "name": "Waguespack Welding & Manufacturing Inc Trailer",
+      "slug": "waguespack-welding-manufacturing-inc-trailer"
+    },
+    {
+      "id": 19767,
+      "name": "Stump Grinder",
+      "slug": "stump-grinder"
+    },
+    {
+      "id": 19768,
+      "name": "Wood Splitter",
+      "slug": "wood-splitter"
+    },
+    {
+      "id": 19811,
+      "name": "Bowman Manufacturing Co., Inc.",
+      "slug": "bowman-manufacturing-co-inc"
+    },
+    {
+      "id": 20309,
+      "name": "Quick Load Stinger Stack Trailer",
+      "slug": "quick-load-stinger-stack-trailer"
+    },
+    {
+      "id": 20447,
+      "name": "Spika Welding & Manufacturing Trailer",
+      "slug": "spika-welding-manufacturing-trailer"
+    },
+    {
+      "id": 20473,
+      "name": "Stoess Manufacturing Inc Trailer",
+      "slug": "stoess-manufacturing-inc-trailer"
+    },
+    {
+      "id": 20475,
+      "name": "Hartstra",
+      "slug": "hartstra"
+    },
+    {
+      "id": 20532,
+      "name": "Blue Streak Manufacturing LLC Trailer",
+      "slug": "blue-streak-manufacturing-llc-trailer"
+    },
+    {
+      "id": 20552,
+      "name": "Firedancer Manufacturing Inc Trailer",
+      "slug": "firedancer-manufacturing-inc-trailer"
+    },
+    {
+      "id": 20564,
+      "name": "Superior Welding and Manufacturing, Inc.",
+      "slug": "superior-welding-and-manufacturing-inc"
+    },
+    {
+      "id": 20679,
+      "name": "Red Rhino Manufacturing",
+      "slug": "red-rhino-manufacturing"
+    },
+    {
+      "id": 20686,
+      "name": "G & B Manufacturing Trailer",
+      "slug": "g-b-manufacturing-trailer"
+    },
+    {
+      "id": 20699,
+      "name": "VAMA Manufacturing",
+      "slug": "vama-manufacturing"
+    },
+    {
+      "id": 20714,
+      "name": "Sanchez and Son Manufacturing",
+      "slug": "sanchez-and-son-manufacturing"
+    },
+    {
+      "id": 20716,
+      "name": "Platinum Manufacturing LLC",
+      "slug": "platinum-manufacturing-llc"
+    },
+    {
+      "id": 20770,
+      "name": "R & B Aluminum Fabricators",
+      "slug": "r-b-aluminum-fabricators"
+    },
+    {
+      "id": 20773,
+      "name": "M Manufacturing",
+      "slug": "m-manufacturing"
+    },
+    {
+      "id": 20792,
+      "name": "Blue Ridge Manufacturing Trailer",
+      "slug": "blue-ridge-manufacturing-trailer"
+    },
+    {
+      "id": 20794,
+      "name": "THOMPSON PUMP & MANUFACTURING CO., INC. TRAILER",
+      "slug": "thompson-pump-manufacturing-co-inc-trailer"
+    },
+    {
+      "id": 20807,
+      "name": "Marquardt Trailer & Manufacturing Inc",
+      "slug": "marquardt-trailer-manufacturing-inc"
+    },
+    {
+      "id": 20816,
+      "name": "White Knuckles Performance Cycles",
+      "slug": "white-knuckles-performance-cycles"
+    },
+    {
+      "id": 20827,
+      "name": "Trotters Manufacturing, Inc Trailer",
+      "slug": "trotters-manufacturing-inc-trailer"
+    },
+    {
+      "id": 20837,
+      "name": "ADVANCED MANUFACTURING & POWER SYSTEMS, INC.",
+      "slug": "advanced-manufacturing-power-systems-inc"
+    },
+    {
+      "id": 20885,
+      "name": "Trelan Manufacturing",
+      "slug": "trelan-manufacturing"
+    },
+    {
+      "id": 20948,
+      "name": "Grandstand",
+      "slug": "grandstand"
+    },
+    {
+      "id": 20949,
+      "name": "Stage",
+      "slug": "stage"
+    },
+    {
+      "id": 20950,
+      "name": "Arsenal Trailer Manufacturing Inc",
+      "slug": "arsenal-trailer-manufacturing-inc"
+    },
+    {
+      "id": 20966,
+      "name": "Booth Specialty Manufacturing Trailer",
+      "slug": "booth-specialty-manufacturing-trailer"
+    },
+    {
+      "id": 20984,
+      "name": "Nuttall Trailers LLC",
+      "slug": "nuttall-trailers-llc"
+    },
+    {
+      "id": 20998,
+      "name": "Tuff-E-Nuff Mfg Trailer",
+      "slug": "tuff-e-nuff-mfg-trailer"
+    },
+    {
+      "id": 21006,
+      "name": "Bautista Welding & Custom Trailers Manufacturing LLC",
+      "slug": "bautista-welding-custom-trailers-manufacturing-llc"
+    },
+    {
+      "id": 21007,
+      "name": "Rears Manufacturing Co.",
+      "slug": "rears-manufacturing-co"
+    },
+    {
+      "id": 21009,
+      "name": "Interstate Manufacturing, Inc.",
+      "slug": "interstate-manufacturing-inc"
+    },
+    {
+      "id": 21015,
+      "name": "Zhumadian Dali Tianjun Special Vehicle Manufacturing Co.,Ltd",
+      "slug": "zhumadian-dali-tianjun-special-vehicle-manufacturing-co-ltd"
+    },
+    {
+      "id": 21063,
+      "name": "Conventional",
+      "slug": "conventional"
+    },
+    {
+      "id": 21064,
+      "name": "Stinger",
+      "slug": "stinger"
+    },
+    {
+      "id": 21079,
+      "name": "KAL MANUFACTURING TRAILER",
+      "slug": "kal-manufacturing-trailer"
+    },
+    {
+      "id": 21093,
+      "name": "All American",
+      "slug": "all-american"
+    },
+    {
+      "id": 21094,
+      "name": "Silverbrook",
+      "slug": "silverbrook"
+    },
+    {
+      "id": 21095,
+      "name": "Landscape",
+      "slug": "landscape"
+    },
+    {
+      "id": 21096,
+      "name": "Stockman",
+      "slug": "stockman"
+    },
+    {
+      "id": 21097,
+      "name": "Triple Crown",
+      "slug": "triple-crown"
+    },
+    {
+      "id": 21098,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 21099,
+      "name": "Motorhome",
+      "slug": "motorhome"
+    },
+    {
+      "id": 21105,
+      "name": "American Trailer Manufacturing Company",
+      "slug": "american-trailer-manufacturing-company"
+    },
+    {
+      "id": 21109,
+      "name": "Roller Bed",
+      "slug": "roller-bed"
+    },
+    {
+      "id": 21111,
+      "name": "Gooseneck Trailer",
+      "slug": "gooseneck-trailer"
+    },
+    {
+      "id": 21112,
+      "name": "Pipe Trailer",
+      "slug": "pipe-trailer"
+    },
+    {
+      "id": 21113,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    },
+    {
+      "id": 21114,
+      "name": "Poly Rig",
+      "slug": "poly-rig"
+    },
+    {
+      "id": 21115,
+      "name": "Farm Fuel Trailer",
+      "slug": "farm-fuel-trailer"
+    },
+    {
+      "id": 21150,
+      "name": "Conventional",
+      "slug": "conventional"
+    },
+    {
+      "id": 21151,
+      "name": "Conventional Dolly",
+      "slug": "conventional-dolly"
+    },
+    {
+      "id": 21152,
+      "name": "Stinger 60 Foot",
+      "slug": "stinger-60-foot"
+    },
+    {
+      "id": 21153,
+      "name": "Stinger 65 Foot",
+      "slug": "stinger-65-foot"
+    },
+    {
+      "id": 21154,
+      "name": "Stinger 75 Foot",
+      "slug": "stinger-75-foot"
+    },
+    {
+      "id": 21164,
+      "name": "R.M. Warren Manufacturing Trailer",
+      "slug": "r-m-warren-manufacturing-trailer"
+    },
+    {
+      "id": 21169,
+      "name": "Dovetail",
+      "slug": "dovetail"
+    },
+    {
+      "id": 21170,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 21193,
+      "name": "Knowles Manufacturing Company, Inc",
+      "slug": "knowles-manufacturing-company-inc"
+    },
+    {
+      "id": 21216,
+      "name": "Articulating Z-Boom Lift Structure",
+      "slug": "articulating-z-boom-lift-structure"
+    },
+    {
+      "id": 21217,
+      "name": "Stick Boom Lift Structure",
+      "slug": "stick-boom-lift-structure"
+    },
+    {
+      "id": 21218,
+      "name": "Narrow Chassis Model",
+      "slug": "narrow-chassis-model"
+    },
+    {
+      "id": 21219,
+      "name": "Wide Chassis Model",
+      "slug": "wide-chassis-model"
+    },
+    {
+      "id": 21224,
+      "name": "EIP Manufacturing",
+      "slug": "eip-manufacturing"
+    },
+    {
+      "id": 21241,
+      "name": "Bodholt Brothers Manufacturing Trailer",
+      "slug": "bodholt-brothers-manufacturing-trailer"
+    },
+    {
+      "id": 21252,
+      "name": "SPA DOLLY",
+      "slug": "spa-dolly"
+    },
+    {
+      "id": 21253,
+      "name": "MULTI SPA",
+      "slug": "multi-spa"
+    },
+    {
+      "id": 21264,
+      "name": "Pump Unit",
+      "slug": "pump-unit"
+    },
+    {
+      "id": 21265,
+      "name": "Transporter",
+      "slug": "transporter"
+    },
+    {
+      "id": 21360,
+      "name": "Sleeper",
+      "slug": "sleeper"
+    },
+    {
+      "id": 21375,
+      "name": "FRAKER MANUFACTURING CO",
+      "slug": "fraker-manufacturing-co"
+    },
+    {
+      "id": 21376,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 21377,
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "id": 21380,
+      "name": "CAR",
+      "slug": "car"
+    },
+    {
+      "id": 21383,
+      "name": "Ellis Manufacturing Inc",
+      "slug": "ellis-manufacturing-inc"
+    },
+    {
+      "id": 21387,
+      "name": "BECK TRAILER MANUFACTURING INC",
+      "slug": "beck-trailer-manufacturing-inc"
+    },
+    {
+      "id": 21396,
+      "name": "Hi-Lite RV Manufacturing",
+      "slug": "hi-lite-rv-manufacturing"
+    },
+    {
+      "id": 21464,
+      "name": "Empire Manufacturing Company",
+      "slug": "empire-manufacturing-company"
+    },
+    {
+      "id": 21468,
+      "name": "Miller Trailer and Manufacturing Company",
+      "slug": "miller-trailer-and-manufacturing-company"
+    },
+    {
+      "id": 21501,
+      "name": "580 Series",
+      "slug": "580-series"
+    },
+    {
+      "id": 21502,
+      "name": "480 Series",
+      "slug": "480-series"
+    },
+    {
+      "id": 21510,
+      "name": "MARS / FAST FRAME",
+      "slug": "mars-fast-frame"
+    },
+    {
+      "id": 21538,
+      "name": "Nelson Manufacturing Company",
+      "slug": "nelson-manufacturing-company"
+    },
+    {
+      "id": 21547,
+      "name": "J D B Aluminum Fabricating Inc Trailer",
+      "slug": "j-d-b-aluminum-fabricating-inc-trailer"
+    },
+    {
+      "id": 21561,
+      "name": "Rollrite Trailer Manufacturing",
+      "slug": "rollrite-trailer-manufacturing"
+    },
+    {
+      "id": 21618,
+      "name": "Shrum Trailers Manufacturing LLC",
+      "slug": "shrum-trailers-manufacturing-llc"
+    },
+    {
+      "id": 21646,
+      "name": "Ironhorse Manufacturing Trailer",
+      "slug": "ironhorse-manufacturing-trailer"
+    },
+    {
+      "id": 21650,
+      "name": "Cape Fear Manufacturing, LLC",
+      "slug": "cape-fear-manufacturing-llc"
+    },
+    {
+      "id": 21656,
+      "name": "Millennium Manufacturing",
+      "slug": "millennium-manufacturing"
+    },
+    {
+      "id": 21698,
+      "name": "Ambulance",
+      "slug": "ambulance"
+    },
+    {
+      "id": 21699,
+      "name": "Concrete",
+      "slug": "concrete"
+    },
+    {
+      "id": 21700,
+      "name": "Refuse",
+      "slug": "refuse"
+    },
+    {
+      "id": 21701,
+      "name": "H-Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 21702,
+      "name": "Tractor",
+      "slug": "tractor"
+    },
+    {
+      "id": 21703,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 21704,
+      "name": "Recovery",
+      "slug": "recovery"
+    },
+    {
+      "id": 21705,
+      "name": "Defense - Light",
+      "slug": "defense-light"
+    },
+    {
+      "id": 21706,
+      "name": "Defense - Medium",
+      "slug": "defense-medium"
+    },
+    {
+      "id": 21707,
+      "name": "Defense - Heavy",
+      "slug": "defense-heavy"
+    },
+    {
+      "id": 21802,
+      "name": "Allco Trailer Manufacturing",
+      "slug": "allco-trailer-manufacturing"
+    },
+    {
+      "id": 21807,
+      "name": "Quality Manufacturing Co Trailer",
+      "slug": "quality-manufacturing-co-trailer"
+    },
+    {
+      "id": 21812,
+      "name": "Home Manufacturing Trailer",
+      "slug": "home-manufacturing-trailer"
+    },
+    {
+      "id": 21813,
+      "name": "Power Manufacturing Inc Trailer",
+      "slug": "power-manufacturing-inc-trailer"
+    },
+    {
+      "id": 21822,
+      "name": "Steel Construction",
+      "slug": "steel-construction"
+    },
+    {
+      "id": 21823,
+      "name": "Grizzly Mountain Manufacturing Inc Trailer",
+      "slug": "grizzly-mountain-manufacturing-inc-trailer"
+    },
+    {
+      "id": 21828,
+      "name": "First Line Manufacturing Trailer",
+      "slug": "first-line-manufacturing-trailer"
+    },
+    {
+      "id": 21895,
+      "name": "Lesters Manufacturing Inc Trailer",
+      "slug": "lesters-manufacturing-inc-trailer"
+    },
+    {
+      "id": 21916,
+      "name": "Loadmaster Manufacturing Inc Trailer",
+      "slug": "loadmaster-manufacturing-inc-trailer"
+    },
+    {
+      "id": 22009,
+      "name": "TNT Aluminum Trailers Inc",
+      "slug": "tnt-aluminum-trailers-inc"
+    },
+    {
+      "id": 22013,
+      "name": "Wind River Manufacturing Trailer",
+      "slug": "wind-river-manufacturing-trailer"
+    },
+    {
+      "id": 22093,
+      "name": "Commercial Manufacturing & Industrial, Co.",
+      "slug": "commercial-manufacturing-industrial-co"
+    },
+    {
+      "id": 22164,
+      "name": "Utilimax Manufacturing, Inc.",
+      "slug": "utilimax-manufacturing-inc"
+    },
+    {
+      "id": 22265,
+      "name": "King Manufacturing Inc",
+      "slug": "king-manufacturing-inc"
+    },
+    {
+      "id": 22283,
+      "name": "Iron Born Manufacturing, Inc.",
+      "slug": "iron-born-manufacturing-inc"
+    },
+    {
+      "id": 22297,
+      "name": "Triple M Manufacturing",
+      "slug": "triple-m-manufacturing"
+    },
+    {
+      "id": 22299,
+      "name": "Aggressor",
+      "slug": "aggressor"
+    },
+    {
+      "id": 22300,
+      "name": "Avenger",
+      "slug": "avenger"
+    },
+    {
+      "id": 22301,
+      "name": "Enforcer",
+      "slug": "enforcer"
+    },
+    {
+      "id": 22350,
+      "name": "Mokai Manufacturing Inc Trailer",
+      "slug": "mokai-manufacturing-inc-trailer"
+    },
+    {
+      "id": 22362,
+      "name": "New Mark Manufacturing, Inc.",
+      "slug": "new-mark-manufacturing-inc"
+    },
+    {
+      "id": 22379,
+      "name": "Strokers Manufacturing Motorcycle",
+      "slug": "strokers-manufacturing-motorcycle"
+    },
+    {
+      "id": 22399,
+      "name": "Minuteman",
+      "slug": "minuteman"
+    },
+    {
+      "id": 22402,
+      "name": "J&W Manufacturing",
+      "slug": "j-w-manufacturing"
+    },
+    {
+      "id": 22405,
+      "name": "Paul's Trailer's & Manufacturing",
+      "slug": "paul-s-trailer-s-manufacturing"
+    },
+    {
+      "id": 22424,
+      "name": "LoadMaster Aluminum Boat Trailers, Inc",
+      "slug": "loadmaster-aluminum-boat-trailers-inc"
+    },
+    {
+      "id": 22445,
+      "name": "Mensch Manufacturing Marine Division Inc Trailer",
+      "slug": "mensch-manufacturing-marine-division-inc-trailer"
+    },
+    {
+      "id": 22450,
+      "name": "Special T Trailer Manufacturing LLP Trailer",
+      "slug": "special-t-trailer-manufacturing-llp-trailer"
+    },
+    {
+      "id": 22468,
+      "name": "NU",
+      "slug": "nu"
+    },
+    {
+      "id": 22499,
+      "name": "Double LJ Manufacturing",
+      "slug": "double-lj-manufacturing"
+    },
+    {
+      "id": 22502,
+      "name": "NAS Manufacturing, Inc.",
+      "slug": "nas-manufacturing-inc"
+    },
+    {
+      "id": 22507,
+      "name": "Miller Manufacturing, LLC",
+      "slug": "miller-manufacturing-llc"
+    },
+    {
+      "id": 22559,
+      "name": "American Manufacturing Operations, Inc.",
+      "slug": "american-manufacturing-operations-inc"
+    },
+    {
+      "id": 22582,
+      "name": "Irontech Rig Repair & Manufacturing Inc.",
+      "slug": "irontech-rig-repair-manufacturing-inc"
+    },
+    {
+      "id": 22603,
+      "name": "Pipeline Manufacturing",
+      "slug": "pipeline-manufacturing"
+    },
+    {
+      "id": 22632,
+      "name": "Backwoods Trailer Sales & Manufacturer",
+      "slug": "backwoods-trailer-sales-manufacturer"
+    },
+    {
+      "id": 22715,
+      "name": "Nudawn Metal Fabrication Inc.",
+      "slug": "nudawn-metal-fabrication-inc"
+    },
+    {
+      "id": 22720,
+      "name": "DGC Trailer Manufacturing",
+      "slug": "dgc-trailer-manufacturing"
+    },
+    {
+      "id": 22739,
+      "name": "Agvantage Manufacturing Corp.",
+      "slug": "agvantage-manufacturing-corp"
+    },
+    {
+      "id": 22771,
+      "name": "Dino's Manufacturing",
+      "slug": "dino-s-manufacturing"
+    },
+    {
+      "id": 22839,
+      "name": "MasterBuilt Manufacturing Inc.",
+      "slug": "masterbuilt-manufacturing-inc"
+    },
+    {
+      "id": 22842,
+      "name": "Kodiak Aluminum MFG., Inc.",
+      "slug": "kodiak-aluminum-mfg-inc"
+    },
+    {
+      "id": 22860,
+      "name": "Nuttall Manufacturing and Equipment Company",
+      "slug": "nuttall-manufacturing-and-equipment-company"
+    },
+    {
+      "id": 22871,
+      "name": "L & M Trailer Manufacturing",
+      "slug": "l-m-trailer-manufacturing"
+    },
+    {
+      "id": 22873,
+      "name": "Quadra Manufacturing",
+      "slug": "quadra-manufacturing"
+    },
+    {
+      "id": 22875,
+      "name": "Starr Manufacturing",
+      "slug": "starr-manufacturing"
+    },
+    {
+      "id": 22876,
+      "name": "Fast Trac Manufacturing, Inc.",
+      "slug": "fast-trac-manufacturing-inc"
+    },
+    {
+      "id": 22889,
+      "name": "D & S Trailers and Manufacturing Inc.",
+      "slug": "d-s-trailers-and-manufacturing-inc"
+    },
+    {
+      "id": 22897,
+      "name": "B100",
+      "slug": "b100"
+    },
+    {
+      "id": 22898,
+      "name": "B200",
+      "slug": "b200"
+    },
+    {
+      "id": 22899,
+      "name": "B300",
+      "slug": "b300"
+    },
+    {
+      "id": 22900,
+      "name": "B400",
+      "slug": "b400"
+    },
+    {
+      "id": 22916,
+      "name": "T & D Manufacturing, LLC",
+      "slug": "t-d-manufacturing-llc"
+    },
+    {
+      "id": 22919,
+      "name": "Janco Trailer Manufacturing",
+      "slug": "janco-trailer-manufacturing"
+    },
+    {
+      "id": 22927,
+      "name": "Tuf-Manufacturing, Inc.",
+      "slug": "tuf-manufacturing-inc"
+    },
+    {
+      "id": 22944,
+      "name": "Black Lightning Aluminum Trailers Ltd.",
+      "slug": "black-lightning-aluminum-trailers-ltd"
+    },
+    {
+      "id": 22969,
+      "name": "Keyco Manufacturing Inc.",
+      "slug": "keyco-manufacturing-inc"
+    },
+    {
+      "id": 22974,
+      "name": "C & H Manufacturing Inc",
+      "slug": "c-h-manufacturing-inc"
+    },
+    {
+      "id": 22986,
+      "name": "Pilgrim Manufacturing Co., Inc.",
+      "slug": "pilgrim-manufacturing-co-inc"
+    },
+    {
+      "id": 22993,
+      "name": "Class Trailer Manufacturing",
+      "slug": "class-trailer-manufacturing"
+    },
+    {
+      "id": 22997,
+      "name": "Denair Manufacturing LLC",
+      "slug": "denair-manufacturing-llc"
+    },
+    {
+      "id": 23003,
+      "name": "Sun Set Trailer Manufactory",
+      "slug": "sun-set-trailer-manufactory"
+    },
+    {
+      "id": 23046,
+      "name": "Roberts Metal Manufacturing COmpany",
+      "slug": "roberts-metal-manufacturing-company"
+    },
+    {
+      "id": 23048,
+      "name": "Perry's Manufacturing Company",
+      "slug": "perry-s-manufacturing-company"
+    },
+    {
+      "id": 23070,
+      "name": "T&L Manufacturing Co., Inc.",
+      "slug": "t-l-manufacturing-co-inc"
+    },
+    {
+      "id": 23078,
+      "name": "Bauer Built Manufacturing, Inc.",
+      "slug": "bauer-built-manufacturing-inc"
+    },
+    {
+      "id": 23084,
+      "name": "R.H. Manufacturing",
+      "slug": "r-h-manufacturing"
+    },
+    {
+      "id": 23101,
+      "name": "Specialty Machine & Manufacturing, Inc.",
+      "slug": "specialty-machine-manufacturing-inc"
+    },
+    {
+      "id": 23102,
+      "name": "Layton Manufacturing Company",
+      "slug": "layton-manufacturing-company"
+    },
+    {
+      "id": 23104,
+      "name": "Northern Bay Manufacturing",
+      "slug": "northern-bay-manufacturing"
+    },
+    {
+      "id": 23110,
+      "name": "Bushtee Manufacturing & Sales Inc.",
+      "slug": "bushtee-manufacturing-sales-inc"
+    },
+    {
+      "id": 23123,
+      "name": "Two-K Manufacturing",
+      "slug": "two-k-manufacturing"
+    },
+    {
+      "id": 23135,
+      "name": "Rebel Manufacturing Inc.",
+      "slug": "rebel-manufacturing-inc"
+    },
+    {
+      "id": 23137,
+      "name": "Nu Wa Industries, Inc.",
+      "slug": "nu-wa-industries-inc"
+    },
+    {
+      "id": 23166,
+      "name": "Scottsman Manufacturing Co., Inc.",
+      "slug": "scottsman-manufacturing-co-inc"
+    },
+    {
+      "id": 23175,
+      "name": "Rodco Manufacturing Incorporated",
+      "slug": "rodco-manufacturing-incorporated"
+    },
+    {
+      "id": 23177,
+      "name": "Supertrail Manufacturing Co., Inc.",
+      "slug": "supertrail-manufacturing-co-inc"
+    },
+    {
+      "id": 23179,
+      "name": "Superior Aluminum Trailer Mfg.",
+      "slug": "superior-aluminum-trailer-mfg"
+    },
+    {
+      "id": 23209,
+      "name": "A/U",
+      "slug": "a-u"
+    },
+    {
+      "id": 23210,
+      "name": "TA/TU",
+      "slug": "ta-tu"
+    },
+    {
+      "id": 23211,
+      "name": "TIA/TIU",
+      "slug": "tia-tiu"
+    },
+    {
+      "id": 23212,
+      "name": "AL*/UL",
+      "slug": "al-ul"
+    },
+    {
+      "id": 23213,
+      "name": "TAL*/TUL*",
+      "slug": "tal-tul"
+    },
+    {
+      "id": 23215,
+      "name": "AL90DB",
+      "slug": "al90db"
+    },
+    {
+      "id": 23216,
+      "name": "TA102",
+      "slug": "ta102"
+    },
+    {
+      "id": 23217,
+      "name": "TIA102",
+      "slug": "tia102"
+    },
+    {
+      "id": 23330,
+      "name": "T&R Trailer Manufacturing",
+      "slug": "t-r-trailer-manufacturing"
+    },
+    {
+      "id": 23349,
+      "name": "Archer Manufacturing Corporation",
+      "slug": "archer-manufacturing-corporation"
+    },
+    {
+      "id": 23353,
+      "name": "Paul Manufacturing",
+      "slug": "paul-manufacturing"
+    },
+    {
+      "id": 23364,
+      "name": "Arndt Trailer Manufacturing",
+      "slug": "arndt-trailer-manufacturing"
+    },
+    {
+      "id": 23380,
+      "name": "Bob's Used Cars, Inc. dba Cobra Manufacturing",
+      "slug": "bob-s-used-cars-inc-dba-cobra-manufacturing"
+    },
+    {
+      "id": 23388,
+      "name": "Sprint Manufacturing, Inc.",
+      "slug": "sprint-manufacturing-inc"
+    },
+    {
+      "id": 23400,
+      "name": "B & L Trailer Manufacturer",
+      "slug": "b-l-trailer-manufacturer"
+    },
+    {
+      "id": 23414,
+      "name": "Robison Manufacturing Trailer Sales",
+      "slug": "robison-manufacturing-trailer-sales"
+    },
+    {
+      "id": 23434,
+      "name": "Green Bros. Manufacturing",
+      "slug": "green-bros-manufacturing"
+    },
+    {
+      "id": 23436,
+      "name": "Tensas Machine & Manufacturing",
+      "slug": "tensas-machine-manufacturing"
+    },
+    {
+      "id": 23438,
+      "name": "Delta Manufacturing, Inc.",
+      "slug": "delta-manufacturing-inc"
+    },
+    {
+      "id": 23458,
+      "name": "MAC Trailer Manufacturing, Inc.",
+      "slug": "mac-trailer-manufacturing-inc"
+    },
+    {
+      "id": 23470,
+      "name": "Dacus Manufacturing Inc.",
+      "slug": "dacus-manufacturing-inc"
+    },
+    {
+      "id": 23471,
+      "name": "Sopko Manufacturing Company",
+      "slug": "sopko-manufacturing-company"
+    },
+    {
+      "id": 23475,
+      "name": "Coffeeville Trailer Manufacturing, Inc.",
+      "slug": "coffeeville-trailer-manufacturing-inc"
+    },
+    {
+      "id": 23481,
+      "name": "RAB Trailer Manufacturers",
+      "slug": "rab-trailer-manufacturers"
+    },
+    {
+      "id": 23490,
+      "name": "P & P Manufacturing",
+      "slug": "p-p-manufacturing"
+    },
+    {
+      "id": 23497,
+      "name": "Southern Iowa Manufacturing Co.",
+      "slug": "southern-iowa-manufacturing-co"
+    },
+    {
+      "id": 23502,
+      "name": "Golden Eagle Trailer Manufacturing & Welding Works",
+      "slug": "golden-eagle-trailer-manufacturing-welding-works"
+    },
+    {
+      "id": 23503,
+      "name": "C & O Manufacturing",
+      "slug": "c-o-manufacturing"
+    },
+    {
+      "id": 23533,
+      "name": "Nu Tech Trailer Inc.",
+      "slug": "nu-tech-trailer-inc"
+    },
+    {
+      "id": 23536,
+      "name": "Apex Manufacturing Co.",
+      "slug": "apex-manufacturing-co"
+    },
+    {
+      "id": 23549,
+      "name": "H&H Manufacturing",
+      "slug": "h-h-manufacturing"
+    },
+    {
+      "id": 23560,
+      "name": "Putnam Manufacturing",
+      "slug": "putnam-manufacturing"
+    },
+    {
+      "id": 23571,
+      "name": "Husky Trailer Manufacturing Co",
+      "slug": "husky-trailer-manufacturing-co"
+    },
+    {
+      "id": 23592,
+      "name": "Roose Manufacturing Co.",
+      "slug": "roose-manufacturing-co"
+    },
+    {
+      "id": 23633,
+      "name": "Palm Manufacturing and Sales",
+      "slug": "palm-manufacturing-and-sales"
+    },
+    {
+      "id": 23634,
+      "name": "Corn Belt Manufacturing Co., Inc.",
+      "slug": "corn-belt-manufacturing-co-inc"
+    },
+    {
+      "id": 23641,
+      "name": "J M Trailer Manufacturing",
+      "slug": "j-m-trailer-manufacturing"
+    },
+    {
+      "id": 23650,
+      "name": "Trails West Manufacturing",
+      "slug": "trails-west-manufacturing"
+    },
+    {
+      "id": 23656,
+      "name": "Guzzler Manufacturing, Inc.",
+      "slug": "guzzler-manufacturing-inc"
+    },
+    {
+      "id": 23674,
+      "name": "MI Joy Manufacturing, Inc.",
+      "slug": "mi-joy-manufacturing-inc"
+    },
+    {
+      "id": 23677,
+      "name": "Monroe Manufacturing",
+      "slug": "monroe-manufacturing"
+    },
+    {
+      "id": 23683,
+      "name": "Kellys Welding & Manufacturing",
+      "slug": "kellys-welding-manufacturing"
+    },
+    {
+      "id": 23691,
+      "name": "Blanchat Manufacturing, Inc.",
+      "slug": "blanchat-manufacturing-inc"
+    },
+    {
+      "id": 23706,
+      "name": "Scarab Manufacturing and Leasing, Inc.",
+      "slug": "scarab-manufacturing-and-leasing-inc"
+    },
+    {
+      "id": 23764,
+      "name": "US Trailer Manufacturing",
+      "slug": "us-trailer-manufacturing"
+    },
+    {
+      "id": 23771,
+      "name": "Eischen Manufacturing Co, Inc.",
+      "slug": "eischen-manufacturing-co-inc"
+    },
+    {
+      "id": 23772,
+      "name": "Manure Spreader",
+      "slug": "manure-spreader"
+    },
+    {
+      "id": 23773,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    },
+    {
+      "id": 23774,
+      "name": "Dump Bed",
+      "slug": "dump-bed"
+    },
+    {
+      "id": 23818,
+      "name": "Magnum Trailer & Equipment Inc.",
+      "slug": "magnum-trailer-equipment-inc"
+    },
+    {
+      "id": 23819,
+      "name": "ESSP 550",
+      "slug": "essp-550"
+    },
+    {
+      "id": 23820,
+      "name": "ESSP 280",
+      "slug": "essp-280"
+    },
+    {
+      "id": 23821,
+      "name": "ESSP 760",
+      "slug": "essp-760"
+    },
+    {
+      "id": 23822,
+      "name": "HT 540",
+      "slug": "ht-540"
+    },
+    {
+      "id": 23823,
+      "name": "HT 270",
+      "slug": "ht-270"
+    },
+    {
+      "id": 23824,
+      "name": "HT 200",
+      "slug": "ht-200"
+    },
+    {
+      "id": 23825,
+      "name": "350T",
+      "slug": "350t"
+    },
+    {
+      "id": 23826,
+      "name": "210T",
+      "slug": "210t"
+    },
+    {
+      "id": 23827,
+      "name": "DP 200",
+      "slug": "dp-200"
+    },
+    {
+      "id": 23828,
+      "name": "SMT 550",
+      "slug": "smt-550"
+    },
+    {
+      "id": 23833,
+      "name": "Wild Boar Manufacturing",
+      "slug": "wild-boar-manufacturing"
+    },
+    {
+      "id": 23870,
+      "name": "JackRabbit Manufacturing, LLC",
+      "slug": "jackrabbit-manufacturing-llc"
+    },
+    {
+      "id": 23898,
+      "name": "Paul Krohnert Manufacturing Limited",
+      "slug": "paul-krohnert-manufacturing-limited"
+    },
+    {
+      "id": 23944,
+      "name": "Patriot Trailer Manufacturing",
+      "slug": "patriot-trailer-manufacturing"
+    },
+    {
+      "id": 23945,
+      "name": "L & L Manufacturing",
+      "slug": "l-l-manufacturing"
+    },
+    {
+      "id": 23995,
+      "name": "Marvel Trailer Manufacturing",
+      "slug": "marvel-trailer-manufacturing"
+    },
+    {
+      "id": 24051,
+      "name": "High View Manufacturing",
+      "slug": "high-view-manufacturing"
+    },
+    {
+      "id": 24053,
+      "name": "Nuthouse Industries",
+      "slug": "nuthouse-industries"
+    },
+    {
+      "id": 24055,
+      "name": "K & S Manufacturing, LLC",
+      "slug": "k-s-manufacturing-llc"
+    },
+    {
+      "id": 24065,
+      "name": "Cherokee Manufacturing Co.",
+      "slug": "cherokee-manufacturing-co"
+    },
+    {
+      "id": 24171,
+      "name": "F-3-8",
+      "slug": "f-3-8"
+    },
+    {
+      "id": 24172,
+      "name": "F-3-13",
+      "slug": "f-3-13"
+    },
+    {
+      "id": 24173,
+      "name": "V-3-13",
+      "slug": "v-3-13"
+    },
+    {
+      "id": 24174,
+      "name": "F-3-12",
+      "slug": "f-3-12"
+    },
+    {
+      "id": 24175,
+      "name": "P-4-10",
+      "slug": "p-4-10"
+    },
+    {
+      "id": 24176,
+      "name": "V-4-14",
+      "slug": "v-4-14"
+    },
+    {
+      "id": 24178,
+      "name": "A-N-S Manufacturing, Inc.",
+      "slug": "a-n-s-manufacturing-inc"
+    },
+    {
+      "id": 24392,
+      "name": "Big John Manufacturing Co. Inc",
+      "slug": "big-john-manufacturing-co-inc"
+    },
+    {
+      "id": 24397,
+      "name": "MP Trailers Manufacturing, Inc.",
+      "slug": "mp-trailers-manufacturing-inc"
+    },
+    {
+      "id": 24493,
+      "name": "Carson's Trailer Manufacturing",
+      "slug": "carson-s-trailer-manufacturing"
+    },
+    {
+      "id": 24723,
+      "name": "Twisted Pine Trailer Manufacturing",
+      "slug": "twisted-pine-trailer-manufacturing"
+    },
+    {
+      "id": 24763,
+      "name": "RennWorks Trailers Manufacturing",
+      "slug": "rennworks-trailers-manufacturing"
+    },
+    {
+      "id": 24894,
+      "name": "Buddy Kick",
+      "slug": "buddy-kick"
+    },
+    {
+      "id": 24945,
+      "name": "RS Manufacturing",
+      "slug": "rs-manufacturing"
+    },
+    {
+      "id": 24982,
+      "name": "Fryfogle Manufacturing, Inc.",
+      "slug": "fryfogle-manufacturing-inc"
+    },
+    {
+      "id": 25078,
+      "name": "XY400-C",
+      "slug": "xy400-c"
+    },
+    {
+      "id": 25079,
+      "name": "XY400GY-C",
+      "slug": "xy400gy-c"
+    },
+    {
+      "id": 25080,
+      "name": "G400C",
+      "slug": "g400c"
+    },
+    {
+      "id": 25081,
+      "name": "G400S",
+      "slug": "g400s"
+    },
+    {
+      "id": 25082,
+      "name": "G400CR",
+      "slug": "g400cr"
+    },
+    {
+      "id": 25084,
+      "name": "G400R",
+      "slug": "g400r"
+    },
+    {
+      "id": 25085,
+      "name": "G400SC",
+      "slug": "g400sc"
+    },
+    {
+      "id": 25086,
+      "name": "G650A",
+      "slug": "g650a"
+    },
+    {
+      "id": 25088,
+      "name": "G650CR",
+      "slug": "g650cr"
+    },
+    {
+      "id": 25089,
+      "name": "G650R",
+      "slug": "g650r"
+    },
+    {
+      "id": 25090,
+      "name": "G650S",
+      "slug": "g650s"
+    },
+    {
+      "id": 25091,
+      "name": "G650SC",
+      "slug": "g650sc"
+    },
+    {
+      "id": 25092,
+      "name": "G650T",
+      "slug": "g650t"
+    },
+    {
+      "id": 25097,
+      "name": "G650C",
+      "slug": "g650c"
+    },
+    {
+      "id": 25207,
+      "name": "Upstate Trailer Manufacturing",
+      "slug": "upstate-trailer-manufacturing"
+    },
+    {
+      "id": 25226,
+      "name": "Flextech Manufacturing",
+      "slug": "flextech-manufacturing"
+    },
+    {
+      "id": 25278,
+      "name": "G400M",
+      "slug": "g400m"
+    },
+    {
+      "id": 25381,
+      "name": "Alpha",
+      "slug": "alpha"
+    },
+    {
+      "id": 25447,
+      "name": "Jackson Creek Manufacturing, Inc.",
+      "slug": "jackson-creek-manufacturing-inc"
+    },
+    {
+      "id": 25533,
+      "name": "Churchill Manufacturing",
+      "slug": "churchill-manufacturing"
+    },
+    {
+      "id": 25541,
+      "name": "Sun Devil Trailer Manufacturing LLC",
+      "slug": "sun-devil-trailer-manufacturing-llc"
+    },
+    {
+      "id": 25570,
+      "name": "Prime Manufacturing",
+      "slug": "prime-manufacturing"
+    },
+    {
+      "id": 25650,
+      "name": "HAWK",
+      "slug": "hawk"
+    },
+    {
+      "id": 25651,
+      "name": "CAGOO",
+      "slug": "cagoo"
+    },
+    {
+      "id": 25766,
+      "name": "Bighorn Manufacturing LLC",
+      "slug": "bighorn-manufacturing-llc"
+    },
+    {
+      "id": 25938,
+      "name": "Trailer Manufacturers, Inc.",
+      "slug": "trailer-manufacturers-inc"
+    },
+    {
+      "id": 26222,
+      "name": "Utility Trailer Manufacturer",
+      "slug": "utility-trailer-manufacturer"
+    },
+    {
+      "id": 26329,
+      "name": "FT50QT-69A/FT125T-69A/FT150T-69A",
+      "slug": "ft50qt-69a-ft125t-69a-ft150t-69a"
+    },
+    {
+      "id": 26330,
+      "name": "FT50QT-A/FT125T-A/FT150T-A",
+      "slug": "ft50qt-a-ft125t-a-ft150t-a"
+    },
+    {
+      "id": 26331,
+      "name": "FT50QT-D/FT125T-D/FT150T-D",
+      "slug": "ft50qt-d-ft125t-d-ft150t-d"
+    },
+    {
+      "id": 26332,
+      "name": "FT50QT-E/FT125T-E/FT150T-E",
+      "slug": "ft50qt-e-ft125t-e-ft150t-e"
+    },
+    {
+      "id": 26333,
+      "name": "FT50QT-G/FT125T-G/FT150T-G",
+      "slug": "ft50qt-g-ft125t-g-ft150t-g"
+    },
+    {
+      "id": 26334,
+      "name": "FT50QT-E3/FT125T-E3/FT150T-E3",
+      "slug": "ft50qt-e3-ft125t-e3-ft150t-e3"
+    },
+    {
+      "id": 26335,
+      "name": "FT50QT-H/FT125T-H/FT150T-H",
+      "slug": "ft50qt-h-ft125t-h-ft150t-h"
+    },
+    {
+      "id": 26336,
+      "name": "FT50QT-K/FT125T-K/FT150T-K",
+      "slug": "ft50qt-k-ft125t-k-ft150t-k"
+    },
+    {
+      "id": 26337,
+      "name": "FT50QT-15A/FT125T-15A/FT150T-15A",
+      "slug": "ft50qt-15a-ft125t-15a-ft150t-15a"
+    },
+    {
+      "id": 26338,
+      "name": "FT50QT-F/FT125T-F/FT150T-F",
+      "slug": "ft50qt-f-ft125t-f-ft150t-f"
+    },
+    {
+      "id": 26339,
+      "name": "FT50QT-8B/FT125T-7B/FT150T-7B",
+      "slug": "ft50qt-8b-ft125t-7b-ft150t-7b"
+    },
+    {
+      "id": 26340,
+      "name": "FT50QT-8C/FT125T-8C/FT150T-8C",
+      "slug": "ft50qt-8c-ft125t-8c-ft150t-8c"
+    },
+    {
+      "id": 26341,
+      "name": "FT50QT-8/FT125T-7/FT150T-7",
+      "slug": "ft50qt-8-ft125t-7-ft150t-7"
+    },
+    {
+      "id": 26342,
+      "name": "FT50QT-8A/FT125T-7A/FT150T-7A",
+      "slug": "ft50qt-8a-ft125t-7a-ft150t-7a"
+    },
+    {
+      "id": 26343,
+      "name": "FT50QT-8E/FT125T-7E/FT150T-7E",
+      "slug": "ft50qt-8e-ft125t-7e-ft150t-7e"
+    },
+    {
+      "id": 26344,
+      "name": "FT50QT-8F/FT125T-7F/FT150T-7F",
+      "slug": "ft50qt-8f-ft125t-7f-ft150t-7f"
+    },
+    {
+      "id": 26345,
+      "name": "FT50QT-8G/FT125T-7G/FT150T-7G",
+      "slug": "ft50qt-8g-ft125t-7g-ft150t-7g"
+    },
+    {
+      "id": 26346,
+      "name": "FT50QT-8H/FT125T-7H/FT150T-7H",
+      "slug": "ft50qt-8h-ft125t-7h-ft150t-7h"
+    },
+    {
+      "id": 26347,
+      "name": "FT50QT-9/FT150T-9/FT250T-9/FT300T-9",
+      "slug": "ft50qt-9-ft150t-9-ft250t-9-ft300t-9"
+    },
+    {
+      "id": 26348,
+      "name": "FT50QT-10/FT150T-10/FT250T-10/FT300T-10",
+      "slug": "ft50qt-10-ft150t-10-ft250t-10-ft300t-10"
+    },
+    {
+      "id": 26349,
+      "name": "FT50QT-11/FT150T-11/FT250T-11/FT300T-11",
+      "slug": "ft50qt-11-ft150t-11-ft250t-11-ft300t-11"
+    },
+    {
+      "id": 26350,
+      "name": "FT50QT-11B/FT150T-11B/FT250T-11B/FT300T-11B",
+      "slug": "ft50qt-11b-ft150t-11b-ft250t-11b-ft300t-11b"
+    },
+    {
+      "id": 26351,
+      "name": "FT50QT-11D/FT150T-11D/FT250T-11D/FT300T-11D",
+      "slug": "ft50qt-11d-ft150t-11d-ft250t-11d-ft300t-11d"
+    },
+    {
+      "id": 26352,
+      "name": "FT50QT-12/FT125T-12/FT150T-12",
+      "slug": "ft50qt-12-ft125t-12-ft150t-12"
+    },
+    {
+      "id": 26353,
+      "name": "FT50QT-E5/FT125T-E5/FT150T-E5",
+      "slug": "ft50qt-e5-ft125t-e5-ft150t-e5"
+    },
+    {
+      "id": 26354,
+      "name": "FT50QT-15B/FT125T-15B/FT150T-15B",
+      "slug": "ft50qt-15b-ft125t-15b-ft150t-15b"
+    },
+    {
+      "id": 26355,
+      "name": "FT50QT-15D/FT125T-15D/FT150T-15D",
+      "slug": "ft50qt-15d-ft125t-15d-ft150t-15d"
+    },
+    {
+      "id": 26356,
+      "name": "FT50QT-18/FT150T-18/FT250T-18/FT300T-18",
+      "slug": "ft50qt-18-ft150t-18-ft250t-18-ft300t-18"
+    },
+    {
+      "id": 26357,
+      "name": "FT50QT-18AT150T-18A/FT250T-18A/FT300T-18A",
+      "slug": "ft50qt-18at150t-18a-ft250t-18a-ft300t-18a"
+    },
+    {
+      "id": 26358,
+      "name": "FT50QT-19/FT125T-19/FT150T-19",
+      "slug": "ft50qt-19-ft125t-19-ft150t-19"
+    },
+    {
+      "id": 26359,
+      "name": "FT50QT-20/FT125T-20/FT150T-20",
+      "slug": "ft50qt-20-ft125t-20-ft150t-20"
+    },
+    {
+      "id": 26360,
+      "name": "FT50QT-22/FT125T-22/FT150T-22",
+      "slug": "ft50qt-22-ft125t-22-ft150t-22"
+    },
+    {
+      "id": 26361,
+      "name": "FT50QT-23/FT125T-23/FT150T-23",
+      "slug": "ft50qt-23-ft125t-23-ft150t-23"
+    },
+    {
+      "id": 26362,
+      "name": "FT50QT-24/FT125T-24/FT150T-24/FT250T-24/FT300T-24",
+      "slug": "ft50qt-24-ft125t-24-ft150t-24-ft250t-24-ft300t-24"
+    },
+    {
+      "id": 26363,
+      "name": "FT50QT-27/FT125T-27/FT150T-27",
+      "slug": "ft50qt-27-ft125t-27-ft150t-27"
+    },
+    {
+      "id": 26364,
+      "name": "FT50QT-28/FT125T-28/FT150T-28",
+      "slug": "ft50qt-28-ft125t-28-ft150t-28"
+    },
+    {
+      "id": 26365,
+      "name": "FT50QT-30A/FT125T-30A/FT150T-30A",
+      "slug": "ft50qt-30a-ft125t-30a-ft150t-30a"
+    },
+    {
+      "id": 26366,
+      "name": "FT50QT-31/FT125T-31/FT150T-31",
+      "slug": "ft50qt-31-ft125t-31-ft150t-31"
+    },
+    {
+      "id": 26367,
+      "name": "FT50QT-31A/FT125T-31A/FT150T-31A",
+      "slug": "ft50qt-31a-ft125t-31a-ft150t-31a"
+    },
+    {
+      "id": 26368,
+      "name": "FT50QT-31B/FT125T-31B/FT150T-31B",
+      "slug": "ft50qt-31b-ft125t-31b-ft150t-31b"
+    },
+    {
+      "id": 26369,
+      "name": "FT50QT-32/FT150T-32",
+      "slug": "ft50qt-32-ft150t-32"
+    },
+    {
+      "id": 26370,
+      "name": "FT50QT-32A/FT150T-32A",
+      "slug": "ft50qt-32a-ft150t-32a"
+    },
+    {
+      "id": 26371,
+      "name": "FT50QT-34/FT150T-34",
+      "slug": "ft50qt-34-ft150t-34"
+    },
+    {
+      "id": 26372,
+      "name": "FT50QT-35/FT150T-35",
+      "slug": "ft50qt-35-ft150t-35"
+    },
+    {
+      "id": 26373,
+      "name": "FT50QT-36/FT125T-36/FT150T-36",
+      "slug": "ft50qt-36-ft125t-36-ft150t-36"
+    },
+    {
+      "id": 26374,
+      "name": "FT50QT-36A/FT125T-36A/FT150T-36A",
+      "slug": "ft50qt-36a-ft125t-36a-ft150t-36a"
+    },
+    {
+      "id": 26375,
+      "name": "FT50QT-37/FT125T-37/FT150T-37",
+      "slug": "ft50qt-37-ft125t-37-ft150t-37"
+    },
+    {
+      "id": 26376,
+      "name": "FT50QT-38/FT125T-38/FT150T-38",
+      "slug": "ft50qt-38-ft125t-38-ft150t-38"
+    },
+    {
+      "id": 26377,
+      "name": "FT50QT-39B/FT125T-39B/FT150T-39B",
+      "slug": "ft50qt-39b-ft125t-39b-ft150t-39b"
+    },
+    {
+      "id": 26378,
+      "name": "FT50QT-39C/FT125T-39C/FT150T-39C",
+      "slug": "ft50qt-39c-ft125t-39c-ft150t-39c"
+    },
+    {
+      "id": 26379,
+      "name": "FT50QT-40/FT125T-40/FT150T-40",
+      "slug": "ft50qt-40-ft125t-40-ft150t-40"
+    },
+    {
+      "id": 26380,
+      "name": "FT50QT-48/FT125T-48/FT150T-48",
+      "slug": "ft50qt-48-ft125t-48-ft150t-48"
+    },
+    {
+      "id": 26381,
+      "name": "FT50QT-50/FT125T-50/FT150T-50",
+      "slug": "ft50qt-50-ft125t-50-ft150t-50"
+    },
+    {
+      "id": 26382,
+      "name": "FT50QT-51/FT125T-51/FT150T-51",
+      "slug": "ft50qt-51-ft125t-51-ft150t-51"
+    },
+    {
+      "id": 26383,
+      "name": "FT50QT-51A/FT125T-51A/FT150T-51A",
+      "slug": "ft50qt-51a-ft125t-51a-ft150t-51a"
+    },
+    {
+      "id": 26384,
+      "name": "FT50QT-52/FT125T-52/FT150T-52",
+      "slug": "ft50qt-52-ft125t-52-ft150t-52"
+    },
+    {
+      "id": 26385,
+      "name": "FT50QT-52A/FT125T-52A/FT150T-52A",
+      "slug": "ft50qt-52a-ft125t-52a-ft150t-52a"
+    },
+    {
+      "id": 26386,
+      "name": "FT50QT-52C/FT125T-52C/FT150T-52C",
+      "slug": "ft50qt-52c-ft125t-52c-ft150t-52c"
+    },
+    {
+      "id": 26387,
+      "name": "FT50QT-55/FT125T-55/FT150T-55",
+      "slug": "ft50qt-55-ft125t-55-ft150t-55"
+    },
+    {
+      "id": 26388,
+      "name": "FT50QT-56/FT125T-56/FT150T-56",
+      "slug": "ft50qt-56-ft125t-56-ft150t-56"
+    },
+    {
+      "id": 26389,
+      "name": "FT50QT-57/FT125T-57/FT150T-57/FT250T-57/FT300T-57",
+      "slug": "ft50qt-57-ft125t-57-ft150t-57-ft250t-57-ft300t-57"
+    },
+    {
+      "id": 26390,
+      "name": "FT50QT-58/FT125T-58/FT150T-58/FT250T-58/FT300T-58",
+      "slug": "ft50qt-58-ft125t-58-ft150t-58-ft250t-58-ft300t-58"
+    },
+    {
+      "id": 26391,
+      "name": "FT50QT-59/FT125T-59/FT150T-59/FT250T-59/FT300T-59",
+      "slug": "ft50qt-59-ft125t-59-ft150t-59-ft250t-59-ft300t-59"
+    },
+    {
+      "id": 26392,
+      "name": "FT50QT-60/FT125T-60/FT150T-60/FT250T-60/FT300T-60",
+      "slug": "ft50qt-60-ft125t-60-ft150t-60-ft250t-60-ft300t-60"
+    },
+    {
+      "id": 26393,
+      "name": "FT50QT-61/FT125T-61/FT150T-61",
+      "slug": "ft50qt-61-ft125t-61-ft150t-61"
+    },
+    {
+      "id": 26394,
+      "name": "FT50QT-62/FT125T-62/FT150T-62",
+      "slug": "ft50qt-62-ft125t-62-ft150t-62"
+    },
+    {
+      "id": 26395,
+      "name": "FT50QT-63/FT125T-63/FT150T-63",
+      "slug": "ft50qt-63-ft125t-63-ft150t-63"
+    },
+    {
+      "id": 26396,
+      "name": "FT50QT-64/FT125T-64/FT150T-64",
+      "slug": "ft50qt-64-ft125t-64-ft150t-64"
+    },
+    {
+      "id": 26397,
+      "name": "FT50QT-65/FT125T-65/FT150T-65",
+      "slug": "ft50qt-65-ft125t-65-ft150t-65"
+    },
+    {
+      "id": 26398,
+      "name": "FT50QT-66/FT125T-66/FT150T-66",
+      "slug": "ft50qt-66-ft125t-66-ft150t-66"
+    },
+    {
+      "id": 26399,
+      "name": "FT50QT-67/FT125T-67/FT150T-67",
+      "slug": "ft50qt-67-ft125t-67-ft150t-67"
+    },
+    {
+      "id": 26400,
+      "name": "FT50QT-68/FT125T-68/FT150T-68",
+      "slug": "ft50qt-68-ft125t-68-ft150t-68"
+    },
+    {
+      "id": 26401,
+      "name": "FT50QT-69/FT125T-69/FT150T-69",
+      "slug": "ft50qt-69-ft125t-69-ft150t-69"
+    },
+    {
+      "id": 26402,
+      "name": "FT50QT-70/FT125T-70/FT150T-70",
+      "slug": "ft50qt-70-ft125t-70-ft150t-70"
+    },
+    {
+      "id": 26403,
+      "name": "FT50QT-71/FT125T-71/FT150T-71",
+      "slug": "ft50qt-71-ft125t-71-ft150t-71"
+    },
+    {
+      "id": 26404,
+      "name": "FT50QT-72/FT125T-72/FT150T-72",
+      "slug": "ft50qt-72-ft125t-72-ft150t-72"
+    },
+    {
+      "id": 26406,
+      "name": "FT150T-72/FT250T-72/FT300T-72",
+      "slug": "ft150t-72-ft250t-72-ft300t-72"
+    },
+    {
+      "id": 26407,
+      "name": "FT150T-73/FT250T-73/FT300T-73",
+      "slug": "ft150t-73-ft250t-73-ft300t-73"
+    },
+    {
+      "id": 26408,
+      "name": "FT150T-75/FT250T-75/FT300T-75",
+      "slug": "ft150t-75-ft250t-75-ft300t-75"
+    },
+    {
+      "id": 26409,
+      "name": "FT50QT-76/FT125T-76/FT150T-76",
+      "slug": "ft50qt-76-ft125t-76-ft150t-76"
+    },
+    {
+      "id": 26410,
+      "name": "FT50QT-77/FT125T-77/FT150T-77",
+      "slug": "ft50qt-77-ft125t-77-ft150t-77"
+    },
+    {
+      "id": 26411,
+      "name": "FT50QT-78/FT125T-78/FT150T-78",
+      "slug": "ft50qt-78-ft125t-78-ft150t-78"
+    },
+    {
+      "id": 26412,
+      "name": "FT50QT-79/FT125T-79/FT150T-79",
+      "slug": "ft50qt-79-ft125t-79-ft150t-79"
+    },
+    {
+      "id": 26413,
+      "name": "FT50QT-80/FT125T-80/FT150T-80",
+      "slug": "ft50qt-80-ft125t-80-ft150t-80"
+    },
+    {
+      "id": 26414,
+      "name": "FT50QT-81/FT125T-81/FT150T-81",
+      "slug": "ft50qt-81-ft125t-81-ft150t-81"
+    },
+    {
+      "id": 26415,
+      "name": "FT50QT-82/FT125T-82/FT150T-82",
+      "slug": "ft50qt-82-ft125t-82-ft150t-82"
+    },
+    {
+      "id": 26416,
+      "name": "FT50QT-83/FT125T-83/FT150T-83",
+      "slug": "ft50qt-83-ft125t-83-ft150t-83"
+    },
+    {
+      "id": 26417,
+      "name": "Electric Motorcycle - Lithium battery",
+      "slug": "electric-motorcycle-lithium-battery"
+    },
+    {
+      "id": 26418,
+      "name": "Electric Motorcycle - Lead Acid battery",
+      "slug": "electric-motorcycle-lead-acid-battery"
+    },
+    {
+      "id": 26419,
+      "name": "Electric Mopeds - Lithium battery",
+      "slug": "electric-mopeds-lithium-battery"
+    },
+    {
+      "id": 26420,
+      "name": "Electric Mopeds - Lead Acid battery",
+      "slug": "electric-mopeds-lead-acid-battery"
+    },
+    {
+      "id": 26497,
+      "name": "Valley Manufacturing LLC",
+      "slug": "valley-manufacturing-llc"
+    },
+    {
+      "id": 26565,
+      "name": "Prostreet",
+      "slug": "prostreet"
+    },
+    {
+      "id": 26566,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 26715,
+      "name": "Reserved",
+      "slug": "reserved"
+    },
+    {
+      "id": 26716,
+      "name": "Urbano",
+      "slug": "urbano"
+    },
+    {
+      "id": 26738,
+      "name": "Brass Knuckle Choppers",
+      "slug": "brass-knuckle-choppers"
+    },
+    {
+      "id": 26896,
+      "name": "Brio",
+      "slug": "brio"
+    },
+    {
+      "id": 26907,
+      "name": "Formula T, Blur",
+      "slug": "formula-t-blur"
+    },
+    {
+      "id": 26985,
+      "name": "T-Bucket",
+      "slug": "t-bucket"
+    },
+    {
+      "id": 27001,
+      "name": "Motorhome",
+      "slug": "motorhome"
+    },
+    {
+      "id": 27002,
+      "name": "CCAR",
+      "slug": "ccar"
+    },
+    {
+      "id": 27003,
+      "name": "Boat Trailer",
+      "slug": "boat-trailer"
+    },
+    {
+      "id": 27004,
+      "name": "Dump Trailer",
+      "slug": "dump-trailer"
+    },
+    {
+      "id": 27005,
+      "name": "Equipment Trailer",
+      "slug": "equipment-trailer"
+    },
+    {
+      "id": 27006,
+      "name": "Flat bed Trailer",
+      "slug": "flat-bed-trailer"
+    },
+    {
+      "id": 27007,
+      "name": "Gooseneck Trailer",
+      "slug": "gooseneck-trailer"
+    },
+    {
+      "id": 27008,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 27009,
+      "name": "Lowboy Trailer",
+      "slug": "lowboy-trailer"
+    },
+    {
+      "id": 27010,
+      "name": "Mulitipurpose",
+      "slug": "mulitipurpose"
+    },
+    {
+      "id": 27011,
+      "name": "Pull Trailer",
+      "slug": "pull-trailer"
+    },
+    {
+      "id": 27012,
+      "name": "Tongu Trailer",
+      "slug": "tongu-trailer"
+    },
+    {
+      "id": 27013,
+      "name": "Semi Trailer",
+      "slug": "semi-trailer"
+    },
+    {
+      "id": 27070,
+      "name": "Venture",
+      "slug": "venture"
+    },
+    {
+      "id": 27071,
+      "name": "Rattler",
+      "slug": "rattler"
+    },
+    {
+      "id": 27072,
+      "name": "Riot",
+      "slug": "riot"
+    },
+    {
+      "id": 27167,
+      "name": "Hoopester Trike",
+      "slug": "hoopester-trike"
+    },
+    {
+      "id": 27421,
+      "name": "NEUSTAR MANUFACTURING INC",
+      "slug": "neustar-manufacturing-inc"
+    },
+    {
+      "id": 27549,
+      "name": "Mia Manufacturing",
+      "slug": "mia-manufacturing"
+    },
+    {
+      "id": 27555,
+      "name": "Three wheel ATV",
+      "slug": "three-wheel-atv"
+    },
+    {
+      "id": 27556,
+      "name": "Four wheel ATV",
+      "slug": "four-wheel-atv"
+    },
+    {
+      "id": 27557,
+      "name": "Snow Automobile",
+      "slug": "snow-automobile"
+    },
+    {
+      "id": 27727,
+      "name": "MCMULLEN MANUFACTURING",
+      "slug": "mcmullen-manufacturing"
+    },
+    {
+      "id": 27787,
+      "name": "AMERICAN NOMAD MANUFACTURING",
+      "slug": "american-nomad-manufacturing"
+    },
+    {
+      "id": 27822,
+      "name": "Sunset Manufacturing",
+      "slug": "sunset-manufacturing"
+    },
+    {
+      "id": 27973,
+      "name": "APPLEQUIST MANUFACTURING, INC.",
+      "slug": "applequist-manufacturing-inc"
+    },
+    {
+      "id": 28129,
+      "name": "Buddy 125",
+      "slug": "buddy-125"
+    },
+    {
+      "id": 28130,
+      "name": "Buddy 50",
+      "slug": "buddy-50"
+    },
+    {
+      "id": 28131,
+      "name": "Roughhouse 50 / Rattler 50 / Black Cat",
+      "slug": "roughhouse-50-rattler-50-black-cat"
+    },
+    {
+      "id": 28132,
+      "name": "Rattler 110",
+      "slug": "rattler-110"
+    },
+    {
+      "id": 28133,
+      "name": "Buddy 150",
+      "slug": "buddy-150"
+    },
+    {
+      "id": 28134,
+      "name": "Buddy 170i",
+      "slug": "buddy-170i"
+    },
+    {
+      "id": 28272,
+      "name": "HIGH COUNTRY TRAILER MANUFACTURING, LLC",
+      "slug": "high-country-trailer-manufacturing-llc"
+    },
+    {
+      "id": 28297,
+      "name": "KL Manufacturing LLC",
+      "slug": "kl-manufacturing-llc"
+    },
+    {
+      "id": 28599,
+      "name": "L AND O MANUFACTURING",
+      "slug": "l-and-o-manufacturing"
+    },
+    {
+      "id": 28653,
+      "name": "TKB MANUFACTURING",
+      "slug": "tkb-manufacturing"
+    },
+    {
+      "id": 29037,
+      "name": "Maktec Manufacturing",
+      "slug": "maktec-manufacturing"
+    },
+    {
+      "id": 29075,
+      "name": "ADM MANUFACTURING",
+      "slug": "adm-manufacturing"
+    },
+    {
+      "id": 29087,
+      "name": "ARC LINE MANUFACTURING LLC",
+      "slug": "arc-line-manufacturing-llc"
+    },
+    {
+      "id": 29192,
+      "name": "Nurman",
+      "slug": "nurman"
+    },
+    {
+      "id": 29505,
+      "name": "Peters Manufacturing",
+      "slug": "peters-manufacturing"
+    },
+    {
+      "id": 29594,
+      "name": "SHONUFF TRAILERS",
+      "slug": "shonuff-trailers"
+    },
+    {
+      "id": 29689,
+      "name": "Stallion Manufacturing LLC",
+      "slug": "stallion-manufacturing-llc"
+    },
+    {
+      "id": 29783,
+      "name": "PANUS",
+      "slug": "panus"
+    },
+    {
+      "id": 30016,
+      "name": "LIONC",
+      "slug": "lionc"
+    },
+    {
+      "id": 30017,
+      "name": "LIONM",
+      "slug": "lionm"
+    },
+    {
+      "id": 30018,
+      "name": "LIONA",
+      "slug": "liona"
+    },
+    {
+      "id": 30019,
+      "name": "LIOND",
+      "slug": "liond"
+    },
+    {
+      "id": 30020,
+      "name": "Lion8T",
+      "slug": "lion8t"
+    },
+    {
+      "id": 30126,
+      "name": "Holt Manufacturing",
+      "slug": "holt-manufacturing"
+    },
+    {
+      "id": 30166,
+      "name": "LA4",
+      "slug": "la4"
+    },
+    {
+      "id": 30167,
+      "name": "LA6",
+      "slug": "la6"
+    },
+    {
+      "id": 30168,
+      "name": "LA8",
+      "slug": "la8"
+    },
+    {
+      "id": 30169,
+      "name": "Li4-48",
+      "slug": "li4-48"
+    },
+    {
+      "id": 30170,
+      "name": "Li6-48",
+      "slug": "li6-48"
+    },
+    {
+      "id": 30171,
+      "name": "Li8-4",
+      "slug": "li8-4"
+    },
+    {
+      "id": 30172,
+      "name": "Li4-72",
+      "slug": "li4-72"
+    },
+    {
+      "id": 30173,
+      "name": "Li6-72",
+      "slug": "li6-72"
+    },
+    {
+      "id": 30174,
+      "name": "Li-72",
+      "slug": "li-72"
+    },
+    {
+      "id": 30410,
+      "name": "ADS Manufacturing",
+      "slug": "ads-manufacturing"
+    },
+    {
+      "id": 30566,
+      "name": "Rog/Venu",
+      "slug": "rog-venu"
+    },
+    {
+      "id": 30573,
+      "name": "NATIONAL TRAILER MANUFACTURING",
+      "slug": "national-trailer-manufacturing"
+    },
+    {
+      "id": 30581,
+      "name": "BEST ALUMINUM STRIPING EQUIPMENT",
+      "slug": "best-aluminum-striping-equipment"
+    },
+    {
+      "id": 30597,
+      "name": "COUGER MANUFACTURING",
+      "slug": "couger-manufacturing"
+    },
+    {
+      "id": 30635,
+      "name": "HD TRAILER MANUFACTURING, LLC",
+      "slug": "hd-trailer-manufacturing-llc"
+    },
+    {
+      "id": 30708,
+      "name": "RGN MANUFACTURING",
+      "slug": "rgn-manufacturing"
+    },
+    {
+      "id": 30773,
+      "name": "VelociWrapper",
+      "slug": "velociwrapper"
+    },
+    {
+      "id": 30883,
+      "name": "Oasis Trailer Manufacturing LTD",
+      "slug": "oasis-trailer-manufacturing-ltd"
+    },
+    {
+      "id": 31086,
+      "name": "Easley",
+      "slug": "easley"
+    },
+    {
+      "id": 31122,
+      "name": "RCM MANUFACTURING",
+      "slug": "rcm-manufacturing"
+    },
+    {
+      "id": 31126,
+      "name": "WEST VALLEY MANUFACTURING",
+      "slug": "west-valley-manufacturing"
+    },
+    {
+      "id": 31348,
+      "name": "K & K MANUFACTURING, INC.",
+      "slug": "k-k-manufacturing-inc"
+    },
+    {
+      "id": 31419,
+      "name": "TRAILER SOURCES MANUFACTURER, LLC",
+      "slug": "trailer-sources-manufacturer-llc"
+    },
+    {
+      "id": 31477,
+      "name": "WM WELDING AND MANUFACTURING LLC",
+      "slug": "wm-welding-and-manufacturing-llc"
+    },
+    {
+      "id": 32006,
+      "name": "C&C MANUFACTURING CO",
+      "slug": "c-c-manufacturing-co"
+    },
+    {
+      "id": 32230,
+      "name": "AMERICAN INDUSTRIAL MANUFACTURING",
+      "slug": "american-industrial-manufacturing"
+    },
+    {
+      "id": 32274,
+      "name": "White Knuckle Fab",
+      "slug": "white-knuckle-fab"
+    },
+    {
+      "id": 32430,
+      "name": "USA TRAILERS",
+      "slug": "usa-trailers"
+    },
+    {
+      "id": 32447,
+      "name": "Triple C Manufacturing",
+      "slug": "triple-c-manufacturing"
+    },
+    {
+      "id": 33172,
+      "name": "Pro-Spotter",
+      "slug": "pro-spotter"
+    },
+    {
+      "id": 33187,
+      "name": "Prime Manufacturing",
+      "slug": "prime-manufacturing"
+    },
+    {
+      "id": 33268,
+      "name": "Nursery Haulers",
+      "slug": "nursery-haulers"
+    },
+    {
+      "id": 33495,
+      "name": "TRAILER SOURCE MANUFACTURING, LLC",
+      "slug": "trailer-source-manufacturing-llc"
+    },
+    {
+      "id": 33673,
+      "name": "Odyssey(ODYSSEY DESIGN AND MANUFACTURING, INC.)",
+      "slug": "odyssey-odyssey-design-and-manufacturing-inc"
+    },
+    {
+      "id": 33687,
+      "name": "JEWELL MANUFACTURING",
+      "slug": "jewell-manufacturing"
+    },
+    {
+      "id": 33807,
+      "name": "SAW Manufacturing",
+      "slug": "saw-manufacturing"
+    },
+    {
+      "id": 33811,
+      "name": "TITAN",
+      "slug": "titan"
+    },
+    {
+      "id": 33961,
+      "name": "Millroad Manufacturing",
+      "slug": "millroad-manufacturing"
+    },
+    {
+      "id": 34051,
+      "name": "WINDING CREEK MANUFACTURING",
+      "slug": "winding-creek-manufacturing"
+    },
+    {
+      "id": 34063,
+      "name": "ECB",
+      "slug": "ecb"
+    },
+    {
+      "id": 34064,
+      "name": "ESB",
+      "slug": "esb"
+    },
+    {
+      "id": 34065,
+      "name": "EPT",
+      "slug": "ept"
+    },
+    {
+      "id": 34703,
+      "name": "RS UNIVERSAL MANUFACTURA",
+      "slug": "rs-universal-manufactura"
+    },
+    {
+      "id": 34714,
+      "name": "EAST RIVER MANUFACTURING",
+      "slug": "east-river-manufacturing"
+    },
+    {
+      "id": 34729,
+      "name": "DOYLE MANUFACTURING",
+      "slug": "doyle-manufacturing"
+    },
+    {
+      "id": 34764,
+      "name": "MC MANUFACTURING",
+      "slug": "mc-manufacturing"
+    },
+    {
+      "id": 34766,
+      "name": "Virnig Manufacturing",
+      "slug": "virnig-manufacturing"
+    },
+    {
+      "id": 34813,
+      "name": "DAVIS MANUFACTURING LLC",
+      "slug": "davis-manufacturing-llc"
+    },
+    {
+      "id": 34839,
+      "name": "Frontier Manufacturing Co",
+      "slug": "frontier-manufacturing-co"
+    },
+    {
+      "id": 34849,
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "id": 34857,
+      "name": "New River Manufacturing, Inc.",
+      "slug": "new-river-manufacturing-inc"
+    },
+    {
+      "id": 35001,
+      "name": "S & D Manufacturing",
+      "slug": "s-d-manufacturing"
+    },
+    {
+      "id": 35017,
+      "name": "Cooke's Trailer Manufacturing",
+      "slug": "cooke-s-trailer-manufacturing"
+    },
+    {
+      "id": 35052,
+      "name": "KEENWAY MANUFACTURING INC.",
+      "slug": "keenway-manufacturing-inc"
+    },
+    {
+      "id": 35108,
+      "name": "STAR MANUFACTURING INC",
+      "slug": "star-manufacturing-inc"
+    },
+    {
+      "id": 35132,
+      "name": "Jinhua Better Trailer Manufacturing Co., LTD",
+      "slug": "jinhua-better-trailer-manufacturing-co-ltd"
+    },
+    {
+      "id": 35248,
+      "name": "Advanced Trailer Manufacturing",
+      "slug": "advanced-trailer-manufacturing"
+    },
+    {
+      "id": 35417,
+      "name": "Ground Force Manufacturing",
+      "slug": "ground-force-manufacturing"
+    },
+    {
+      "id": 35440,
+      "name": "Trailhawk Manufacturing",
+      "slug": "trailhawk-manufacturing"
+    },
+    {
+      "id": 35475,
+      "name": "Xcel Manufacturing, LLC",
+      "slug": "xcel-manufacturing-llc"
+    },
+    {
+      "id": 35518,
+      "name": "Platinumstar",
+      "slug": "platinumstar"
+    },
+    {
+      "id": 36022,
+      "name": "Black Mesa Manufacturing",
+      "slug": "black-mesa-manufacturing"
+    },
+    {
+      "id": 36037,
+      "name": "AMERICAN MADE QUALITY ALUMINUM TRAILERS",
+      "slug": "american-made-quality-aluminum-trailers"
+    },
+    {
+      "id": 36284,
+      "name": "Gulf of America Manufacturing LLC",
+      "slug": "gulf-of-america-manufacturing-llc"
+    },
+    {
+      "id": 36291,
+      "name": "Pro-eSpotter",
+      "slug": "pro-espotter"
+    },
+    {
+      "id": 36382,
+      "name": "J MOORE TRAILER MANUFACTURING, LLC",
+      "slug": "j-moore-trailer-manufacturing-llc"
+    },
+    {
+      "id": 36387,
+      "name": "Xtreme Manufacturing",
+      "slug": "xtreme-manufacturing"
+    },
+    {
+      "id": 36399,
+      "name": "Venu",
+      "slug": "venu"
+    },
+    {
+      "id": 36626,
+      "name": "Weberlane Manufacturing",
+      "slug": "weberlane-manufacturing"
+    },
+    {
+      "id": 36698,
+      "name": "Spartan Manufacturing",
+      "slug": "spartan-manufacturing"
+    },
+    {
+      "id": 36828,
+      "name": "Magna Manufacturing",
+      "slug": "magna-manufacturing"
+    },
+    {
+      "id": 36840,
+      "name": "Carrier",
+      "slug": "carrier"
+    },
+    {
+      "id": 36841,
+      "name": "Venus Fab",
+      "slug": "venus-fab"
+    },
+    {
+      "id": 36980,
+      "name": "Haven",
+      "slug": "haven"
+    },
+    {
+      "id": 36995,
+      "name": "Star Manufacturing",
+      "slug": "star-manufacturing"
+    },
+    {
+      "id": 37118,
+      "name": "TAB",
+      "slug": "tab"
+    },
+    {
+      "id": 37119,
+      "name": "TAG",
+      "slug": "tag"
+    },
+    {
+      "id": 37120,
+      "name": "Barefoot",
+      "slug": "barefoot"
+    },
+    {
+      "id": 37121,
+      "name": "AVIA",
+      "slug": "avia"
+    },
+    {
+      "id": 37122,
+      "name": "TADA",
+      "slug": "tada"
+    },
+    {
+      "id": 37123,
+      "name": "Ultimate Camper",
+      "slug": "ultimate-camper"
+    },
+    {
+      "id": 37248,
+      "name": "Buffalo Aluminum Designs",
+      "slug": "buffalo-aluminum-designs"
+    },
+    {
+      "id": 37304,
+      "name": "American Vulcan Manufacturing, LLC",
+      "slug": "american-vulcan-manufacturing-llc"
+    },
+    {
+      "id": 37315,
+      "name": "TGT Manufacturers",
+      "slug": "tgt-manufacturers"
+    },
+    {
+      "id": 37351,
+      "name": "SHANDONG ANTE SPECIAL VEHICLES MANUFACTURING CO.,LTD",
+      "slug": "shandong-ante-special-vehicles-manufacturing-co-ltd"
+    },
+    {
+      "id": 37402,
+      "name": "DYNAMITE MANUFACTURING",
+      "slug": "dynamite-manufacturing"
+    },
+    {
+      "id": 37411,
+      "name": "KM Manufacturing",
+      "slug": "km-manufacturing"
+    },
+    {
+      "id": 37970,
+      "name": "JB Manufacturing & Repair",
+      "slug": "jb-manufacturing-repair"
+    },
+    {
+      "id": 38039,
+      "name": "Cross Country",
+      "slug": "cross-country"
+    },
+    {
+      "id": 38262,
+      "name": "Troy Ridge Manufacturing LTD",
+      "slug": "troy-ridge-manufacturing-ltd"
+    }
+  ]
+}

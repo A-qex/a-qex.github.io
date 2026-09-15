@@ -1,0 +1,13 @@
+{
+  "id": 3292,
+  "name": "TEXAS STAR FABRICATIONS",
+  "slug": "texas-star-fabrications",
+  "logo": "logos/texas-star-fabrications.svg",
+  "models": [
+    {
+      "id": 7437,
+      "name": "Texas Star Fabrication",
+      "slug": "texas-star-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8140,
+  "name": "WANCO, INC",
+  "slug": "wanco-inc",
+  "logo": "logos/wanco-inc.svg",
+  "models": [
+    {
+      "id": 21689,
+      "name": "Wanco, Inc Trailer",
+      "slug": "wanco-inc-trailer"
+    }
+  ]
+}

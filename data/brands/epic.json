@@ -1,0 +1,63 @@
+{
+  "id": 6762,
+  "name": "EPIC",
+  "slug": "epic",
+  "logo": "logos/epic.svg",
+  "models": [
+    {
+      "id": 4606,
+      "name": "EPIC CUSTOM CYCLES",
+      "slug": "epic-custom-cycles"
+    },
+    {
+      "id": 18183,
+      "name": "Epic",
+      "slug": "epic"
+    },
+    {
+      "id": 25751,
+      "name": "Epic Fabrication & Design LLC",
+      "slug": "epic-fabrication-design-llc"
+    },
+    {
+      "id": 25844,
+      "name": "LSV",
+      "slug": "lsv"
+    },
+    {
+      "id": 28046,
+      "name": "Epic",
+      "slug": "epic"
+    },
+    {
+      "id": 31546,
+      "name": "EPIC",
+      "slug": "epic"
+    },
+    {
+      "id": 34316,
+      "name": "E20",
+      "slug": "e20"
+    },
+    {
+      "id": 34317,
+      "name": "E40",
+      "slug": "e40"
+    },
+    {
+      "id": 34318,
+      "name": "E60",
+      "slug": "e60"
+    },
+    {
+      "id": 34319,
+      "name": "E80",
+      "slug": "e80"
+    },
+    {
+      "id": 37198,
+      "name": "EPIC SOLUTIONS INC.",
+      "slug": "epic-solutions-inc"
+    }
+  ]
+}

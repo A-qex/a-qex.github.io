@@ -1,0 +1,18 @@
+{
+  "id": 10917,
+  "name": "OFF GRID",
+  "slug": "off-grid",
+  "logo": "logos/off-grid.svg",
+  "models": [
+    {
+      "id": 28587,
+      "name": "OFF GRID",
+      "slug": "off-grid"
+    },
+    {
+      "id": 28910,
+      "name": "Revel Off Grid",
+      "slug": "revel-off-grid"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13026,
+  "name": "BERTONE",
+  "slug": "bertone",
+  "logo": "logos/bertone.svg",
+  "models": [
+    {
+      "id": 34307,
+      "name": "X 1/9",
+      "slug": "x-1-9"
+    }
+  ]
+}

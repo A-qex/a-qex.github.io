@@ -1,0 +1,18 @@
+{
+  "id": 1653,
+  "name": "BROTHERS EQUIPMENT",
+  "slug": "brothers-equipment",
+  "logo": "logos/brothers-equipment.svg",
+  "models": [
+    {
+      "id": 5645,
+      "name": "Black Brothers Equipment Sales",
+      "slug": "black-brothers-equipment-sales"
+    },
+    {
+      "id": 26746,
+      "name": "Brothers Equipment",
+      "slug": "brothers-equipment"
+    }
+  ]
+}

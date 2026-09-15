@@ -1,0 +1,13 @@
+{
+  "id": 5261,
+  "name": "VIKING FABRICATION",
+  "slug": "viking-fabrication",
+  "logo": "logos/viking-fabrication.svg",
+  "models": [
+    {
+      "id": 13335,
+      "name": "Viking Fabrication",
+      "slug": "viking-fabrication"
+    }
+  ]
+}

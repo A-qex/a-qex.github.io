@@ -1,0 +1,13 @@
+{
+  "id": 4706,
+  "name": "BETTER BILT CUSTOM FABRICATION & REPAIR",
+  "slug": "better-bilt-custom-fabrication-repair",
+  "logo": "logos/better-bilt-custom-fabrication-repair.svg",
+  "models": [
+    {
+      "id": 9967,
+      "name": "Better Bilt Custom Fabrication & Repair",
+      "slug": "better-bilt-custom-fabrication-repair"
+    }
+  ]
+}

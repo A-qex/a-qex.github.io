@@ -1,0 +1,13 @@
+{
+  "id": 13358,
+  "name": "STCC",
+  "slug": "stcc",
+  "logo": "logos/stcc.svg",
+  "models": [
+    {
+      "id": 35407,
+      "name": "70E",
+      "slug": "70e"
+    }
+  ]
+}

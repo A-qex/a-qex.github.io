@@ -1,0 +1,13 @@
+{
+  "id": 13539,
+  "name": "STROBEL",
+  "slug": "strobel",
+  "logo": "logos/strobel.svg",
+  "models": [
+    {
+      "id": 36062,
+      "name": "Strobel",
+      "slug": "strobel"
+    }
+  ]
+}

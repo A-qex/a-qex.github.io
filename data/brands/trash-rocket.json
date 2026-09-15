@@ -1,0 +1,13 @@
+{
+  "id": 13328,
+  "name": "TRASH ROCKET",
+  "slug": "trash-rocket",
+  "logo": "logos/trash-rocket.svg",
+  "models": [
+    {
+      "id": 35338,
+      "name": "Trash Rocket",
+      "slug": "trash-rocket"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13203,
+  "name": "STRATUS",
+  "slug": "stratus",
+  "logo": "logos/stratus.svg",
+  "models": [
+    {
+      "id": 35089,
+      "name": "Stratus",
+      "slug": "stratus"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11194,
+  "name": "AUSTRALIAN OFF ROAD",
+  "slug": "australian-off-road",
+  "logo": "logos/australian-off-road.svg",
+  "models": [
+    {
+      "id": 29195,
+      "name": "AUSTRALIAN OFF ROAD",
+      "slug": "australian-off-road"
+    }
+  ]
+}

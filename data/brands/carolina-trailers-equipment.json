@@ -1,0 +1,13 @@
+{
+  "id": 926,
+  "name": "CAROLINA TRAILERS & EQUIPMENT",
+  "slug": "carolina-trailers-equipment",
+  "logo": "logos/carolina-trailers-equipment.svg",
+  "models": [
+    {
+      "id": 4090,
+      "name": "Carolina Trailers & Equipment",
+      "slug": "carolina-trailers-equipment"
+    }
+  ]
+}

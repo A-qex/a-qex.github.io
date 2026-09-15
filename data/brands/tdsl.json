@@ -1,0 +1,13 @@
+{
+  "id": 10021,
+  "name": "TDSL",
+  "slug": "tdsl",
+  "logo": "logos/tdsl.svg",
+  "models": [
+    {
+      "id": 25890,
+      "name": "Ovation Trailers",
+      "slug": "ovation-trailers"
+    }
+  ]
+}

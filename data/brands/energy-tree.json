@@ -1,0 +1,13 @@
+{
+  "id": 12508,
+  "name": "ENERGY TREE",
+  "slug": "energy-tree",
+  "logo": "logos/energy-tree.svg",
+  "models": [
+    {
+      "id": 32618,
+      "name": "Energy Tree",
+      "slug": "energy-tree"
+    }
+  ]
+}

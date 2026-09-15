@@ -1,0 +1,13 @@
+{
+  "id": 7070,
+  "name": "VRC INDUSTRIES",
+  "slug": "vrc-industries",
+  "logo": "logos/vrc-industries.svg",
+  "models": [
+    {
+      "id": 18826,
+      "name": "VRC INDUSTRIES TRAILER",
+      "slug": "vrc-industries-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5556,
+  "name": "VETS",
+  "slug": "vets",
+  "logo": "logos/vets.svg",
+  "models": [
+    {
+      "id": 14350,
+      "name": "VETS TRAILER",
+      "slug": "vets-trailer"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": 1335,
+  "name": "DOONAN SPECIALIZED TRAILER",
+  "slug": "doonan-specialized-trailer",
+  "logo": "logos/doonan-specialized-trailer.svg",
+  "models": [
+    {
+      "id": 4689,
+      "name": "Doonan Specialized Trailer",
+      "slug": "doonan-specialized-trailer"
+    },
+    {
+      "id": 21317,
+      "name": "Grain Hopper \"B\" Train Lead",
+      "slug": "grain-hopper-b-train-lead"
+    },
+    {
+      "id": 21318,
+      "name": "Grain Hopper Full Trailer",
+      "slug": "grain-hopper-full-trailer"
+    },
+    {
+      "id": 21319,
+      "name": "Grain Hopper",
+      "slug": "grain-hopper"
+    },
+    {
+      "id": 21320,
+      "name": "Grain Hopper Convertible",
+      "slug": "grain-hopper-convertible"
+    },
+    {
+      "id": 21321,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 21322,
+      "name": "Flatbed Extendable",
+      "slug": "flatbed-extendable"
+    },
+    {
+      "id": 21323,
+      "name": "Drop Deck",
+      "slug": "drop-deck"
+    },
+    {
+      "id": 21324,
+      "name": "Drop Deck  Extendable",
+      "slug": "drop-deck-extendable"
+    },
+    {
+      "id": 21325,
+      "name": "Double Drop Extendable",
+      "slug": "double-drop-extendable"
+    },
+    {
+      "id": 21326,
+      "name": "Hotshot Flatbed",
+      "slug": "hotshot-flatbed"
+    },
+    {
+      "id": 21327,
+      "name": "Hotshot Dropdeck",
+      "slug": "hotshot-dropdeck"
+    },
+    {
+      "id": 21328,
+      "name": "Hotshot Double Drop",
+      "slug": "hotshot-double-drop"
+    },
+    {
+      "id": 21329,
+      "name": "Flatbed \"B\" Train Lead",
+      "slug": "flatbed-b-train-lead"
+    },
+    {
+      "id": 21330,
+      "name": "Drop",
+      "slug": "drop"
+    },
+    {
+      "id": 21331,
+      "name": "Extendable",
+      "slug": "extendable"
+    },
+    {
+      "id": 21333,
+      "name": "Specialty",
+      "slug": "specialty"
+    },
+    {
+      "id": 21334,
+      "name": "Tow-Behind",
+      "slug": "tow-behind"
+    },
+    {
+      "id": 21335,
+      "name": "Flat",
+      "slug": "flat"
+    },
+    {
+      "id": 21336,
+      "name": "Double Drop",
+      "slug": "double-drop"
+    }
+  ]
+}

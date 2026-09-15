@@ -1,0 +1,13 @@
+{
+  "id": 9862,
+  "name": "ASTRO HAVEN ENTERPRISES",
+  "slug": "astro-haven-enterprises",
+  "logo": "logos/astro-haven-enterprises.svg",
+  "models": [
+    {
+      "id": 25378,
+      "name": "Astro Haven Enterprises",
+      "slug": "astro-haven-enterprises"
+    }
+  ]
+}

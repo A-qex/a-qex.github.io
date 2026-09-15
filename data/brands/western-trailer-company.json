@@ -1,0 +1,13 @@
+{
+  "id": 3808,
+  "name": "WESTERN TRAILER COMPANY",
+  "slug": "western-trailer-company",
+  "logo": "logos/western-trailer-company.svg",
+  "models": [
+    {
+      "id": 8295,
+      "name": "Western Trailer Company",
+      "slug": "western-trailer-company"
+    }
+  ]
+}

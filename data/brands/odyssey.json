@@ -1,0 +1,28 @@
+{
+  "id": 12246,
+  "name": "ODYSSEY",
+  "slug": "odyssey",
+  "logo": "logos/odyssey.svg",
+  "models": [
+    {
+      "id": 22014,
+      "name": "Odyssey Extreme Machines Inc Motorcycle",
+      "slug": "odyssey-extreme-machines-inc-motorcycle"
+    },
+    {
+      "id": 30789,
+      "name": "Odyssey Trailers LLC",
+      "slug": "odyssey-trailers-llc"
+    },
+    {
+      "id": 31939,
+      "name": "ODYSSEY",
+      "slug": "odyssey"
+    },
+    {
+      "id": 33673,
+      "name": "Odyssey(ODYSSEY DESIGN AND MANUFACTURING, INC.)",
+      "slug": "odyssey-odyssey-design-and-manufacturing-inc"
+    }
+  ]
+}

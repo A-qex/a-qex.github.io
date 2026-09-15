@@ -1,0 +1,13 @@
+{
+  "id": 1650,
+  "name": "BROKEN BONZ",
+  "slug": "broken-bonz",
+  "logo": "logos/broken-bonz.svg",
+  "models": [
+    {
+      "id": 5201,
+      "name": "Broken Bonz Motorcycle",
+      "slug": "broken-bonz-motorcycle"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 592,
+  "name": "VAN HOOL",
+  "slug": "van-hool",
+  "logo": "logos/van-hool.svg",
+  "models": [
+    {
+      "id": 3623,
+      "name": "Commuter Coach",
+      "slug": "commuter-coach"
+    },
+    {
+      "id": 3624,
+      "name": "Double Deck Coach",
+      "slug": "double-deck-coach"
+    },
+    {
+      "id": 3625,
+      "name": "Coach",
+      "slug": "coach"
+    },
+    {
+      "id": 3626,
+      "name": "Tourist Coach",
+      "slug": "tourist-coach"
+    },
+    {
+      "id": 3627,
+      "name": "Urban Bus",
+      "slug": "urban-bus"
+    }
+  ]
+}

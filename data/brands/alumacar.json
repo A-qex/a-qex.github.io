@@ -1,0 +1,68 @@
+{
+  "id": 1497,
+  "name": "ALUMACAR",
+  "slug": "alumacar",
+  "logo": "logos/alumacar.svg",
+  "models": [
+    {
+      "id": 4868,
+      "name": "2P",
+      "slug": "2p"
+    },
+    {
+      "id": 4869,
+      "name": "4PS",
+      "slug": "4ps"
+    },
+    {
+      "id": 4870,
+      "name": "4PL",
+      "slug": "4pl"
+    },
+    {
+      "id": 4871,
+      "name": "6PS",
+      "slug": "6ps"
+    },
+    {
+      "id": 4873,
+      "name": "6PL",
+      "slug": "6pl"
+    },
+    {
+      "id": 4874,
+      "name": "8P",
+      "slug": "8p"
+    },
+    {
+      "id": 4876,
+      "name": "Viper 4x4",
+      "slug": "viper-4x4"
+    },
+    {
+      "id": 4884,
+      "name": "2P AAS",
+      "slug": "2p-aas"
+    },
+    {
+      "id": 4885,
+      "name": "4PS AAS",
+      "slug": "4ps-aas"
+    },
+    {
+      "id": 4886,
+      "name": "4PL AAS",
+      "slug": "4pl-aas"
+    },
+    {
+      "id": 4887,
+      "name": "6PS AAS",
+      "slug": "6ps-aas"
+    },
+    {
+      "id": 4888,
+      "name": "6PL AAS",
+      "slug": "6pl-aas"
+    }
+  ]
+}

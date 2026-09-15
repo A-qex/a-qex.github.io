@@ -1,0 +1,13 @@
+{
+  "id": 5430,
+  "name": "AERO TRAILERS",
+  "slug": "aero-trailers",
+  "logo": "logos/aero-trailers.svg",
+  "models": [
+    {
+      "id": 30732,
+      "name": "Aero Trailers",
+      "slug": "aero-trailers"
+    }
+  ]
+}

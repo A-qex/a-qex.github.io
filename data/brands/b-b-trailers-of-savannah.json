@@ -1,0 +1,13 @@
+{
+  "id": 12981,
+  "name": "B & B TRAILERS OF SAVANNAH",
+  "slug": "b-b-trailers-of-savannah",
+  "logo": "logos/b-b-trailers-of-savannah.svg",
+  "models": [
+    {
+      "id": 34084,
+      "name": "B & B Trailers of Savannah",
+      "slug": "b-b-trailers-of-savannah"
+    }
+  ]
+}

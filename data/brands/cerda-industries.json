@@ -1,0 +1,13 @@
+{
+  "id": 1770,
+  "name": "CERDA INDUSTRIES",
+  "slug": "cerda-industries",
+  "logo": "logos/cerda-industries.svg",
+  "models": [
+    {
+      "id": 5205,
+      "name": "Cerda Industries, Inc.",
+      "slug": "cerda-industries-inc"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 12378,
+  "name": "C TRAILERS LLC",
+  "slug": "c-trailers-llc",
+  "logo": "logos/c-trailers-llc.svg",
+  "models": [
+    {
+      "id": 6875,
+      "name": "Southern Vac Trailers LLC",
+      "slug": "southern-vac-trailers-llc"
+    },
+    {
+      "id": 12034,
+      "name": "MC Trailers LLC",
+      "slug": "mc-trailers-llc"
+    },
+    {
+      "id": 32289,
+      "name": "C Trailers LLC",
+      "slug": "c-trailers-llc"
+    }
+  ]
+}

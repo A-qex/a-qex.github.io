@@ -1,0 +1,63 @@
+{
+  "id": 11254,
+  "name": "WALTON",
+  "slug": "walton",
+  "logo": "logos/walton.svg",
+  "models": [
+    {
+      "id": 5511,
+      "name": "JRW Trailers, Inc. dba Walton and Byson Trailers",
+      "slug": "jrw-trailers-inc-dba-walton-and-byson-trailers"
+    },
+    {
+      "id": 6289,
+      "name": "Hester and Walton Tailgating Trailers",
+      "slug": "hester-and-walton-tailgating-trailers"
+    },
+    {
+      "id": 7883,
+      "name": "Walton Trailers, LLC",
+      "slug": "walton-trailers-llc"
+    },
+    {
+      "id": 25186,
+      "name": "Revo",
+      "slug": "revo"
+    },
+    {
+      "id": 26654,
+      "name": "Genesis",
+      "slug": "genesis"
+    },
+    {
+      "id": 26657,
+      "name": "Alpha",
+      "slug": "alpha"
+    },
+    {
+      "id": 26660,
+      "name": "Omega",
+      "slug": "omega"
+    },
+    {
+      "id": 29283,
+      "name": "WALTON",
+      "slug": "walton"
+    },
+    {
+      "id": 29442,
+      "name": "WALTON TRAILERS, LLC",
+      "slug": "walton-trailers-llc"
+    },
+    {
+      "id": 29534,
+      "name": "Tronic",
+      "slug": "tronic"
+    },
+    {
+      "id": 34030,
+      "name": "Walton Trailers",
+      "slug": "walton-trailers"
+    }
+  ]
+}

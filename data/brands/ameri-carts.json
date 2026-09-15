@@ -1,0 +1,13 @@
+{
+  "id": 830,
+  "name": "AMERI-CARTS",
+  "slug": "ameri-carts",
+  "logo": "logos/ameri-carts.svg",
+  "models": [
+    {
+      "id": 4002,
+      "name": "Low Speed Vehicle",
+      "slug": "low-speed-vehicle"
+    }
+  ]
+}

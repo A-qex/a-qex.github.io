@@ -1,0 +1,18 @@
+{
+  "id": 3510,
+  "name": "TINY TRAILER",
+  "slug": "tiny-trailer",
+  "logo": "logos/tiny-trailer.svg",
+  "models": [
+    {
+      "id": 7846,
+      "name": "Tiny Trailer",
+      "slug": "tiny-trailer"
+    },
+    {
+      "id": 29764,
+      "name": "Fisher Tiny Trailer",
+      "slug": "fisher-tiny-trailer"
+    }
+  ]
+}

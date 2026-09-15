@@ -1,0 +1,23 @@
+{
+  "id": 10623,
+  "name": "DONGFENG",
+  "slug": "dongfeng",
+  "logo": "logos/dongfeng.svg",
+  "models": [
+    {
+      "id": 27961,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 27962,
+      "name": "Rear drive motor",
+      "slug": "rear-drive-motor"
+    },
+    {
+      "id": 27963,
+      "name": "Front drive motor",
+      "slug": "front-drive-motor"
+    }
+  ]
+}

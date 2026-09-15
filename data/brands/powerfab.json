@@ -1,0 +1,13 @@
+{
+  "id": 3001,
+  "name": "POWERFAB",
+  "slug": "powerfab",
+  "logo": "logos/powerfab.svg",
+  "models": [
+    {
+      "id": 7013,
+      "name": "Powersecure",
+      "slug": "powersecure"
+    }
+  ]
+}

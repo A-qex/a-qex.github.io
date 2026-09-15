@@ -1,0 +1,13 @@
+{
+  "id": 14135,
+  "name": "URAL NEO",
+  "slug": "ural-neo",
+  "logo": "logos/ural-neo.svg",
+  "models": [
+    {
+      "id": 38099,
+      "name": "Neo 500",
+      "slug": "neo-500"
+    }
+  ]
+}

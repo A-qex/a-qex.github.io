@@ -1,0 +1,13 @@
+{
+  "id": 4718,
+  "name": "TEXAS WIDE WELDING & SERVICES",
+  "slug": "texas-wide-welding-services",
+  "logo": "logos/texas-wide-welding-services.svg",
+  "models": [
+    {
+      "id": 9983,
+      "name": "Texas Wide Welding & Services",
+      "slug": "texas-wide-welding-services"
+    }
+  ]
+}

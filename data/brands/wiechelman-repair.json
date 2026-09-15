@@ -1,0 +1,13 @@
+{
+  "id": 3791,
+  "name": "WIECHELMAN REPAIR",
+  "slug": "wiechelman-repair",
+  "logo": "logos/wiechelman-repair.svg",
+  "models": [
+    {
+      "id": 8313,
+      "name": "Wiechelman Repair, Inc.",
+      "slug": "wiechelman-repair-inc"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 13828,
+  "name": "PAUS",
+  "slug": "paus",
+  "logo": "logos/paus.svg",
+  "models": [
+    {
+      "id": 37139,
+      "name": "GT 16",
+      "slug": "gt-16"
+    },
+    {
+      "id": 37140,
+      "name": "GT 18",
+      "slug": "gt-18"
+    },
+    {
+      "id": 37141,
+      "name": "GT 21",
+      "slug": "gt-21"
+    },
+    {
+      "id": 37142,
+      "name": "PTK 31",
+      "slug": "ptk-31"
+    },
+    {
+      "id": 37143,
+      "name": "PTK XX",
+      "slug": "ptk-xx"
+    },
+    {
+      "id": 37144,
+      "name": "Easy",
+      "slug": "easy"
+    },
+    {
+      "id": 37145,
+      "name": "Easy Big",
+      "slug": "easy-big"
+    },
+    {
+      "id": 37146,
+      "name": "City",
+      "slug": "city"
+    }
+  ]
+}

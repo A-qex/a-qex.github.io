@@ -1,0 +1,13 @@
+{
+  "id": 5933,
+  "name": "TAC TRAILER",
+  "slug": "tac-trailer",
+  "logo": "logos/tac-trailer.svg",
+  "models": [
+    {
+      "id": 15603,
+      "name": "Tac Trailer",
+      "slug": "tac-trailer"
+    }
+  ]
+}

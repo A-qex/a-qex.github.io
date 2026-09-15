@@ -1,0 +1,13 @@
+{
+  "id": 3097,
+  "name": "PRIEFERT MFG",
+  "slug": "priefert-mfg",
+  "logo": "logos/priefert-mfg.svg",
+  "models": [
+    {
+      "id": 7122,
+      "name": "Priefert MFG",
+      "slug": "priefert-mfg"
+    }
+  ]
+}

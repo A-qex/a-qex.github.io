@@ -1,0 +1,13 @@
+{
+  "id": 3246,
+  "name": "S&S MOTORSPORTS",
+  "slug": "s-s-motorsports",
+  "logo": "logos/s-s-motorsports.svg",
+  "models": [
+    {
+      "id": 7381,
+      "name": "S&S Motorsports",
+      "slug": "s-s-motorsports"
+    }
+  ]
+}

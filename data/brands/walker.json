@@ -1,0 +1,98 @@
+{
+  "id": 6978,
+  "name": "WALKER",
+  "slug": "walker",
+  "logo": "logos/walker.svg",
+  "models": [
+    {
+      "id": 18240,
+      "name": "NEROWALKER BOATS",
+      "slug": "nerowalker-boats"
+    },
+    {
+      "id": 18539,
+      "name": "WALKER STAINLESS EQUIPMENT CO",
+      "slug": "walker-stainless-equipment-co"
+    },
+    {
+      "id": 18560,
+      "name": "DOT/TC-406",
+      "slug": "dot-tc-406"
+    },
+    {
+      "id": 18561,
+      "name": "DOT/TC-407",
+      "slug": "dot-tc-407"
+    },
+    {
+      "id": 18562,
+      "name": "DOT/TC-412",
+      "slug": "dot-tc-412"
+    },
+    {
+      "id": 18563,
+      "name": "DOT/TC-407/412",
+      "slug": "dot-tc-407-412"
+    },
+    {
+      "id": 18564,
+      "name": "ETM",
+      "slug": "etm"
+    },
+    {
+      "id": 18565,
+      "name": "NON-CODE",
+      "slug": "non-code"
+    },
+    {
+      "id": 18568,
+      "name": "PNEUMATIC",
+      "slug": "pneumatic"
+    },
+    {
+      "id": 18569,
+      "name": "DOLLY",
+      "slug": "dolly"
+    },
+    {
+      "id": 18570,
+      "name": "MC-331",
+      "slug": "mc-331"
+    },
+    {
+      "id": 18571,
+      "name": "MC-338",
+      "slug": "mc-338"
+    },
+    {
+      "id": 18572,
+      "name": "OTHER",
+      "slug": "other"
+    },
+    {
+      "id": 22862,
+      "name": "Walker Mountain Trailers Unlimited",
+      "slug": "walker-mountain-trailers-unlimited"
+    },
+    {
+      "id": 29847,
+      "name": "3A",
+      "slug": "3a"
+    },
+    {
+      "id": 29848,
+      "name": "Food Grade",
+      "slug": "food-grade"
+    },
+    {
+      "id": 32633,
+      "name": "DOT/TC Specification",
+      "slug": "dot-tc-specification"
+    },
+    {
+      "id": 32634,
+      "name": "NON-DOT/TC Spec",
+      "slug": "non-dot-tc-spec"
+    }
+  ]
+}

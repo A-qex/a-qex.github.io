@@ -1,0 +1,43 @@
+{
+  "id": 463,
+  "name": "WESTWARD INDUSTRIES",
+  "slug": "westward-industries",
+  "logo": "logos/westward-industries.svg",
+  "models": [
+    {
+      "id": 1788,
+      "name": "GO-4 Interceptor",
+      "slug": "go-4-interceptor"
+    },
+    {
+      "id": 13344,
+      "name": "GO-4 P35",
+      "slug": "go-4-p35"
+    },
+    {
+      "id": 27929,
+      "name": "WESTWARD INDUSTRIES",
+      "slug": "westward-industries"
+    },
+    {
+      "id": 27930,
+      "name": "GO-4 Interceptor XTR",
+      "slug": "go-4-interceptor-xtr"
+    },
+    {
+      "id": 27931,
+      "name": "MAX-EV 3",
+      "slug": "max-ev-3"
+    },
+    {
+      "id": 29268,
+      "name": "GO-4 Interceptor XTF",
+      "slug": "go-4-interceptor-xtf"
+    },
+    {
+      "id": 30624,
+      "name": "GO-4",
+      "slug": "go-4"
+    }
+  ]
+}

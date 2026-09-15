@@ -1,0 +1,13 @@
+{
+  "id": 13029,
+  "name": "ALUMINA TRAILERS",
+  "slug": "alumina-trailers",
+  "logo": "logos/alumina-trailers.svg",
+  "models": [
+    {
+      "id": 34315,
+      "name": "ALUMINA TRAILERS",
+      "slug": "alumina-trailers"
+    }
+  ]
+}

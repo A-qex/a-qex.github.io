@@ -1,0 +1,33 @@
+{
+  "id": 12933,
+  "name": "TAZZARI",
+  "slug": "tazzari",
+  "logo": "logos/tazzari.svg",
+  "models": [
+    {
+      "id": 7537,
+      "name": "Zero",
+      "slug": "zero"
+    },
+    {
+      "id": 34002,
+      "name": "45",
+      "slug": "45"
+    },
+    {
+      "id": 34003,
+      "name": "Cubo",
+      "slug": "cubo"
+    },
+    {
+      "id": 34004,
+      "name": "Opensky",
+      "slug": "opensky"
+    },
+    {
+      "id": 34005,
+      "name": "3401",
+      "slug": "3401"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1342,
+  "name": "BLACK TIE MANUFACTURING",
+  "slug": "black-tie-manufacturing",
+  "logo": "logos/black-tie-manufacturing.svg",
+  "models": [
+    {
+      "id": 5654,
+      "name": "Black Tie Manufacturing",
+      "slug": "black-tie-manufacturing"
+    }
+  ]
+}

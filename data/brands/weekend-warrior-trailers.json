@@ -1,0 +1,13 @@
+{
+  "id": 3622,
+  "name": "WEEKEND WARRIOR TRAILERS",
+  "slug": "weekend-warrior-trailers",
+  "logo": "logos/weekend-warrior-trailers.svg",
+  "models": [
+    {
+      "id": 8005,
+      "name": "Weekend Warrior Trailers Inc",
+      "slug": "weekend-warrior-trailers-inc"
+    }
+  ]
+}

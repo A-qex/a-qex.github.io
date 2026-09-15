@@ -1,0 +1,13 @@
+{
+  "id": 3920,
+  "name": "AMERICAN HAULER",
+  "slug": "american-hauler",
+  "logo": "logos/american-hauler.svg",
+  "models": [
+    {
+      "id": 8549,
+      "name": "American Hauler",
+      "slug": "american-hauler"
+    }
+  ]
+}

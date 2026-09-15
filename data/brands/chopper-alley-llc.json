@@ -1,0 +1,13 @@
+{
+  "id": 1501,
+  "name": "CHOPPER ALLEY LLC",
+  "slug": "chopper-alley-llc",
+  "logo": "logos/chopper-alley-llc.svg",
+  "models": [
+    {
+      "id": 4898,
+      "name": "Long Tall 280",
+      "slug": "long-tall-280"
+    }
+  ]
+}

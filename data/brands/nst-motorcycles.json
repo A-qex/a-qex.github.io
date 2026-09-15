@@ -1,0 +1,13 @@
+{
+  "id": 2418,
+  "name": "NST MOTORCYCLES",
+  "slug": "nst-motorcycles",
+  "logo": "logos/nst-motorcycles.svg",
+  "models": [
+    {
+      "id": 6205,
+      "name": "NST Motrocycle",
+      "slug": "nst-motrocycle"
+    }
+  ]
+}

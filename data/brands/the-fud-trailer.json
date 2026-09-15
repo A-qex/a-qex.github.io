@@ -1,0 +1,13 @@
+{
+  "id": 11154,
+  "name": "THE FUD TRAILER",
+  "slug": "the-fud-trailer",
+  "logo": "logos/the-fud-trailer.svg",
+  "models": [
+    {
+      "id": 29090,
+      "name": "The FUD Trailer",
+      "slug": "the-fud-trailer"
+    }
+  ]
+}

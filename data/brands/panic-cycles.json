@@ -1,0 +1,13 @@
+{
+  "id": 4025,
+  "name": "PANIC CYCLES",
+  "slug": "panic-cycles",
+  "logo": "logos/panic-cycles.svg",
+  "models": [
+    {
+      "id": 8696,
+      "name": "Panic Cycles",
+      "slug": "panic-cycles"
+    }
+  ]
+}

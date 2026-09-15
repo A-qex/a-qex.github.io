@@ -1,0 +1,293 @@
+{
+  "id": 582,
+  "name": "AUDI",
+  "slug": "audi",
+  "logo": "logos/audi.svg",
+  "models": [
+    {
+      "id": 3145,
+      "name": "TT",
+      "slug": "tt"
+    },
+    {
+      "id": 3146,
+      "name": "A4",
+      "slug": "a4"
+    },
+    {
+      "id": 3147,
+      "name": "S4",
+      "slug": "s4"
+    },
+    {
+      "id": 3148,
+      "name": "A6",
+      "slug": "a6"
+    },
+    {
+      "id": 3149,
+      "name": "RS 6",
+      "slug": "rs-6"
+    },
+    {
+      "id": 3150,
+      "name": "allroad",
+      "slug": "allroad"
+    },
+    {
+      "id": 3151,
+      "name": "A8",
+      "slug": "a8"
+    },
+    {
+      "id": 3675,
+      "name": "RS 4",
+      "slug": "rs-4"
+    },
+    {
+      "id": 3676,
+      "name": "A3",
+      "slug": "a3"
+    },
+    {
+      "id": 3677,
+      "name": "S6",
+      "slug": "s6"
+    },
+    {
+      "id": 3678,
+      "name": "S8",
+      "slug": "s8"
+    },
+    {
+      "id": 3679,
+      "name": "Q7",
+      "slug": "q7"
+    },
+    {
+      "id": 3787,
+      "name": "A5",
+      "slug": "a5"
+    },
+    {
+      "id": 3788,
+      "name": "S5",
+      "slug": "s5"
+    },
+    {
+      "id": 3789,
+      "name": "R8",
+      "slug": "r8"
+    },
+    {
+      "id": 3861,
+      "name": "TTS",
+      "slug": "tts"
+    },
+    {
+      "id": 3862,
+      "name": "Q5",
+      "slug": "q5"
+    },
+    {
+      "id": 4014,
+      "name": "RS 5",
+      "slug": "rs-5"
+    },
+    {
+      "id": 4015,
+      "name": "A7",
+      "slug": "a7"
+    },
+    {
+      "id": 4016,
+      "name": "TT RS",
+      "slug": "tt-rs"
+    },
+    {
+      "id": 4051,
+      "name": "Q3",
+      "slug": "q3"
+    },
+    {
+      "id": 4052,
+      "name": "SQ5",
+      "slug": "sq5"
+    },
+    {
+      "id": 8056,
+      "name": "90",
+      "slug": "90"
+    },
+    {
+      "id": 8057,
+      "name": "100",
+      "slug": "100"
+    },
+    {
+      "id": 8058,
+      "name": "V8",
+      "slug": "v8"
+    },
+    {
+      "id": 8059,
+      "name": "Cabriolet",
+      "slug": "cabriolet"
+    },
+    {
+      "id": 8173,
+      "name": "S3",
+      "slug": "s3"
+    },
+    {
+      "id": 8258,
+      "name": "S7",
+      "slug": "s7"
+    },
+    {
+      "id": 8685,
+      "name": "RS 7",
+      "slug": "rs-7"
+    },
+    {
+      "id": 13759,
+      "name": "A4 allroad",
+      "slug": "a4-allroad"
+    },
+    {
+      "id": 14336,
+      "name": "5000",
+      "slug": "5000"
+    },
+    {
+      "id": 14337,
+      "name": "4000",
+      "slug": "4000"
+    },
+    {
+      "id": 14342,
+      "name": "80",
+      "slug": "80"
+    },
+    {
+      "id": 14343,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 14348,
+      "name": "Coupe",
+      "slug": "coupe"
+    },
+    {
+      "id": 16783,
+      "name": "RS 3",
+      "slug": "rs-3"
+    },
+    {
+      "id": 25317,
+      "name": "Q8",
+      "slug": "q8"
+    },
+    {
+      "id": 25874,
+      "name": "e-tron",
+      "slug": "e-tron"
+    },
+    {
+      "id": 27028,
+      "name": "A6 allroad",
+      "slug": "a6-allroad"
+    },
+    {
+      "id": 27029,
+      "name": "Q5 e",
+      "slug": "q5-e"
+    },
+    {
+      "id": 27122,
+      "name": "A8 e",
+      "slug": "a8-e"
+    },
+    {
+      "id": 27401,
+      "name": "SQ7",
+      "slug": "sq7"
+    },
+    {
+      "id": 27402,
+      "name": "SQ8",
+      "slug": "sq8"
+    },
+    {
+      "id": 27403,
+      "name": "RS Q8",
+      "slug": "rs-q8"
+    },
+    {
+      "id": 27819,
+      "name": "e-tron Sportback",
+      "slug": "e-tron-sportback"
+    },
+    {
+      "id": 28998,
+      "name": "RS e-tron GT",
+      "slug": "rs-e-tron-gt"
+    },
+    {
+      "id": 29351,
+      "name": "Q4",
+      "slug": "q4"
+    },
+    {
+      "id": 29708,
+      "name": "A8 L",
+      "slug": "a8-l"
+    },
+    {
+      "id": 29994,
+      "name": "e-tron GT",
+      "slug": "e-tron-gt"
+    },
+    {
+      "id": 34061,
+      "name": "A7 e",
+      "slug": "a7-e"
+    },
+    {
+      "id": 34062,
+      "name": "A8 L e",
+      "slug": "a8-l-e"
+    },
+    {
+      "id": 34850,
+      "name": "Q6",
+      "slug": "q6"
+    },
+    {
+      "id": 34851,
+      "name": "SQ6",
+      "slug": "sq6"
+    },
+    {
+      "id": 35165,
+      "name": "RS 6 Avant",
+      "slug": "rs-6-avant"
+    },
+    {
+      "id": 35659,
+      "name": "S e-tron GT",
+      "slug": "s-e-tron-gt"
+    },
+    {
+      "id": 38403,
+      "name": "SQ9",
+      "slug": "sq9"
+    },
+    {
+      "id": 38523,
+      "name": "Q9",
+      "slug": "q9"
+    }
+  ]
+}

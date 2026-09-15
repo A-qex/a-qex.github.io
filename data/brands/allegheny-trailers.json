@@ -1,0 +1,13 @@
+{
+  "id": 12315,
+  "name": "ALLEGHENY TRAILERS",
+  "slug": "allegheny-trailers",
+  "logo": "logos/allegheny-trailers.svg",
+  "models": [
+    {
+      "id": 32072,
+      "name": "Allegheny Trailers",
+      "slug": "allegheny-trailers"
+    }
+  ]
+}

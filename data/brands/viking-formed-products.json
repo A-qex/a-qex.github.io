@@ -1,0 +1,13 @@
+{
+  "id": 5338,
+  "name": "VIKING FORMED PRODUCTS",
+  "slug": "viking-formed-products",
+  "logo": "logos/viking-formed-products.svg",
+  "models": [
+    {
+      "id": 25821,
+      "name": "Coachmen",
+      "slug": "coachmen"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3123,
+  "name": "SUWANEE CAMPER",
+  "slug": "suwanee-camper",
+  "logo": "logos/suwanee-camper.svg",
+  "models": [
+    {
+      "id": 7207,
+      "name": "Suwanee Camper",
+      "slug": "suwanee-camper"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7679,
+  "name": "AMERI-CAMP",
+  "slug": "ameri-camp",
+  "logo": "logos/ameri-camp.svg",
+  "models": [
+    {
+      "id": 20676,
+      "name": "Ameri-Camp Trailer",
+      "slug": "ameri-camp-trailer"
+    }
+  ]
+}

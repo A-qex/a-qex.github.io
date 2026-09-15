@@ -1,0 +1,13 @@
+{
+  "id": 6125,
+  "name": "BT&T",
+  "slug": "bt-t",
+  "logo": "logos/bt-t.svg",
+  "models": [
+    {
+      "id": 16239,
+      "name": "BT&T Trailer",
+      "slug": "bt-t-trailer"
+    }
+  ]
+}

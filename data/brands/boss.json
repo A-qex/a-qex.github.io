@@ -1,0 +1,123 @@
+{
+  "id": 13473,
+  "name": "BOSS",
+  "slug": "boss",
+  "logo": "logos/boss.svg",
+  "models": [
+    {
+      "id": 5675,
+      "name": "Boss-LTG",
+      "slug": "boss-ltg"
+    },
+    {
+      "id": 7080,
+      "name": "Road Boss Trailer MFG.",
+      "slug": "road-boss-trailer-mfg"
+    },
+    {
+      "id": 10398,
+      "name": "Boss",
+      "slug": "boss"
+    },
+    {
+      "id": 15637,
+      "name": "Trailboss Trailer",
+      "slug": "trailboss-trailer"
+    },
+    {
+      "id": 15747,
+      "name": "Boss Equipment Trailer",
+      "slug": "boss-equipment-trailer"
+    },
+    {
+      "id": 20809,
+      "name": "Boss Powersports",
+      "slug": "boss-powersports"
+    },
+    {
+      "id": 21436,
+      "name": "Boss Hoss",
+      "slug": "boss-hoss"
+    },
+    {
+      "id": 23561,
+      "name": "Boss Trailers",
+      "slug": "boss-trailers"
+    },
+    {
+      "id": 23689,
+      "name": "Road Boss Trailers, Inc.",
+      "slug": "road-boss-trailers-inc"
+    },
+    {
+      "id": 25389,
+      "name": "Farm Boss Trailer",
+      "slug": "farm-boss-trailer"
+    },
+    {
+      "id": 25607,
+      "name": "Boss Products, Inc.",
+      "slug": "boss-products-inc"
+    },
+    {
+      "id": 25786,
+      "name": "Boss Hawg",
+      "slug": "boss-hawg"
+    },
+    {
+      "id": 25787,
+      "name": "Boss Bagger",
+      "slug": "boss-bagger"
+    },
+    {
+      "id": 25788,
+      "name": "Fatback",
+      "slug": "fatback"
+    },
+    {
+      "id": 25789,
+      "name": "Swayback",
+      "slug": "swayback"
+    },
+    {
+      "id": 25790,
+      "name": "Razorback",
+      "slug": "razorback"
+    },
+    {
+      "id": 26732,
+      "name": "Super Sport",
+      "slug": "super-sport"
+    },
+    {
+      "id": 26733,
+      "name": "LS Sport",
+      "slug": "ls-sport"
+    },
+    {
+      "id": 28585,
+      "name": "BOSSELMAN",
+      "slug": "bosselman"
+    },
+    {
+      "id": 30188,
+      "name": "4 Boss",
+      "slug": "4-boss"
+    },
+    {
+      "id": 30748,
+      "name": "BOSS VAC",
+      "slug": "boss-vac"
+    },
+    {
+      "id": 31110,
+      "name": "CRS",
+      "slug": "crs"
+    },
+    {
+      "id": 31111,
+      "name": "CR",
+      "slug": "cr"
+    }
+  ]
+}

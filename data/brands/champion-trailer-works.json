@@ -1,0 +1,13 @@
+{
+  "id": 708,
+  "name": "CHAMPION TRAILER WORKS",
+  "slug": "champion-trailer-works",
+  "logo": "logos/champion-trailer-works.svg",
+  "models": [
+    {
+      "id": 3837,
+      "name": "Champion Trailer Works",
+      "slug": "champion-trailer-works"
+    }
+  ]
+}

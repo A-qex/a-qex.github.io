@@ -1,0 +1,18 @@
+{
+  "id": 6657,
+  "name": "RANDCO TANKS",
+  "slug": "randco-tanks",
+  "logo": "logos/randco-tanks.svg",
+  "models": [
+    {
+      "id": 18034,
+      "name": "Water Trailer",
+      "slug": "water-trailer"
+    },
+    {
+      "id": 18035,
+      "name": "Fire Trailer",
+      "slug": "fire-trailer"
+    }
+  ]
+}

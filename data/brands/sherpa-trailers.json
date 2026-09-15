@@ -1,0 +1,13 @@
+{
+  "id": 6510,
+  "name": "SHERPA TRAILERS",
+  "slug": "sherpa-trailers",
+  "logo": "logos/sherpa-trailers.svg",
+  "models": [
+    {
+      "id": 20589,
+      "name": "Sherpa Trailers",
+      "slug": "sherpa-trailers"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 6257,
+  "name": "THUNDERBOLT",
+  "slug": "thunderbolt",
+  "logo": "logos/thunderbolt.svg",
+  "models": [
+    {
+      "id": 27119,
+      "name": "2 Wheel Motorcycle",
+      "slug": "2-wheel-motorcycle"
+    },
+    {
+      "id": 27120,
+      "name": "3 Wheel Motorcycle",
+      "slug": "3-wheel-motorcycle"
+    },
+    {
+      "id": 28186,
+      "name": "Thunderbolt Industries LLC",
+      "slug": "thunderbolt-industries-llc"
+    }
+  ]
+}

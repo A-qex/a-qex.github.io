@@ -1,0 +1,18 @@
+{
+  "id": 6404,
+  "name": "RTDI",
+  "slug": "rtdi",
+  "logo": "logos/rtdi.svg",
+  "models": [
+    {
+      "id": 17656,
+      "name": "Stretch Duck",
+      "slug": "stretch-duck"
+    },
+    {
+      "id": 17657,
+      "name": "Truck Duck",
+      "slug": "truck-duck"
+    }
+  ]
+}

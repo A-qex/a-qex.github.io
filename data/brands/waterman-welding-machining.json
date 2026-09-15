@@ -1,0 +1,13 @@
+{
+  "id": 4522,
+  "name": "WATERMAN WELDING & MACHINING",
+  "slug": "waterman-welding-machining",
+  "logo": "logos/waterman-welding-machining.svg",
+  "models": [
+    {
+      "id": 9586,
+      "name": "Waterman Welding & Machining",
+      "slug": "waterman-welding-machining"
+    }
+  ]
+}

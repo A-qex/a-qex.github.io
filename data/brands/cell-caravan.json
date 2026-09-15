@@ -1,0 +1,13 @@
+{
+  "id": 13474,
+  "name": "CELL CARAVAN",
+  "slug": "cell-caravan",
+  "logo": "logos/cell-caravan.svg",
+  "models": [
+    {
+      "id": 10399,
+      "name": "Cell Caravan",
+      "slug": "cell-caravan"
+    }
+  ]
+}

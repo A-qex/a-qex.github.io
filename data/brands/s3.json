@@ -1,0 +1,13 @@
+{
+  "id": 13160,
+  "name": "S3",
+  "slug": "s3",
+  "logo": "logos/s3.svg",
+  "models": [
+    {
+      "id": 34876,
+      "name": "S3",
+      "slug": "s3"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10678,
+  "name": "RELIANCE REPAIR",
+  "slug": "reliance-repair",
+  "logo": "logos/reliance-repair.svg",
+  "models": [
+    {
+      "id": 28095,
+      "name": "Reliance Repair",
+      "slug": "reliance-repair"
+    }
+  ]
+}

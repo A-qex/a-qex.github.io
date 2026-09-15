@@ -1,0 +1,13 @@
+{
+  "id": 3743,
+  "name": "WENZLAU ENGINEERING",
+  "slug": "wenzlau-engineering",
+  "logo": "logos/wenzlau-engineering.svg",
+  "models": [
+    {
+      "id": 8211,
+      "name": "Wenzlau Engineering",
+      "slug": "wenzlau-engineering"
+    }
+  ]
+}

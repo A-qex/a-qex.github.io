@@ -1,0 +1,13 @@
+{
+  "id": 13729,
+  "name": "BLACK STAR TRADING",
+  "slug": "black-star-trading",
+  "logo": "logos/black-star-trading.svg",
+  "models": [
+    {
+      "id": 36690,
+      "name": "Black Star Trading",
+      "slug": "black-star-trading"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3734,
+  "name": "TOWER SOLUTIONS",
+  "slug": "tower-solutions",
+  "logo": "logos/tower-solutions.svg",
+  "models": [
+    {
+      "id": 8176,
+      "name": "Tower Solutions",
+      "slug": "tower-solutions"
+    }
+  ]
+}

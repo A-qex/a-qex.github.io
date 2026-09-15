@@ -1,0 +1,13 @@
+{
+  "id": 3959,
+  "name": "B & H CUSTOMS",
+  "slug": "b-h-customs",
+  "logo": "logos/b-h-customs.svg",
+  "models": [
+    {
+      "id": 8616,
+      "name": "B & H Customs",
+      "slug": "b-h-customs"
+    }
+  ]
+}

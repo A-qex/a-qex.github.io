@@ -1,0 +1,13 @@
+{
+  "id": 10465,
+  "name": "CAMPFIRE HOMES",
+  "slug": "campfire-homes",
+  "logo": "logos/campfire-homes.svg",
+  "models": [
+    {
+      "id": 27576,
+      "name": "Campfire Homes",
+      "slug": "campfire-homes"
+    }
+  ]
+}

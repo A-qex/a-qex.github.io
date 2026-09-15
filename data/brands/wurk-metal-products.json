@@ -1,0 +1,13 @@
+{
+  "id": 4482,
+  "name": "WURK METAL PRODUCTS",
+  "slug": "wurk-metal-products",
+  "logo": "logos/wurk-metal-products.svg",
+  "models": [
+    {
+      "id": 9435,
+      "name": "Wurk Metal Products, Inc.",
+      "slug": "wurk-metal-products-inc"
+    }
+  ]
+}

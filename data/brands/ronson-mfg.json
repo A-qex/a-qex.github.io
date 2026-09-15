@@ -1,0 +1,13 @@
+{
+  "id": 2963,
+  "name": "RONSON MFG",
+  "slug": "ronson-mfg",
+  "logo": "logos/ronson-mfg.svg",
+  "models": [
+    {
+      "id": 6952,
+      "name": "Ronson MFG",
+      "slug": "ronson-mfg"
+    }
+  ]
+}

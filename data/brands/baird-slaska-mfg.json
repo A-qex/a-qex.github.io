@@ -1,0 +1,13 @@
+{
+  "id": 5498,
+  "name": "BAIRD & SLASKA MFG",
+  "slug": "baird-slaska-mfg",
+  "logo": "logos/baird-slaska-mfg.svg",
+  "models": [
+    {
+      "id": 14250,
+      "name": "Baird & Slaska Mfg",
+      "slug": "baird-slaska-mfg"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3491,
+  "name": "TWISTED IRON BOBBERS",
+  "slug": "twisted-iron-bobbers",
+  "logo": "logos/twisted-iron-bobbers.svg",
+  "models": [
+    {
+      "id": 7792,
+      "name": "Twisted Iron Bobbers",
+      "slug": "twisted-iron-bobbers"
+    }
+  ]
+}

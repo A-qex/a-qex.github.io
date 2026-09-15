@@ -1,0 +1,13 @@
+{
+  "id": 12568,
+  "name": "DEPARTMENT STORE",
+  "slug": "department-store",
+  "logo": "logos/department-store.svg",
+  "models": [
+    {
+      "id": 32994,
+      "name": "HY-VL887",
+      "slug": "hy-vl887"
+    }
+  ]
+}

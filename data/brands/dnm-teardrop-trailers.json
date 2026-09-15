@@ -1,0 +1,13 @@
+{
+  "id": 4526,
+  "name": "DNM TEARDROP TRAILERS",
+  "slug": "dnm-teardrop-trailers",
+  "logo": "logos/dnm-teardrop-trailers.svg",
+  "models": [
+    {
+      "id": 9615,
+      "name": "DNM Teardrop Trailers, LLC",
+      "slug": "dnm-teardrop-trailers-llc"
+    }
+  ]
+}

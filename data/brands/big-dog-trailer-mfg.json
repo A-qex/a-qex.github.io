@@ -1,0 +1,13 @@
+{
+  "id": 9198,
+  "name": "BIG DOG TRAILER MFG",
+  "slug": "big-dog-trailer-mfg",
+  "logo": "logos/big-dog-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 23433,
+      "name": "Big Dog Trailer Mfg",
+      "slug": "big-dog-trailer-mfg"
+    }
+  ]
+}

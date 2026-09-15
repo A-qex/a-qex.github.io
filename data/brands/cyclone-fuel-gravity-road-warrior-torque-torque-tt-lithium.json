@@ -1,0 +1,13 @@
+{
+  "id": 11904,
+  "name": "CYCLONE, FUEL, GRAVITY, ROAD WARRIOR, TORQUE, & TORQUE TT, LITHIUM",
+  "slug": "cyclone-fuel-gravity-road-warrior-torque-torque-tt-lithium",
+  "logo": "logos/cyclone-fuel-gravity-road-warrior-torque-torque-tt-lithium.svg",
+  "models": [
+    {
+      "id": 30738,
+      "name": "Cyclone, Fuel, Gravity, Road Warrior, Torque, & Torque TT, Lithium",
+      "slug": "cyclone-fuel-gravity-road-warrior-torque-torque-tt-lithium"
+    }
+  ]
+}

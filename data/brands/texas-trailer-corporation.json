@@ -1,0 +1,13 @@
+{
+  "id": 7286,
+  "name": "TEXAS TRAILER CORPORATION",
+  "slug": "texas-trailer-corporation",
+  "logo": "logos/texas-trailer-corporation.svg",
+  "models": [
+    {
+      "id": 19613,
+      "name": "Texas Trailer Corporation",
+      "slug": "texas-trailer-corporation"
+    }
+  ]
+}

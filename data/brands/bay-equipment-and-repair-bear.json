@@ -1,0 +1,13 @@
+{
+  "id": 7119,
+  "name": "BAY EQUIPMENT AND REPAIR (BEAR)",
+  "slug": "bay-equipment-and-repair-bear",
+  "logo": "logos/bay-equipment-and-repair-bear.svg",
+  "models": [
+    {
+      "id": 18968,
+      "name": "BAY EQUIPMENT AND REPAIR (BEAR)",
+      "slug": "bay-equipment-and-repair-bear"
+    }
+  ]
+}

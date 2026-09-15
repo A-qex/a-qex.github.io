@@ -1,0 +1,13 @@
+{
+  "id": 8118,
+  "name": "DIVERSIFIED SERVICE",
+  "slug": "diversified-service",
+  "logo": "logos/diversified-service.svg",
+  "models": [
+    {
+      "id": 21654,
+      "name": "Diversified Service",
+      "slug": "diversified-service"
+    }
+  ]
+}

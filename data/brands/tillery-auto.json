@@ -1,0 +1,13 @@
+{
+  "id": 13763,
+  "name": "TILLERY AUTO",
+  "slug": "tillery-auto",
+  "logo": "logos/tillery-auto.svg",
+  "models": [
+    {
+      "id": 36858,
+      "name": "Tillery Auto",
+      "slug": "tillery-auto"
+    }
+  ]
+}

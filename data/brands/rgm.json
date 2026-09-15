@@ -1,0 +1,18 @@
+{
+  "id": 14000,
+  "name": "RGM",
+  "slug": "rgm",
+  "logo": "logos/rgm.svg",
+  "models": [
+    {
+      "id": 23369,
+      "name": "A. Bergman",
+      "slug": "a-bergman"
+    },
+    {
+      "id": 37549,
+      "name": "RGM",
+      "slug": "rgm"
+    }
+  ]
+}

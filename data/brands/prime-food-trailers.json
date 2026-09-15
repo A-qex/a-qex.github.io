@@ -1,0 +1,13 @@
+{
+  "id": 12116,
+  "name": "PRIME FOOD TRAILERS",
+  "slug": "prime-food-trailers",
+  "logo": "logos/prime-food-trailers.svg",
+  "models": [
+    {
+      "id": 31499,
+      "name": "Prime Food Trailers",
+      "slug": "prime-food-trailers"
+    }
+  ]
+}

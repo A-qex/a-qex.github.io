@@ -1,0 +1,53 @@
+{
+  "id": 2155,
+  "name": "STORM",
+  "slug": "storm",
+  "logo": "logos/storm.svg",
+  "models": [
+    {
+      "id": 4467,
+      "name": "Storms Welding",
+      "slug": "storms-welding"
+    },
+    {
+      "id": 5930,
+      "name": "Storm",
+      "slug": "storm"
+    },
+    {
+      "id": 13747,
+      "name": "Hard tail",
+      "slug": "hard-tail"
+    },
+    {
+      "id": 13748,
+      "name": "Soft tail",
+      "slug": "soft-tail"
+    },
+    {
+      "id": 13749,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 22250,
+      "name": "Solar Baby",
+      "slug": "solar-baby"
+    },
+    {
+      "id": 22251,
+      "name": "Sense",
+      "slug": "sense"
+    },
+    {
+      "id": 22252,
+      "name": "Sensible",
+      "slug": "sensible"
+    },
+    {
+      "id": 22253,
+      "name": "Road Runner",
+      "slug": "road-runner"
+    }
+  ]
+}

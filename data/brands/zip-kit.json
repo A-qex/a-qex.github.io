@@ -1,0 +1,13 @@
+{
+  "id": 12060,
+  "name": "ZIP KIT",
+  "slug": "zip-kit",
+  "logo": "logos/zip-kit.svg",
+  "models": [
+    {
+      "id": 31359,
+      "name": "Zip Kit",
+      "slug": "zip-kit"
+    }
+  ]
+}

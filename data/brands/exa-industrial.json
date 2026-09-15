@@ -1,0 +1,13 @@
+{
+  "id": 881,
+  "name": "EXA INDUSTRIAL",
+  "slug": "exa-industrial",
+  "logo": "logos/exa-industrial.svg",
+  "models": [
+    {
+      "id": 4056,
+      "name": "EXA Industrial",
+      "slug": "exa-industrial"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9482,
+  "name": "AIRBURNERS",
+  "slug": "airburners",
+  "logo": "logos/airburners.svg",
+  "models": [
+    {
+      "id": 23747,
+      "name": "AirBurners",
+      "slug": "airburners"
+    }
+  ]
+}

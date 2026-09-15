@@ -1,0 +1,13 @@
+{
+  "id": 9911,
+  "name": "SONBUILT",
+  "slug": "sonbuilt",
+  "logo": "logos/sonbuilt.svg",
+  "models": [
+    {
+      "id": 25535,
+      "name": "Sonbuilt",
+      "slug": "sonbuilt"
+    }
+  ]
+}

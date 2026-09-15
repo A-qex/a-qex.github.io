@@ -1,0 +1,13 @@
+{
+  "id": 9868,
+  "name": "VEXUS BOATS",
+  "slug": "vexus-boats",
+  "logo": "logos/vexus-boats.svg",
+  "models": [
+    {
+      "id": 25393,
+      "name": "Vexus Boats",
+      "slug": "vexus-boats"
+    }
+  ]
+}

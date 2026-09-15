@@ -1,0 +1,13 @@
+{
+  "id": 12639,
+  "name": "TRAILER WORLD, CALIBER",
+  "slug": "trailer-world-caliber",
+  "logo": "logos/trailer-world-caliber.svg",
+  "models": [
+    {
+      "id": 33163,
+      "name": "Trailer World, Caliber",
+      "slug": "trailer-world-caliber"
+    }
+  ]
+}

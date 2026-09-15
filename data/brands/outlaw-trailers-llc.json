@@ -1,0 +1,13 @@
+{
+  "id": 12165,
+  "name": "OUTLAW TRAILERS LLC",
+  "slug": "outlaw-trailers-llc",
+  "logo": "logos/outlaw-trailers-llc.svg",
+  "models": [
+    {
+      "id": 31657,
+      "name": "OUTLAW TRAILERS",
+      "slug": "outlaw-trailers"
+    }
+  ]
+}

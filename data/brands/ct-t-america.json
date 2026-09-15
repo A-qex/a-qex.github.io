@@ -1,0 +1,23 @@
+{
+  "id": 1224,
+  "name": "CT&T AMERICA",
+  "slug": "ct-t-america",
+  "logo": "logos/ct-t-america.svg",
+  "models": [
+    {
+      "id": 4551,
+      "name": "Compact Passenger Car",
+      "slug": "compact-passenger-car"
+    },
+    {
+      "id": 4552,
+      "name": "Small Truck",
+      "slug": "small-truck"
+    },
+    {
+      "id": 4553,
+      "name": "Mini Van",
+      "slug": "mini-van"
+    }
+  ]
+}

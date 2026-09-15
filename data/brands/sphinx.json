@@ -1,0 +1,13 @@
+{
+  "id": 11060,
+  "name": "SPHINX",
+  "slug": "sphinx",
+  "logo": "logos/sphinx.svg",
+  "models": [
+    {
+      "id": 28911,
+      "name": "SPHINX",
+      "slug": "sphinx"
+    }
+  ]
+}

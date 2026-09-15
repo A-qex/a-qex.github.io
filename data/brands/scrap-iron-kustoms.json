@@ -1,0 +1,13 @@
+{
+  "id": 4359,
+  "name": "SCRAP IRON KUSTOMS",
+  "slug": "scrap-iron-kustoms",
+  "logo": "logos/scrap-iron-kustoms.svg",
+  "models": [
+    {
+      "id": 9161,
+      "name": "Scrap Iron Kustoms Inc.",
+      "slug": "scrap-iron-kustoms-inc"
+    }
+  ]
+}

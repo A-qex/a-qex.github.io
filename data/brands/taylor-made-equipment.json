@@ -1,0 +1,13 @@
+{
+  "id": 4376,
+  "name": "TAYLOR MADE EQUIPMENT",
+  "slug": "taylor-made-equipment",
+  "logo": "logos/taylor-made-equipment.svg",
+  "models": [
+    {
+      "id": 9181,
+      "name": "Taylor Made Equipment",
+      "slug": "taylor-made-equipment"
+    }
+  ]
+}

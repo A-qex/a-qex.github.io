@@ -1,0 +1,13 @@
+{
+  "id": 1067,
+  "name": "BIG CITY CYCLE",
+  "slug": "big-city-cycle",
+  "logo": "logos/big-city-cycle.svg",
+  "models": [
+    {
+      "id": 11176,
+      "name": "BIg City Cycle",
+      "slug": "big-city-cycle"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": 10963,
+  "name": "BT",
+  "slug": "bt",
+  "logo": "logos/bt.svg",
+  "models": [
+    {
+      "id": 4169,
+      "name": "Fabtech",
+      "slug": "fabtech"
+    },
+    {
+      "id": 11910,
+      "name": "DBT Designs, LLC.",
+      "slug": "dbt-designs-llc"
+    },
+    {
+      "id": 13989,
+      "name": "BENCHMARK TOOL & MACHINE INC",
+      "slug": "benchmark-tool-machine-inc"
+    },
+    {
+      "id": 16239,
+      "name": "BT&T Trailer",
+      "slug": "bt-t-trailer"
+    },
+    {
+      "id": 17609,
+      "name": "LBT Stainless Inc",
+      "slug": "lbt-stainless-inc"
+    },
+    {
+      "id": 19263,
+      "name": "MARION FABTECH, INC",
+      "slug": "marion-fabtech-inc"
+    },
+    {
+      "id": 21385,
+      "name": "LBT INC TRAILER",
+      "slug": "lbt-inc-trailer"
+    },
+    {
+      "id": 23524,
+      "name": "HBT Smokers",
+      "slug": "hbt-smokers"
+    },
+    {
+      "id": 23657,
+      "name": "Abtec of Wisconsin, Inc.",
+      "slug": "abtec-of-wisconsin-inc"
+    },
+    {
+      "id": 25005,
+      "name": "School Bus",
+      "slug": "school-bus"
+    },
+    {
+      "id": 25264,
+      "name": "BTR",
+      "slug": "btr"
+    },
+    {
+      "id": 26083,
+      "name": "WibTech",
+      "slug": "wibtech"
+    },
+    {
+      "id": 26443,
+      "name": "FABTECH, LLC",
+      "slug": "fabtech-llc"
+    },
+    {
+      "id": 28691,
+      "name": "BT",
+      "slug": "bt"
+    },
+    {
+      "id": 29439,
+      "name": "WABTEC CORPORATION",
+      "slug": "wabtec-corporation"
+    },
+    {
+      "id": 30038,
+      "name": "OBT",
+      "slug": "obt"
+    },
+    {
+      "id": 30919,
+      "name": "BT Trailers LLC",
+      "slug": "bt-trailers-llc"
+    },
+    {
+      "id": 31511,
+      "name": "LET3",
+      "slug": "let3"
+    },
+    {
+      "id": 31512,
+      "name": "LDT3",
+      "slug": "ldt3"
+    },
+    {
+      "id": 31513,
+      "name": "LNT2",
+      "slug": "lnt2"
+    },
+    {
+      "id": 31514,
+      "name": "LET3CC",
+      "slug": "let3cc"
+    },
+    {
+      "id": 31515,
+      "name": "LDT3CC",
+      "slug": "ldt3cc"
+    },
+    {
+      "id": 31516,
+      "name": "LET2",
+      "slug": "let2"
+    },
+    {
+      "id": 31517,
+      "name": "LET2CC",
+      "slug": "let2cc"
+    },
+    {
+      "id": 31518,
+      "name": "LDT2",
+      "slug": "ldt2"
+    },
+    {
+      "id": 31519,
+      "name": "LDT2CC",
+      "slug": "ldt2cc"
+    },
+    {
+      "id": 31522,
+      "name": "DR",
+      "slug": "dr"
+    },
+    {
+      "id": 31523,
+      "name": "WS",
+      "slug": "ws"
+    },
+    {
+      "id": 31524,
+      "name": "OEM",
+      "slug": "oem"
+    },
+    {
+      "id": 31525,
+      "name": "LNT",
+      "slug": "lnt"
+    },
+    {
+      "id": 31526,
+      "name": "LETOE",
+      "slug": "letoe"
+    },
+    {
+      "id": 31527,
+      "name": "COE4",
+      "slug": "coe4"
+    },
+    {
+      "id": 31528,
+      "name": "C3100",
+      "slug": "c3100"
+    },
+    {
+      "id": 31531,
+      "name": "C6000",
+      "slug": "c6000"
+    },
+    {
+      "id": 32399,
+      "name": "JBT",
+      "slug": "jbt"
+    },
+    {
+      "id": 35227,
+      "name": "TBT Trailers",
+      "slug": "tbt-trailers"
+    },
+    {
+      "id": 36063,
+      "name": "ABT",
+      "slug": "abt"
+    },
+    {
+      "id": 36703,
+      "name": "INVADER",
+      "slug": "invader"
+    },
+    {
+      "id": 36704,
+      "name": "RAIDER",
+      "slug": "raider"
+    },
+    {
+      "id": 36705,
+      "name": "STRIKER",
+      "slug": "striker"
+    }
+  ]
+}

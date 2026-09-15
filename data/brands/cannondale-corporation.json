@@ -1,0 +1,13 @@
+{
+  "id": 3990,
+  "name": "CANNONDALE CORPORATION",
+  "slug": "cannondale-corporation",
+  "logo": "logos/cannondale-corporation.svg",
+  "models": [
+    {
+      "id": 11244,
+      "name": "MX 400",
+      "slug": "mx-400"
+    }
+  ]
+}

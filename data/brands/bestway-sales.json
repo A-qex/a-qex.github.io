@@ -1,0 +1,13 @@
+{
+  "id": 9056,
+  "name": "BESTWAY SALES",
+  "slug": "bestway-sales",
+  "logo": "logos/bestway-sales.svg",
+  "models": [
+    {
+      "id": 23282,
+      "name": "Bestway Sales",
+      "slug": "bestway-sales"
+    }
+  ]
+}

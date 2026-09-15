@@ -1,0 +1,13 @@
+{
+  "id": 12459,
+  "name": "CRUSE TRAILER MFG",
+  "slug": "cruse-trailer-mfg",
+  "logo": "logos/cruse-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 32448,
+      "name": "Cruse Trailer MFG",
+      "slug": "cruse-trailer-mfg"
+    }
+  ]
+}

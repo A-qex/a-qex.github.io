@@ -1,0 +1,18 @@
+{
+  "id": 5081,
+  "name": "BOURBON TRAILER",
+  "slug": "bourbon-trailer",
+  "logo": "logos/bourbon-trailer.svg",
+  "models": [
+    {
+      "id": 5678,
+      "name": "Bourbon Trailers",
+      "slug": "bourbon-trailers"
+    },
+    {
+      "id": 12567,
+      "name": "Bourbon Trailer",
+      "slug": "bourbon-trailer"
+    }
+  ]
+}

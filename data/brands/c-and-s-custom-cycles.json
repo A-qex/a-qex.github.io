@@ -1,0 +1,33 @@
+{
+  "id": 10264,
+  "name": "C AND S CUSTOM CYCLES",
+  "slug": "c-and-s-custom-cycles",
+  "logo": "logos/c-and-s-custom-cycles.svg",
+  "models": [
+    {
+      "id": 27060,
+      "name": "CLASSIC",
+      "slug": "classic"
+    },
+    {
+      "id": 27061,
+      "name": "MODERN",
+      "slug": "modern"
+    },
+    {
+      "id": 27062,
+      "name": "RETRO",
+      "slug": "retro"
+    },
+    {
+      "id": 27063,
+      "name": "TRIKE",
+      "slug": "trike"
+    },
+    {
+      "id": 27064,
+      "name": "SPECIALTY",
+      "slug": "specialty"
+    }
+  ]
+}

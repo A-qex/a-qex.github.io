@@ -1,0 +1,13 @@
+{
+  "id": 3291,
+  "name": "TENNFAB",
+  "slug": "tennfab",
+  "logo": "logos/tennfab.svg",
+  "models": [
+    {
+      "id": 7435,
+      "name": "Tennfab",
+      "slug": "tennfab"
+    }
+  ]
+}

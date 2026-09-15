@@ -1,0 +1,13 @@
+{
+  "id": 13264,
+  "name": "BAMA BUILT TRAILERS",
+  "slug": "bama-built-trailers",
+  "logo": "logos/bama-built-trailers.svg",
+  "models": [
+    {
+      "id": 35210,
+      "name": "Bama Built Trailers",
+      "slug": "bama-built-trailers"
+    }
+  ]
+}

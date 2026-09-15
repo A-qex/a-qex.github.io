@@ -1,0 +1,13 @@
+{
+  "id": 4916,
+  "name": "BARCLAY TRUCK REBUILDERS",
+  "slug": "barclay-truck-rebuilders",
+  "logo": "logos/barclay-truck-rebuilders.svg",
+  "models": [
+    {
+      "id": 11992,
+      "name": "Barclay Truck Rebuilders",
+      "slug": "barclay-truck-rebuilders"
+    }
+  ]
+}

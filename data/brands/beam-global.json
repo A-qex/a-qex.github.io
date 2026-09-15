@@ -1,0 +1,33 @@
+{
+  "id": 11171,
+  "name": "BEAM GLOBAL",
+  "slug": "beam-global",
+  "logo": "logos/beam-global.svg",
+  "models": [
+    {
+      "id": 29162,
+      "name": "AMT #1",
+      "slug": "amt-1"
+    },
+    {
+      "id": 29163,
+      "name": "AMT #2",
+      "slug": "amt-2"
+    },
+    {
+      "id": 29164,
+      "name": "AMT #3",
+      "slug": "amt-3"
+    },
+    {
+      "id": 29165,
+      "name": "AMT #5",
+      "slug": "amt-5"
+    },
+    {
+      "id": 29166,
+      "name": "AMT #4",
+      "slug": "amt-4"
+    }
+  ]
+}

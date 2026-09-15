@@ -1,0 +1,193 @@
+{
+  "id": 469,
+  "name": "CADILLAC",
+  "slug": "cadillac",
+  "logo": "logos/cadillac.svg",
+  "models": [
+    {
+      "id": 1824,
+      "name": "ATS",
+      "slug": "ats"
+    },
+    {
+      "id": 1825,
+      "name": "CTS",
+      "slug": "cts"
+    },
+    {
+      "id": 1826,
+      "name": "ELR",
+      "slug": "elr"
+    },
+    {
+      "id": 1827,
+      "name": "XTS",
+      "slug": "xts"
+    },
+    {
+      "id": 1843,
+      "name": "Escalade",
+      "slug": "escalade"
+    },
+    {
+      "id": 1844,
+      "name": "SRX",
+      "slug": "srx"
+    },
+    {
+      "id": 4300,
+      "name": "STS",
+      "slug": "sts"
+    },
+    {
+      "id": 4308,
+      "name": "DTS",
+      "slug": "dts"
+    },
+    {
+      "id": 4311,
+      "name": "XLR",
+      "slug": "xlr"
+    },
+    {
+      "id": 4592,
+      "name": "Limousine",
+      "slug": "limousine"
+    },
+    {
+      "id": 4593,
+      "name": "Hearse",
+      "slug": "hearse"
+    },
+    {
+      "id": 4935,
+      "name": "Escalade ESV",
+      "slug": "escalade-esv"
+    },
+    {
+      "id": 8844,
+      "name": "Deville",
+      "slug": "deville"
+    },
+    {
+      "id": 8989,
+      "name": "Eldorado",
+      "slug": "eldorado"
+    },
+    {
+      "id": 9023,
+      "name": "Catera",
+      "slug": "catera"
+    },
+    {
+      "id": 9091,
+      "name": "Seville",
+      "slug": "seville"
+    },
+    {
+      "id": 9121,
+      "name": "Commercial Chassis",
+      "slug": "commercial-chassis"
+    },
+    {
+      "id": 9122,
+      "name": "Fleetwood",
+      "slug": "fleetwood"
+    },
+    {
+      "id": 10297,
+      "name": "CT6",
+      "slug": "ct6"
+    },
+    {
+      "id": 11442,
+      "name": "XT5",
+      "slug": "xt5"
+    },
+    {
+      "id": 11443,
+      "name": "Funeral Coach",
+      "slug": "funeral-coach"
+    },
+    {
+      "id": 11444,
+      "name": "Armored Vehicle",
+      "slug": "armored-vehicle"
+    },
+    {
+      "id": 13639,
+      "name": "Stretch Limousine",
+      "slug": "stretch-limousine"
+    },
+    {
+      "id": 14182,
+      "name": "60 Special",
+      "slug": "60-special"
+    },
+    {
+      "id": 14183,
+      "name": "Allante",
+      "slug": "allante"
+    },
+    {
+      "id": 14185,
+      "name": "Brougham",
+      "slug": "brougham"
+    },
+    {
+      "id": 14487,
+      "name": "Cimarron",
+      "slug": "cimarron"
+    },
+    {
+      "id": 24948,
+      "name": "XT4",
+      "slug": "xt4"
+    },
+    {
+      "id": 25856,
+      "name": "XT6",
+      "slug": "xt6"
+    },
+    {
+      "id": 26602,
+      "name": "CT4",
+      "slug": "ct4"
+    },
+    {
+      "id": 26603,
+      "name": "CT5",
+      "slug": "ct5"
+    },
+    {
+      "id": 30011,
+      "name": "Lyriq",
+      "slug": "lyriq"
+    },
+    {
+      "id": 34058,
+      "name": "Escalade IQ",
+      "slug": "escalade-iq"
+    },
+    {
+      "id": 34303,
+      "name": "Celestiq",
+      "slug": "celestiq"
+    },
+    {
+      "id": 34854,
+      "name": "Optiq",
+      "slug": "optiq"
+    },
+    {
+      "id": 35294,
+      "name": "Vistiq",
+      "slug": "vistiq"
+    },
+    {
+      "id": 35680,
+      "name": "Escalade IQL",
+      "slug": "escalade-iql"
+    }
+  ]
+}

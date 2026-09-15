@@ -1,0 +1,13 @@
+{
+  "id": 13117,
+  "name": "VIRNIG MANUFACTURING",
+  "slug": "virnig-manufacturing",
+  "logo": "logos/virnig-manufacturing.svg",
+  "models": [
+    {
+      "id": 34766,
+      "name": "Virnig Manufacturing",
+      "slug": "virnig-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3596,
+  "name": "SILVER EAGLE BUS MANUFACTURING",
+  "slug": "silver-eagle-bus-manufacturing",
+  "logo": "logos/silver-eagle-bus-manufacturing.svg",
+  "models": [
+    {
+      "id": 7978,
+      "name": "SILVER EAGLE BUS MANUFACTURING",
+      "slug": "silver-eagle-bus-manufacturing"
+    }
+  ]
+}

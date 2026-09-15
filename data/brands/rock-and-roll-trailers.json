@@ -1,0 +1,13 @@
+{
+  "id": 11883,
+  "name": "ROCK AND ROLL TRAILERS",
+  "slug": "rock-and-roll-trailers",
+  "logo": "logos/rock-and-roll-trailers.svg",
+  "models": [
+    {
+      "id": 30653,
+      "name": "ROCK AND ROLL TRAILERS",
+      "slug": "rock-and-roll-trailers"
+    }
+  ]
+}

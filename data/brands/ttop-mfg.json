@@ -1,0 +1,13 @@
+{
+  "id": 12326,
+  "name": "TTOP MFG",
+  "slug": "ttop-mfg",
+  "logo": "logos/ttop-mfg.svg",
+  "models": [
+    {
+      "id": 32086,
+      "name": "Ttop Mfg",
+      "slug": "ttop-mfg"
+    }
+  ]
+}

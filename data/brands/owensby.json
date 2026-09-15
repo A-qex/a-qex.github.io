@@ -1,0 +1,13 @@
+{
+  "id": 5912,
+  "name": "OWENSBY",
+  "slug": "owensby",
+  "logo": "logos/owensby.svg",
+  "models": [
+    {
+      "id": 15388,
+      "name": "Owensby",
+      "slug": "owensby"
+    }
+  ]
+}

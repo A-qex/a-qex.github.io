@@ -1,0 +1,13 @@
+{
+  "id": 2913,
+  "name": "WARRIOR LIFESTYLES",
+  "slug": "warrior-lifestyles",
+  "logo": "logos/warrior-lifestyles.svg",
+  "models": [
+    {
+      "id": 6866,
+      "name": "Toyhauler",
+      "slug": "toyhauler"
+    }
+  ]
+}

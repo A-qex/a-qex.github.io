@@ -1,0 +1,13 @@
+{
+  "id": 13012,
+  "name": "NOVAMAXA",
+  "slug": "novamaxa",
+  "logo": "logos/novamaxa.svg",
+  "models": [
+    {
+      "id": 34283,
+      "name": "NOVAMAXA",
+      "slug": "novamaxa"
+    }
+  ]
+}

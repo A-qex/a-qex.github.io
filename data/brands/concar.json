@@ -1,0 +1,13 @@
+{
+  "id": 5324,
+  "name": "CONCAR",
+  "slug": "concar",
+  "logo": "logos/concar.svg",
+  "models": [
+    {
+      "id": 13618,
+      "name": "Trailers Concar De Mexico",
+      "slug": "trailers-concar-de-mexico"
+    }
+  ]
+}

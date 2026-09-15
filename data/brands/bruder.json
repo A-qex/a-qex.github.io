@@ -1,0 +1,53 @@
+{
+  "id": 14194,
+  "name": "BRUDER",
+  "slug": "bruder",
+  "logo": "logos/bruder.svg",
+  "models": [
+    {
+      "id": 4665,
+      "name": "Bruder Trailers",
+      "slug": "bruder-trailers"
+    },
+    {
+      "id": 24722,
+      "name": "Bruder Expedition",
+      "slug": "bruder-expedition"
+    },
+    {
+      "id": 38388,
+      "name": "ADX-21",
+      "slug": "adx-21"
+    },
+    {
+      "id": 38389,
+      "name": "ADX-18",
+      "slug": "adx-18"
+    },
+    {
+      "id": 38390,
+      "name": "EXP-4",
+      "slug": "exp-4"
+    },
+    {
+      "id": 38391,
+      "name": "EXP-6",
+      "slug": "exp-6"
+    },
+    {
+      "id": 38392,
+      "name": "EXP-7",
+      "slug": "exp-7"
+    },
+    {
+      "id": 38393,
+      "name": "EXP-8",
+      "slug": "exp-8"
+    },
+    {
+      "id": 38394,
+      "name": "EXP-10",
+      "slug": "exp-10"
+    }
+  ]
+}

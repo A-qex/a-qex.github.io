@@ -1,0 +1,188 @@
+{
+  "id": 9938,
+  "name": "NEW WAVE",
+  "slug": "new-wave",
+  "logo": "logos/new-wave.svg",
+  "models": [
+    {
+      "id": 5998,
+      "name": "NEW WAVE TEARDROP",
+      "slug": "new-wave-teardrop"
+    },
+    {
+      "id": 25611,
+      "name": "HAWK A",
+      "slug": "hawk-a"
+    },
+    {
+      "id": 25612,
+      "name": "EM37",
+      "slug": "em37"
+    },
+    {
+      "id": 25613,
+      "name": "EM44",
+      "slug": "em44"
+    },
+    {
+      "id": 25614,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 25615,
+      "name": "HAWK B",
+      "slug": "hawk-b"
+    },
+    {
+      "id": 25616,
+      "name": "GRACE",
+      "slug": "grace"
+    },
+    {
+      "id": 25617,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 25618,
+      "name": "XJZS",
+      "slug": "xjzs"
+    },
+    {
+      "id": 25619,
+      "name": "EM45",
+      "slug": "em45"
+    },
+    {
+      "id": 25620,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 25621,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 25622,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 25623,
+      "name": "LION",
+      "slug": "lion"
+    },
+    {
+      "id": 25624,
+      "name": "D01",
+      "slug": "d01"
+    },
+    {
+      "id": 25625,
+      "name": "DLY",
+      "slug": "dly"
+    },
+    {
+      "id": 25626,
+      "name": "C6",
+      "slug": "c6"
+    },
+    {
+      "id": 25627,
+      "name": "EM39",
+      "slug": "em39"
+    },
+    {
+      "id": 25628,
+      "name": "EM36",
+      "slug": "em36"
+    },
+    {
+      "id": 25630,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 25631,
+      "name": "CRYSTAL",
+      "slug": "crystal"
+    },
+    {
+      "id": 25632,
+      "name": "JAN11",
+      "slug": "jan11"
+    },
+    {
+      "id": 25633,
+      "name": "LMJR",
+      "slug": "lmjr"
+    },
+    {
+      "id": 25634,
+      "name": "T9",
+      "slug": "t9"
+    },
+    {
+      "id": 25635,
+      "name": "HB",
+      "slug": "hb"
+    },
+    {
+      "id": 25636,
+      "name": "GRACE-G",
+      "slug": "grace-g"
+    },
+    {
+      "id": 25637,
+      "name": "SMZY",
+      "slug": "smzy"
+    },
+    {
+      "id": 25638,
+      "name": "SD",
+      "slug": "sd"
+    },
+    {
+      "id": 25639,
+      "name": "XDGW",
+      "slug": "xdgw"
+    },
+    {
+      "id": 25640,
+      "name": "BQ",
+      "slug": "bq"
+    },
+    {
+      "id": 25641,
+      "name": "GS3000",
+      "slug": "gs3000"
+    },
+    {
+      "id": 25642,
+      "name": "HAWK",
+      "slug": "hawk"
+    },
+    {
+      "id": 25643,
+      "name": "CAGOO",
+      "slug": "cagoo"
+    },
+    {
+      "id": 28321,
+      "name": "New Wave",
+      "slug": "new-wave"
+    },
+    {
+      "id": 31435,
+      "name": "V5",
+      "slug": "v5"
+    },
+    {
+      "id": 31436,
+      "name": "DPX",
+      "slug": "dpx"
+    }
+  ]
+}

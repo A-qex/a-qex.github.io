@@ -1,0 +1,113 @@
+{
+  "id": 535,
+  "name": "THOMAS BUILT",
+  "slug": "thomas-built",
+  "logo": "logos/thomas-built.svg",
+  "models": [
+    {
+      "id": 2779,
+      "name": "MVP-ER (Engine Rear)",
+      "slug": "mvp-er-engine-rear"
+    },
+    {
+      "id": 2781,
+      "name": "MVP-ER Chassis Only",
+      "slug": "mvp-er-chassis-only"
+    },
+    {
+      "id": 2782,
+      "name": "ER Transit Chassis Only",
+      "slug": "er-transit-chassis-only"
+    },
+    {
+      "id": 2783,
+      "name": "MVP-EF (Engine Front)",
+      "slug": "mvp-ef-engine-front"
+    },
+    {
+      "id": 2784,
+      "name": "HDX",
+      "slug": "hdx"
+    },
+    {
+      "id": 2785,
+      "name": "HDX Chassis Only",
+      "slug": "hdx-chassis-only"
+    },
+    {
+      "id": 3663,
+      "name": "ER TRANSIT (ENGINE REAR)",
+      "slug": "er-transit-engine-rear"
+    },
+    {
+      "id": 15772,
+      "name": "CITILINER/CHARTOUR",
+      "slug": "citiliner-chartour"
+    },
+    {
+      "id": 15773,
+      "name": "SAF-T-LINER ER",
+      "slug": "saf-t-liner-er"
+    },
+    {
+      "id": 15774,
+      "name": "SAF-T-LINER MVP",
+      "slug": "saf-t-liner-mvp"
+    },
+    {
+      "id": 26918,
+      "name": "Model 3935",
+      "slug": "model-3935"
+    },
+    {
+      "id": 26919,
+      "name": "Model 3945",
+      "slug": "model-3945"
+    },
+    {
+      "id": 26920,
+      "name": "Model 3165",
+      "slug": "model-3165"
+    },
+    {
+      "id": 26921,
+      "name": "Model 3405",
+      "slug": "model-3405"
+    },
+    {
+      "id": 26922,
+      "name": "Model 3655",
+      "slug": "model-3655"
+    },
+    {
+      "id": 26923,
+      "name": "Model 3895",
+      "slug": "model-3895"
+    },
+    {
+      "id": 26924,
+      "name": "Model 3975",
+      "slug": "model-3975"
+    },
+    {
+      "id": 26925,
+      "name": "School Bus",
+      "slug": "school-bus"
+    },
+    {
+      "id": 27156,
+      "name": "TBB",
+      "slug": "tbb"
+    },
+    {
+      "id": 36506,
+      "name": "HDX2",
+      "slug": "hdx2"
+    },
+    {
+      "id": 36507,
+      "name": "EFX2",
+      "slug": "efx2"
+    }
+  ]
+}

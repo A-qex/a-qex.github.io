@@ -1,0 +1,13 @@
+{
+  "id": 7069,
+  "name": "ROADHOG TRAILER MFG",
+  "slug": "roadhog-trailer-mfg",
+  "logo": "logos/roadhog-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 18825,
+      "name": "Roadhog Trailer Mfg",
+      "slug": "roadhog-trailer-mfg"
+    }
+  ]
+}

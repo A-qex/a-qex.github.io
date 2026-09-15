@@ -1,0 +1,13 @@
+{
+  "id": 2751,
+  "name": "PHOENIX GLOBAL",
+  "slug": "phoenix-global",
+  "logo": "logos/phoenix-global.svg",
+  "models": [
+    {
+      "id": 6676,
+      "name": "Phoenix Global",
+      "slug": "phoenix-global"
+    }
+  ]
+}

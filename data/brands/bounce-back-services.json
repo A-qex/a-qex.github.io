@@ -1,0 +1,13 @@
+{
+  "id": 12241,
+  "name": "BOUNCE BACK SERVICES",
+  "slug": "bounce-back-services",
+  "logo": "logos/bounce-back-services.svg",
+  "models": [
+    {
+      "id": 31920,
+      "name": "BOUNCE BACK SERVICES",
+      "slug": "bounce-back-services"
+    }
+  ]
+}

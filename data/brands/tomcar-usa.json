@@ -1,0 +1,13 @@
+{
+  "id": 3659,
+  "name": "TOMCAR USA",
+  "slug": "tomcar-usa",
+  "logo": "logos/tomcar-usa.svg",
+  "models": [
+    {
+      "id": 8048,
+      "name": "Tomcar USA",
+      "slug": "tomcar-usa"
+    }
+  ]
+}

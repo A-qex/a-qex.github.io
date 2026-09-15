@@ -1,0 +1,23 @@
+{
+  "id": 3667,
+  "name": "STONES",
+  "slug": "stones",
+  "logo": "logos/stones.svg",
+  "models": [
+    {
+      "id": 3681,
+      "name": "Country Stones",
+      "slug": "country-stones"
+    },
+    {
+      "id": 8066,
+      "name": "Stones",
+      "slug": "stones"
+    },
+    {
+      "id": 29140,
+      "name": "STONES RIVER TRAILER COMPANY, LLC",
+      "slug": "stones-river-trailer-company-llc"
+    }
+  ]
+}

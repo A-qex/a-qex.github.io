@@ -1,0 +1,13 @@
+{
+  "id": 6493,
+  "name": "ALKANE",
+  "slug": "alkane",
+  "logo": "logos/alkane.svg",
+  "models": [
+    {
+      "id": 17807,
+      "name": "Class 7 Cab Over Truck",
+      "slug": "class-7-cab-over-truck"
+    }
+  ]
+}

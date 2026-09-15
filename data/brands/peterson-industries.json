@@ -1,0 +1,13 @@
+{
+  "id": 4243,
+  "name": "PETERSON INDUSTRIES",
+  "slug": "peterson-industries",
+  "logo": "logos/peterson-industries.svg",
+  "models": [
+    {
+      "id": 9020,
+      "name": "PETERSON INDUSTRIES",
+      "slug": "peterson-industries"
+    }
+  ]
+}

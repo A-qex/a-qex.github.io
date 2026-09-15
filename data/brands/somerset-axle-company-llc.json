@@ -1,0 +1,13 @@
+{
+  "id": 7891,
+  "name": "SOMERSET AXLE COMPANY, LLC",
+  "slug": "somerset-axle-company-llc",
+  "logo": "logos/somerset-axle-company-llc.svg",
+  "models": [
+    {
+      "id": 21144,
+      "name": "Tow Dolly",
+      "slug": "tow-dolly"
+    }
+  ]
+}

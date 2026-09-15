@@ -1,0 +1,13 @@
+{
+  "id": 7841,
+  "name": "BAYSHORE SYSTEMS, INC",
+  "slug": "bayshore-systems-inc",
+  "logo": "logos/bayshore-systems-inc.svg",
+  "models": [
+    {
+      "id": 21025,
+      "name": "Bayshore Systems, Inc Trailer",
+      "slug": "bayshore-systems-inc-trailer"
+    }
+  ]
+}

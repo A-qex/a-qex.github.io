@@ -1,0 +1,28 @@
+{
+  "id": 11662,
+  "name": "PAVE",
+  "slug": "pave",
+  "logo": "logos/pave.svg",
+  "models": [
+    {
+      "id": 6474,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 27227,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 30194,
+      "name": "PAVE 1",
+      "slug": "pave-1"
+    },
+    {
+      "id": 32004,
+      "name": "BK",
+      "slug": "bk"
+    }
+  ]
+}

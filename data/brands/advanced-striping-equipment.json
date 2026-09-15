@@ -1,0 +1,13 @@
+{
+  "id": 8912,
+  "name": "ADVANCED STRIPING EQUIPMENT",
+  "slug": "advanced-striping-equipment",
+  "logo": "logos/advanced-striping-equipment.svg",
+  "models": [
+    {
+      "id": 23021,
+      "name": "Advanced Striping Equipment",
+      "slug": "advanced-striping-equipment"
+    }
+  ]
+}

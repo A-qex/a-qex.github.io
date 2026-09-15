@@ -1,0 +1,13 @@
+{
+  "id": 12651,
+  "name": "PRIME MANUFACTURING (ULTRAQUIP, LLC)",
+  "slug": "prime-manufacturing-ultraquip-llc",
+  "logo": "logos/prime-manufacturing-ultraquip-llc.svg",
+  "models": [
+    {
+      "id": 33187,
+      "name": "Prime Manufacturing",
+      "slug": "prime-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 11321,
+  "name": "BRAAAP MOTORCYCLES",
+  "slug": "braaap-motorcycles",
+  "logo": "logos/braaap-motorcycles.svg",
+  "models": [
+    {
+      "id": 29381,
+      "name": "MX",
+      "slug": "mx"
+    },
+    {
+      "id": 29382,
+      "name": "Moto",
+      "slug": "moto"
+    },
+    {
+      "id": 29383,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 29384,
+      "name": "ST",
+      "slug": "st"
+    }
+  ]
+}

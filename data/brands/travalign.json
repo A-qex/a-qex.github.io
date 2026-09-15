@@ -1,0 +1,13 @@
+{
+  "id": 11050,
+  "name": "TRAVALIGN",
+  "slug": "travalign",
+  "logo": "logos/travalign.svg",
+  "models": [
+    {
+      "id": 28843,
+      "name": "TRAVALIGN",
+      "slug": "travalign"
+    }
+  ]
+}

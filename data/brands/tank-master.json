@@ -1,0 +1,13 @@
+{
+  "id": 3240,
+  "name": "TANK MASTER",
+  "slug": "tank-master",
+  "logo": "logos/tank-master.svg",
+  "models": [
+    {
+      "id": 7375,
+      "name": "Tank Master",
+      "slug": "tank-master"
+    }
+  ]
+}

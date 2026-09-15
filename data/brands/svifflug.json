@@ -1,0 +1,13 @@
+{
+  "id": 13269,
+  "name": "SVIFFLUG",
+  "slug": "svifflug",
+  "logo": "logos/svifflug.svg",
+  "models": [
+    {
+      "id": 35220,
+      "name": "Svifflug",
+      "slug": "svifflug"
+    }
+  ]
+}

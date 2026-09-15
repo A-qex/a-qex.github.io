@@ -1,0 +1,13 @@
+{
+  "id": 5393,
+  "name": "REDI-HAUL",
+  "slug": "redi-haul",
+  "logo": "logos/redi-haul.svg",
+  "models": [
+    {
+      "id": 13928,
+      "name": "Redi-Haul Trailers",
+      "slug": "redi-haul-trailers"
+    }
+  ]
+}

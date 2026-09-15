@@ -1,0 +1,143 @@
+{
+  "id": 560,
+  "name": "PIERCE MANUFACTURING",
+  "slug": "pierce-manufacturing",
+  "logo": "logos/pierce-manufacturing.svg",
+  "models": [
+    {
+      "id": 2873,
+      "name": "Arrow XT",
+      "slug": "arrow-xt"
+    },
+    {
+      "id": 2874,
+      "name": "Custom Contender",
+      "slug": "custom-contender"
+    },
+    {
+      "id": 2875,
+      "name": "Enforcer",
+      "slug": "enforcer"
+    },
+    {
+      "id": 2876,
+      "name": "Dash",
+      "slug": "dash"
+    },
+    {
+      "id": 2877,
+      "name": "Impel",
+      "slug": "impel"
+    },
+    {
+      "id": 2878,
+      "name": "Lance",
+      "slug": "lance"
+    },
+    {
+      "id": 2879,
+      "name": "Saber",
+      "slug": "saber"
+    },
+    {
+      "id": 2880,
+      "name": "Quantum",
+      "slug": "quantum"
+    },
+    {
+      "id": 2881,
+      "name": "Velocity",
+      "slug": "velocity"
+    },
+    {
+      "id": 8338,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 8339,
+      "name": "Rescue",
+      "slug": "rescue"
+    },
+    {
+      "id": 8340,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 8341,
+      "name": "Airport",
+      "slug": "airport"
+    },
+    {
+      "id": 9041,
+      "name": "Pierce Manufacturing",
+      "slug": "pierce-manufacturing"
+    },
+    {
+      "id": 9641,
+      "name": "Fixed Cab",
+      "slug": "fixed-cab"
+    },
+    {
+      "id": 9642,
+      "name": "Tilt Cab",
+      "slug": "tilt-cab"
+    },
+    {
+      "id": 13641,
+      "name": "Pierce Mfg",
+      "slug": "pierce-mfg"
+    },
+    {
+      "id": 21698,
+      "name": "Ambulance",
+      "slug": "ambulance"
+    },
+    {
+      "id": 21699,
+      "name": "Concrete",
+      "slug": "concrete"
+    },
+    {
+      "id": 21700,
+      "name": "Refuse",
+      "slug": "refuse"
+    },
+    {
+      "id": 21701,
+      "name": "H-Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 21702,
+      "name": "Tractor",
+      "slug": "tractor"
+    },
+    {
+      "id": 21703,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 21704,
+      "name": "Recovery",
+      "slug": "recovery"
+    },
+    {
+      "id": 21705,
+      "name": "Defense - Light",
+      "slug": "defense-light"
+    },
+    {
+      "id": 21706,
+      "name": "Defense - Medium",
+      "slug": "defense-medium"
+    },
+    {
+      "id": 21707,
+      "name": "Defense - Heavy",
+      "slug": "defense-heavy"
+    }
+  ]
+}

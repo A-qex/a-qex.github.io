@@ -1,0 +1,13 @@
+{
+  "id": 8265,
+  "name": "TEXAS BRAGG ENTERPRISES",
+  "slug": "texas-bragg-enterprises",
+  "logo": "logos/texas-bragg-enterprises.svg",
+  "models": [
+    {
+      "id": 22008,
+      "name": "Texas Bragg Enterprises",
+      "slug": "texas-bragg-enterprises"
+    }
+  ]
+}

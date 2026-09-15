@@ -1,0 +1,13 @@
+{
+  "id": 3334,
+  "name": "SAFETY TECHNOLOGIES",
+  "slug": "safety-technologies",
+  "logo": "logos/safety-technologies.svg",
+  "models": [
+    {
+      "id": 7526,
+      "name": "Safety Technologies",
+      "slug": "safety-technologies"
+    }
+  ]
+}

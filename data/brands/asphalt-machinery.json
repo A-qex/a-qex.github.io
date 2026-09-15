@@ -1,0 +1,13 @@
+{
+  "id": 5698,
+  "name": "ASPHALT MACHINERY",
+  "slug": "asphalt-machinery",
+  "logo": "logos/asphalt-machinery.svg",
+  "models": [
+    {
+      "id": 14917,
+      "name": "Asphalt Machinery",
+      "slug": "asphalt-machinery"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5869,
+  "name": "PARKVIEW MANSIONS",
+  "slug": "parkview-mansions",
+  "logo": "logos/parkview-mansions.svg",
+  "models": [
+    {
+      "id": 15312,
+      "name": "Parkview Mansions",
+      "slug": "parkview-mansions"
+    }
+  ]
+}

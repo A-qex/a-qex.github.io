@@ -1,0 +1,13 @@
+{
+  "id": 10679,
+  "name": "ZONE RV PTY LTD",
+  "slug": "zone-rv-pty-ltd",
+  "logo": "logos/zone-rv-pty-ltd.svg",
+  "models": [
+    {
+      "id": 28096,
+      "name": "Zone RV Pty Ltd",
+      "slug": "zone-rv-pty-ltd"
+    }
+  ]
+}

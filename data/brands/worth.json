@@ -1,0 +1,278 @@
+{
+  "id": 10717,
+  "name": "WORTH",
+  "slug": "worth",
+  "logo": "logos/worth.svg",
+  "models": [
+    {
+      "id": 2716,
+      "name": "T6 Series",
+      "slug": "t6-series"
+    },
+    {
+      "id": 2717,
+      "name": "T4 Series",
+      "slug": "t4-series"
+    },
+    {
+      "id": 2718,
+      "name": "C5 Series",
+      "slug": "c5-series"
+    },
+    {
+      "id": 2719,
+      "name": "T8 Series",
+      "slug": "t8-series"
+    },
+    {
+      "id": 2720,
+      "name": "K 100E",
+      "slug": "k-100e"
+    },
+    {
+      "id": 2721,
+      "name": "T7 Series",
+      "slug": "t7-series"
+    },
+    {
+      "id": 2722,
+      "name": "T3 Series",
+      "slug": "t3-series"
+    },
+    {
+      "id": 2723,
+      "name": "K270/K370",
+      "slug": "k270-k370"
+    },
+    {
+      "id": 2724,
+      "name": "K100",
+      "slug": "k100"
+    },
+    {
+      "id": 2725,
+      "name": "L7 Series",
+      "slug": "l7-series"
+    },
+    {
+      "id": 2726,
+      "name": "T300",
+      "slug": "t300"
+    },
+    {
+      "id": 2727,
+      "name": "K300",
+      "slug": "k300"
+    },
+    {
+      "id": 2728,
+      "name": "Other Off-Highway",
+      "slug": "other-off-highway"
+    },
+    {
+      "id": 2729,
+      "name": "S10/A3",
+      "slug": "s10-a3"
+    },
+    {
+      "id": 2730,
+      "name": "T2 Series",
+      "slug": "t2-series"
+    },
+    {
+      "id": 2731,
+      "name": "K3 Series",
+      "slug": "k3-series"
+    },
+    {
+      "id": 2732,
+      "name": "W9 Series",
+      "slug": "w9-series"
+    },
+    {
+      "id": 2733,
+      "name": "T680",
+      "slug": "t680"
+    },
+    {
+      "id": 2734,
+      "name": "T880",
+      "slug": "t880"
+    },
+    {
+      "id": 2811,
+      "name": "K260/K360",
+      "slug": "k260-k360"
+    },
+    {
+      "id": 2815,
+      "name": "KW45/KW55",
+      "slug": "kw45-kw55"
+    },
+    {
+      "id": 7888,
+      "name": "Wadsworth Industries",
+      "slug": "wadsworth-industries"
+    },
+    {
+      "id": 8850,
+      "name": "Foxworth Enterprises Inc.",
+      "slug": "foxworth-enterprises-inc"
+    },
+    {
+      "id": 8935,
+      "name": "WORTHINGTON TRAILER L.P.",
+      "slug": "worthington-trailer-l-p"
+    },
+    {
+      "id": 8936,
+      "name": "Worthington Welding Inc.",
+      "slug": "worthington-welding-inc"
+    },
+    {
+      "id": 9703,
+      "name": "T600",
+      "slug": "t600"
+    },
+    {
+      "id": 9704,
+      "name": "T400",
+      "slug": "t400"
+    },
+    {
+      "id": 9705,
+      "name": "C500",
+      "slug": "c500"
+    },
+    {
+      "id": 9706,
+      "name": "T800",
+      "slug": "t800"
+    },
+    {
+      "id": 9707,
+      "name": "540",
+      "slug": "540"
+    },
+    {
+      "id": 9708,
+      "name": "542",
+      "slug": "542"
+    },
+    {
+      "id": 9709,
+      "name": "548CH",
+      "slug": "548ch"
+    },
+    {
+      "id": 9710,
+      "name": "C550",
+      "slug": "c550"
+    },
+    {
+      "id": 9711,
+      "name": "L700",
+      "slug": "l700"
+    },
+    {
+      "id": 9713,
+      "name": "T450",
+      "slug": "t450"
+    },
+    {
+      "id": 9714,
+      "name": "S106R4",
+      "slug": "s106r4"
+    },
+    {
+      "id": 9715,
+      "name": "T2000",
+      "slug": "t2000"
+    },
+    {
+      "id": 9716,
+      "name": "W900",
+      "slug": "w900"
+    },
+    {
+      "id": 18147,
+      "name": "DUCKWORTH BOAT WORKS, INC.",
+      "slug": "duckworth-boat-works-inc"
+    },
+    {
+      "id": 21378,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 21379,
+      "name": "Enclosed",
+      "slug": "enclosed"
+    },
+    {
+      "id": 23377,
+      "name": "Woodworth Mfg.",
+      "slug": "woodworth-mfg"
+    },
+    {
+      "id": 25365,
+      "name": "C540",
+      "slug": "c540"
+    },
+    {
+      "id": 27147,
+      "name": "KT",
+      "slug": "kt"
+    },
+    {
+      "id": 27148,
+      "name": "KS",
+      "slug": "ks"
+    },
+    {
+      "id": 28159,
+      "name": "Worth",
+      "slug": "worth"
+    },
+    {
+      "id": 30335,
+      "name": "W990",
+      "slug": "w990"
+    },
+    {
+      "id": 30710,
+      "name": "L770",
+      "slug": "l770"
+    },
+    {
+      "id": 30711,
+      "name": "T180",
+      "slug": "t180"
+    },
+    {
+      "id": 30712,
+      "name": "T280",
+      "slug": "t280"
+    },
+    {
+      "id": 30713,
+      "name": "T380",
+      "slug": "t380"
+    },
+    {
+      "id": 30714,
+      "name": "T480",
+      "slug": "t480"
+    },
+    {
+      "id": 34743,
+      "name": "Worthy",
+      "slug": "worthy"
+    },
+    {
+      "id": 35734,
+      "name": "W300",
+      "slug": "w300"
+    }
+  ]
+}

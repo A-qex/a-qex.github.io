@@ -1,0 +1,13 @@
+{
+  "id": 5903,
+  "name": "SEYMOUR WELDING",
+  "slug": "seymour-welding",
+  "logo": "logos/seymour-welding.svg",
+  "models": [
+    {
+      "id": 15378,
+      "name": "SEYMOUR WELDING TRAILER",
+      "slug": "seymour-welding-trailer"
+    }
+  ]
+}

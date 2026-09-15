@@ -1,0 +1,13 @@
+{
+  "id": 11877,
+  "name": "ASTON METAL ART",
+  "slug": "aston-metal-art",
+  "logo": "logos/aston-metal-art.svg",
+  "models": [
+    {
+      "id": 30646,
+      "name": "ASTON METAL ART",
+      "slug": "aston-metal-art"
+    }
+  ]
+}

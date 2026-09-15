@@ -1,0 +1,13 @@
+{
+  "id": 6079,
+  "name": "AGRI-DRAIN CORP",
+  "slug": "agri-drain-corp",
+  "logo": "logos/agri-drain-corp.svg",
+  "models": [
+    {
+      "id": 16106,
+      "name": "Agri-Drain Corp",
+      "slug": "agri-drain-corp"
+    }
+  ]
+}

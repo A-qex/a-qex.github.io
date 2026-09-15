@@ -1,0 +1,13 @@
+{
+  "id": 808,
+  "name": "AEROBILT MANUFACTURING",
+  "slug": "aerobilt-manufacturing",
+  "logo": "logos/aerobilt-manufacturing.svg",
+  "models": [
+    {
+      "id": 3961,
+      "name": "Aerobilt Manufacturing",
+      "slug": "aerobilt-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7631,
+  "name": "SIGNATURE MOTOR COMPANY",
+  "slug": "signature-motor-company",
+  "logo": "logos/signature-motor-company.svg",
+  "models": [
+    {
+      "id": 20571,
+      "name": "Deluxe",
+      "slug": "deluxe"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10327,
+  "name": "COAHUILA",
+  "slug": "coahuila",
+  "logo": "logos/coahuila.svg",
+  "models": [
+    {
+      "id": 27324,
+      "name": "Coahuila",
+      "slug": "coahuila"
+    }
+  ]
+}

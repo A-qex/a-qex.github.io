@@ -1,0 +1,33 @@
+{
+  "id": 11232,
+  "name": "VENTURA",
+  "slug": "ventura",
+  "logo": "logos/ventura.svg",
+  "models": [
+    {
+      "id": 29249,
+      "name": "Ventura",
+      "slug": "ventura"
+    },
+    {
+      "id": 29333,
+      "name": "EV2000",
+      "slug": "ev2000"
+    },
+    {
+      "id": 35118,
+      "name": "XY",
+      "slug": "xy"
+    },
+    {
+      "id": 35123,
+      "name": "XYGL",
+      "slug": "xygl"
+    },
+    {
+      "id": 35128,
+      "name": "4M",
+      "slug": "4m"
+    }
+  ]
+}

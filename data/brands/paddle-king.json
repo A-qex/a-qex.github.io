@@ -1,0 +1,13 @@
+{
+  "id": 2594,
+  "name": "PADDLE KING",
+  "slug": "paddle-king",
+  "logo": "logos/paddle-king.svg",
+  "models": [
+    {
+      "id": 6430,
+      "name": "Paddle King Trailer",
+      "slug": "paddle-king-trailer"
+    }
+  ]
+}

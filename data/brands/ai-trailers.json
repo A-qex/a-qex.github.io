@@ -1,0 +1,18 @@
+{
+  "id": 11628,
+  "name": "AI TRAILERS",
+  "slug": "ai-trailers",
+  "logo": "logos/ai-trailers.svg",
+  "models": [
+    {
+      "id": 22261,
+      "name": "Carnai Trailers Inc.",
+      "slug": "carnai-trailers-inc"
+    },
+    {
+      "id": 30062,
+      "name": "AI Trailers",
+      "slug": "ai-trailers"
+    }
+  ]
+}

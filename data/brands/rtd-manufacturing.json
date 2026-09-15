@@ -1,0 +1,13 @@
+{
+  "id": 5597,
+  "name": "RTD MANUFACTURING",
+  "slug": "rtd-manufacturing",
+  "logo": "logos/rtd-manufacturing.svg",
+  "models": [
+    {
+      "id": 14511,
+      "name": "RTD Manufacturing Trailer",
+      "slug": "rtd-manufacturing-trailer"
+    }
+  ]
+}

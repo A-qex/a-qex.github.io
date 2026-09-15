@@ -1,0 +1,13 @@
+{
+  "id": 703,
+  "name": "DALLAS SMITH CORPORATION",
+  "slug": "dallas-smith-corporation",
+  "logo": "logos/dallas-smith-corporation.svg",
+  "models": [
+    {
+      "id": 3831,
+      "name": "Z-Frame",
+      "slug": "z-frame"
+    }
+  ]
+}

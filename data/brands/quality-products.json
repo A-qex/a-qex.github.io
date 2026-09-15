@@ -1,0 +1,13 @@
+{
+  "id": 7131,
+  "name": "QUALITY PRODUCTS",
+  "slug": "quality-products",
+  "logo": "logos/quality-products.svg",
+  "models": [
+    {
+      "id": 18984,
+      "name": "QUALITY PRODUCTS",
+      "slug": "quality-products"
+    }
+  ]
+}

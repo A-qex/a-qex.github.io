@@ -1,0 +1,13 @@
+{
+  "id": 7518,
+  "name": "SUPERIOR METAL WORKS",
+  "slug": "superior-metal-works",
+  "logo": "logos/superior-metal-works.svg",
+  "models": [
+    {
+      "id": 20386,
+      "name": "Superior Metal Works",
+      "slug": "superior-metal-works"
+    }
+  ]
+}

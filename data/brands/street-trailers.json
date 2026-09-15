@@ -1,0 +1,13 @@
+{
+  "id": 11831,
+  "name": "STREET TRAILERS",
+  "slug": "street-trailers",
+  "logo": "logos/street-trailers.svg",
+  "models": [
+    {
+      "id": 30568,
+      "name": "STREET TRAILERS",
+      "slug": "street-trailers"
+    }
+  ]
+}

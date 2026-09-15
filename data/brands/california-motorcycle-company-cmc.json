@@ -1,0 +1,53 @@
+{
+  "id": 7385,
+  "name": "CALIFORNIA MOTORCYCLE COMPANY (CMC)",
+  "slug": "california-motorcycle-company-cmc",
+  "logo": "logos/california-motorcycle-company-cmc.svg",
+  "models": [
+    {
+      "id": 19749,
+      "name": "Cabrillo King",
+      "slug": "cabrillo-king"
+    },
+    {
+      "id": 19750,
+      "name": "Diablo",
+      "slug": "diablo"
+    },
+    {
+      "id": 19751,
+      "name": "Rocket 88",
+      "slug": "rocket-88"
+    },
+    {
+      "id": 19752,
+      "name": "Stingrey",
+      "slug": "stingrey"
+    },
+    {
+      "id": 19753,
+      "name": "Vaquero",
+      "slug": "vaquero"
+    },
+    {
+      "id": 19754,
+      "name": "Ventana",
+      "slug": "ventana"
+    },
+    {
+      "id": 19814,
+      "name": "Popper Chopper",
+      "slug": "popper-chopper"
+    },
+    {
+      "id": 19815,
+      "name": "Captain America",
+      "slug": "captain-america"
+    },
+    {
+      "id": 19816,
+      "name": "The Billy Bike",
+      "slug": "the-billy-bike"
+    }
+  ]
+}

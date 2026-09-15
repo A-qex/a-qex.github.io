@@ -1,0 +1,13 @@
+{
+  "id": 4689,
+  "name": "PUCK CUSTOM ENTERPRISES",
+  "slug": "puck-custom-enterprises",
+  "logo": "logos/puck-custom-enterprises.svg",
+  "models": [
+    {
+      "id": 9947,
+      "name": "Puck Custom Enterprises, Inc.",
+      "slug": "puck-custom-enterprises-inc"
+    }
+  ]
+}

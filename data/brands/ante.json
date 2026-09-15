@@ -1,0 +1,48 @@
+{
+  "id": 12454,
+  "name": "ANTE",
+  "slug": "ante",
+  "logo": "logos/ante.svg",
+  "models": [
+    {
+      "id": 6704,
+      "name": "R. E. Plante Company",
+      "slug": "r-e-plante-company"
+    },
+    {
+      "id": 7118,
+      "name": "Santek Trailers",
+      "slug": "santek-trailers"
+    },
+    {
+      "id": 7624,
+      "name": "Vantem Modular LLC",
+      "slug": "vantem-modular-llc"
+    },
+    {
+      "id": 7881,
+      "name": "Wanted Choppers Inc.",
+      "slug": "wanted-choppers-inc"
+    },
+    {
+      "id": 27615,
+      "name": "KanTerra",
+      "slug": "kanterra"
+    },
+    {
+      "id": 28946,
+      "name": "Volante",
+      "slug": "volante"
+    },
+    {
+      "id": 32436,
+      "name": "ANTE",
+      "slug": "ante"
+    },
+    {
+      "id": 37351,
+      "name": "SHANDONG ANTE SPECIAL VEHICLES MANUFACTURING CO.,LTD",
+      "slug": "shandong-ante-special-vehicles-manufacturing-co-ltd"
+    }
+  ]
+}

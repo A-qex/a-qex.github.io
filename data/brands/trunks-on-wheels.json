@@ -1,0 +1,13 @@
+{
+  "id": 4416,
+  "name": "TRUNKS ON WHEELS",
+  "slug": "trunks-on-wheels",
+  "logo": "logos/trunks-on-wheels.svg",
+  "models": [
+    {
+      "id": 9237,
+      "name": "Trunks on Wheels",
+      "slug": "trunks-on-wheels"
+    }
+  ]
+}

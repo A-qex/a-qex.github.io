@@ -1,0 +1,13 @@
+{
+  "id": 5410,
+  "name": "TINITRON TRAILERS",
+  "slug": "tinitron-trailers",
+  "logo": "logos/tinitron-trailers.svg",
+  "models": [
+    {
+      "id": 13968,
+      "name": "Tinitron Trailers",
+      "slug": "tinitron-trailers"
+    }
+  ]
+}

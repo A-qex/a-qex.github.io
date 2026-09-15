@@ -1,0 +1,13 @@
+{
+  "id": 10798,
+  "name": "WESTQUIP",
+  "slug": "westquip",
+  "logo": "logos/westquip.svg",
+  "models": [
+    {
+      "id": 28319,
+      "name": "WestQuip",
+      "slug": "westquip"
+    }
+  ]
+}

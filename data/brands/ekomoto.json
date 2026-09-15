@@ -1,0 +1,13 @@
+{
+  "id": 12501,
+  "name": "EKOMOTO",
+  "slug": "ekomoto",
+  "logo": "logos/ekomoto.svg",
+  "models": [
+    {
+      "id": 32601,
+      "name": "BN Series",
+      "slug": "bn-series"
+    }
+  ]
+}

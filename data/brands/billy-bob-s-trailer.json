@@ -1,0 +1,13 @@
+{
+  "id": 1209,
+  "name": "BILLY BOB'S TRAILER",
+  "slug": "billy-bob-s-trailer",
+  "logo": "logos/billy-bob-s-trailer.svg",
+  "models": [
+    {
+      "id": 5633,
+      "name": "Billy Bob's Trailer",
+      "slug": "billy-bob-s-trailer"
+    }
+  ]
+}

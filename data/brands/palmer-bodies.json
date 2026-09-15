@@ -1,0 +1,13 @@
+{
+  "id": 6248,
+  "name": "PALMER BODIES",
+  "slug": "palmer-bodies",
+  "logo": "logos/palmer-bodies.svg",
+  "models": [
+    {
+      "id": 17324,
+      "name": "Palmer Machine Works Inc",
+      "slug": "palmer-machine-works-inc"
+    }
+  ]
+}

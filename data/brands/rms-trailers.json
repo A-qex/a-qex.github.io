@@ -1,0 +1,13 @@
+{
+  "id": 11040,
+  "name": "RMS TRAILERS",
+  "slug": "rms-trailers",
+  "logo": "logos/rms-trailers.svg",
+  "models": [
+    {
+      "id": 28821,
+      "name": "RMS TRAILERS",
+      "slug": "rms-trailers"
+    }
+  ]
+}

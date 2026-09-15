@@ -1,0 +1,13 @@
+{
+  "id": 14053,
+  "name": "PACKABLE TRAILERS",
+  "slug": "packable-trailers",
+  "logo": "logos/packable-trailers.svg",
+  "models": [
+    {
+      "id": 37852,
+      "name": "Packable Trailers",
+      "slug": "packable-trailers"
+    }
+  ]
+}

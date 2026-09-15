@@ -1,0 +1,48 @@
+{
+  "id": 13995,
+  "name": "VOYAGER",
+  "slug": "voyager",
+  "logo": "logos/voyager.svg",
+  "models": [
+    {
+      "id": 7730,
+      "name": "Voyager Trailers, Inc.",
+      "slug": "voyager-trailers-inc"
+    },
+    {
+      "id": 7731,
+      "name": "Voyager Aluminum, Inc.",
+      "slug": "voyager-aluminum-inc"
+    },
+    {
+      "id": 9862,
+      "name": "Voyager Industries",
+      "slug": "voyager-industries"
+    },
+    {
+      "id": 18412,
+      "name": "Voyager Travel Trailers",
+      "slug": "voyager-travel-trailers"
+    },
+    {
+      "id": 37487,
+      "name": "Voyager",
+      "slug": "voyager"
+    },
+    {
+      "id": 37935,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 37936,
+      "name": "Patriot",
+      "slug": "patriot"
+    },
+    {
+      "id": 37937,
+      "name": "Commander",
+      "slug": "commander"
+    }
+  ]
+}

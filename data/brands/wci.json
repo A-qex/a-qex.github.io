@@ -1,0 +1,23 @@
+{
+  "id": 14117,
+  "name": "WCI",
+  "slug": "wci",
+  "logo": "logos/wci.svg",
+  "models": [
+    {
+      "id": 21046,
+      "name": "RWCI, INC.",
+      "slug": "rwci-inc"
+    },
+    {
+      "id": 37309,
+      "name": "WCI Off-Road",
+      "slug": "wci-off-road"
+    },
+    {
+      "id": 38007,
+      "name": "WCI",
+      "slug": "wci"
+    }
+  ]
+}

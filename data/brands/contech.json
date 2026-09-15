@@ -1,0 +1,13 @@
+{
+  "id": 7517,
+  "name": "CONTECH",
+  "slug": "contech",
+  "logo": "logos/contech.svg",
+  "models": [
+    {
+      "id": 20384,
+      "name": "Contech Manufacturing LLC Trailer",
+      "slug": "contech-manufacturing-llc-trailer"
+    }
+  ]
+}

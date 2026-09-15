@@ -1,0 +1,68 @@
+{
+  "id": 9875,
+  "name": "TEXTRON",
+  "slug": "textron",
+  "logo": "logos/textron.svg",
+  "models": [
+    {
+      "id": 4087,
+      "name": "E-Z-Go Division of Textron",
+      "slug": "e-z-go-division-of-textron"
+    },
+    {
+      "id": 4140,
+      "name": "2Five",
+      "slug": "2five"
+    },
+    {
+      "id": 4141,
+      "name": "Currently Not Used",
+      "slug": "currently-not-used"
+    },
+    {
+      "id": 4142,
+      "name": "LSV 800",
+      "slug": "lsv-800"
+    },
+    {
+      "id": 25400,
+      "name": "Off Road Recoil iS",
+      "slug": "off-road-recoil-is"
+    },
+    {
+      "id": 32296,
+      "name": "Liberty",
+      "slug": "liberty"
+    },
+    {
+      "id": 32297,
+      "name": "Hauler",
+      "slug": "hauler"
+    },
+    {
+      "id": 32298,
+      "name": "Vista",
+      "slug": "vista"
+    },
+    {
+      "id": 33987,
+      "name": "TRUCK",
+      "slug": "truck"
+    },
+    {
+      "id": 33988,
+      "name": "800",
+      "slug": "800"
+    },
+    {
+      "id": 33989,
+      "name": "TOUR",
+      "slug": "tour"
+    },
+    {
+      "id": 34757,
+      "name": "Hauler XL",
+      "slug": "hauler-xl"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2949,
+  "name": "RO DRIFT BOATS",
+  "slug": "ro-drift-boats",
+  "logo": "logos/ro-drift-boats.svg",
+  "models": [
+    {
+      "id": 6899,
+      "name": "Ro Drift Boats",
+      "slug": "ro-drift-boats"
+    }
+  ]
+}

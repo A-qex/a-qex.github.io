@@ -1,0 +1,13 @@
+{
+  "id": 14166,
+  "name": "COTTON GIN SMOKERS",
+  "slug": "cotton-gin-smokers",
+  "logo": "logos/cotton-gin-smokers.svg",
+  "models": [
+    {
+      "id": 38273,
+      "name": "Cotton Gin Smokers",
+      "slug": "cotton-gin-smokers"
+    }
+  ]
+}

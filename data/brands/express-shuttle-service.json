@@ -1,0 +1,13 @@
+{
+  "id": 886,
+  "name": "EXPRESS SHUTTLE SERVICE",
+  "slug": "express-shuttle-service",
+  "logo": "logos/express-shuttle-service.svg",
+  "models": [
+    {
+      "id": 4061,
+      "name": "Express Shuttle Service",
+      "slug": "express-shuttle-service"
+    }
+  ]
+}

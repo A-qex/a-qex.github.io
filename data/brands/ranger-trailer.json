@@ -1,0 +1,13 @@
+{
+  "id": 11234,
+  "name": "RANGER TRAILER",
+  "slug": "ranger-trailer",
+  "logo": "logos/ranger-trailer.svg",
+  "models": [
+    {
+      "id": 29251,
+      "name": "Ranger Trailer",
+      "slug": "ranger-trailer"
+    }
+  ]
+}

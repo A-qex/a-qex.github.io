@@ -1,0 +1,23 @@
+{
+  "id": 7866,
+  "name": "PRO-TEC",
+  "slug": "pro-tec",
+  "logo": "logos/pro-tec.svg",
+  "models": [
+    {
+      "id": 6383,
+      "name": "Pro-Tech",
+      "slug": "pro-tech"
+    },
+    {
+      "id": 21078,
+      "name": "Open Trailer",
+      "slug": "open-trailer"
+    },
+    {
+      "id": 21081,
+      "name": "Enclosed Trailer",
+      "slug": "enclosed-trailer"
+    }
+  ]
+}

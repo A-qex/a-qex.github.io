@@ -1,0 +1,23 @@
+{
+  "id": 12908,
+  "name": "PATRIOT SPECIALTY RV",
+  "slug": "patriot-specialty-rv",
+  "logo": "logos/patriot-specialty-rv.svg",
+  "models": [
+    {
+      "id": 33947,
+      "name": "Country View",
+      "slug": "country-view"
+    },
+    {
+      "id": 33948,
+      "name": "Wrangler",
+      "slug": "wrangler"
+    },
+    {
+      "id": 35660,
+      "name": "PSRV",
+      "slug": "psrv"
+    }
+  ]
+}

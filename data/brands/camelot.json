@@ -1,0 +1,13 @@
+{
+  "id": 13028,
+  "name": "CAMELOT",
+  "slug": "camelot",
+  "logo": "logos/camelot.svg",
+  "models": [
+    {
+      "id": 34312,
+      "name": "Model A",
+      "slug": "model-a"
+    }
+  ]
+}

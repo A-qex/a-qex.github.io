@@ -1,0 +1,18 @@
+{
+  "id": 10061,
+  "name": "TRACKABOUT OFF ROAD CAMPERS",
+  "slug": "trackabout-off-road-campers",
+  "logo": "logos/trackabout-off-road-campers.svg",
+  "models": [
+    {
+      "id": 26008,
+      "name": "Safari Explorer",
+      "slug": "safari-explorer"
+    },
+    {
+      "id": 26009,
+      "name": "Safari Extenda",
+      "slug": "safari-extenda"
+    }
+  ]
+}

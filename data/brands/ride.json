@@ -1,0 +1,638 @@
+{
+  "id": 12552,
+  "name": "RIDE",
+  "slug": "ride",
+  "logo": "logos/ride.svg",
+  "models": [
+    {
+      "id": 3823,
+      "name": "Country Pride Trailers",
+      "slug": "country-pride-trailers"
+    },
+    {
+      "id": 4714,
+      "name": "Easyrider Motorcycle Company",
+      "slug": "easyrider-motorcycle-company"
+    },
+    {
+      "id": 4738,
+      "name": "Easyrider Motorcycle company trailers",
+      "slug": "easyrider-motorcycle-company-trailers"
+    },
+    {
+      "id": 5888,
+      "name": "HI-Ride Manufacturing",
+      "slug": "hi-ride-manufacturing"
+    },
+    {
+      "id": 7285,
+      "name": "Rods & Rides By TD, LLC",
+      "slug": "rods-rides-by-td-llc"
+    },
+    {
+      "id": 7803,
+      "name": "Twisted Ridez",
+      "slug": "twisted-ridez"
+    },
+    {
+      "id": 7890,
+      "name": "TRIDELTA SYSTEMS, L.L.C.",
+      "slug": "tridelta-systems-l-l-c"
+    },
+    {
+      "id": 8062,
+      "name": "Stiletto Rides",
+      "slug": "stiletto-rides"
+    },
+    {
+      "id": 8683,
+      "name": "Sureride Trailer Manufacturing",
+      "slug": "sureride-trailer-manufacturing"
+    },
+    {
+      "id": 11256,
+      "name": "RC Components",
+      "slug": "rc-components"
+    },
+    {
+      "id": 11257,
+      "name": "War Eagle",
+      "slug": "war-eagle"
+    },
+    {
+      "id": 11258,
+      "name": "Santee",
+      "slug": "santee"
+    },
+    {
+      "id": 11259,
+      "name": "National",
+      "slug": "national"
+    },
+    {
+      "id": 11260,
+      "name": "Rolling Thunder",
+      "slug": "rolling-thunder"
+    },
+    {
+      "id": 11261,
+      "name": "Paughco",
+      "slug": "paughco"
+    },
+    {
+      "id": 11262,
+      "name": "Pro One",
+      "slug": "pro-one"
+    },
+    {
+      "id": 11263,
+      "name": "Wildcat Engineering",
+      "slug": "wildcat-engineering"
+    },
+    {
+      "id": 11264,
+      "name": "Craft Tech",
+      "slug": "craft-tech"
+    },
+    {
+      "id": 11265,
+      "name": "Frame Works",
+      "slug": "frame-works"
+    },
+    {
+      "id": 11266,
+      "name": "Ultima",
+      "slug": "ultima"
+    },
+    {
+      "id": 11267,
+      "name": "Deviant Design",
+      "slug": "deviant-design"
+    },
+    {
+      "id": 11268,
+      "name": "Ultra Custom Coach",
+      "slug": "ultra-custom-coach"
+    },
+    {
+      "id": 11269,
+      "name": "Pro Street",
+      "slug": "pro-street"
+    },
+    {
+      "id": 11270,
+      "name": "Brighton",
+      "slug": "brighton"
+    },
+    {
+      "id": 11271,
+      "name": "Convington Cycle City",
+      "slug": "convington-cycle-city"
+    },
+    {
+      "id": 14366,
+      "name": "Joyride",
+      "slug": "joyride"
+    },
+    {
+      "id": 15654,
+      "name": "M-25",
+      "slug": "m-25"
+    },
+    {
+      "id": 18405,
+      "name": "MCBRIDE TRAILERS INC.",
+      "slug": "mcbride-trailers-inc"
+    },
+    {
+      "id": 19286,
+      "name": "American Pride",
+      "slug": "american-pride"
+    },
+    {
+      "id": 20499,
+      "name": "Southern Pride Distributing, LLC",
+      "slug": "southern-pride-distributing-llc"
+    },
+    {
+      "id": 20774,
+      "name": "Hampton Amusement Rides LLC",
+      "slug": "hampton-amusement-rides-llc"
+    },
+    {
+      "id": 22623,
+      "name": "Trident Trailers",
+      "slug": "trident-trailers"
+    },
+    {
+      "id": 22634,
+      "name": "HL50 series",
+      "slug": "hl50-series"
+    },
+    {
+      "id": 22635,
+      "name": "HL100 series",
+      "slug": "hl100-series"
+    },
+    {
+      "id": 22636,
+      "name": "HL125 series",
+      "slug": "hl125-series"
+    },
+    {
+      "id": 22637,
+      "name": "HL150 series",
+      "slug": "hl150-series"
+    },
+    {
+      "id": 22638,
+      "name": "HL250 series",
+      "slug": "hl250-series"
+    },
+    {
+      "id": 22639,
+      "name": "HL80 series",
+      "slug": "hl80-series"
+    },
+    {
+      "id": 22640,
+      "name": "HL90 series",
+      "slug": "hl90-series"
+    },
+    {
+      "id": 22641,
+      "name": "HL110 series",
+      "slug": "hl110-series"
+    },
+    {
+      "id": 22642,
+      "name": "HL200 series",
+      "slug": "hl200-series"
+    },
+    {
+      "id": 22966,
+      "name": "Park N' Ride Trailers",
+      "slug": "park-n-ride-trailers"
+    },
+    {
+      "id": 23409,
+      "name": "Lagasse Rides",
+      "slug": "lagasse-rides"
+    },
+    {
+      "id": 23532,
+      "name": "C.C. Rider Trailer Co.",
+      "slug": "c-c-rider-trailer-co"
+    },
+    {
+      "id": 23646,
+      "name": "Safe-Ride Trailers Inc.",
+      "slug": "safe-ride-trailers-inc"
+    },
+    {
+      "id": 23910,
+      "name": "Astroliner",
+      "slug": "astroliner"
+    },
+    {
+      "id": 23911,
+      "name": "Boomerang",
+      "slug": "boomerang"
+    },
+    {
+      "id": 23912,
+      "name": "Clatterpillar",
+      "slug": "clatterpillar"
+    },
+    {
+      "id": 23913,
+      "name": "Go-Gator",
+      "slug": "go-gator"
+    },
+    {
+      "id": 23914,
+      "name": "Clown Around",
+      "slug": "clown-around"
+    },
+    {
+      "id": 23915,
+      "name": "Ferris Wheel",
+      "slug": "ferris-wheel"
+    },
+    {
+      "id": 23916,
+      "name": "Gravitron",
+      "slug": "gravitron"
+    },
+    {
+      "id": 23917,
+      "name": "Double Kid Ride",
+      "slug": "double-kid-ride"
+    },
+    {
+      "id": 23918,
+      "name": "Sooper Jet",
+      "slug": "sooper-jet"
+    },
+    {
+      "id": 23919,
+      "name": "Rock-O-Plane",
+      "slug": "rock-o-plane"
+    },
+    {
+      "id": 23920,
+      "name": "London Fog",
+      "slug": "london-fog"
+    },
+    {
+      "id": 23921,
+      "name": "Magic Carpet",
+      "slug": "magic-carpet"
+    },
+    {
+      "id": 23922,
+      "name": "Roll-O-Plane",
+      "slug": "roll-o-plane"
+    },
+    {
+      "id": 23923,
+      "name": "Merry-Go-Round",
+      "slug": "merry-go-round"
+    },
+    {
+      "id": 23924,
+      "name": "Raiders",
+      "slug": "raiders"
+    },
+    {
+      "id": 23925,
+      "name": "Sizzler",
+      "slug": "sizzler"
+    },
+    {
+      "id": 23926,
+      "name": "Sky Train",
+      "slug": "sky-train"
+    },
+    {
+      "id": 23927,
+      "name": "Tilt-A-Whirl",
+      "slug": "tilt-a-whirl"
+    },
+    {
+      "id": 23928,
+      "name": "Octopus",
+      "slug": "octopus"
+    },
+    {
+      "id": 25543,
+      "name": "E100",
+      "slug": "e100"
+    },
+    {
+      "id": 25544,
+      "name": "E200",
+      "slug": "e200"
+    },
+    {
+      "id": 25545,
+      "name": "E300",
+      "slug": "e300"
+    },
+    {
+      "id": 25546,
+      "name": "E400",
+      "slug": "e400"
+    },
+    {
+      "id": 25547,
+      "name": "E500",
+      "slug": "e500"
+    },
+    {
+      "id": 25548,
+      "name": "E600",
+      "slug": "e600"
+    },
+    {
+      "id": 25549,
+      "name": "E700",
+      "slug": "e700"
+    },
+    {
+      "id": 25550,
+      "name": "E800",
+      "slug": "e800"
+    },
+    {
+      "id": 25551,
+      "name": "E900",
+      "slug": "e900"
+    },
+    {
+      "id": 25552,
+      "name": "H100",
+      "slug": "h100"
+    },
+    {
+      "id": 25553,
+      "name": "H200",
+      "slug": "h200"
+    },
+    {
+      "id": 25554,
+      "name": "H300",
+      "slug": "h300"
+    },
+    {
+      "id": 25555,
+      "name": "H400",
+      "slug": "h400"
+    },
+    {
+      "id": 25556,
+      "name": "H500",
+      "slug": "h500"
+    },
+    {
+      "id": 25557,
+      "name": "H600",
+      "slug": "h600"
+    },
+    {
+      "id": 26245,
+      "name": "Texas Pride Trailers",
+      "slug": "texas-pride-trailers"
+    },
+    {
+      "id": 26734,
+      "name": "Boulder Electroride",
+      "slug": "boulder-electroride"
+    },
+    {
+      "id": 26790,
+      "name": "Tram Trailing Unit",
+      "slug": "tram-trailing-unit"
+    },
+    {
+      "id": 27218,
+      "name": "Floatride Trailers",
+      "slug": "floatride-trailers"
+    },
+    {
+      "id": 27990,
+      "name": "Retro Ride Teardrop",
+      "slug": "retro-ride-teardrop"
+    },
+    {
+      "id": 28374,
+      "name": "RIDE ON RIDE OFF",
+      "slug": "ride-on-ride-off"
+    },
+    {
+      "id": 29191,
+      "name": "TRIDENT PEDAL",
+      "slug": "trident-pedal"
+    },
+    {
+      "id": 29621,
+      "name": "American Pride Trailers",
+      "slug": "american-pride-trailers"
+    },
+    {
+      "id": 31161,
+      "name": "B3000X",
+      "slug": "b3000x"
+    },
+    {
+      "id": 32551,
+      "name": "JOY RIDE EV",
+      "slug": "joy-ride-ev"
+    },
+    {
+      "id": 32600,
+      "name": "BN Series",
+      "slug": "bn-series"
+    },
+    {
+      "id": 32847,
+      "name": "K7M",
+      "slug": "k7m"
+    },
+    {
+      "id": 32848,
+      "name": "K7MER",
+      "slug": "k7mer"
+    },
+    {
+      "id": 32849,
+      "name": "K8M",
+      "slug": "k8m"
+    },
+    {
+      "id": 32850,
+      "name": "K9M",
+      "slug": "k9m"
+    },
+    {
+      "id": 32851,
+      "name": "K9MD",
+      "slug": "k9md"
+    },
+    {
+      "id": 32852,
+      "name": "K11M",
+      "slug": "k11m"
+    },
+    {
+      "id": 32853,
+      "name": "C8M",
+      "slug": "c8m"
+    },
+    {
+      "id": 32854,
+      "name": "C8MS",
+      "slug": "c8ms"
+    },
+    {
+      "id": 32855,
+      "name": "C10M",
+      "slug": "c10m"
+    },
+    {
+      "id": 32856,
+      "name": "C10MS",
+      "slug": "c10ms"
+    },
+    {
+      "id": 32857,
+      "name": "Achiever",
+      "slug": "achiever"
+    },
+    {
+      "id": 32858,
+      "name": "Creator",
+      "slug": "creator"
+    },
+    {
+      "id": 32859,
+      "name": "Dreamer",
+      "slug": "dreamer"
+    },
+    {
+      "id": 33210,
+      "name": "River Rider",
+      "slug": "river-rider"
+    },
+    {
+      "id": 33470,
+      "name": "RetroRide",
+      "slug": "retroride"
+    },
+    {
+      "id": 34893,
+      "name": "Emperor",
+      "slug": "emperor"
+    },
+    {
+      "id": 34915,
+      "name": "275RLS",
+      "slug": "275rls"
+    },
+    {
+      "id": 34916,
+      "name": "290RLS",
+      "slug": "290rls"
+    },
+    {
+      "id": 34917,
+      "name": "312BHS",
+      "slug": "312bhs"
+    },
+    {
+      "id": 34918,
+      "name": "313RLS",
+      "slug": "313rls"
+    },
+    {
+      "id": 35454,
+      "name": "Pro-S",
+      "slug": "pro-s"
+    },
+    {
+      "id": 35455,
+      "name": "Pro-SS",
+      "slug": "pro-ss"
+    },
+    {
+      "id": 35456,
+      "name": "Pro-SR",
+      "slug": "pro-sr"
+    },
+    {
+      "id": 35457,
+      "name": "Mini",
+      "slug": "mini"
+    },
+    {
+      "id": 35458,
+      "name": "Pro-SX",
+      "slug": "pro-sx"
+    },
+    {
+      "id": 35459,
+      "name": "Ventura",
+      "slug": "ventura"
+    },
+    {
+      "id": 37887,
+      "name": "8TT",
+      "slug": "8tt"
+    },
+    {
+      "id": 37888,
+      "name": "8Y",
+      "slug": "8y"
+    },
+    {
+      "id": 37889,
+      "name": "6F/6R",
+      "slug": "6f-6r"
+    },
+    {
+      "id": 37890,
+      "name": "8R",
+      "slug": "8r"
+    },
+    {
+      "id": 38064,
+      "name": "Ventura X",
+      "slug": "ventura-x"
+    },
+    {
+      "id": 38065,
+      "name": "Mini R",
+      "slug": "mini-r"
+    },
+    {
+      "id": 38066,
+      "name": "Micro",
+      "slug": "micro"
+    },
+    {
+      "id": 38067,
+      "name": "DJ",
+      "slug": "dj"
+    },
+    {
+      "id": 38068,
+      "name": "DJR",
+      "slug": "djr"
+    },
+    {
+      "id": 38069,
+      "name": "50",
+      "slug": "50"
+    }
+  ]
+}

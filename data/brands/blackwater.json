@@ -1,0 +1,33 @@
+{
+  "id": 6473,
+  "name": "BLACKWATER",
+  "slug": "blackwater",
+  "logo": "logos/blackwater.svg",
+  "models": [
+    {
+      "id": 17779,
+      "name": "Malibu",
+      "slug": "malibu"
+    },
+    {
+      "id": 17780,
+      "name": "Cordova",
+      "slug": "cordova"
+    },
+    {
+      "id": 17781,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 22083,
+      "name": "Blackwater Target Systems Trailer",
+      "slug": "blackwater-target-systems-trailer"
+    },
+    {
+      "id": 23755,
+      "name": "Blackwater Ironworks, LLC",
+      "slug": "blackwater-ironworks-llc"
+    }
+  ]
+}

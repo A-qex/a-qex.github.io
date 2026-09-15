@@ -1,0 +1,18 @@
+{
+  "id": 5364,
+  "name": "USA TRAILER MANUFACTURER",
+  "slug": "usa-trailer-manufacturer",
+  "logo": "logos/usa-trailer-manufacturer.svg",
+  "models": [
+    {
+      "id": 13752,
+      "name": "Highway Bleacher",
+      "slug": "highway-bleacher"
+    },
+    {
+      "id": 32430,
+      "name": "USA TRAILERS",
+      "slug": "usa-trailers"
+    }
+  ]
+}

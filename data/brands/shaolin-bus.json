@@ -1,0 +1,13 @@
+{
+  "id": 13402,
+  "name": "SHAOLIN BUS",
+  "slug": "shaolin-bus",
+  "logo": "logos/shaolin-bus.svg",
+  "models": [
+    {
+      "id": 35517,
+      "name": "US01",
+      "slug": "us01"
+    }
+  ]
+}

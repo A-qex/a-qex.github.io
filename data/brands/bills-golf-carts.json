@@ -1,0 +1,13 @@
+{
+  "id": 6386,
+  "name": "BILLS GOLF CARTS",
+  "slug": "bills-golf-carts",
+  "logo": "logos/bills-golf-carts.svg",
+  "models": [
+    {
+      "id": 17633,
+      "name": "Bills Golf Carts",
+      "slug": "bills-golf-carts"
+    }
+  ]
+}

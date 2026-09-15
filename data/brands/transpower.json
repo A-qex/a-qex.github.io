@@ -1,0 +1,33 @@
+{
+  "id": 3674,
+  "name": "TRANSPOWER",
+  "slug": "transpower",
+  "logo": "logos/transpower.svg",
+  "models": [
+    {
+      "id": 8074,
+      "name": "ElecTruck",
+      "slug": "electruck"
+    },
+    {
+      "id": 26544,
+      "name": "ElecTruck ER",
+      "slug": "electruck-er"
+    },
+    {
+      "id": 27194,
+      "name": "OT",
+      "slug": "ot"
+    },
+    {
+      "id": 27195,
+      "name": "OS",
+      "slug": "os"
+    },
+    {
+      "id": 27196,
+      "name": "OB",
+      "slug": "ob"
+    }
+  ]
+}

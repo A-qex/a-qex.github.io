@@ -1,0 +1,498 @@
+{
+  "id": 11313,
+  "name": "ECO",
+  "slug": "eco",
+  "logo": "logos/eco.svg",
+  "models": [
+    {
+      "id": 2869,
+      "name": "Champion Telecom",
+      "slug": "champion-telecom"
+    },
+    {
+      "id": 4774,
+      "name": "Eco Motor Company",
+      "slug": "eco-motor-company"
+    },
+    {
+      "id": 4776,
+      "name": "Ecojohn, INC",
+      "slug": "ecojohn-inc"
+    },
+    {
+      "id": 4780,
+      "name": "Econoline Trailer, INC",
+      "slug": "econoline-trailer-inc"
+    },
+    {
+      "id": 4803,
+      "name": "Eco-Fueler Corporation",
+      "slug": "eco-fueler-corporation"
+    },
+    {
+      "id": 4808,
+      "name": "Ecotrek Camper",
+      "slug": "ecotrek-camper"
+    },
+    {
+      "id": 5987,
+      "name": "NEW PECO INC.",
+      "slug": "new-peco-inc"
+    },
+    {
+      "id": 9162,
+      "name": "Scecond Trunk Trailers, Inc.",
+      "slug": "scecond-trunk-trailers-inc"
+    },
+    {
+      "id": 9208,
+      "name": "Stagecoach Trailers",
+      "slug": "stagecoach-trailers"
+    },
+    {
+      "id": 9863,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 10562,
+      "name": "Economy Drilling Solutions",
+      "slug": "economy-drilling-solutions"
+    },
+    {
+      "id": 13017,
+      "name": "Ecosse Moto Works, Inc.",
+      "slug": "ecosse-moto-works-inc"
+    },
+    {
+      "id": 14989,
+      "name": "Z100",
+      "slug": "z100"
+    },
+    {
+      "id": 14990,
+      "name": "Z110",
+      "slug": "z110"
+    },
+    {
+      "id": 14991,
+      "name": "Z220",
+      "slug": "z220"
+    },
+    {
+      "id": 14992,
+      "name": "Z220T",
+      "slug": "z220t"
+    },
+    {
+      "id": 14993,
+      "name": "Z230T",
+      "slug": "z230t"
+    },
+    {
+      "id": 14994,
+      "name": "Z120TA",
+      "slug": "z120ta"
+    },
+    {
+      "id": 15385,
+      "name": "Snapper Equipment Distributors Inc",
+      "slug": "snapper-equipment-distributors-inc"
+    },
+    {
+      "id": 18100,
+      "name": "Parkmodel",
+      "slug": "parkmodel"
+    },
+    {
+      "id": 18101,
+      "name": "Modular",
+      "slug": "modular"
+    },
+    {
+      "id": 18234,
+      "name": "ECONOBOY CORPORATION",
+      "slug": "econoboy-corporation"
+    },
+    {
+      "id": 18348,
+      "name": "STAGECOACH INDUSTRIES INC",
+      "slug": "stagecoach-industries-inc"
+    },
+    {
+      "id": 20302,
+      "name": "Dump Trailer",
+      "slug": "dump-trailer"
+    },
+    {
+      "id": 20303,
+      "name": "Walking Floor Trailer",
+      "slug": "walking-floor-trailer"
+    },
+    {
+      "id": 20304,
+      "name": "Ejector Trailer",
+      "slug": "ejector-trailer"
+    },
+    {
+      "id": 20305,
+      "name": "Chassis Trailer",
+      "slug": "chassis-trailer"
+    },
+    {
+      "id": 20306,
+      "name": "Roll-Off Trailer",
+      "slug": "roll-off-trailer"
+    },
+    {
+      "id": 21945,
+      "name": "Auto Decor Matane Inc.",
+      "slug": "auto-decor-matane-inc"
+    },
+    {
+      "id": 22863,
+      "name": "Machineco LLC",
+      "slug": "machineco-llc"
+    },
+    {
+      "id": 22975,
+      "name": "Heco Mfg.",
+      "slug": "heco-mfg"
+    },
+    {
+      "id": 23113,
+      "name": "Sterling Corporation dba HomeCorp, Inc.",
+      "slug": "sterling-corporation-dba-homecorp-inc"
+    },
+    {
+      "id": 23424,
+      "name": "CECO Equipment Inc.",
+      "slug": "ceco-equipment-inc"
+    },
+    {
+      "id": 24317,
+      "name": "Econo-Trailer",
+      "slug": "econo-trailer"
+    },
+    {
+      "id": 24399,
+      "name": "Z340T",
+      "slug": "z340t"
+    },
+    {
+      "id": 24400,
+      "name": "Z335T",
+      "slug": "z335t"
+    },
+    {
+      "id": 24401,
+      "name": "Z435T",
+      "slug": "z435t"
+    },
+    {
+      "id": 24402,
+      "name": "Z450T",
+      "slug": "z450t"
+    },
+    {
+      "id": 25561,
+      "name": "EcomAutomotive",
+      "slug": "ecomautomotive"
+    },
+    {
+      "id": 27032,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 27081,
+      "name": "Eco Sense",
+      "slug": "eco-sense"
+    },
+    {
+      "id": 27386,
+      "name": "Reconnect",
+      "slug": "reconnect"
+    },
+    {
+      "id": 27567,
+      "name": "RECONVIEW",
+      "slug": "reconview"
+    },
+    {
+      "id": 28569,
+      "name": "GLOBALECO",
+      "slug": "globaleco"
+    },
+    {
+      "id": 29373,
+      "name": "ECO",
+      "slug": "eco"
+    },
+    {
+      "id": 29394,
+      "name": "ECO2 CFT Trailers",
+      "slug": "eco2-cft-trailers"
+    },
+    {
+      "id": 30186,
+      "name": "A&R Economy Cargo Trailers",
+      "slug": "a-r-economy-cargo-trailers"
+    },
+    {
+      "id": 30414,
+      "name": "Eco-Cart",
+      "slug": "eco-cart"
+    },
+    {
+      "id": 30845,
+      "name": "SECOND WIND TRAILERS LLC",
+      "slug": "second-wind-trailers-llc"
+    },
+    {
+      "id": 30947,
+      "name": "ET",
+      "slug": "et"
+    },
+    {
+      "id": 30949,
+      "name": "E",
+      "slug": "e"
+    },
+    {
+      "id": 30951,
+      "name": "EH",
+      "slug": "eh"
+    },
+    {
+      "id": 31417,
+      "name": "X",
+      "slug": "x"
+    },
+    {
+      "id": 31483,
+      "name": "X2",
+      "slug": "x2"
+    },
+    {
+      "id": 31711,
+      "name": "J1",
+      "slug": "j1"
+    },
+    {
+      "id": 31712,
+      "name": "J1-C",
+      "slug": "j1-c"
+    },
+    {
+      "id": 31713,
+      "name": "J1-D",
+      "slug": "j1-d"
+    },
+    {
+      "id": 31731,
+      "name": "J2",
+      "slug": "j2"
+    },
+    {
+      "id": 31732,
+      "name": "J2-C",
+      "slug": "j2-c"
+    },
+    {
+      "id": 31733,
+      "name": "J2-D",
+      "slug": "j2-d"
+    },
+    {
+      "id": 31734,
+      "name": "J2-P",
+      "slug": "j2-p"
+    },
+    {
+      "id": 31877,
+      "name": "Veeco",
+      "slug": "veeco"
+    },
+    {
+      "id": 31880,
+      "name": "RT",
+      "slug": "rt"
+    },
+    {
+      "id": 31883,
+      "name": "LT",
+      "slug": "lt"
+    },
+    {
+      "id": 32130,
+      "name": "Self Propelled Electric Trailer",
+      "slug": "self-propelled-electric-trailer"
+    },
+    {
+      "id": 32232,
+      "name": "Eco-Cart",
+      "slug": "eco-cart"
+    },
+    {
+      "id": 32597,
+      "name": "BN Series",
+      "slug": "bn-series"
+    },
+    {
+      "id": 32598,
+      "name": "BN Series",
+      "slug": "bn-series"
+    },
+    {
+      "id": 32675,
+      "name": "HB1",
+      "slug": "hb1"
+    },
+    {
+      "id": 32682,
+      "name": "B01",
+      "slug": "b01"
+    },
+    {
+      "id": 32688,
+      "name": "C06",
+      "slug": "c06"
+    },
+    {
+      "id": 32695,
+      "name": "NC05",
+      "slug": "nc05"
+    },
+    {
+      "id": 32702,
+      "name": "NC09",
+      "slug": "nc09"
+    },
+    {
+      "id": 32709,
+      "name": "HR7",
+      "slug": "hr7"
+    },
+    {
+      "id": 32716,
+      "name": "HS1",
+      "slug": "hs1"
+    },
+    {
+      "id": 32723,
+      "name": "Q01",
+      "slug": "q01"
+    },
+    {
+      "id": 32730,
+      "name": "Q05",
+      "slug": "q05"
+    },
+    {
+      "id": 32737,
+      "name": "KH01",
+      "slug": "kh01"
+    },
+    {
+      "id": 32744,
+      "name": "HS6",
+      "slug": "hs6"
+    },
+    {
+      "id": 32751,
+      "name": "MH3",
+      "slug": "mh3"
+    },
+    {
+      "id": 32758,
+      "name": "HR4",
+      "slug": "hr4"
+    },
+    {
+      "id": 32765,
+      "name": "HR2",
+      "slug": "hr2"
+    },
+    {
+      "id": 32772,
+      "name": "HR9",
+      "slug": "hr9"
+    },
+    {
+      "id": 32779,
+      "name": "HS2",
+      "slug": "hs2"
+    },
+    {
+      "id": 32786,
+      "name": "HT5",
+      "slug": "ht5"
+    },
+    {
+      "id": 32793,
+      "name": "HR8",
+      "slug": "hr8"
+    },
+    {
+      "id": 32800,
+      "name": "HR10",
+      "slug": "hr10"
+    },
+    {
+      "id": 32807,
+      "name": "MH6",
+      "slug": "mh6"
+    },
+    {
+      "id": 32814,
+      "name": "MX06",
+      "slug": "mx06"
+    },
+    {
+      "id": 32821,
+      "name": "MX09",
+      "slug": "mx09"
+    },
+    {
+      "id": 32828,
+      "name": "MX10",
+      "slug": "mx10"
+    },
+    {
+      "id": 33122,
+      "name": "ECOCAMPOR",
+      "slug": "ecocampor"
+    },
+    {
+      "id": 33860,
+      "name": "MARINECOASTALGROUP",
+      "slug": "marinecoastalgroup"
+    },
+    {
+      "id": 35198,
+      "name": "ECO",
+      "slug": "eco"
+    },
+    {
+      "id": 36893,
+      "name": "DeeCo Trailers",
+      "slug": "deeco-trailers"
+    },
+    {
+      "id": 36983,
+      "name": "Diamond Eco Solutions",
+      "slug": "diamond-eco-solutions"
+    },
+    {
+      "id": 37864,
+      "name": "Ecocruise",
+      "slug": "ecocruise"
+    },
+    {
+      "id": 37885,
+      "name": "Ecomander",
+      "slug": "ecomander"
+    }
+  ]
+}

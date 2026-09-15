@@ -1,0 +1,13 @@
+{
+  "id": 3513,
+  "name": "TWISTERCITY CYCLE WORKS",
+  "slug": "twistercity-cycle-works",
+  "logo": "logos/twistercity-cycle-works.svg",
+  "models": [
+    {
+      "id": 7859,
+      "name": "Twistercity Cycle Works",
+      "slug": "twistercity-cycle-works"
+    }
+  ]
+}

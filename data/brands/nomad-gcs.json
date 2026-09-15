@@ -1,0 +1,13 @@
+{
+  "id": 2416,
+  "name": "NOMAD GCS",
+  "slug": "nomad-gcs",
+  "logo": "logos/nomad-gcs.svg",
+  "models": [
+    {
+      "id": 6203,
+      "name": "Nomad GCS",
+      "slug": "nomad-gcs"
+    }
+  ]
+}

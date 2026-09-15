@@ -1,0 +1,78 @@
+{
+  "id": 10761,
+  "name": "TTS",
+  "slug": "tts",
+  "logo": "logos/tts.svg",
+  "models": [
+    {
+      "id": 6775,
+      "name": "Pitts Trailers",
+      "slug": "pitts-trailers"
+    },
+    {
+      "id": 10966,
+      "name": "MTTS",
+      "slug": "mtts"
+    },
+    {
+      "id": 15320,
+      "name": "Park Model",
+      "slug": "park-model"
+    },
+    {
+      "id": 22946,
+      "name": "Pittsburgh Motorcycle Works",
+      "slug": "pittsburgh-motorcycle-works"
+    },
+    {
+      "id": 23166,
+      "name": "Scottsman Manufacturing Co., Inc.",
+      "slug": "scottsman-manufacturing-co-inc"
+    },
+    {
+      "id": 23883,
+      "name": "Walk-in Van",
+      "slug": "walk-in-van"
+    },
+    {
+      "id": 27014,
+      "name": "Truck Chassis",
+      "slug": "truck-chassis"
+    },
+    {
+      "id": 27015,
+      "name": "Motorhome",
+      "slug": "motorhome"
+    },
+    {
+      "id": 27016,
+      "name": "Bus Chassis",
+      "slug": "bus-chassis"
+    },
+    {
+      "id": 28221,
+      "name": "TTS",
+      "slug": "tts"
+    },
+    {
+      "id": 28345,
+      "name": "TTS Offroad",
+      "slug": "tts-offroad"
+    },
+    {
+      "id": 31361,
+      "name": "US281TTS",
+      "slug": "us281tts"
+    },
+    {
+      "id": 35337,
+      "name": "TTS Trailers",
+      "slug": "tts-trailers"
+    },
+    {
+      "id": 38041,
+      "name": "Wattsup",
+      "slug": "wattsup"
+    }
+  ]
+}

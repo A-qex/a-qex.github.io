@@ -1,0 +1,13 @@
+{
+  "id": 12330,
+  "name": "ECOSTREAM",
+  "slug": "ecostream",
+  "logo": "logos/ecostream.svg",
+  "models": [
+    {
+      "id": 32130,
+      "name": "Self Propelled Electric Trailer",
+      "slug": "self-propelled-electric-trailer"
+    }
+  ]
+}

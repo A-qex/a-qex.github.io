@@ -1,0 +1,23 @@
+{
+  "id": 13764,
+  "name": "YANZHIMEI",
+  "slug": "yanzhimei",
+  "logo": "logos/yanzhimei.svg",
+  "models": [
+    {
+      "id": 36859,
+      "name": "YZM-FT",
+      "slug": "yzm-ft"
+    },
+    {
+      "id": 36860,
+      "name": "YZM-FC",
+      "slug": "yzm-fc"
+    },
+    {
+      "id": 36861,
+      "name": "YZM-TT",
+      "slug": "yzm-tt"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9630,
+  "name": "EDRIFT",
+  "slug": "edrift",
+  "logo": "logos/edrift.svg",
+  "models": [
+    {
+      "id": 24154,
+      "name": "eDrift",
+      "slug": "edrift"
+    }
+  ]
+}

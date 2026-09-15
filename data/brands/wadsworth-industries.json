@@ -1,0 +1,13 @@
+{
+  "id": 3530,
+  "name": "WADSWORTH INDUSTRIES",
+  "slug": "wadsworth-industries",
+  "logo": "logos/wadsworth-industries.svg",
+  "models": [
+    {
+      "id": 7888,
+      "name": "Wadsworth Industries",
+      "slug": "wadsworth-industries"
+    }
+  ]
+}

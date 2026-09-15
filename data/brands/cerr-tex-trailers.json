@@ -1,0 +1,13 @@
+{
+  "id": 11152,
+  "name": "CERR-TEX TRAILERS",
+  "slug": "cerr-tex-trailers",
+  "logo": "logos/cerr-tex-trailers.svg",
+  "models": [
+    {
+      "id": 29088,
+      "name": "CERR-TEX TRAILERS",
+      "slug": "cerr-tex-trailers"
+    }
+  ]
+}

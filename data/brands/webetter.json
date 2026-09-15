@@ -1,0 +1,13 @@
+{
+  "id": 11316,
+  "name": "WEBETTER",
+  "slug": "webetter",
+  "logo": "logos/webetter.svg",
+  "models": [
+    {
+      "id": 29376,
+      "name": "WEBETTER",
+      "slug": "webetter"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10870,
+  "name": "BRYLAMON",
+  "slug": "brylamon",
+  "logo": "logos/brylamon.svg",
+  "models": [
+    {
+      "id": 28430,
+      "name": "Brylamon",
+      "slug": "brylamon"
+    }
+  ]
+}

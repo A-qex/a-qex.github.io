@@ -1,0 +1,13 @@
+{
+  "id": 3036,
+  "name": "CUSTOM CYCLE STUDIO LLC",
+  "slug": "custom-cycle-studio-llc",
+  "logo": "logos/custom-cycle-studio-llc.svg",
+  "models": [
+    {
+      "id": 7059,
+      "name": "Custom Cycle Studio LLC Chopper",
+      "slug": "custom-cycle-studio-llc-chopper"
+    }
+  ]
+}

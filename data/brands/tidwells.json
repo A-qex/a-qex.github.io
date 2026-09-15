@@ -1,0 +1,13 @@
+{
+  "id": 10874,
+  "name": "TIDWELLS",
+  "slug": "tidwells",
+  "logo": "logos/tidwells.svg",
+  "models": [
+    {
+      "id": 28445,
+      "name": "TIDWELLS",
+      "slug": "tidwells"
+    }
+  ]
+}

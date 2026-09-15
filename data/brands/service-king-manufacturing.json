@@ -1,0 +1,23 @@
+{
+  "id": 3209,
+  "name": "SERVICE KING MANUFACTURING",
+  "slug": "service-king-manufacturing",
+  "logo": "logos/service-king-manufacturing.svg",
+  "models": [
+    {
+      "id": 7311,
+      "name": "Workover Rig",
+      "slug": "workover-rig"
+    },
+    {
+      "id": 7312,
+      "name": "Drilling Rig",
+      "slug": "drilling-rig"
+    },
+    {
+      "id": 7313,
+      "name": "Trailer Rig",
+      "slug": "trailer-rig"
+    }
+  ]
+}

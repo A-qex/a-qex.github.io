@@ -1,0 +1,13 @@
+{
+  "id": 14054,
+  "name": "BEST GOLF CARS",
+  "slug": "best-golf-cars",
+  "logo": "logos/best-golf-cars.svg",
+  "models": [
+    {
+      "id": 37854,
+      "name": "Best Golf Cars",
+      "slug": "best-golf-cars"
+    }
+  ]
+}

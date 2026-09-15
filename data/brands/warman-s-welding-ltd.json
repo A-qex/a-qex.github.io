@@ -1,0 +1,13 @@
+{
+  "id": 5263,
+  "name": "WARMAN'S WELDING LTD",
+  "slug": "warman-s-welding-ltd",
+  "logo": "logos/warman-s-welding-ltd.svg",
+  "models": [
+    {
+      "id": 13337,
+      "name": "Warman's Welding LTD",
+      "slug": "warman-s-welding-ltd"
+    }
+  ]
+}

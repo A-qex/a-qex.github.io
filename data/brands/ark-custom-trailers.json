@@ -1,0 +1,13 @@
+{
+  "id": 7338,
+  "name": "ARK CUSTOM TRAILERS",
+  "slug": "ark-custom-trailers",
+  "logo": "logos/ark-custom-trailers.svg",
+  "models": [
+    {
+      "id": 19681,
+      "name": "Ark Custom Trailers",
+      "slug": "ark-custom-trailers"
+    }
+  ]
+}

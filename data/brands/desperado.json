@@ -1,0 +1,103 @@
+{
+  "id": 4192,
+  "name": "DESPERADO",
+  "slug": "desperado",
+  "logo": "logos/desperado.svg",
+  "models": [
+    {
+      "id": 8950,
+      "name": "Jeff Nicklus Desperado Motorcycles LLC",
+      "slug": "jeff-nicklus-desperado-motorcycles-llc"
+    },
+    {
+      "id": 16222,
+      "name": "Gun Runner",
+      "slug": "gun-runner"
+    },
+    {
+      "id": 16223,
+      "name": "Road Dog",
+      "slug": "road-dog"
+    },
+    {
+      "id": 16224,
+      "name": "Posse",
+      "slug": "posse"
+    },
+    {
+      "id": 16225,
+      "name": "Smuggler",
+      "slug": "smuggler"
+    },
+    {
+      "id": 16226,
+      "name": "Assassin",
+      "slug": "assassin"
+    },
+    {
+      "id": 16227,
+      "name": "DOC",
+      "slug": "doc"
+    },
+    {
+      "id": 26422,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 26424,
+      "name": "Signature Series",
+      "slug": "signature-series"
+    },
+    {
+      "id": 26425,
+      "name": "Limited Series",
+      "slug": "limited-series"
+    },
+    {
+      "id": 26426,
+      "name": "Sport Bike",
+      "slug": "sport-bike"
+    },
+    {
+      "id": 26427,
+      "name": "Hangman",
+      "slug": "hangman"
+    },
+    {
+      "id": 26428,
+      "name": "Fugitive",
+      "slug": "fugitive"
+    },
+    {
+      "id": 26429,
+      "name": "Tripod",
+      "slug": "tripod"
+    },
+    {
+      "id": 26430,
+      "name": "Shootist",
+      "slug": "shootist"
+    },
+    {
+      "id": 26431,
+      "name": "Pale Rider",
+      "slug": "pale-rider"
+    },
+    {
+      "id": 26432,
+      "name": "Retaliation",
+      "slug": "retaliation"
+    },
+    {
+      "id": 26433,
+      "name": "Unforgiven",
+      "slug": "unforgiven"
+    },
+    {
+      "id": 26434,
+      "name": "Pistolero",
+      "slug": "pistolero"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": 4162,
+  "name": "OLDSMOBILE",
+  "slug": "oldsmobile",
+  "logo": "logos/oldsmobile.svg",
+  "models": [
+    {
+      "id": 8920,
+      "name": "Bravada",
+      "slug": "bravada"
+    },
+    {
+      "id": 8921,
+      "name": "Silhouette",
+      "slug": "silhouette"
+    },
+    {
+      "id": 8955,
+      "name": "Alero",
+      "slug": "alero"
+    },
+    {
+      "id": 8957,
+      "name": "Aurora",
+      "slug": "aurora"
+    },
+    {
+      "id": 8988,
+      "name": "Intrigue",
+      "slug": "intrigue"
+    },
+    {
+      "id": 9065,
+      "name": "Regency",
+      "slug": "regency"
+    },
+    {
+      "id": 9066,
+      "name": "Eighty Eight (88)",
+      "slug": "eighty-eight-88"
+    },
+    {
+      "id": 9067,
+      "name": "LSS",
+      "slug": "lss"
+    },
+    {
+      "id": 9068,
+      "name": "Cutlass",
+      "slug": "cutlass"
+    },
+    {
+      "id": 9089,
+      "name": "Achieva",
+      "slug": "achieva"
+    },
+    {
+      "id": 9096,
+      "name": "Cutlass Supreme",
+      "slug": "cutlass-supreme"
+    },
+    {
+      "id": 14175,
+      "name": "Ninety Eight (98)",
+      "slug": "ninety-eight-98"
+    },
+    {
+      "id": 14176,
+      "name": "Custom Cruiser",
+      "slug": "custom-cruiser"
+    },
+    {
+      "id": 14181,
+      "name": "Toronado",
+      "slug": "toronado"
+    },
+    {
+      "id": 14341,
+      "name": "Cutlass Calais",
+      "slug": "cutlass-calais"
+    },
+    {
+      "id": 14473,
+      "name": "Firenza",
+      "slug": "firenza"
+    },
+    {
+      "id": 14550,
+      "name": "Omega",
+      "slug": "omega"
+    },
+    {
+      "id": 14552,
+      "name": "Cutlass Ciera",
+      "slug": "cutlass-ciera"
+    },
+    {
+      "id": 14553,
+      "name": "Delta 88",
+      "slug": "delta-88"
+    },
+    {
+      "id": 14561,
+      "name": "Cutlass Cruiser",
+      "slug": "cutlass-cruiser"
+    },
+    {
+      "id": 22444,
+      "name": "Cutlass Salon",
+      "slug": "cutlass-salon"
+    }
+  ]
+}

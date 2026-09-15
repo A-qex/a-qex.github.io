@@ -1,0 +1,13 @@
+{
+  "id": 5121,
+  "name": "SHELLER-GLOBE CORPORATION",
+  "slug": "sheller-globe-corporation",
+  "logo": "logos/sheller-globe-corporation.svg",
+  "models": [
+    {
+      "id": 12814,
+      "name": "Sheller-Globe Corporation",
+      "slug": "sheller-globe-corporation"
+    }
+  ]
+}

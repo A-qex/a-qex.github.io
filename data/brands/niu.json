@@ -1,0 +1,223 @@
+{
+  "id": 9898,
+  "name": "NIU",
+  "slug": "niu",
+  "logo": "logos/niu.svg",
+  "models": [
+    {
+      "id": 9930,
+      "name": "Titanium Trailer MFG. LLC",
+      "slug": "titanium-trailer-mfg-llc"
+    },
+    {
+      "id": 21563,
+      "name": "Millennium Motorcycle Corporation",
+      "slug": "millennium-motorcycle-corporation"
+    },
+    {
+      "id": 21656,
+      "name": "Millennium Manufacturing",
+      "slug": "millennium-manufacturing"
+    },
+    {
+      "id": 25178,
+      "name": "New Millennium Builders/Curbside Concessions",
+      "slug": "new-millennium-builders-curbside-concessions"
+    },
+    {
+      "id": 25450,
+      "name": "N Lite",
+      "slug": "n-lite"
+    },
+    {
+      "id": 25451,
+      "name": "N Sport",
+      "slug": "n-sport"
+    },
+    {
+      "id": 25452,
+      "name": "N Pro",
+      "slug": "n-pro"
+    },
+    {
+      "id": 25453,
+      "name": "N - GT",
+      "slug": "n-gt"
+    },
+    {
+      "id": 25454,
+      "name": "N Sharing",
+      "slug": "n-sharing"
+    },
+    {
+      "id": 25455,
+      "name": "N Cargo",
+      "slug": "n-cargo"
+    },
+    {
+      "id": 25456,
+      "name": "M+ Lite",
+      "slug": "m-lite"
+    },
+    {
+      "id": 25457,
+      "name": "M+ Sport",
+      "slug": "m-sport"
+    },
+    {
+      "id": 25458,
+      "name": "U Pro",
+      "slug": "u-pro"
+    },
+    {
+      "id": 25459,
+      "name": "UM",
+      "slug": "um"
+    },
+    {
+      "id": 27204,
+      "name": "High Floor Suburban",
+      "slug": "high-floor-suburban"
+    },
+    {
+      "id": 27205,
+      "name": "Low Floor Suburban",
+      "slug": "low-floor-suburban"
+    },
+    {
+      "id": 27206,
+      "name": "High Floor Transit",
+      "slug": "high-floor-transit"
+    },
+    {
+      "id": 27207,
+      "name": "Low Floor Transit",
+      "slug": "low-floor-transit"
+    },
+    {
+      "id": 27687,
+      "name": "UQi",
+      "slug": "uqi"
+    },
+    {
+      "id": 27688,
+      "name": "MQi",
+      "slug": "mqi"
+    },
+    {
+      "id": 27693,
+      "name": "NQi",
+      "slug": "nqi"
+    },
+    {
+      "id": 29245,
+      "name": "RQi",
+      "slug": "rqi"
+    },
+    {
+      "id": 29529,
+      "name": "Titanium Cargo Trailers",
+      "slug": "titanium-cargo-trailers"
+    },
+    {
+      "id": 32299,
+      "name": "XQi3",
+      "slug": "xqi3"
+    },
+    {
+      "id": 33471,
+      "name": "F650",
+      "slug": "f650"
+    },
+    {
+      "id": 34631,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 34638,
+      "name": "V6",
+      "slug": "v6"
+    },
+    {
+      "id": 34644,
+      "name": "CP",
+      "slug": "cp"
+    },
+    {
+      "id": 34649,
+      "name": "Yale",
+      "slug": "yale"
+    },
+    {
+      "id": 34655,
+      "name": "Swagger",
+      "slug": "swagger"
+    },
+    {
+      "id": 34661,
+      "name": "Bumblebee",
+      "slug": "bumblebee"
+    },
+    {
+      "id": 34667,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 34673,
+      "name": "TSL",
+      "slug": "tsl"
+    },
+    {
+      "id": 34679,
+      "name": "CP4P MAX2",
+      "slug": "cp4p-max2"
+    },
+    {
+      "id": 34685,
+      "name": "HM",
+      "slug": "hm"
+    },
+    {
+      "id": 34691,
+      "name": "V8",
+      "slug": "v8"
+    },
+    {
+      "id": 34697,
+      "name": "JSQ1",
+      "slug": "jsq1"
+    },
+    {
+      "id": 35545,
+      "name": "UT",
+      "slug": "ut"
+    },
+    {
+      "id": 35546,
+      "name": "UT Pro",
+      "slug": "ut-pro"
+    },
+    {
+      "id": 35547,
+      "name": "UT Max",
+      "slug": "ut-max"
+    },
+    {
+      "id": 35548,
+      "name": "GT-L",
+      "slug": "gt-l"
+    },
+    {
+      "id": 35549,
+      "name": "GT",
+      "slug": "gt"
+    },
+    {
+      "id": 38156,
+      "name": "Titanium Caravans",
+      "slug": "titanium-caravans"
+    }
+  ]
+}

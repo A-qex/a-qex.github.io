@@ -1,0 +1,13 @@
+{
+  "id": 13274,
+  "name": "ALL HAUL TRAILERS",
+  "slug": "all-haul-trailers",
+  "logo": "logos/all-haul-trailers.svg",
+  "models": [
+    {
+      "id": 35225,
+      "name": "All Haul Trailers",
+      "slug": "all-haul-trailers"
+    }
+  ]
+}

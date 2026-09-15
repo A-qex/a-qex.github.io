@@ -1,0 +1,28 @@
+{
+  "id": 7703,
+  "name": "VENTO",
+  "slug": "vento",
+  "logo": "logos/vento.svg",
+  "models": [
+    {
+      "id": 8939,
+      "name": "Limo",
+      "slug": "limo"
+    },
+    {
+      "id": 20259,
+      "name": "Rolls Royce",
+      "slug": "rolls-royce"
+    },
+    {
+      "id": 20260,
+      "name": "Model T",
+      "slug": "model-t"
+    },
+    {
+      "id": 20700,
+      "name": "Vento",
+      "slug": "vento"
+    }
+  ]
+}

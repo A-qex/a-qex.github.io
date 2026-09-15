@@ -1,0 +1,13 @@
+{
+  "id": 5919,
+  "name": "SUNSHINE STAINLESS TANK & EQUIP",
+  "slug": "sunshine-stainless-tank-equip",
+  "logo": "logos/sunshine-stainless-tank-equip.svg",
+  "models": [
+    {
+      "id": 15395,
+      "name": "Sunshine Stainless Tank",
+      "slug": "sunshine-stainless-tank"
+    }
+  ]
+}

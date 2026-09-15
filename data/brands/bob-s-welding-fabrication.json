@@ -1,0 +1,13 @@
+{
+  "id": 6741,
+  "name": "BOB'S WELDING & FABRICATION",
+  "slug": "bob-s-welding-fabrication",
+  "logo": "logos/bob-s-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 18159,
+      "name": "BOB'S WELDING & FABRICATION",
+      "slug": "bob-s-welding-fabrication"
+    }
+  ]
+}

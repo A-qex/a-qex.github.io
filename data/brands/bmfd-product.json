@@ -1,0 +1,13 @@
+{
+  "id": 11474,
+  "name": "BMFD PRODUCT",
+  "slug": "bmfd-product",
+  "logo": "logos/bmfd-product.svg",
+  "models": [
+    {
+      "id": 29685,
+      "name": "BMFD Product",
+      "slug": "bmfd-product"
+    }
+  ]
+}

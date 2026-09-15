@@ -1,0 +1,13 @@
+{
+  "id": 11293,
+  "name": "BULL CREEK",
+  "slug": "bull-creek",
+  "logo": "logos/bull-creek.svg",
+  "models": [
+    {
+      "id": 29340,
+      "name": "BULL CREEK",
+      "slug": "bull-creek"
+    }
+  ]
+}

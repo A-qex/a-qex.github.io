@@ -1,0 +1,13 @@
+{
+  "id": 14108,
+  "name": "RDTRAILER",
+  "slug": "rdtrailer",
+  "logo": "logos/rdtrailer.svg",
+  "models": [
+    {
+      "id": 37992,
+      "name": "RDTrailer",
+      "slug": "rdtrailer"
+    }
+  ]
+}

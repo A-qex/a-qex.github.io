@@ -1,0 +1,13 @@
+{
+  "id": 3189,
+  "name": "ROLLING BOAT",
+  "slug": "rolling-boat",
+  "logo": "logos/rolling-boat.svg",
+  "models": [
+    {
+      "id": 7290,
+      "name": "Rolling Boat, Inc.",
+      "slug": "rolling-boat-inc"
+    }
+  ]
+}

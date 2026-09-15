@@ -1,0 +1,43 @@
+{
+  "id": 11713,
+  "name": "ZZKNOWN",
+  "slug": "zzknown",
+  "logo": "logos/zzknown.svg",
+  "models": [
+    {
+      "id": 30283,
+      "name": "APE",
+      "slug": "ape"
+    },
+    {
+      "id": 30284,
+      "name": "LAMBRO",
+      "slug": "lambro"
+    },
+    {
+      "id": 30285,
+      "name": "VESPA",
+      "slug": "vespa"
+    },
+    {
+      "id": 30286,
+      "name": "FR",
+      "slug": "fr"
+    },
+    {
+      "id": 30287,
+      "name": "KWQ",
+      "slug": "kwq"
+    },
+    {
+      "id": 30288,
+      "name": "HL",
+      "slug": "hl"
+    },
+    {
+      "id": 30289,
+      "name": "KN",
+      "slug": "kn"
+    }
+  ]
+}

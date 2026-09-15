@@ -1,0 +1,13 @@
+{
+  "id": 13461,
+  "name": "AVENIR",
+  "slug": "avenir",
+  "logo": "logos/avenir.svg",
+  "models": [
+    {
+      "id": 35741,
+      "name": "Avenir",
+      "slug": "avenir"
+    }
+  ]
+}

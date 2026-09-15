@@ -1,0 +1,18 @@
+{
+  "id": 11211,
+  "name": "ACELA, INC",
+  "slug": "acela-inc",
+  "logo": "logos/acela-inc.svg",
+  "models": [
+    {
+      "id": 29212,
+      "name": "ACELA, INC",
+      "slug": "acela-inc"
+    },
+    {
+      "id": 38255,
+      "name": "Monterra II",
+      "slug": "monterra-ii"
+    }
+  ]
+}

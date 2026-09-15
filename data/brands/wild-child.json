@@ -1,0 +1,13 @@
+{
+  "id": 8805,
+  "name": "WILD CHILD",
+  "slug": "wild-child",
+  "logo": "logos/wild-child.svg",
+  "models": [
+    {
+      "id": 22903,
+      "name": "Wild Child",
+      "slug": "wild-child"
+    }
+  ]
+}

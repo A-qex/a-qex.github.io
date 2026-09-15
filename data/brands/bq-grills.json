@@ -1,0 +1,13 @@
+{
+  "id": 1582,
+  "name": "BQ GRILLS",
+  "slug": "bq-grills",
+  "logo": "logos/bq-grills.svg",
+  "models": [
+    {
+      "id": 5683,
+      "name": "BQ Grills",
+      "slug": "bq-grills"
+    }
+  ]
+}

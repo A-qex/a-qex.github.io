@@ -1,0 +1,13 @@
+{
+  "id": 6002,
+  "name": "BUSHMAN",
+  "slug": "bushman",
+  "logo": "logos/bushman.svg",
+  "models": [
+    {
+      "id": 15752,
+      "name": "Bushman Distribution Inc",
+      "slug": "bushman-distribution-inc"
+    }
+  ]
+}

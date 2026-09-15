@@ -1,0 +1,13 @@
+{
+  "id": 12903,
+  "name": "TMG TRAILER",
+  "slug": "tmg-trailer",
+  "logo": "logos/tmg-trailer.svg",
+  "models": [
+    {
+      "id": 33937,
+      "name": "TMG Trailer",
+      "slug": "tmg-trailer"
+    }
+  ]
+}

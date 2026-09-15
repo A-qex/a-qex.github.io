@@ -1,0 +1,13 @@
+{
+  "id": 12224,
+  "name": "CNJ",
+  "slug": "cnj",
+  "logo": "logos/cnj.svg",
+  "models": [
+    {
+      "id": 31861,
+      "name": "CNJ",
+      "slug": "cnj"
+    }
+  ]
+}

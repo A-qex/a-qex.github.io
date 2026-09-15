@@ -1,0 +1,13 @@
+{
+  "id": 7688,
+  "name": "SIE, INC",
+  "slug": "sie-inc",
+  "logo": "logos/sie-inc.svg",
+  "models": [
+    {
+      "id": 20685,
+      "name": "Mast Trailer",
+      "slug": "mast-trailer"
+    }
+  ]
+}

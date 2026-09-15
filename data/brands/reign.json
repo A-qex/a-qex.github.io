@@ -1,0 +1,18 @@
+{
+  "id": 13148,
+  "name": "REIGN",
+  "slug": "reign",
+  "logo": "logos/reign.svg",
+  "models": [
+    {
+      "id": 34859,
+      "name": "Reign",
+      "slug": "reign"
+    },
+    {
+      "id": 35092,
+      "name": "Foreign Export",
+      "slug": "foreign-export"
+    }
+  ]
+}

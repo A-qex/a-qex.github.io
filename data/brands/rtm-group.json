@@ -1,0 +1,13 @@
+{
+  "id": 3133,
+  "name": "RTM GROUP",
+  "slug": "rtm-group",
+  "logo": "logos/rtm-group.svg",
+  "models": [
+    {
+      "id": 7221,
+      "name": "RTM Group",
+      "slug": "rtm-group"
+    }
+  ]
+}

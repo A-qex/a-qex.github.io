@@ -1,0 +1,13 @@
+{
+  "id": 10506,
+  "name": "NEWSMITH TRAILERS",
+  "slug": "newsmith-trailers",
+  "logo": "logos/newsmith-trailers.svg",
+  "models": [
+    {
+      "id": 27646,
+      "name": "Newsmith Trailers",
+      "slug": "newsmith-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12468,
+  "name": "DAMON MOTORS",
+  "slug": "damon-motors",
+  "logo": "logos/damon-motors.svg",
+  "models": [
+    {
+      "id": 32482,
+      "name": "HyperSport",
+      "slug": "hypersport"
+    }
+  ]
+}

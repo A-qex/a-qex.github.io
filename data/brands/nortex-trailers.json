@@ -1,0 +1,13 @@
+{
+  "id": 9968,
+  "name": "NORTEX TRAILERS",
+  "slug": "nortex-trailers",
+  "logo": "logos/nortex-trailers.svg",
+  "models": [
+    {
+      "id": 25769,
+      "name": "NorTex Trailers",
+      "slug": "nortex-trailers"
+    }
+  ]
+}

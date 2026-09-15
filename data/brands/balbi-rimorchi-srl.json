@@ -1,0 +1,13 @@
+{
+  "id": 9042,
+  "name": "BALBI RIMORCHI SRL",
+  "slug": "balbi-rimorchi-srl",
+  "logo": "logos/balbi-rimorchi-srl.svg",
+  "models": [
+    {
+      "id": 23185,
+      "name": "Balbi Rimorchi Srl",
+      "slug": "balbi-rimorchi-srl"
+    }
+  ]
+}

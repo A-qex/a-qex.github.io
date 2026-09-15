@@ -1,0 +1,13 @@
+{
+  "id": 9854,
+  "name": "ESCAPADE CAMPER",
+  "slug": "escapade-camper",
+  "logo": "logos/escapade-camper.svg",
+  "models": [
+    {
+      "id": 25366,
+      "name": "Escapade Camper",
+      "slug": "escapade-camper"
+    }
+  ]
+}

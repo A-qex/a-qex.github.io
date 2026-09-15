@@ -1,0 +1,13 @@
+{
+  "id": 4218,
+  "name": "PAMLICO TRAILERS",
+  "slug": "pamlico-trailers",
+  "logo": "logos/pamlico-trailers.svg",
+  "models": [
+    {
+      "id": 8983,
+      "name": "PAMLICO TRAILERS",
+      "slug": "pamlico-trailers"
+    }
+  ]
+}

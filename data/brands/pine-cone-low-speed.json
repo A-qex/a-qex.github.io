@@ -1,0 +1,18 @@
+{
+  "id": 2787,
+  "name": "PINE CONE LOW SPEED",
+  "slug": "pine-cone-low-speed",
+  "logo": "logos/pine-cone-low-speed.svg",
+  "models": [
+    {
+      "id": 6714,
+      "name": "Roadster - 2 seater",
+      "slug": "roadster-2-seater"
+    },
+    {
+      "id": 6715,
+      "name": "Roadster - 4 seater",
+      "slug": "roadster-4-seater"
+    }
+  ]
+}

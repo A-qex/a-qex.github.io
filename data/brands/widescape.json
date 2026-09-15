@@ -1,0 +1,13 @@
+{
+  "id": 12513,
+  "name": "WIDESCAPE",
+  "slug": "widescape",
+  "logo": "logos/widescape.svg",
+  "models": [
+    {
+      "id": 32623,
+      "name": "WS250",
+      "slug": "ws250"
+    }
+  ]
+}

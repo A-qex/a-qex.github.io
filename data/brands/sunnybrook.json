@@ -1,0 +1,23 @@
+{
+  "id": 13549,
+  "name": "SUNNYBROOK",
+  "slug": "sunnybrook",
+  "logo": "logos/sunnybrook.svg",
+  "models": [
+    {
+      "id": 2847,
+      "name": "Raven",
+      "slug": "raven"
+    },
+    {
+      "id": 36078,
+      "name": "Sunset Creek",
+      "slug": "sunset-creek"
+    },
+    {
+      "id": 36079,
+      "name": "Remington",
+      "slug": "remington"
+    }
+  ]
+}

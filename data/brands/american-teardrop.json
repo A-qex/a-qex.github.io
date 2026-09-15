@@ -1,0 +1,13 @@
+{
+  "id": 751,
+  "name": "AMERICAN TEARDROP",
+  "slug": "american-teardrop",
+  "logo": "logos/american-teardrop.svg",
+  "models": [
+    {
+      "id": 3915,
+      "name": "American Teardrop",
+      "slug": "american-teardrop"
+    }
+  ]
+}

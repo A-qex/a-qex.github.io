@@ -1,0 +1,13 @@
+{
+  "id": 11402,
+  "name": "REMORQUES SAVAGE",
+  "slug": "remorques-savage",
+  "logo": "logos/remorques-savage.svg",
+  "models": [
+    {
+      "id": 29527,
+      "name": "Remorques Savage",
+      "slug": "remorques-savage"
+    }
+  ]
+}

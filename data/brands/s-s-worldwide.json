@@ -1,0 +1,13 @@
+{
+  "id": 3262,
+  "name": "S&S WORLDWIDE",
+  "slug": "s-s-worldwide",
+  "logo": "logos/s-s-worldwide.svg",
+  "models": [
+    {
+      "id": 7400,
+      "name": "S&S Worldwide",
+      "slug": "s-s-worldwide"
+    }
+  ]
+}

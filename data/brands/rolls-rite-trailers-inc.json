@@ -1,0 +1,13 @@
+{
+  "id": 6238,
+  "name": "ROLLS RITE TRAILERS INC",
+  "slug": "rolls-rite-trailers-inc",
+  "logo": "logos/rolls-rite-trailers-inc.svg",
+  "models": [
+    {
+      "id": 17305,
+      "name": "Rolls Rite Trailers Inc",
+      "slug": "rolls-rite-trailers-inc"
+    }
+  ]
+}

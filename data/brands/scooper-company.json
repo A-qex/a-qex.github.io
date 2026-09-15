@@ -1,0 +1,13 @@
+{
+  "id": 11158,
+  "name": "SCOOPER COMPANY",
+  "slug": "scooper-company",
+  "logo": "logos/scooper-company.svg",
+  "models": [
+    {
+      "id": 29109,
+      "name": "Scooper Company",
+      "slug": "scooper-company"
+    }
+  ]
+}

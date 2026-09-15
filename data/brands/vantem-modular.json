@@ -1,0 +1,13 @@
+{
+  "id": 3365,
+  "name": "VANTEM MODULAR",
+  "slug": "vantem-modular",
+  "logo": "logos/vantem-modular.svg",
+  "models": [
+    {
+      "id": 7624,
+      "name": "Vantem Modular LLC",
+      "slug": "vantem-modular-llc"
+    }
+  ]
+}

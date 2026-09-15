@@ -1,0 +1,13 @@
+{
+  "id": 3069,
+  "name": "SUCKERPUNCH SALLYS",
+  "slug": "suckerpunch-sallys",
+  "logo": "logos/suckerpunch-sallys.svg",
+  "models": [
+    {
+      "id": 7091,
+      "name": "Suckerpunch Sallys",
+      "slug": "suckerpunch-sallys"
+    }
+  ]
+}

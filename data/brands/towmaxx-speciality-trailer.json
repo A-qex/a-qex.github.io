@@ -1,0 +1,13 @@
+{
+  "id": 4461,
+  "name": "TOWMAXX SPECIALITY TRAILER",
+  "slug": "towmaxx-speciality-trailer",
+  "logo": "logos/towmaxx-speciality-trailer.svg",
+  "models": [
+    {
+      "id": 9321,
+      "name": "Towmaxx Speciality Trailer Co.",
+      "slug": "towmaxx-speciality-trailer-co"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 13642,
+  "name": "VENU",
+  "slug": "venu",
+  "logo": "logos/venu.svg",
+  "models": [
+    {
+      "id": 30566,
+      "name": "Rog/Venu",
+      "slug": "rog-venu"
+    },
+    {
+      "id": 36399,
+      "name": "Venu",
+      "slug": "venu"
+    },
+    {
+      "id": 36841,
+      "name": "Venus Fab",
+      "slug": "venus-fab"
+    }
+  ]
+}

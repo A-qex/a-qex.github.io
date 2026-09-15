@@ -1,0 +1,13 @@
+{
+  "id": 3272,
+  "name": "TCS BAGGER CHASSIS",
+  "slug": "tcs-bagger-chassis",
+  "logo": "logos/tcs-bagger-chassis.svg",
+  "models": [
+    {
+      "id": 7410,
+      "name": "TCS Bagger Chassis",
+      "slug": "tcs-bagger-chassis"
+    }
+  ]
+}

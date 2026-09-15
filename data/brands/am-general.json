@@ -1,0 +1,13 @@
+{
+  "id": 606,
+  "name": "AM GENERAL",
+  "slug": "am-general",
+  "logo": "logos/am-general.svg",
+  "models": [
+    {
+      "id": 3667,
+      "name": "MV-1",
+      "slug": "mv-1"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3983,
+  "name": "C AND C TOOLING",
+  "slug": "c-and-c-tooling",
+  "logo": "logos/c-and-c-tooling.svg",
+  "models": [
+    {
+      "id": 8645,
+      "name": "C and C Tooling, Inc.",
+      "slug": "c-and-c-tooling-inc"
+    }
+  ]
+}

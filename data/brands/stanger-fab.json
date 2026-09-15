@@ -1,0 +1,13 @@
+{
+  "id": 13527,
+  "name": "STANGER FAB",
+  "slug": "stanger-fab",
+  "logo": "logos/stanger-fab.svg",
+  "models": [
+    {
+      "id": 36050,
+      "name": "Stanger Fab",
+      "slug": "stanger-fab"
+    }
+  ]
+}

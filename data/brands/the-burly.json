@@ -1,0 +1,13 @@
+{
+  "id": 11198,
+  "name": "THE BURLY",
+  "slug": "the-burly",
+  "logo": "logos/the-burly.svg",
+  "models": [
+    {
+      "id": 29199,
+      "name": "The Burly",
+      "slug": "the-burly"
+    }
+  ]
+}

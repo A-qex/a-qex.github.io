@@ -1,0 +1,13 @@
+{
+  "id": 8894,
+  "name": "EXCAVATION TECHNOLOGY CORPORATION",
+  "slug": "excavation-technology-corporation",
+  "logo": "logos/excavation-technology-corporation.svg",
+  "models": [
+    {
+      "id": 23001,
+      "name": "Excavation Technology Corporation",
+      "slug": "excavation-technology-corporation"
+    }
+  ]
+}

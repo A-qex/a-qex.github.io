@@ -1,0 +1,83 @@
+{
+  "id": 13795,
+  "name": "ONYX",
+  "slug": "onyx",
+  "logo": "logos/onyx.svg",
+  "models": [
+    {
+      "id": 27226,
+      "name": "ONYX",
+      "slug": "onyx"
+    },
+    {
+      "id": 27429,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 27430,
+      "name": "Small/Minibike",
+      "slug": "small-minibike"
+    },
+    {
+      "id": 27431,
+      "name": "Dual Sport",
+      "slug": "dual-sport"
+    },
+    {
+      "id": 27432,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 27433,
+      "name": "Touring/Sport Touring",
+      "slug": "touring-sport-touring"
+    },
+    {
+      "id": 27434,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 27435,
+      "name": "Cruising",
+      "slug": "cruising"
+    },
+    {
+      "id": 27436,
+      "name": "Dirt Bike",
+      "slug": "dirt-bike"
+    },
+    {
+      "id": 27437,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 27438,
+      "name": "Street/ProStreet",
+      "slug": "street-prostreet"
+    },
+    {
+      "id": 27439,
+      "name": "Moped/Mini-Bike",
+      "slug": "moped-mini-bike"
+    },
+    {
+      "id": 36960,
+      "name": "RCR",
+      "slug": "rcr"
+    },
+    {
+      "id": 36961,
+      "name": "CTY",
+      "slug": "cty"
+    },
+    {
+      "id": 36984,
+      "name": "RCR 80v",
+      "slug": "rcr-80v"
+    }
+  ]
+}

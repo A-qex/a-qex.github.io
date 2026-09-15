@@ -1,0 +1,13 @@
+{
+  "id": 880,
+  "name": "EWD CYCLES",
+  "slug": "ewd-cycles",
+  "logo": "logos/ewd-cycles.svg",
+  "models": [
+    {
+      "id": 4055,
+      "name": "EWD Cycles",
+      "slug": "ewd-cycles"
+    }
+  ]
+}

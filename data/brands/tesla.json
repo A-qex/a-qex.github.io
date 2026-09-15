@@ -1,0 +1,48 @@
+{
+  "id": 441,
+  "name": "TESLA",
+  "slug": "tesla",
+  "logo": "logos/tesla.svg",
+  "models": [
+    {
+      "id": 1685,
+      "name": "Model S",
+      "slug": "model-s"
+    },
+    {
+      "id": 2071,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 10199,
+      "name": "Model X",
+      "slug": "model-x"
+    },
+    {
+      "id": 17834,
+      "name": "Model 3",
+      "slug": "model-3"
+    },
+    {
+      "id": 27027,
+      "name": "Model Y",
+      "slug": "model-y"
+    },
+    {
+      "id": 30834,
+      "name": "Semi",
+      "slug": "semi"
+    },
+    {
+      "id": 33135,
+      "name": "Cybertruck",
+      "slug": "cybertruck"
+    },
+    {
+      "id": 38037,
+      "name": "Cybercab",
+      "slug": "cybercab"
+    }
+  ]
+}

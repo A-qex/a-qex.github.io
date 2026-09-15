@@ -1,0 +1,13 @@
+{
+  "id": 3121,
+  "name": "SUTTER MANUFACTURING",
+  "slug": "sutter-manufacturing",
+  "logo": "logos/sutter-manufacturing.svg",
+  "models": [
+    {
+      "id": 7205,
+      "name": "Sutter Manufacturing",
+      "slug": "sutter-manufacturing"
+    }
+  ]
+}

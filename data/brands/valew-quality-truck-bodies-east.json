@@ -1,0 +1,13 @@
+{
+  "id": 3784,
+  "name": "VALEW QUALITY TRUCK BODIES EAST",
+  "slug": "valew-quality-truck-bodies-east",
+  "logo": "logos/valew-quality-truck-bodies-east.svg",
+  "models": [
+    {
+      "id": 8290,
+      "name": "Valew Quality Truck Bodies East",
+      "slug": "valew-quality-truck-bodies-east"
+    }
+  ]
+}

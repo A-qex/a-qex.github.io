@@ -1,0 +1,63 @@
+{
+  "id": 10056,
+  "name": "AMC",
+  "slug": "amc",
+  "logo": "logos/amc.svg",
+  "models": [
+    {
+      "id": 5271,
+      "name": "Beamco",
+      "slug": "beamco"
+    },
+    {
+      "id": 5367,
+      "name": "Twamco Trailer",
+      "slug": "twamco-trailer"
+    },
+    {
+      "id": 6416,
+      "name": "JAMCO USA",
+      "slug": "jamco-usa"
+    },
+    {
+      "id": 9846,
+      "name": "Robert Allen Mowery Ramco LLC",
+      "slug": "robert-allen-mowery-ramco-llc"
+    },
+    {
+      "id": 17423,
+      "name": "TAMCO TRAILER CO",
+      "slug": "tamco-trailer-co"
+    },
+    {
+      "id": 21186,
+      "name": "Lamco Mfg and Distributing Company Inc",
+      "slug": "lamco-mfg-and-distributing-company-inc"
+    },
+    {
+      "id": 22294,
+      "name": "Jamco South Trailers Inc",
+      "slug": "jamco-south-trailers-inc"
+    },
+    {
+      "id": 22782,
+      "name": "KAMCO",
+      "slug": "kamco"
+    },
+    {
+      "id": 25994,
+      "name": "AMC",
+      "slug": "amc"
+    },
+    {
+      "id": 26173,
+      "name": "AMC APARATOS MECANICOS DE CALIDAD",
+      "slug": "amc-aparatos-mecanicos-de-calidad"
+    },
+    {
+      "id": 34745,
+      "name": "Jamco Trailers",
+      "slug": "jamco-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4442,
+  "name": "WORLD TRANSPORT AUTHORITY",
+  "slug": "world-transport-authority",
+  "logo": "logos/world-transport-authority.svg",
+  "models": [
+    {
+      "id": 9278,
+      "name": "World Transport Authority",
+      "slug": "world-transport-authority"
+    }
+  ]
+}

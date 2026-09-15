@@ -1,0 +1,13 @@
+{
+  "id": 7457,
+  "name": "EAGLE GENERAL CONTRACTORS, INC",
+  "slug": "eagle-general-contractors-inc",
+  "logo": "logos/eagle-general-contractors-inc.svg",
+  "models": [
+    {
+      "id": 19857,
+      "name": "Port -O-John Trailer",
+      "slug": "port-o-john-trailer"
+    }
+  ]
+}

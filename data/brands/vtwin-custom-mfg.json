@@ -1,0 +1,13 @@
+{
+  "id": 3450,
+  "name": "VTWIN CUSTOM MFG",
+  "slug": "vtwin-custom-mfg",
+  "logo": "logos/vtwin-custom-mfg.svg",
+  "models": [
+    {
+      "id": 7727,
+      "name": "Vtwin Custom MFG., LLC",
+      "slug": "vtwin-custom-mfg-llc"
+    }
+  ]
+}

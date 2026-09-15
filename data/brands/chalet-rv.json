@@ -1,0 +1,33 @@
+{
+  "id": 1774,
+  "name": "CHALET RV",
+  "slug": "chalet-rv",
+  "logo": "logos/chalet-rv.svg",
+  "models": [
+    {
+      "id": 5209,
+      "name": "Chalet RV",
+      "slug": "chalet-rv"
+    },
+    {
+      "id": 19556,
+      "name": "Chalet RV Manufacturing",
+      "slug": "chalet-rv-manufacturing"
+    },
+    {
+      "id": 21469,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 21470,
+      "name": "XL Series",
+      "slug": "xl-series"
+    },
+    {
+      "id": 21471,
+      "name": "Travel Trailer (Takena)",
+      "slug": "travel-trailer-takena"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4704,
+  "name": "TRADEWINDS POWER CORP",
+  "slug": "tradewinds-power-corp",
+  "logo": "logos/tradewinds-power-corp.svg",
+  "models": [
+    {
+      "id": 9969,
+      "name": "Tradewinds Power Corp",
+      "slug": "tradewinds-power-corp"
+    }
+  ]
+}

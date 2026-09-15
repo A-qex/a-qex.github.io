@@ -1,0 +1,13 @@
+{
+  "id": 4551,
+  "name": "QUIK MANUFACTURING DBA QMC",
+  "slug": "quik-manufacturing-dba-qmc",
+  "logo": "logos/quik-manufacturing-dba-qmc.svg",
+  "models": [
+    {
+      "id": 9652,
+      "name": "Quik Manufacturing DBA QMC",
+      "slug": "quik-manufacturing-dba-qmc"
+    }
+  ]
+}

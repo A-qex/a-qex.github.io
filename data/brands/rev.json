@@ -1,0 +1,243 @@
+{
+  "id": 12448,
+  "name": "REV",
+  "slug": "rev",
+  "logo": "logos/rev.svg",
+  "models": [
+    {
+      "id": 8906,
+      "name": "H3 Coach",
+      "slug": "h3-coach"
+    },
+    {
+      "id": 8907,
+      "name": "XL Coach",
+      "slug": "xl-coach"
+    },
+    {
+      "id": 8911,
+      "name": "XL2 Coach",
+      "slug": "xl2-coach"
+    },
+    {
+      "id": 8913,
+      "name": "X3 Coach (Passenger & Commuter)",
+      "slug": "x3-coach-passenger-commuter"
+    },
+    {
+      "id": 10575,
+      "name": "Forever Concession Trailers LLC",
+      "slug": "forever-concession-trailers-llc"
+    },
+    {
+      "id": 11160,
+      "name": "M6466",
+      "slug": "m6466"
+    },
+    {
+      "id": 13606,
+      "name": "X3 Passenger Coach",
+      "slug": "x3-passenger-coach"
+    },
+    {
+      "id": 13607,
+      "name": "X3 Commuter Coach",
+      "slug": "x3-commuter-coach"
+    },
+    {
+      "id": 15381,
+      "name": "Shreveport Rod Specialties",
+      "slug": "shreveport-rod-specialties"
+    },
+    {
+      "id": 15824,
+      "name": "Tag-A-Longs",
+      "slug": "tag-a-longs"
+    },
+    {
+      "id": 17681,
+      "name": "Revel 42",
+      "slug": "revel-42"
+    },
+    {
+      "id": 17907,
+      "name": "H3 Passenger Coach",
+      "slug": "h3-passenger-coach"
+    },
+    {
+      "id": 17909,
+      "name": "X3 Incomplete Passenger Coach",
+      "slug": "x3-incomplete-passenger-coach"
+    },
+    {
+      "id": 20619,
+      "name": "Revolution Cycle Company",
+      "slug": "revolution-cycle-company"
+    },
+    {
+      "id": 20626,
+      "name": "Race Trailers",
+      "slug": "race-trailers"
+    },
+    {
+      "id": 20627,
+      "name": "Utility Trailers",
+      "slug": "utility-trailers"
+    },
+    {
+      "id": 20628,
+      "name": "Recreational Trailers",
+      "slug": "recreational-trailers"
+    },
+    {
+      "id": 20629,
+      "name": "Race Stacker Trailers",
+      "slug": "race-stacker-trailers"
+    },
+    {
+      "id": 25888,
+      "name": "H3 Incomplete Passenger Coach",
+      "slug": "h3-incomplete-passenger-coach"
+    },
+    {
+      "id": 26046,
+      "name": "Forever",
+      "slug": "forever"
+    },
+    {
+      "id": 27477,
+      "name": "Cargo Trailers",
+      "slug": "cargo-trailers"
+    },
+    {
+      "id": 27478,
+      "name": "EG Trailers",
+      "slug": "eg-trailers"
+    },
+    {
+      "id": 27479,
+      "name": "Special Order Trailer",
+      "slug": "special-order-trailer"
+    },
+    {
+      "id": 27480,
+      "name": "Small Tilts",
+      "slug": "small-tilts"
+    },
+    {
+      "id": 27481,
+      "name": "Tag-a-Long Tilts",
+      "slug": "tag-a-long-tilts"
+    },
+    {
+      "id": 27482,
+      "name": "LBF",
+      "slug": "lbf"
+    },
+    {
+      "id": 27483,
+      "name": "LBS",
+      "slug": "lbs"
+    },
+    {
+      "id": 27484,
+      "name": "105A",
+      "slug": "105a"
+    },
+    {
+      "id": 28636,
+      "name": "X3 Converted Coach Shell",
+      "slug": "x3-converted-coach-shell"
+    },
+    {
+      "id": 28637,
+      "name": "XL Converted Coach Shell",
+      "slug": "xl-converted-coach-shell"
+    },
+    {
+      "id": 28638,
+      "name": "H3 Converted Coach Shell",
+      "slug": "h3-converted-coach-shell"
+    },
+    {
+      "id": 28639,
+      "name": "XL2 Converted Coach Shell",
+      "slug": "xl2-converted-coach-shell"
+    },
+    {
+      "id": 28642,
+      "name": "Astral XL",
+      "slug": "astral-xl"
+    },
+    {
+      "id": 28643,
+      "name": "Prevost XL",
+      "slug": "prevost-xl"
+    },
+    {
+      "id": 28644,
+      "name": "Motorhome Shell",
+      "slug": "motorhome-shell"
+    },
+    {
+      "id": 28645,
+      "name": "Bus Shell",
+      "slug": "bus-shell"
+    },
+    {
+      "id": 28910,
+      "name": "Revel Off Grid",
+      "slug": "revel-off-grid"
+    },
+    {
+      "id": 32416,
+      "name": "Rev",
+      "slug": "rev"
+    },
+    {
+      "id": 32533,
+      "name": "REVOLUTION BUILT",
+      "slug": "revolution-built"
+    },
+    {
+      "id": 33270,
+      "name": "FireVent",
+      "slug": "firevent"
+    },
+    {
+      "id": 34756,
+      "name": "RREV",
+      "slug": "rrev"
+    },
+    {
+      "id": 34888,
+      "name": "Revue",
+      "slug": "revue"
+    },
+    {
+      "id": 35397,
+      "name": "H3 Battery Electric Coach",
+      "slug": "h3-battery-electric-coach"
+    },
+    {
+      "id": 36017,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 36018,
+      "name": "M4",
+      "slug": "m4"
+    },
+    {
+      "id": 37234,
+      "name": "M6",
+      "slug": "m6"
+    },
+    {
+      "id": 37235,
+      "name": "M8",
+      "slug": "m8"
+    }
+  ]
+}

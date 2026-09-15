@@ -1,0 +1,13 @@
+{
+  "id": 9470,
+  "name": "SWEET WAY TRAILERS",
+  "slug": "sweet-way-trailers",
+  "logo": "logos/sweet-way-trailers.svg",
+  "models": [
+    {
+      "id": 23733,
+      "name": "Sweet Way Trailers",
+      "slug": "sweet-way-trailers"
+    }
+  ]
+}

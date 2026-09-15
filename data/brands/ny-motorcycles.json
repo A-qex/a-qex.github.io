@@ -1,0 +1,13 @@
+{
+  "id": 2423,
+  "name": "NY MOTORCYCLES",
+  "slug": "ny-motorcycles",
+  "logo": "logos/ny-motorcycles.svg",
+  "models": [
+    {
+      "id": 6224,
+      "name": "NY Motorcycle",
+      "slug": "ny-motorcycle"
+    }
+  ]
+}

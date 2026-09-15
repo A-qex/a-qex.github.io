@@ -1,0 +1,28 @@
+{
+  "id": 5050,
+  "name": "OTTAWA BRIMONT CORPORATION",
+  "slug": "ottawa-brimont-corporation",
+  "logo": "logos/ottawa-brimont-corporation.svg",
+  "models": [
+    {
+      "id": 12437,
+      "name": "Rapid Intervention Wildfire Vehicle",
+      "slug": "rapid-intervention-wildfire-vehicle"
+    },
+    {
+      "id": 12438,
+      "name": "Incomplete Vehicle",
+      "slug": "incomplete-vehicle"
+    },
+    {
+      "id": 26898,
+      "name": "Utility Vehicle",
+      "slug": "utility-vehicle"
+    },
+    {
+      "id": 26899,
+      "name": "Construction Vehicle",
+      "slug": "construction-vehicle"
+    }
+  ]
+}

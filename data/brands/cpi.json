@@ -1,0 +1,38 @@
+{
+  "id": 732,
+  "name": "CPI",
+  "slug": "cpi",
+  "logo": "logos/cpi.svg",
+  "models": [
+    {
+      "id": 3872,
+      "name": "VEER",
+      "slug": "veer"
+    },
+    {
+      "id": 15628,
+      "name": "CITY HOP",
+      "slug": "city-hop"
+    },
+    {
+      "id": 15629,
+      "name": "STYLE",
+      "slug": "style"
+    },
+    {
+      "id": 17665,
+      "name": "UM XPEED 50",
+      "slug": "um-xpeed-50"
+    },
+    {
+      "id": 17666,
+      "name": "UM ZYCLONE 50",
+      "slug": "um-zyclone-50"
+    },
+    {
+      "id": 20385,
+      "name": "CPI Motor Co",
+      "slug": "cpi-motor-co"
+    }
+  ]
+}

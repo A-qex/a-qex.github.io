@@ -1,0 +1,13 @@
+{
+  "id": 12126,
+  "name": "CHARACTERCARTS",
+  "slug": "charactercarts",
+  "logo": "logos/charactercarts.svg",
+  "models": [
+    {
+      "id": 31532,
+      "name": "CharacterCarts",
+      "slug": "charactercarts"
+    }
+  ]
+}

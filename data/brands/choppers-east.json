@@ -1,0 +1,13 @@
+{
+  "id": 1515,
+  "name": "CHOPPERS EAST",
+  "slug": "choppers-east",
+  "logo": "logos/choppers-east.svg",
+  "models": [
+    {
+      "id": 5050,
+      "name": "Choppers East",
+      "slug": "choppers-east"
+    }
+  ]
+}

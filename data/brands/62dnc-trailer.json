@@ -1,0 +1,13 @@
+{
+  "id": 13352,
+  "name": "62DNC TRAILER",
+  "slug": "62dnc-trailer",
+  "logo": "logos/62dnc-trailer.svg",
+  "models": [
+    {
+      "id": 35399,
+      "name": "62DNC Trailer",
+      "slug": "62dnc-trailer"
+    }
+  ]
+}

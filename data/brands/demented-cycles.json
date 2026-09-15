@@ -1,0 +1,13 @@
+{
+  "id": 4050,
+  "name": "DEMENTED CYCLES",
+  "slug": "demented-cycles",
+  "logo": "logos/demented-cycles.svg",
+  "models": [
+    {
+      "id": 8721,
+      "name": "Demented Cycles",
+      "slug": "demented-cycles"
+    }
+  ]
+}

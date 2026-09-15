@@ -1,0 +1,13 @@
+{
+  "id": 856,
+  "name": "DUSOLD CUSTOM CYCLES",
+  "slug": "dusold-custom-cycles",
+  "logo": "logos/dusold-custom-cycles.svg",
+  "models": [
+    {
+      "id": 4040,
+      "name": "Dusold Custom Cycles",
+      "slug": "dusold-custom-cycles"
+    }
+  ]
+}

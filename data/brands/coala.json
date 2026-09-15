@@ -1,0 +1,18 @@
+{
+  "id": 13349,
+  "name": "COALA",
+  "slug": "coala",
+  "logo": "logos/coala.svg",
+  "models": [
+    {
+      "id": 35394,
+      "name": "Coala",
+      "slug": "coala"
+    },
+    {
+      "id": 38074,
+      "name": "Cruzer",
+      "slug": "cruzer"
+    }
+  ]
+}

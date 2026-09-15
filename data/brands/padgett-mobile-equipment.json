@@ -1,0 +1,13 @@
+{
+  "id": 10427,
+  "name": "PADGETT MOBILE EQUIPMENT",
+  "slug": "padgett-mobile-equipment",
+  "logo": "logos/padgett-mobile-equipment.svg",
+  "models": [
+    {
+      "id": 27530,
+      "name": "Padgett Mobile Equipment",
+      "slug": "padgett-mobile-equipment"
+    }
+  ]
+}

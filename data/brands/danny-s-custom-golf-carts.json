@@ -1,0 +1,13 @@
+{
+  "id": 9969,
+  "name": "DANNY'S CUSTOM GOLF CARTS",
+  "slug": "danny-s-custom-golf-carts",
+  "logo": "logos/danny-s-custom-golf-carts.svg",
+  "models": [
+    {
+      "id": 25770,
+      "name": "Danny's Custom Golf Carts",
+      "slug": "danny-s-custom-golf-carts"
+    }
+  ]
+}

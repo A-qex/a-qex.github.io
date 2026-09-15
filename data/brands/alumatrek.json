@@ -1,0 +1,18 @@
+{
+  "id": 7214,
+  "name": "ALUMATREK",
+  "slug": "alumatrek",
+  "logo": "logos/alumatrek.svg",
+  "models": [
+    {
+      "id": 19521,
+      "name": "AlumaTrek",
+      "slug": "alumatrek"
+    },
+    {
+      "id": 34035,
+      "name": "AlumaTrek",
+      "slug": "alumatrek"
+    }
+  ]
+}

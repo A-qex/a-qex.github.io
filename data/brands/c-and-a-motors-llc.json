@@ -1,0 +1,18 @@
+{
+  "id": 10006,
+  "name": "C AND A MOTORS, LLC",
+  "slug": "c-and-a-motors-llc",
+  "logo": "logos/c-and-a-motors-llc.svg",
+  "models": [
+    {
+      "id": 25859,
+      "name": "Passenger",
+      "slug": "passenger"
+    },
+    {
+      "id": 26750,
+      "name": "Cargo",
+      "slug": "cargo"
+    }
+  ]
+}

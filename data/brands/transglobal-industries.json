@@ -1,0 +1,13 @@
+{
+  "id": 5947,
+  "name": "TRANSGLOBAL INDUSTRIES",
+  "slug": "transglobal-industries",
+  "logo": "logos/transglobal-industries.svg",
+  "models": [
+    {
+      "id": 15643,
+      "name": "Transglobal Industries",
+      "slug": "transglobal-industries"
+    }
+  ]
+}

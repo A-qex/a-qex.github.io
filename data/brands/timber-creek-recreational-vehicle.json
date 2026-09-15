@@ -1,0 +1,13 @@
+{
+  "id": 9105,
+  "name": "TIMBER CREEK RECREATIONAL VEHICLE",
+  "slug": "timber-creek-recreational-vehicle",
+  "logo": "logos/timber-creek-recreational-vehicle.svg",
+  "models": [
+    {
+      "id": 23338,
+      "name": "Timber Creek Recreational Vehicle",
+      "slug": "timber-creek-recreational-vehicle"
+    }
+  ]
+}

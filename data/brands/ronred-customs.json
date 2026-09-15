@@ -1,0 +1,13 @@
+{
+  "id": 3002,
+  "name": "RONRED CUSTOMS",
+  "slug": "ronred-customs",
+  "logo": "logos/ronred-customs.svg",
+  "models": [
+    {
+      "id": 7014,
+      "name": "Ronred Customs",
+      "slug": "ronred-customs"
+    }
+  ]
+}

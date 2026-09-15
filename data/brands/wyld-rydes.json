@@ -1,0 +1,13 @@
+{
+  "id": 4487,
+  "name": "WYLD RYDES",
+  "slug": "wyld-rydes",
+  "logo": "logos/wyld-rydes.svg",
+  "models": [
+    {
+      "id": 9440,
+      "name": "Wyld Rydes Inc.",
+      "slug": "wyld-rydes-inc"
+    }
+  ]
+}

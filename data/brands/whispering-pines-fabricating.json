@@ -1,0 +1,13 @@
+{
+  "id": 7220,
+  "name": "WHISPERING PINES FABRICATING",
+  "slug": "whispering-pines-fabricating",
+  "logo": "logos/whispering-pines-fabricating.svg",
+  "models": [
+    {
+      "id": 19526,
+      "name": "Whispering Pines Fabricating",
+      "slug": "whispering-pines-fabricating"
+    }
+  ]
+}

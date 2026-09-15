@@ -1,0 +1,13 @@
+{
+  "id": 958,
+  "name": "DRAGONTAIL TRAILERS",
+  "slug": "dragontail-trailers",
+  "logo": "logos/dragontail-trailers.svg",
+  "models": [
+    {
+      "id": 5619,
+      "name": "Dragontail Trailers",
+      "slug": "dragontail-trailers"
+    }
+  ]
+}

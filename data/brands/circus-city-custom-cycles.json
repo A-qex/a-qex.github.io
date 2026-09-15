@@ -1,0 +1,13 @@
+{
+  "id": 1647,
+  "name": "CIRCUS CITY CUSTOM CYCLES",
+  "slug": "circus-city-custom-cycles",
+  "logo": "logos/circus-city-custom-cycles.svg",
+  "models": [
+    {
+      "id": 5069,
+      "name": "Circus City Custom Cycles",
+      "slug": "circus-city-custom-cycles"
+    }
+  ]
+}

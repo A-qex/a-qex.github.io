@@ -1,0 +1,53 @@
+{
+  "id": 13516,
+  "name": "CHARMAC",
+  "slug": "charmac",
+  "logo": "logos/charmac.svg",
+  "models": [
+    {
+      "id": 5746,
+      "name": "Charmac Trailers",
+      "slug": "charmac-trailers"
+    },
+    {
+      "id": 36025,
+      "name": "Atlas",
+      "slug": "atlas"
+    },
+    {
+      "id": 36026,
+      "name": "Stealth",
+      "slug": "stealth"
+    },
+    {
+      "id": 36027,
+      "name": "Commercial Duty",
+      "slug": "commercial-duty"
+    },
+    {
+      "id": 36028,
+      "name": "Tri Sport",
+      "slug": "tri-sport"
+    },
+    {
+      "id": 36029,
+      "name": "Snow Sport",
+      "slug": "snow-sport"
+    },
+    {
+      "id": 36030,
+      "name": "Race Sport",
+      "slug": "race-sport"
+    },
+    {
+      "id": 36031,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 36032,
+      "name": "Horse",
+      "slug": "horse"
+    }
+  ]
+}

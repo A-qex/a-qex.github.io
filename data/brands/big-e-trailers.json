@@ -1,0 +1,13 @@
+{
+  "id": 6615,
+  "name": "BIG E TRAILERS",
+  "slug": "big-e-trailers",
+  "logo": "logos/big-e-trailers.svg",
+  "models": [
+    {
+      "id": 17978,
+      "name": "BIG E TRAILERS",
+      "slug": "big-e-trailers"
+    }
+  ]
+}

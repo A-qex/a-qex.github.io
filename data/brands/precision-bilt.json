@@ -1,0 +1,13 @@
+{
+  "id": 8197,
+  "name": "PRECISION-BILT",
+  "slug": "precision-bilt",
+  "logo": "logos/precision-bilt.svg",
+  "models": [
+    {
+      "id": 21862,
+      "name": "Precision-Bilt Trailer",
+      "slug": "precision-bilt-trailer"
+    }
+  ]
+}

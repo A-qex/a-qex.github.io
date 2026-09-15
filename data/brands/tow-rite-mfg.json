@@ -1,0 +1,13 @@
+{
+  "id": 3730,
+  "name": "TOW RITE MFG",
+  "slug": "tow-rite-mfg",
+  "logo": "logos/tow-rite-mfg.svg",
+  "models": [
+    {
+      "id": 8171,
+      "name": "Tow Rite MFG",
+      "slug": "tow-rite-mfg"
+    }
+  ]
+}

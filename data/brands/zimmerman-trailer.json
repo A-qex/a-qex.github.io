@@ -1,0 +1,13 @@
+{
+  "id": 3884,
+  "name": "ZIMMERMAN TRAILER",
+  "slug": "zimmerman-trailer",
+  "logo": "logos/zimmerman-trailer.svg",
+  "models": [
+    {
+      "id": 8471,
+      "name": "ZIMMERMAN TRAILER",
+      "slug": "zimmerman-trailer"
+    }
+  ]
+}

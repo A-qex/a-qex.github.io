@@ -1,0 +1,23 @@
+{
+  "id": 5299,
+  "name": "RPM",
+  "slug": "rpm",
+  "logo": "logos/rpm.svg",
+  "models": [
+    {
+      "id": 9108,
+      "name": "RPM Custom Choppers",
+      "slug": "rpm-custom-choppers"
+    },
+    {
+      "id": 13493,
+      "name": "RPM",
+      "slug": "rpm"
+    },
+    {
+      "id": 37412,
+      "name": "Governor",
+      "slug": "governor"
+    }
+  ]
+}

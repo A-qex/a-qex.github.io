@@ -1,0 +1,13 @@
+{
+  "id": 2667,
+  "name": "PECK MANUFACTURING",
+  "slug": "peck-manufacturing",
+  "logo": "logos/peck-manufacturing.svg",
+  "models": [
+    {
+      "id": 6552,
+      "name": "Peck Manufacturing",
+      "slug": "peck-manufacturing"
+    }
+  ]
+}

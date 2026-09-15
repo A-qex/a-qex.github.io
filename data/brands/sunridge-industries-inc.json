@@ -1,0 +1,18 @@
+{
+  "id": 7973,
+  "name": "SUNRIDGE INDUSTRIES INC",
+  "slug": "sunridge-industries-inc",
+  "logo": "logos/sunridge-industries-inc.svg",
+  "models": [
+    {
+      "id": 21337,
+      "name": "Aluminum Exterior",
+      "slug": "aluminum-exterior"
+    },
+    {
+      "id": 21338,
+      "name": "Fiberglass Exterior",
+      "slug": "fiberglass-exterior"
+    }
+  ]
+}

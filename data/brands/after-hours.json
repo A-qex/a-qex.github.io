@@ -1,0 +1,13 @@
+{
+  "id": 1238,
+  "name": "AFTER HOURS",
+  "slug": "after-hours",
+  "logo": "logos/after-hours.svg",
+  "models": [
+    {
+      "id": 4564,
+      "name": "After Hours Bikes, Inc.",
+      "slug": "after-hours-bikes-inc"
+    }
+  ]
+}

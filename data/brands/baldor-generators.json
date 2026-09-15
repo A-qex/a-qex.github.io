@@ -1,0 +1,13 @@
+{
+  "id": 1686,
+  "name": "BALDOR GENERATORS",
+  "slug": "baldor-generators",
+  "logo": "logos/baldor-generators.svg",
+  "models": [
+    {
+      "id": 5093,
+      "name": "Baldor Electric Company",
+      "slug": "baldor-electric-company"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8386,
+  "name": "ANESKO'S CUSTOM TRAILERS",
+  "slug": "anesko-s-custom-trailers",
+  "logo": "logos/anesko-s-custom-trailers.svg",
+  "models": [
+    {
+      "id": 35305,
+      "name": "Anesko's Custom Trailers",
+      "slug": "anesko-s-custom-trailers"
+    }
+  ]
+}

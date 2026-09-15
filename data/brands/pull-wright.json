@@ -1,0 +1,13 @@
+{
+  "id": 6377,
+  "name": "PULL-WRIGHT",
+  "slug": "pull-wright",
+  "logo": "logos/pull-wright.svg",
+  "models": [
+    {
+      "id": 35284,
+      "name": "Pull-Wright",
+      "slug": "pull-wright"
+    }
+  ]
+}

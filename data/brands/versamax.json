@@ -1,0 +1,18 @@
+{
+  "id": 11597,
+  "name": "VERSAMAX",
+  "slug": "versamax",
+  "logo": "logos/versamax.svg",
+  "models": [
+    {
+      "id": 30006,
+      "name": "VersaMax",
+      "slug": "versamax"
+    },
+    {
+      "id": 31659,
+      "name": "VersaMax",
+      "slug": "versamax"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1005,
+  "name": "EVCOR",
+  "slug": "evcor",
+  "logo": "logos/evcor.svg",
+  "models": [
+    {
+      "id": 4235,
+      "name": "EVCOR",
+      "slug": "evcor"
+    }
+  ]
+}

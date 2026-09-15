@@ -1,0 +1,13 @@
+{
+  "id": 1869,
+  "name": "CONTEMPORARY CLASSIC CARS (CCC)",
+  "slug": "contemporary-classic-cars-ccc",
+  "logo": "logos/contemporary-classic-cars-ccc.svg",
+  "models": [
+    {
+      "id": 5365,
+      "name": "Ravenhawk",
+      "slug": "ravenhawk"
+    }
+  ]
+}

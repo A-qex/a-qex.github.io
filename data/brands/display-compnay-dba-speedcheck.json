@@ -1,0 +1,13 @@
+{
+  "id": 1549,
+  "name": "DISPLAY COMPNAY DBA SPEEDCHECK",
+  "slug": "display-compnay-dba-speedcheck",
+  "logo": "logos/display-compnay-dba-speedcheck.svg",
+  "models": [
+    {
+      "id": 4963,
+      "name": "Display Compnay dba Speedcheck",
+      "slug": "display-compnay-dba-speedcheck"
+    }
+  ]
+}

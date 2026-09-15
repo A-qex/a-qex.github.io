@@ -1,0 +1,33 @@
+{
+  "id": 11592,
+  "name": "TRAILER PRO",
+  "slug": "trailer-pro",
+  "logo": "logos/trailer-pro.svg",
+  "models": [
+    {
+      "id": 9246,
+      "name": "United Trailer Products",
+      "slug": "united-trailer-products"
+    },
+    {
+      "id": 20755,
+      "name": "Armstrong Trailer Products, Inc.",
+      "slug": "armstrong-trailer-products-inc"
+    },
+    {
+      "id": 22890,
+      "name": "Prime Trailer Products",
+      "slug": "prime-trailer-products"
+    },
+    {
+      "id": 29999,
+      "name": "Trailer Pro",
+      "slug": "trailer-pro"
+    },
+    {
+      "id": 32332,
+      "name": "FOOD TRAILER PROS",
+      "slug": "food-trailer-pros"
+    }
+  ]
+}

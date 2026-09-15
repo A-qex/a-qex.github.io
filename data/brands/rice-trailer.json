@@ -1,0 +1,23 @@
+{
+  "id": 2810,
+  "name": "RICE TRAILER",
+  "slug": "rice-trailer",
+  "logo": "logos/rice-trailer.svg",
+  "models": [
+    {
+      "id": 6751,
+      "name": "Rice Trailer Co.",
+      "slug": "rice-trailer-co"
+    },
+    {
+      "id": 21641,
+      "name": "Rice Trailers",
+      "slug": "rice-trailers"
+    },
+    {
+      "id": 22105,
+      "name": "Beaufort 7'6\"",
+      "slug": "beaufort-7-6"
+    }
+  ]
+}

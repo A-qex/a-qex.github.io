@@ -1,0 +1,13 @@
+{
+  "id": 5226,
+  "name": "RUDE DOG TRAILERS",
+  "slug": "rude-dog-trailers",
+  "logo": "logos/rude-dog-trailers.svg",
+  "models": [
+    {
+      "id": 13211,
+      "name": "Rude Dog Trailers",
+      "slug": "rude-dog-trailers"
+    }
+  ]
+}

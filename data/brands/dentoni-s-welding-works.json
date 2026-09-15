@@ -1,0 +1,13 @@
+{
+  "id": 934,
+  "name": "DENTONI'S WELDING WORKS",
+  "slug": "dentoni-s-welding-works",
+  "logo": "logos/dentoni-s-welding-works.svg",
+  "models": [
+    {
+      "id": 4133,
+      "name": "Dentoni's Welding Works",
+      "slug": "dentoni-s-welding-works"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 10281,
+  "name": "WILDFIRE",
+  "slug": "wildfire",
+  "logo": "logos/wildfire.svg",
+  "models": [
+    {
+      "id": 3986,
+      "name": "Wildfire",
+      "slug": "wildfire"
+    },
+    {
+      "id": 9495,
+      "name": "Z Fabrication Wildfire Pits and Smokers",
+      "slug": "z-fabrication-wildfire-pits-and-smokers"
+    },
+    {
+      "id": 11278,
+      "name": "78",
+      "slug": "78"
+    },
+    {
+      "id": 11279,
+      "name": "87",
+      "slug": "87"
+    },
+    {
+      "id": 11280,
+      "name": "97",
+      "slug": "97"
+    }
+  ]
+}

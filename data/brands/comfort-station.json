@@ -1,0 +1,13 @@
+{
+  "id": 5497,
+  "name": "COMFORT STATION",
+  "slug": "comfort-station",
+  "logo": "logos/comfort-station.svg",
+  "models": [
+    {
+      "id": 14248,
+      "name": "MonDak Portables LLC",
+      "slug": "mondak-portables-llc"
+    }
+  ]
+}

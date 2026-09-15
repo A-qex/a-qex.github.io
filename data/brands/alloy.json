@@ -1,0 +1,83 @@
+{
+  "id": 5399,
+  "name": "ALLOY",
+  "slug": "alloy",
+  "logo": "logos/alloy.svg",
+  "models": [
+    {
+      "id": 13950,
+      "name": "Alloy Trailers",
+      "slug": "alloy-trailers"
+    },
+    {
+      "id": 19708,
+      "name": "Cryogenic Trailer",
+      "slug": "cryogenic-trailer"
+    },
+    {
+      "id": 20692,
+      "name": "United Alloy, Inc.",
+      "slug": "united-alloy-inc"
+    },
+    {
+      "id": 20846,
+      "name": "Alloy Custom Products",
+      "slug": "alloy-custom-products"
+    },
+    {
+      "id": 25218,
+      "name": "Grand Tourer",
+      "slug": "grand-tourer"
+    },
+    {
+      "id": 25219,
+      "name": "Grand Prix",
+      "slug": "grand-prix"
+    },
+    {
+      "id": 25220,
+      "name": "Grand Tourer Special",
+      "slug": "grand-tourer-special"
+    },
+    {
+      "id": 25221,
+      "name": "Flash",
+      "slug": "flash"
+    },
+    {
+      "id": 27744,
+      "name": "Alloy",
+      "slug": "alloy"
+    },
+    {
+      "id": 28154,
+      "name": "GP300S",
+      "slug": "gp300s"
+    },
+    {
+      "id": 28298,
+      "name": "TG300 / TG300T",
+      "slug": "tg300-tg300t"
+    },
+    {
+      "id": 28516,
+      "name": "Exoalloy LLC",
+      "slug": "exoalloy-llc"
+    },
+    {
+      "id": 29820,
+      "name": "Reliance, Alloy, Comet, Sturdyweld",
+      "slug": "reliance-alloy-comet-sturdyweld"
+    },
+    {
+      "id": 31124,
+      "name": "Tigara Grande 150",
+      "slug": "tigara-grande-150"
+    },
+    {
+      "id": 36130,
+      "name": "GT2 160",
+      "slug": "gt2-160"
+    }
+  ]
+}

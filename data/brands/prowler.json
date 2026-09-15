@@ -1,0 +1,133 @@
+{
+  "id": 11561,
+  "name": "PROWLER",
+  "slug": "prowler",
+  "logo": "logos/prowler.svg",
+  "models": [
+    {
+      "id": 13571,
+      "name": "Pioneer, Prowler, & Prowler Lnyx",
+      "slug": "pioneer-prowler-prowler-lnyx"
+    },
+    {
+      "id": 24472,
+      "name": "Fleetwood Enterprises, Inc. (Prowler)",
+      "slug": "fleetwood-enterprises-inc-prowler"
+    },
+    {
+      "id": 36220,
+      "name": "1700 RB",
+      "slug": "1700-rb"
+    },
+    {
+      "id": 36222,
+      "name": "1802 MBS",
+      "slug": "1802-mbs"
+    },
+    {
+      "id": 36223,
+      "name": "2000 MB",
+      "slug": "2000-mb"
+    },
+    {
+      "id": 36224,
+      "name": "3301 RLT",
+      "slug": "3301-rlt"
+    },
+    {
+      "id": 36225,
+      "name": "2500 BH",
+      "slug": "2500-bh"
+    },
+    {
+      "id": 36226,
+      "name": "2702 BHS",
+      "slug": "2702-bhs"
+    },
+    {
+      "id": 36227,
+      "name": "2802 BHS",
+      "slug": "2802-bhs"
+    },
+    {
+      "id": 36228,
+      "name": "2201 MDS",
+      "slug": "2201-mds"
+    },
+    {
+      "id": 36229,
+      "name": "2100 QB",
+      "slug": "2100-qb"
+    },
+    {
+      "id": 36230,
+      "name": "2003 MKS",
+      "slug": "2003-mks"
+    },
+    {
+      "id": 36231,
+      "name": "3202 DSB",
+      "slug": "3202-dsb"
+    },
+    {
+      "id": 36232,
+      "name": "2600 BH",
+      "slug": "2600-bh"
+    },
+    {
+      "id": 36233,
+      "name": "2600 BHS",
+      "slug": "2600-bhs"
+    },
+    {
+      "id": 36234,
+      "name": "2601 RLS",
+      "slug": "2601-rls"
+    },
+    {
+      "id": 36235,
+      "name": "1700 BH",
+      "slug": "1700-bh"
+    },
+    {
+      "id": 36926,
+      "name": "1700 DB",
+      "slug": "1700-db"
+    },
+    {
+      "id": 36927,
+      "name": "1702 BDS",
+      "slug": "1702-bds"
+    },
+    {
+      "id": 37515,
+      "name": "2801 RLD",
+      "slug": "2801-rld"
+    },
+    {
+      "id": 37516,
+      "name": "2704 DBS",
+      "slug": "2704-dbs"
+    },
+    {
+      "id": 37517,
+      "name": "1300 BH",
+      "slug": "1300-bh"
+    },
+    {
+      "id": 37518,
+      "name": "1800 BH",
+      "slug": "1800-bh"
+    },
+    {
+      "id": 37519,
+      "name": "1800 QB",
+      "slug": "1800-qb"
+    },
+    {
+      "id": 37520,
+      "name": "1300 RD",
+      "slug": "1300-rd"
+    }
+  ]
+}

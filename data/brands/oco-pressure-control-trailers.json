@@ -1,0 +1,13 @@
+{
+  "id": 2425,
+  "name": "OCO PRESSURE CONTROL TRAILERS",
+  "slug": "oco-pressure-control-trailers",
+  "logo": "logos/oco-pressure-control-trailers.svg",
+  "models": [
+    {
+      "id": 6227,
+      "name": "OCO Trailers",
+      "slug": "oco-trailers"
+    }
+  ]
+}

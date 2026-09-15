@@ -1,0 +1,13 @@
+{
+  "id": 836,
+  "name": "PROGRESSIVE PRODUCTS",
+  "slug": "progressive-products",
+  "logo": "logos/progressive-products.svg",
+  "models": [
+    {
+      "id": 4007,
+      "name": "Progressive Products",
+      "slug": "progressive-products"
+    }
+  ]
+}

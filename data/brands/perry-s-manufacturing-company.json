@@ -1,0 +1,13 @@
+{
+  "id": 8932,
+  "name": "PERRY'S MANUFACTURING COMPANY",
+  "slug": "perry-s-manufacturing-company",
+  "logo": "logos/perry-s-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 23048,
+      "name": "Perry's Manufacturing Company",
+      "slug": "perry-s-manufacturing-company"
+    }
+  ]
+}

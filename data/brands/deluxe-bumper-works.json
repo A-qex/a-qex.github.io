@@ -1,0 +1,13 @@
+{
+  "id": 8973,
+  "name": "DELUXE BUMPER WORKS",
+  "slug": "deluxe-bumper-works",
+  "logo": "logos/deluxe-bumper-works.svg",
+  "models": [
+    {
+      "id": 23100,
+      "name": "Deluxe Bumper Works",
+      "slug": "deluxe-bumper-works"
+    }
+  ]
+}

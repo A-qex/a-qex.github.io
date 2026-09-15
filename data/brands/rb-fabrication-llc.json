@@ -1,0 +1,43 @@
+{
+  "id": 4999,
+  "name": "RB FABRICATION LLC",
+  "slug": "rb-fabrication-llc",
+  "logo": "logos/rb-fabrication-llc.svg",
+  "models": [
+    {
+      "id": 12262,
+      "name": "RB Fabrication LLC",
+      "slug": "rb-fabrication-llc"
+    },
+    {
+      "id": 21309,
+      "name": "Flatbed(Platform)",
+      "slug": "flatbed-platform"
+    },
+    {
+      "id": 21310,
+      "name": "Dry Bulk ( Grain/Rock)",
+      "slug": "dry-bulk-grain-rock"
+    },
+    {
+      "id": 21311,
+      "name": "Lumber Roller",
+      "slug": "lumber-roller"
+    },
+    {
+      "id": 21312,
+      "name": "Roller Frame (Open Chassis)",
+      "slug": "roller-frame-open-chassis"
+    },
+    {
+      "id": 21313,
+      "name": "Recycling",
+      "slug": "recycling"
+    },
+    {
+      "id": 21314,
+      "name": "Custom",
+      "slug": "custom"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1631,
+  "name": "BRIMSTONE CYCLES",
+  "slug": "brimstone-cycles",
+  "logo": "logos/brimstone-cycles.svg",
+  "models": [
+    {
+      "id": 26745,
+      "name": "Brimstone Cycles",
+      "slug": "brimstone-cycles"
+    }
+  ]
+}

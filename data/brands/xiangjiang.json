@@ -1,0 +1,13 @@
+{
+  "id": 4225,
+  "name": "XIANGJIANG",
+  "slug": "xiangjiang",
+  "logo": "logos/xiangjiang.svg",
+  "models": [
+    {
+      "id": 14959,
+      "name": "XIANFENG",
+      "slug": "xianfeng"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6096,
+  "name": "CUSTOM TANK TECHNOLOGY",
+  "slug": "custom-tank-technology",
+  "logo": "logos/custom-tank-technology.svg",
+  "models": [
+    {
+      "id": 16193,
+      "name": "Custom Trailer",
+      "slug": "custom-trailer"
+    }
+  ]
+}

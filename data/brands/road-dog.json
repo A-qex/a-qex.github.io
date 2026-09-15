@@ -1,0 +1,18 @@
+{
+  "id": 11515,
+  "name": "ROAD DOG",
+  "slug": "road-dog",
+  "logo": "logos/road-dog.svg",
+  "models": [
+    {
+      "id": 22604,
+      "name": "Road Dog Trailers",
+      "slug": "road-dog-trailers"
+    },
+    {
+      "id": 29745,
+      "name": "ROAD DOG",
+      "slug": "road-dog"
+    }
+  ]
+}

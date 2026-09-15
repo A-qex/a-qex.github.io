@@ -1,0 +1,13 @@
+{
+  "id": 4358,
+  "name": "SCELZI EQUIPMENT",
+  "slug": "scelzi-equipment",
+  "logo": "logos/scelzi-equipment.svg",
+  "models": [
+    {
+      "id": 9160,
+      "name": "Scelzi Equipment Inc.",
+      "slug": "scelzi-equipment-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4477,
+  "name": "TOW-IT-ALL",
+  "slug": "tow-it-all",
+  "logo": "logos/tow-it-all.svg",
+  "models": [
+    {
+      "id": 9344,
+      "name": "Tow-It-All",
+      "slug": "tow-it-all"
+    }
+  ]
+}

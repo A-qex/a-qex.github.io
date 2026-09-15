@@ -1,0 +1,18 @@
+{
+  "id": 12358,
+  "name": "STARK",
+  "slug": "stark",
+  "logo": "logos/stark.svg",
+  "models": [
+    {
+      "id": 32255,
+      "name": "STARK",
+      "slug": "stark"
+    },
+    {
+      "id": 35725,
+      "name": "Varg 1",
+      "slug": "varg-1"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2765,
+  "name": "SANCHEZ TRAILERS",
+  "slug": "sanchez-trailers",
+  "logo": "logos/sanchez-trailers.svg",
+  "models": [
+    {
+      "id": 6691,
+      "name": "SANCHEZ TRAILERS",
+      "slug": "sanchez-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5733,
+  "name": "WITCO CHALLENGER",
+  "slug": "witco-challenger",
+  "logo": "logos/witco-challenger.svg",
+  "models": [
+    {
+      "id": 35025,
+      "name": "Witco Challenger",
+      "slug": "witco-challenger"
+    }
+  ]
+}

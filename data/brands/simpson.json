@@ -1,0 +1,13 @@
+{
+  "id": 5758,
+  "name": "SIMPSON",
+  "slug": "simpson",
+  "logo": "logos/simpson.svg",
+  "models": [
+    {
+      "id": 15033,
+      "name": "Simpson Diversified Metal Products",
+      "slug": "simpson-diversified-metal-products"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 2861,
+  "name": "PLEASANT VALLEY TEARDROP TRAILERS",
+  "slug": "pleasant-valley-teardrop-trailers",
+  "logo": "logos/pleasant-valley-teardrop-trailers.svg",
+  "models": [
+    {
+      "id": 6805,
+      "name": "Pleasant Valley Teardrop Trailers",
+      "slug": "pleasant-valley-teardrop-trailers"
+    },
+    {
+      "id": 30503,
+      "name": "TAB",
+      "slug": "tab"
+    },
+    {
+      "id": 30504,
+      "name": "TAG",
+      "slug": "tag"
+    },
+    {
+      "id": 30505,
+      "name": "Barefoot",
+      "slug": "barefoot"
+    },
+    {
+      "id": 30506,
+      "name": "AVIA",
+      "slug": "avia"
+    },
+    {
+      "id": 30507,
+      "name": "TADA",
+      "slug": "tada"
+    },
+    {
+      "id": 30508,
+      "name": "510",
+      "slug": "510"
+    },
+    {
+      "id": 30509,
+      "name": "Ultimate Camper",
+      "slug": "ultimate-camper"
+    },
+    {
+      "id": 37997,
+      "name": "Rapid Deployables",
+      "slug": "rapid-deployables"
+    }
+  ]
+}

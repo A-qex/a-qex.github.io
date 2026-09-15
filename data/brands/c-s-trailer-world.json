@@ -1,0 +1,13 @@
+{
+  "id": 9467,
+  "name": "C & S TRAILER WORLD",
+  "slug": "c-s-trailer-world",
+  "logo": "logos/c-s-trailer-world.svg",
+  "models": [
+    {
+      "id": 23730,
+      "name": "C & S Trailer World",
+      "slug": "c-s-trailer-world"
+    }
+  ]
+}

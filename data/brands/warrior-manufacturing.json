@@ -1,0 +1,13 @@
+{
+  "id": 3603,
+  "name": "WARRIOR MANUFACTURING",
+  "slug": "warrior-manufacturing",
+  "logo": "logos/warrior-manufacturing.svg",
+  "models": [
+    {
+      "id": 7991,
+      "name": "Warrior Manufacturing, LLC",
+      "slug": "warrior-manufacturing-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12675,
+  "name": "THE FOOD TRUCK FACTORY",
+  "slug": "the-food-truck-factory",
+  "logo": "logos/the-food-truck-factory.svg",
+  "models": [
+    {
+      "id": 33223,
+      "name": "The Food Truck Factory",
+      "slug": "the-food-truck-factory"
+    }
+  ]
+}

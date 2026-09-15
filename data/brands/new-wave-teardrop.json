@@ -1,0 +1,13 @@
+{
+  "id": 2210,
+  "name": "NEW WAVE TEARDROP",
+  "slug": "new-wave-teardrop",
+  "logo": "logos/new-wave-teardrop.svg",
+  "models": [
+    {
+      "id": 5998,
+      "name": "NEW WAVE TEARDROP",
+      "slug": "new-wave-teardrop"
+    }
+  ]
+}

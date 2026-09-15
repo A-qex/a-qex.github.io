@@ -1,0 +1,43 @@
+{
+  "id": 7416,
+  "name": "STAR EV",
+  "slug": "star-ev",
+  "logo": "logos/star-ev.svg",
+  "models": [
+    {
+      "id": 19789,
+      "name": "Classic/Magellan/Sirius",
+      "slug": "classic-magellan-sirius"
+    },
+    {
+      "id": 19790,
+      "name": "BN/AP",
+      "slug": "bn-ap"
+    },
+    {
+      "id": 19791,
+      "name": "People Mover/Roadster",
+      "slug": "people-mover-roadster"
+    },
+    {
+      "id": 19792,
+      "name": "Lifted Cars/Diablo/Sport",
+      "slug": "lifted-cars-diablo-sport"
+    },
+    {
+      "id": 19793,
+      "name": "Utility/AK/AC",
+      "slug": "utility-ak-ac"
+    },
+    {
+      "id": 21933,
+      "name": "Passenger",
+      "slug": "passenger"
+    },
+    {
+      "id": 21934,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

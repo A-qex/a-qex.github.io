@@ -1,0 +1,13 @@
+{
+  "id": 1468,
+  "name": "DON JOHNSON SALES",
+  "slug": "don-johnson-sales",
+  "logo": "logos/don-johnson-sales.svg",
+  "models": [
+    {
+      "id": 4805,
+      "name": "Don Johnson Sales",
+      "slug": "don-johnson-sales"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2730,
+  "name": "QUALITY TRAILER ENTERPRISES",
+  "slug": "quality-trailer-enterprises",
+  "logo": "logos/quality-trailer-enterprises.svg",
+  "models": [
+    {
+      "id": 6648,
+      "name": "Quality Trailer Enterprises",
+      "slug": "quality-trailer-enterprises"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4008,
+  "name": "CREATE A CUSTOM CYCLE",
+  "slug": "create-a-custom-cycle",
+  "logo": "logos/create-a-custom-cycle.svg",
+  "models": [
+    {
+      "id": 8677,
+      "name": "Create A Custom Cycle",
+      "slug": "create-a-custom-cycle"
+    }
+  ]
+}

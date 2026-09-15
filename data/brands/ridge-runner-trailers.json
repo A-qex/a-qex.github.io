@@ -1,0 +1,13 @@
+{
+  "id": 2814,
+  "name": "RIDGE RUNNER TRAILERS",
+  "slug": "ridge-runner-trailers",
+  "logo": "logos/ridge-runner-trailers.svg",
+  "models": [
+    {
+      "id": 6755,
+      "name": "Ridge Runner Trailers",
+      "slug": "ridge-runner-trailers"
+    }
+  ]
+}

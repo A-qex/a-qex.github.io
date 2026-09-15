@@ -1,0 +1,13 @@
+{
+  "id": 1167,
+  "name": "BIGLUG TRAILER WORKS",
+  "slug": "biglug-trailer-works",
+  "logo": "logos/biglug-trailer-works.svg",
+  "models": [
+    {
+      "id": 5629,
+      "name": "BigLug Trailer Works",
+      "slug": "biglug-trailer-works"
+    }
+  ]
+}

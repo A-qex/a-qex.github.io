@@ -1,0 +1,38 @@
+{
+  "id": 10894,
+  "name": "WOMBAT CAMPER",
+  "slug": "wombat-camper",
+  "logo": "logos/wombat-camper.svg",
+  "models": [
+    {
+      "id": 28487,
+      "name": "Model D",
+      "slug": "model-d"
+    },
+    {
+      "id": 29862,
+      "name": "Model K",
+      "slug": "model-k"
+    },
+    {
+      "id": 29863,
+      "name": "Model J",
+      "slug": "model-j"
+    },
+    {
+      "id": 29864,
+      "name": "Model R",
+      "slug": "model-r"
+    },
+    {
+      "id": 29865,
+      "name": "Model X",
+      "slug": "model-x"
+    },
+    {
+      "id": 29866,
+      "name": "Model Z",
+      "slug": "model-z"
+    }
+  ]
+}

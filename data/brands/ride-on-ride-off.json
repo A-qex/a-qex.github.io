@@ -1,0 +1,13 @@
+{
+  "id": 10835,
+  "name": "RIDE ON RIDE OFF",
+  "slug": "ride-on-ride-off",
+  "logo": "logos/ride-on-ride-off.svg",
+  "models": [
+    {
+      "id": 28374,
+      "name": "RIDE ON RIDE OFF",
+      "slug": "ride-on-ride-off"
+    }
+  ]
+}

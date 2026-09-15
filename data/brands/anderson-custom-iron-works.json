@@ -1,0 +1,13 @@
+{
+  "id": 824,
+  "name": "ANDERSON CUSTOM IRON WORKS",
+  "slug": "anderson-custom-iron-works",
+  "logo": "logos/anderson-custom-iron-works.svg",
+  "models": [
+    {
+      "id": 3994,
+      "name": "Anderson Custom Iron Works",
+      "slug": "anderson-custom-iron-works"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5141,
+  "name": "BUTLER TRAILER SALES",
+  "slug": "butler-trailer-sales",
+  "logo": "logos/butler-trailer-sales.svg",
+  "models": [
+    {
+      "id": 12887,
+      "name": "Butler Trailer Sales",
+      "slug": "butler-trailer-sales"
+    }
+  ]
+}

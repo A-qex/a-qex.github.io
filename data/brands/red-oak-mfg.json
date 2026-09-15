@@ -1,0 +1,13 @@
+{
+  "id": 3014,
+  "name": "RED OAK MFG",
+  "slug": "red-oak-mfg",
+  "logo": "logos/red-oak-mfg.svg",
+  "models": [
+    {
+      "id": 7026,
+      "name": "Red Oak Mfg",
+      "slug": "red-oak-mfg"
+    }
+  ]
+}

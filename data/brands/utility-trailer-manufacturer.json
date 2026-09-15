@@ -1,0 +1,13 @@
+{
+  "id": 10138,
+  "name": "UTILITY TRAILER MANUFACTURER",
+  "slug": "utility-trailer-manufacturer",
+  "logo": "logos/utility-trailer-manufacturer.svg",
+  "models": [
+    {
+      "id": 26222,
+      "name": "Utility Trailer Manufacturer",
+      "slug": "utility-trailer-manufacturer"
+    }
+  ]
+}

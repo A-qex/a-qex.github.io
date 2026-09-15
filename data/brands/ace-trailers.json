@@ -1,0 +1,38 @@
+{
+  "id": 4758,
+  "name": "ACE TRAILERS",
+  "slug": "ace-trailers",
+  "logo": "logos/ace-trailers.svg",
+  "models": [
+    {
+      "id": 10084,
+      "name": "Ace Trailers",
+      "slug": "ace-trailers"
+    },
+    {
+      "id": 11955,
+      "name": "Kace Trailers, LLC",
+      "slug": "kace-trailers-llc"
+    },
+    {
+      "id": 13476,
+      "name": "RACE TRAILERS",
+      "slug": "race-trailers"
+    },
+    {
+      "id": 28343,
+      "name": "Space Trailers",
+      "slug": "space-trailers"
+    },
+    {
+      "id": 30030,
+      "name": "Pace Trailers",
+      "slug": "pace-trailers"
+    },
+    {
+      "id": 35675,
+      "name": "KING RACE TRAILERS",
+      "slug": "king-race-trailers"
+    }
+  ]
+}

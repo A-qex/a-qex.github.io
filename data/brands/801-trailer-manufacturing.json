@@ -1,0 +1,13 @@
+{
+  "id": 4991,
+  "name": "801 TRAILER MANUFACTURING",
+  "slug": "801-trailer-manufacturing",
+  "logo": "logos/801-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 12248,
+      "name": "801 Trailer Manufacturing",
+      "slug": "801-trailer-manufacturing"
+    }
+  ]
+}

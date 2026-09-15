@@ -1,0 +1,13 @@
+{
+  "id": 3425,
+  "name": "THRU-AIR TRAILER",
+  "slug": "thru-air-trailer",
+  "logo": "logos/thru-air-trailer.svg",
+  "models": [
+    {
+      "id": 7712,
+      "name": "Thru-Air Trailer",
+      "slug": "thru-air-trailer"
+    }
+  ]
+}

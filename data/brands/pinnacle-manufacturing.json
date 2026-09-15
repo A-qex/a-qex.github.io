@@ -1,0 +1,13 @@
+{
+  "id": 2788,
+  "name": "PINNACLE MANUFACTURING",
+  "slug": "pinnacle-manufacturing",
+  "logo": "logos/pinnacle-manufacturing.svg",
+  "models": [
+    {
+      "id": 6716,
+      "name": "Pinnacle Manufacturing",
+      "slug": "pinnacle-manufacturing"
+    }
+  ]
+}

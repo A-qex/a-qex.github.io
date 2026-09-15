@@ -1,0 +1,13 @@
+{
+  "id": 8555,
+  "name": "BYW TRAILERS",
+  "slug": "byw-trailers",
+  "logo": "logos/byw-trailers.svg",
+  "models": [
+    {
+      "id": 22522,
+      "name": "BYW Trailers",
+      "slug": "byw-trailers"
+    }
+  ]
+}

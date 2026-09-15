@@ -1,0 +1,13 @@
+{
+  "id": 10275,
+  "name": "BCL FABRICATION",
+  "slug": "bcl-fabrication",
+  "logo": "logos/bcl-fabrication.svg",
+  "models": [
+    {
+      "id": 27089,
+      "name": "BCL Fabrication",
+      "slug": "bcl-fabrication"
+    }
+  ]
+}

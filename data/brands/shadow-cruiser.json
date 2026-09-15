@@ -1,0 +1,13 @@
+{
+  "id": 13456,
+  "name": "SHADOW CRUISER",
+  "slug": "shadow-cruiser",
+  "logo": "logos/shadow-cruiser.svg",
+  "models": [
+    {
+      "id": 35736,
+      "name": "Shadow Cruiser",
+      "slug": "shadow-cruiser"
+    }
+  ]
+}

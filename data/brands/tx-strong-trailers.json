@@ -1,0 +1,13 @@
+{
+  "id": 8518,
+  "name": "TX STRONG TRAILERS",
+  "slug": "tx-strong-trailers",
+  "logo": "logos/tx-strong-trailers.svg",
+  "models": [
+    {
+      "id": 22463,
+      "name": "TX Strong Trailers",
+      "slug": "tx-strong-trailers"
+    }
+  ]
+}

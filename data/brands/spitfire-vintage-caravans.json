@@ -1,0 +1,13 @@
+{
+  "id": 9871,
+  "name": "SPITFIRE VINTAGE CARAVANS",
+  "slug": "spitfire-vintage-caravans",
+  "logo": "logos/spitfire-vintage-caravans.svg",
+  "models": [
+    {
+      "id": 25397,
+      "name": "Spitfire Vintage Caravans",
+      "slug": "spitfire-vintage-caravans"
+    }
+  ]
+}

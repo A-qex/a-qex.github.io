@@ -1,0 +1,13 @@
+{
+  "id": 1871,
+  "name": "CONTRACT MANUFACTURER",
+  "slug": "contract-manufacturer",
+  "logo": "logos/contract-manufacturer.svg",
+  "models": [
+    {
+      "id": 5360,
+      "name": "CONTRACT MANUFACTURER",
+      "slug": "contract-manufacturer"
+    }
+  ]
+}

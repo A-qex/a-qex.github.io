@@ -1,0 +1,13 @@
+{
+  "id": 14204,
+  "name": "SOUTHERN CARTS",
+  "slug": "southern-carts",
+  "logo": "logos/southern-carts.svg",
+  "models": [
+    {
+      "id": 38442,
+      "name": "Southern Carts",
+      "slug": "southern-carts"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 8605,
+  "name": "BBC",
+  "slug": "bbc",
+  "logo": "logos/bbc.svg",
+  "models": [
+    {
+      "id": 22608,
+      "name": "BBC Passenger Car",
+      "slug": "bbc-passenger-car"
+    },
+    {
+      "id": 22609,
+      "name": "BBC Motorcycle",
+      "slug": "bbc-motorcycle"
+    }
+  ]
+}

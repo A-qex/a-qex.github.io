@@ -1,0 +1,13 @@
+{
+  "id": 6901,
+  "name": "PETROSSI WELDING",
+  "slug": "petrossi-welding",
+  "logo": "logos/petrossi-welding.svg",
+  "models": [
+    {
+      "id": 18414,
+      "name": "PETROSSI WELDING",
+      "slug": "petrossi-welding"
+    }
+  ]
+}

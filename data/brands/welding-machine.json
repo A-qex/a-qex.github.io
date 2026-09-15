@@ -1,0 +1,48 @@
+{
+  "id": 3628,
+  "name": "WELDING & MACHINE",
+  "slug": "welding-machine",
+  "logo": "logos/welding-machine.svg",
+  "models": [
+    {
+      "id": 4347,
+      "name": "Flynn's Welding & Machine Shop",
+      "slug": "flynn-s-welding-machine-shop"
+    },
+    {
+      "id": 4587,
+      "name": "Eagle Welding & Machine",
+      "slug": "eagle-welding-machine"
+    },
+    {
+      "id": 8010,
+      "name": "Welding & Machine, Incorporated",
+      "slug": "welding-machine-incorporated"
+    },
+    {
+      "id": 16240,
+      "name": "Grooms Welding & Machine Inc",
+      "slug": "grooms-welding-machine-inc"
+    },
+    {
+      "id": 17908,
+      "name": "CHRISTIANSEN WELDING & MACHINE, INC.",
+      "slug": "christiansen-welding-machine-inc"
+    },
+    {
+      "id": 20669,
+      "name": "American Welding & Machine Co Trailer",
+      "slug": "american-welding-machine-co-trailer"
+    },
+    {
+      "id": 23875,
+      "name": "Gilpin's Welding & Machine Works, Inc.",
+      "slug": "gilpin-s-welding-machine-works-inc"
+    },
+    {
+      "id": 27228,
+      "name": "COOK COUNTY WELDING & MACHINE",
+      "slug": "cook-county-welding-machine"
+    }
+  ]
+}

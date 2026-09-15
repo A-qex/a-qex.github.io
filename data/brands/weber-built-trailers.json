@@ -1,0 +1,13 @@
+{
+  "id": 9564,
+  "name": "WEBER BUILT TRAILERS",
+  "slug": "weber-built-trailers",
+  "logo": "logos/weber-built-trailers.svg",
+  "models": [
+    {
+      "id": 23871,
+      "name": "Weber Built Trailer",
+      "slug": "weber-built-trailer"
+    }
+  ]
+}

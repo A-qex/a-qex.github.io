@@ -1,0 +1,23 @@
+{
+  "id": 3462,
+  "name": "TIANJIN QINGYUAN ELECTRIC VEHICLE CO",
+  "slug": "tianjin-qingyuan-electric-vehicle-co",
+  "logo": "logos/tianjin-qingyuan-electric-vehicle-co.svg",
+  "models": [
+    {
+      "id": 7750,
+      "name": "MILES ZX40",
+      "slug": "miles-zx40"
+    },
+    {
+      "id": 7752,
+      "name": "MILES ZX40ST",
+      "slug": "miles-zx40st"
+    },
+    {
+      "id": 7760,
+      "name": "Tianjin Qingyuan Electric Vehicle Co",
+      "slug": "tianjin-qingyuan-electric-vehicle-co"
+    }
+  ]
+}

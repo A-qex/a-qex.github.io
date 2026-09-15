@@ -1,0 +1,343 @@
+{
+  "id": 13477,
+  "name": "TINY",
+  "slug": "tiny",
+  "logo": "logos/tiny.svg",
+  "models": [
+    {
+      "id": 7071,
+      "name": "SEATTLE TINY HOMES",
+      "slug": "seattle-tiny-homes"
+    },
+    {
+      "id": 7846,
+      "name": "Tiny Trailer",
+      "slug": "tiny-trailer"
+    },
+    {
+      "id": 9744,
+      "name": "Tiny Idahomes",
+      "slug": "tiny-idahomes"
+    },
+    {
+      "id": 13960,
+      "name": "Cornerstone",
+      "slug": "cornerstone"
+    },
+    {
+      "id": 14171,
+      "name": "Tiny House",
+      "slug": "tiny-house"
+    },
+    {
+      "id": 14265,
+      "name": "Tiny Home",
+      "slug": "tiny-home"
+    },
+    {
+      "id": 14364,
+      "name": "TINY CAMPER COMPANY",
+      "slug": "tiny-camper-company"
+    },
+    {
+      "id": 17822,
+      "name": "Tiny Homes of Oklahoma LLC",
+      "slug": "tiny-homes-of-oklahoma-llc"
+    },
+    {
+      "id": 17848,
+      "name": "Life Tiny Homes",
+      "slug": "life-tiny-homes"
+    },
+    {
+      "id": 17866,
+      "name": "TINY HOMES OF OHIO",
+      "slug": "tiny-homes-of-ohio"
+    },
+    {
+      "id": 18614,
+      "name": "Tiny Home",
+      "slug": "tiny-home"
+    },
+    {
+      "id": 23292,
+      "name": "Tiny SMART House",
+      "slug": "tiny-smart-house"
+    },
+    {
+      "id": 23798,
+      "name": "Zion's Tiny Homes",
+      "slug": "zion-s-tiny-homes"
+    },
+    {
+      "id": 24398,
+      "name": "Indigo River Tiny Homes",
+      "slug": "indigo-river-tiny-homes"
+    },
+    {
+      "id": 24725,
+      "name": "Tiny House Cribs, LLC",
+      "slug": "tiny-house-cribs-llc"
+    },
+    {
+      "id": 25728,
+      "name": "Tollgate",
+      "slug": "tollgate"
+    },
+    {
+      "id": 25729,
+      "name": "Tollgate Summit",
+      "slug": "tollgate-summit"
+    },
+    {
+      "id": 25730,
+      "name": "Eagle Cap",
+      "slug": "eagle-cap"
+    },
+    {
+      "id": 25731,
+      "name": "Eagle Cap Summit",
+      "slug": "eagle-cap-summit"
+    },
+    {
+      "id": 25732,
+      "name": "Blue Mountain",
+      "slug": "blue-mountain"
+    },
+    {
+      "id": 25733,
+      "name": "Blue Mountain Summit",
+      "slug": "blue-mountain-summit"
+    },
+    {
+      "id": 25939,
+      "name": "Bare Trailer",
+      "slug": "bare-trailer"
+    },
+    {
+      "id": 26048,
+      "name": "Movable Tiny Home (MTH)",
+      "slug": "movable-tiny-home-mth"
+    },
+    {
+      "id": 27073,
+      "name": "Pacifica Tiny Home",
+      "slug": "pacifica-tiny-home"
+    },
+    {
+      "id": 27957,
+      "name": "OAK TINY HOMES",
+      "slug": "oak-tiny-homes"
+    },
+    {
+      "id": 28018,
+      "name": "Willow",
+      "slug": "willow"
+    },
+    {
+      "id": 28071,
+      "name": "Bridgeview",
+      "slug": "bridgeview"
+    },
+    {
+      "id": 28072,
+      "name": "Bear",
+      "slug": "bear"
+    },
+    {
+      "id": 28348,
+      "name": "CC Tiny",
+      "slug": "cc-tiny"
+    },
+    {
+      "id": 29083,
+      "name": "OPERATION TINY HOME",
+      "slug": "operation-tiny-home"
+    },
+    {
+      "id": 29127,
+      "name": "TAHOMA PEAK",
+      "slug": "tahoma-peak"
+    },
+    {
+      "id": 29128,
+      "name": "CHINOOK PEAK",
+      "slug": "chinook-peak"
+    },
+    {
+      "id": 29129,
+      "name": "MT. KILIMANJARO",
+      "slug": "mt-kilimanjaro"
+    },
+    {
+      "id": 29130,
+      "name": "PYRAMID PEAK",
+      "slug": "pyramid-peak"
+    },
+    {
+      "id": 29131,
+      "name": "CASTLE PEAK",
+      "slug": "castle-peak"
+    },
+    {
+      "id": 29132,
+      "name": "MT. BACHELOR",
+      "slug": "mt-bachelor"
+    },
+    {
+      "id": 29133,
+      "name": "NICKOLAUS RIDGE",
+      "slug": "nickolaus-ridge"
+    },
+    {
+      "id": 29134,
+      "name": "GRAND TETON",
+      "slug": "grand-teton"
+    },
+    {
+      "id": 29135,
+      "name": "DENALI",
+      "slug": "denali"
+    },
+    {
+      "id": 29136,
+      "name": "MT WHITNEY",
+      "slug": "mt-whitney"
+    },
+    {
+      "id": 29137,
+      "name": "CLOUD PEAK",
+      "slug": "cloud-peak"
+    },
+    {
+      "id": 29500,
+      "name": "Harvest",
+      "slug": "harvest"
+    },
+    {
+      "id": 29501,
+      "name": "Everest",
+      "slug": "everest"
+    },
+    {
+      "id": 29502,
+      "name": "Sycamore",
+      "slug": "sycamore"
+    },
+    {
+      "id": 29718,
+      "name": "NWEI Tiny Homes",
+      "slug": "nwei-tiny-homes"
+    },
+    {
+      "id": 29764,
+      "name": "Fisher Tiny Trailer",
+      "slug": "fisher-tiny-trailer"
+    },
+    {
+      "id": 30273,
+      "name": "R Tiny Homes LLC",
+      "slug": "r-tiny-homes-llc"
+    },
+    {
+      "id": 30274,
+      "name": "United Tiny Homes",
+      "slug": "united-tiny-homes"
+    },
+    {
+      "id": 30313,
+      "name": "Tiny Home RV",
+      "slug": "tiny-home-rv"
+    },
+    {
+      "id": 30388,
+      "name": "Mega Tiny Homes",
+      "slug": "mega-tiny-homes"
+    },
+    {
+      "id": 30659,
+      "name": "Behati",
+      "slug": "behati"
+    },
+    {
+      "id": 30660,
+      "name": "Milagro",
+      "slug": "milagro"
+    },
+    {
+      "id": 30661,
+      "name": "Sashi",
+      "slug": "sashi"
+    },
+    {
+      "id": 30662,
+      "name": "Celestial",
+      "slug": "celestial"
+    },
+    {
+      "id": 30663,
+      "name": "Amari",
+      "slug": "amari"
+    },
+    {
+      "id": 30921,
+      "name": "GOODWATER TINY HOMES",
+      "slug": "goodwater-tiny-homes"
+    },
+    {
+      "id": 31103,
+      "name": "Dragon Tiny Homes",
+      "slug": "dragon-tiny-homes"
+    },
+    {
+      "id": 32035,
+      "name": "CALIFORNIA TINY HOUSE, INC.",
+      "slug": "california-tiny-house-inc"
+    },
+    {
+      "id": 32276,
+      "name": "Tiny Home",
+      "slug": "tiny-home"
+    },
+    {
+      "id": 34801,
+      "name": "Clayton Tiny Homes",
+      "slug": "clayton-tiny-homes"
+    },
+    {
+      "id": 35780,
+      "name": "Tiny",
+      "slug": "tiny"
+    },
+    {
+      "id": 36036,
+      "name": "Venture Tiny Homes",
+      "slug": "venture-tiny-homes"
+    },
+    {
+      "id": 36353,
+      "name": "AAA Tiny Home",
+      "slug": "aaa-tiny-home"
+    },
+    {
+      "id": 36955,
+      "name": "DA'TINY Homes",
+      "slug": "da-tiny-homes"
+    },
+    {
+      "id": 37993,
+      "name": "Arbor",
+      "slug": "arbor"
+    },
+    {
+      "id": 37994,
+      "name": "Haven",
+      "slug": "haven"
+    },
+    {
+      "id": 37995,
+      "name": "Pod",
+      "slug": "pod"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14213,
+  "name": "DEANS TRAILERS",
+  "slug": "deans-trailers",
+  "logo": "logos/deans-trailers.svg",
+  "models": [
+    {
+      "id": 38493,
+      "name": "Deans Trailers",
+      "slug": "deans-trailers"
+    }
+  ]
+}

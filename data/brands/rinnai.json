@@ -1,0 +1,78 @@
+{
+  "id": 12203,
+  "name": "RINNAI",
+  "slug": "rinnai",
+  "logo": "logos/rinnai.svg",
+  "models": [
+    {
+      "id": 31799,
+      "name": "TH01",
+      "slug": "th01"
+    },
+    {
+      "id": 31800,
+      "name": "TH02",
+      "slug": "th02"
+    },
+    {
+      "id": 31801,
+      "name": "TH03",
+      "slug": "th03"
+    },
+    {
+      "id": 31802,
+      "name": "TH04",
+      "slug": "th04"
+    },
+    {
+      "id": 31803,
+      "name": "TH05",
+      "slug": "th05"
+    },
+    {
+      "id": 31804,
+      "name": "TH06",
+      "slug": "th06"
+    },
+    {
+      "id": 31805,
+      "name": "TH07",
+      "slug": "th07"
+    },
+    {
+      "id": 31806,
+      "name": "TH08",
+      "slug": "th08"
+    },
+    {
+      "id": 31807,
+      "name": "TH09",
+      "slug": "th09"
+    },
+    {
+      "id": 31808,
+      "name": "TGOGO",
+      "slug": "tgogo"
+    },
+    {
+      "id": 31809,
+      "name": "TZ6",
+      "slug": "tz6"
+    },
+    {
+      "id": 31810,
+      "name": "TDPX",
+      "slug": "tdpx"
+    },
+    {
+      "id": 31811,
+      "name": "TBWS",
+      "slug": "tbws"
+    },
+    {
+      "id": 31812,
+      "name": "TMS3",
+      "slug": "tms3"
+    }
+  ]
+}

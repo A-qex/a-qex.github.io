@@ -1,0 +1,48 @@
+{
+  "id": 2866,
+  "name": "SCAG GIANT-VAC",
+  "slug": "scag-giant-vac",
+  "logo": "logos/scag-giant-vac.svg",
+  "models": [
+    {
+      "id": 7197,
+      "name": "Leaf Vacuum",
+      "slug": "leaf-vacuum"
+    },
+    {
+      "id": 7198,
+      "name": "TL20W-29BV",
+      "slug": "tl20w-29bv"
+    },
+    {
+      "id": 7199,
+      "name": "TL20W-26CH-EFI",
+      "slug": "tl20w-26ch-efi"
+    },
+    {
+      "id": 7200,
+      "name": "TLB25-35BV",
+      "slug": "tlb25-35bv"
+    },
+    {
+      "id": 7201,
+      "name": "TLB25-37CH",
+      "slug": "tlb25-37ch"
+    },
+    {
+      "id": 7202,
+      "name": "TLB25-48KBD",
+      "slug": "tlb25-48kbd"
+    },
+    {
+      "id": 27467,
+      "name": "TLB25-49KBD",
+      "slug": "tlb25-49kbd"
+    },
+    {
+      "id": 32317,
+      "name": "TL2OW-33BV",
+      "slug": "tl2ow-33bv"
+    }
+  ]
+}

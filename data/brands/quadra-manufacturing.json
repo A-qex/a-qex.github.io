@@ -1,0 +1,13 @@
+{
+  "id": 8778,
+  "name": "QUADRA MANUFACTURING",
+  "slug": "quadra-manufacturing",
+  "logo": "logos/quadra-manufacturing.svg",
+  "models": [
+    {
+      "id": 22873,
+      "name": "Quadra Manufacturing",
+      "slug": "quadra-manufacturing"
+    }
+  ]
+}

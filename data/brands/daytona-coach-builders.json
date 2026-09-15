@@ -1,0 +1,13 @@
+{
+  "id": 6018,
+  "name": "DAYTONA COACH BUILDERS",
+  "slug": "daytona-coach-builders",
+  "logo": "logos/daytona-coach-builders.svg",
+  "models": [
+    {
+      "id": 15786,
+      "name": "Daytona Midgie-2",
+      "slug": "daytona-midgie-2"
+    }
+  ]
+}

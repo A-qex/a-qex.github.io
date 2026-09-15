@@ -1,0 +1,38 @@
+{
+  "id": 7009,
+  "name": "VRV",
+  "slug": "vrv",
+  "logo": "logos/vrv.svg",
+  "models": [
+    {
+      "id": 18631,
+      "name": "Eco Flyer",
+      "slug": "eco-flyer"
+    },
+    {
+      "id": 18632,
+      "name": "Flyer",
+      "slug": "flyer"
+    },
+    {
+      "id": 18633,
+      "name": "XTR614",
+      "slug": "xtr614"
+    },
+    {
+      "id": 18634,
+      "name": "XTR720",
+      "slug": "xtr720"
+    },
+    {
+      "id": 18635,
+      "name": "XTR724",
+      "slug": "xtr724"
+    },
+    {
+      "id": 18636,
+      "name": "XTR730",
+      "slug": "xtr730"
+    }
+  ]
+}

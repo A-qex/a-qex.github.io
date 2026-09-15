@@ -1,0 +1,13 @@
+{
+  "id": 2882,
+  "name": "RAT RACE TRIKES",
+  "slug": "rat-race-trikes",
+  "logo": "logos/rat-race-trikes.svg",
+  "models": [
+    {
+      "id": 6832,
+      "name": "Rat Race Trikes",
+      "slug": "rat-race-trikes"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3698,
+  "name": "TORTURED STEEL CHOPPERS",
+  "slug": "tortured-steel-choppers",
+  "logo": "logos/tortured-steel-choppers.svg",
+  "models": [
+    {
+      "id": 8122,
+      "name": "Tortured Steel Choppers",
+      "slug": "tortured-steel-choppers"
+    }
+  ]
+}

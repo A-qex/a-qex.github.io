@@ -1,0 +1,13 @@
+{
+  "id": 5465,
+  "name": "TOP BRAND",
+  "slug": "top-brand",
+  "logo": "logos/top-brand.svg",
+  "models": [
+    {
+      "id": 18966,
+      "name": "Top Brand, Inc",
+      "slug": "top-brand-inc"
+    }
+  ]
+}

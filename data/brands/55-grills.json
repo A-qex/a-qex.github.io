@@ -1,0 +1,13 @@
+{
+  "id": 9707,
+  "name": "55 GRILLS",
+  "slug": "55-grills",
+  "logo": "logos/55-grills.svg",
+  "models": [
+    {
+      "id": 24861,
+      "name": "55 Grills",
+      "slug": "55-grills"
+    }
+  ]
+}

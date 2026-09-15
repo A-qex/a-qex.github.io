@@ -1,0 +1,13 @@
+{
+  "id": 8579,
+  "name": "ALTITUDE TEARDROP",
+  "slug": "altitude-teardrop",
+  "logo": "logos/altitude-teardrop.svg",
+  "models": [
+    {
+      "id": 22552,
+      "name": "Altitude Teardrop",
+      "slug": "altitude-teardrop"
+    }
+  ]
+}

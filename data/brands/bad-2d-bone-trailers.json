@@ -1,0 +1,13 @@
+{
+  "id": 1612,
+  "name": "BAD 2D BONE TRAILERS",
+  "slug": "bad-2d-bone-trailers",
+  "logo": "logos/bad-2d-bone-trailers.svg",
+  "models": [
+    {
+      "id": 5026,
+      "name": "Bad 2D Bone Trailers",
+      "slug": "bad-2d-bone-trailers"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 12901,
+  "name": "OSO LOCO MOTORCYCLES",
+  "slug": "oso-loco-motorcycles",
+  "logo": "logos/oso-loco-motorcycles.svg",
+  "models": [
+    {
+      "id": 33876,
+      "name": "Oso Loco Motorcycles",
+      "slug": "oso-loco-motorcycles"
+    },
+    {
+      "id": 33969,
+      "name": "Aggressor",
+      "slug": "aggressor"
+    },
+    {
+      "id": 33970,
+      "name": "Avenger",
+      "slug": "avenger"
+    },
+    {
+      "id": 33971,
+      "name": "Enforcer",
+      "slug": "enforcer"
+    }
+  ]
+}

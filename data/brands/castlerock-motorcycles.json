@@ -1,0 +1,13 @@
+{
+  "id": 1658,
+  "name": "CASTLEROCK MOTORCYCLES",
+  "slug": "castlerock-motorcycles",
+  "logo": "logos/castlerock-motorcycles.svg",
+  "models": [
+    {
+      "id": 26781,
+      "name": "Castlerock Motorcycles",
+      "slug": "castlerock-motorcycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9116,
+  "name": "ARCHER MANUFACTURING CORPORATION",
+  "slug": "archer-manufacturing-corporation",
+  "logo": "logos/archer-manufacturing-corporation.svg",
+  "models": [
+    {
+      "id": 23349,
+      "name": "Archer Manufacturing Corporation",
+      "slug": "archer-manufacturing-corporation"
+    }
+  ]
+}

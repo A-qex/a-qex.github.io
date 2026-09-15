@@ -1,0 +1,58 @@
+{
+  "id": 10245,
+  "name": "STM",
+  "slug": "stm",
+  "logo": "logos/stm.svg",
+  "models": [
+    {
+      "id": 6912,
+      "name": "Risk Investments dba Vanderhoff Speed and Chrome",
+      "slug": "risk-investments-dba-vanderhoff-speed-and-chrome"
+    },
+    {
+      "id": 8296,
+      "name": "Westmor Industries",
+      "slug": "westmor-industries"
+    },
+    {
+      "id": 15675,
+      "name": "Bestmade Trailer",
+      "slug": "bestmade-trailer"
+    },
+    {
+      "id": 22385,
+      "name": "Eastmond Trailer Company",
+      "slug": "eastmond-trailer-company"
+    },
+    {
+      "id": 22897,
+      "name": "B100",
+      "slug": "b100"
+    },
+    {
+      "id": 22898,
+      "name": "B200",
+      "slug": "b200"
+    },
+    {
+      "id": 22899,
+      "name": "B300",
+      "slug": "b300"
+    },
+    {
+      "id": 22900,
+      "name": "B400",
+      "slug": "b400"
+    },
+    {
+      "id": 23082,
+      "name": "Horstmann Industries",
+      "slug": "horstmann-industries"
+    },
+    {
+      "id": 26926,
+      "name": "STM",
+      "slug": "stm"
+    }
+  ]
+}

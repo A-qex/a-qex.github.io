@@ -1,0 +1,83 @@
+{
+  "id": 445,
+  "name": "ROLLS-ROYCE",
+  "slug": "rolls-royce",
+  "logo": "logos/rolls-royce.svg",
+  "models": [
+    {
+      "id": 1689,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 1690,
+      "name": "Ghost",
+      "slug": "ghost"
+    },
+    {
+      "id": 1691,
+      "name": "Wraith",
+      "slug": "wraith"
+    },
+    {
+      "id": 9786,
+      "name": "Silver Dawn",
+      "slug": "silver-dawn"
+    },
+    {
+      "id": 9790,
+      "name": "Silver Spur",
+      "slug": "silver-spur"
+    },
+    {
+      "id": 9792,
+      "name": "Silver Spirit",
+      "slug": "silver-spirit"
+    },
+    {
+      "id": 9795,
+      "name": "Touring Limousine",
+      "slug": "touring-limousine"
+    },
+    {
+      "id": 9825,
+      "name": "Corniche",
+      "slug": "corniche"
+    },
+    {
+      "id": 9826,
+      "name": "Park Ward",
+      "slug": "park-ward"
+    },
+    {
+      "id": 9830,
+      "name": "Silver Seraph",
+      "slug": "silver-seraph"
+    },
+    {
+      "id": 10289,
+      "name": "Dawn",
+      "slug": "dawn"
+    },
+    {
+      "id": 14260,
+      "name": "Camargue",
+      "slug": "camargue"
+    },
+    {
+      "id": 25883,
+      "name": "Cullinan",
+      "slug": "cullinan"
+    },
+    {
+      "id": 27698,
+      "name": "Flying Spur",
+      "slug": "flying-spur"
+    },
+    {
+      "id": 32329,
+      "name": "Spectre",
+      "slug": "spectre"
+    }
+  ]
+}

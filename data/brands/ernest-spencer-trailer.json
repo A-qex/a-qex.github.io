@@ -1,0 +1,13 @@
+{
+  "id": 6067,
+  "name": "ERNEST SPENCER TRAILER",
+  "slug": "ernest-spencer-trailer",
+  "logo": "logos/ernest-spencer-trailer.svg",
+  "models": [
+    {
+      "id": 15897,
+      "name": "Ernest Spencer Trailer",
+      "slug": "ernest-spencer-trailer"
+    }
+  ]
+}

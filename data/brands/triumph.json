@@ -1,0 +1,513 @@
+{
+  "id": 565,
+  "name": "TRIUMPH",
+  "slug": "triumph",
+  "logo": "logos/triumph.svg",
+  "models": [
+    {
+      "id": 2894,
+      "name": "Trophy",
+      "slug": "trophy"
+    },
+    {
+      "id": 2895,
+      "name": "Daytona 675 R",
+      "slug": "daytona-675-r"
+    },
+    {
+      "id": 2896,
+      "name": "Trident",
+      "slug": "trident"
+    },
+    {
+      "id": 2897,
+      "name": "Sprint",
+      "slug": "sprint"
+    },
+    {
+      "id": 2898,
+      "name": "Tiger",
+      "slug": "tiger"
+    },
+    {
+      "id": 2900,
+      "name": "Adventurer",
+      "slug": "adventurer"
+    },
+    {
+      "id": 2901,
+      "name": "Thunderbird",
+      "slug": "thunderbird"
+    },
+    {
+      "id": 2903,
+      "name": "Speed Four",
+      "slug": "speed-four"
+    },
+    {
+      "id": 2904,
+      "name": "America",
+      "slug": "america"
+    },
+    {
+      "id": 2905,
+      "name": "Bonneville",
+      "slug": "bonneville"
+    },
+    {
+      "id": 2906,
+      "name": "SpeedMaster",
+      "slug": "speedmaster"
+    },
+    {
+      "id": 2907,
+      "name": "Scrambler",
+      "slug": "scrambler"
+    },
+    {
+      "id": 2908,
+      "name": "Thruxton",
+      "slug": "thruxton"
+    },
+    {
+      "id": 2909,
+      "name": "Rocket III",
+      "slug": "rocket-iii"
+    },
+    {
+      "id": 2910,
+      "name": "Street Triple",
+      "slug": "street-triple"
+    },
+    {
+      "id": 3440,
+      "name": "TT600",
+      "slug": "tt600"
+    },
+    {
+      "id": 10196,
+      "name": "Street Twin",
+      "slug": "street-twin"
+    },
+    {
+      "id": 12268,
+      "name": "Street Cup",
+      "slug": "street-cup"
+    },
+    {
+      "id": 14711,
+      "name": "TR7",
+      "slug": "tr7"
+    },
+    {
+      "id": 14712,
+      "name": "TR8",
+      "slug": "tr8"
+    },
+    {
+      "id": 15071,
+      "name": "Street Scrambler",
+      "slug": "street-scrambler"
+    },
+    {
+      "id": 25654,
+      "name": "Speed Twin",
+      "slug": "speed-twin"
+    },
+    {
+      "id": 26992,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 26993,
+      "name": "Speed Triple",
+      "slug": "speed-triple"
+    },
+    {
+      "id": 26995,
+      "name": "Rocket 3 R/GT",
+      "slug": "rocket-3-r-gt"
+    },
+    {
+      "id": 28649,
+      "name": "Daytona",
+      "slug": "daytona"
+    },
+    {
+      "id": 33305,
+      "name": "TRIUMPH TRAILERS",
+      "slug": "triumph-trailers"
+    },
+    {
+      "id": 34792,
+      "name": "Daytona 660",
+      "slug": "daytona-660"
+    },
+    {
+      "id": 34793,
+      "name": "Rocket 3 Storm R/GT",
+      "slug": "rocket-3-storm-r-gt"
+    },
+    {
+      "id": 35215,
+      "name": "Tiger Sport",
+      "slug": "tiger-sport"
+    },
+    {
+      "id": 35288,
+      "name": "Bobber TFC",
+      "slug": "bobber-tfc"
+    },
+    {
+      "id": 36401,
+      "name": "TF250-X",
+      "slug": "tf250-x"
+    },
+    {
+      "id": 36402,
+      "name": "TF450-RC Edition",
+      "slug": "tf450-rc-edition"
+    },
+    {
+      "id": 38172,
+      "name": "Tiger 900",
+      "slug": "tiger-900"
+    },
+    {
+      "id": 38173,
+      "name": "Tiger 1200",
+      "slug": "tiger-1200"
+    },
+    {
+      "id": 38174,
+      "name": "Tiger Sport 660",
+      "slug": "tiger-sport-660"
+    },
+    {
+      "id": 38175,
+      "name": "Tiger Sport 800",
+      "slug": "tiger-sport-800"
+    },
+    {
+      "id": 38176,
+      "name": "Tiger 850 Sport",
+      "slug": "tiger-850-sport"
+    },
+    {
+      "id": 38177,
+      "name": "Trident 660",
+      "slug": "trident-660"
+    },
+    {
+      "id": 38178,
+      "name": "Trident 800",
+      "slug": "trident-800"
+    },
+    {
+      "id": 38179,
+      "name": "Speed Twin 1200",
+      "slug": "speed-twin-1200"
+    },
+    {
+      "id": 38180,
+      "name": "Speed Twin 900",
+      "slug": "speed-twin-900"
+    },
+    {
+      "id": 38181,
+      "name": "Speed Triple 1200",
+      "slug": "speed-triple-1200"
+    },
+    {
+      "id": 38182,
+      "name": "Speed 400",
+      "slug": "speed-400"
+    },
+    {
+      "id": 38183,
+      "name": "Scrambler 400 X",
+      "slug": "scrambler-400-x"
+    },
+    {
+      "id": 38184,
+      "name": "Scrambler 400XC",
+      "slug": "scrambler-400xc"
+    },
+    {
+      "id": 38185,
+      "name": "Scrambler 1200 X",
+      "slug": "scrambler-1200-x"
+    },
+    {
+      "id": 38186,
+      "name": "Scrambler 1200 XE",
+      "slug": "scrambler-1200-xe"
+    },
+    {
+      "id": 38187,
+      "name": "Scrambler 900",
+      "slug": "scrambler-900"
+    },
+    {
+      "id": 38188,
+      "name": "Street Triple R",
+      "slug": "street-triple-r"
+    },
+    {
+      "id": 38189,
+      "name": "Street Triple RS",
+      "slug": "street-triple-rs"
+    },
+    {
+      "id": 38190,
+      "name": "Street Triple Moto2TM Edition",
+      "slug": "street-triple-moto2tm-edition"
+    },
+    {
+      "id": 38191,
+      "name": "Bonneville T100",
+      "slug": "bonneville-t100"
+    },
+    {
+      "id": 38192,
+      "name": "Bonneville T120",
+      "slug": "bonneville-t120"
+    },
+    {
+      "id": 38193,
+      "name": "Bonneville Speedmaster",
+      "slug": "bonneville-speedmaster"
+    },
+    {
+      "id": 38194,
+      "name": "Bonneville Bobber",
+      "slug": "bonneville-bobber"
+    },
+    {
+      "id": 38195,
+      "name": "Thruxton 400",
+      "slug": "thruxton-400"
+    },
+    {
+      "id": 38196,
+      "name": "Tracker 400",
+      "slug": "tracker-400"
+    },
+    {
+      "id": 38199,
+      "name": "Thruxton RS",
+      "slug": "thruxton-rs"
+    },
+    {
+      "id": 38200,
+      "name": "Speed Triple 1200 RS",
+      "slug": "speed-triple-1200-rs"
+    },
+    {
+      "id": 38201,
+      "name": "Speed Triple 1200 RR",
+      "slug": "speed-triple-1200-rr"
+    },
+    {
+      "id": 38202,
+      "name": "Speed Triple 1200 RX",
+      "slug": "speed-triple-1200-rx"
+    },
+    {
+      "id": 38203,
+      "name": "Tiger 1200 GT",
+      "slug": "tiger-1200-gt"
+    },
+    {
+      "id": 38205,
+      "name": "Tiger 900 GT",
+      "slug": "tiger-900-gt"
+    },
+    {
+      "id": 38206,
+      "name": "Tiger 900 Rally",
+      "slug": "tiger-900-rally"
+    },
+    {
+      "id": 38207,
+      "name": "Tiger 1200 Rally",
+      "slug": "tiger-1200-rally"
+    },
+    {
+      "id": 38208,
+      "name": "Street Triple Moto2 Edition",
+      "slug": "street-triple-moto2-edition"
+    },
+    {
+      "id": 38209,
+      "name": "Rocket 3 GT",
+      "slug": "rocket-3-gt"
+    },
+    {
+      "id": 38210,
+      "name": "Rocket 3 R",
+      "slug": "rocket-3-r"
+    },
+    {
+      "id": 38211,
+      "name": "Scrambler 1200 XC",
+      "slug": "scrambler-1200-xc"
+    },
+    {
+      "id": 38215,
+      "name": "Rocket 3",
+      "slug": "rocket-3"
+    },
+    {
+      "id": 38216,
+      "name": "Daytona Moto2 765",
+      "slug": "daytona-moto2-765"
+    },
+    {
+      "id": 38217,
+      "name": "Street Triple S",
+      "slug": "street-triple-s"
+    },
+    {
+      "id": 38218,
+      "name": "Thunderbird Storm",
+      "slug": "thunderbird-storm"
+    },
+    {
+      "id": 38219,
+      "name": "Thunderbird Commander",
+      "slug": "thunderbird-commander"
+    },
+    {
+      "id": 38220,
+      "name": "Thunderbird LT",
+      "slug": "thunderbird-lt"
+    },
+    {
+      "id": 38221,
+      "name": "Thruxton R",
+      "slug": "thruxton-r"
+    },
+    {
+      "id": 38223,
+      "name": "Tiger 800",
+      "slug": "tiger-800"
+    },
+    {
+      "id": 38224,
+      "name": "Speed Triple S",
+      "slug": "speed-triple-s"
+    },
+    {
+      "id": 38225,
+      "name": "Speed Triple R",
+      "slug": "speed-triple-r"
+    },
+    {
+      "id": 38226,
+      "name": "Speed Triple RS",
+      "slug": "speed-triple-rs"
+    },
+    {
+      "id": 38231,
+      "name": "Daytona 675",
+      "slug": "daytona-675"
+    },
+    {
+      "id": 38233,
+      "name": "Trophy 900",
+      "slug": "trophy-900"
+    },
+    {
+      "id": 38234,
+      "name": "Trophy 1200",
+      "slug": "trophy-1200"
+    },
+    {
+      "id": 38235,
+      "name": "Daytona 900",
+      "slug": "daytona-900"
+    },
+    {
+      "id": 38236,
+      "name": "Daytona 1200",
+      "slug": "daytona-1200"
+    },
+    {
+      "id": 38237,
+      "name": "Daytona Super III",
+      "slug": "daytona-super-iii"
+    },
+    {
+      "id": 38238,
+      "name": "Trident 900",
+      "slug": "trident-900"
+    },
+    {
+      "id": 38239,
+      "name": "Trident 750",
+      "slug": "trident-750"
+    },
+    {
+      "id": 38240,
+      "name": "Legend 750",
+      "slug": "legend-750"
+    },
+    {
+      "id": 38241,
+      "name": "Legend TT",
+      "slug": "legend-tt"
+    },
+    {
+      "id": 38242,
+      "name": "Sprint ST",
+      "slug": "sprint-st"
+    },
+    {
+      "id": 38243,
+      "name": "Sprint RS",
+      "slug": "sprint-rs"
+    },
+    {
+      "id": 38244,
+      "name": "Daytona 600",
+      "slug": "daytona-600"
+    },
+    {
+      "id": 38245,
+      "name": "Daytona 650",
+      "slug": "daytona-650"
+    },
+    {
+      "id": 38246,
+      "name": "Thruxton 1200",
+      "slug": "thruxton-1200"
+    },
+    {
+      "id": 38247,
+      "name": "Thruxton 1200R",
+      "slug": "thruxton-1200r"
+    },
+    {
+      "id": 38248,
+      "name": "Street Twin 900",
+      "slug": "street-twin-900"
+    },
+    {
+      "id": 38250,
+      "name": "Speed Triple 1050",
+      "slug": "speed-triple-1050"
+    },
+    {
+      "id": 38251,
+      "name": "Speed Triple 1050R",
+      "slug": "speed-triple-1050r"
+    },
+    {
+      "id": 38252,
+      "name": "Speedmaster 900",
+      "slug": "speedmaster-900"
+    }
+  ]
+}

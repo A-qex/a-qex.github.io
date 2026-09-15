@@ -1,0 +1,88 @@
+{
+  "id": 4785,
+  "name": "BENELLI",
+  "slug": "benelli",
+  "logo": "logos/benelli.svg",
+  "models": [
+    {
+      "id": 10557,
+      "name": "Caffenero",
+      "slug": "caffenero"
+    },
+    {
+      "id": 10558,
+      "name": "Zafferano",
+      "slug": "zafferano"
+    },
+    {
+      "id": 11284,
+      "name": "Tornado",
+      "slug": "tornado"
+    },
+    {
+      "id": 11287,
+      "name": "TNT",
+      "slug": "tnt"
+    },
+    {
+      "id": 17625,
+      "name": "302",
+      "slug": "302"
+    },
+    {
+      "id": 26697,
+      "name": "TRE-K",
+      "slug": "tre-k"
+    },
+    {
+      "id": 28200,
+      "name": "TRK",
+      "slug": "trk"
+    },
+    {
+      "id": 29792,
+      "name": "TNT",
+      "slug": "tnt"
+    },
+    {
+      "id": 29794,
+      "name": "VZ",
+      "slug": "vz"
+    },
+    {
+      "id": 29803,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 29804,
+      "name": "752",
+      "slug": "752"
+    },
+    {
+      "id": 29806,
+      "name": "Leoncino",
+      "slug": "leoncino"
+    },
+    {
+      "id": 29807,
+      "name": "180",
+      "slug": "180"
+    },
+    {
+      "id": 29808,
+      "name": "Panarea",
+      "slug": "panarea"
+    },
+    {
+      "id": 29809,
+      "name": "Imperiale",
+      "slug": "imperiale"
+    },
+    {
+      "id": 36171,
+      "name": "Tornado",
+      "slug": "tornado"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9088,
+  "name": "OZ BARS",
+  "slug": "oz-bars",
+  "logo": "logos/oz-bars.svg",
+  "models": [
+    {
+      "id": 23321,
+      "name": "OZ Bars",
+      "slug": "oz-bars"
+    }
+  ]
+}

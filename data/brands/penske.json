@@ -1,0 +1,13 @@
+{
+  "id": 9699,
+  "name": "PENSKE",
+  "slug": "penske",
+  "logo": "logos/penske.svg",
+  "models": [
+    {
+      "id": 24768,
+      "name": "Elite",
+      "slug": "elite"
+    }
+  ]
+}

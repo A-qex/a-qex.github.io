@@ -1,0 +1,13 @@
+{
+  "id": 3134,
+  "name": "SPEED STREET CUSTOM BUILDS",
+  "slug": "speed-street-custom-builds",
+  "logo": "logos/speed-street-custom-builds.svg",
+  "models": [
+    {
+      "id": 7222,
+      "name": "Speed Street Custom Builds",
+      "slug": "speed-street-custom-builds"
+    }
+  ]
+}

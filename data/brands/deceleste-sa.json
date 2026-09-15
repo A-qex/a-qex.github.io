@@ -1,0 +1,13 @@
+{
+  "id": 7681,
+  "name": "DECELESTE SA",
+  "slug": "deceleste-sa",
+  "logo": "logos/deceleste-sa.svg",
+  "models": [
+    {
+      "id": 20678,
+      "name": "Deceleste SA",
+      "slug": "deceleste-sa"
+    }
+  ]
+}

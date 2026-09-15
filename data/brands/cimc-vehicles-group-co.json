@@ -1,0 +1,13 @@
+{
+  "id": 4101,
+  "name": "CIMC VEHICLES GROUP CO",
+  "slug": "cimc-vehicles-group-co",
+  "logo": "logos/cimc-vehicles-group-co.svg",
+  "models": [
+    {
+      "id": 8811,
+      "name": "CIMC VEHICLES GROUP CO",
+      "slug": "cimc-vehicles-group-co"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3436,
+  "name": "VIKING-CIVES MIDWEST",
+  "slug": "viking-cives-midwest",
+  "logo": "logos/viking-cives-midwest.svg",
+  "models": [
+    {
+      "id": 7741,
+      "name": "Viking-Cives Midwest",
+      "slug": "viking-cives-midwest"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12507,
+  "name": "ROCKBAR",
+  "slug": "rockbar",
+  "logo": "logos/rockbar.svg",
+  "models": [
+    {
+      "id": 32617,
+      "name": "ROCKBAR",
+      "slug": "rockbar"
+    }
+  ]
+}

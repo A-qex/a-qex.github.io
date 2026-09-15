@@ -1,0 +1,23 @@
+{
+  "id": 13558,
+  "name": "TARA",
+  "slug": "tara",
+  "logo": "logos/tara.svg",
+  "models": [
+    {
+      "id": 12341,
+      "name": "TarasPort Trailers",
+      "slug": "tarasport-trailers"
+    },
+    {
+      "id": 36090,
+      "name": "TARA",
+      "slug": "tara"
+    },
+    {
+      "id": 38380,
+      "name": "Tarantino Custom Boats",
+      "slug": "tarantino-custom-boats"
+    }
+  ]
+}

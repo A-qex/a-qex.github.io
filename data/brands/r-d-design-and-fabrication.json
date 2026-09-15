@@ -1,0 +1,13 @@
+{
+  "id": 7912,
+  "name": "R & D DESIGN AND FABRICATION",
+  "slug": "r-d-design-and-fabrication",
+  "logo": "logos/r-d-design-and-fabrication.svg",
+  "models": [
+    {
+      "id": 21181,
+      "name": "R & D Design and Fabrication",
+      "slug": "r-d-design-and-fabrication"
+    }
+  ]
+}

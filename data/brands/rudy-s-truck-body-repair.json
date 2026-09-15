@@ -1,0 +1,13 @@
+{
+  "id": 6206,
+  "name": "RUDY'S TRUCK BODY REPAIR",
+  "slug": "rudy-s-truck-body-repair",
+  "logo": "logos/rudy-s-truck-body-repair.svg",
+  "models": [
+    {
+      "id": 17219,
+      "name": "Rudy's Truck Body Repair",
+      "slug": "rudy-s-truck-body-repair"
+    }
+  ]
+}

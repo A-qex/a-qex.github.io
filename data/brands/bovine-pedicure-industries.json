@@ -1,0 +1,13 @@
+{
+  "id": 3953,
+  "name": "BOVINE PEDICURE INDUSTRIES",
+  "slug": "bovine-pedicure-industries",
+  "logo": "logos/bovine-pedicure-industries.svg",
+  "models": [
+    {
+      "id": 8581,
+      "name": "Bovine Pedicure Industries",
+      "slug": "bovine-pedicure-industries"
+    }
+  ]
+}

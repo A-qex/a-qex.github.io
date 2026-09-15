@@ -1,0 +1,13 @@
+{
+  "id": 4032,
+  "name": "DLM",
+  "slug": "dlm",
+  "logo": "logos/dlm.svg",
+  "models": [
+    {
+      "id": 8701,
+      "name": "DLM",
+      "slug": "dlm"
+    }
+  ]
+}

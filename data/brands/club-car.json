@@ -1,0 +1,128 @@
+{
+  "id": 484,
+  "name": "CLUB CAR",
+  "slug": "club-car",
+  "logo": "logos/club-car.svg",
+  "models": [
+    {
+      "id": 1952,
+      "name": "Low Speed Vehicle / Class A Club Car",
+      "slug": "low-speed-vehicle-class-a-club-car"
+    },
+    {
+      "id": 1954,
+      "name": "The Classic Series",
+      "slug": "the-classic-series"
+    },
+    {
+      "id": 1955,
+      "name": "Pan-European Homologated Tractor",
+      "slug": "pan-european-homologated-tractor"
+    },
+    {
+      "id": 1956,
+      "name": "Pan-European Homologated Quadricycle",
+      "slug": "pan-european-homologated-quadricycle"
+    },
+    {
+      "id": 10793,
+      "name": "Club Car",
+      "slug": "club-car"
+    },
+    {
+      "id": 13809,
+      "name": "Carryall 2 LSV",
+      "slug": "carryall-2-lsv"
+    },
+    {
+      "id": 13810,
+      "name": "Carryall 6 LSV",
+      "slug": "carryall-6-lsv"
+    },
+    {
+      "id": 13811,
+      "name": "Villager 2 LSV",
+      "slug": "villager-2-lsv"
+    },
+    {
+      "id": 13812,
+      "name": "Villager 2+2 LSV",
+      "slug": "villager-2-2-lsv"
+    },
+    {
+      "id": 13813,
+      "name": "Carryall 510",
+      "slug": "carryall-510"
+    },
+    {
+      "id": 13814,
+      "name": "Carryall 710",
+      "slug": "carryall-710"
+    },
+    {
+      "id": 13817,
+      "name": "Carryall 510 LSV / Carryall 710 LSV",
+      "slug": "carryall-510-lsv-carryall-710-lsv"
+    },
+    {
+      "id": 13818,
+      "name": "272 Style",
+      "slug": "272-style"
+    },
+    {
+      "id": 20594,
+      "name": "Two Passenger",
+      "slug": "two-passenger"
+    },
+    {
+      "id": 20597,
+      "name": "Four Passenger",
+      "slug": "four-passenger"
+    },
+    {
+      "id": 20601,
+      "name": "Six Passenger",
+      "slug": "six-passenger"
+    },
+    {
+      "id": 20603,
+      "name": "Eight Passenger",
+      "slug": "eight-passenger"
+    },
+    {
+      "id": 21931,
+      "name": "Passenger",
+      "slug": "passenger"
+    },
+    {
+      "id": 21932,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 27581,
+      "name": "70E",
+      "slug": "70e"
+    },
+    {
+      "id": 36677,
+      "name": "U21",
+      "slug": "u21"
+    },
+    {
+      "id": 36678,
+      "name": "G21",
+      "slug": "g21"
+    },
+    {
+      "id": 36679,
+      "name": "Cru",
+      "slug": "cru"
+    },
+    {
+      "id": 36680,
+      "name": "Onward",
+      "slug": "onward"
+    }
+  ]
+}

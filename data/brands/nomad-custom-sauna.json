@@ -1,0 +1,13 @@
+{
+  "id": 13690,
+  "name": "NOMAD CUSTOM SAUNA",
+  "slug": "nomad-custom-sauna",
+  "logo": "logos/nomad-custom-sauna.svg",
+  "models": [
+    {
+      "id": 36562,
+      "name": "Nomad Custom Sauna",
+      "slug": "nomad-custom-sauna"
+    }
+  ]
+}

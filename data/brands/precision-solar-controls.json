@@ -1,0 +1,13 @@
+{
+  "id": 3140,
+  "name": "PRECISION SOLAR CONTROLS",
+  "slug": "precision-solar-controls",
+  "logo": "logos/precision-solar-controls.svg",
+  "models": [
+    {
+      "id": 7238,
+      "name": "Precision Solar Controls",
+      "slug": "precision-solar-controls"
+    }
+  ]
+}

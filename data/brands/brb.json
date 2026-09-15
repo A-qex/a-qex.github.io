@@ -1,0 +1,13 @@
+{
+  "id": 11386,
+  "name": "BRB",
+  "slug": "brb",
+  "logo": "logos/brb.svg",
+  "models": [
+    {
+      "id": 29504,
+      "name": "BRB",
+      "slug": "brb"
+    }
+  ]
+}

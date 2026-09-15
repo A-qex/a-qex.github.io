@@ -1,0 +1,13 @@
+{
+  "id": 9719,
+  "name": "ALUMATECH TRAILERS",
+  "slug": "alumatech-trailers",
+  "logo": "logos/alumatech-trailers.svg",
+  "models": [
+    {
+      "id": 24880,
+      "name": "Alumatech Trailers",
+      "slug": "alumatech-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7785,
+  "name": "ALLIED MACHINE INC",
+  "slug": "allied-machine-inc",
+  "logo": "logos/allied-machine-inc.svg",
+  "models": [
+    {
+      "id": 20884,
+      "name": "Allied Machine Inc Trailer",
+      "slug": "allied-machine-inc-trailer"
+    }
+  ]
+}

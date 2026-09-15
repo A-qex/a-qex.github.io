@@ -1,0 +1,13 @@
+{
+  "id": 5905,
+  "name": "SHREVEPORT",
+  "slug": "shreveport",
+  "logo": "logos/shreveport.svg",
+  "models": [
+    {
+      "id": 15381,
+      "name": "Shreveport Rod Specialties",
+      "slug": "shreveport-rod-specialties"
+    }
+  ]
+}

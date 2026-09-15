@@ -1,0 +1,13 @@
+{
+  "id": 6294,
+  "name": "ADVANCE MECHANICAL SERVICE",
+  "slug": "advance-mechanical-service",
+  "logo": "logos/advance-mechanical-service.svg",
+  "models": [
+    {
+      "id": 17414,
+      "name": "Advance Mechanical Service",
+      "slug": "advance-mechanical-service"
+    }
+  ]
+}

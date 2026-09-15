@@ -1,0 +1,13 @@
+{
+  "id": 12430,
+  "name": "EH WACHS",
+  "slug": "eh-wachs",
+  "logo": "logos/eh-wachs.svg",
+  "models": [
+    {
+      "id": 32389,
+      "name": "EH Wachs",
+      "slug": "eh-wachs"
+    }
+  ]
+}

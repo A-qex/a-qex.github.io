@@ -1,0 +1,13 @@
+{
+  "id": 11401,
+  "name": "SMARTFEED",
+  "slug": "smartfeed",
+  "logo": "logos/smartfeed.svg",
+  "models": [
+    {
+      "id": 29520,
+      "name": "SmartFeed",
+      "slug": "smartfeed"
+    }
+  ]
+}

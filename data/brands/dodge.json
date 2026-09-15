@@ -1,0 +1,283 @@
+{
+  "id": 476,
+  "name": "DODGE",
+  "slug": "dodge",
+  "logo": "logos/dodge.svg",
+  "models": [
+    {
+      "id": 1892,
+      "name": "Avenger",
+      "slug": "avenger"
+    },
+    {
+      "id": 1893,
+      "name": "Challenger",
+      "slug": "challenger"
+    },
+    {
+      "id": 1895,
+      "name": "Charger",
+      "slug": "charger"
+    },
+    {
+      "id": 1896,
+      "name": "Caliber",
+      "slug": "caliber"
+    },
+    {
+      "id": 1897,
+      "name": "Viper",
+      "slug": "viper"
+    },
+    {
+      "id": 1938,
+      "name": "Ram",
+      "slug": "ram"
+    },
+    {
+      "id": 1939,
+      "name": "Journey",
+      "slug": "journey"
+    },
+    {
+      "id": 1940,
+      "name": "Nitro",
+      "slug": "nitro"
+    },
+    {
+      "id": 1941,
+      "name": "Dakota",
+      "slug": "dakota"
+    },
+    {
+      "id": 1942,
+      "name": "Caravan/Grand Caravan",
+      "slug": "caravan-grand-caravan"
+    },
+    {
+      "id": 1958,
+      "name": "Ram Chassis Cab",
+      "slug": "ram-chassis-cab"
+    },
+    {
+      "id": 2054,
+      "name": "Dart",
+      "slug": "dart"
+    },
+    {
+      "id": 3120,
+      "name": "Sprinter",
+      "slug": "sprinter"
+    },
+    {
+      "id": 3121,
+      "name": "Sprinter",
+      "slug": "sprinter"
+    },
+    {
+      "id": 3508,
+      "name": "Durango",
+      "slug": "durango"
+    },
+    {
+      "id": 3510,
+      "name": "Chassis with Powertrain",
+      "slug": "chassis-with-powertrain"
+    },
+    {
+      "id": 3680,
+      "name": "Magnum",
+      "slug": "magnum"
+    },
+    {
+      "id": 4770,
+      "name": "Dodgen Industries",
+      "slug": "dodgen-industries"
+    },
+    {
+      "id": 5878,
+      "name": "Intrepid",
+      "slug": "intrepid"
+    },
+    {
+      "id": 5879,
+      "name": "Stratus",
+      "slug": "stratus"
+    },
+    {
+      "id": 5880,
+      "name": "Neon",
+      "slug": "neon"
+    },
+    {
+      "id": 6250,
+      "name": "Colt",
+      "slug": "colt"
+    },
+    {
+      "id": 6254,
+      "name": "Stealth",
+      "slug": "stealth"
+    },
+    {
+      "id": 6356,
+      "name": "Ramcharger",
+      "slug": "ramcharger"
+    },
+    {
+      "id": 10962,
+      "name": "Ram Van",
+      "slug": "ram-van"
+    },
+    {
+      "id": 10963,
+      "name": "Ram Wagon",
+      "slug": "ram-wagon"
+    },
+    {
+      "id": 14351,
+      "name": "Spirit",
+      "slug": "spirit"
+    },
+    {
+      "id": 14363,
+      "name": "Shadow",
+      "slug": "shadow"
+    },
+    {
+      "id": 14375,
+      "name": "Dynasty",
+      "slug": "dynasty"
+    },
+    {
+      "id": 14376,
+      "name": "Daytona",
+      "slug": "daytona"
+    },
+    {
+      "id": 14389,
+      "name": "Monaco",
+      "slug": "monaco"
+    },
+    {
+      "id": 14402,
+      "name": "OMNI",
+      "slug": "omni"
+    },
+    {
+      "id": 14414,
+      "name": "Shelby Charger",
+      "slug": "shelby-charger"
+    },
+    {
+      "id": 14415,
+      "name": "ARIES",
+      "slug": "aries"
+    },
+    {
+      "id": 14416,
+      "name": "600",
+      "slug": "600"
+    },
+    {
+      "id": 14417,
+      "name": "DIPLOMAT",
+      "slug": "diplomat"
+    },
+    {
+      "id": 14418,
+      "name": "LANCER",
+      "slug": "lancer"
+    },
+    {
+      "id": 14419,
+      "name": "Conquest",
+      "slug": "conquest"
+    },
+    {
+      "id": 14766,
+      "name": "400",
+      "slug": "400"
+    },
+    {
+      "id": 14767,
+      "name": "Mirada",
+      "slug": "mirada"
+    },
+    {
+      "id": 14772,
+      "name": "ST.REGIS",
+      "slug": "st-regis"
+    },
+    {
+      "id": 14831,
+      "name": "Caravan",
+      "slug": "caravan"
+    },
+    {
+      "id": 14832,
+      "name": "Grand Caravan",
+      "slug": "grand-caravan"
+    },
+    {
+      "id": 14864,
+      "name": "RAM 50",
+      "slug": "ram-50"
+    },
+    {
+      "id": 14868,
+      "name": "D-Series",
+      "slug": "d-series"
+    },
+    {
+      "id": 14869,
+      "name": "W-Series",
+      "slug": "w-series"
+    },
+    {
+      "id": 14939,
+      "name": "Raider",
+      "slug": "raider"
+    },
+    {
+      "id": 14969,
+      "name": "Mini Ram",
+      "slug": "mini-ram"
+    },
+    {
+      "id": 15003,
+      "name": "Royal Mini Ram Van",
+      "slug": "royal-mini-ram-van"
+    },
+    {
+      "id": 15056,
+      "name": "D50",
+      "slug": "d50"
+    },
+    {
+      "id": 15083,
+      "name": "Rampage",
+      "slug": "rampage"
+    },
+    {
+      "id": 15124,
+      "name": "RD200 / RD250",
+      "slug": "rd200-rd250"
+    },
+    {
+      "id": 21501,
+      "name": "580 Series",
+      "slug": "580-series"
+    },
+    {
+      "id": 21502,
+      "name": "480 Series",
+      "slug": "480-series"
+    },
+    {
+      "id": 30576,
+      "name": "Hornet",
+      "slug": "hornet"
+    }
+  ]
+}

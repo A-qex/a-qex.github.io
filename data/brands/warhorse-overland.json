@@ -1,0 +1,13 @@
+{
+  "id": 13174,
+  "name": "WARHORSE OVERLAND",
+  "slug": "warhorse-overland",
+  "logo": "logos/warhorse-overland.svg",
+  "models": [
+    {
+      "id": 34899,
+      "name": "WARHORSE OVERLAND",
+      "slug": "warhorse-overland"
+    }
+  ]
+}

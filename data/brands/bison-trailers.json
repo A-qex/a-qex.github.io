@@ -1,0 +1,13 @@
+{
+  "id": 10401,
+  "name": "BISON TRAILERS",
+  "slug": "bison-trailers",
+  "logo": "logos/bison-trailers.svg",
+  "models": [
+    {
+      "id": 27451,
+      "name": "Bison Trailers",
+      "slug": "bison-trailers"
+    }
+  ]
+}

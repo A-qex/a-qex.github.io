@@ -1,0 +1,13 @@
+{
+  "id": 3289,
+  "name": "TEJAS TRAILERS",
+  "slug": "tejas-trailers",
+  "logo": "logos/tejas-trailers.svg",
+  "models": [
+    {
+      "id": 7433,
+      "name": "Tejas Trailers",
+      "slug": "tejas-trailers"
+    }
+  ]
+}

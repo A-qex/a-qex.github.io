@@ -1,0 +1,13 @@
+{
+  "id": 2937,
+  "name": "RIVER BEND CHOPPERS",
+  "slug": "river-bend-choppers",
+  "logo": "logos/river-bend-choppers.svg",
+  "models": [
+    {
+      "id": 6911,
+      "name": "River Bend Choppers, Inc.",
+      "slug": "river-bend-choppers-inc"
+    }
+  ]
+}

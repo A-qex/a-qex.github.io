@@ -1,0 +1,13 @@
+{
+  "id": 5693,
+  "name": "BESTRAILERS",
+  "slug": "bestrailers",
+  "logo": "logos/bestrailers.svg",
+  "models": [
+    {
+      "id": 14912,
+      "name": "BesTrailers",
+      "slug": "bestrailers"
+    }
+  ]
+}

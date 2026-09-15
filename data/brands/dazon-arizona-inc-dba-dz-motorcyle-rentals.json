@@ -1,0 +1,13 @@
+{
+  "id": 7662,
+  "name": "DAZON ( ARIZONA) INC DBA DZ MOTORCYLE RENTALS",
+  "slug": "dazon-arizona-inc-dba-dz-motorcyle-rentals",
+  "logo": "logos/dazon-arizona-inc-dba-dz-motorcyle-rentals.svg",
+  "models": [
+    {
+      "id": 20632,
+      "name": "Sicilian",
+      "slug": "sicilian"
+    }
+  ]
+}

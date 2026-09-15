@@ -1,0 +1,13 @@
+{
+  "id": 4272,
+  "name": "POND KING",
+  "slug": "pond-king",
+  "logo": "logos/pond-king.svg",
+  "models": [
+    {
+      "id": 9054,
+      "name": "POND KING",
+      "slug": "pond-king"
+    }
+  ]
+}

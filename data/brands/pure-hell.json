@@ -1,0 +1,13 @@
+{
+  "id": 2578,
+  "name": "PURE HELL",
+  "slug": "pure-hell",
+  "logo": "logos/pure-hell.svg",
+  "models": [
+    {
+      "id": 6407,
+      "name": "Pure Hell",
+      "slug": "pure-hell"
+    }
+  ]
+}

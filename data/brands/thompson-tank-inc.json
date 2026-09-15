@@ -1,0 +1,58 @@
+{
+  "id": 7870,
+  "name": "THOMPSON TANK INC",
+  "slug": "thompson-tank-inc",
+  "logo": "logos/thompson-tank-inc.svg",
+  "models": [
+    {
+      "id": 21083,
+      "name": "Non-Code",
+      "slug": "non-code"
+    },
+    {
+      "id": 21084,
+      "name": "MC-306",
+      "slug": "mc-306"
+    },
+    {
+      "id": 21085,
+      "name": "MC-307",
+      "slug": "mc-307"
+    },
+    {
+      "id": 21086,
+      "name": "MC-312",
+      "slug": "mc-312"
+    },
+    {
+      "id": 21087,
+      "name": "McC-307/MC-312",
+      "slug": "mcc-307-mc-312"
+    },
+    {
+      "id": 21088,
+      "name": "Exemption",
+      "slug": "exemption"
+    },
+    {
+      "id": 21089,
+      "name": "DOT 406",
+      "slug": "dot-406"
+    },
+    {
+      "id": 21090,
+      "name": "DOT 407",
+      "slug": "dot-407"
+    },
+    {
+      "id": 21091,
+      "name": "DOT 412",
+      "slug": "dot-412"
+    },
+    {
+      "id": 21092,
+      "name": "DOT 407/412",
+      "slug": "dot-407-412"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9884,
+  "name": "TIMBER RIDGE COUNTRY CABINS",
+  "slug": "timber-ridge-country-cabins",
+  "logo": "logos/timber-ridge-country-cabins.svg",
+  "models": [
+    {
+      "id": 25413,
+      "name": "Timber Ridge Country Cabins",
+      "slug": "timber-ridge-country-cabins"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8244,
+  "name": "ROB'S WELDING & FABRICATION",
+  "slug": "rob-s-welding-fabrication",
+  "logo": "logos/rob-s-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 21940,
+      "name": "Rob's Welding & Fabrication Trailer",
+      "slug": "rob-s-welding-fabrication-trailer"
+    }
+  ]
+}

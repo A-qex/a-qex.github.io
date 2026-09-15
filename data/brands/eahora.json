@@ -1,0 +1,68 @@
+{
+  "id": 11337,
+  "name": "EAHORA",
+  "slug": "eahora",
+  "logo": "logos/eahora.svg",
+  "models": [
+    {
+      "id": 29401,
+      "name": "M7",
+      "slug": "m7"
+    },
+    {
+      "id": 29404,
+      "name": "H10",
+      "slug": "h10"
+    },
+    {
+      "id": 31386,
+      "name": "M1",
+      "slug": "m1"
+    },
+    {
+      "id": 31389,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 31392,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 31395,
+      "name": "M6",
+      "slug": "m6"
+    },
+    {
+      "id": 31398,
+      "name": "M4",
+      "slug": "m4"
+    },
+    {
+      "id": 31401,
+      "name": "M5",
+      "slug": "m5"
+    },
+    {
+      "id": 31404,
+      "name": "M8",
+      "slug": "m8"
+    },
+    {
+      "id": 31407,
+      "name": "M11",
+      "slug": "m11"
+    },
+    {
+      "id": 31410,
+      "name": "M9",
+      "slug": "m9"
+    },
+    {
+      "id": 31413,
+      "name": "H8",
+      "slug": "h8"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7158,
+  "name": "ELIMINATOR TRAILERS",
+  "slug": "eliminator-trailers",
+  "logo": "logos/eliminator-trailers.svg",
+  "models": [
+    {
+      "id": 19153,
+      "name": "Eliminator Trailers",
+      "slug": "eliminator-trailers"
+    }
+  ]
+}

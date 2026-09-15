@@ -1,0 +1,13 @@
+{
+  "id": 8831,
+  "name": "TMC TRAILERS, LLC",
+  "slug": "tmc-trailers-llc",
+  "logo": "logos/tmc-trailers-llc.svg",
+  "models": [
+    {
+      "id": 22930,
+      "name": "TMC Trailers, LLC",
+      "slug": "tmc-trailers-llc"
+    }
+  ]
+}

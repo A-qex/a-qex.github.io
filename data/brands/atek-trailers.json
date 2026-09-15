@@ -1,0 +1,13 @@
+{
+  "id": 3941,
+  "name": "ATEK TRAILERS",
+  "slug": "atek-trailers",
+  "logo": "logos/atek-trailers.svg",
+  "models": [
+    {
+      "id": 8573,
+      "name": "Atek Trailers",
+      "slug": "atek-trailers"
+    }
+  ]
+}

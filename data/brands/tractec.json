@@ -1,0 +1,13 @@
+{
+  "id": 12535,
+  "name": "TRACTEC",
+  "slug": "tractec",
+  "logo": "logos/tractec.svg",
+  "models": [
+    {
+      "id": 32674,
+      "name": "TRACTEC",
+      "slug": "tractec"
+    }
+  ]
+}

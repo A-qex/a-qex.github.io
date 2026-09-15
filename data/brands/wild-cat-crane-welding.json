@@ -1,0 +1,13 @@
+{
+  "id": 3788,
+  "name": "WILD CAT CRANE & WELDING",
+  "slug": "wild-cat-crane-welding",
+  "logo": "logos/wild-cat-crane-welding.svg",
+  "models": [
+    {
+      "id": 8317,
+      "name": "Wild Cat Crane & Welding, Inc.",
+      "slug": "wild-cat-crane-welding-inc"
+    }
+  ]
+}

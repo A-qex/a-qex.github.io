@@ -1,0 +1,18 @@
+{
+  "id": 3709,
+  "name": "TOA USA",
+  "slug": "toa-usa",
+  "logo": "logos/toa-usa.svg",
+  "models": [
+    {
+      "id": 8148,
+      "name": "Total Outdoor Adventures",
+      "slug": "total-outdoor-adventures"
+    },
+    {
+      "id": 22196,
+      "name": "Pop Up",
+      "slug": "pop-up"
+    }
+  ]
+}

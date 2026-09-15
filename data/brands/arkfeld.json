@@ -1,0 +1,13 @@
+{
+  "id": 1152,
+  "name": "ARKFELD",
+  "slug": "arkfeld",
+  "logo": "logos/arkfeld.svg",
+  "models": [
+    {
+      "id": 4459,
+      "name": "Arkfeld",
+      "slug": "arkfeld"
+    }
+  ]
+}

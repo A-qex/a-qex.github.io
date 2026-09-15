@@ -1,0 +1,13 @@
+{
+  "id": 11172,
+  "name": "BUILTT",
+  "slug": "builtt",
+  "logo": "logos/builtt.svg",
+  "models": [
+    {
+      "id": 29168,
+      "name": "BUILTT",
+      "slug": "builtt"
+    }
+  ]
+}

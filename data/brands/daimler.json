@@ -1,0 +1,18 @@
+{
+  "id": 10285,
+  "name": "DAIMLER",
+  "slug": "daimler",
+  "logo": "logos/daimler.svg",
+  "models": [
+    {
+      "id": 27192,
+      "name": "DT",
+      "slug": "dt"
+    },
+    {
+      "id": 27193,
+      "name": "DS",
+      "slug": "ds"
+    }
+  ]
+}

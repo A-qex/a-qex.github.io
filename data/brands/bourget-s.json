@@ -1,0 +1,63 @@
+{
+  "id": 6654,
+  "name": "BOURGET'S",
+  "slug": "bourget-s",
+  "logo": "logos/bourget-s.svg",
+  "models": [
+    {
+      "id": 18020,
+      "name": "Low Blow",
+      "slug": "low-blow"
+    },
+    {
+      "id": 18021,
+      "name": "Pro-Gets",
+      "slug": "pro-gets"
+    },
+    {
+      "id": 18022,
+      "name": "Python",
+      "slug": "python"
+    },
+    {
+      "id": 18023,
+      "name": "Bourgetster",
+      "slug": "bourgetster"
+    },
+    {
+      "id": 18024,
+      "name": "Kruzer",
+      "slug": "kruzer"
+    },
+    {
+      "id": 18025,
+      "name": "Protrak",
+      "slug": "protrak"
+    },
+    {
+      "id": 18026,
+      "name": "Fat Daddy",
+      "slug": "fat-daddy"
+    },
+    {
+      "id": 18027,
+      "name": "Retro",
+      "slug": "retro"
+    },
+    {
+      "id": 18029,
+      "name": "Joker",
+      "slug": "joker"
+    },
+    {
+      "id": 18030,
+      "name": "Ace / Auti-Mo",
+      "slug": "ace-auti-mo"
+    },
+    {
+      "id": 18031,
+      "name": "Magnum",
+      "slug": "magnum"
+    }
+  ]
+}

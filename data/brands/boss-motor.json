@@ -1,0 +1,18 @@
+{
+  "id": 11999,
+  "name": "BOSS MOTOR",
+  "slug": "boss-motor",
+  "logo": "logos/boss-motor.svg",
+  "models": [
+    {
+      "id": 31110,
+      "name": "CRS",
+      "slug": "crs"
+    },
+    {
+      "id": 31111,
+      "name": "CR",
+      "slug": "cr"
+    }
+  ]
+}

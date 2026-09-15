@@ -1,0 +1,13 @@
+{
+  "id": 11810,
+  "name": "USA CHASSIS",
+  "slug": "usa-chassis",
+  "logo": "logos/usa-chassis.svg",
+  "models": [
+    {
+      "id": 30530,
+      "name": "USA Chassis",
+      "slug": "usa-chassis"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 4055,
+  "name": "DIAMONDBACK TRAILER",
+  "slug": "diamondback-trailer",
+  "logo": "logos/diamondback-trailer.svg",
+  "models": [
+    {
+      "id": 4684,
+      "name": "Diamondback Trailers, LLC.",
+      "slug": "diamondback-trailers-llc"
+    },
+    {
+      "id": 8726,
+      "name": "DiamondBack Trailer",
+      "slug": "diamondback-trailer"
+    },
+    {
+      "id": 19820,
+      "name": "Diamondback Trailers",
+      "slug": "diamondback-trailers"
+    },
+    {
+      "id": 23326,
+      "name": "DiamondBack Trailer Mfg.",
+      "slug": "diamondback-trailer-mfg"
+    }
+  ]
+}

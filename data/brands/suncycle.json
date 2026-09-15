@@ -1,0 +1,23 @@
+{
+  "id": 11821,
+  "name": "SUNCYCLE",
+  "slug": "suncycle",
+  "logo": "logos/suncycle.svg",
+  "models": [
+    {
+      "id": 30551,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30552,
+      "name": "SMD",
+      "slug": "smd"
+    },
+    {
+      "id": 30561,
+      "name": "H1",
+      "slug": "h1"
+    }
+  ]
+}

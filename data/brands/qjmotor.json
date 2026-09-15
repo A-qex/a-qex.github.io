@@ -1,0 +1,73 @@
+{
+  "id": 11535,
+  "name": "QJMOTOR",
+  "slug": "qjmotor",
+  "logo": "logos/qjmotor.svg",
+  "models": [
+    {
+      "id": 29795,
+      "name": "SRK",
+      "slug": "srk"
+    },
+    {
+      "id": 29799,
+      "name": "SRT",
+      "slug": "srt"
+    },
+    {
+      "id": 29800,
+      "name": "LTR",
+      "slug": "ltr"
+    },
+    {
+      "id": 29801,
+      "name": "VPS",
+      "slug": "vps"
+    },
+    {
+      "id": 29802,
+      "name": "SRV",
+      "slug": "srv"
+    },
+    {
+      "id": 31099,
+      "name": "Q2",
+      "slug": "q2"
+    },
+    {
+      "id": 31100,
+      "name": "EZ",
+      "slug": "ez"
+    },
+    {
+      "id": 31101,
+      "name": "G2",
+      "slug": "g2"
+    },
+    {
+      "id": 31102,
+      "name": "SRF",
+      "slug": "srf"
+    },
+    {
+      "id": 36149,
+      "name": "SFA",
+      "slug": "sfa"
+    },
+    {
+      "id": 36150,
+      "name": "Fort",
+      "slug": "fort"
+    },
+    {
+      "id": 36151,
+      "name": "ATR",
+      "slug": "atr"
+    },
+    {
+      "id": 36152,
+      "name": "SVT",
+      "slug": "svt"
+    }
+  ]
+}

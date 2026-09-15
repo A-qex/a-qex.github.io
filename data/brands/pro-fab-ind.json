@@ -1,0 +1,13 @@
+{
+  "id": 3107,
+  "name": "PRO FAB IND",
+  "slug": "pro-fab-ind",
+  "logo": "logos/pro-fab-ind.svg",
+  "models": [
+    {
+      "id": 7133,
+      "name": "Pro Fab IND",
+      "slug": "pro-fab-ind"
+    }
+  ]
+}

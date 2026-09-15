@@ -1,0 +1,13 @@
+{
+  "id": 1054,
+  "name": "ELEVATED SECURITY",
+  "slug": "elevated-security",
+  "logo": "logos/elevated-security.svg",
+  "models": [
+    {
+      "id": 4312,
+      "name": "Elevated Security",
+      "slug": "elevated-security"
+    }
+  ]
+}

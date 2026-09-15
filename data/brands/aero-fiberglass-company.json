@@ -1,0 +1,23 @@
+{
+  "id": 7793,
+  "name": "AERO FIBERGLASS COMPANY",
+  "slug": "aero-fiberglass-company",
+  "logo": "logos/aero-fiberglass-company.svg",
+  "models": [
+    {
+      "id": 20941,
+      "name": "Luggage",
+      "slug": "luggage"
+    },
+    {
+      "id": 20942,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 20943,
+      "name": "Special",
+      "slug": "special"
+    }
+  ]
+}

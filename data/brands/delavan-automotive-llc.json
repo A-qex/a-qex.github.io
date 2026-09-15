@@ -1,0 +1,13 @@
+{
+  "id": 10204,
+  "name": "DELAVAN AUTOMOTIVE, LLC",
+  "slug": "delavan-automotive-llc",
+  "logo": "logos/delavan-automotive-llc.svg",
+  "models": [
+    {
+      "id": 26600,
+      "name": "Delavan Automotive, LLC",
+      "slug": "delavan-automotive-llc"
+    }
+  ]
+}

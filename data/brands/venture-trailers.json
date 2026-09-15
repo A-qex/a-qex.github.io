@@ -1,0 +1,28 @@
+{
+  "id": 3370,
+  "name": "VENTURE TRAILERS",
+  "slug": "venture-trailers",
+  "logo": "logos/venture-trailers.svg",
+  "models": [
+    {
+      "id": 7629,
+      "name": "Venture Trailers, Inc.",
+      "slug": "venture-trailers-inc"
+    },
+    {
+      "id": 8481,
+      "name": "Adventure Trailers",
+      "slug": "adventure-trailers"
+    },
+    {
+      "id": 21008,
+      "name": "Cumberland Adventure Trailers, LLC",
+      "slug": "cumberland-adventure-trailers-llc"
+    },
+    {
+      "id": 36625,
+      "name": "Lobo Adventure Trailers",
+      "slug": "lobo-adventure-trailers"
+    }
+  ]
+}

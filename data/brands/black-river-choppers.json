@@ -1,0 +1,13 @@
+{
+  "id": 1341,
+  "name": "BLACK RIVER CHOPPERS",
+  "slug": "black-river-choppers",
+  "logo": "logos/black-river-choppers.svg",
+  "models": [
+    {
+      "id": 8790,
+      "name": "Black River Choppers",
+      "slug": "black-river-choppers"
+    }
+  ]
+}

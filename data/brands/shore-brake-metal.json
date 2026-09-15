@@ -1,0 +1,13 @@
+{
+  "id": 14130,
+  "name": "SHORE BRAKE METAL",
+  "slug": "shore-brake-metal",
+  "logo": "logos/shore-brake-metal.svg",
+  "models": [
+    {
+      "id": 38071,
+      "name": "Shore Brake Metal",
+      "slug": "shore-brake-metal"
+    }
+  ]
+}

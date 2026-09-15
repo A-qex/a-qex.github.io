@@ -1,0 +1,13 @@
+{
+  "id": 2076,
+  "name": "BIG HORN",
+  "slug": "big-horn",
+  "logo": "logos/big-horn.svg",
+  "models": [
+    {
+      "id": 5832,
+      "name": "Big Horn",
+      "slug": "big-horn"
+    }
+  ]
+}

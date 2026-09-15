@@ -1,0 +1,13 @@
+{
+  "id": 5173,
+  "name": "EAST COAST MANUFACTURING & DESIGN",
+  "slug": "east-coast-manufacturing-design",
+  "logo": "logos/east-coast-manufacturing-design.svg",
+  "models": [
+    {
+      "id": 13014,
+      "name": "East Coast Manufacturing & Design",
+      "slug": "east-coast-manufacturing-design"
+    }
+  ]
+}

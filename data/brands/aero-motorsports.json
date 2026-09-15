@@ -1,0 +1,18 @@
+{
+  "id": 8904,
+  "name": "AERO MOTORSPORTS",
+  "slug": "aero-motorsports",
+  "logo": "logos/aero-motorsports.svg",
+  "models": [
+    {
+      "id": 23012,
+      "name": "DIO",
+      "slug": "dio"
+    },
+    {
+      "id": 23013,
+      "name": "ZX5",
+      "slug": "zx5"
+    }
+  ]
+}

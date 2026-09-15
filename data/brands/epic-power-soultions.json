@@ -1,0 +1,13 @@
+{
+  "id": 12135,
+  "name": "EPIC POWER SOULTIONS",
+  "slug": "epic-power-soultions",
+  "logo": "logos/epic-power-soultions.svg",
+  "models": [
+    {
+      "id": 31546,
+      "name": "EPIC",
+      "slug": "epic"
+    }
+  ]
+}

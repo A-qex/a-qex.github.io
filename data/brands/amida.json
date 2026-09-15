@@ -1,0 +1,13 @@
+{
+  "id": 13523,
+  "name": "AMIDA",
+  "slug": "amida",
+  "logo": "logos/amida.svg",
+  "models": [
+    {
+      "id": 36038,
+      "name": "AMIDA",
+      "slug": "amida"
+    }
+  ]
+}

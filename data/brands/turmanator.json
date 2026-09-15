@@ -1,0 +1,23 @@
+{
+  "id": 14028,
+  "name": "TURMANATOR",
+  "slug": "turmanator",
+  "logo": "logos/turmanator.svg",
+  "models": [
+    {
+      "id": 37636,
+      "name": "T-1",
+      "slug": "t-1"
+    },
+    {
+      "id": 37637,
+      "name": "T-2",
+      "slug": "t-2"
+    },
+    {
+      "id": 37638,
+      "name": "T-X",
+      "slug": "t-x"
+    }
+  ]
+}

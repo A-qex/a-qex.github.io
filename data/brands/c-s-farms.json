@@ -1,0 +1,13 @@
+{
+  "id": 9011,
+  "name": "C & S FARMS",
+  "slug": "c-s-farms",
+  "logo": "logos/c-s-farms.svg",
+  "models": [
+    {
+      "id": 23139,
+      "name": "C & S Farms",
+      "slug": "c-s-farms"
+    }
+  ]
+}

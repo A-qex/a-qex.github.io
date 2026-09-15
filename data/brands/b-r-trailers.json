@@ -1,0 +1,23 @@
+{
+  "id": 1543,
+  "name": "B & R TRAILERS",
+  "slug": "b-r-trailers",
+  "logo": "logos/b-r-trailers.svg",
+  "models": [
+    {
+      "id": 4957,
+      "name": "B & R Trailers",
+      "slug": "b-r-trailers"
+    },
+    {
+      "id": 21669,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 21670,
+      "name": "Special",
+      "slug": "special"
+    }
+  ]
+}

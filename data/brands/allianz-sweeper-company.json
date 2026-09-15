@@ -1,0 +1,13 @@
+{
+  "id": 1470,
+  "name": "ALLIANZ SWEEPER COMPANY",
+  "slug": "allianz-sweeper-company",
+  "logo": "logos/allianz-sweeper-company.svg",
+  "models": [
+    {
+      "id": 4807,
+      "name": "Vanguard",
+      "slug": "vanguard"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8160,
+  "name": "ALLCO TRAILER MANUFACTURING",
+  "slug": "allco-trailer-manufacturing",
+  "logo": "logos/allco-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 21802,
+      "name": "Allco Trailer Manufacturing",
+      "slug": "allco-trailer-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11975,
+  "name": "BODINEBUILT",
+  "slug": "bodinebuilt",
+  "logo": "logos/bodinebuilt.svg",
+  "models": [
+    {
+      "id": 30945,
+      "name": "BodineBuilt",
+      "slug": "bodinebuilt"
+    }
+  ]
+}

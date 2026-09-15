@@ -1,0 +1,13 @@
+{
+  "id": 12027,
+  "name": "BLITZ ELECTRICRIDE",
+  "slug": "blitz-electricride",
+  "logo": "logos/blitz-electricride.svg",
+  "models": [
+    {
+      "id": 31161,
+      "name": "B3000X",
+      "slug": "b3000x"
+    }
+  ]
+}

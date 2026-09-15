@@ -1,0 +1,278 @@
+{
+  "id": 600,
+  "name": "DIAMO",
+  "slug": "diamo",
+  "logo": "logos/diamo.svg",
+  "models": [
+    {
+      "id": 3559,
+      "name": "Velux Scooter",
+      "slug": "velux-scooter"
+    },
+    {
+      "id": 3560,
+      "name": "Motorcycle",
+      "slug": "motorcycle"
+    },
+    {
+      "id": 3561,
+      "name": "Retro Scooter",
+      "slug": "retro-scooter"
+    },
+    {
+      "id": 3562,
+      "name": "Fury Scooter",
+      "slug": "fury-scooter"
+    },
+    {
+      "id": 3563,
+      "name": "Tracer Scooter",
+      "slug": "tracer-scooter"
+    },
+    {
+      "id": 3564,
+      "name": "Aero",
+      "slug": "aero"
+    },
+    {
+      "id": 4279,
+      "name": "Five Diamond Trailers",
+      "slug": "five-diamond-trailers"
+    },
+    {
+      "id": 4667,
+      "name": "Diamond Cargo",
+      "slug": "diamond-cargo"
+    },
+    {
+      "id": 4673,
+      "name": "Diamond E Manufacturing, LLC",
+      "slug": "diamond-e-manufacturing-llc"
+    },
+    {
+      "id": 4674,
+      "name": "Diamondback Choppers LLC",
+      "slug": "diamondback-choppers-llc"
+    },
+    {
+      "id": 4684,
+      "name": "Diamondback Trailers, LLC.",
+      "slug": "diamondback-trailers-llc"
+    },
+    {
+      "id": 4685,
+      "name": "Diamond City Trailer",
+      "slug": "diamond-city-trailer"
+    },
+    {
+      "id": 5762,
+      "name": "2300 Series",
+      "slug": "2300-series"
+    },
+    {
+      "id": 8723,
+      "name": "Diamond Cut Carriers",
+      "slug": "diamond-cut-carriers"
+    },
+    {
+      "id": 8724,
+      "name": "Diamond Trailer Manufacturers",
+      "slug": "diamond-trailer-manufacturers"
+    },
+    {
+      "id": 8725,
+      "name": "DiamondBack",
+      "slug": "diamondback"
+    },
+    {
+      "id": 8726,
+      "name": "DiamondBack Trailer",
+      "slug": "diamondback-trailer"
+    },
+    {
+      "id": 12250,
+      "name": "Diamond K Manufacturing",
+      "slug": "diamond-k-manufacturing"
+    },
+    {
+      "id": 12305,
+      "name": "Diamonback Series",
+      "slug": "diamonback-series"
+    },
+    {
+      "id": 16228,
+      "name": "CG600",
+      "slug": "cg600"
+    },
+    {
+      "id": 16229,
+      "name": "TG1100",
+      "slug": "tg1100"
+    },
+    {
+      "id": 17772,
+      "name": "Diamond C Trailer Mfg.",
+      "slug": "diamond-c-trailer-mfg"
+    },
+    {
+      "id": 18033,
+      "name": "Diamond Line Chassis LLC",
+      "slug": "diamond-line-chassis-llc"
+    },
+    {
+      "id": 18622,
+      "name": "DIAMOND H SALES",
+      "slug": "diamond-h-sales"
+    },
+    {
+      "id": 18647,
+      "name": "DIAMOND B TRAILERWORKS",
+      "slug": "diamond-b-trailerworks"
+    },
+    {
+      "id": 18942,
+      "name": "Diamond D Trailer Mfg",
+      "slug": "diamond-d-trailer-mfg"
+    },
+    {
+      "id": 19820,
+      "name": "Diamondback Trailers",
+      "slug": "diamondback-trailers"
+    },
+    {
+      "id": 19845,
+      "name": "DiamondStar Trailer Industries, Inc.",
+      "slug": "diamondstar-trailer-industries-inc"
+    },
+    {
+      "id": 19859,
+      "name": "C11664DB",
+      "slug": "c11664db"
+    },
+    {
+      "id": 19860,
+      "name": "C11664DBT",
+      "slug": "c11664dbt"
+    },
+    {
+      "id": 19861,
+      "name": "C11664DFT",
+      "slug": "c11664dft"
+    },
+    {
+      "id": 19862,
+      "name": "C11664DF",
+      "slug": "c11664df"
+    },
+    {
+      "id": 19863,
+      "name": "C11666DB",
+      "slug": "c11666db"
+    },
+    {
+      "id": 19864,
+      "name": "C12064DB",
+      "slug": "c12064db"
+    },
+    {
+      "id": 19865,
+      "name": "C12064DBT",
+      "slug": "c12064dbt"
+    },
+    {
+      "id": 19866,
+      "name": "C12066DB",
+      "slug": "c12066db"
+    },
+    {
+      "id": 19867,
+      "name": "C12042DB",
+      "slug": "c12042db"
+    },
+    {
+      "id": 19868,
+      "name": "C11642DB",
+      "slug": "c11642db"
+    },
+    {
+      "id": 21149,
+      "name": "DIAMOND Z TRAILER INC",
+      "slug": "diamond-z-trailer-inc"
+    },
+    {
+      "id": 21682,
+      "name": "Diamond T Trailers Mfg. Co",
+      "slug": "diamond-t-trailers-mfg-co"
+    },
+    {
+      "id": 22455,
+      "name": "Diamond C Farm Equipment",
+      "slug": "diamond-c-farm-equipment"
+    },
+    {
+      "id": 22953,
+      "name": "Diamond Trailers dba Profection Metalworks, Inc.",
+      "slug": "diamond-trailers-dba-profection-metalworks-inc"
+    },
+    {
+      "id": 23318,
+      "name": "Diamond Machining Inc.",
+      "slug": "diamond-machining-inc"
+    },
+    {
+      "id": 23326,
+      "name": "DiamondBack Trailer Mfg.",
+      "slug": "diamondback-trailer-mfg"
+    },
+    {
+      "id": 23540,
+      "name": "Diamond-K-Mfg.",
+      "slug": "diamond-k-mfg"
+    },
+    {
+      "id": 23884,
+      "name": "Diamond T Trailers Inc.",
+      "slug": "diamond-t-trailers-inc"
+    },
+    {
+      "id": 24719,
+      "name": "Black Diamond Fabrication",
+      "slug": "black-diamond-fabrication"
+    },
+    {
+      "id": 26996,
+      "name": "5300 Series",
+      "slug": "5300-series"
+    },
+    {
+      "id": 26997,
+      "name": "9300 Series",
+      "slug": "9300-series"
+    },
+    {
+      "id": 29053,
+      "name": "DIAMOND HAWG MFG",
+      "slug": "diamond-hawg-mfg"
+    },
+    {
+      "id": 29542,
+      "name": "DIAMOND",
+      "slug": "diamond"
+    },
+    {
+      "id": 34762,
+      "name": "Rock-N Diamond",
+      "slug": "rock-n-diamond"
+    },
+    {
+      "id": 35138,
+      "name": "Diamond",
+      "slug": "diamond"
+    },
+    {
+      "id": 36983,
+      "name": "Diamond Eco Solutions",
+      "slug": "diamond-eco-solutions"
+    }
+  ]
+}

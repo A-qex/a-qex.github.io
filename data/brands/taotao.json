@@ -1,0 +1,913 @@
+{
+  "id": 3350,
+  "name": "TAOTAO",
+  "slug": "taotao",
+  "logo": "logos/taotao.svg",
+  "models": [
+    {
+      "id": 7543,
+      "name": "ATA110-A",
+      "slug": "ata110-a"
+    },
+    {
+      "id": 7544,
+      "name": "ATA110-D",
+      "slug": "ata110-d"
+    },
+    {
+      "id": 7546,
+      "name": "ATA125-B",
+      "slug": "ata125-b"
+    },
+    {
+      "id": 7548,
+      "name": "ATA125-E",
+      "slug": "ata125-e"
+    },
+    {
+      "id": 7549,
+      "name": "ATK150-A",
+      "slug": "atk150-a"
+    },
+    {
+      "id": 7550,
+      "name": "ATA110-B",
+      "slug": "ata110-b"
+    },
+    {
+      "id": 7551,
+      "name": "ATA110-C",
+      "slug": "ata110-c"
+    },
+    {
+      "id": 7552,
+      "name": "ATA110-F",
+      "slug": "ata110-f"
+    },
+    {
+      "id": 7553,
+      "name": "ATA125-A",
+      "slug": "ata125-a"
+    },
+    {
+      "id": 7554,
+      "name": "ATA125-C",
+      "slug": "ata125-c"
+    },
+    {
+      "id": 7555,
+      "name": "ATA125-D",
+      "slug": "ata125-d"
+    },
+    {
+      "id": 7556,
+      "name": "ATA125-F",
+      "slug": "ata125-f"
+    },
+    {
+      "id": 7557,
+      "name": "ATA150-B",
+      "slug": "ata150-b"
+    },
+    {
+      "id": 7558,
+      "name": "ATK125-A",
+      "slug": "atk125-a"
+    },
+    {
+      "id": 7559,
+      "name": "ATA250-A",
+      "slug": "ata250-a"
+    },
+    {
+      "id": 7560,
+      "name": "ATA150-D",
+      "slug": "ata150-d"
+    },
+    {
+      "id": 7561,
+      "name": "ATA150-A",
+      "slug": "ata150-a"
+    },
+    {
+      "id": 7562,
+      "name": "ATA250-D",
+      "slug": "ata250-d"
+    },
+    {
+      "id": 7563,
+      "name": "ATA250-B",
+      "slug": "ata250-b"
+    },
+    {
+      "id": 7565,
+      "name": "ATA150-E",
+      "slug": "ata150-e"
+    },
+    {
+      "id": 7566,
+      "name": "ATA250C-C",
+      "slug": "ata250c-c"
+    },
+    {
+      "id": 7567,
+      "name": "ATA250C-A",
+      "slug": "ata250c-a"
+    },
+    {
+      "id": 7569,
+      "name": "ATA250-C",
+      "slug": "ata250-c"
+    },
+    {
+      "id": 7570,
+      "name": "ATD125-C",
+      "slug": "atd125-c"
+    },
+    {
+      "id": 7571,
+      "name": "ATA250C-E",
+      "slug": "ata250c-e"
+    },
+    {
+      "id": 7572,
+      "name": "ATA250C-B",
+      "slug": "ata250c-b"
+    },
+    {
+      "id": 7573,
+      "name": "ATD90-A",
+      "slug": "atd90-a"
+    },
+    {
+      "id": 7574,
+      "name": "ATD125-A",
+      "slug": "atd125-a"
+    },
+    {
+      "id": 7575,
+      "name": "CY150-A",
+      "slug": "cy150-a"
+    },
+    {
+      "id": 7576,
+      "name": "ATM50-A",
+      "slug": "atm50-a"
+    },
+    {
+      "id": 7577,
+      "name": "ATM150-A",
+      "slug": "atm150-a"
+    },
+    {
+      "id": 7578,
+      "name": "CY125-D",
+      "slug": "cy125-d"
+    },
+    {
+      "id": 7579,
+      "name": "CY125-B",
+      "slug": "cy125-b"
+    },
+    {
+      "id": 7580,
+      "name": "CY125-C",
+      "slug": "cy125-c"
+    },
+    {
+      "id": 7582,
+      "name": "CY48-B",
+      "slug": "cy48-b"
+    },
+    {
+      "id": 7583,
+      "name": "CY150-E",
+      "slug": "cy150-e"
+    },
+    {
+      "id": 7584,
+      "name": "CY48-A",
+      "slug": "cy48-a"
+    },
+    {
+      "id": 7585,
+      "name": "CY48-E",
+      "slug": "cy48-e"
+    },
+    {
+      "id": 7586,
+      "name": "CY48-C",
+      "slug": "cy48-c"
+    },
+    {
+      "id": 7587,
+      "name": "CY48-D",
+      "slug": "cy48-d"
+    },
+    {
+      "id": 7588,
+      "name": "CY50-C",
+      "slug": "cy50-c"
+    },
+    {
+      "id": 7589,
+      "name": "CY50-A",
+      "slug": "cy50-a"
+    },
+    {
+      "id": 7590,
+      "name": "CY50-B",
+      "slug": "cy50-b"
+    },
+    {
+      "id": 7591,
+      "name": "CY50-T3",
+      "slug": "cy50-t3"
+    },
+    {
+      "id": 7592,
+      "name": "CY50-D",
+      "slug": "cy50-d"
+    },
+    {
+      "id": 7593,
+      "name": "CY50-E",
+      "slug": "cy50-e"
+    },
+    {
+      "id": 7620,
+      "name": "CY125-A",
+      "slug": "cy125-a"
+    },
+    {
+      "id": 7623,
+      "name": "CY150-D",
+      "slug": "cy150-d"
+    },
+    {
+      "id": 7625,
+      "name": "AY150-B",
+      "slug": "ay150-b"
+    },
+    {
+      "id": 7636,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 7637,
+      "name": "LANCER 150",
+      "slug": "lancer-150"
+    },
+    {
+      "id": 7638,
+      "name": "PALADIN 150",
+      "slug": "paladin-150"
+    },
+    {
+      "id": 7639,
+      "name": "EVO",
+      "slug": "evo"
+    },
+    {
+      "id": 7640,
+      "name": "CY150-B",
+      "slug": "cy150-b"
+    },
+    {
+      "id": 7641,
+      "name": "POWERMAX 150",
+      "slug": "powermax-150"
+    },
+    {
+      "id": 7642,
+      "name": "ROMEN 150",
+      "slug": "romen-150"
+    },
+    {
+      "id": 12673,
+      "name": "ATM50A1",
+      "slug": "atm50a1"
+    },
+    {
+      "id": 12674,
+      "name": "VETAS",
+      "slug": "vetas"
+    },
+    {
+      "id": 12675,
+      "name": "CRUISER 50",
+      "slug": "cruiser-50"
+    },
+    {
+      "id": 12676,
+      "name": "GT5",
+      "slug": "gt5"
+    },
+    {
+      "id": 12677,
+      "name": "VENUS",
+      "slug": "venus"
+    },
+    {
+      "id": 12679,
+      "name": "CRUISER",
+      "slug": "cruiser"
+    },
+    {
+      "id": 12680,
+      "name": "DB17",
+      "slug": "db17"
+    },
+    {
+      "id": 12681,
+      "name": "BADBOY 125",
+      "slug": "badboy-125"
+    },
+    {
+      "id": 12682,
+      "name": "TBR",
+      "slug": "tbr"
+    },
+    {
+      "id": 12683,
+      "name": "TBR4",
+      "slug": "tbr4"
+    },
+    {
+      "id": 12684,
+      "name": "TBR7",
+      "slug": "tbr7"
+    },
+    {
+      "id": 12685,
+      "name": "NEW SPEED",
+      "slug": "new-speed"
+    },
+    {
+      "id": 12686,
+      "name": "THUNDER",
+      "slug": "thunder"
+    },
+    {
+      "id": 12688,
+      "name": "RACER 50",
+      "slug": "racer-50"
+    },
+    {
+      "id": 12689,
+      "name": "F2",
+      "slug": "f2"
+    },
+    {
+      "id": 12690,
+      "name": "BWS50",
+      "slug": "bws50"
+    },
+    {
+      "id": 12691,
+      "name": "ROMAN",
+      "slug": "roman"
+    },
+    {
+      "id": 12692,
+      "name": "DB10",
+      "slug": "db10"
+    },
+    {
+      "id": 12693,
+      "name": "HELLCAT 125",
+      "slug": "hellcat-125"
+    },
+    {
+      "id": 12694,
+      "name": "STREETFIGHTER",
+      "slug": "streetfighter"
+    },
+    {
+      "id": 12695,
+      "name": "TBR2",
+      "slug": "tbr2"
+    },
+    {
+      "id": 12696,
+      "name": "TBR5",
+      "slug": "tbr5"
+    },
+    {
+      "id": 12697,
+      "name": "TBR8",
+      "slug": "tbr8"
+    },
+    {
+      "id": 12699,
+      "name": "ZUMMER",
+      "slug": "zummer"
+    },
+    {
+      "id": 12700,
+      "name": "EVO 50",
+      "slug": "evo-50"
+    },
+    {
+      "id": 12701,
+      "name": "FASTWIND",
+      "slug": "fastwind"
+    },
+    {
+      "id": 12702,
+      "name": "QUANTUM150",
+      "slug": "quantum150"
+    },
+    {
+      "id": 12703,
+      "name": "RACER",
+      "slug": "racer"
+    },
+    {
+      "id": 12704,
+      "name": "DB14",
+      "slug": "db14"
+    },
+    {
+      "id": 12705,
+      "name": "CHALLENGER",
+      "slug": "challenger"
+    },
+    {
+      "id": 12706,
+      "name": "MONKEY",
+      "slug": "monkey"
+    },
+    {
+      "id": 12707,
+      "name": "TBR3",
+      "slug": "tbr3"
+    },
+    {
+      "id": 12708,
+      "name": "TBR6",
+      "slug": "tbr6"
+    },
+    {
+      "id": 14494,
+      "name": "DB10SA",
+      "slug": "db10sa"
+    },
+    {
+      "id": 14495,
+      "name": "ATS",
+      "slug": "ats"
+    },
+    {
+      "id": 18861,
+      "name": "DB17-2",
+      "slug": "db17-2"
+    },
+    {
+      "id": 18862,
+      "name": "ATSA50G",
+      "slug": "atsa50g"
+    },
+    {
+      "id": 25669,
+      "name": "Yuni",
+      "slug": "yuni"
+    },
+    {
+      "id": 25671,
+      "name": "POWERMAX (PMX)",
+      "slug": "powermax-pmx"
+    },
+    {
+      "id": 25672,
+      "name": "HELLCAT",
+      "slug": "hellcat"
+    },
+    {
+      "id": 25673,
+      "name": "PONY",
+      "slug": "pony"
+    },
+    {
+      "id": 25674,
+      "name": "Galaxy",
+      "slug": "galaxy"
+    },
+    {
+      "id": 25675,
+      "name": "LANCER (EAGLE)",
+      "slug": "lancer-eagle"
+    },
+    {
+      "id": 25677,
+      "name": "TITAN",
+      "slug": "titan"
+    },
+    {
+      "id": 25678,
+      "name": "JET",
+      "slug": "jet"
+    },
+    {
+      "id": 25679,
+      "name": "Phoenix",
+      "slug": "phoenix"
+    },
+    {
+      "id": 25681,
+      "name": "Pilot",
+      "slug": "pilot"
+    },
+    {
+      "id": 25682,
+      "name": "QUANTUM (TITAN)",
+      "slug": "quantum-titan"
+    },
+    {
+      "id": 25683,
+      "name": "ZOOMER",
+      "slug": "zoomer"
+    },
+    {
+      "id": 25684,
+      "name": "VIP",
+      "slug": "vip"
+    },
+    {
+      "id": 25685,
+      "name": "BLADE",
+      "slug": "blade"
+    },
+    {
+      "id": 25686,
+      "name": "JEEP",
+      "slug": "jeep"
+    },
+    {
+      "id": 25687,
+      "name": "GK110",
+      "slug": "gk110"
+    },
+    {
+      "id": 25688,
+      "name": "TARGA",
+      "slug": "targa"
+    },
+    {
+      "id": 25689,
+      "name": "ARROW",
+      "slug": "arrow"
+    },
+    {
+      "id": 25690,
+      "name": "JEEP AUTO",
+      "slug": "jeep-auto"
+    },
+    {
+      "id": 25691,
+      "name": "4FUN",
+      "slug": "4fun"
+    },
+    {
+      "id": 25692,
+      "name": "GK",
+      "slug": "gk"
+    },
+    {
+      "id": 25693,
+      "name": "SV",
+      "slug": "sv"
+    },
+    {
+      "id": 25694,
+      "name": "SNOWMOBILE",
+      "slug": "snowmobile"
+    },
+    {
+      "id": 25695,
+      "name": "DB20",
+      "slug": "db20"
+    },
+    {
+      "id": 25696,
+      "name": "DB27",
+      "slug": "db27"
+    },
+    {
+      "id": 25697,
+      "name": "DB37",
+      "slug": "db37"
+    },
+    {
+      "id": 25698,
+      "name": "DBX",
+      "slug": "dbx"
+    },
+    {
+      "id": 25699,
+      "name": "DBX1",
+      "slug": "dbx1"
+    },
+    {
+      "id": 25700,
+      "name": "DB24",
+      "slug": "db24"
+    },
+    {
+      "id": 25703,
+      "name": "B110",
+      "slug": "b110"
+    },
+    {
+      "id": 25704,
+      "name": "D110",
+      "slug": "d110"
+    },
+    {
+      "id": 25705,
+      "name": "D125",
+      "slug": "d125"
+    },
+    {
+      "id": 25706,
+      "name": "D725",
+      "slug": "d725"
+    },
+    {
+      "id": 25707,
+      "name": "F125",
+      "slug": "f125"
+    },
+    {
+      "id": 25709,
+      "name": "G125",
+      "slug": "g125"
+    },
+    {
+      "id": 25710,
+      "name": "G825",
+      "slug": "g825"
+    },
+    {
+      "id": 25711,
+      "name": "New Cheetah",
+      "slug": "new-cheetah"
+    },
+    {
+      "id": 25712,
+      "name": "New T-Force",
+      "slug": "new-t-force"
+    },
+    {
+      "id": 25713,
+      "name": "Raptor",
+      "slug": "raptor"
+    },
+    {
+      "id": 25714,
+      "name": "T125",
+      "slug": "t125"
+    },
+    {
+      "id": 25715,
+      "name": "Bull",
+      "slug": "bull"
+    },
+    {
+      "id": 25718,
+      "name": "R250",
+      "slug": "r250"
+    },
+    {
+      "id": 25719,
+      "name": "REX",
+      "slug": "rex"
+    },
+    {
+      "id": 25724,
+      "name": "Rival Trailhawk",
+      "slug": "rival-trailhawk"
+    },
+    {
+      "id": 25725,
+      "name": "T825",
+      "slug": "t825"
+    },
+    {
+      "id": 25726,
+      "name": "G200",
+      "slug": "g200"
+    },
+    {
+      "id": 25727,
+      "name": "R200",
+      "slug": "r200"
+    },
+    {
+      "id": 26216,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 26217,
+      "name": "Champion",
+      "slug": "champion"
+    },
+    {
+      "id": 26218,
+      "name": "Rock",
+      "slug": "rock"
+    },
+    {
+      "id": 29141,
+      "name": "SK",
+      "slug": "sk"
+    },
+    {
+      "id": 29142,
+      "name": "BK",
+      "slug": "bk"
+    },
+    {
+      "id": 29143,
+      "name": "RTK",
+      "slug": "rtk"
+    },
+    {
+      "id": 29144,
+      "name": "Triton",
+      "slug": "triton"
+    },
+    {
+      "id": 29145,
+      "name": "CK",
+      "slug": "ck"
+    },
+    {
+      "id": 29146,
+      "name": "Prowler",
+      "slug": "prowler"
+    },
+    {
+      "id": 29147,
+      "name": "DB",
+      "slug": "db"
+    },
+    {
+      "id": 29148,
+      "name": "RB",
+      "slug": "rb"
+    },
+    {
+      "id": 29149,
+      "name": "RT",
+      "slug": "rt"
+    },
+    {
+      "id": 29150,
+      "name": "Lynx",
+      "slug": "lynx"
+    },
+    {
+      "id": 29151,
+      "name": "COLT",
+      "slug": "colt"
+    },
+    {
+      "id": 29152,
+      "name": "F825",
+      "slug": "f825"
+    },
+    {
+      "id": 29153,
+      "name": "AT",
+      "slug": "at"
+    },
+    {
+      "id": 29154,
+      "name": "BRONCO",
+      "slug": "bronco"
+    },
+    {
+      "id": 29155,
+      "name": "ATA",
+      "slug": "ata"
+    },
+    {
+      "id": 29156,
+      "name": "Rival Mudhawk",
+      "slug": "rival-mudhawk"
+    },
+    {
+      "id": 29157,
+      "name": "Tracker",
+      "slug": "tracker"
+    },
+    {
+      "id": 29365,
+      "name": "Boulder",
+      "slug": "boulder"
+    },
+    {
+      "id": 29366,
+      "name": "Cheetah",
+      "slug": "cheetah"
+    },
+    {
+      "id": 29367,
+      "name": "T-Force",
+      "slug": "t-force"
+    },
+    {
+      "id": 29368,
+      "name": "RIVAL",
+      "slug": "rival"
+    },
+    {
+      "id": 29369,
+      "name": "AT125",
+      "slug": "at125"
+    },
+    {
+      "id": 29370,
+      "name": "Dakota",
+      "slug": "dakota"
+    },
+    {
+      "id": 30715,
+      "name": "Warrior200",
+      "slug": "warrior200"
+    },
+    {
+      "id": 30716,
+      "name": "Champ200",
+      "slug": "champ200"
+    },
+    {
+      "id": 32498,
+      "name": "G180",
+      "slug": "g180"
+    },
+    {
+      "id": 32499,
+      "name": "B200",
+      "slug": "b200"
+    },
+    {
+      "id": 32500,
+      "name": "DB200",
+      "slug": "db200"
+    },
+    {
+      "id": 32501,
+      "name": "DB100",
+      "slug": "db100"
+    },
+    {
+      "id": 32502,
+      "name": "B100",
+      "slug": "b100"
+    },
+    {
+      "id": 32504,
+      "name": "Spark",
+      "slug": "spark"
+    },
+    {
+      "id": 32506,
+      "name": "DAYTONA",
+      "slug": "daytona"
+    },
+    {
+      "id": 32507,
+      "name": "GK100",
+      "slug": "gk100"
+    },
+    {
+      "id": 34049,
+      "name": "BAJA SPORT",
+      "slug": "baja-sport"
+    },
+    {
+      "id": 34050,
+      "name": "BAJA SPRINTER",
+      "slug": "baja-sprinter"
+    },
+    {
+      "id": 36109,
+      "name": "Rhino",
+      "slug": "rhino"
+    },
+    {
+      "id": 36110,
+      "name": "CT200",
+      "slug": "ct200"
+    },
+    {
+      "id": 36290,
+      "name": "EVGK200",
+      "slug": "evgk200"
+    }
+  ]
+}

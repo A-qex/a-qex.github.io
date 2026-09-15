@@ -1,0 +1,13 @@
+{
+  "id": 7369,
+  "name": "CRUISERS MFG, INC (CMI)",
+  "slug": "cruisers-mfg-inc-cmi",
+  "logo": "logos/cruisers-mfg-inc-cmi.svg",
+  "models": [
+    {
+      "id": 19728,
+      "name": "XJ",
+      "slug": "xj"
+    }
+  ]
+}

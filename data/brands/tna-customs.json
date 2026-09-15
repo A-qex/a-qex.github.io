@@ -1,0 +1,13 @@
+{
+  "id": 3638,
+  "name": "TNA CUSTOMS",
+  "slug": "tna-customs",
+  "logo": "logos/tna-customs.svg",
+  "models": [
+    {
+      "id": 8021,
+      "name": "TNA Customs",
+      "slug": "tna-customs"
+    }
+  ]
+}

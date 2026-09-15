@@ -1,0 +1,13 @@
+{
+  "id": 7808,
+  "name": "BOOTH SPECIALTY MANUFACTURING",
+  "slug": "booth-specialty-manufacturing",
+  "logo": "logos/booth-specialty-manufacturing.svg",
+  "models": [
+    {
+      "id": 20966,
+      "name": "Booth Specialty Manufacturing Trailer",
+      "slug": "booth-specialty-manufacturing-trailer"
+    }
+  ]
+}

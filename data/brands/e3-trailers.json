@@ -1,0 +1,13 @@
+{
+  "id": 1262,
+  "name": "E3 TRAILERS",
+  "slug": "e3-trailers",
+  "logo": "logos/e3-trailers.svg",
+  "models": [
+    {
+      "id": 4584,
+      "name": "E3 Trailers",
+      "slug": "e3-trailers"
+    }
+  ]
+}

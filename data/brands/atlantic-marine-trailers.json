@@ -1,0 +1,13 @@
+{
+  "id": 12160,
+  "name": "ATLANTIC MARINE TRAILERS",
+  "slug": "atlantic-marine-trailers",
+  "logo": "logos/atlantic-marine-trailers.svg",
+  "models": [
+    {
+      "id": 31651,
+      "name": "Atlantic Marine Trailers",
+      "slug": "atlantic-marine-trailers"
+    }
+  ]
+}

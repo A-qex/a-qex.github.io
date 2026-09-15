@@ -1,0 +1,13 @@
+{
+  "id": 519,
+  "name": "OWOSSO",
+  "slug": "owosso",
+  "logo": "logos/owosso.svg",
+  "models": [
+    {
+      "id": 2222,
+      "name": "Pulse",
+      "slug": "pulse"
+    }
+  ]
+}

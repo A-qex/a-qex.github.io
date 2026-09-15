@@ -1,0 +1,13 @@
+{
+  "id": 4627,
+  "name": "APLUS TRAILERS",
+  "slug": "aplus-trailers",
+  "logo": "logos/aplus-trailers.svg",
+  "models": [
+    {
+      "id": 9814,
+      "name": "Aplus Trailers Inc.",
+      "slug": "aplus-trailers-inc"
+    }
+  ]
+}

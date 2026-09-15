@@ -1,0 +1,13 @@
+{
+  "id": 2927,
+  "name": "POL-TECH MANUFACTORY",
+  "slug": "pol-tech-manufactory",
+  "logo": "logos/pol-tech-manufactory.svg",
+  "models": [
+    {
+      "id": 6880,
+      "name": "POL-TECH MANUFACTORY",
+      "slug": "pol-tech-manufactory"
+    }
+  ]
+}

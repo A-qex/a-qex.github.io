@@ -1,0 +1,13 @@
+{
+  "id": 6107,
+  "name": "DREAMLINE",
+  "slug": "dreamline",
+  "logo": "logos/dreamline.svg",
+  "models": [
+    {
+      "id": 16215,
+      "name": "Dreamline",
+      "slug": "dreamline"
+    }
+  ]
+}

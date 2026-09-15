@@ -1,0 +1,13 @@
+{
+  "id": 9201,
+  "name": "TENSAS MACHINE & MANUFACTURING",
+  "slug": "tensas-machine-manufacturing",
+  "logo": "logos/tensas-machine-manufacturing.svg",
+  "models": [
+    {
+      "id": 23436,
+      "name": "Tensas Machine & Manufacturing",
+      "slug": "tensas-machine-manufacturing"
+    }
+  ]
+}

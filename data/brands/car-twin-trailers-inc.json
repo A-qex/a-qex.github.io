@@ -1,0 +1,33 @@
+{
+  "id": 7827,
+  "name": "CAR TWIN TRAILERS INC",
+  "slug": "car-twin-trailers-inc",
+  "logo": "logos/car-twin-trailers-inc.svg",
+  "models": [
+    {
+      "id": 20999,
+      "name": "Buick Body Style",
+      "slug": "buick-body-style"
+    },
+    {
+      "id": 21000,
+      "name": "Chevrolet Body Style",
+      "slug": "chevrolet-body-style"
+    },
+    {
+      "id": 21001,
+      "name": "Ford Body Style",
+      "slug": "ford-body-style"
+    },
+    {
+      "id": 21002,
+      "name": "Mercury Body Style",
+      "slug": "mercury-body-style"
+    },
+    {
+      "id": 21003,
+      "name": "Universal Body Style",
+      "slug": "universal-body-style"
+    }
+  ]
+}

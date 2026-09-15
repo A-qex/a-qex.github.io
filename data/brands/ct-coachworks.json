@@ -1,0 +1,13 @@
+{
+  "id": 1258,
+  "name": "CT COACHWORKS",
+  "slug": "ct-coachworks",
+  "logo": "logos/ct-coachworks.svg",
+  "models": [
+    {
+      "id": 5640,
+      "name": "CT Coachworks",
+      "slug": "ct-coachworks"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6622,
+  "name": "CYGNUS MANUFACTURING COMPANY (CMC)",
+  "slug": "cygnus-manufacturing-company-cmc",
+  "logo": "logos/cygnus-manufacturing-company-cmc.svg",
+  "models": [
+    {
+      "id": 17985,
+      "name": "CYGNUS MANUFACTURING COMPANY (CMC)",
+      "slug": "cygnus-manufacturing-company-cmc"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 10765,
+  "name": "TNT",
+  "slug": "tnt",
+  "logo": "logos/tnt.svg",
+  "models": [
+    {
+      "id": 8025,
+      "name": "TNT Choppers",
+      "slug": "tnt-choppers"
+    },
+    {
+      "id": 8029,
+      "name": "TNT Trailers",
+      "slug": "tnt-trailers"
+    },
+    {
+      "id": 18628,
+      "name": "TNT JET TECH, INC",
+      "slug": "tnt-jet-tech-inc"
+    },
+    {
+      "id": 21902,
+      "name": "TNT, A Division of Banks Trailer Group",
+      "slug": "tnt-a-division-of-banks-trailer-group"
+    },
+    {
+      "id": 22009,
+      "name": "TNT Aluminum Trailers Inc",
+      "slug": "tnt-aluminum-trailers-inc"
+    },
+    {
+      "id": 28255,
+      "name": "TNT",
+      "slug": "tnt"
+    }
+  ]
+}

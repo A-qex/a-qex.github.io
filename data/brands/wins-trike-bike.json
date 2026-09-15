@@ -1,0 +1,13 @@
+{
+  "id": 3876,
+  "name": "WINS TRIKE BIKE",
+  "slug": "wins-trike-bike",
+  "logo": "logos/wins-trike-bike.svg",
+  "models": [
+    {
+      "id": 8464,
+      "name": "Wins Trike Bike",
+      "slug": "wins-trike-bike"
+    }
+  ]
+}

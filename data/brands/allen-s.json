@@ -1,0 +1,18 @@
+{
+  "id": 10703,
+  "name": "ALLEN'S",
+  "slug": "allen-s",
+  "logo": "logos/allen-s.svg",
+  "models": [
+    {
+      "id": 18370,
+      "name": "ALLEN'S MFG INC.",
+      "slug": "allen-s-mfg-inc"
+    },
+    {
+      "id": 28139,
+      "name": "Allen's",
+      "slug": "allen-s"
+    }
+  ]
+}

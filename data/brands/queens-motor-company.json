@@ -1,0 +1,13 @@
+{
+  "id": 7645,
+  "name": "QUEENS MOTOR COMPANY",
+  "slug": "queens-motor-company",
+  "logo": "logos/queens-motor-company.svg",
+  "models": [
+    {
+      "id": 20587,
+      "name": "Queens Motor Company",
+      "slug": "queens-motor-company"
+    }
+  ]
+}

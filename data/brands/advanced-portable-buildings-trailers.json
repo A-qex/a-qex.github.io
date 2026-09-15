@@ -1,0 +1,13 @@
+{
+  "id": 8214,
+  "name": "ADVANCED PORTABLE BUILDINGS & TRAILERS",
+  "slug": "advanced-portable-buildings-trailers",
+  "logo": "logos/advanced-portable-buildings-trailers.svg",
+  "models": [
+    {
+      "id": 21894,
+      "name": "Advanced Portable Buildings & Trailers",
+      "slug": "advanced-portable-buildings-trailers"
+    }
+  ]
+}

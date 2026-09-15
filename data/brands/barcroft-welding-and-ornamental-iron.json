@@ -1,0 +1,13 @@
+{
+  "id": 6118,
+  "name": "BARCROFT WELDING AND ORNAMENTAL IRON",
+  "slug": "barcroft-welding-and-ornamental-iron",
+  "logo": "logos/barcroft-welding-and-ornamental-iron.svg",
+  "models": [
+    {
+      "id": 16233,
+      "name": "Barcroft Welding and Ornamental Iron",
+      "slug": "barcroft-welding-and-ornamental-iron"
+    }
+  ]
+}

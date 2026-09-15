@@ -1,0 +1,68 @@
+{
+  "id": 13067,
+  "name": "DINGYITOP",
+  "slug": "dingyitop",
+  "logo": "logos/dingyitop.svg",
+  "models": [
+    {
+      "id": 34630,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 34639,
+      "name": "V6",
+      "slug": "v6"
+    },
+    {
+      "id": 34645,
+      "name": "CP",
+      "slug": "cp"
+    },
+    {
+      "id": 34648,
+      "name": "Yale",
+      "slug": "yale"
+    },
+    {
+      "id": 34654,
+      "name": "Swagger",
+      "slug": "swagger"
+    },
+    {
+      "id": 34660,
+      "name": "Bumblebee",
+      "slug": "bumblebee"
+    },
+    {
+      "id": 34666,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 34672,
+      "name": "TSL",
+      "slug": "tsl"
+    },
+    {
+      "id": 34678,
+      "name": "CP4P MAX2",
+      "slug": "cp4p-max2"
+    },
+    {
+      "id": 34684,
+      "name": "HM",
+      "slug": "hm"
+    },
+    {
+      "id": 34690,
+      "name": "V8",
+      "slug": "v8"
+    },
+    {
+      "id": 34696,
+      "name": "JSQ1",
+      "slug": "jsq1"
+    }
+  ]
+}

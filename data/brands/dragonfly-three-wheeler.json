@@ -1,0 +1,18 @@
+{
+  "id": 12128,
+  "name": "DRAGONFLY THREE WHEELER",
+  "slug": "dragonfly-three-wheeler",
+  "logo": "logos/dragonfly-three-wheeler.svg",
+  "models": [
+    {
+      "id": 31536,
+      "name": "ICE-1",
+      "slug": "ice-1"
+    },
+    {
+      "id": 31537,
+      "name": "Firefly",
+      "slug": "firefly"
+    }
+  ]
+}

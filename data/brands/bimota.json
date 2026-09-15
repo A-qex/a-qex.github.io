@@ -1,0 +1,38 @@
+{
+  "id": 12112,
+  "name": "BIMOTA",
+  "slug": "bimota",
+  "logo": "logos/bimota.svg",
+  "models": [
+    {
+      "id": 31491,
+      "name": "Tesi",
+      "slug": "tesi"
+    },
+    {
+      "id": 31492,
+      "name": "DB Model",
+      "slug": "db-model"
+    },
+    {
+      "id": 37181,
+      "name": "Tesi H2",
+      "slug": "tesi-h2"
+    },
+    {
+      "id": 37182,
+      "name": "KB4",
+      "slug": "kb4"
+    },
+    {
+      "id": 37183,
+      "name": "KB4RC",
+      "slug": "kb4rc"
+    },
+    {
+      "id": 37184,
+      "name": "KB998",
+      "slug": "kb998"
+    }
+  ]
+}

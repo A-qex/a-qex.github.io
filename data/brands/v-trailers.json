@@ -1,0 +1,33 @@
+{
+  "id": 10841,
+  "name": "V TRAILERS",
+  "slug": "v-trailers",
+  "logo": "logos/v-trailers.svg",
+  "models": [
+    {
+      "id": 6681,
+      "name": "HJV Trailers LLC",
+      "slug": "hjv-trailers-llc"
+    },
+    {
+      "id": 20301,
+      "name": "Rocky ATV Trailers Inc",
+      "slug": "rocky-atv-trailers-inc"
+    },
+    {
+      "id": 28389,
+      "name": "V Trailers",
+      "slug": "v-trailers"
+    },
+    {
+      "id": 35451,
+      "name": "OTV Trailers",
+      "slug": "otv-trailers"
+    },
+    {
+      "id": 36933,
+      "name": "A & V Trailers",
+      "slug": "a-v-trailers"
+    }
+  ]
+}

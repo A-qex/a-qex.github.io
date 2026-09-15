@@ -1,0 +1,18 @@
+{
+  "id": 3738,
+  "name": "WRENCH",
+  "slug": "wrench",
+  "logo": "logos/wrench.svg",
+  "models": [
+    {
+      "id": 8180,
+      "name": "Two Wheeler",
+      "slug": "two-wheeler"
+    },
+    {
+      "id": 8181,
+      "name": "Three Wheeler",
+      "slug": "three-wheeler"
+    }
+  ]
+}

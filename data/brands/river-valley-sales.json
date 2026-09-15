@@ -1,0 +1,13 @@
+{
+  "id": 7249,
+  "name": "RIVER VALLEY SALES",
+  "slug": "river-valley-sales",
+  "logo": "logos/river-valley-sales.svg",
+  "models": [
+    {
+      "id": 19569,
+      "name": "RIVER VALLEY SALES",
+      "slug": "river-valley-sales"
+    }
+  ]
+}

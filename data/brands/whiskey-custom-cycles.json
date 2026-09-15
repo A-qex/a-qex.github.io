@@ -1,0 +1,13 @@
+{
+  "id": 3801,
+  "name": "WHISKEY CUSTOM CYCLES",
+  "slug": "whiskey-custom-cycles",
+  "logo": "logos/whiskey-custom-cycles.svg",
+  "models": [
+    {
+      "id": 8301,
+      "name": "Whiskey Custom Cycles Inc.",
+      "slug": "whiskey-custom-cycles-inc"
+    }
+  ]
+}

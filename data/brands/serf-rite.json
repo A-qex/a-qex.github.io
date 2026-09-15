@@ -1,0 +1,13 @@
+{
+  "id": 11302,
+  "name": "SERF-RITE",
+  "slug": "serf-rite",
+  "logo": "logos/serf-rite.svg",
+  "models": [
+    {
+      "id": 29352,
+      "name": "Serf-Rite",
+      "slug": "serf-rite"
+    }
+  ]
+}

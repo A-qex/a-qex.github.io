@@ -1,0 +1,23 @@
+{
+  "id": 11225,
+  "name": "BIG BOY",
+  "slug": "big-boy",
+  "logo": "logos/big-boy.svg",
+  "models": [
+    {
+      "id": 4367,
+      "name": "Big Boy Trailers",
+      "slug": "big-boy-trailers"
+    },
+    {
+      "id": 5618,
+      "name": "Big Boy Manufacturing",
+      "slug": "big-boy-manufacturing"
+    },
+    {
+      "id": 29240,
+      "name": "BIG BOY",
+      "slug": "big-boy"
+    }
+  ]
+}

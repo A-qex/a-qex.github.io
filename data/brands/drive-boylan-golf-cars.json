@@ -1,0 +1,13 @@
+{
+  "id": 8638,
+  "name": "DRIVE (BOYLAN GOLF CARS)",
+  "slug": "drive-boylan-golf-cars",
+  "logo": "logos/drive-boylan-golf-cars.svg",
+  "models": [
+    {
+      "id": 22669,
+      "name": "Drive",
+      "slug": "drive"
+    }
+  ]
+}

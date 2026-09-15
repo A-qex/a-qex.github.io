@@ -1,0 +1,13 @@
+{
+  "id": 14163,
+  "name": "SILVER HILL CABINS LLC",
+  "slug": "silver-hill-cabins-llc",
+  "logo": "logos/silver-hill-cabins-llc.svg",
+  "models": [
+    {
+      "id": 38253,
+      "name": "Park Model RV",
+      "slug": "park-model-rv"
+    }
+  ]
+}

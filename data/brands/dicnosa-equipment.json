@@ -1,0 +1,13 @@
+{
+  "id": 13619,
+  "name": "DICNOSA EQUIPMENT",
+  "slug": "dicnosa-equipment",
+  "logo": "logos/dicnosa-equipment.svg",
+  "models": [
+    {
+      "id": 36288,
+      "name": "DICNOSA EQUIPMENT",
+      "slug": "dicnosa-equipment"
+    }
+  ]
+}

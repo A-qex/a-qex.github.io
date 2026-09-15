@@ -1,0 +1,13 @@
+{
+  "id": 9013,
+  "name": "B & O CUSTOM TRAILERS",
+  "slug": "b-o-custom-trailers",
+  "logo": "logos/b-o-custom-trailers.svg",
+  "models": [
+    {
+      "id": 23141,
+      "name": "B & O Custom Trailers",
+      "slug": "b-o-custom-trailers"
+    }
+  ]
+}

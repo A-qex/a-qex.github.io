@@ -1,0 +1,13 @@
+{
+  "id": 768,
+  "name": "ABSOLUTE TRAILER SALES",
+  "slug": "absolute-trailer-sales",
+  "logo": "logos/absolute-trailer-sales.svg",
+  "models": [
+    {
+      "id": 3936,
+      "name": "Absolute Trailer Sales",
+      "slug": "absolute-trailer-sales"
+    }
+  ]
+}

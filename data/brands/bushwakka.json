@@ -1,0 +1,13 @@
+{
+  "id": 7583,
+  "name": "BUSHWAKKA",
+  "slug": "bushwakka",
+  "logo": "logos/bushwakka.svg",
+  "models": [
+    {
+      "id": 20519,
+      "name": "Bushwakka Trailers",
+      "slug": "bushwakka-trailers"
+    }
+  ]
+}

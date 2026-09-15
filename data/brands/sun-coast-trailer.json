@@ -1,0 +1,13 @@
+{
+  "id": 4343,
+  "name": "SUN COAST TRAILER",
+  "slug": "sun-coast-trailer",
+  "logo": "logos/sun-coast-trailer.svg",
+  "models": [
+    {
+      "id": 9147,
+      "name": "Sun Coast Trailer",
+      "slug": "sun-coast-trailer"
+    }
+  ]
+}

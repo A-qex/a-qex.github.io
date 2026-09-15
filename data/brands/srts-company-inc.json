@@ -1,0 +1,13 @@
+{
+  "id": 8299,
+  "name": "SRTS COMPANY INC",
+  "slug": "srts-company-inc",
+  "logo": "logos/srts-company-inc.svg",
+  "models": [
+    {
+      "id": 22086,
+      "name": "SRTS Company Inc Trailer",
+      "slug": "srts-company-inc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 840,
+  "name": "APPALACHIAN TEARDROP COMPANY",
+  "slug": "appalachian-teardrop-company",
+  "logo": "logos/appalachian-teardrop-company.svg",
+  "models": [
+    {
+      "id": 4011,
+      "name": "Appalachian Teardrop Company",
+      "slug": "appalachian-teardrop-company"
+    }
+  ]
+}

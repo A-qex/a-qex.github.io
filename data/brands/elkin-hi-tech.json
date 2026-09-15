@@ -1,0 +1,28 @@
+{
+  "id": 1108,
+  "name": "ELKIN HI-TECH",
+  "slug": "elkin-hi-tech",
+  "logo": "logos/elkin-hi-tech.svg",
+  "models": [
+    {
+      "id": 4397,
+      "name": "Elkin Hi-Tech",
+      "slug": "elkin-hi-tech"
+    },
+    {
+      "id": 21405,
+      "name": "Concrete Cart",
+      "slug": "concrete-cart"
+    },
+    {
+      "id": 21406,
+      "name": "Mixer Trailer",
+      "slug": "mixer-trailer"
+    },
+    {
+      "id": 21407,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    }
+  ]
+}

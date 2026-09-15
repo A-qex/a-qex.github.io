@@ -1,0 +1,13 @@
+{
+  "id": 13809,
+  "name": "BLACK JAGUAR",
+  "slug": "black-jaguar",
+  "logo": "logos/black-jaguar.svg",
+  "models": [
+    {
+      "id": 36994,
+      "name": "Black Jaguar",
+      "slug": "black-jaguar"
+    }
+  ]
+}

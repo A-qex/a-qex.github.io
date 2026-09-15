@@ -1,0 +1,13 @@
+{
+  "id": 10892,
+  "name": "BAUXLITE",
+  "slug": "bauxlite",
+  "logo": "logos/bauxlite.svg",
+  "models": [
+    {
+      "id": 26955,
+      "name": "Pine Hill/Bauxlite",
+      "slug": "pine-hill-bauxlite"
+    }
+  ]
+}

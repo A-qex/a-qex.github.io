@@ -1,0 +1,13 @@
+{
+  "id": 9979,
+  "name": "BLACK RIVER BOATS",
+  "slug": "black-river-boats",
+  "logo": "logos/black-river-boats.svg",
+  "models": [
+    {
+      "id": 25831,
+      "name": "Black River Boats",
+      "slug": "black-river-boats"
+    }
+  ]
+}

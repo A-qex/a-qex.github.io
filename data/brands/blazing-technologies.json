@@ -1,0 +1,13 @@
+{
+  "id": 1350,
+  "name": "BLAZING TECHNOLOGIES",
+  "slug": "blazing-technologies",
+  "logo": "logos/blazing-technologies.svg",
+  "models": [
+    {
+      "id": 5658,
+      "name": "Blazing Technologies",
+      "slug": "blazing-technologies"
+    }
+  ]
+}

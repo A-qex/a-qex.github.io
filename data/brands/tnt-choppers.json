@@ -1,0 +1,13 @@
+{
+  "id": 3641,
+  "name": "TNT CHOPPERS",
+  "slug": "tnt-choppers",
+  "logo": "logos/tnt-choppers.svg",
+  "models": [
+    {
+      "id": 8025,
+      "name": "TNT Choppers",
+      "slug": "tnt-choppers"
+    }
+  ]
+}

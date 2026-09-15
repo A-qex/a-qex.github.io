@@ -1,0 +1,23 @@
+{
+  "id": 8081,
+  "name": "PRO-STREET FRAMEWORKS",
+  "slug": "pro-street-frameworks",
+  "logo": "logos/pro-street-frameworks.svg",
+  "models": [
+    {
+      "id": 21556,
+      "name": "LXR",
+      "slug": "lxr"
+    },
+    {
+      "id": 21557,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 21558,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    }
+  ]
+}

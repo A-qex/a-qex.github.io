@@ -1,0 +1,43 @@
+{
+  "id": 9050,
+  "name": "RAM OEM TRAILER",
+  "slug": "ram-oem-trailer",
+  "logo": "logos/ram-oem-trailer.svg",
+  "models": [
+    {
+      "id": 23270,
+      "name": "EZTRJ",
+      "slug": "eztrj"
+    },
+    {
+      "id": 23271,
+      "name": "YWR",
+      "slug": "ywr"
+    },
+    {
+      "id": 23272,
+      "name": "YWVR",
+      "slug": "ywvr"
+    },
+    {
+      "id": 23273,
+      "name": "WVR",
+      "slug": "wvr"
+    },
+    {
+      "id": 23274,
+      "name": "JSR",
+      "slug": "jsr"
+    },
+    {
+      "id": 23275,
+      "name": "EZR",
+      "slug": "ezr"
+    },
+    {
+      "id": 23276,
+      "name": "EZWR",
+      "slug": "ezwr"
+    }
+  ]
+}

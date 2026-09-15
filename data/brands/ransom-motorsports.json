@@ -1,0 +1,13 @@
+{
+  "id": 2859,
+  "name": "RANSOM MOTORSPORTS",
+  "slug": "ransom-motorsports",
+  "logo": "logos/ransom-motorsports.svg",
+  "models": [
+    {
+      "id": 6803,
+      "name": "Ransom Motorsports",
+      "slug": "ransom-motorsports"
+    }
+  ]
+}

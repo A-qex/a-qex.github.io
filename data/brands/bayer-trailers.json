@@ -1,0 +1,13 @@
+{
+  "id": 5602,
+  "name": "BAYER TRAILERS",
+  "slug": "bayer-trailers",
+  "logo": "logos/bayer-trailers.svg",
+  "models": [
+    {
+      "id": 14518,
+      "name": "Bayer Trailers",
+      "slug": "bayer-trailers"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 12189,
+  "name": "ETRIKECO",
+  "slug": "etrikeco",
+  "logo": "logos/etrikeco.svg",
+  "models": [
+    {
+      "id": 31711,
+      "name": "J1",
+      "slug": "j1"
+    },
+    {
+      "id": 31712,
+      "name": "J1-C",
+      "slug": "j1-c"
+    },
+    {
+      "id": 31713,
+      "name": "J1-D",
+      "slug": "j1-d"
+    },
+    {
+      "id": 31731,
+      "name": "J2",
+      "slug": "j2"
+    },
+    {
+      "id": 31732,
+      "name": "J2-C",
+      "slug": "j2-c"
+    },
+    {
+      "id": 31733,
+      "name": "J2-D",
+      "slug": "j2-d"
+    },
+    {
+      "id": 31734,
+      "name": "J2-P",
+      "slug": "j2-p"
+    }
+  ]
+}

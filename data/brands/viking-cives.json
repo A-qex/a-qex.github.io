@@ -1,0 +1,13 @@
+{
+  "id": 9915,
+  "name": "VIKING CIVES",
+  "slug": "viking-cives",
+  "logo": "logos/viking-cives.svg",
+  "models": [
+    {
+      "id": 25539,
+      "name": "Viking Cives",
+      "slug": "viking-cives"
+    }
+  ]
+}

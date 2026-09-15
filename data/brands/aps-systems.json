@@ -1,0 +1,13 @@
+{
+  "id": 7869,
+  "name": "APS SYSTEMS",
+  "slug": "aps-systems",
+  "logo": "logos/aps-systems.svg",
+  "models": [
+    {
+      "id": 21082,
+      "name": "Bus",
+      "slug": "bus"
+    }
+  ]
+}

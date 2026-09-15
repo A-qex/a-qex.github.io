@@ -1,0 +1,13 @@
+{
+  "id": 11309,
+  "name": "CSIRIUS",
+  "slug": "csirius",
+  "logo": "logos/csirius.svg",
+  "models": [
+    {
+      "id": 29362,
+      "name": "CSIRIUS",
+      "slug": "csirius"
+    }
+  ]
+}

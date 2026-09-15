@@ -1,0 +1,18 @@
+{
+  "id": 1091,
+  "name": "ELITE TRAILERS",
+  "slug": "elite-trailers",
+  "logo": "logos/elite-trailers.svg",
+  "models": [
+    {
+      "id": 4371,
+      "name": "Elite Trailers",
+      "slug": "elite-trailers"
+    },
+    {
+      "id": 19455,
+      "name": "ELITE TRAILERS, INC",
+      "slug": "elite-trailers-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8666,
+  "name": "BRAY'S METAL WORKS",
+  "slug": "bray-s-metal-works",
+  "logo": "logos/bray-s-metal-works.svg",
+  "models": [
+    {
+      "id": 22718,
+      "name": "Bray's Metal Works",
+      "slug": "bray-s-metal-works"
+    }
+  ]
+}

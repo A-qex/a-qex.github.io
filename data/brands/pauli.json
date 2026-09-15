@@ -1,0 +1,18 @@
+{
+  "id": 5870,
+  "name": "PAULI",
+  "slug": "pauli",
+  "logo": "logos/pauli.svg",
+  "models": [
+    {
+      "id": 15313,
+      "name": "Pauli Cooling Systems, Inc Trailer",
+      "slug": "pauli-cooling-systems-inc-trailer"
+    },
+    {
+      "id": 22525,
+      "name": "R&D Trailer Service dba Merlot Tarpaulin & Sidekit Mfg. Co. Inc.",
+      "slug": "r-d-trailer-service-dba-merlot-tarpaulin-sidekit-mfg-co-inc"
+    }
+  ]
+}

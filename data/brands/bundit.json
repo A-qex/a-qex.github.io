@@ -1,0 +1,13 @@
+{
+  "id": 7815,
+  "name": "BUNDIT",
+  "slug": "bundit",
+  "logo": "logos/bundit.svg",
+  "models": [
+    {
+      "id": 20981,
+      "name": "Bundit Trailer",
+      "slug": "bundit-trailer"
+    }
+  ]
+}

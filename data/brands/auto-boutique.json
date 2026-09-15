@@ -1,0 +1,13 @@
+{
+  "id": 13483,
+  "name": "AUTO BOUTIQUE",
+  "slug": "auto-boutique",
+  "logo": "logos/auto-boutique.svg",
+  "models": [
+    {
+      "id": 35803,
+      "name": "Auto Boutique",
+      "slug": "auto-boutique"
+    }
+  ]
+}

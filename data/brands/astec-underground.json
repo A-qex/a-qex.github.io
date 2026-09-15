@@ -1,0 +1,13 @@
+{
+  "id": 1202,
+  "name": "ASTEC UNDERGROUND",
+  "slug": "astec-underground",
+  "logo": "logos/astec-underground.svg",
+  "models": [
+    {
+      "id": 4529,
+      "name": "Astec Underground",
+      "slug": "astec-underground"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1020,
+  "name": "EVERGREEN TRAILER",
+  "slug": "evergreen-trailer",
+  "logo": "logos/evergreen-trailer.svg",
+  "models": [
+    {
+      "id": 4252,
+      "name": "Evergreen Trailer",
+      "slug": "evergreen-trailer"
+    }
+  ]
+}

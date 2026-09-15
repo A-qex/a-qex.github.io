@@ -1,0 +1,13 @@
+{
+  "id": 7515,
+  "name": "BIOTECH SYSTEMS, INC",
+  "slug": "biotech-systems-inc",
+  "logo": "logos/biotech-systems-inc.svg",
+  "models": [
+    {
+      "id": 20381,
+      "name": "Biotech Systems, Inc Trailer",
+      "slug": "biotech-systems-inc-trailer"
+    }
+  ]
+}

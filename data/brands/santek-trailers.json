@@ -1,0 +1,13 @@
+{
+  "id": 3093,
+  "name": "SANTEK TRAILERS",
+  "slug": "santek-trailers",
+  "logo": "logos/santek-trailers.svg",
+  "models": [
+    {
+      "id": 7118,
+      "name": "Santek Trailers",
+      "slug": "santek-trailers"
+    }
+  ]
+}

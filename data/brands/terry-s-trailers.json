@@ -1,0 +1,18 @@
+{
+  "id": 3298,
+  "name": "TERRY'S TRAILERS",
+  "slug": "terry-s-trailers",
+  "logo": "logos/terry-s-trailers.svg",
+  "models": [
+    {
+      "id": 7448,
+      "name": "Terry's Trailers",
+      "slug": "terry-s-trailers"
+    },
+    {
+      "id": 22872,
+      "name": "Terry's Trailers, Inc.",
+      "slug": "terry-s-trailers-inc"
+    }
+  ]
+}

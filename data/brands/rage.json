@@ -1,0 +1,98 @@
+{
+  "id": 9961,
+  "name": "RAGE",
+  "slug": "rage",
+  "logo": "logos/rage.svg",
+  "models": [
+    {
+      "id": 6764,
+      "name": "Rage'n, Inc.",
+      "slug": "rage-n-inc"
+    },
+    {
+      "id": 6795,
+      "name": "Neighbors Garage",
+      "slug": "neighbors-garage"
+    },
+    {
+      "id": 7097,
+      "name": "Sullivan's Garage",
+      "slug": "sullivan-s-garage"
+    },
+    {
+      "id": 7404,
+      "name": "TBM Sand & Storage Logistic LLC",
+      "slug": "tbm-sand-storage-logistic-llc"
+    },
+    {
+      "id": 7695,
+      "name": "Thompson & Zaber's Garage, Inc",
+      "slug": "thompson-zaber-s-garage-inc"
+    },
+    {
+      "id": 8065,
+      "name": "Stock's Garage, Inc.",
+      "slug": "stock-s-garage-inc"
+    },
+    {
+      "id": 9049,
+      "name": "Mirage Trailers",
+      "slug": "mirage-trailers"
+    },
+    {
+      "id": 14928,
+      "name": "Garneau's Garage, Inc",
+      "slug": "garneau-s-garage-inc"
+    },
+    {
+      "id": 15318,
+      "name": "Phoenix Garage Trailer",
+      "slug": "phoenix-garage-trailer"
+    },
+    {
+      "id": 25448,
+      "name": "Mirage",
+      "slug": "mirage"
+    },
+    {
+      "id": 25746,
+      "name": "R200RT",
+      "slug": "r200rt"
+    },
+    {
+      "id": 25747,
+      "name": "R200T",
+      "slug": "r200t"
+    },
+    {
+      "id": 25748,
+      "name": "R140RT",
+      "slug": "r140rt"
+    },
+    {
+      "id": 25749,
+      "name": "R140T",
+      "slug": "r140t"
+    },
+    {
+      "id": 28447,
+      "name": "Diversified Storage Systems",
+      "slug": "diversified-storage-systems"
+    },
+    {
+      "id": 33650,
+      "name": "SUPERIOR STORAGE TANKS & TRAILERS",
+      "slug": "superior-storage-tanks-trailers"
+    },
+    {
+      "id": 34709,
+      "name": "Bontrager Outdoors",
+      "slug": "bontrager-outdoors"
+    },
+    {
+      "id": 34713,
+      "name": "Rehab Garage",
+      "slug": "rehab-garage"
+    }
+  ]
+}

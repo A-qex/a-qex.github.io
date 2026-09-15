@@ -1,0 +1,13 @@
+{
+  "id": 7601,
+  "name": "BEST BET FABRICATION INC",
+  "slug": "best-bet-fabrication-inc",
+  "logo": "logos/best-bet-fabrication-inc.svg",
+  "models": [
+    {
+      "id": 20542,
+      "name": "Best Bet Fabrication Inc Trailer",
+      "slug": "best-bet-fabrication-inc-trailer"
+    }
+  ]
+}

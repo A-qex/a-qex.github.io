@@ -1,0 +1,13 @@
+{
+  "id": 1400,
+  "name": "ELECTRIC MOTORSPORT",
+  "slug": "electric-motorsport",
+  "logo": "logos/electric-motorsport.svg",
+  "models": [
+    {
+      "id": 4748,
+      "name": "GPR-S",
+      "slug": "gpr-s"
+    }
+  ]
+}

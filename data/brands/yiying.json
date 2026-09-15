@@ -1,0 +1,153 @@
+{
+  "id": 13722,
+  "name": "YIYING",
+  "slug": "yiying",
+  "logo": "logos/yiying.svg",
+  "models": [
+    {
+      "id": 36631,
+      "name": "Eagle",
+      "slug": "eagle"
+    },
+    {
+      "id": 36632,
+      "name": "Trendy",
+      "slug": "trendy"
+    },
+    {
+      "id": 36633,
+      "name": "Angel",
+      "slug": "angel"
+    },
+    {
+      "id": 36634,
+      "name": "Retro",
+      "slug": "retro"
+    },
+    {
+      "id": 36635,
+      "name": "ST50",
+      "slug": "st50"
+    },
+    {
+      "id": 36636,
+      "name": "KY6",
+      "slug": "ky6"
+    },
+    {
+      "id": 36637,
+      "name": "TSL 4",
+      "slug": "tsl-4"
+    },
+    {
+      "id": 36638,
+      "name": "Mirage",
+      "slug": "mirage"
+    },
+    {
+      "id": 36639,
+      "name": "F35",
+      "slug": "f35"
+    },
+    {
+      "id": 36640,
+      "name": "ST",
+      "slug": "st"
+    },
+    {
+      "id": 36641,
+      "name": "A9",
+      "slug": "a9"
+    },
+    {
+      "id": 36642,
+      "name": "Jog",
+      "slug": "jog"
+    },
+    {
+      "id": 36643,
+      "name": "MBK",
+      "slug": "mbk"
+    },
+    {
+      "id": 36644,
+      "name": "F9",
+      "slug": "f9"
+    },
+    {
+      "id": 36645,
+      "name": "JCH",
+      "slug": "jch"
+    },
+    {
+      "id": 36646,
+      "name": "QB",
+      "slug": "qb"
+    },
+    {
+      "id": 36648,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 36649,
+      "name": "Click",
+      "slug": "click"
+    },
+    {
+      "id": 36652,
+      "name": "BIG BOY",
+      "slug": "big-boy"
+    },
+    {
+      "id": 36653,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 36654,
+      "name": "PCX",
+      "slug": "pcx"
+    },
+    {
+      "id": 36655,
+      "name": "Novax",
+      "slug": "novax"
+    },
+    {
+      "id": 36656,
+      "name": "ADV",
+      "slug": "adv"
+    },
+    {
+      "id": 36657,
+      "name": "M5",
+      "slug": "m5"
+    },
+    {
+      "id": 36658,
+      "name": "NMAX",
+      "slug": "nmax"
+    },
+    {
+      "id": 36659,
+      "name": "New Vario",
+      "slug": "new-vario"
+    },
+    {
+      "id": 36660,
+      "name": "Q-Max",
+      "slug": "q-max"
+    },
+    {
+      "id": 36661,
+      "name": "Ravida",
+      "slug": "ravida"
+    },
+    {
+      "id": 37978,
+      "name": "Bella",
+      "slug": "bella"
+    }
+  ]
+}

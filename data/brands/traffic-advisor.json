@@ -1,0 +1,13 @@
+{
+  "id": 8210,
+  "name": "TRAFFIC ADVISOR",
+  "slug": "traffic-advisor",
+  "logo": "logos/traffic-advisor.svg",
+  "models": [
+    {
+      "id": 21886,
+      "name": "Model 120",
+      "slug": "model-120"
+    }
+  ]
+}

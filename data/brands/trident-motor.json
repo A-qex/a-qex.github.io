@@ -1,0 +1,13 @@
+{
+  "id": 5953,
+  "name": "TRIDENT MOTOR",
+  "slug": "trident-motor",
+  "logo": "logos/trident-motor.svg",
+  "models": [
+    {
+      "id": 15654,
+      "name": "M-25",
+      "slug": "m-25"
+    }
+  ]
+}

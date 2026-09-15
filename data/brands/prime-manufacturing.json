@@ -1,0 +1,18 @@
+{
+  "id": 9929,
+  "name": "PRIME MANUFACTURING",
+  "slug": "prime-manufacturing",
+  "logo": "logos/prime-manufacturing.svg",
+  "models": [
+    {
+      "id": 25570,
+      "name": "Prime Manufacturing",
+      "slug": "prime-manufacturing"
+    },
+    {
+      "id": 33187,
+      "name": "Prime Manufacturing",
+      "slug": "prime-manufacturing"
+    }
+  ]
+}

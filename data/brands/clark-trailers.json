@@ -1,0 +1,13 @@
+{
+  "id": 9449,
+  "name": "CLARK TRAILERS",
+  "slug": "clark-trailers",
+  "logo": "logos/clark-trailers.svg",
+  "models": [
+    {
+      "id": 23711,
+      "name": "Clark Trailers",
+      "slug": "clark-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2938,
+  "name": "RIVER DEPOT",
+  "slug": "river-depot",
+  "logo": "logos/river-depot.svg",
+  "models": [
+    {
+      "id": 6908,
+      "name": "River Depot",
+      "slug": "river-depot"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12605,
+  "name": "BUSH TRAILER",
+  "slug": "bush-trailer",
+  "logo": "logos/bush-trailer.svg",
+  "models": [
+    {
+      "id": 33104,
+      "name": "BUSH TRAILER",
+      "slug": "bush-trailer"
+    }
+  ]
+}

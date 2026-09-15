@@ -1,0 +1,13 @@
+{
+  "id": 6389,
+  "name": "YVTS",
+  "slug": "yvts",
+  "logo": "logos/yvts.svg",
+  "models": [
+    {
+      "id": 17636,
+      "name": "Yellowstone Valley Trailer Services",
+      "slug": "yellowstone-valley-trailer-services"
+    }
+  ]
+}

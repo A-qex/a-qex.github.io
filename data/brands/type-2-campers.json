@@ -1,0 +1,13 @@
+{
+  "id": 12691,
+  "name": "TYPE 2 CAMPERS",
+  "slug": "type-2-campers",
+  "logo": "logos/type-2-campers.svg",
+  "models": [
+    {
+      "id": 33262,
+      "name": "Type 2 Campers",
+      "slug": "type-2-campers"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": 14111,
+  "name": "ADVANCE",
+  "slug": "advance",
+  "logo": "logos/advance.svg",
+  "models": [
+    {
+      "id": 3956,
+      "name": "Advance Lifts",
+      "slug": "advance-lifts"
+    },
+    {
+      "id": 3957,
+      "name": "Advance Pump & Equipment",
+      "slug": "advance-pump-equipment"
+    },
+    {
+      "id": 3958,
+      "name": "Advanced Customs & Conversions",
+      "slug": "advanced-customs-conversions"
+    },
+    {
+      "id": 6095,
+      "name": "NILFISK ADVANCE, INC.",
+      "slug": "nilfisk-advance-inc"
+    },
+    {
+      "id": 7480,
+      "name": "The Advance Metalworking Co",
+      "slug": "the-advance-metalworking-co"
+    },
+    {
+      "id": 7527,
+      "name": "Terex Advance Mixer",
+      "slug": "terex-advance-mixer"
+    },
+    {
+      "id": 8476,
+      "name": "Advanced Welding and Manufacturing",
+      "slug": "advanced-welding-and-manufacturing"
+    },
+    {
+      "id": 9762,
+      "name": "Advance Trailer Solutions Inc.",
+      "slug": "advance-trailer-solutions-inc"
+    },
+    {
+      "id": 9925,
+      "name": "Advanced Metal Fabrication and Machine, Inc.",
+      "slug": "advanced-metal-fabrication-and-machine-inc"
+    },
+    {
+      "id": 17414,
+      "name": "Advance Mechanical Service",
+      "slug": "advance-mechanical-service"
+    },
+    {
+      "id": 17660,
+      "name": "ADVANCED BOAT TRAILERS, INC.",
+      "slug": "advanced-boat-trailers-inc"
+    },
+    {
+      "id": 18575,
+      "name": "ADVANCED FABRICATORS INC",
+      "slug": "advanced-fabricators-inc"
+    },
+    {
+      "id": 18863,
+      "name": "DECON",
+      "slug": "decon"
+    },
+    {
+      "id": 20837,
+      "name": "ADVANCED MANUFACTURING & POWER SYSTEMS, INC.",
+      "slug": "advanced-manufacturing-power-systems-inc"
+    },
+    {
+      "id": 21560,
+      "name": "Enclosed/Unenclosed",
+      "slug": "enclosed-unenclosed"
+    },
+    {
+      "id": 21894,
+      "name": "Advanced Portable Buildings & Trailers",
+      "slug": "advanced-portable-buildings-trailers"
+    },
+    {
+      "id": 21922,
+      "name": "Advanced Directional Drilling Services Trailer",
+      "slug": "advanced-directional-drilling-services-trailer"
+    },
+    {
+      "id": 21938,
+      "name": "Advanced Metalcraft & Co Trailer",
+      "slug": "advanced-metalcraft-co-trailer"
+    },
+    {
+      "id": 22516,
+      "name": "Advanced Trailer Concepts, Inc.",
+      "slug": "advanced-trailer-concepts-inc"
+    },
+    {
+      "id": 22579,
+      "name": "Advanced Fabrication",
+      "slug": "advanced-fabrication"
+    },
+    {
+      "id": 22884,
+      "name": "Advanced Trailer Service, Inc.",
+      "slug": "advanced-trailer-service-inc"
+    },
+    {
+      "id": 23021,
+      "name": "Advanced Striping Equipment",
+      "slug": "advanced-striping-equipment"
+    },
+    {
+      "id": 23366,
+      "name": "Advanced Transport Technologies Inc.",
+      "slug": "advanced-transport-technologies-inc"
+    },
+    {
+      "id": 26255,
+      "name": "Low Speed Cargo",
+      "slug": "low-speed-cargo"
+    },
+    {
+      "id": 26645,
+      "name": "Low Speed Car",
+      "slug": "low-speed-car"
+    },
+    {
+      "id": 26646,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 26647,
+      "name": "Golf Cargo",
+      "slug": "golf-cargo"
+    },
+    {
+      "id": 26648,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 28811,
+      "name": "ADVANCED FIELD SERVICES, LLC",
+      "slug": "advanced-field-services-llc"
+    },
+    {
+      "id": 29461,
+      "name": "ADVANCED BOAT",
+      "slug": "advanced-boat"
+    },
+    {
+      "id": 31112,
+      "name": "Advanced Metal Products, Inc",
+      "slug": "advanced-metal-products-inc"
+    },
+    {
+      "id": 33852,
+      "name": "Advent",
+      "slug": "advent"
+    },
+    {
+      "id": 33853,
+      "name": "Advent HD",
+      "slug": "advent-hd"
+    },
+    {
+      "id": 35248,
+      "name": "Advanced Trailer Manufacturing",
+      "slug": "advanced-trailer-manufacturing"
+    },
+    {
+      "id": 38000,
+      "name": "Advance",
+      "slug": "advance"
+    },
+    {
+      "id": 38158,
+      "name": "Advance",
+      "slug": "advance"
+    }
+  ]
+}

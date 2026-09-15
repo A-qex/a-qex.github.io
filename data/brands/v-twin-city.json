@@ -1,0 +1,23 @@
+{
+  "id": 6921,
+  "name": "V TWIN CITY",
+  "slug": "v-twin-city",
+  "logo": "logos/v-twin-city.svg",
+  "models": [
+    {
+      "id": 18472,
+      "name": "CENTURION",
+      "slug": "centurion"
+    },
+    {
+      "id": 18473,
+      "name": "MARAUDER",
+      "slug": "marauder"
+    },
+    {
+      "id": 18474,
+      "name": "MILLENIUM",
+      "slug": "millenium"
+    }
+  ]
+}

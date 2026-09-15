@@ -1,0 +1,48 @@
+{
+  "id": 7145,
+  "name": "CUSTOM MOBILE FOOD EQUIPMENT",
+  "slug": "custom-mobile-food-equipment",
+  "logo": "logos/custom-mobile-food-equipment.svg",
+  "models": [
+    {
+      "id": 19004,
+      "name": "510",
+      "slug": "510"
+    },
+    {
+      "id": 19005,
+      "name": "525",
+      "slug": "525"
+    },
+    {
+      "id": 19006,
+      "name": "550",
+      "slug": "550"
+    },
+    {
+      "id": 19007,
+      "name": "650",
+      "slug": "650"
+    },
+    {
+      "id": 19008,
+      "name": "100",
+      "slug": "100"
+    },
+    {
+      "id": 19009,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 19010,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 19011,
+      "name": "800",
+      "slug": "800"
+    }
+  ]
+}

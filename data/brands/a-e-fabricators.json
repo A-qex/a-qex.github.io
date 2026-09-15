@@ -1,0 +1,13 @@
+{
+  "id": 3832,
+  "name": "A & E FABRICATORS",
+  "slug": "a-e-fabricators",
+  "logo": "logos/a-e-fabricators.svg",
+  "models": [
+    {
+      "id": 8375,
+      "name": "A & E Fabricators",
+      "slug": "a-e-fabricators"
+    }
+  ]
+}

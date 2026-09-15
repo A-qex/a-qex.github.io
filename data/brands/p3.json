@@ -1,0 +1,18 @@
+{
+  "id": 14071,
+  "name": "P3",
+  "slug": "p3",
+  "logo": "logos/p3.svg",
+  "models": [
+    {
+      "id": 12171,
+      "name": "Camp365",
+      "slug": "camp365"
+    },
+    {
+      "id": 37904,
+      "name": "P3",
+      "slug": "p3"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10500,
+  "name": "WORLD COMMUNICATION TOWERS, LLC",
+  "slug": "world-communication-towers-llc",
+  "logo": "logos/world-communication-towers-llc.svg",
+  "models": [
+    {
+      "id": 27635,
+      "name": "World Communication Towers, LLC",
+      "slug": "world-communication-towers-llc"
+    }
+  ]
+}

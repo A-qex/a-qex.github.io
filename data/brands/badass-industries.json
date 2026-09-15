@@ -1,0 +1,13 @@
+{
+  "id": 1651,
+  "name": "BADASS INDUSTRIES",
+  "slug": "badass-industries",
+  "logo": "logos/badass-industries.svg",
+  "models": [
+    {
+      "id": 5071,
+      "name": "Badass Industries",
+      "slug": "badass-industries"
+    }
+  ]
+}

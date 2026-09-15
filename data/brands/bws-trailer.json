@@ -1,0 +1,13 @@
+{
+  "id": 7002,
+  "name": "BWS TRAILER",
+  "slug": "bws-trailer",
+  "logo": "logos/bws-trailer.svg",
+  "models": [
+    {
+      "id": 18624,
+      "name": "BWS Trailer",
+      "slug": "bws-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1171,
+  "name": "ARSENAL OF VIRGINIA",
+  "slug": "arsenal-of-virginia",
+  "logo": "logos/arsenal-of-virginia.svg",
+  "models": [
+    {
+      "id": 4479,
+      "name": "Arsenal of Virginia",
+      "slug": "arsenal-of-virginia"
+    }
+  ]
+}

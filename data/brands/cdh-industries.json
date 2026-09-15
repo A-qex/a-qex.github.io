@@ -1,0 +1,13 @@
+{
+  "id": 5488,
+  "name": "CDH INDUSTRIES",
+  "slug": "cdh-industries",
+  "logo": "logos/cdh-industries.svg",
+  "models": [
+    {
+      "id": 14223,
+      "name": "CDH Industries",
+      "slug": "cdh-industries"
+    }
+  ]
+}

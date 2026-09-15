@@ -1,0 +1,13 @@
+{
+  "id": 3322,
+  "name": "THE AMERICAN ROAD MACHINERY COMPANY",
+  "slug": "the-american-road-machinery-company",
+  "logo": "logos/the-american-road-machinery-company.svg",
+  "models": [
+    {
+      "id": 26446,
+      "name": "The American Road Machinery Company",
+      "slug": "the-american-road-machinery-company"
+    }
+  ]
+}

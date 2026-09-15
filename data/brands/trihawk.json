@@ -1,0 +1,13 @@
+{
+  "id": 5954,
+  "name": "TRIHAWK",
+  "slug": "trihawk",
+  "logo": "logos/trihawk.svg",
+  "models": [
+    {
+      "id": 15655,
+      "name": "Trihawk Motorcycle",
+      "slug": "trihawk-motorcycle"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2991,
+  "name": "POWER PLAY RV",
+  "slug": "power-play-rv",
+  "logo": "logos/power-play-rv.svg",
+  "models": [
+    {
+      "id": 6996,
+      "name": "Power Play RV",
+      "slug": "power-play-rv"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12576,
+  "name": "SATURN INDUSTRIES",
+  "slug": "saturn-industries",
+  "logo": "logos/saturn-industries.svg",
+  "models": [
+    {
+      "id": 33001,
+      "name": "Saturn Industries",
+      "slug": "saturn-industries"
+    }
+  ]
+}

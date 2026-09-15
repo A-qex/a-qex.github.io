@@ -1,0 +1,13 @@
+{
+  "id": 1458,
+  "name": "BOB'S CUSTOM CREATIONS",
+  "slug": "bob-s-custom-creations",
+  "logo": "logos/bob-s-custom-creations.svg",
+  "models": [
+    {
+      "id": 5669,
+      "name": "Bob's Custom Creations",
+      "slug": "bob-s-custom-creations"
+    }
+  ]
+}

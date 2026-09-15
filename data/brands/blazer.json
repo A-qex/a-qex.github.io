@@ -1,0 +1,33 @@
+{
+  "id": 11926,
+  "name": "BLAZER",
+  "slug": "blazer",
+  "logo": "logos/blazer.svg",
+  "models": [
+    {
+      "id": 7407,
+      "name": "TRAILBLAZER, INC",
+      "slug": "trailblazer-inc"
+    },
+    {
+      "id": 8174,
+      "name": "Towblazer",
+      "slug": "towblazer"
+    },
+    {
+      "id": 21106,
+      "name": "TRAILBLAZER TRAILERS",
+      "slug": "trailblazer-trailers"
+    },
+    {
+      "id": 30777,
+      "name": "BLAZER",
+      "slug": "blazer"
+    },
+    {
+      "id": 37373,
+      "name": "Trail R Blazer",
+      "slug": "trail-r-blazer"
+    }
+  ]
+}

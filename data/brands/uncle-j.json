@@ -1,0 +1,13 @@
+{
+  "id": 13293,
+  "name": "UNCLE J",
+  "slug": "uncle-j",
+  "logo": "logos/uncle-j.svg",
+  "models": [
+    {
+      "id": 35257,
+      "name": "Uncle J",
+      "slug": "uncle-j"
+    }
+  ]
+}

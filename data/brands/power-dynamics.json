@@ -1,0 +1,13 @@
+{
+  "id": 2979,
+  "name": "POWER DYNAMICS",
+  "slug": "power-dynamics",
+  "logo": "logos/power-dynamics.svg",
+  "models": [
+    {
+      "id": 6984,
+      "name": "Power Dynamics",
+      "slug": "power-dynamics"
+    }
+  ]
+}

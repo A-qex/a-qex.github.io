@@ -1,0 +1,13 @@
+{
+  "id": 10150,
+  "name": "VOLTA MOTOR COMPANY SL",
+  "slug": "volta-motor-company-sl",
+  "logo": "logos/volta-motor-company-sl.svg",
+  "models": [
+    {
+      "id": 26247,
+      "name": "BCN",
+      "slug": "bcn"
+    }
+  ]
+}

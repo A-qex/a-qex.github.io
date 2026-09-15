@@ -1,0 +1,13 @@
+{
+  "id": 5153,
+  "name": "COMBS TRAILER MANUFACTURING",
+  "slug": "combs-trailer-manufacturing",
+  "logo": "logos/combs-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 12908,
+      "name": "Combs Trailer Manufacturing",
+      "slug": "combs-trailer-manufacturing"
+    }
+  ]
+}

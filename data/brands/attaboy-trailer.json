@@ -1,0 +1,13 @@
+{
+  "id": 13921,
+  "name": "ATTABOY TRAILER",
+  "slug": "attaboy-trailer",
+  "logo": "logos/attaboy-trailer.svg",
+  "models": [
+    {
+      "id": 37317,
+      "name": "Attaboy Trailer",
+      "slug": "attaboy-trailer"
+    }
+  ]
+}

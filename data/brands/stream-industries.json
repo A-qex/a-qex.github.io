@@ -1,0 +1,13 @@
+{
+  "id": 4339,
+  "name": "STREAM INDUSTRIES",
+  "slug": "stream-industries",
+  "logo": "logos/stream-industries.svg",
+  "models": [
+    {
+      "id": 9141,
+      "name": "Stream Industries",
+      "slug": "stream-industries"
+    }
+  ]
+}

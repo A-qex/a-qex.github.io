@@ -1,0 +1,13 @@
+{
+  "id": 14099,
+  "name": "RSTS TRAILERS",
+  "slug": "rsts-trailers",
+  "logo": "logos/rsts-trailers.svg",
+  "models": [
+    {
+      "id": 37971,
+      "name": "RSTS Trailers",
+      "slug": "rsts-trailers"
+    }
+  ]
+}

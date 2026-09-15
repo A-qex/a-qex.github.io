@@ -1,0 +1,18 @@
+{
+  "id": 3613,
+  "name": "TITAN MANUFACTURING",
+  "slug": "titan-manufacturing",
+  "logo": "logos/titan-manufacturing.svg",
+  "models": [
+    {
+      "id": 7995,
+      "name": "Titan Manufacturing",
+      "slug": "titan-manufacturing"
+    },
+    {
+      "id": 33811,
+      "name": "TITAN",
+      "slug": "titan"
+    }
+  ]
+}

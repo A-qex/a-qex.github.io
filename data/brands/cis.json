@@ -1,0 +1,293 @@
+{
+  "id": 10294,
+  "name": "CIS",
+  "slug": "cis",
+  "logo": "logos/cis.svg",
+  "models": [
+    {
+      "id": 2162,
+      "name": "Precision Cart",
+      "slug": "precision-cart"
+    },
+    {
+      "id": 4071,
+      "name": "Erwin Precision",
+      "slug": "erwin-precision"
+    },
+    {
+      "id": 4750,
+      "name": "Ebert Precision Products LLC",
+      "slug": "ebert-precision-products-llc"
+    },
+    {
+      "id": 5704,
+      "name": "Howell Precision Machine & Engineering",
+      "slug": "howell-precision-machine-engineering"
+    },
+    {
+      "id": 6444,
+      "name": "Palmetto Precision Trailers",
+      "slug": "palmetto-precision-trailers"
+    },
+    {
+      "id": 6677,
+      "name": "R&D Precision Machine & Fab Inc",
+      "slug": "r-d-precision-machine-fab-inc"
+    },
+    {
+      "id": 7047,
+      "name": "Precise Metal Welding",
+      "slug": "precise-metal-welding"
+    },
+    {
+      "id": 7049,
+      "name": "Precision Boatworks",
+      "slug": "precision-boatworks"
+    },
+    {
+      "id": 7052,
+      "name": "Precision Custom Trailers",
+      "slug": "precision-custom-trailers"
+    },
+    {
+      "id": 7057,
+      "name": "Precision Custom Trailers LLC",
+      "slug": "precision-custom-trailers-llc"
+    },
+    {
+      "id": 7064,
+      "name": "Precision Cycle Works",
+      "slug": "precision-cycle-works"
+    },
+    {
+      "id": 7067,
+      "name": "Precision Equipment Manufacturing",
+      "slug": "precision-equipment-manufacturing"
+    },
+    {
+      "id": 7070,
+      "name": "PRECISION LASER & MFG LLC",
+      "slug": "precision-laser-mfg-llc"
+    },
+    {
+      "id": 7090,
+      "name": "Precision Motorcycle Concepts",
+      "slug": "precision-motorcycle-concepts"
+    },
+    {
+      "id": 7094,
+      "name": "Precision Performance Motorcycles",
+      "slug": "precision-performance-motorcycles"
+    },
+    {
+      "id": 7098,
+      "name": "Precision Trailer",
+      "slug": "precision-trailer"
+    },
+    {
+      "id": 7099,
+      "name": "Precision Welding and Fabrication",
+      "slug": "precision-welding-and-fabrication"
+    },
+    {
+      "id": 7209,
+      "name": "Speed & Precision Cycles LLC",
+      "slug": "speed-precision-cycles-llc"
+    },
+    {
+      "id": 7238,
+      "name": "Precision Solar Controls",
+      "slug": "precision-solar-controls"
+    },
+    {
+      "id": 8036,
+      "name": "United Precision Metals",
+      "slug": "united-precision-metals"
+    },
+    {
+      "id": 8343,
+      "name": "Streamline Precision",
+      "slug": "streamline-precision"
+    },
+    {
+      "id": 9990,
+      "name": "Francis Trailer Manufacturing Inc.",
+      "slug": "francis-trailer-manufacturing-inc"
+    },
+    {
+      "id": 11333,
+      "name": "Aggressor 300",
+      "slug": "aggressor-300"
+    },
+    {
+      "id": 11334,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 11335,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 11336,
+      "name": "Detroit Chopper",
+      "slug": "detroit-chopper"
+    },
+    {
+      "id": 11337,
+      "name": "300 Bobber",
+      "slug": "300-bobber"
+    },
+    {
+      "id": 11338,
+      "name": "Bagger",
+      "slug": "bagger"
+    },
+    {
+      "id": 11339,
+      "name": "Kendall Johnson",
+      "slug": "kendall-johnson"
+    },
+    {
+      "id": 11340,
+      "name": "Nightmare",
+      "slug": "nightmare"
+    },
+    {
+      "id": 11341,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 11342,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 12440,
+      "name": "Precision Chassis & Engineering, Inc.",
+      "slug": "precision-chassis-engineering-inc"
+    },
+    {
+      "id": 17326,
+      "name": "SHOOK ELECTRONCIS USA, INC.",
+      "slug": "shook-electroncis-usa-inc"
+    },
+    {
+      "id": 18343,
+      "name": "PRECISION COACH INC.",
+      "slug": "precision-coach-inc"
+    },
+    {
+      "id": 18351,
+      "name": "PRECISION FABRICATING & CLEANING",
+      "slug": "precision-fabricating-cleaning"
+    },
+    {
+      "id": 18354,
+      "name": "PRECISION EQUIPMENT COMPANY, INC.",
+      "slug": "precision-equipment-company-inc"
+    },
+    {
+      "id": 19272,
+      "name": "PRECISION WELDING",
+      "slug": "precision-welding"
+    },
+    {
+      "id": 19642,
+      "name": "FLATBED",
+      "slug": "flatbed"
+    },
+    {
+      "id": 19805,
+      "name": "Precision Metal Works & Fabrication",
+      "slug": "precision-metal-works-fabrication"
+    },
+    {
+      "id": 20979,
+      "name": "Precision",
+      "slug": "precision"
+    },
+    {
+      "id": 21254,
+      "name": "MICROFORM PRECISION, LLC TRAILER",
+      "slug": "microform-precision-llc-trailer"
+    },
+    {
+      "id": 21862,
+      "name": "Precision-Bilt Trailer",
+      "slug": "precision-bilt-trailer"
+    },
+    {
+      "id": 22267,
+      "name": "Chipper",
+      "slug": "chipper"
+    },
+    {
+      "id": 22268,
+      "name": "Debarker",
+      "slug": "debarker"
+    },
+    {
+      "id": 22269,
+      "name": "Tub Grinder",
+      "slug": "tub-grinder"
+    },
+    {
+      "id": 22271,
+      "name": "Horizontal Grinder",
+      "slug": "horizontal-grinder"
+    },
+    {
+      "id": 22272,
+      "name": "Logging Trailer",
+      "slug": "logging-trailer"
+    },
+    {
+      "id": 22344,
+      "name": "Texas Precision",
+      "slug": "texas-precision"
+    },
+    {
+      "id": 23017,
+      "name": "R & K Precision Grind",
+      "slug": "r-k-precision-grind"
+    },
+    {
+      "id": 27223,
+      "name": "CIS",
+      "slug": "cis"
+    },
+    {
+      "id": 27588,
+      "name": "Precision Fab",
+      "slug": "precision-fab"
+    },
+    {
+      "id": 28344,
+      "name": "PRECISION FABRICATING",
+      "slug": "precision-fabricating"
+    },
+    {
+      "id": 33278,
+      "name": "PRECISION CUSTOM SERVICES LLC",
+      "slug": "precision-custom-services-llc"
+    },
+    {
+      "id": 33629,
+      "name": "BOBBER",
+      "slug": "bobber"
+    },
+    {
+      "id": 33630,
+      "name": "CHOPPER",
+      "slug": "chopper"
+    },
+    {
+      "id": 33631,
+      "name": "BOARD AND TRACK",
+      "slug": "board-and-track"
+    }
+  ]
+}

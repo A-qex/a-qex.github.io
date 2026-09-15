@@ -1,0 +1,13 @@
+{
+  "id": 810,
+  "name": "AMERICAN TRUCK & TRAILER BODY",
+  "slug": "american-truck-trailer-body",
+  "logo": "logos/american-truck-trailer-body.svg",
+  "models": [
+    {
+      "id": 3963,
+      "name": "American Truck & Trailer Body",
+      "slug": "american-truck-trailer-body"
+    }
+  ]
+}

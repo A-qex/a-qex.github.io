@@ -1,0 +1,48 @@
+{
+  "id": 5938,
+  "name": "PANTHER",
+  "slug": "panther",
+  "logo": "logos/panther.svg",
+  "models": [
+    {
+      "id": 8943,
+      "name": "Iron Panther Incorporated",
+      "slug": "iron-panther-incorporated"
+    },
+    {
+      "id": 14425,
+      "name": "P50",
+      "slug": "p50"
+    },
+    {
+      "id": 14426,
+      "name": "P150",
+      "slug": "p150"
+    },
+    {
+      "id": 15609,
+      "name": "Kallista",
+      "slug": "kallista"
+    },
+    {
+      "id": 17889,
+      "name": "PANTHER",
+      "slug": "panther"
+    },
+    {
+      "id": 22104,
+      "name": "Panther Trailers",
+      "slug": "panther-trailers"
+    },
+    {
+      "id": 28651,
+      "name": "Panther",
+      "slug": "panther"
+    },
+    {
+      "id": 34798,
+      "name": "Panther Cargo",
+      "slug": "panther-cargo"
+    }
+  ]
+}

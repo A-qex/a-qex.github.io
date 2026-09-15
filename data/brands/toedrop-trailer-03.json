@@ -1,0 +1,13 @@
+{
+  "id": 10935,
+  "name": "TOEDROP TRAILER 03",
+  "slug": "toedrop-trailer-03",
+  "logo": "logos/toedrop-trailer-03.svg",
+  "models": [
+    {
+      "id": 28629,
+      "name": "Toedrop Trailer 03",
+      "slug": "toedrop-trailer-03"
+    }
+  ]
+}

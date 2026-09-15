@@ -1,0 +1,173 @@
+{
+  "id": 8145,
+  "name": "SMIT",
+  "slug": "smit",
+  "logo": "logos/smit.svg",
+  "models": [
+    {
+      "id": 3831,
+      "name": "Z-Frame",
+      "slug": "z-frame"
+    },
+    {
+      "id": 5429,
+      "name": "Blacksmith Trailers",
+      "slug": "blacksmith-trailers"
+    },
+    {
+      "id": 8224,
+      "name": "SMITH ELECTRIC VEHICLES",
+      "slug": "smith-electric-vehicles"
+    },
+    {
+      "id": 13351,
+      "name": "A Smith GT Bentley",
+      "slug": "a-smith-gt-bentley"
+    },
+    {
+      "id": 14781,
+      "name": "Wagner-Smith Equipment Co",
+      "slug": "wagner-smith-equipment-co"
+    },
+    {
+      "id": 16181,
+      "name": "Big Smith Sales & Service",
+      "slug": "big-smith-sales-service"
+    },
+    {
+      "id": 18238,
+      "name": "H.J. SMITH WELDING INC.",
+      "slug": "h-j-smith-welding-inc"
+    },
+    {
+      "id": 18395,
+      "name": "SMITH TRAILERS",
+      "slug": "smith-trailers"
+    },
+    {
+      "id": 18396,
+      "name": "SMITHCO MANUFACTURING",
+      "slug": "smithco-manufacturing"
+    },
+    {
+      "id": 19889,
+      "name": "Smith Farm Equipment Co Trailer",
+      "slug": "smith-farm-equipment-co-trailer"
+    },
+    {
+      "id": 20368,
+      "name": "Smitty-Built Trailers",
+      "slug": "smitty-built-trailers"
+    },
+    {
+      "id": 21167,
+      "name": "Boat Trailer Kit",
+      "slug": "boat-trailer-kit"
+    },
+    {
+      "id": 21168,
+      "name": "Utility Trailer Kit",
+      "slug": "utility-trailer-kit"
+    },
+    {
+      "id": 21770,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 21771,
+      "name": "Rescue",
+      "slug": "rescue"
+    },
+    {
+      "id": 21772,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 21773,
+      "name": "Airport",
+      "slug": "airport"
+    },
+    {
+      "id": 21774,
+      "name": "Ambulance",
+      "slug": "ambulance"
+    },
+    {
+      "id": 21775,
+      "name": "Concrete",
+      "slug": "concrete"
+    },
+    {
+      "id": 21776,
+      "name": "Refuse",
+      "slug": "refuse"
+    },
+    {
+      "id": 21777,
+      "name": "H-Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 21778,
+      "name": "Tractor",
+      "slug": "tractor"
+    },
+    {
+      "id": 21779,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 21781,
+      "name": "Defense - Light",
+      "slug": "defense-light"
+    },
+    {
+      "id": 21782,
+      "name": "Defense - Medium",
+      "slug": "defense-medium"
+    },
+    {
+      "id": 21783,
+      "name": "Defense - Heavy",
+      "slug": "defense-heavy"
+    },
+    {
+      "id": 22258,
+      "name": "Smith-McDaniel Inc.",
+      "slug": "smith-mcdaniel-inc"
+    },
+    {
+      "id": 22702,
+      "name": "SmitBuilt Mfg.",
+      "slug": "smitbuilt-mfg"
+    },
+    {
+      "id": 25416,
+      "name": "Smittybilt",
+      "slug": "smittybilt"
+    },
+    {
+      "id": 25571,
+      "name": "Hill and Smith, Inc.",
+      "slug": "hill-and-smith-inc"
+    },
+    {
+      "id": 27646,
+      "name": "Newsmith Trailers",
+      "slug": "newsmith-trailers"
+    },
+    {
+      "id": 29207,
+      "name": "SMITH INDUSTRIES LLC",
+      "slug": "smith-industries-llc"
+    },
+    {
+      "id": 35317,
+      "name": "C.E. Smith Company",
+      "slug": "c-e-smith-company"
+    }
+  ]
+}

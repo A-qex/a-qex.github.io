@@ -1,0 +1,13 @@
+{
+  "id": 7532,
+  "name": "SANDERS TRAILER SERVICE",
+  "slug": "sanders-trailer-service",
+  "logo": "logos/sanders-trailer-service.svg",
+  "models": [
+    {
+      "id": 20424,
+      "name": "Sanders Trailer Service",
+      "slug": "sanders-trailer-service"
+    }
+  ]
+}

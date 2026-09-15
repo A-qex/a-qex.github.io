@@ -1,0 +1,18 @@
+{
+  "id": 3018,
+  "name": "SCORPION CHOPPERS",
+  "slug": "scorpion-choppers",
+  "logo": "logos/scorpion-choppers.svg",
+  "models": [
+    {
+      "id": 7030,
+      "name": "SCORPION CHOPPERS",
+      "slug": "scorpion-choppers"
+    },
+    {
+      "id": 7032,
+      "name": "SCORPION CHOPPERS INC.",
+      "slug": "scorpion-choppers-inc"
+    }
+  ]
+}

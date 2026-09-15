@@ -1,0 +1,13 @@
+{
+  "id": 2845,
+  "name": "SOUTH BAY CHOPPERS",
+  "slug": "south-bay-choppers",
+  "logo": "logos/south-bay-choppers.svg",
+  "models": [
+    {
+      "id": 6788,
+      "name": "South Bay Choppers",
+      "slug": "south-bay-choppers"
+    }
+  ]
+}

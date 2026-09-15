@@ -1,0 +1,13 @@
+{
+  "id": 11191,
+  "name": "TRIDENT PEDAL",
+  "slug": "trident-pedal",
+  "logo": "logos/trident-pedal.svg",
+  "models": [
+    {
+      "id": 29191,
+      "name": "TRIDENT PEDAL",
+      "slug": "trident-pedal"
+    }
+  ]
+}

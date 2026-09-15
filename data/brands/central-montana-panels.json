@@ -1,0 +1,13 @@
+{
+  "id": 8427,
+  "name": "CENTRAL MONTANA PANELS",
+  "slug": "central-montana-panels",
+  "logo": "logos/central-montana-panels.svg",
+  "models": [
+    {
+      "id": 22349,
+      "name": "Central Montana Panels Trailer",
+      "slug": "central-montana-panels-trailer"
+    }
+  ]
+}

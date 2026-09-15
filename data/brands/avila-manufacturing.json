@@ -1,0 +1,13 @@
+{
+  "id": 6380,
+  "name": "AVILA MANUFACTURING",
+  "slug": "avila-manufacturing",
+  "logo": "logos/avila-manufacturing.svg",
+  "models": [
+    {
+      "id": 17627,
+      "name": "Avila Manufacturing",
+      "slug": "avila-manufacturing"
+    }
+  ]
+}

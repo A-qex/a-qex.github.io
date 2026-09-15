@@ -1,0 +1,13 @@
+{
+  "id": 4529,
+  "name": "POWER, PROCESS & INDUSTRIAL",
+  "slug": "power-process-industrial",
+  "logo": "logos/power-process-industrial.svg",
+  "models": [
+    {
+      "id": 9618,
+      "name": "Power, Process & Industrial LLC",
+      "slug": "power-process-industrial-llc"
+    }
+  ]
+}

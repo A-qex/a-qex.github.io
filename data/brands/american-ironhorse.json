@@ -1,0 +1,163 @@
+{
+  "id": 4743,
+  "name": "AMERICAN IRONHORSE",
+  "slug": "american-ironhorse",
+  "logo": "logos/american-ironhorse.svg",
+  "models": [
+    {
+      "id": 10008,
+      "name": "Bandera",
+      "slug": "bandera"
+    },
+    {
+      "id": 10533,
+      "name": "Firefighter Special Edition",
+      "slug": "firefighter-special-edition"
+    },
+    {
+      "id": 10534,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 10535,
+      "name": "Ranger",
+      "slug": "ranger"
+    },
+    {
+      "id": 10536,
+      "name": "Tejas",
+      "slug": "tejas"
+    },
+    {
+      "id": 10537,
+      "name": "Stalker",
+      "slug": "stalker"
+    },
+    {
+      "id": 10538,
+      "name": "Signature Series",
+      "slug": "signature-series"
+    },
+    {
+      "id": 10539,
+      "name": "Bandit",
+      "slug": "bandit"
+    },
+    {
+      "id": 10540,
+      "name": "Thunder",
+      "slug": "thunder"
+    },
+    {
+      "id": 10541,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 10542,
+      "name": "Bandera",
+      "slug": "bandera"
+    },
+    {
+      "id": 10543,
+      "name": "Classic Chop",
+      "slug": "classic-chop"
+    },
+    {
+      "id": 10544,
+      "name": "Roadster/Outlaw",
+      "slug": "roadster-outlaw"
+    },
+    {
+      "id": 10545,
+      "name": "Texas Chopper",
+      "slug": "texas-chopper"
+    },
+    {
+      "id": 10546,
+      "name": "Slammer",
+      "slug": "slammer"
+    },
+    {
+      "id": 10547,
+      "name": "The Judge",
+      "slug": "the-judge"
+    },
+    {
+      "id": 10548,
+      "name": "Tenth Anniversary Chopper",
+      "slug": "tenth-anniversary-chopper"
+    },
+    {
+      "id": 10549,
+      "name": "R & D",
+      "slug": "r-d"
+    },
+    {
+      "id": 18086,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 26569,
+      "name": "Texas Chopper",
+      "slug": "texas-chopper"
+    },
+    {
+      "id": 26570,
+      "name": "Slammer",
+      "slug": "slammer"
+    },
+    {
+      "id": 26571,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 26572,
+      "name": "Judge",
+      "slug": "judge"
+    },
+    {
+      "id": 26573,
+      "name": "Outlaw",
+      "slug": "outlaw"
+    },
+    {
+      "id": 26574,
+      "name": "Classic Chopper",
+      "slug": "classic-chopper"
+    },
+    {
+      "id": 26575,
+      "name": "LSC",
+      "slug": "lsc"
+    },
+    {
+      "id": 26576,
+      "name": "Tejas",
+      "slug": "tejas"
+    },
+    {
+      "id": 26577,
+      "name": "RD",
+      "slug": "rd"
+    },
+    {
+      "id": 26578,
+      "name": "Special Edition",
+      "slug": "special-edition"
+    },
+    {
+      "id": 26579,
+      "name": "Anniversary",
+      "slug": "anniversary"
+    },
+    {
+      "id": 26580,
+      "name": "Special Order",
+      "slug": "special-order"
+    }
+  ]
+}

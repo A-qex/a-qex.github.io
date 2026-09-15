@@ -1,0 +1,13 @@
+{
+  "id": 4591,
+  "name": "SOUTHERN OHIO CHASSIS",
+  "slug": "southern-ohio-chassis",
+  "logo": "logos/southern-ohio-chassis.svg",
+  "models": [
+    {
+      "id": 9754,
+      "name": "Southern Ohio Chassis, LLC.",
+      "slug": "southern-ohio-chassis-llc"
+    }
+  ]
+}

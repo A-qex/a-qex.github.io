@@ -1,0 +1,13 @@
+{
+  "id": 12422,
+  "name": "NEWTRAIL INDUSTRIES",
+  "slug": "newtrail-industries",
+  "logo": "logos/newtrail-industries.svg",
+  "models": [
+    {
+      "id": 32373,
+      "name": "NewTrail Industries",
+      "slug": "newtrail-industries"
+    }
+  ]
+}

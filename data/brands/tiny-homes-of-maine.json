@@ -1,0 +1,18 @@
+{
+  "id": 10049,
+  "name": "TINY HOMES OF MAINE",
+  "slug": "tiny-homes-of-maine",
+  "logo": "logos/tiny-homes-of-maine.svg",
+  "models": [
+    {
+      "id": 25939,
+      "name": "Bare Trailer",
+      "slug": "bare-trailer"
+    },
+    {
+      "id": 26048,
+      "name": "Movable Tiny Home (MTH)",
+      "slug": "movable-tiny-home-mth"
+    }
+  ]
+}

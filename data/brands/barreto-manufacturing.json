@@ -1,0 +1,13 @@
+{
+  "id": 1734,
+  "name": "BARRETO MANUFACTURING",
+  "slug": "barreto-manufacturing",
+  "logo": "logos/barreto-manufacturing.svg",
+  "models": [
+    {
+      "id": 5146,
+      "name": "Barreto Manufacturing",
+      "slug": "barreto-manufacturing"
+    }
+  ]
+}

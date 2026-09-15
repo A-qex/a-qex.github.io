@@ -1,0 +1,13 @@
+{
+  "id": 12609,
+  "name": "CD PMF",
+  "slug": "cd-pmf",
+  "logo": "logos/cd-pmf.svg",
+  "models": [
+    {
+      "id": 33116,
+      "name": "CD PMF",
+      "slug": "cd-pmf"
+    }
+  ]
+}

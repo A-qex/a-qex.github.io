@@ -1,0 +1,133 @@
+{
+  "id": 5894,
+  "name": "WANGYE",
+  "slug": "wangye",
+  "logo": "logos/wangye.svg",
+  "models": [
+    {
+      "id": 8610,
+      "name": "Wangye",
+      "slug": "wangye"
+    },
+    {
+      "id": 8611,
+      "name": "Sanben",
+      "slug": "sanben"
+    },
+    {
+      "id": 8612,
+      "name": "United Motors",
+      "slug": "united-motors"
+    },
+    {
+      "id": 8613,
+      "name": "Motofino",
+      "slug": "motofino"
+    },
+    {
+      "id": 15341,
+      "name": "City",
+      "slug": "city"
+    },
+    {
+      "id": 15342,
+      "name": "Easy Rider",
+      "slug": "easy-rider"
+    },
+    {
+      "id": 15343,
+      "name": "4U",
+      "slug": "4u"
+    },
+    {
+      "id": 15344,
+      "name": "Rough Rider",
+      "slug": "rough-rider"
+    },
+    {
+      "id": 15345,
+      "name": "Street Rider",
+      "slug": "street-rider"
+    },
+    {
+      "id": 15346,
+      "name": "4UEV",
+      "slug": "4uev"
+    },
+    {
+      "id": 15347,
+      "name": "Wild West",
+      "slug": "wild-west"
+    },
+    {
+      "id": 22574,
+      "name": "Roadpower 50",
+      "slug": "roadpower-50"
+    },
+    {
+      "id": 22575,
+      "name": "Roadpower 125",
+      "slug": "roadpower-125"
+    },
+    {
+      "id": 22576,
+      "name": "Retro 50",
+      "slug": "retro-50"
+    },
+    {
+      "id": 22577,
+      "name": "VX150",
+      "slug": "vx150"
+    },
+    {
+      "id": 35578,
+      "name": "H2",
+      "slug": "h2"
+    },
+    {
+      "id": 35586,
+      "name": "H3",
+      "slug": "h3"
+    },
+    {
+      "id": 35594,
+      "name": "Zorex",
+      "slug": "zorex"
+    },
+    {
+      "id": 35602,
+      "name": "PA6",
+      "slug": "pa6"
+    },
+    {
+      "id": 35610,
+      "name": "Plus",
+      "slug": "plus"
+    },
+    {
+      "id": 35618,
+      "name": "G500",
+      "slug": "g500"
+    },
+    {
+      "id": 35626,
+      "name": "G300",
+      "slug": "g300"
+    },
+    {
+      "id": 35634,
+      "name": "Stage",
+      "slug": "stage"
+    },
+    {
+      "id": 35642,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 35650,
+      "name": "Votex",
+      "slug": "votex"
+    }
+  ]
+}

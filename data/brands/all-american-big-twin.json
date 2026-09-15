@@ -1,0 +1,13 @@
+{
+  "id": 7598,
+  "name": "ALL AMERICAN BIG TWIN",
+  "slug": "all-american-big-twin",
+  "logo": "logos/all-american-big-twin.svg",
+  "models": [
+    {
+      "id": 20539,
+      "name": "All American Big Twin",
+      "slug": "all-american-big-twin"
+    }
+  ]
+}

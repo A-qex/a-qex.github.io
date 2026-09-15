@@ -1,0 +1,13 @@
+{
+  "id": 1726,
+  "name": "CENTURY TANK & TRAILER",
+  "slug": "century-tank-trailer",
+  "logo": "logos/century-tank-trailer.svg",
+  "models": [
+    {
+      "id": 5174,
+      "name": "Century Tank & Trailer",
+      "slug": "century-tank-trailer"
+    }
+  ]
+}

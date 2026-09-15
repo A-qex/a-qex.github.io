@@ -1,0 +1,13 @@
+{
+  "id": 7781,
+  "name": "ALLOY CUSTOM PRODUCTS",
+  "slug": "alloy-custom-products",
+  "logo": "logos/alloy-custom-products.svg",
+  "models": [
+    {
+      "id": 20846,
+      "name": "Alloy Custom Products",
+      "slug": "alloy-custom-products"
+    }
+  ]
+}

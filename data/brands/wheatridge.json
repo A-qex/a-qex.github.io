@@ -1,0 +1,18 @@
+{
+  "id": 3804,
+  "name": "WHEATRIDGE",
+  "slug": "wheatridge",
+  "logo": "logos/wheatridge.svg",
+  "models": [
+    {
+      "id": 8298,
+      "name": "Patriot COE",
+      "slug": "patriot-coe"
+    },
+    {
+      "id": 27141,
+      "name": "Strip Chassis",
+      "slug": "strip-chassis"
+    }
+  ]
+}

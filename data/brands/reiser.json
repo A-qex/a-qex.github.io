@@ -1,0 +1,13 @@
+{
+  "id": 5101,
+  "name": "REISER",
+  "slug": "reiser",
+  "logo": "logos/reiser.svg",
+  "models": [
+    {
+      "id": 12687,
+      "name": "Reiser",
+      "slug": "reiser"
+    }
+  ]
+}

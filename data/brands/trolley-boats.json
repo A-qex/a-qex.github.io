@@ -1,0 +1,13 @@
+{
+  "id": 8774,
+  "name": "TROLLEY BOATS",
+  "slug": "trolley-boats",
+  "logo": "logos/trolley-boats.svg",
+  "models": [
+    {
+      "id": 22869,
+      "name": "Trolley Boats",
+      "slug": "trolley-boats"
+    }
+  ]
+}

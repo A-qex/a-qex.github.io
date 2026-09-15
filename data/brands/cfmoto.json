@@ -1,0 +1,113 @@
+{
+  "id": 11721,
+  "name": "CFMOTO",
+  "slug": "cfmoto",
+  "logo": "logos/cfmoto.svg",
+  "models": [
+    {
+      "id": 30315,
+      "name": "CF650",
+      "slug": "cf650"
+    },
+    {
+      "id": 30480,
+      "name": "CF125",
+      "slug": "cf125"
+    },
+    {
+      "id": 30481,
+      "name": "CF300",
+      "slug": "cf300"
+    },
+    {
+      "id": 30482,
+      "name": "CF700",
+      "slug": "cf700"
+    },
+    {
+      "id": 31927,
+      "name": "Papio",
+      "slug": "papio"
+    },
+    {
+      "id": 31928,
+      "name": "300NK",
+      "slug": "300nk"
+    },
+    {
+      "id": 31929,
+      "name": "300SS",
+      "slug": "300ss"
+    },
+    {
+      "id": 31930,
+      "name": "450SS",
+      "slug": "450ss"
+    },
+    {
+      "id": 31931,
+      "name": "650NK",
+      "slug": "650nk"
+    },
+    {
+      "id": 31932,
+      "name": "650 ADVentura",
+      "slug": "650-adventura"
+    },
+    {
+      "id": 31933,
+      "name": "700CL-X",
+      "slug": "700cl-x"
+    },
+    {
+      "id": 31934,
+      "name": "IBEX800",
+      "slug": "ibex800"
+    },
+    {
+      "id": 31936,
+      "name": "CFORCE",
+      "slug": "cforce"
+    },
+    {
+      "id": 31937,
+      "name": "UFORCE",
+      "slug": "uforce"
+    },
+    {
+      "id": 31938,
+      "name": "ZFORCE",
+      "slug": "zforce"
+    },
+    {
+      "id": 36103,
+      "name": "450NK",
+      "slug": "450nk"
+    },
+    {
+      "id": 36104,
+      "name": "IBEX",
+      "slug": "ibex"
+    },
+    {
+      "id": 36105,
+      "name": "450CL",
+      "slug": "450cl"
+    },
+    {
+      "id": 36106,
+      "name": "675SS",
+      "slug": "675ss"
+    },
+    {
+      "id": 36107,
+      "name": "675NK",
+      "slug": "675nk"
+    },
+    {
+      "id": 36108,
+      "name": "800NK",
+      "slug": "800nk"
+    }
+  ]
+}

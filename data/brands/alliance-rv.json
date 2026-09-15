@@ -1,0 +1,33 @@
+{
+  "id": 10304,
+  "name": "ALLIANCE RV",
+  "slug": "alliance-rv",
+  "logo": "logos/alliance-rv.svg",
+  "models": [
+    {
+      "id": 27233,
+      "name": "Avenue",
+      "slug": "avenue"
+    },
+    {
+      "id": 32310,
+      "name": "Paradigm",
+      "slug": "paradigm"
+    },
+    {
+      "id": 32311,
+      "name": "Valor",
+      "slug": "valor"
+    },
+    {
+      "id": 32312,
+      "name": "Delta",
+      "slug": "delta"
+    },
+    {
+      "id": 35240,
+      "name": "Benchmark",
+      "slug": "benchmark"
+    }
+  ]
+}

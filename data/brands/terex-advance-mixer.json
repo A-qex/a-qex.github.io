@@ -1,0 +1,13 @@
+{
+  "id": 3335,
+  "name": "TEREX ADVANCE MIXER",
+  "slug": "terex-advance-mixer",
+  "logo": "logos/terex-advance-mixer.svg",
+  "models": [
+    {
+      "id": 7527,
+      "name": "Terex Advance Mixer",
+      "slug": "terex-advance-mixer"
+    }
+  ]
+}

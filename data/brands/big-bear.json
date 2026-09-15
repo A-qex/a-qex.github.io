@@ -1,0 +1,78 @@
+{
+  "id": 12959,
+  "name": "BIG BEAR",
+  "slug": "big-bear",
+  "logo": "logos/big-bear.svg",
+  "models": [
+    {
+      "id": 8560,
+      "name": "Big Bear Trailers",
+      "slug": "big-bear-trailers"
+    },
+    {
+      "id": 9980,
+      "name": "Janssen Welding and Fabrication Big Bear Trailers",
+      "slug": "janssen-welding-and-fabrication-big-bear-trailers"
+    },
+    {
+      "id": 10009,
+      "name": "Screamin Demon",
+      "slug": "screamin-demon"
+    },
+    {
+      "id": 10010,
+      "name": "Devils Advocate",
+      "slug": "devils-advocate"
+    },
+    {
+      "id": 10011,
+      "name": "Merc",
+      "slug": "merc"
+    },
+    {
+      "id": 10012,
+      "name": "Reaper",
+      "slug": "reaper"
+    },
+    {
+      "id": 10013,
+      "name": "The Sled",
+      "slug": "the-sled"
+    },
+    {
+      "id": 10014,
+      "name": "Venom",
+      "slug": "venom"
+    },
+    {
+      "id": 11828,
+      "name": "Athena",
+      "slug": "athena"
+    },
+    {
+      "id": 11829,
+      "name": "GTX",
+      "slug": "gtx"
+    },
+    {
+      "id": 11830,
+      "name": "Miss Behavin",
+      "slug": "miss-behavin"
+    },
+    {
+      "id": 11831,
+      "name": "Paradox",
+      "slug": "paradox"
+    },
+    {
+      "id": 22717,
+      "name": "Big Bear Choppers",
+      "slug": "big-bear-choppers"
+    },
+    {
+      "id": 34053,
+      "name": "BIG BEAR",
+      "slug": "big-bear"
+    }
+  ]
+}

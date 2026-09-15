@@ -1,0 +1,18 @@
+{
+  "id": 1122,
+  "name": "C&B MANUFACTURING (HITCHDOC)",
+  "slug": "c-b-manufacturing-hitchdoc",
+  "logo": "logos/c-b-manufacturing-hitchdoc.svg",
+  "models": [
+    {
+      "id": 4412,
+      "name": "C & B Manufacturing",
+      "slug": "c-b-manufacturing"
+    },
+    {
+      "id": 4413,
+      "name": "ZBM",
+      "slug": "zbm"
+    }
+  ]
+}

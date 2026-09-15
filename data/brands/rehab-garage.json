@@ -1,0 +1,13 @@
+{
+  "id": 13083,
+  "name": "REHAB GARAGE",
+  "slug": "rehab-garage",
+  "logo": "logos/rehab-garage.svg",
+  "models": [
+    {
+      "id": 34713,
+      "name": "Rehab Garage",
+      "slug": "rehab-garage"
+    }
+  ]
+}

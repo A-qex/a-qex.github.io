@@ -1,0 +1,13 @@
+{
+  "id": 14015,
+  "name": "CPS 6400 LLC",
+  "slug": "cps-6400-llc",
+  "logo": "logos/cps-6400-llc.svg",
+  "models": [
+    {
+      "id": 37618,
+      "name": "CPS 6400 LLC",
+      "slug": "cps-6400-llc"
+    }
+  ]
+}

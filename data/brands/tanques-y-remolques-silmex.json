@@ -1,0 +1,13 @@
+{
+  "id": 3249,
+  "name": "TANQUES Y REMOLQUES SILMEX",
+  "slug": "tanques-y-remolques-silmex",
+  "logo": "logos/tanques-y-remolques-silmex.svg",
+  "models": [
+    {
+      "id": 7384,
+      "name": "Tanques y Remolques SILMEX",
+      "slug": "tanques-y-remolques-silmex"
+    }
+  ]
+}

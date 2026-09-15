@@ -1,0 +1,13 @@
+{
+  "id": 2928,
+  "name": "REBEL CUSTOM TRAILERS",
+  "slug": "rebel-custom-trailers",
+  "logo": "logos/rebel-custom-trailers.svg",
+  "models": [
+    {
+      "id": 6881,
+      "name": "Rebel Custom Trailers",
+      "slug": "rebel-custom-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14043,
+  "name": "SOMERSET INDUSTRIAL SERVICE",
+  "slug": "somerset-industrial-service",
+  "logo": "logos/somerset-industrial-service.svg",
+  "models": [
+    {
+      "id": 37658,
+      "name": "Somerset",
+      "slug": "somerset"
+    }
+  ]
+}

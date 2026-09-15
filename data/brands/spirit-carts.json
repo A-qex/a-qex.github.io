@@ -1,0 +1,13 @@
+{
+  "id": 3389,
+  "name": "SPIRIT CARTS",
+  "slug": "spirit-carts",
+  "logo": "logos/spirit-carts.svg",
+  "models": [
+    {
+      "id": 7676,
+      "name": "Spirit Carts",
+      "slug": "spirit-carts"
+    }
+  ]
+}

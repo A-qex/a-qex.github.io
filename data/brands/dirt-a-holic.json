@@ -1,0 +1,13 @@
+{
+  "id": 1500,
+  "name": "DIRT-A-HOLIC",
+  "slug": "dirt-a-holic",
+  "logo": "logos/dirt-a-holic.svg",
+  "models": [
+    {
+      "id": 4883,
+      "name": "Dirt-A-Holic",
+      "slug": "dirt-a-holic"
+    }
+  ]
+}

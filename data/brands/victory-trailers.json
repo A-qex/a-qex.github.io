@@ -1,0 +1,13 @@
+{
+  "id": 577,
+  "name": "VICTORY TRAILERS",
+  "slug": "victory-trailers",
+  "logo": "logos/victory-trailers.svg",
+  "models": [
+    {
+      "id": 3003,
+      "name": "Victory Trailers",
+      "slug": "victory-trailers"
+    }
+  ]
+}

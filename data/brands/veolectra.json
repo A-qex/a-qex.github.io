@@ -1,0 +1,13 @@
+{
+  "id": 12740,
+  "name": "VEOLECTRA",
+  "slug": "veolectra",
+  "logo": "logos/veolectra.svg",
+  "models": [
+    {
+      "id": 33547,
+      "name": "Class 3",
+      "slug": "class-3"
+    }
+  ]
+}

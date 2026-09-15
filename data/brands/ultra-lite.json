@@ -1,0 +1,13 @@
+{
+  "id": 5960,
+  "name": "ULTRA LITE",
+  "slug": "ultra-lite",
+  "logo": "logos/ultra-lite.svg",
+  "models": [
+    {
+      "id": 15661,
+      "name": "Ultra Lite Trailer",
+      "slug": "ultra-lite-trailer"
+    }
+  ]
+}

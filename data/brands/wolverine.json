@@ -1,0 +1,33 @@
+{
+  "id": 5979,
+  "name": "WOLVERINE",
+  "slug": "wolverine",
+  "logo": "logos/wolverine.svg",
+  "models": [
+    {
+      "id": 8130,
+      "name": "Wolverine Trailers LLC",
+      "slug": "wolverine-trailers-llc"
+    },
+    {
+      "id": 8142,
+      "name": "Wolverine custom",
+      "slug": "wolverine-custom"
+    },
+    {
+      "id": 15706,
+      "name": "Wolverine",
+      "slug": "wolverine"
+    },
+    {
+      "id": 21031,
+      "name": "WOLVERINE RACING",
+      "slug": "wolverine-racing"
+    },
+    {
+      "id": 33669,
+      "name": "WOLVERINE TRAILERS",
+      "slug": "wolverine-trailers"
+    }
+  ]
+}

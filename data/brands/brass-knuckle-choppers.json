@@ -1,0 +1,13 @@
+{
+  "id": 1586,
+  "name": "BRASS KNUCKLE CHOPPERS",
+  "slug": "brass-knuckle-choppers",
+  "logo": "logos/brass-knuckle-choppers.svg",
+  "models": [
+    {
+      "id": 26738,
+      "name": "Brass Knuckle Choppers",
+      "slug": "brass-knuckle-choppers"
+    }
+  ]
+}

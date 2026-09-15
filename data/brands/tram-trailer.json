@@ -1,0 +1,13 @@
+{
+  "id": 8918,
+  "name": "TRAM TRAILER",
+  "slug": "tram-trailer",
+  "logo": "logos/tram-trailer.svg",
+  "models": [
+    {
+      "id": 23034,
+      "name": "Tram Trailer",
+      "slug": "tram-trailer"
+    }
+  ]
+}

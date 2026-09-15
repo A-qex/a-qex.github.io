@@ -1,0 +1,13 @@
+{
+  "id": 714,
+  "name": "CRAFTON EQUIPMENT",
+  "slug": "crafton-equipment",
+  "logo": "logos/crafton-equipment.svg",
+  "models": [
+    {
+      "id": 3843,
+      "name": "Crafton Equipment",
+      "slug": "crafton-equipment"
+    }
+  ]
+}

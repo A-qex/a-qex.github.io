@@ -1,0 +1,48 @@
+{
+  "id": 11652,
+  "name": "ORIENTAL SHIMAO",
+  "slug": "oriental-shimao",
+  "logo": "logos/oriental-shimao.svg",
+  "models": [
+    {
+      "id": 30176,
+      "name": "FT-165",
+      "slug": "ft-165"
+    },
+    {
+      "id": 30177,
+      "name": "FT-200",
+      "slug": "ft-200"
+    },
+    {
+      "id": 30178,
+      "name": "AST-200",
+      "slug": "ast-200"
+    },
+    {
+      "id": 30179,
+      "name": "FV-210S",
+      "slug": "fv-210s"
+    },
+    {
+      "id": 30180,
+      "name": "EFC-165",
+      "slug": "efc-165"
+    },
+    {
+      "id": 30181,
+      "name": "EFC-165-C",
+      "slug": "efc-165-c"
+    },
+    {
+      "id": 30182,
+      "name": "FC-165",
+      "slug": "fc-165"
+    },
+    {
+      "id": 30183,
+      "name": "FC-200",
+      "slug": "fc-200"
+    }
+  ]
+}

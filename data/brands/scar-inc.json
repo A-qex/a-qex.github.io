@@ -1,0 +1,13 @@
+{
+  "id": 2873,
+  "name": "SCAR, INC",
+  "slug": "scar-inc",
+  "logo": "logos/scar-inc.svg",
+  "models": [
+    {
+      "id": 6816,
+      "name": "SCAR, INC",
+      "slug": "scar-inc"
+    }
+  ]
+}

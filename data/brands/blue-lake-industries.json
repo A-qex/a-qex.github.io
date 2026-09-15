@@ -1,0 +1,13 @@
+{
+  "id": 3947,
+  "name": "BLUE LAKE INDUSTRIES",
+  "slug": "blue-lake-industries",
+  "logo": "logos/blue-lake-industries.svg",
+  "models": [
+    {
+      "id": 8587,
+      "name": "Blue Lake Industries, Inc.",
+      "slug": "blue-lake-industries-inc"
+    }
+  ]
+}

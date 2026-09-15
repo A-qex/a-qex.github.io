@@ -1,0 +1,28 @@
+{
+  "id": 10686,
+  "name": "ROCKY MOUNTAIN CHALET",
+  "slug": "rocky-mountain-chalet",
+  "logo": "logos/rocky-mountain-chalet.svg",
+  "models": [
+    {
+      "id": 28106,
+      "name": "RMC 3A",
+      "slug": "rmc-3a"
+    },
+    {
+      "id": 28107,
+      "name": "RMC 4A",
+      "slug": "rmc-4a"
+    },
+    {
+      "id": 28108,
+      "name": "RMC 5A",
+      "slug": "rmc-5a"
+    },
+    {
+      "id": 28109,
+      "name": "RMC 6A",
+      "slug": "rmc-6a"
+    }
+  ]
+}

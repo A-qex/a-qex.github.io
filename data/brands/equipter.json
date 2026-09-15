@@ -1,0 +1,13 @@
+{
+  "id": 12736,
+  "name": "EQUIPTER",
+  "slug": "equipter",
+  "logo": "logos/equipter.svg",
+  "models": [
+    {
+      "id": 33541,
+      "name": "Equipter",
+      "slug": "equipter"
+    }
+  ]
+}

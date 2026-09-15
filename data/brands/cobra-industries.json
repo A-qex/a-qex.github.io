@@ -1,0 +1,113 @@
+{
+  "id": 4657,
+  "name": "COBRA INDUSTRIES",
+  "slug": "cobra-industries",
+  "logo": "logos/cobra-industries.svg",
+  "models": [
+    {
+      "id": 9883,
+      "name": "Cardinal Towables",
+      "slug": "cardinal-towables"
+    },
+    {
+      "id": 9884,
+      "name": "Corsica Towables",
+      "slug": "corsica-towables"
+    },
+    {
+      "id": 9885,
+      "name": "Freedom Camping Trailer",
+      "slug": "freedom-camping-trailer"
+    },
+    {
+      "id": 9886,
+      "name": "Flagstaff Camping Trailer",
+      "slug": "flagstaff-camping-trailer"
+    },
+    {
+      "id": 9887,
+      "name": "Lumina Towables",
+      "slug": "lumina-towables"
+    },
+    {
+      "id": 9888,
+      "name": "Limited Basement Wide Body Class C",
+      "slug": "limited-basement-wide-body-class-c"
+    },
+    {
+      "id": 9889,
+      "name": "Premier Camping Trailer",
+      "slug": "premier-camping-trailer"
+    },
+    {
+      "id": 9890,
+      "name": "Quailridge Park Model Trailers",
+      "slug": "quailridge-park-model-trailers"
+    },
+    {
+      "id": 9891,
+      "name": "Sandpiper Towables",
+      "slug": "sandpiper-towables"
+    },
+    {
+      "id": 9892,
+      "name": "Sandpiper Hardwall Towables/Sierra Hardwall Towables",
+      "slug": "sandpiper-hardwall-towables-sierra-hardwall-towables"
+    },
+    {
+      "id": 9893,
+      "name": "Sierra Towables",
+      "slug": "sierra-towables"
+    },
+    {
+      "id": 9894,
+      "name": "Sandpiper LTD Towables",
+      "slug": "sandpiper-ltd-towables"
+    },
+    {
+      "id": 9895,
+      "name": "Salem Towables",
+      "slug": "salem-towables"
+    },
+    {
+      "id": 9896,
+      "name": "Sentinal Park Model Trailer",
+      "slug": "sentinal-park-model-trailer"
+    },
+    {
+      "id": 9897,
+      "name": "Spinnaker Towables",
+      "slug": "spinnaker-towables"
+    },
+    {
+      "id": 9898,
+      "name": "Summit Park Model Trailer",
+      "slug": "summit-park-model-trailer"
+    },
+    {
+      "id": 9899,
+      "name": "Sunrise Towables",
+      "slug": "sunrise-towables"
+    },
+    {
+      "id": 9900,
+      "name": "Wildwood Towables",
+      "slug": "wildwood-towables"
+    },
+    {
+      "id": 9901,
+      "name": "Wildwood Hardwall Trailers",
+      "slug": "wildwood-hardwall-trailers"
+    },
+    {
+      "id": 9902,
+      "name": "Signature Camping Trailer",
+      "slug": "signature-camping-trailer"
+    },
+    {
+      "id": 29222,
+      "name": "COBRA INDUSTRIES LLC",
+      "slug": "cobra-industries-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9360,
+  "name": "DEMUMBREUM WELDING SHOP",
+  "slug": "demumbreum-welding-shop",
+  "logo": "logos/demumbreum-welding-shop.svg",
+  "models": [
+    {
+      "id": 23618,
+      "name": "Demumbreum Welding Shop",
+      "slug": "demumbreum-welding-shop"
+    }
+  ]
+}

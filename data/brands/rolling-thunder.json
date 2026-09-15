@@ -1,0 +1,18 @@
+{
+  "id": 3191,
+  "name": "ROLLING THUNDER",
+  "slug": "rolling-thunder",
+  "logo": "logos/rolling-thunder.svg",
+  "models": [
+    {
+      "id": 6064,
+      "name": "USA Motorcycle Company/Street Bob",
+      "slug": "usa-motorcycle-company-street-bob"
+    },
+    {
+      "id": 11245,
+      "name": "Crazy Horse",
+      "slug": "crazy-horse"
+    }
+  ]
+}

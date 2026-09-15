@@ -1,0 +1,23 @@
+{
+  "id": 12334,
+  "name": "BMC",
+  "slug": "bmc",
+  "logo": "logos/bmc.svg",
+  "models": [
+    {
+      "id": 8585,
+      "name": "BMC Motorcycle Co.",
+      "slug": "bmc-motorcycle-co"
+    },
+    {
+      "id": 32134,
+      "name": "Coqui",
+      "slug": "coqui"
+    },
+    {
+      "id": 32135,
+      "name": "Juracan",
+      "slug": "juracan"
+    }
+  ]
+}

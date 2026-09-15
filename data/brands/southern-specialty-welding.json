@@ -1,0 +1,13 @@
+{
+  "id": 7200,
+  "name": "SOUTHERN SPECIALTY WELDING",
+  "slug": "southern-specialty-welding",
+  "logo": "logos/southern-specialty-welding.svg",
+  "models": [
+    {
+      "id": 19304,
+      "name": "SOUTHERN SPECIALTY WELDING",
+      "slug": "southern-specialty-welding"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 884,
+  "name": "EXECUHITCH",
+  "slug": "execuhitch",
+  "logo": "logos/execuhitch.svg",
+  "models": [
+    {
+      "id": 4059,
+      "name": "Execuhitch",
+      "slug": "execuhitch"
+    }
+  ]
+}

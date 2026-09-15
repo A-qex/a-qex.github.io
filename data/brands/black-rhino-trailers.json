@@ -1,0 +1,13 @@
+{
+  "id": 10523,
+  "name": "BLACK RHINO TRAILERS",
+  "slug": "black-rhino-trailers",
+  "logo": "logos/black-rhino-trailers.svg",
+  "models": [
+    {
+      "id": 27675,
+      "name": "Black Rhino Trailers",
+      "slug": "black-rhino-trailers"
+    }
+  ]
+}

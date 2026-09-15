@@ -1,0 +1,18 @@
+{
+  "id": 13025,
+  "name": "CHECKER",
+  "slug": "checker",
+  "logo": "logos/checker.svg",
+  "models": [
+    {
+      "id": 34305,
+      "name": "A-11",
+      "slug": "a-11"
+    },
+    {
+      "id": 34306,
+      "name": "A-12",
+      "slug": "a-12"
+    }
+  ]
+}

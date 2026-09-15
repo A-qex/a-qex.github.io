@@ -1,0 +1,13 @@
+{
+  "id": 13183,
+  "name": "ASSEMBLED",
+  "slug": "assembled",
+  "logo": "logos/assembled.svg",
+  "models": [
+    {
+      "id": 34910,
+      "name": "Assembled",
+      "slug": "assembled"
+    }
+  ]
+}

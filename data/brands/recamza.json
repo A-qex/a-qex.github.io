@@ -1,0 +1,13 @@
+{
+  "id": 12608,
+  "name": "RECAMZA",
+  "slug": "recamza",
+  "logo": "logos/recamza.svg",
+  "models": [
+    {
+      "id": 33115,
+      "name": "Recamza",
+      "slug": "recamza"
+    }
+  ]
+}

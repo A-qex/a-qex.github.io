@@ -1,0 +1,18 @@
+{
+  "id": 1203,
+  "name": "ENERGY PRODUCTS",
+  "slug": "energy-products",
+  "logo": "logos/energy-products.svg",
+  "models": [
+    {
+      "id": 4530,
+      "name": "ENERGY PRODUCTS",
+      "slug": "energy-products"
+    },
+    {
+      "id": 21012,
+      "name": "NORMco Energy Products, LLC",
+      "slug": "normco-energy-products-llc"
+    }
+  ]
+}

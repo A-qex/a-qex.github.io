@@ -1,0 +1,58 @@
+{
+  "id": 3676,
+  "name": "TRUCKS & TRAILER OU",
+  "slug": "trucks-trailer-ou",
+  "logo": "logos/trucks-trailer-ou.svg",
+  "models": [
+    {
+      "id": 8076,
+      "name": "Basic Model",
+      "slug": "basic-model"
+    },
+    {
+      "id": 8077,
+      "name": "Modification 1",
+      "slug": "modification-1"
+    },
+    {
+      "id": 8078,
+      "name": "Modification 2",
+      "slug": "modification-2"
+    },
+    {
+      "id": 8079,
+      "name": "Modification 3",
+      "slug": "modification-3"
+    },
+    {
+      "id": 8080,
+      "name": "Modification 4",
+      "slug": "modification-4"
+    },
+    {
+      "id": 8081,
+      "name": "Modification 5",
+      "slug": "modification-5"
+    },
+    {
+      "id": 8082,
+      "name": "Modification 6",
+      "slug": "modification-6"
+    },
+    {
+      "id": 8083,
+      "name": "Modification 7",
+      "slug": "modification-7"
+    },
+    {
+      "id": 8084,
+      "name": "Modification 8",
+      "slug": "modification-8"
+    },
+    {
+      "id": 8085,
+      "name": "Modification 9",
+      "slug": "modification-9"
+    }
+  ]
+}

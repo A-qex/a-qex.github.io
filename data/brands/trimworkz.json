@@ -1,0 +1,13 @@
+{
+  "id": 10682,
+  "name": "TRIMWORKZ",
+  "slug": "trimworkz",
+  "logo": "logos/trimworkz.svg",
+  "models": [
+    {
+      "id": 28102,
+      "name": "Trimworkz",
+      "slug": "trimworkz"
+    }
+  ]
+}

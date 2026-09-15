@@ -1,0 +1,13 @@
+{
+  "id": 791,
+  "name": "BEHNKE ENTERPRISES",
+  "slug": "behnke-enterprises",
+  "logo": "logos/behnke-enterprises.svg",
+  "models": [
+    {
+      "id": 5599,
+      "name": "Behnke Enterprises",
+      "slug": "behnke-enterprises"
+    }
+  ]
+}

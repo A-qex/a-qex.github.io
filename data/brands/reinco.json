@@ -1,0 +1,18 @@
+{
+  "id": 13332,
+  "name": "REINCO",
+  "slug": "reinco",
+  "logo": "logos/reinco.svg",
+  "models": [
+    {
+      "id": 19548,
+      "name": "Reinco Inc",
+      "slug": "reinco-inc"
+    },
+    {
+      "id": 35343,
+      "name": "Reinco",
+      "slug": "reinco"
+    }
+  ]
+}

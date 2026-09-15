@@ -1,0 +1,13 @@
+{
+  "id": 7489,
+  "name": "BULLMOBILE TRAILERS INC",
+  "slug": "bullmobile-trailers-inc",
+  "logo": "logos/bullmobile-trailers-inc.svg",
+  "models": [
+    {
+      "id": 20330,
+      "name": "Bullmobile Trailers Inc",
+      "slug": "bullmobile-trailers-inc"
+    }
+  ]
+}

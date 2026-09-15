@@ -1,0 +1,13 @@
+{
+  "id": 13306,
+  "name": "STANDARD IRON",
+  "slug": "standard-iron",
+  "logo": "logos/standard-iron.svg",
+  "models": [
+    {
+      "id": 35277,
+      "name": "Standard Iron",
+      "slug": "standard-iron"
+    }
+  ]
+}

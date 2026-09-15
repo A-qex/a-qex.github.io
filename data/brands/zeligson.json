@@ -1,0 +1,13 @@
+{
+  "id": 5327,
+  "name": "ZELIGSON",
+  "slug": "zeligson",
+  "logo": "logos/zeligson.svg",
+  "models": [
+    {
+      "id": 13794,
+      "name": "Zeligson",
+      "slug": "zeligson"
+    }
+  ]
+}

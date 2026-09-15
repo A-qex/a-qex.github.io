@@ -1,0 +1,13 @@
+{
+  "id": 10352,
+  "name": "RICKS TRUCK AND TRAILER REPAIR",
+  "slug": "ricks-truck-and-trailer-repair",
+  "logo": "logos/ricks-truck-and-trailer-repair.svg",
+  "models": [
+    {
+      "id": 27347,
+      "name": "Ricks Truck and Trailer Repair",
+      "slug": "ricks-truck-and-trailer-repair"
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "id": 13185,
+  "name": "CHITE",
+  "slug": "chite",
+  "logo": "logos/chite.svg",
+  "models": [
+    {
+      "id": 23709,
+      "name": "Architectural Welding & Design",
+      "slug": "architectural-welding-design"
+    },
+    {
+      "id": 34919,
+      "name": "JIGGER",
+      "slug": "jigger"
+    },
+    {
+      "id": 34920,
+      "name": "COCO",
+      "slug": "coco"
+    },
+    {
+      "id": 34921,
+      "name": "ROSSI",
+      "slug": "rossi"
+    },
+    {
+      "id": 34922,
+      "name": "DELIVERY",
+      "slug": "delivery"
+    },
+    {
+      "id": 34923,
+      "name": "YESTERDAY",
+      "slug": "yesterday"
+    },
+    {
+      "id": 34924,
+      "name": "RAVEN",
+      "slug": "raven"
+    },
+    {
+      "id": 34925,
+      "name": "G1",
+      "slug": "g1"
+    },
+    {
+      "id": 34926,
+      "name": "CROSS",
+      "slug": "cross"
+    },
+    {
+      "id": 34927,
+      "name": "F1",
+      "slug": "f1"
+    },
+    {
+      "id": 34928,
+      "name": "H2",
+      "slug": "h2"
+    },
+    {
+      "id": 34929,
+      "name": "WARRIOR",
+      "slug": "warrior"
+    },
+    {
+      "id": 34930,
+      "name": "GTS",
+      "slug": "gts"
+    },
+    {
+      "id": 34931,
+      "name": "GTX",
+      "slug": "gtx"
+    },
+    {
+      "id": 34932,
+      "name": "BOXER",
+      "slug": "boxer"
+    },
+    {
+      "id": 34933,
+      "name": "NEXUS",
+      "slug": "nexus"
+    },
+    {
+      "id": 34934,
+      "name": "VENZA",
+      "slug": "venza"
+    },
+    {
+      "id": 34935,
+      "name": "HUNTER",
+      "slug": "hunter"
+    },
+    {
+      "id": 34936,
+      "name": "TANK",
+      "slug": "tank"
+    },
+    {
+      "id": 34937,
+      "name": "NOVA",
+      "slug": "nova"
+    },
+    {
+      "id": 34938,
+      "name": "EXPLORE",
+      "slug": "explore"
+    },
+    {
+      "id": 34939,
+      "name": "E-G03",
+      "slug": "e-g03"
+    },
+    {
+      "id": 34940,
+      "name": "E-GRACE",
+      "slug": "e-grace"
+    },
+    {
+      "id": 34941,
+      "name": "E-B03",
+      "slug": "e-b03"
+    },
+    {
+      "id": 34942,
+      "name": "E-F9",
+      "slug": "e-f9"
+    },
+    {
+      "id": 34943,
+      "name": "E-SUNNY",
+      "slug": "e-sunny"
+    },
+    {
+      "id": 34944,
+      "name": "E-VENUS",
+      "slug": "e-venus"
+    },
+    {
+      "id": 34945,
+      "name": "E-GODDESS",
+      "slug": "e-goddess"
+    },
+    {
+      "id": 34946,
+      "name": "E-ATHENA",
+      "slug": "e-athena"
+    },
+    {
+      "id": 34947,
+      "name": "E-A9",
+      "slug": "e-a9"
+    },
+    {
+      "id": 34948,
+      "name": "E-RIDER",
+      "slug": "e-rider"
+    },
+    {
+      "id": 34949,
+      "name": "E-CRUISE",
+      "slug": "e-cruise"
+    },
+    {
+      "id": 34950,
+      "name": "E-YACHT",
+      "slug": "e-yacht"
+    },
+    {
+      "id": 34951,
+      "name": "E-BALANCE",
+      "slug": "e-balance"
+    },
+    {
+      "id": 34952,
+      "name": "FLASH",
+      "slug": "flash"
+    },
+    {
+      "id": 34953,
+      "name": "SUNNY",
+      "slug": "sunny"
+    },
+    {
+      "id": 34954,
+      "name": "CLASSIC",
+      "slug": "classic"
+    },
+    {
+      "id": 34955,
+      "name": "RCT",
+      "slug": "rct"
+    },
+    {
+      "id": 34956,
+      "name": "PENTORA",
+      "slug": "pentora"
+    },
+    {
+      "id": 34957,
+      "name": "GTR1",
+      "slug": "gtr1"
+    },
+    {
+      "id": 34958,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 34959,
+      "name": "GT1",
+      "slug": "gt1"
+    },
+    {
+      "id": 34960,
+      "name": "FIGHTER",
+      "slug": "fighter"
+    },
+    {
+      "id": 34961,
+      "name": "X-MAX",
+      "slug": "x-max"
+    },
+    {
+      "id": 34962,
+      "name": "BULL",
+      "slug": "bull"
+    },
+    {
+      "id": 34963,
+      "name": "VECTOR",
+      "slug": "vector"
+    },
+    {
+      "id": 34964,
+      "name": "CRASHER",
+      "slug": "crasher"
+    },
+    {
+      "id": 34965,
+      "name": "MUDSTAR",
+      "slug": "mudstar"
+    },
+    {
+      "id": 34966,
+      "name": "DISCOVERER",
+      "slug": "discoverer"
+    },
+    {
+      "id": 34967,
+      "name": "Z-MAX",
+      "slug": "z-max"
+    },
+    {
+      "id": 34968,
+      "name": "E-G05",
+      "slug": "e-g05"
+    },
+    {
+      "id": 34969,
+      "name": "E-B02",
+      "slug": "e-b02"
+    },
+    {
+      "id": 34970,
+      "name": "E-GOGO",
+      "slug": "e-gogo"
+    },
+    {
+      "id": 34971,
+      "name": "E-H6",
+      "slug": "e-h6"
+    },
+    {
+      "id": 34972,
+      "name": "E-DELIVERY",
+      "slug": "e-delivery"
+    },
+    {
+      "id": 34973,
+      "name": "E-GT1",
+      "slug": "e-gt1"
+    },
+    {
+      "id": 34975,
+      "name": "E-ADVENTURE",
+      "slug": "e-adventure"
+    },
+    {
+      "id": 34976,
+      "name": "E-V11",
+      "slug": "e-v11"
+    },
+    {
+      "id": 34977,
+      "name": "EFSANE",
+      "slug": "efsane"
+    },
+    {
+      "id": 34978,
+      "name": "M16",
+      "slug": "m16"
+    },
+    {
+      "id": 34979,
+      "name": "ROMA",
+      "slug": "roma"
+    },
+    {
+      "id": 34980,
+      "name": "ADVENTURE",
+      "slug": "adventure"
+    },
+    {
+      "id": 34981,
+      "name": "SABER",
+      "slug": "saber"
+    },
+    {
+      "id": 34982,
+      "name": "DRAGON",
+      "slug": "dragon"
+    },
+    {
+      "id": 34983,
+      "name": "MAX",
+      "slug": "max"
+    },
+    {
+      "id": 34984,
+      "name": "TITAN",
+      "slug": "titan"
+    },
+    {
+      "id": 34985,
+      "name": "COUGAR",
+      "slug": "cougar"
+    },
+    {
+      "id": 34986,
+      "name": "RIDER",
+      "slug": "rider"
+    },
+    {
+      "id": 34987,
+      "name": "CRUSER",
+      "slug": "cruser"
+    },
+    {
+      "id": 34988,
+      "name": "E-G02",
+      "slug": "e-g02"
+    },
+    {
+      "id": 34989,
+      "name": "E-G04",
+      "slug": "e-g04"
+    },
+    {
+      "id": 34990,
+      "name": "E-Y6",
+      "slug": "e-y6"
+    },
+    {
+      "id": 34991,
+      "name": "E-GN8",
+      "slug": "e-gn8"
+    },
+    {
+      "id": 34992,
+      "name": "E-EFSANE",
+      "slug": "e-efsane"
+    },
+    {
+      "id": 34993,
+      "name": "E-F8",
+      "slug": "e-f8"
+    },
+    {
+      "id": 34994,
+      "name": "E-JIGGER",
+      "slug": "e-jigger"
+    },
+    {
+      "id": 34995,
+      "name": "E-DEVELERY",
+      "slug": "e-develery"
+    },
+    {
+      "id": 34996,
+      "name": "E-F11",
+      "slug": "e-f11"
+    },
+    {
+      "id": 34997,
+      "name": "E-VERACRUZ",
+      "slug": "e-veracruz"
+    },
+    {
+      "id": 34998,
+      "name": "E-V15",
+      "slug": "e-v15"
+    },
+    {
+      "id": 34999,
+      "name": "DEVELERY",
+      "slug": "develery"
+    },
+    {
+      "id": 36015,
+      "name": "Architecture Steel LLC",
+      "slug": "architecture-steel-llc"
+    }
+  ]
+}

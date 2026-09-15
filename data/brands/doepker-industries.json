@@ -1,0 +1,13 @@
+{
+  "id": 7136,
+  "name": "DOEPKER INDUSTRIES",
+  "slug": "doepker-industries",
+  "logo": "logos/doepker-industries.svg",
+  "models": [
+    {
+      "id": 18995,
+      "name": "Doepker Industries",
+      "slug": "doepker-industries"
+    }
+  ]
+}

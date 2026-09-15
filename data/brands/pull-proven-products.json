@@ -1,0 +1,13 @@
+{
+  "id": 9592,
+  "name": "PULL PROVEN PRODUCTS",
+  "slug": "pull-proven-products",
+  "logo": "logos/pull-proven-products.svg",
+  "models": [
+    {
+      "id": 23997,
+      "name": "Pull Proven Products",
+      "slug": "pull-proven-products"
+    }
+  ]
+}

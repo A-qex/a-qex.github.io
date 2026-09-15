@@ -1,0 +1,13 @@
+{
+  "id": 6133,
+  "name": "ALBERT LEA",
+  "slug": "albert-lea",
+  "logo": "logos/albert-lea.svg",
+  "models": [
+    {
+      "id": 16252,
+      "name": "Albert Lea",
+      "slug": "albert-lea"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9521,
+  "name": "CHICAGO PNEUMATIC",
+  "slug": "chicago-pneumatic",
+  "logo": "logos/chicago-pneumatic.svg",
+  "models": [
+    {
+      "id": 23801,
+      "name": "Chicago Pneumatic",
+      "slug": "chicago-pneumatic"
+    }
+  ]
+}

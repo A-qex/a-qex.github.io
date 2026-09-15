@@ -1,0 +1,13 @@
+{
+  "id": 861,
+  "name": "DYAL'S WELDING",
+  "slug": "dyal-s-welding",
+  "logo": "logos/dyal-s-welding.svg",
+  "models": [
+    {
+      "id": 4043,
+      "name": "Dyal's Welding",
+      "slug": "dyal-s-welding"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10162,
+  "name": "TRITON DEFENSE",
+  "slug": "triton-defense",
+  "logo": "logos/triton-defense.svg",
+  "models": [
+    {
+      "id": 26326,
+      "name": "Triton Defense",
+      "slug": "triton-defense"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13579,
+  "name": "SOUTHERN SKY",
+  "slug": "southern-sky",
+  "logo": "logos/southern-sky.svg",
+  "models": [
+    {
+      "id": 36123,
+      "name": "Southern Sky",
+      "slug": "southern-sky"
+    }
+  ]
+}

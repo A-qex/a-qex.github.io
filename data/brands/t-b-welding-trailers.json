@@ -1,0 +1,13 @@
+{
+  "id": 4367,
+  "name": "T & B WELDING & TRAILERS",
+  "slug": "t-b-welding-trailers",
+  "logo": "logos/t-b-welding-trailers.svg",
+  "models": [
+    {
+      "id": 9171,
+      "name": "T & B Welding & Trailers",
+      "slug": "t-b-welding-trailers"
+    }
+  ]
+}

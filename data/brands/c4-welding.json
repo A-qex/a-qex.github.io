@@ -1,0 +1,13 @@
+{
+  "id": 5407,
+  "name": "C4 WELDING",
+  "slug": "c4-welding",
+  "logo": "logos/c4-welding.svg",
+  "models": [
+    {
+      "id": 13965,
+      "name": "C4 Welding",
+      "slug": "c4-welding"
+    }
+  ]
+}

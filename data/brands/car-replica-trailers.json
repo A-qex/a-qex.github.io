@@ -1,0 +1,13 @@
+{
+  "id": 865,
+  "name": "CAR REPLICA TRAILERS",
+  "slug": "car-replica-trailers",
+  "logo": "logos/car-replica-trailers.svg",
+  "models": [
+    {
+      "id": 4048,
+      "name": "Car Replica Trailers",
+      "slug": "car-replica-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6163,
+  "name": "SWINFORD MFG",
+  "slug": "swinford-mfg",
+  "logo": "logos/swinford-mfg.svg",
+  "models": [
+    {
+      "id": 16298,
+      "name": "Swinford Mfg",
+      "slug": "swinford-mfg"
+    }
+  ]
+}

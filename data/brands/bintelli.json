@@ -1,0 +1,38 @@
+{
+  "id": 1215,
+  "name": "BINTELLI",
+  "slug": "bintelli",
+  "logo": "logos/bintelli.svg",
+  "models": [
+    {
+      "id": 25783,
+      "name": "Revolution Line",
+      "slug": "revolution-line"
+    },
+    {
+      "id": 25784,
+      "name": "Evolution Line",
+      "slug": "evolution-line"
+    },
+    {
+      "id": 25785,
+      "name": "American Pride Line",
+      "slug": "american-pride-line"
+    },
+    {
+      "id": 28959,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 28960,
+      "name": "Beyond",
+      "slug": "beyond"
+    },
+    {
+      "id": 28961,
+      "name": "Sport",
+      "slug": "sport"
+    }
+  ]
+}

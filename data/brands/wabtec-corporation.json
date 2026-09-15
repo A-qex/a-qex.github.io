@@ -1,0 +1,13 @@
+{
+  "id": 11349,
+  "name": "WABTEC CORPORATION",
+  "slug": "wabtec-corporation",
+  "logo": "logos/wabtec-corporation.svg",
+  "models": [
+    {
+      "id": 29439,
+      "name": "WABTEC CORPORATION",
+      "slug": "wabtec-corporation"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3744,
+  "name": "WES MOR CRYOGENIC MANUFACTURING",
+  "slug": "wes-mor-cryogenic-manufacturing",
+  "logo": "logos/wes-mor-cryogenic-manufacturing.svg",
+  "models": [
+    {
+      "id": 8212,
+      "name": "Wes Mor Cryogenic Manufacturing, LTD.",
+      "slug": "wes-mor-cryogenic-manufacturing-ltd"
+    }
+  ]
+}

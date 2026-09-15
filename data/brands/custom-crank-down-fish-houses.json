@@ -1,0 +1,13 @@
+{
+  "id": 1032,
+  "name": "CUSTOM CRANK DOWN FISH HOUSES",
+  "slug": "custom-crank-down-fish-houses",
+  "logo": "logos/custom-crank-down-fish-houses.svg",
+  "models": [
+    {
+      "id": 4276,
+      "name": "Custom Crank Down Fish Houses",
+      "slug": "custom-crank-down-fish-houses"
+    }
+  ]
+}

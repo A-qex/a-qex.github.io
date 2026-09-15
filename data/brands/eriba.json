@@ -1,0 +1,13 @@
+{
+  "id": 8548,
+  "name": "ERIBA",
+  "slug": "eriba",
+  "logo": "logos/eriba.svg",
+  "models": [
+    {
+      "id": 22509,
+      "name": "Eriba",
+      "slug": "eriba"
+    }
+  ]
+}

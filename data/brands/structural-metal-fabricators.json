@@ -1,0 +1,13 @@
+{
+  "id": 3031,
+  "name": "STRUCTURAL METAL FABRICATORS",
+  "slug": "structural-metal-fabricators",
+  "logo": "logos/structural-metal-fabricators.svg",
+  "models": [
+    {
+      "id": 7055,
+      "name": "Structural Metal Fabricators",
+      "slug": "structural-metal-fabricators"
+    }
+  ]
+}

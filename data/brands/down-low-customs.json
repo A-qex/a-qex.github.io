@@ -1,0 +1,13 @@
+{
+  "id": 1382,
+  "name": "DOWN LOW CUSTOMS",
+  "slug": "down-low-customs",
+  "logo": "logos/down-low-customs.svg",
+  "models": [
+    {
+      "id": 4728,
+      "name": "Down Low Customs",
+      "slug": "down-low-customs"
+    }
+  ]
+}

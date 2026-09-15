@@ -1,0 +1,13 @@
+{
+  "id": 3446,
+  "name": "VOYAGER ALUMINUM",
+  "slug": "voyager-aluminum",
+  "logo": "logos/voyager-aluminum.svg",
+  "models": [
+    {
+      "id": 7731,
+      "name": "Voyager Aluminum, Inc.",
+      "slug": "voyager-aluminum-inc"
+    }
+  ]
+}

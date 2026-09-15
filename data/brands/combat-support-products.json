@@ -1,0 +1,13 @@
+{
+  "id": 4527,
+  "name": "COMBAT SUPPORT PRODUCTS",
+  "slug": "combat-support-products",
+  "logo": "logos/combat-support-products.svg",
+  "models": [
+    {
+      "id": 9616,
+      "name": "Combat Support Products Inc.",
+      "slug": "combat-support-products-inc"
+    }
+  ]
+}

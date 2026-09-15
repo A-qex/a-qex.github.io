@@ -1,0 +1,13 @@
+{
+  "id": 8700,
+  "name": "BIG MAC",
+  "slug": "big-mac",
+  "logo": "logos/big-mac.svg",
+  "models": [
+    {
+      "id": 22758,
+      "name": "Big Mac",
+      "slug": "big-mac"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 10363,
+  "name": "TOMAHAWK",
+  "slug": "tomahawk",
+  "logo": "logos/tomahawk.svg",
+  "models": [
+    {
+      "id": 8041,
+      "name": "Tomahawk Custom Choppers",
+      "slug": "tomahawk-custom-choppers"
+    },
+    {
+      "id": 19579,
+      "name": "TOMAHAWK TRAILERS INC",
+      "slug": "tomahawk-trailers-inc"
+    },
+    {
+      "id": 20962,
+      "name": "Tomahawk Fabricating Trailer",
+      "slug": "tomahawk-fabricating-trailer"
+    },
+    {
+      "id": 27372,
+      "name": "Tomahawk",
+      "slug": "tomahawk"
+    },
+    {
+      "id": 34331,
+      "name": "TOMAHAWK TRAILERS",
+      "slug": "tomahawk-trailers"
+    }
+  ]
+}

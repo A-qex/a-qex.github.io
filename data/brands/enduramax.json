@@ -1,0 +1,13 @@
+{
+  "id": 1183,
+  "name": "ENDURAMAX",
+  "slug": "enduramax",
+  "logo": "logos/enduramax.svg",
+  "models": [
+    {
+      "id": 4494,
+      "name": "EnduraMax",
+      "slug": "enduramax"
+    }
+  ]
+}

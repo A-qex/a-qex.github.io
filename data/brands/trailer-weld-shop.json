@@ -1,0 +1,13 @@
+{
+  "id": 3321,
+  "name": "TRAILER WELD SHOP",
+  "slug": "trailer-weld-shop",
+  "logo": "logos/trailer-weld-shop.svg",
+  "models": [
+    {
+      "id": 7489,
+      "name": "TRAILER WELD SHOP",
+      "slug": "trailer-weld-shop"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13258,
+  "name": "BRIAN JAMES TRAILERS",
+  "slug": "brian-james-trailers",
+  "logo": "logos/brian-james-trailers.svg",
+  "models": [
+    {
+      "id": 35197,
+      "name": "Brian James Trailers",
+      "slug": "brian-james-trailers"
+    }
+  ]
+}

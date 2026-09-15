@@ -1,0 +1,13 @@
+{
+  "id": 3324,
+  "name": "SHANDONG ZHONGTONG FEIYAN AUTOMOBILE",
+  "slug": "shandong-zhongtong-feiyan-automobile",
+  "logo": "logos/shandong-zhongtong-feiyan-automobile.svg",
+  "models": [
+    {
+      "id": 7507,
+      "name": "Shandong Zhongtong Feiyan Automobile",
+      "slug": "shandong-zhongtong-feiyan-automobile"
+    }
+  ]
+}

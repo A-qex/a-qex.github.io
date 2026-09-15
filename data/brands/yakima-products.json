@@ -1,0 +1,13 @@
+{
+  "id": 4500,
+  "name": "YAKIMA PRODUCTS",
+  "slug": "yakima-products",
+  "logo": "logos/yakima-products.svg",
+  "models": [
+    {
+      "id": 9464,
+      "name": "Yakima Products, Inc.",
+      "slug": "yakima-products-inc"
+    }
+  ]
+}

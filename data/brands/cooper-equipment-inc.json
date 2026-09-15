@@ -1,0 +1,13 @@
+{
+  "id": 8279,
+  "name": "COOPER EQUIPMENT, INC",
+  "slug": "cooper-equipment-inc",
+  "logo": "logos/cooper-equipment-inc.svg",
+  "models": [
+    {
+      "id": 22024,
+      "name": "Cooper Equipment, Inc Trailer",
+      "slug": "cooper-equipment-inc-trailer"
+    }
+  ]
+}

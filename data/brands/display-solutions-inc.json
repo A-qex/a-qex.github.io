@@ -1,0 +1,33 @@
+{
+  "id": 8282,
+  "name": "DISPLAY SOLUTIONS INC",
+  "slug": "display-solutions-inc",
+  "logo": "logos/display-solutions-inc.svg",
+  "models": [
+    {
+      "id": 22028,
+      "name": "PCMS Full Size Trailer",
+      "slug": "pcms-full-size-trailer"
+    },
+    {
+      "id": 22644,
+      "name": "PCMS Mini Size Trailer",
+      "slug": "pcms-mini-size-trailer"
+    },
+    {
+      "id": 22645,
+      "name": "Arrow Board Trailer",
+      "slug": "arrow-board-trailer"
+    },
+    {
+      "id": 22646,
+      "name": "Radar Speed Trailer",
+      "slug": "radar-speed-trailer"
+    },
+    {
+      "id": 22647,
+      "name": "Utility Configuration Trailer",
+      "slug": "utility-configuration-trailer"
+    }
+  ]
+}

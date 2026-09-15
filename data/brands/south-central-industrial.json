@@ -1,0 +1,13 @@
+{
+  "id": 4957,
+  "name": "SOUTH CENTRAL INDUSTRIAL",
+  "slug": "south-central-industrial",
+  "logo": "logos/south-central-industrial.svg",
+  "models": [
+    {
+      "id": 12095,
+      "name": "South Central Industrial",
+      "slug": "south-central-industrial"
+    }
+  ]
+}

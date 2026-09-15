@@ -1,0 +1,48 @@
+{
+  "id": 9831,
+  "name": "ROYAL ALLOY",
+  "slug": "royal-alloy",
+  "logo": "logos/royal-alloy.svg",
+  "models": [
+    {
+      "id": 25218,
+      "name": "Grand Tourer",
+      "slug": "grand-tourer"
+    },
+    {
+      "id": 25219,
+      "name": "Grand Prix",
+      "slug": "grand-prix"
+    },
+    {
+      "id": 25220,
+      "name": "Grand Tourer Special",
+      "slug": "grand-tourer-special"
+    },
+    {
+      "id": 25221,
+      "name": "Flash",
+      "slug": "flash"
+    },
+    {
+      "id": 28154,
+      "name": "GP300S",
+      "slug": "gp300s"
+    },
+    {
+      "id": 28298,
+      "name": "TG300 / TG300T",
+      "slug": "tg300-tg300t"
+    },
+    {
+      "id": 31124,
+      "name": "Tigara Grande 150",
+      "slug": "tigara-grande-150"
+    },
+    {
+      "id": 36130,
+      "name": "GT2 160",
+      "slug": "gt2-160"
+    }
+  ]
+}

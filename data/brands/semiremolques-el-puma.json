@@ -1,0 +1,13 @@
+{
+  "id": 3166,
+  "name": "SEMIREMOLQUES EL PUMA",
+  "slug": "semiremolques-el-puma",
+  "logo": "logos/semiremolques-el-puma.svg",
+  "models": [
+    {
+      "id": 7267,
+      "name": "Semiremolques EL Puma",
+      "slug": "semiremolques-el-puma"
+    }
+  ]
+}

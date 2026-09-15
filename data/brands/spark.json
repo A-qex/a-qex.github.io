@@ -1,0 +1,28 @@
+{
+  "id": 10279,
+  "name": "SPARK",
+  "slug": "spark",
+  "logo": "logos/spark.svg",
+  "models": [
+    {
+      "id": 25744,
+      "name": "Spark Intermodal Equipment Inc.",
+      "slug": "spark-intermodal-equipment-inc"
+    },
+    {
+      "id": 27100,
+      "name": "SPARK",
+      "slug": "spark"
+    },
+    {
+      "id": 34013,
+      "name": "SPARK SHOP LLC",
+      "slug": "spark-shop-llc"
+    },
+    {
+      "id": 38029,
+      "name": "Sparks Trailer",
+      "slug": "sparks-trailer"
+    }
+  ]
+}

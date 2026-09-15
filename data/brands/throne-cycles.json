@@ -1,0 +1,63 @@
+{
+  "id": 13671,
+  "name": "THRONE CYCLES",
+  "slug": "throne-cycles",
+  "logo": "logos/throne-cycles.svg",
+  "models": [
+    {
+      "id": 36483,
+      "name": "ET3",
+      "slug": "et3"
+    },
+    {
+      "id": 36485,
+      "name": "ET7",
+      "slug": "et7"
+    },
+    {
+      "id": 36487,
+      "name": "ES11",
+      "slug": "es11"
+    },
+    {
+      "id": 36489,
+      "name": "ER8",
+      "slug": "er8"
+    },
+    {
+      "id": 36491,
+      "name": "ER3",
+      "slug": "er3"
+    },
+    {
+      "id": 36493,
+      "name": "KXA",
+      "slug": "kxa"
+    },
+    {
+      "id": 36495,
+      "name": "KXP",
+      "slug": "kxp"
+    },
+    {
+      "id": 36497,
+      "name": "KXB",
+      "slug": "kxb"
+    },
+    {
+      "id": 36499,
+      "name": "KXU",
+      "slug": "kxu"
+    },
+    {
+      "id": 36501,
+      "name": "KXE",
+      "slug": "kxe"
+    },
+    {
+      "id": 36503,
+      "name": "KXG",
+      "slug": "kxg"
+    }
+  ]
+}

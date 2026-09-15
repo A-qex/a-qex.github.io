@@ -1,0 +1,13 @@
+{
+  "id": 2783,
+  "name": "PIN OAK SERVICE",
+  "slug": "pin-oak-service",
+  "logo": "logos/pin-oak-service.svg",
+  "models": [
+    {
+      "id": 6710,
+      "name": "Pin Oak Service",
+      "slug": "pin-oak-service"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 5787,
+  "name": "XPLORER",
+  "slug": "xplorer",
+  "logo": "logos/xplorer.svg",
+  "models": [
+    {
+      "id": 18392,
+      "name": "EXPLORER VAN COMPANY",
+      "slug": "explorer-van-company"
+    },
+    {
+      "id": 27340,
+      "name": "Explorer Rear Fold",
+      "slug": "explorer-rear-fold"
+    },
+    {
+      "id": 27341,
+      "name": "Explorer Forward Fold",
+      "slug": "explorer-forward-fold"
+    },
+    {
+      "id": 30387,
+      "name": "Xplorer",
+      "slug": "xplorer"
+    },
+    {
+      "id": 35315,
+      "name": "Xplorer",
+      "slug": "xplorer"
+    }
+  ]
+}

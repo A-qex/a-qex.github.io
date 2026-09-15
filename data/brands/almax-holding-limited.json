@@ -1,0 +1,13 @@
+{
+  "id": 7748,
+  "name": "ALMAX HOLDING LIMITED",
+  "slug": "almax-holding-limited",
+  "logo": "logos/almax-holding-limited.svg",
+  "models": [
+    {
+      "id": 20799,
+      "name": "Almax Holding Limited Trailer",
+      "slug": "almax-holding-limited-trailer"
+    }
+  ]
+}

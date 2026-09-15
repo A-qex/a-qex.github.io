@@ -1,0 +1,13 @@
+{
+  "id": 3131,
+  "name": "SPEED DRIVEN SUPPLY",
+  "slug": "speed-driven-supply",
+  "logo": "logos/speed-driven-supply.svg",
+  "models": [
+    {
+      "id": 7219,
+      "name": "Speed Driven Supply",
+      "slug": "speed-driven-supply"
+    }
+  ]
+}

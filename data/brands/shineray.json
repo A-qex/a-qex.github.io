@@ -1,0 +1,163 @@
+{
+  "id": 4737,
+  "name": "SHINERAY",
+  "slug": "shineray",
+  "logo": "logos/shineray.svg",
+  "models": [
+    {
+      "id": 10003,
+      "name": "1 Line",
+      "slug": "1-line"
+    },
+    {
+      "id": 22560,
+      "name": "2 Lines",
+      "slug": "2-lines"
+    },
+    {
+      "id": 22561,
+      "name": "3 Lines",
+      "slug": "3-lines"
+    },
+    {
+      "id": 22562,
+      "name": "4 Lines",
+      "slug": "4-lines"
+    },
+    {
+      "id": 22563,
+      "name": "5 Lines",
+      "slug": "5-lines"
+    },
+    {
+      "id": 22564,
+      "name": "6 Lines",
+      "slug": "6-lines"
+    },
+    {
+      "id": 22565,
+      "name": "7 Lines",
+      "slug": "7-lines"
+    },
+    {
+      "id": 22566,
+      "name": "8 Lines",
+      "slug": "8-lines"
+    },
+    {
+      "id": 22567,
+      "name": "9 Lines",
+      "slug": "9-lines"
+    },
+    {
+      "id": 22568,
+      "name": "10 Lines",
+      "slug": "10-lines"
+    },
+    {
+      "id": 22569,
+      "name": "11 Lines",
+      "slug": "11-lines"
+    },
+    {
+      "id": 22570,
+      "name": "12 Lines",
+      "slug": "12-lines"
+    },
+    {
+      "id": 22571,
+      "name": "13 Lines",
+      "slug": "13-lines"
+    },
+    {
+      "id": 22572,
+      "name": "Shineray",
+      "slug": "shineray"
+    },
+    {
+      "id": 25068,
+      "name": "XY400-C",
+      "slug": "xy400-c"
+    },
+    {
+      "id": 25069,
+      "name": "XY400GY-C",
+      "slug": "xy400gy-c"
+    },
+    {
+      "id": 25070,
+      "name": "G400C",
+      "slug": "g400c"
+    },
+    {
+      "id": 25071,
+      "name": "G400S",
+      "slug": "g400s"
+    },
+    {
+      "id": 25072,
+      "name": "650C",
+      "slug": "650c"
+    },
+    {
+      "id": 25073,
+      "name": "G650CR",
+      "slug": "g650cr"
+    },
+    {
+      "id": 25074,
+      "name": "G400R",
+      "slug": "g400r"
+    },
+    {
+      "id": 25075,
+      "name": "G400SC",
+      "slug": "g400sc"
+    },
+    {
+      "id": 25076,
+      "name": "G650A",
+      "slug": "g650a"
+    },
+    {
+      "id": 25077,
+      "name": "G650T",
+      "slug": "g650t"
+    },
+    {
+      "id": 25094,
+      "name": "G650R",
+      "slug": "g650r"
+    },
+    {
+      "id": 25095,
+      "name": "G650S",
+      "slug": "g650s"
+    },
+    {
+      "id": 25096,
+      "name": "G650SC",
+      "slug": "g650sc"
+    },
+    {
+      "id": 25277,
+      "name": "G400M",
+      "slug": "g400m"
+    },
+    {
+      "id": 38079,
+      "name": "XY6000DGY",
+      "slug": "xy6000dgy"
+    },
+    {
+      "id": 38080,
+      "name": "XY175T",
+      "slug": "xy175t"
+    },
+    {
+      "id": 38081,
+      "name": "XY250GY",
+      "slug": "xy250gy"
+    }
+  ]
+}

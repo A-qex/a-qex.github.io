@@ -1,0 +1,13 @@
+{
+  "id": 12384,
+  "name": "TROJAN HOSE & SUPPLY",
+  "slug": "trojan-hose-supply",
+  "logo": "logos/trojan-hose-supply.svg",
+  "models": [
+    {
+      "id": 32301,
+      "name": "TROJAN HOSE & SUPPLY",
+      "slug": "trojan-hose-supply"
+    }
+  ]
+}

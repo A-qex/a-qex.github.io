@@ -1,0 +1,13 @@
+{
+  "id": 3599,
+  "name": "SILVER RANCH INDUSTRIES",
+  "slug": "silver-ranch-industries",
+  "logo": "logos/silver-ranch-industries.svg",
+  "models": [
+    {
+      "id": 7981,
+      "name": "Firebrand Fish House",
+      "slug": "firebrand-fish-house"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 4242,
+  "name": "PERAVES AG",
+  "slug": "peraves-ag",
+  "logo": "logos/peraves-ag.svg",
+  "models": [
+    {
+      "id": 9019,
+      "name": "Wagner 2-seater",
+      "slug": "wagner-2-seater"
+    },
+    {
+      "id": 22726,
+      "name": "Wagner 2-seater new model",
+      "slug": "wagner-2-seater-new-model"
+    },
+    {
+      "id": 22727,
+      "name": "Wagner single seater",
+      "slug": "wagner-single-seater"
+    }
+  ]
+}

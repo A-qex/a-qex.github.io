@@ -1,0 +1,28 @@
+{
+  "id": 5006,
+  "name": "EVERGREEN",
+  "slug": "evergreen",
+  "logo": "logos/evergreen.svg",
+  "models": [
+    {
+      "id": 4240,
+      "name": "EverGreen Recreational Vehicles",
+      "slug": "evergreen-recreational-vehicles"
+    },
+    {
+      "id": 4252,
+      "name": "Evergreen Trailer",
+      "slug": "evergreen-trailer"
+    },
+    {
+      "id": 8738,
+      "name": "Evergreen Off Road Campers, LLC",
+      "slug": "evergreen-off-road-campers-llc"
+    },
+    {
+      "id": 12273,
+      "name": "Evergreen",
+      "slug": "evergreen"
+    }
+  ]
+}

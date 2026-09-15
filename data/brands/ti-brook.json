@@ -1,0 +1,13 @@
+{
+  "id": 5940,
+  "name": "TI-BROOK",
+  "slug": "ti-brook",
+  "logo": "logos/ti-brook.svg",
+  "models": [
+    {
+      "id": 15631,
+      "name": "Ti-Brook South Trailer",
+      "slug": "ti-brook-south-trailer"
+    }
+  ]
+}

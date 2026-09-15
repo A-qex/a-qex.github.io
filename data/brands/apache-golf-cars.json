@@ -1,0 +1,13 @@
+{
+  "id": 833,
+  "name": "APACHE GOLF CARS",
+  "slug": "apache-golf-cars",
+  "logo": "logos/apache-golf-cars.svg",
+  "models": [
+    {
+      "id": 4005,
+      "name": "Apache Golf Cars",
+      "slug": "apache-golf-cars"
+    }
+  ]
+}

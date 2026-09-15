@@ -1,0 +1,23 @@
+{
+  "id": 7886,
+  "name": "UBCO",
+  "slug": "ubco",
+  "logo": "logos/ubco.svg",
+  "models": [
+    {
+      "id": 21119,
+      "name": "2x2",
+      "slug": "2x2"
+    },
+    {
+      "id": 27733,
+      "name": "2x2 ADV",
+      "slug": "2x2-adv"
+    },
+    {
+      "id": 28452,
+      "name": "2x1",
+      "slug": "2x1"
+    }
+  ]
+}

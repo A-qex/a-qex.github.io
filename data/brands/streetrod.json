@@ -1,0 +1,48 @@
+{
+  "id": 5551,
+  "name": "STREETROD",
+  "slug": "streetrod",
+  "logo": "logos/streetrod.svg",
+  "models": [
+    {
+      "id": 14321,
+      "name": "Coupe",
+      "slug": "coupe"
+    },
+    {
+      "id": 14322,
+      "name": "Sedan",
+      "slug": "sedan"
+    },
+    {
+      "id": 14323,
+      "name": "Phaeton",
+      "slug": "phaeton"
+    },
+    {
+      "id": 14324,
+      "name": "Beverage",
+      "slug": "beverage"
+    },
+    {
+      "id": 14325,
+      "name": "Limo",
+      "slug": "limo"
+    },
+    {
+      "id": 21141,
+      "name": "1934 Ford",
+      "slug": "1934-ford"
+    },
+    {
+      "id": 21142,
+      "name": "Model A",
+      "slug": "model-a"
+    },
+    {
+      "id": 21143,
+      "name": "1935 Chevrolet",
+      "slug": "1935-chevrolet"
+    }
+  ]
+}

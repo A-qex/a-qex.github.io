@@ -1,0 +1,38 @@
+{
+  "id": 7529,
+  "name": "STREET CAR",
+  "slug": "street-car",
+  "logo": "logos/street-car.svg",
+  "models": [
+    {
+      "id": 8345,
+      "name": "Custom Body",
+      "slug": "custom-body"
+    },
+    {
+      "id": 8346,
+      "name": "EZ-GO Body",
+      "slug": "ez-go-body"
+    },
+    {
+      "id": 8347,
+      "name": "Club Car Body",
+      "slug": "club-car-body"
+    },
+    {
+      "id": 8348,
+      "name": "Yamaha Body",
+      "slug": "yamaha-body"
+    },
+    {
+      "id": 11936,
+      "name": "Street Carts on 12",
+      "slug": "street-carts-on-12"
+    },
+    {
+      "id": 20421,
+      "name": "Street Car",
+      "slug": "street-car"
+    }
+  ]
+}

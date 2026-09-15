@@ -1,0 +1,13 @@
+{
+  "id": 947,
+  "name": "CAROLINA CHOPPERS",
+  "slug": "carolina-choppers",
+  "logo": "logos/carolina-choppers.svg",
+  "models": [
+    {
+      "id": 4159,
+      "name": "Carolina Choppers",
+      "slug": "carolina-choppers"
+    }
+  ]
+}

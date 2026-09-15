@@ -1,0 +1,13 @@
+{
+  "id": 12171,
+  "name": "ECHTHAFT TRAILERS",
+  "slug": "echthaft-trailers",
+  "logo": "logos/echthaft-trailers.svg",
+  "models": [
+    {
+      "id": 31662,
+      "name": "Echthaft Trailers",
+      "slug": "echthaft-trailers"
+    }
+  ]
+}

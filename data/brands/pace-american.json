@@ -1,0 +1,18 @@
+{
+  "id": 2500,
+  "name": "PACE AMERICAN",
+  "slug": "pace-american",
+  "logo": "logos/pace-american.svg",
+  "models": [
+    {
+      "id": 6324,
+      "name": "Pace American Trailer",
+      "slug": "pace-american-trailer"
+    },
+    {
+      "id": 6358,
+      "name": "Pace America Trailer",
+      "slug": "pace-america-trailer"
+    }
+  ]
+}

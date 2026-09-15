@@ -1,0 +1,13 @@
+{
+  "id": 3381,
+  "name": "TEMP-AIR",
+  "slug": "temp-air",
+  "logo": "logos/temp-air.svg",
+  "models": [
+    {
+      "id": 7648,
+      "name": "Temp-Air",
+      "slug": "temp-air"
+    }
+  ]
+}

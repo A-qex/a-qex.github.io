@@ -1,0 +1,13 @@
+{
+  "id": 5706,
+  "name": "ART ROLL TECH",
+  "slug": "art-roll-tech",
+  "logo": "logos/art-roll-tech.svg",
+  "models": [
+    {
+      "id": 14924,
+      "name": "Art Roll Tech Trailer",
+      "slug": "art-roll-tech-trailer"
+    }
+  ]
+}

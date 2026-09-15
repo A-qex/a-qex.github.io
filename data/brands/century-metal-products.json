@@ -1,0 +1,13 @@
+{
+  "id": 8976,
+  "name": "CENTURY METAL PRODUCTS",
+  "slug": "century-metal-products",
+  "logo": "logos/century-metal-products.svg",
+  "models": [
+    {
+      "id": 23103,
+      "name": "Century Metal Products",
+      "slug": "century-metal-products"
+    }
+  ]
+}

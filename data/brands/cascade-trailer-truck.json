@@ -1,0 +1,13 @@
+{
+  "id": 3996,
+  "name": "CASCADE TRAILER & TRUCK",
+  "slug": "cascade-trailer-truck",
+  "logo": "logos/cascade-trailer-truck.svg",
+  "models": [
+    {
+      "id": 8640,
+      "name": "Cascade Trailer & Truck",
+      "slug": "cascade-trailer-truck"
+    }
+  ]
+}

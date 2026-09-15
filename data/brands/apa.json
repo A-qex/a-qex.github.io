@@ -1,0 +1,203 @@
+{
+  "id": 3937,
+  "name": "APA",
+  "slug": "apa",
+  "logo": "logos/apa.svg",
+  "models": [
+    {
+      "id": 3964,
+      "name": "TJ4000",
+      "slug": "tj4000"
+    },
+    {
+      "id": 3965,
+      "name": "TJ5000",
+      "slug": "tj5000"
+    },
+    {
+      "id": 3966,
+      "name": "TJ7000",
+      "slug": "tj7000"
+    },
+    {
+      "id": 3967,
+      "name": "TJ6500T",
+      "slug": "tj6500t"
+    },
+    {
+      "id": 3968,
+      "name": "TJ513HL",
+      "slug": "tj513hl"
+    },
+    {
+      "id": 3969,
+      "name": "TJ5158HL",
+      "slug": "tj5158hl"
+    },
+    {
+      "id": 3971,
+      "name": "TJ7134HL",
+      "slug": "tj7134hl"
+    },
+    {
+      "id": 3972,
+      "name": "TJ7158HL",
+      "slug": "tj7158hl"
+    },
+    {
+      "id": 3973,
+      "name": "YM5000",
+      "slug": "ym5000"
+    },
+    {
+      "id": 3974,
+      "name": "RE-185D",
+      "slug": "re-185d"
+    },
+    {
+      "id": 3975,
+      "name": "RE-185G",
+      "slug": "re-185g"
+    },
+    {
+      "id": 3976,
+      "name": "RE-200D",
+      "slug": "re-200d"
+    },
+    {
+      "id": 3977,
+      "name": "RE-200G",
+      "slug": "re-200g"
+    },
+    {
+      "id": 3978,
+      "name": "TJ9000",
+      "slug": "tj9000"
+    },
+    {
+      "id": 3979,
+      "name": "TJ9500T",
+      "slug": "tj9500t"
+    },
+    {
+      "id": 4005,
+      "name": "Apache Golf Cars",
+      "slug": "apache-golf-cars"
+    },
+    {
+      "id": 4012,
+      "name": "Glider Kit",
+      "slug": "glider-kit"
+    },
+    {
+      "id": 4536,
+      "name": "PHETT (HYBRID)",
+      "slug": "phett-hybrid"
+    },
+    {
+      "id": 4619,
+      "name": "Incomplete Beam Trailer",
+      "slug": "incomplete-beam-trailer"
+    },
+    {
+      "id": 8567,
+      "name": "APA",
+      "slug": "apa"
+    },
+    {
+      "id": 15730,
+      "name": "Apache Trailer",
+      "slug": "apache-trailer"
+    },
+    {
+      "id": 18165,
+      "name": "APACHE SINCA INDUSTRIES INC",
+      "slug": "apache-sinca-industries-inc"
+    },
+    {
+      "id": 18967,
+      "name": "CHAPARRAL TRAILERS OF IOWA",
+      "slug": "chaparral-trailers-of-iowa"
+    },
+    {
+      "id": 20455,
+      "name": "Sabre5",
+      "slug": "sabre5"
+    },
+    {
+      "id": 20456,
+      "name": "Sabre Tandem",
+      "slug": "sabre-tandem"
+    },
+    {
+      "id": 20457,
+      "name": "Sabre9",
+      "slug": "sabre9"
+    },
+    {
+      "id": 22387,
+      "name": "Apache Trailer",
+      "slug": "apache-trailer"
+    },
+    {
+      "id": 24069,
+      "name": "School Bus",
+      "slug": "school-bus"
+    },
+    {
+      "id": 24070,
+      "name": "Bus",
+      "slug": "bus"
+    },
+    {
+      "id": 24071,
+      "name": "Van or Truck",
+      "slug": "van-or-truck"
+    },
+    {
+      "id": 24072,
+      "name": "Motor Home",
+      "slug": "motor-home"
+    },
+    {
+      "id": 24073,
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "id": 24951,
+      "name": "Bonaparte USA",
+      "slug": "bonaparte-usa"
+    },
+    {
+      "id": 25366,
+      "name": "Escapade Camper",
+      "slug": "escapade-camper"
+    },
+    {
+      "id": 26173,
+      "name": "AMC APARATOS MECANICOS DE CALIDAD",
+      "slug": "amc-aparatos-mecanicos-de-calidad"
+    },
+    {
+      "id": 27676,
+      "name": "Carapace Campers",
+      "slug": "carapace-campers"
+    },
+    {
+      "id": 28190,
+      "name": "Bush Lapa",
+      "slug": "bush-lapa"
+    },
+    {
+      "id": 28706,
+      "name": "FJ",
+      "slug": "fj"
+    },
+    {
+      "id": 33538,
+      "name": "Papan",
+      "slug": "papan"
+    }
+  ]
+}

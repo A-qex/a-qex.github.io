@@ -1,0 +1,13 @@
+{
+  "id": 6099,
+  "name": "DOUBLE S ENTERPRISES",
+  "slug": "double-s-enterprises",
+  "logo": "logos/double-s-enterprises.svg",
+  "models": [
+    {
+      "id": 16195,
+      "name": "Double S Enterprises",
+      "slug": "double-s-enterprises"
+    }
+  ]
+}

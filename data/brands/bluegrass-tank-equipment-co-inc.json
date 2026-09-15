@@ -1,0 +1,13 @@
+{
+  "id": 7550,
+  "name": "BLUEGRASS TANK & EQUIPMENT CO, INC",
+  "slug": "bluegrass-tank-equipment-co-inc",
+  "logo": "logos/bluegrass-tank-equipment-co-inc.svg",
+  "models": [
+    {
+      "id": 20449,
+      "name": "Bluegrass Tank & Equipment Co, Inc Trailer",
+      "slug": "bluegrass-tank-equipment-co-inc-trailer"
+    }
+  ]
+}

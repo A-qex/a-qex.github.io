@@ -1,0 +1,13 @@
+{
+  "id": 1731,
+  "name": "BAR H WELDING",
+  "slug": "bar-h-welding",
+  "logo": "logos/bar-h-welding.svg",
+  "models": [
+    {
+      "id": 5135,
+      "name": "Bar H Welding",
+      "slug": "bar-h-welding"
+    }
+  ]
+}

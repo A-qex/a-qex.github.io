@@ -1,0 +1,18 @@
+{
+  "id": 10347,
+  "name": "DENALI",
+  "slug": "denali",
+  "logo": "logos/denali.svg",
+  "models": [
+    {
+      "id": 27338,
+      "name": "Denali",
+      "slug": "denali"
+    },
+    {
+      "id": 36463,
+      "name": "Denali",
+      "slug": "denali"
+    }
+  ]
+}

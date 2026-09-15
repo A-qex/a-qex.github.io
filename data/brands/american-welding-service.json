@@ -1,0 +1,13 @@
+{
+  "id": 3925,
+  "name": "AMERICAN WELDING SERVICE",
+  "slug": "american-welding-service",
+  "logo": "logos/american-welding-service.svg",
+  "models": [
+    {
+      "id": 8554,
+      "name": "American Welding Service",
+      "slug": "american-welding-service"
+    }
+  ]
+}

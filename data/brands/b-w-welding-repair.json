@@ -1,0 +1,13 @@
+{
+  "id": 8742,
+  "name": "B&W WELDING & REPAIR",
+  "slug": "b-w-welding-repair",
+  "logo": "logos/b-w-welding-repair.svg",
+  "models": [
+    {
+      "id": 22835,
+      "name": "B&W Welding & Repair",
+      "slug": "b-w-welding-repair"
+    }
+  ]
+}

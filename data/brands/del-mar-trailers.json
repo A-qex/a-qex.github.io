@@ -1,0 +1,13 @@
+{
+  "id": 747,
+  "name": "DEL MAR TRAILERS",
+  "slug": "del-mar-trailers",
+  "logo": "logos/del-mar-trailers.svg",
+  "models": [
+    {
+      "id": 3894,
+      "name": "Del Mar Trailers",
+      "slug": "del-mar-trailers"
+    }
+  ]
+}

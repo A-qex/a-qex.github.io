@@ -1,0 +1,13 @@
+{
+  "id": 728,
+  "name": "ASF LOADMASTER",
+  "slug": "asf-loadmaster",
+  "logo": "logos/asf-loadmaster.svg",
+  "models": [
+    {
+      "id": 3866,
+      "name": "American Steel Fabricators",
+      "slug": "american-steel-fabricators"
+    }
+  ]
+}

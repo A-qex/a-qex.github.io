@@ -1,0 +1,13 @@
+{
+  "id": 10644,
+  "name": "ROUGHCUT",
+  "slug": "roughcut",
+  "logo": "logos/roughcut.svg",
+  "models": [
+    {
+      "id": 27991,
+      "name": "Roughcut",
+      "slug": "roughcut"
+    }
+  ]
+}

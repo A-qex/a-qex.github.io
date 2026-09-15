@@ -1,0 +1,13 @@
+{
+  "id": 8697,
+  "name": "TOP TOW TRAILERS",
+  "slug": "top-tow-trailers",
+  "logo": "logos/top-tow-trailers.svg",
+  "models": [
+    {
+      "id": 22755,
+      "name": "Top Tow Trailers",
+      "slug": "top-tow-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1835,
+  "name": "COMPAIR USA",
+  "slug": "compair-usa",
+  "logo": "logos/compair-usa.svg",
+  "models": [
+    {
+      "id": 5323,
+      "name": "COMPAIR USA",
+      "slug": "compair-usa"
+    }
+  ]
+}

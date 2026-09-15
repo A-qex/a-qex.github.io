@@ -1,0 +1,28 @@
+{
+  "id": 12238,
+  "name": "ACTIVEV LLC",
+  "slug": "activev-llc",
+  "logo": "logos/activev-llc.svg",
+  "models": [
+    {
+      "id": 31915,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 31916,
+      "name": "Nexus",
+      "slug": "nexus"
+    },
+    {
+      "id": 31917,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 33857,
+      "name": "Pulse",
+      "slug": "pulse"
+    }
+  ]
+}

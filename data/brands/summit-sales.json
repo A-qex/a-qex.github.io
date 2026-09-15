@@ -1,0 +1,13 @@
+{
+  "id": 10063,
+  "name": "SUMMIT SALES",
+  "slug": "summit-sales",
+  "logo": "logos/summit-sales.svg",
+  "models": [
+    {
+      "id": 26014,
+      "name": "Summit Sales",
+      "slug": "summit-sales"
+    }
+  ]
+}

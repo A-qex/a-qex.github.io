@@ -1,0 +1,13 @@
+{
+  "id": 13643,
+  "name": "VIKING CUSTOM TRAILER",
+  "slug": "viking-custom-trailer",
+  "logo": "logos/viking-custom-trailer.svg",
+  "models": [
+    {
+      "id": 36400,
+      "name": "Viking Custom Trailer",
+      "slug": "viking-custom-trailer"
+    }
+  ]
+}

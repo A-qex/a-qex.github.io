@@ -1,0 +1,13 @@
+{
+  "id": 10657,
+  "name": "BLACK VENOM",
+  "slug": "black-venom",
+  "logo": "logos/black-venom.svg",
+  "models": [
+    {
+      "id": 28016,
+      "name": "Black Venom",
+      "slug": "black-venom"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10953,
+  "name": "BROCK'S TRAILERS",
+  "slug": "brock-s-trailers",
+  "logo": "logos/brock-s-trailers.svg",
+  "models": [
+    {
+      "id": 28664,
+      "name": "BROCK'S TRAILERS",
+      "slug": "brock-s-trailers"
+    }
+  ]
+}

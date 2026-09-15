@@ -1,0 +1,13 @@
+{
+  "id": 4414,
+  "name": "TRUCK WORLD",
+  "slug": "truck-world",
+  "logo": "logos/truck-world.svg",
+  "models": [
+    {
+      "id": 9239,
+      "name": "Truck World Inc.",
+      "slug": "truck-world-inc"
+    }
+  ]
+}

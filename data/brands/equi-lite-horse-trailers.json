@@ -1,0 +1,13 @@
+{
+  "id": 9366,
+  "name": "EQUI-LITE HORSE TRAILERS",
+  "slug": "equi-lite-horse-trailers",
+  "logo": "logos/equi-lite-horse-trailers.svg",
+  "models": [
+    {
+      "id": 23628,
+      "name": "Equi-Lite Horse Trailers",
+      "slug": "equi-lite-horse-trailers"
+    }
+  ]
+}

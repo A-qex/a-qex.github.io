@@ -1,0 +1,48 @@
+{
+  "id": 9964,
+  "name": "DAC",
+  "slug": "dac",
+  "logo": "logos/dac.svg",
+  "models": [
+    {
+      "id": 9582,
+      "name": "Adirondack White Pine Cabins",
+      "slug": "adirondack-white-pine-cabins"
+    },
+    {
+      "id": 14870,
+      "name": "ADIRONDACK KOTTAGES",
+      "slug": "adirondack-kottages"
+    },
+    {
+      "id": 17787,
+      "name": "ADIRONDACK KABINS, LLC",
+      "slug": "adirondack-kabins-llc"
+    },
+    {
+      "id": 23470,
+      "name": "Dacus Manufacturing Inc.",
+      "slug": "dacus-manufacturing-inc"
+    },
+    {
+      "id": 25753,
+      "name": "DAC",
+      "slug": "dac"
+    },
+    {
+      "id": 28373,
+      "name": "BADAC",
+      "slug": "badac"
+    },
+    {
+      "id": 35192,
+      "name": "DACHI GOLF CART",
+      "slug": "dachi-golf-cart"
+    },
+    {
+      "id": 35258,
+      "name": "Dach",
+      "slug": "dach"
+    }
+  ]
+}

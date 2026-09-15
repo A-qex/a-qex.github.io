@@ -1,0 +1,23 @@
+{
+  "id": 11795,
+  "name": "ANVIL",
+  "slug": "anvil",
+  "logo": "logos/anvil.svg",
+  "models": [
+    {
+      "id": 4004,
+      "name": "Anvil Trailer",
+      "slug": "anvil-trailer"
+    },
+    {
+      "id": 23426,
+      "name": "Anvil Products Corporation",
+      "slug": "anvil-products-corporation"
+    },
+    {
+      "id": 30473,
+      "name": "Anvil",
+      "slug": "anvil"
+    }
+  ]
+}

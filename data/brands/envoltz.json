@@ -1,0 +1,13 @@
+{
+  "id": 4610,
+  "name": "ENVOLTZ",
+  "slug": "envoltz",
+  "logo": "logos/envoltz.svg",
+  "models": [
+    {
+      "id": 9783,
+      "name": "Envoltz, LLC",
+      "slug": "envoltz-llc"
+    }
+  ]
+}

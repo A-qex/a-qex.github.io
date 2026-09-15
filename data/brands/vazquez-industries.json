@@ -1,0 +1,13 @@
+{
+  "id": 9918,
+  "name": "VAZQUEZ INDUSTRIES",
+  "slug": "vazquez-industries",
+  "logo": "logos/vazquez-industries.svg",
+  "models": [
+    {
+      "id": 25542,
+      "name": "Vazquez Industries",
+      "slug": "vazquez-industries"
+    }
+  ]
+}

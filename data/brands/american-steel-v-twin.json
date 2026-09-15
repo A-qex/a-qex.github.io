@@ -1,0 +1,13 @@
+{
+  "id": 3923,
+  "name": "AMERICAN STEEL V-TWIN",
+  "slug": "american-steel-v-twin",
+  "logo": "logos/american-steel-v-twin.svg",
+  "models": [
+    {
+      "id": 8552,
+      "name": "American Steel V-Twin",
+      "slug": "american-steel-v-twin"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1831,
+  "name": "CHANDLER ORIGINALS",
+  "slug": "chandler-originals",
+  "logo": "logos/chandler-originals.svg",
+  "models": [
+    {
+      "id": 5315,
+      "name": "Chandler Originals",
+      "slug": "chandler-originals"
+    }
+  ]
+}

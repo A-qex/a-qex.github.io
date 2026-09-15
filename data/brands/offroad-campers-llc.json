@@ -1,0 +1,18 @@
+{
+  "id": 12304,
+  "name": "OFFROAD CAMPERS LLC",
+  "slug": "offroad-campers-llc",
+  "logo": "logos/offroad-campers-llc.svg",
+  "models": [
+    {
+      "id": 32048,
+      "name": "OFFROAD CAMPERS LLC",
+      "slug": "offroad-campers-llc"
+    },
+    {
+      "id": 34338,
+      "name": "Murcator",
+      "slug": "murcator"
+    }
+  ]
+}

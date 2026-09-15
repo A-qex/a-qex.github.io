@@ -1,0 +1,13 @@
+{
+  "id": 5409,
+  "name": "TINITRON MOTORS",
+  "slug": "tinitron-motors",
+  "logo": "logos/tinitron-motors.svg",
+  "models": [
+    {
+      "id": 13967,
+      "name": "Tinitron Motors",
+      "slug": "tinitron-motors"
+    }
+  ]
+}

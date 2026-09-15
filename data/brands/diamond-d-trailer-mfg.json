@@ -1,0 +1,13 @@
+{
+  "id": 7111,
+  "name": "DIAMOND D TRAILER MFG",
+  "slug": "diamond-d-trailer-mfg",
+  "logo": "logos/diamond-d-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 18942,
+      "name": "Diamond D Trailer Mfg",
+      "slug": "diamond-d-trailer-mfg"
+    }
+  ]
+}

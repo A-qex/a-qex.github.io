@@ -1,0 +1,43 @@
+{
+  "id": 9021,
+  "name": "ESCORT",
+  "slug": "escort",
+  "logo": "logos/escort.svg",
+  "models": [
+    {
+      "id": 23148,
+      "name": "26 Ft. - Low Floor",
+      "slug": "26-ft-low-floor"
+    },
+    {
+      "id": 23150,
+      "name": "28 Ft. - Low Floor",
+      "slug": "28-ft-low-floor"
+    },
+    {
+      "id": 23152,
+      "name": "31 Ft. - Low Floor",
+      "slug": "31-ft-low-floor"
+    },
+    {
+      "id": 23154,
+      "name": "33 Ft. - Low Floor",
+      "slug": "33-ft-low-floor"
+    },
+    {
+      "id": 23156,
+      "name": "36 Ft. - Low Floor",
+      "slug": "36-ft-low-floor"
+    },
+    {
+      "id": 23158,
+      "name": "31 Ft. - Raised Floor",
+      "slug": "31-ft-raised-floor"
+    },
+    {
+      "id": 23160,
+      "name": "36 Ft. - Raised Floor",
+      "slug": "36-ft-raised-floor"
+    }
+  ]
+}

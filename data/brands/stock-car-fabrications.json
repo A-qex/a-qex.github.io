@@ -1,0 +1,13 @@
+{
+  "id": 6165,
+  "name": "STOCK CAR FABRICATIONS",
+  "slug": "stock-car-fabrications",
+  "logo": "logos/stock-car-fabrications.svg",
+  "models": [
+    {
+      "id": 16303,
+      "name": "Stock Car Fabrications",
+      "slug": "stock-car-fabrications"
+    }
+  ]
+}

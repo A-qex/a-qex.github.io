@@ -1,0 +1,28 @@
+{
+  "id": 1330,
+  "name": "CARROCERIAS AYATS",
+  "slug": "carrocerias-ayats",
+  "logo": "logos/carrocerias-ayats.svg",
+  "models": [
+    {
+      "id": 4676,
+      "name": "Alpha",
+      "slug": "alpha"
+    },
+    {
+      "id": 4677,
+      "name": "Bravo City I USA",
+      "slug": "bravo-city-i-usa"
+    },
+    {
+      "id": 4678,
+      "name": "Bravo City II USA",
+      "slug": "bravo-city-ii-usa"
+    },
+    {
+      "id": 4679,
+      "name": "Bravo City III USA",
+      "slug": "bravo-city-iii-usa"
+    }
+  ]
+}

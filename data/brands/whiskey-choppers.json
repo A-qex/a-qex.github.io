@@ -1,0 +1,13 @@
+{
+  "id": 6948,
+  "name": "WHISKEY CHOPPERS",
+  "slug": "whiskey-choppers",
+  "logo": "logos/whiskey-choppers.svg",
+  "models": [
+    {
+      "id": 18518,
+      "name": "WHISKEY CHOPPERS",
+      "slug": "whiskey-choppers"
+    }
+  ]
+}

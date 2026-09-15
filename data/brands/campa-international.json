@@ -1,0 +1,13 @@
+{
+  "id": 1118,
+  "name": "CAMPA INTERNATIONAL",
+  "slug": "campa-international",
+  "logo": "logos/campa-international.svg",
+  "models": [
+    {
+      "id": 4409,
+      "name": "Campa International",
+      "slug": "campa-international"
+    }
+  ]
+}

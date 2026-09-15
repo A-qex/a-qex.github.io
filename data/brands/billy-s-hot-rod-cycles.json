@@ -1,0 +1,13 @@
+{
+  "id": 1210,
+  "name": "BILLY'S HOT ROD CYCLES",
+  "slug": "billy-s-hot-rod-cycles",
+  "logo": "logos/billy-s-hot-rod-cycles.svg",
+  "models": [
+    {
+      "id": 20518,
+      "name": "Billy's Hot Rod Cycles",
+      "slug": "billy-s-hot-rod-cycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1739,
+  "name": "CLEAR CUT FABRICATION",
+  "slug": "clear-cut-fabrication",
+  "logo": "logos/clear-cut-fabrication.svg",
+  "models": [
+    {
+      "id": 5156,
+      "name": "CLEAR CUT FABRICATION",
+      "slug": "clear-cut-fabrication"
+    }
+  ]
+}

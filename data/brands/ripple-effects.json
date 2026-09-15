@@ -1,0 +1,13 @@
+{
+  "id": 2935,
+  "name": "RIPPLE EFFECTS",
+  "slug": "ripple-effects",
+  "logo": "logos/ripple-effects.svg",
+  "models": [
+    {
+      "id": 6913,
+      "name": "Ripple Effects, Inc",
+      "slug": "ripple-effects-inc"
+    }
+  ]
+}

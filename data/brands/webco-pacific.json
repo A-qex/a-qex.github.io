@@ -1,0 +1,13 @@
+{
+  "id": 5972,
+  "name": "WEBCO PACIFIC",
+  "slug": "webco-pacific",
+  "logo": "logos/webco-pacific.svg",
+  "models": [
+    {
+      "id": 15681,
+      "name": "Webco Pacific Trailer",
+      "slug": "webco-pacific-trailer"
+    }
+  ]
+}

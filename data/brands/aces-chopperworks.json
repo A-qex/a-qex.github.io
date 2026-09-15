@@ -1,0 +1,13 @@
+{
+  "id": 6548,
+  "name": "ACES CHOPPERWORKS",
+  "slug": "aces-chopperworks",
+  "logo": "logos/aces-chopperworks.svg",
+  "models": [
+    {
+      "id": 17875,
+      "name": "ACES CHOPPERWORKS",
+      "slug": "aces-chopperworks"
+    }
+  ]
+}

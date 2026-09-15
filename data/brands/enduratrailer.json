@@ -1,0 +1,18 @@
+{
+  "id": 4796,
+  "name": "ENDURATRAILER",
+  "slug": "enduratrailer",
+  "logo": "logos/enduratrailer.svg",
+  "models": [
+    {
+      "id": 10577,
+      "name": "Enduratrailer",
+      "slug": "enduratrailer"
+    },
+    {
+      "id": 33789,
+      "name": "PREMIA GROUP(Enduratrailer)",
+      "slug": "premia-group-enduratrailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9141,
+  "name": "SIOUX STEAM CLEANER CORPORATION",
+  "slug": "sioux-steam-cleaner-corporation",
+  "logo": "logos/sioux-steam-cleaner-corporation.svg",
+  "models": [
+    {
+      "id": 23375,
+      "name": "Sioux Steam Cleaner Corporation",
+      "slug": "sioux-steam-cleaner-corporation"
+    }
+  ]
+}

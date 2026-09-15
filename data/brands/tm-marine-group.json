@@ -1,0 +1,13 @@
+{
+  "id": 4392,
+  "name": "TM MARINE GROUP",
+  "slug": "tm-marine-group",
+  "logo": "logos/tm-marine-group.svg",
+  "models": [
+    {
+      "id": 9196,
+      "name": "TM Marine Group",
+      "slug": "tm-marine-group"
+    }
+  ]
+}

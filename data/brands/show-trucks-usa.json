@@ -1,0 +1,13 @@
+{
+  "id": 6271,
+  "name": "SHOW TRUCKS USA",
+  "slug": "show-trucks-usa",
+  "logo": "logos/show-trucks-usa.svg",
+  "models": [
+    {
+      "id": 17384,
+      "name": "Show Trucks USA",
+      "slug": "show-trucks-usa"
+    }
+  ]
+}

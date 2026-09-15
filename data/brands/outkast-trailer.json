@@ -1,0 +1,13 @@
+{
+  "id": 2445,
+  "name": "OUTKAST TRAILER",
+  "slug": "outkast-trailer",
+  "logo": "logos/outkast-trailer.svg",
+  "models": [
+    {
+      "id": 6246,
+      "name": "Outkast Trailer",
+      "slug": "outkast-trailer"
+    }
+  ]
+}

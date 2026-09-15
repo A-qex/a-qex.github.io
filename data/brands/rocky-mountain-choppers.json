@@ -1,0 +1,13 @@
+{
+  "id": 3178,
+  "name": "ROCKY MOUNTAIN CHOPPERS",
+  "slug": "rocky-mountain-choppers",
+  "logo": "logos/rocky-mountain-choppers.svg",
+  "models": [
+    {
+      "id": 7279,
+      "name": "Rocky Mountain Choppers",
+      "slug": "rocky-mountain-choppers"
+    }
+  ]
+}

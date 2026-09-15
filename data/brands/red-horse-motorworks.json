@@ -1,0 +1,18 @@
+{
+  "id": 2994,
+  "name": "RED HORSE MOTORWORKS",
+  "slug": "red-horse-motorworks",
+  "logo": "logos/red-horse-motorworks.svg",
+  "models": [
+    {
+      "id": 6999,
+      "name": "Corsair",
+      "slug": "corsair"
+    },
+    {
+      "id": 7001,
+      "name": "Street Stallion",
+      "slug": "street-stallion"
+    }
+  ]
+}

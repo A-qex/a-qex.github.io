@@ -1,0 +1,13 @@
+{
+  "id": 4422,
+  "name": "UNIQUE PRODUCTS",
+  "slug": "unique-products",
+  "logo": "logos/unique-products.svg",
+  "models": [
+    {
+      "id": 9247,
+      "name": "Unique Products",
+      "slug": "unique-products"
+    }
+  ]
+}

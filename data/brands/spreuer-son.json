@@ -1,0 +1,13 @@
+{
+  "id": 4401,
+  "name": "SPREUER & SON",
+  "slug": "spreuer-son",
+  "logo": "logos/spreuer-son.svg",
+  "models": [
+    {
+      "id": 9204,
+      "name": "Spreuer & Son Inc.",
+      "slug": "spreuer-son-inc"
+    }
+  ]
+}

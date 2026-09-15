@@ -1,0 +1,13 @@
+{
+  "id": 5242,
+  "name": "TAILGATER PARTY TRAILERS",
+  "slug": "tailgater-party-trailers",
+  "logo": "logos/tailgater-party-trailers.svg",
+  "models": [
+    {
+      "id": 13297,
+      "name": "Tailgater Party Trailers",
+      "slug": "tailgater-party-trailers"
+    }
+  ]
+}

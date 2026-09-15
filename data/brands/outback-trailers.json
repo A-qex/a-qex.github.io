@@ -1,0 +1,13 @@
+{
+  "id": 6817,
+  "name": "OUTBACK TRAILERS",
+  "slug": "outback-trailers",
+  "logo": "logos/outback-trailers.svg",
+  "models": [
+    {
+      "id": 35285,
+      "name": "Outback Trailers",
+      "slug": "outback-trailers"
+    }
+  ]
+}

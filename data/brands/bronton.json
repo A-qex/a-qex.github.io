@@ -1,0 +1,13 @@
+{
+  "id": 13711,
+  "name": "BRONTON",
+  "slug": "bronton",
+  "logo": "logos/bronton.svg",
+  "models": [
+    {
+      "id": 36615,
+      "name": "Bronton",
+      "slug": "bronton"
+    }
+  ]
+}

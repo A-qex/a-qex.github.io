@@ -1,0 +1,18 @@
+{
+  "id": 11603,
+  "name": "WINK MOTORS INC",
+  "slug": "wink-motors-inc",
+  "logo": "logos/wink-motors-inc.svg",
+  "models": [
+    {
+      "id": 30026,
+      "name": "WINK MOTORS INC",
+      "slug": "wink-motors-inc"
+    },
+    {
+      "id": 34573,
+      "name": "Mark3, Mark3 Solar, Sprout3, Sprout3 Solar",
+      "slug": "mark3-mark3-solar-sprout3-sprout3-solar"
+    }
+  ]
+}

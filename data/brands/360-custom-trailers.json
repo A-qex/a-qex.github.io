@@ -1,0 +1,13 @@
+{
+  "id": 12488,
+  "name": "360 CUSTOM TRAILERS",
+  "slug": "360-custom-trailers",
+  "logo": "logos/360-custom-trailers.svg",
+  "models": [
+    {
+      "id": 32584,
+      "name": "360 Custom Trailers",
+      "slug": "360-custom-trailers"
+    }
+  ]
+}

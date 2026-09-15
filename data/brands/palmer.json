@@ -1,0 +1,38 @@
+{
+  "id": 2602,
+  "name": "PALMER",
+  "slug": "palmer",
+  "logo": "logos/palmer.svg",
+  "models": [
+    {
+      "id": 5518,
+      "name": "Justin Palmer Welding",
+      "slug": "justin-palmer-welding"
+    },
+    {
+      "id": 6443,
+      "name": "Palmer Industries Motorcycle",
+      "slug": "palmer-industries-motorcycle"
+    },
+    {
+      "id": 9733,
+      "name": "Palmer's Welding & Fabrication",
+      "slug": "palmer-s-welding-fabrication"
+    },
+    {
+      "id": 17324,
+      "name": "Palmer Machine Works Inc",
+      "slug": "palmer-machine-works-inc"
+    },
+    {
+      "id": 20696,
+      "name": "P & T Palmer, Inc",
+      "slug": "p-t-palmer-inc"
+    },
+    {
+      "id": 27808,
+      "name": "Palmer",
+      "slug": "palmer"
+    }
+  ]
+}

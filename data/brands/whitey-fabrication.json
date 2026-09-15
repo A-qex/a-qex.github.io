@@ -1,0 +1,13 @@
+{
+  "id": 11681,
+  "name": "WHITEY FABRICATION",
+  "slug": "whitey-fabrication",
+  "logo": "logos/whitey-fabrication.svg",
+  "models": [
+    {
+      "id": 30210,
+      "name": "WHITEY FABRICATION",
+      "slug": "whitey-fabrication"
+    }
+  ]
+}

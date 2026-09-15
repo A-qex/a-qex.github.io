@@ -1,0 +1,23 @@
+{
+  "id": 10226,
+  "name": "ROGERS",
+  "slug": "rogers",
+  "logo": "logos/rogers.svg",
+  "models": [
+    {
+      "id": 3004,
+      "name": "Rocket Rogers Victory Old 97 Choppers",
+      "slug": "rocket-rogers-victory-old-97-choppers"
+    },
+    {
+      "id": 26859,
+      "name": "ROGERS",
+      "slug": "rogers"
+    },
+    {
+      "id": 34769,
+      "name": "ROGERS WELDING",
+      "slug": "rogers-welding"
+    }
+  ]
+}

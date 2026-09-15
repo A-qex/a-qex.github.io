@@ -1,0 +1,13 @@
+{
+  "id": 1542,
+  "name": "B & M MANUFACTURING",
+  "slug": "b-m-manufacturing",
+  "logo": "logos/b-m-manufacturing.svg",
+  "models": [
+    {
+      "id": 4956,
+      "name": "B & M Manufacturing",
+      "slug": "b-m-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12756,
+  "name": "REY CARGO",
+  "slug": "rey-cargo",
+  "logo": "logos/rey-cargo.svg",
+  "models": [
+    {
+      "id": 33595,
+      "name": "Rey Cargo",
+      "slug": "rey-cargo"
+    }
+  ]
+}

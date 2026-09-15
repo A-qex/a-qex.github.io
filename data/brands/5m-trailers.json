@@ -1,0 +1,13 @@
+{
+  "id": 10301,
+  "name": "5M TRAILERS",
+  "slug": "5m-trailers",
+  "logo": "logos/5m-trailers.svg",
+  "models": [
+    {
+      "id": 27230,
+      "name": "5M Trailers",
+      "slug": "5m-trailers"
+    }
+  ]
+}

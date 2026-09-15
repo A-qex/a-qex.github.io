@@ -1,0 +1,23 @@
+{
+  "id": 12771,
+  "name": "SSC NORTH AMERICA",
+  "slug": "ssc-north-america",
+  "logo": "logos/ssc-north-america.svg",
+  "models": [
+    {
+      "id": 33625,
+      "name": "Tuatara",
+      "slug": "tuatara"
+    },
+    {
+      "id": 33626,
+      "name": "Striker",
+      "slug": "striker"
+    },
+    {
+      "id": 33627,
+      "name": "Aggressor",
+      "slug": "aggressor"
+    }
+  ]
+}

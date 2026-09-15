@@ -1,0 +1,13 @@
+{
+  "id": 4329,
+  "name": "PACIFIC TEK TRAILERS",
+  "slug": "pacific-tek-trailers",
+  "logo": "logos/pacific-tek-trailers.svg",
+  "models": [
+    {
+      "id": 9132,
+      "name": "Pacific Tek Trailers",
+      "slug": "pacific-tek-trailers"
+    }
+  ]
+}

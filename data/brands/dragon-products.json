@@ -1,0 +1,13 @@
+{
+  "id": 956,
+  "name": "DRAGON PRODUCTS",
+  "slug": "dragon-products",
+  "logo": "logos/dragon-products.svg",
+  "models": [
+    {
+      "id": 4976,
+      "name": "Dragon Products",
+      "slug": "dragon-products"
+    }
+  ]
+}

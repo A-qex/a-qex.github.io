@@ -1,0 +1,13 @@
+{
+  "id": 14190,
+  "name": "TARANTINO CUSTOM BOATS",
+  "slug": "tarantino-custom-boats",
+  "logo": "logos/tarantino-custom-boats.svg",
+  "models": [
+    {
+      "id": 38380,
+      "name": "Tarantino Custom Boats",
+      "slug": "tarantino-custom-boats"
+    }
+  ]
+}

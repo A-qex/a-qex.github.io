@@ -1,0 +1,38 @@
+{
+  "id": 10364,
+  "name": "XPEDITION TRAILERS",
+  "slug": "xpedition-trailers",
+  "logo": "logos/xpedition-trailers.svg",
+  "models": [
+    {
+      "id": 6584,
+      "name": "Moby1 Expedition Trailers LLC",
+      "slug": "moby1-expedition-trailers-llc"
+    },
+    {
+      "id": 17671,
+      "name": "CRUX EXPEDITION TRAILERS",
+      "slug": "crux-expedition-trailers"
+    },
+    {
+      "id": 24313,
+      "name": "Summit Expedition Trailers LLC",
+      "slug": "summit-expedition-trailers-llc"
+    },
+    {
+      "id": 24741,
+      "name": "Blue Ridge Expedition Trailers, LLC",
+      "slug": "blue-ridge-expedition-trailers-llc"
+    },
+    {
+      "id": 25399,
+      "name": "Valiant Expedition Trailers, LLC",
+      "slug": "valiant-expedition-trailers-llc"
+    },
+    {
+      "id": 27373,
+      "name": "Xpedition Trailers",
+      "slug": "xpedition-trailers"
+    }
+  ]
+}

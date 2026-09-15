@@ -1,0 +1,13 @@
+{
+  "id": 3458,
+  "name": "THUG CUSTOM CYCLES",
+  "slug": "thug-custom-cycles",
+  "logo": "logos/thug-custom-cycles.svg",
+  "models": [
+    {
+      "id": 7745,
+      "name": "Thug Custom Cycles",
+      "slug": "thug-custom-cycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6340,
+  "name": "EMB INCORPORATED",
+  "slug": "emb-incorporated",
+  "logo": "logos/emb-incorporated.svg",
+  "models": [
+    {
+      "id": 17570,
+      "name": "FIRST VERSION",
+      "slug": "first-version"
+    }
+  ]
+}

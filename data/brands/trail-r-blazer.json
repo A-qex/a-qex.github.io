@@ -1,0 +1,13 @@
+{
+  "id": 13955,
+  "name": "TRAIL R BLAZER",
+  "slug": "trail-r-blazer",
+  "logo": "logos/trail-r-blazer.svg",
+  "models": [
+    {
+      "id": 37373,
+      "name": "Trail R Blazer",
+      "slug": "trail-r-blazer"
+    }
+  ]
+}

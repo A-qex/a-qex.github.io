@@ -1,0 +1,13 @@
+{
+  "id": 7250,
+  "name": "ASI TRAILERS",
+  "slug": "asi-trailers",
+  "logo": "logos/asi-trailers.svg",
+  "models": [
+    {
+      "id": 19570,
+      "name": "ASI TRAILERS",
+      "slug": "asi-trailers"
+    }
+  ]
+}

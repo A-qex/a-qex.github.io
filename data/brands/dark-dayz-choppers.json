@@ -1,0 +1,13 @@
+{
+  "id": 749,
+  "name": "DARK DAYZ CHOPPERS",
+  "slug": "dark-dayz-choppers",
+  "logo": "logos/dark-dayz-choppers.svg",
+  "models": [
+    {
+      "id": 3904,
+      "name": "Dark Dayz Choppers",
+      "slug": "dark-dayz-choppers"
+    }
+  ]
+}

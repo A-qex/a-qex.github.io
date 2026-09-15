@@ -1,0 +1,13 @@
+{
+  "id": 7014,
+  "name": "DNA ENTERPRISES INC",
+  "slug": "dna-enterprises-inc",
+  "logo": "logos/dna-enterprises-inc.svg",
+  "models": [
+    {
+      "id": 18645,
+      "name": "PARK MODEL UNIT",
+      "slug": "park-model-unit"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 11976,
+  "name": "ECOOTER",
+  "slug": "ecooter",
+  "logo": "logos/ecooter.svg",
+  "models": [
+    {
+      "id": 30947,
+      "name": "ET",
+      "slug": "et"
+    },
+    {
+      "id": 30949,
+      "name": "E",
+      "slug": "e"
+    },
+    {
+      "id": 30951,
+      "name": "EH",
+      "slug": "eh"
+    }
+  ]
+}

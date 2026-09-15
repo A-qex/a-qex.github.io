@@ -1,0 +1,13 @@
+{
+  "id": 5018,
+  "name": "NILFISK PRESSURE-PRO LLC",
+  "slug": "nilfisk-pressure-pro-llc",
+  "logo": "logos/nilfisk-pressure-pro-llc.svg",
+  "models": [
+    {
+      "id": 12295,
+      "name": "Nilfisk Pressure-Pro LLC",
+      "slug": "nilfisk-pressure-pro-llc"
+    }
+  ]
+}

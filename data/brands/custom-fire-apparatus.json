@@ -1,0 +1,13 @@
+{
+  "id": 650,
+  "name": "CUSTOM FIRE APPARATUS",
+  "slug": "custom-fire-apparatus",
+  "logo": "logos/custom-fire-apparatus.svg",
+  "models": [
+    {
+      "id": 3724,
+      "name": "Custom Fire Apparatus",
+      "slug": "custom-fire-apparatus"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 1778,
+  "name": "BASE CAMP RECREATIONAL VEHICLES",
+  "slug": "base-camp-recreational-vehicles",
+  "logo": "logos/base-camp-recreational-vehicles.svg",
+  "models": [
+    {
+      "id": 5214,
+      "name": "Twin Peaks",
+      "slug": "twin-peaks"
+    },
+    {
+      "id": 5215,
+      "name": "Silver Creek",
+      "slug": "silver-creek"
+    },
+    {
+      "id": 5216,
+      "name": "Front Range",
+      "slug": "front-range"
+    }
+  ]
+}

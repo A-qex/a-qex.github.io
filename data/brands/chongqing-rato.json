@@ -1,0 +1,13 @@
+{
+  "id": 1428,
+  "name": "CHONGQING RATO",
+  "slug": "chongqing-rato",
+  "logo": "logos/chongqing-rato.svg",
+  "models": [
+    {
+      "id": 4778,
+      "name": "RATO",
+      "slug": "rato"
+    }
+  ]
+}

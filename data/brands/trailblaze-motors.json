@@ -1,0 +1,23 @@
+{
+  "id": 14060,
+  "name": "TRAILBLAZE MOTORS",
+  "slug": "trailblaze-motors",
+  "logo": "logos/trailblaze-motors.svg",
+  "models": [
+    {
+      "id": 37866,
+      "name": "GT",
+      "slug": "gt"
+    },
+    {
+      "id": 37867,
+      "name": "Omega",
+      "slug": "omega"
+    },
+    {
+      "id": 37868,
+      "name": "El Jefe",
+      "slug": "el-jefe"
+    }
+  ]
+}

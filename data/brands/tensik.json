@@ -1,0 +1,13 @@
+{
+  "id": 11406,
+  "name": "TENSIK",
+  "slug": "tensik",
+  "logo": "logos/tensik.svg",
+  "models": [
+    {
+      "id": 29532,
+      "name": "TENSIK",
+      "slug": "tensik"
+    }
+  ]
+}

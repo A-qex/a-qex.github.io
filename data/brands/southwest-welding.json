@@ -1,0 +1,13 @@
+{
+  "id": 7570,
+  "name": "SOUTHWEST WELDING",
+  "slug": "southwest-welding",
+  "logo": "logos/southwest-welding.svg",
+  "models": [
+    {
+      "id": 20494,
+      "name": "Southwest Welding",
+      "slug": "southwest-welding"
+    }
+  ]
+}

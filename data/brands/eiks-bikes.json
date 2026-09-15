@@ -1,0 +1,13 @@
+{
+  "id": 7759,
+  "name": "EIKS BIKES",
+  "slug": "eiks-bikes",
+  "logo": "logos/eiks-bikes.svg",
+  "models": [
+    {
+      "id": 20812,
+      "name": "Eiks Bikes",
+      "slug": "eiks-bikes"
+    }
+  ]
+}

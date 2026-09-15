@@ -1,0 +1,13 @@
+{
+  "id": 11593,
+  "name": "PAJCO DROP AXLE HUNTER",
+  "slug": "pajco-drop-axle-hunter",
+  "logo": "logos/pajco-drop-axle-hunter.svg",
+  "models": [
+    {
+      "id": 30000,
+      "name": "PAJCO Drop Axle Hunter",
+      "slug": "pajco-drop-axle-hunter"
+    }
+  ]
+}

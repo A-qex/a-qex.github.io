@@ -1,0 +1,13 @@
+{
+  "id": 13482,
+  "name": "COASTLINE LSV",
+  "slug": "coastline-lsv",
+  "logo": "logos/coastline-lsv.svg",
+  "models": [
+    {
+      "id": 35799,
+      "name": "Coastline LSV",
+      "slug": "coastline-lsv"
+    }
+  ]
+}

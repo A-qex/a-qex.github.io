@@ -1,0 +1,13 @@
+{
+  "id": 6329,
+  "name": "RIVERSIDE HITCH & TRAILER",
+  "slug": "riverside-hitch-trailer",
+  "logo": "logos/riverside-hitch-trailer.svg",
+  "models": [
+    {
+      "id": 17547,
+      "name": "Riverside Hitch & Trailer",
+      "slug": "riverside-hitch-trailer"
+    }
+  ]
+}

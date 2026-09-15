@@ -1,0 +1,73 @@
+{
+  "id": 3320,
+  "name": "SWIFT",
+  "slug": "swift",
+  "logo": "logos/swift.svg",
+  "models": [
+    {
+      "id": 7483,
+      "name": "Punisher RF",
+      "slug": "punisher-rf"
+    },
+    {
+      "id": 7484,
+      "name": "Punisher SF",
+      "slug": "punisher-sf"
+    },
+    {
+      "id": 7485,
+      "name": "Bar Chopper CF",
+      "slug": "bar-chopper-cf"
+    },
+    {
+      "id": 7486,
+      "name": "Bar Chopper CSF",
+      "slug": "bar-chopper-csf"
+    },
+    {
+      "id": 7487,
+      "name": "Tormentor",
+      "slug": "tormentor"
+    },
+    {
+      "id": 7488,
+      "name": "Icon",
+      "slug": "icon"
+    },
+    {
+      "id": 7490,
+      "name": "Bar Chopper EF",
+      "slug": "bar-chopper-ef"
+    },
+    {
+      "id": 7491,
+      "name": "Punisher EF",
+      "slug": "punisher-ef"
+    },
+    {
+      "id": 7492,
+      "name": "Godfather",
+      "slug": "godfather"
+    },
+    {
+      "id": 7493,
+      "name": "Lucky Strike",
+      "slug": "lucky-strike"
+    },
+    {
+      "id": 7494,
+      "name": "Lil' Drifter",
+      "slug": "lil-drifter"
+    },
+    {
+      "id": 7495,
+      "name": "Drifter SS",
+      "slug": "drifter-ss"
+    },
+    {
+      "id": 32397,
+      "name": "Swift EV",
+      "slug": "swift-ev"
+    }
+  ]
+}

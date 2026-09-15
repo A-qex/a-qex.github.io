@@ -1,0 +1,18 @@
+{
+  "id": 12673,
+  "name": "SILVERBACK",
+  "slug": "silverback",
+  "logo": "logos/silverback.svg",
+  "models": [
+    {
+      "id": 33221,
+      "name": "SILVERBACK",
+      "slug": "silverback"
+    },
+    {
+      "id": 33773,
+      "name": "SILVERBACK",
+      "slug": "silverback"
+    }
+  ]
+}

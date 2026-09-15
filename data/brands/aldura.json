@@ -1,0 +1,13 @@
+{
+  "id": 5321,
+  "name": "ALDURA",
+  "slug": "aldura",
+  "logo": "logos/aldura.svg",
+  "models": [
+    {
+      "id": 13609,
+      "name": "Aldura Trailer",
+      "slug": "aldura-trailer"
+    }
+  ]
+}

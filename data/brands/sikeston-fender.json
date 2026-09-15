@@ -1,0 +1,13 @@
+{
+  "id": 3593,
+  "name": "SIKESTON FENDER",
+  "slug": "sikeston-fender",
+  "logo": "logos/sikeston-fender.svg",
+  "models": [
+    {
+      "id": 7975,
+      "name": "SIKESTON FENDER",
+      "slug": "sikeston-fender"
+    }
+  ]
+}

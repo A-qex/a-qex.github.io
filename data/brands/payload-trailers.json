@@ -1,0 +1,13 @@
+{
+  "id": 11472,
+  "name": "PAYLOAD TRAILERS",
+  "slug": "payload-trailers",
+  "logo": "logos/payload-trailers.svg",
+  "models": [
+    {
+      "id": 29682,
+      "name": "Payload Trailers",
+      "slug": "payload-trailers"
+    }
+  ]
+}

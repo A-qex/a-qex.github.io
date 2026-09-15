@@ -1,0 +1,13 @@
+{
+  "id": 10122,
+  "name": "5JS WELDING",
+  "slug": "5js-welding",
+  "logo": "logos/5js-welding.svg",
+  "models": [
+    {
+      "id": 26160,
+      "name": "5JS Welding",
+      "slug": "5js-welding"
+    }
+  ]
+}

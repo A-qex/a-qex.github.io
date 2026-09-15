@@ -1,0 +1,13 @@
+{
+  "id": 12669,
+  "name": "BLUEWATER MARINE",
+  "slug": "bluewater-marine",
+  "logo": "logos/bluewater-marine.svg",
+  "models": [
+    {
+      "id": 33215,
+      "name": "Bluewater Marine",
+      "slug": "bluewater-marine"
+    }
+  ]
+}

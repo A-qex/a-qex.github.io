@@ -1,0 +1,13 @@
+{
+  "id": 11222,
+  "name": "NEW RIVER TRAILER",
+  "slug": "new-river-trailer",
+  "logo": "logos/new-river-trailer.svg",
+  "models": [
+    {
+      "id": 29230,
+      "name": "NEW RIVER TRAILER",
+      "slug": "new-river-trailer"
+    }
+  ]
+}

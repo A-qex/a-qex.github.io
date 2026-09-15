@@ -1,0 +1,13 @@
+{
+  "id": 1467,
+  "name": "ALLEYKAT KUSTOMS OF ARIZONA",
+  "slug": "alleykat-kustoms-of-arizona",
+  "logo": "logos/alleykat-kustoms-of-arizona.svg",
+  "models": [
+    {
+      "id": 4804,
+      "name": "Kustom",
+      "slug": "kustom"
+    }
+  ]
+}

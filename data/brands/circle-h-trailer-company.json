@@ -1,0 +1,13 @@
+{
+  "id": 9608,
+  "name": "CIRCLE H TRAILER COMPANY",
+  "slug": "circle-h-trailer-company",
+  "logo": "logos/circle-h-trailer-company.svg",
+  "models": [
+    {
+      "id": 24057,
+      "name": "Circle H Trailer Company",
+      "slug": "circle-h-trailer-company"
+    }
+  ]
+}

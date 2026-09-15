@@ -1,0 +1,28 @@
+{
+  "id": 7288,
+  "name": "SIMON-DUPLEX",
+  "slug": "simon-duplex",
+  "logo": "logos/simon-duplex.svg",
+  "models": [
+    {
+      "id": 19617,
+      "name": "FIRE/EMERGENCY SERVICE",
+      "slug": "fire-emergency-service"
+    },
+    {
+      "id": 19618,
+      "name": "UTILITY",
+      "slug": "utility"
+    },
+    {
+      "id": 19619,
+      "name": "CRASH FIRE RESCUE",
+      "slug": "crash-fire-rescue"
+    },
+    {
+      "id": 19620,
+      "name": "CONSTRUCTION EQUIPMENT",
+      "slug": "construction-equipment"
+    }
+  ]
+}

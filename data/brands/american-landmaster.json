@@ -1,0 +1,38 @@
+{
+  "id": 10695,
+  "name": "AMERICAN LANDMASTER",
+  "slug": "american-landmaster",
+  "logo": "logos/american-landmaster.svg",
+  "models": [
+    {
+      "id": 28122,
+      "name": "L4",
+      "slug": "l4"
+    },
+    {
+      "id": 28123,
+      "name": "EV",
+      "slug": "ev"
+    },
+    {
+      "id": 28124,
+      "name": "L7X LSV CREW CAB",
+      "slug": "l7x-lsv-crew-cab"
+    },
+    {
+      "id": 33804,
+      "name": "L5",
+      "slug": "l5"
+    },
+    {
+      "id": 33805,
+      "name": "L7",
+      "slug": "l7"
+    },
+    {
+      "id": 33806,
+      "name": "A",
+      "slug": "a"
+    }
+  ]
+}

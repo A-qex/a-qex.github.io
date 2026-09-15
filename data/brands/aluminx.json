@@ -1,0 +1,13 @@
+{
+  "id": 7816,
+  "name": "ALUMINX",
+  "slug": "aluminx",
+  "logo": "logos/aluminx.svg",
+  "models": [
+    {
+      "id": 20982,
+      "name": "Aluminx Trailer",
+      "slug": "aluminx-trailer"
+    }
+  ]
+}

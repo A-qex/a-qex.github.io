@@ -1,0 +1,13 @@
+{
+  "id": 2727,
+  "name": "PETROBULL",
+  "slug": "petrobull",
+  "logo": "logos/petrobull.svg",
+  "models": [
+    {
+      "id": 6644,
+      "name": "Petrobull",
+      "slug": "petrobull"
+    }
+  ]
+}

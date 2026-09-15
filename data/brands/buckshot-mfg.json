@@ -1,0 +1,13 @@
+{
+  "id": 10728,
+  "name": "BUCKSHOT MFG",
+  "slug": "buckshot-mfg",
+  "logo": "logos/buckshot-mfg.svg",
+  "models": [
+    {
+      "id": 28172,
+      "name": "BUCKSHOT MFG",
+      "slug": "buckshot-mfg"
+    }
+  ]
+}

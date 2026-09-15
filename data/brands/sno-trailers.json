@@ -1,0 +1,13 @@
+{
+  "id": 11617,
+  "name": "SNO TRAILERS",
+  "slug": "sno-trailers",
+  "logo": "logos/sno-trailers.svg",
+  "models": [
+    {
+      "id": 30040,
+      "name": "Sno Trailers",
+      "slug": "sno-trailers"
+    }
+  ]
+}

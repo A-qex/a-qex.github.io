@@ -1,0 +1,13 @@
+{
+  "id": 2422,
+  "name": "NORMAN POWER SYSTEMS",
+  "slug": "norman-power-systems",
+  "logo": "logos/norman-power-systems.svg",
+  "models": [
+    {
+      "id": 6223,
+      "name": "Norman Power Systems",
+      "slug": "norman-power-systems"
+    }
+  ]
+}

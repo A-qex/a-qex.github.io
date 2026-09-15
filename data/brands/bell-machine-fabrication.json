@@ -1,0 +1,13 @@
+{
+  "id": 8730,
+  "name": "BELL MACHINE & FABRICATION",
+  "slug": "bell-machine-fabrication",
+  "logo": "logos/bell-machine-fabrication.svg",
+  "models": [
+    {
+      "id": 22822,
+      "name": "Bell Machine & Fabrication",
+      "slug": "bell-machine-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12807,
+  "name": "CORTERRA",
+  "slug": "corterra",
+  "logo": "logos/corterra.svg",
+  "models": [
+    {
+      "id": 32010,
+      "name": "Corterra",
+      "slug": "corterra"
+    }
+  ]
+}

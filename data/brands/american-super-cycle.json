@@ -1,0 +1,23 @@
+{
+  "id": 731,
+  "name": "AMERICAN SUPER CYCLE",
+  "slug": "american-super-cycle",
+  "logo": "logos/american-super-cycle.svg",
+  "models": [
+    {
+      "id": 3869,
+      "name": "Full Custom",
+      "slug": "full-custom"
+    },
+    {
+      "id": 3870,
+      "name": "Touring Bike",
+      "slug": "touring-bike"
+    },
+    {
+      "id": 3871,
+      "name": "Super Cycle",
+      "slug": "super-cycle"
+    }
+  ]
+}

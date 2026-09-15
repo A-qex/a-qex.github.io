@@ -1,0 +1,63 @@
+{
+  "id": 12227,
+  "name": "ADVENTURE",
+  "slug": "adventure",
+  "logo": "logos/adventure.svg",
+  "models": [
+    {
+      "id": 5400,
+      "name": "Kodiak Adventure Products",
+      "slug": "kodiak-adventure-products"
+    },
+    {
+      "id": 5898,
+      "name": "MADVENTURE CAMPING",
+      "slug": "madventure-camping"
+    },
+    {
+      "id": 8481,
+      "name": "Adventure Trailers",
+      "slug": "adventure-trailers"
+    },
+    {
+      "id": 17852,
+      "name": "PURDY ADVENTURE TEARDROP TRAILERS LLC",
+      "slug": "purdy-adventure-teardrop-trailers-llc"
+    },
+    {
+      "id": 20444,
+      "name": "Adventure Sports Products, Inc Trailer",
+      "slug": "adventure-sports-products-inc-trailer"
+    },
+    {
+      "id": 21008,
+      "name": "Cumberland Adventure Trailers, LLC",
+      "slug": "cumberland-adventure-trailers-llc"
+    },
+    {
+      "id": 25998,
+      "name": "Turtleback Adventure LLC",
+      "slug": "turtleback-adventure-llc"
+    },
+    {
+      "id": 30836,
+      "name": "GLADE TOP ADVENTURES",
+      "slug": "glade-top-adventures"
+    },
+    {
+      "id": 31870,
+      "name": "ADVENTURE",
+      "slug": "adventure"
+    },
+    {
+      "id": 31942,
+      "name": "ADVENTURE",
+      "slug": "adventure"
+    },
+    {
+      "id": 36625,
+      "name": "Lobo Adventure Trailers",
+      "slug": "lobo-adventure-trailers"
+    }
+  ]
+}

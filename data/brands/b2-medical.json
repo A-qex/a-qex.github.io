@@ -1,0 +1,13 @@
+{
+  "id": 14072,
+  "name": "B2 MEDICAL",
+  "slug": "b2-medical",
+  "logo": "logos/b2-medical.svg",
+  "models": [
+    {
+      "id": 37905,
+      "name": "B2 Medical",
+      "slug": "b2-medical"
+    }
+  ]
+}

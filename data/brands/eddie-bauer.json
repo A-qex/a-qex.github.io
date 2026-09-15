@@ -1,0 +1,18 @@
+{
+  "id": 12015,
+  "name": "EDDIE BAUER",
+  "slug": "eddie-bauer",
+  "logo": "logos/eddie-bauer.svg",
+  "models": [
+    {
+      "id": 31132,
+      "name": "Eddie Bauer",
+      "slug": "eddie-bauer"
+    },
+    {
+      "id": 32041,
+      "name": "Eddie Bauer",
+      "slug": "eddie-bauer"
+    }
+  ]
+}

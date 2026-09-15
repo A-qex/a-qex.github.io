@@ -1,0 +1,23 @@
+{
+  "id": 13262,
+  "name": "TCB",
+  "slug": "tcb",
+  "logo": "logos/tcb.svg",
+  "models": [
+    {
+      "id": 7408,
+      "name": "TCB Choppers",
+      "slug": "tcb-choppers"
+    },
+    {
+      "id": 35201,
+      "name": "Roller",
+      "slug": "roller"
+    },
+    {
+      "id": 35202,
+      "name": "Bunk",
+      "slug": "bunk"
+    }
+  ]
+}

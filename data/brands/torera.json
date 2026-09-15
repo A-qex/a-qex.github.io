@@ -1,0 +1,13 @@
+{
+  "id": 13563,
+  "name": "TORERA",
+  "slug": "torera",
+  "logo": "logos/torera.svg",
+  "models": [
+    {
+      "id": 36099,
+      "name": "Torera",
+      "slug": "torera"
+    }
+  ]
+}

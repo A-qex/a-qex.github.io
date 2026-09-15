@@ -1,0 +1,13 @@
+{
+  "id": 6633,
+  "name": "CUSITEC",
+  "slug": "cusitec",
+  "logo": "logos/cusitec.svg",
+  "models": [
+    {
+      "id": 17996,
+      "name": "Cusitec",
+      "slug": "cusitec"
+    }
+  ]
+}

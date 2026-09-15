@@ -1,0 +1,13 @@
+{
+  "id": 1376,
+  "name": "DOWELL SCHLUMBERGER INT'L",
+  "slug": "dowell-schlumberger-int-l",
+  "logo": "logos/dowell-schlumberger-int-l.svg",
+  "models": [
+    {
+      "id": 4723,
+      "name": "Dowell Schlumberger Int'l",
+      "slug": "dowell-schlumberger-int-l"
+    }
+  ]
+}

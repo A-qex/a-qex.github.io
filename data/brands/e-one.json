@@ -1,0 +1,18 @@
+{
+  "id": 511,
+  "name": "E-ONE",
+  "slug": "e-one",
+  "logo": "logos/e-one.svg",
+  "models": [
+    {
+      "id": 2151,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 2152,
+      "name": "Incomplete",
+      "slug": "incomplete"
+    }
+  ]
+}

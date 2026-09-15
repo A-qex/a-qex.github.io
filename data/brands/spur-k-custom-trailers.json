@@ -1,0 +1,13 @@
+{
+  "id": 2920,
+  "name": "SPUR K CUSTOM TRAILERS",
+  "slug": "spur-k-custom-trailers",
+  "logo": "logos/spur-k-custom-trailers.svg",
+  "models": [
+    {
+      "id": 6873,
+      "name": "Spur K Custom Trailers",
+      "slug": "spur-k-custom-trailers"
+    }
+  ]
+}

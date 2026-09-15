@@ -1,0 +1,13 @@
+{
+  "id": 5269,
+  "name": "ATOMIC ELECTRIC VEHICLES",
+  "slug": "atomic-electric-vehicles",
+  "logo": "logos/atomic-electric-vehicles.svg",
+  "models": [
+    {
+      "id": 13355,
+      "name": "Atomic Electric Vehicles",
+      "slug": "atomic-electric-vehicles"
+    }
+  ]
+}

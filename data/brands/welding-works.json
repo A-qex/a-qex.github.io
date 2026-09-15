@@ -1,0 +1,33 @@
+{
+  "id": 6752,
+  "name": "WELDING WORKS",
+  "slug": "welding-works",
+  "logo": "logos/welding-works.svg",
+  "models": [
+    {
+      "id": 3933,
+      "name": "Dennis Boggs Welding Works",
+      "slug": "dennis-boggs-welding-works"
+    },
+    {
+      "id": 4133,
+      "name": "Dentoni's Welding Works",
+      "slug": "dentoni-s-welding-works"
+    },
+    {
+      "id": 18170,
+      "name": "WELDING WORKS",
+      "slug": "welding-works"
+    },
+    {
+      "id": 23502,
+      "name": "Golden Eagle Trailer Manufacturing & Welding Works",
+      "slug": "golden-eagle-trailer-manufacturing-welding-works"
+    },
+    {
+      "id": 23698,
+      "name": "Worley Welding Works Inc.",
+      "slug": "worley-welding-works-inc"
+    }
+  ]
+}

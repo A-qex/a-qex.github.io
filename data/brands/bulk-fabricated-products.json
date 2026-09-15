@@ -1,0 +1,13 @@
+{
+  "id": 5525,
+  "name": "BULK FABRICATED PRODUCTS",
+  "slug": "bulk-fabricated-products",
+  "logo": "logos/bulk-fabricated-products.svg",
+  "models": [
+    {
+      "id": 14295,
+      "name": "BULK FABRICATED PRODUCTS",
+      "slug": "bulk-fabricated-products"
+    }
+  ]
+}

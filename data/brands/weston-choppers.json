@@ -1,0 +1,13 @@
+{
+  "id": 3805,
+  "name": "WESTON CHOPPERS",
+  "slug": "weston-choppers",
+  "logo": "logos/weston-choppers.svg",
+  "models": [
+    {
+      "id": 8297,
+      "name": "Weston Choppers",
+      "slug": "weston-choppers"
+    }
+  ]
+}

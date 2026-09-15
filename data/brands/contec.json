@@ -1,0 +1,18 @@
+{
+  "id": 8090,
+  "name": "CONTEC",
+  "slug": "contec",
+  "logo": "logos/contec.svg",
+  "models": [
+    {
+      "id": 20384,
+      "name": "Contech Manufacturing LLC Trailer",
+      "slug": "contech-manufacturing-llc-trailer"
+    },
+    {
+      "id": 21617,
+      "name": "ConTec Trailer",
+      "slug": "contec-trailer"
+    }
+  ]
+}

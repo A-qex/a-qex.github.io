@@ -1,0 +1,13 @@
+{
+  "id": 3129,
+  "name": "SUZHOU EAGLE ELECTRIC VEHICLE",
+  "slug": "suzhou-eagle-electric-vehicle",
+  "logo": "logos/suzhou-eagle-electric-vehicle.svg",
+  "models": [
+    {
+      "id": 7216,
+      "name": "Suzhou Eagle Electric Vehicle",
+      "slug": "suzhou-eagle-electric-vehicle"
+    }
+  ]
+}

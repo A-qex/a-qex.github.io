@@ -1,0 +1,13 @@
+{
+  "id": 10306,
+  "name": "EVA 406",
+  "slug": "eva-406",
+  "logo": "logos/eva-406.svg",
+  "models": [
+    {
+      "id": 27235,
+      "name": "EVA 406",
+      "slug": "eva-406"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": 525,
+  "name": "WORKHORSE",
+  "slug": "workhorse",
+  "logo": "logos/workhorse.svg",
+  "models": [
+    {
+      "id": 2641,
+      "name": "WA005",
+      "slug": "wa005"
+    },
+    {
+      "id": 2642,
+      "name": "WA002",
+      "slug": "wa002"
+    },
+    {
+      "id": 2743,
+      "name": "W24",
+      "slug": "w24"
+    },
+    {
+      "id": 2744,
+      "name": "W42",
+      "slug": "w42"
+    },
+    {
+      "id": 2745,
+      "name": "W18",
+      "slug": "w18"
+    },
+    {
+      "id": 2746,
+      "name": "W62",
+      "slug": "w62"
+    },
+    {
+      "id": 2747,
+      "name": "LF72",
+      "slug": "lf72"
+    },
+    {
+      "id": 2748,
+      "name": "W22",
+      "slug": "w22"
+    },
+    {
+      "id": 2749,
+      "name": "3/4 Ton Nominal",
+      "slug": "3-4-ton-nominal"
+    },
+    {
+      "id": 2750,
+      "name": "1 Ton Nominal",
+      "slug": "1-ton-nominal"
+    },
+    {
+      "id": 2751,
+      "name": "P42",
+      "slug": "p42"
+    },
+    {
+      "id": 2752,
+      "name": "P32",
+      "slug": "p32"
+    },
+    {
+      "id": 2753,
+      "name": "W52",
+      "slug": "w52"
+    },
+    {
+      "id": 2754,
+      "name": "W82",
+      "slug": "w82"
+    },
+    {
+      "id": 2755,
+      "name": "R20",
+      "slug": "r20"
+    },
+    {
+      "id": 2756,
+      "name": "RE21",
+      "slug": "re21"
+    },
+    {
+      "id": 2757,
+      "name": "FE20",
+      "slug": "fe20"
+    },
+    {
+      "id": 2758,
+      "name": "R26",
+      "slug": "r26"
+    },
+    {
+      "id": 2945,
+      "name": "WA012",
+      "slug": "wa012"
+    },
+    {
+      "id": 3299,
+      "name": "Workhorse Industries of Texas",
+      "slug": "workhorse-industries-of-texas"
+    },
+    {
+      "id": 14315,
+      "name": "Workhorse Utility Trailers",
+      "slug": "workhorse-utility-trailers"
+    },
+    {
+      "id": 16312,
+      "name": "E-GEN Plug In Hybrid",
+      "slug": "e-gen-plug-in-hybrid"
+    },
+    {
+      "id": 16313,
+      "name": "E-100 All Electric",
+      "slug": "e-100-all-electric"
+    },
+    {
+      "id": 30373,
+      "name": "WORKHORSE TRAILERS LLC",
+      "slug": "workhorse-trailers-llc"
+    },
+    {
+      "id": 31091,
+      "name": "W3",
+      "slug": "w3"
+    },
+    {
+      "id": 31092,
+      "name": "W4",
+      "slug": "w4"
+    },
+    {
+      "id": 31093,
+      "name": "W5",
+      "slug": "w5"
+    },
+    {
+      "id": 31094,
+      "name": "W6",
+      "slug": "w6"
+    },
+    {
+      "id": 31095,
+      "name": "Electric Drive Chassis",
+      "slug": "electric-drive-chassis"
+    },
+    {
+      "id": 32543,
+      "name": "W56",
+      "slug": "w56"
+    },
+    {
+      "id": 32544,
+      "name": "W56HD",
+      "slug": "w56hd"
+    },
+    {
+      "id": 32547,
+      "name": "W56CC",
+      "slug": "w56cc"
+    },
+    {
+      "id": 32548,
+      "name": "W56HDCC",
+      "slug": "w56hdcc"
+    },
+    {
+      "id": 32549,
+      "name": "W56SC",
+      "slug": "w56sc"
+    },
+    {
+      "id": 32550,
+      "name": "W56HDSC",
+      "slug": "w56hdsc"
+    }
+  ]
+}

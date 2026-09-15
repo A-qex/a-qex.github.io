@@ -1,0 +1,13 @@
+{
+  "id": 7932,
+  "name": "ALLEN BOAT COMPANY",
+  "slug": "allen-boat-company",
+  "logo": "logos/allen-boat-company.svg",
+  "models": [
+    {
+      "id": 21202,
+      "name": "Allen Boat Company Trailer",
+      "slug": "allen-boat-company-trailer"
+    }
+  ]
+}

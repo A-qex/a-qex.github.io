@@ -1,0 +1,38 @@
+{
+  "id": 1077,
+  "name": "DAEWOO",
+  "slug": "daewoo",
+  "logo": "logos/daewoo.svg",
+  "models": [
+    {
+      "id": 14902,
+      "name": "LANOS",
+      "slug": "lanos"
+    },
+    {
+      "id": 14903,
+      "name": "NUBIRA",
+      "slug": "nubira"
+    },
+    {
+      "id": 14904,
+      "name": "LEGANZA",
+      "slug": "leganza"
+    },
+    {
+      "id": 23793,
+      "name": "Laganza V-car",
+      "slug": "laganza-v-car"
+    },
+    {
+      "id": 23794,
+      "name": "Leganza V-200 & variants/derivatives",
+      "slug": "leganza-v-200-variants-derivatives"
+    },
+    {
+      "id": 26519,
+      "name": "G2X",
+      "slug": "g2x"
+    }
+  ]
+}

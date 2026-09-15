@@ -1,0 +1,13 @@
+{
+  "id": 664,
+  "name": "D & D TRAILERS & EQUIPMENT",
+  "slug": "d-d-trailers-equipment",
+  "logo": "logos/d-d-trailers-equipment.svg",
+  "models": [
+    {
+      "id": 3740,
+      "name": "D & D Trailers & Equipment",
+      "slug": "d-d-trailers-equipment"
+    }
+  ]
+}

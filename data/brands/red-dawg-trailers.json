@@ -1,0 +1,13 @@
+{
+  "id": 7590,
+  "name": "RED DAWG TRAILERS",
+  "slug": "red-dawg-trailers",
+  "logo": "logos/red-dawg-trailers.svg",
+  "models": [
+    {
+      "id": 20531,
+      "name": "Red Dawg Trailers",
+      "slug": "red-dawg-trailers"
+    }
+  ]
+}

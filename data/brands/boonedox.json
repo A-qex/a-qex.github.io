@@ -1,0 +1,13 @@
+{
+  "id": 11258,
+  "name": "BOONEDOX",
+  "slug": "boonedox",
+  "logo": "logos/boonedox.svg",
+  "models": [
+    {
+      "id": 29288,
+      "name": "Boonedox",
+      "slug": "boonedox"
+    }
+  ]
+}

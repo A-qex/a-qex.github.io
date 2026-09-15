@@ -1,0 +1,13 @@
+{
+  "id": 7169,
+  "name": "DEPENDABLE TRAILER",
+  "slug": "dependable-trailer",
+  "logo": "logos/dependable-trailer.svg",
+  "models": [
+    {
+      "id": 19258,
+      "name": "Dependable Trailer",
+      "slug": "dependable-trailer"
+    }
+  ]
+}

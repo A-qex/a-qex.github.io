@@ -1,0 +1,13 @@
+{
+  "id": 1460,
+  "name": "BONNELL INDUSTRIES",
+  "slug": "bonnell-industries",
+  "logo": "logos/bonnell-industries.svg",
+  "models": [
+    {
+      "id": 5671,
+      "name": "Bonnell Industries",
+      "slug": "bonnell-industries"
+    }
+  ]
+}

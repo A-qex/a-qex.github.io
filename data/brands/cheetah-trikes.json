@@ -1,0 +1,13 @@
+{
+  "id": 1833,
+  "name": "CHEETAH TRIKES",
+  "slug": "cheetah-trikes",
+  "logo": "logos/cheetah-trikes.svg",
+  "models": [
+    {
+      "id": 5317,
+      "name": "Cheetah Trikes",
+      "slug": "cheetah-trikes"
+    }
+  ]
+}

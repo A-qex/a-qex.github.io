@@ -1,0 +1,13 @@
+{
+  "id": 13706,
+  "name": "CALI CONCESSION TRAILERS",
+  "slug": "cali-concession-trailers",
+  "logo": "logos/cali-concession-trailers.svg",
+  "models": [
+    {
+      "id": 36595,
+      "name": "Cali Concession Trailers",
+      "slug": "cali-concession-trailers"
+    }
+  ]
+}

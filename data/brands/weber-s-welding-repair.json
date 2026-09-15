@@ -1,0 +1,13 @@
+{
+  "id": 8110,
+  "name": "WEBER'S WELDING & REPAIR",
+  "slug": "weber-s-welding-repair",
+  "logo": "logos/weber-s-welding-repair.svg",
+  "models": [
+    {
+      "id": 21645,
+      "name": "Weber's Welding & Repair",
+      "slug": "weber-s-welding-repair"
+    }
+  ]
+}

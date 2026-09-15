@@ -1,0 +1,13 @@
+{
+  "id": 3241,
+  "name": "TANK SPORTS",
+  "slug": "tank-sports",
+  "logo": "logos/tank-sports.svg",
+  "models": [
+    {
+      "id": 7376,
+      "name": "Tank Sports",
+      "slug": "tank-sports"
+    }
+  ]
+}

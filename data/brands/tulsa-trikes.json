@@ -1,0 +1,13 @@
+{
+  "id": 4418,
+  "name": "TULSA TRIKES",
+  "slug": "tulsa-trikes",
+  "logo": "logos/tulsa-trikes.svg",
+  "models": [
+    {
+      "id": 9251,
+      "name": "Tulsa Trikes",
+      "slug": "tulsa-trikes"
+    }
+  ]
+}

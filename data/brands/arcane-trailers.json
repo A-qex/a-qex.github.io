@@ -1,0 +1,13 @@
+{
+  "id": 12886,
+  "name": "ARCANE TRAILERS",
+  "slug": "arcane-trailers",
+  "logo": "logos/arcane-trailers.svg",
+  "models": [
+    {
+      "id": 33861,
+      "name": "ARCANE TRAILERS",
+      "slug": "arcane-trailers"
+    }
+  ]
+}

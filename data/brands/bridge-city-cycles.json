@@ -1,0 +1,28 @@
+{
+  "id": 1630,
+  "name": "BRIDGE CITY CYCLES",
+  "slug": "bridge-city-cycles",
+  "logo": "logos/bridge-city-cycles.svg",
+  "models": [
+    {
+      "id": 26741,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 26742,
+      "name": "Tour",
+      "slug": "tour"
+    },
+    {
+      "id": 26743,
+      "name": "Vintage",
+      "slug": "vintage"
+    },
+    {
+      "id": 26744,
+      "name": "Sport",
+      "slug": "sport"
+    }
+  ]
+}

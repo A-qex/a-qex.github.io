@@ -1,0 +1,13 @@
+{
+  "id": 3045,
+  "name": "PRECISION EQUIPMENT MANUFACTURING",
+  "slug": "precision-equipment-manufacturing",
+  "logo": "logos/precision-equipment-manufacturing.svg",
+  "models": [
+    {
+      "id": 7067,
+      "name": "Precision Equipment Manufacturing",
+      "slug": "precision-equipment-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13867,
+  "name": "BIGFOOT DRILLING",
+  "slug": "bigfoot-drilling",
+  "logo": "logos/bigfoot-drilling.svg",
+  "models": [
+    {
+      "id": 37237,
+      "name": "BigFoot Drilling",
+      "slug": "bigfoot-drilling"
+    }
+  ]
+}

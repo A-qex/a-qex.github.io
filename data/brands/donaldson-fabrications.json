@@ -1,0 +1,13 @@
+{
+  "id": 5165,
+  "name": "DONALDSON FABRICATIONS",
+  "slug": "donaldson-fabrications",
+  "logo": "logos/donaldson-fabrications.svg",
+  "models": [
+    {
+      "id": 13000,
+      "name": "Donaldson Fabrications",
+      "slug": "donaldson-fabrications"
+    }
+  ]
+}

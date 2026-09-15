@@ -1,0 +1,13 @@
+{
+  "id": 8212,
+  "name": "SOLAR GUIDE",
+  "slug": "solar-guide",
+  "logo": "logos/solar-guide.svg",
+  "models": [
+    {
+      "id": 21887,
+      "name": "Model 100/200",
+      "slug": "model-100-200"
+    }
+  ]
+}

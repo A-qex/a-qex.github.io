@@ -1,0 +1,13 @@
+{
+  "id": 6359,
+  "name": "TONKAWA TRAILERS & STEEL FABRICATORS",
+  "slug": "tonkawa-trailers-steel-fabricators",
+  "logo": "logos/tonkawa-trailers-steel-fabricators.svg",
+  "models": [
+    {
+      "id": 17590,
+      "name": "Tonkawa Trailers & Steel Fabricators",
+      "slug": "tonkawa-trailers-steel-fabricators"
+    }
+  ]
+}

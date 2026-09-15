@@ -1,0 +1,13 @@
+{
+  "id": 1087,
+  "name": "BUCKEYE FIRE",
+  "slug": "buckeye-fire",
+  "logo": "logos/buckeye-fire.svg",
+  "models": [
+    {
+      "id": 4368,
+      "name": "Buckeye Fire",
+      "slug": "buckeye-fire"
+    }
+  ]
+}

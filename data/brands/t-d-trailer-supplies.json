@@ -1,0 +1,13 @@
+{
+  "id": 4801,
+  "name": "T&D TRAILER SUPPLIES",
+  "slug": "t-d-trailer-supplies",
+  "logo": "logos/t-d-trailer-supplies.svg",
+  "models": [
+    {
+      "id": 10582,
+      "name": "T&D Trailer Supplies",
+      "slug": "t-d-trailer-supplies"
+    }
+  ]
+}

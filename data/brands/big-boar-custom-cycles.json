@@ -1,0 +1,13 @@
+{
+  "id": 3930,
+  "name": "BIG BOAR CUSTOM CYCLES",
+  "slug": "big-boar-custom-cycles",
+  "logo": "logos/big-boar-custom-cycles.svg",
+  "models": [
+    {
+      "id": 8559,
+      "name": "Big Boar Custom Cycles Inc.",
+      "slug": "big-boar-custom-cycles-inc"
+    }
+  ]
+}

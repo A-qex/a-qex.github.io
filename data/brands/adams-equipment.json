@@ -1,0 +1,13 @@
+{
+  "id": 8157,
+  "name": "ADAMS EQUIPMENT",
+  "slug": "adams-equipment",
+  "logo": "logos/adams-equipment.svg",
+  "models": [
+    {
+      "id": 21799,
+      "name": "Adams Equipment Trailer",
+      "slug": "adams-equipment-trailer"
+    }
+  ]
+}

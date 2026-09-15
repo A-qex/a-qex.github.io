@@ -1,0 +1,13 @@
+{
+  "id": 13857,
+  "name": "TELSTAR",
+  "slug": "telstar",
+  "logo": "logos/telstar.svg",
+  "models": [
+    {
+      "id": 37208,
+      "name": "Telstar",
+      "slug": "telstar"
+    }
+  ]
+}

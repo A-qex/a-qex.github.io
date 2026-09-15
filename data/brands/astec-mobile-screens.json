@@ -1,0 +1,13 @@
+{
+  "id": 1199,
+  "name": "ASTEC MOBILE SCREENS",
+  "slug": "astec-mobile-screens",
+  "logo": "logos/astec-mobile-screens.svg",
+  "models": [
+    {
+      "id": 4526,
+      "name": "Astec Mobile Screens",
+      "slug": "astec-mobile-screens"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13321,
+  "name": "ATOMIC TRAILERS",
+  "slug": "atomic-trailers",
+  "logo": "logos/atomic-trailers.svg",
+  "models": [
+    {
+      "id": 35314,
+      "name": "Atomic Trailers",
+      "slug": "atomic-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7654,
+  "name": "REVOLUTION CYCLE COMPANY",
+  "slug": "revolution-cycle-company",
+  "logo": "logos/revolution-cycle-company.svg",
+  "models": [
+    {
+      "id": 20619,
+      "name": "Revolution Cycle Company",
+      "slug": "revolution-cycle-company"
+    }
+  ]
+}

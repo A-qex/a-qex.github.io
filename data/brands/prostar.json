@@ -1,0 +1,13 @@
+{
+  "id": 2547,
+  "name": "PROSTAR",
+  "slug": "prostar",
+  "logo": "logos/prostar.svg",
+  "models": [
+    {
+      "id": 6379,
+      "name": "Prostar",
+      "slug": "prostar"
+    }
+  ]
+}

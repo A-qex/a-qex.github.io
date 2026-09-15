@@ -1,0 +1,13 @@
+{
+  "id": 9120,
+  "name": "PAUL MANUFACTURING",
+  "slug": "paul-manufacturing",
+  "logo": "logos/paul-manufacturing.svg",
+  "models": [
+    {
+      "id": 23353,
+      "name": "Paul Manufacturing",
+      "slug": "paul-manufacturing"
+    }
+  ]
+}

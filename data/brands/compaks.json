@@ -1,0 +1,38 @@
+{
+  "id": 5423,
+  "name": "COMPAKS",
+  "slug": "compaks",
+  "logo": "logos/compaks.svg",
+  "models": [
+    {
+      "id": 14004,
+      "name": "Compaks",
+      "slug": "compaks"
+    },
+    {
+      "id": 28674,
+      "name": "Dweller",
+      "slug": "dweller"
+    },
+    {
+      "id": 28678,
+      "name": "Graveler",
+      "slug": "graveler"
+    },
+    {
+      "id": 28682,
+      "name": "Graveler XT",
+      "slug": "graveler-xt"
+    },
+    {
+      "id": 28686,
+      "name": "Summit",
+      "slug": "summit"
+    },
+    {
+      "id": 28690,
+      "name": "UEV",
+      "slug": "uev"
+    }
+  ]
+}

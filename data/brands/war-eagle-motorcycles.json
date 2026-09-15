@@ -1,0 +1,13 @@
+{
+  "id": 3539,
+  "name": "WAR EAGLE MOTORCYCLES",
+  "slug": "war-eagle-motorcycles",
+  "logo": "logos/war-eagle-motorcycles.svg",
+  "models": [
+    {
+      "id": 7879,
+      "name": "War Eagle Motorcycles",
+      "slug": "war-eagle-motorcycles"
+    }
+  ]
+}

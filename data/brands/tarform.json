@@ -1,0 +1,38 @@
+{
+  "id": 10164,
+  "name": "TARFORM",
+  "slug": "tarform",
+  "logo": "logos/tarform.svg",
+  "models": [
+    {
+      "id": 24720,
+      "name": "TARFORM INC.",
+      "slug": "tarform-inc"
+    },
+    {
+      "id": 26421,
+      "name": "Founder",
+      "slug": "founder"
+    },
+    {
+      "id": 26448,
+      "name": "Saturn",
+      "slug": "saturn"
+    },
+    {
+      "id": 26449,
+      "name": "FounderP",
+      "slug": "founderp"
+    },
+    {
+      "id": 29055,
+      "name": "Luna",
+      "slug": "luna"
+    },
+    {
+      "id": 37943,
+      "name": "Vera",
+      "slug": "vera"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4569,
+  "name": "ARMADILLO CAMPER KITS",
+  "slug": "armadillo-camper-kits",
+  "logo": "logos/armadillo-camper-kits.svg",
+  "models": [
+    {
+      "id": 9665,
+      "name": "Armadillo Camper Kits, Inc.",
+      "slug": "armadillo-camper-kits-inc"
+    }
+  ]
+}

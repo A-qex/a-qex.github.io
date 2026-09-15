@@ -1,0 +1,38 @@
+{
+  "id": 13592,
+  "name": "B MOTOBI",
+  "slug": "b-motobi",
+  "logo": "logos/b-motobi.svg",
+  "models": [
+    {
+      "id": 36154,
+      "name": "SRT",
+      "slug": "srt"
+    },
+    {
+      "id": 36156,
+      "name": "Fort",
+      "slug": "fort"
+    },
+    {
+      "id": 36164,
+      "name": "ATR",
+      "slug": "atr"
+    },
+    {
+      "id": 36166,
+      "name": "SRV",
+      "slug": "srv"
+    },
+    {
+      "id": 36168,
+      "name": "SRK",
+      "slug": "srk"
+    },
+    {
+      "id": 36170,
+      "name": "SVT",
+      "slug": "svt"
+    }
+  ]
+}

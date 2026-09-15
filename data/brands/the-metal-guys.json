@@ -1,0 +1,13 @@
+{
+  "id": 11379,
+  "name": "THE METAL GUYS",
+  "slug": "the-metal-guys",
+  "logo": "logos/the-metal-guys.svg",
+  "models": [
+    {
+      "id": 29490,
+      "name": "TMG",
+      "slug": "tmg"
+    }
+  ]
+}

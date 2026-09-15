@@ -1,0 +1,13 @@
+{
+  "id": 3634,
+  "name": "TMC, INC",
+  "slug": "tmc-inc",
+  "logo": "logos/tmc-inc.svg",
+  "models": [
+    {
+      "id": 8017,
+      "name": "TMC",
+      "slug": "tmc"
+    }
+  ]
+}

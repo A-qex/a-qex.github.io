@@ -1,0 +1,18 @@
+{
+  "id": 8349,
+  "name": "TAILGATOR TRAILERS",
+  "slug": "tailgator-trailers",
+  "logo": "logos/tailgator-trailers.svg",
+  "models": [
+    {
+      "id": 22173,
+      "name": "TailGator Trailers",
+      "slug": "tailgator-trailers"
+    },
+    {
+      "id": 22931,
+      "name": "Mobility Solutions LLC dba TailGator Trailers",
+      "slug": "mobility-solutions-llc-dba-tailgator-trailers"
+    }
+  ]
+}

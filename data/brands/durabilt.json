@@ -1,0 +1,13 @@
+{
+  "id": 5577,
+  "name": "DURABILT",
+  "slug": "durabilt",
+  "logo": "logos/durabilt.svg",
+  "models": [
+    {
+      "id": 14405,
+      "name": "CUERO TRAILER MFG. INC",
+      "slug": "cuero-trailer-mfg-inc"
+    }
+  ]
+}

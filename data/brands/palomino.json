@@ -1,0 +1,13 @@
+{
+  "id": 2604,
+  "name": "PALOMINO",
+  "slug": "palomino",
+  "logo": "logos/palomino.svg",
+  "models": [
+    {
+      "id": 6445,
+      "name": "Palomino Trailer",
+      "slug": "palomino-trailer"
+    }
+  ]
+}

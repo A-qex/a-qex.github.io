@@ -1,0 +1,13 @@
+{
+  "id": 6246,
+  "name": "ROCKING CHAIR MANUFACTURING",
+  "slug": "rocking-chair-manufacturing",
+  "logo": "logos/rocking-chair-manufacturing.svg",
+  "models": [
+    {
+      "id": 17322,
+      "name": "Rocking Chair Manufacturing",
+      "slug": "rocking-chair-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4444,
+  "name": "WOLFE ELECTRIC",
+  "slug": "wolfe-electric",
+  "logo": "logos/wolfe-electric.svg",
+  "models": [
+    {
+      "id": 9276,
+      "name": "Wolfe Electric",
+      "slug": "wolfe-electric"
+    }
+  ]
+}

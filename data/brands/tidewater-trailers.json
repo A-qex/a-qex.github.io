@@ -1,0 +1,13 @@
+{
+  "id": 3471,
+  "name": "TIDEWATER TRAILERS",
+  "slug": "tidewater-trailers",
+  "logo": "logos/tidewater-trailers.svg",
+  "models": [
+    {
+      "id": 7764,
+      "name": "Tidewater Trailers",
+      "slug": "tidewater-trailers"
+    }
+  ]
+}

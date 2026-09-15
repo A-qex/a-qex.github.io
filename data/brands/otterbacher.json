@@ -1,0 +1,13 @@
+{
+  "id": 5599,
+  "name": "OTTERBACHER",
+  "slug": "otterbacher",
+  "logo": "logos/otterbacher.svg",
+  "models": [
+    {
+      "id": 14514,
+      "name": "Otterbacher Trailer",
+      "slug": "otterbacher-trailer"
+    }
+  ]
+}

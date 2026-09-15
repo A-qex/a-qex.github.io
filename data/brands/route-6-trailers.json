@@ -1,0 +1,13 @@
+{
+  "id": 3126,
+  "name": "ROUTE 6 TRAILERS",
+  "slug": "route-6-trailers",
+  "logo": "logos/route-6-trailers.svg",
+  "models": [
+    {
+      "id": 7211,
+      "name": "Route 6 Trailers",
+      "slug": "route-6-trailers"
+    }
+  ]
+}

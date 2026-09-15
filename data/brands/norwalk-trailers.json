@@ -1,0 +1,13 @@
+{
+  "id": 2366,
+  "name": "NORWALK TRAILERS",
+  "slug": "norwalk-trailers",
+  "logo": "logos/norwalk-trailers.svg",
+  "models": [
+    {
+      "id": 6143,
+      "name": "Norwalk Trailer",
+      "slug": "norwalk-trailer"
+    }
+  ]
+}

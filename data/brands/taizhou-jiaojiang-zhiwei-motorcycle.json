@@ -1,0 +1,43 @@
+{
+  "id": 3220,
+  "name": "TAIZHOU JIAOJIANG ZHIWEI MOTORCYCLE",
+  "slug": "taizhou-jiaojiang-zhiwei-motorcycle",
+  "logo": "logos/taizhou-jiaojiang-zhiwei-motorcycle.svg",
+  "models": [
+    {
+      "id": 7324,
+      "name": "Azteca",
+      "slug": "azteca"
+    },
+    {
+      "id": 7325,
+      "name": "Stallion",
+      "slug": "stallion"
+    },
+    {
+      "id": 7326,
+      "name": "Fox",
+      "slug": "fox"
+    },
+    {
+      "id": 7327,
+      "name": "Spree",
+      "slug": "spree"
+    },
+    {
+      "id": 7328,
+      "name": "Dart",
+      "slug": "dart"
+    },
+    {
+      "id": 7329,
+      "name": "Rabbit",
+      "slug": "rabbit"
+    },
+    {
+      "id": 7330,
+      "name": "Taizhou Jiaojiang Zhiwei Motorcycle",
+      "slug": "taizhou-jiaojiang-zhiwei-motorcycle"
+    }
+  ]
+}

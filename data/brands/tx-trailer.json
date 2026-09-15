@@ -1,0 +1,18 @@
+{
+  "id": 11694,
+  "name": "TX TRAILER",
+  "slug": "tx-trailer",
+  "logo": "logos/tx-trailer.svg",
+  "models": [
+    {
+      "id": 30241,
+      "name": "TX Trailer",
+      "slug": "tx-trailer"
+    },
+    {
+      "id": 38505,
+      "name": "TX Trailers Operations",
+      "slug": "tx-trailers-operations"
+    }
+  ]
+}

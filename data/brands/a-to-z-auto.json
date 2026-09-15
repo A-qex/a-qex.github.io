@@ -1,0 +1,13 @@
+{
+  "id": 631,
+  "name": "A TO Z AUTO",
+  "slug": "a-to-z-auto",
+  "logo": "logos/a-to-z-auto.svg",
+  "models": [
+    {
+      "id": 3686,
+      "name": "A to Z Auto",
+      "slug": "a-to-z-auto"
+    }
+  ]
+}

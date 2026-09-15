@@ -1,0 +1,13 @@
+{
+  "id": 9852,
+  "name": "VAGABOND",
+  "slug": "vagabond",
+  "logo": "logos/vagabond.svg",
+  "models": [
+    {
+      "id": 25362,
+      "name": "Vagabond",
+      "slug": "vagabond"
+    }
+  ]
+}

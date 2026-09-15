@@ -1,0 +1,13 @@
+{
+  "id": 4859,
+  "name": "REVOLOGY",
+  "slug": "revology",
+  "logo": "logos/revology.svg",
+  "models": [
+    {
+      "id": 11160,
+      "name": "M6466",
+      "slug": "m6466"
+    }
+  ]
+}

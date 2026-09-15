@@ -1,0 +1,13 @@
+{
+  "id": 3419,
+  "name": "SSINSTER CHOPPERS",
+  "slug": "ssinster-choppers",
+  "logo": "logos/ssinster-choppers.svg",
+  "models": [
+    {
+      "id": 7705,
+      "name": "Ssinster Choppers",
+      "slug": "ssinster-choppers"
+    }
+  ]
+}

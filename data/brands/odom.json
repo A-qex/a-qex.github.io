@@ -1,0 +1,18 @@
+{
+  "id": 5860,
+  "name": "ODOM",
+  "slug": "odom",
+  "logo": "logos/odom.svg",
+  "models": [
+    {
+      "id": 15298,
+      "name": "Odom Trailer",
+      "slug": "odom-trailer"
+    },
+    {
+      "id": 15300,
+      "name": "Odom's Manufacturers",
+      "slug": "odom-s-manufacturers"
+    }
+  ]
+}

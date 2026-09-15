@@ -1,0 +1,13 @@
+{
+  "id": 10046,
+  "name": "COWTOWN TRAILERS AND TIRES",
+  "slug": "cowtown-trailers-and-tires",
+  "logo": "logos/cowtown-trailers-and-tires.svg",
+  "models": [
+    {
+      "id": 25934,
+      "name": "Cowtown Trailers and Tires",
+      "slug": "cowtown-trailers-and-tires"
+    }
+  ]
+}

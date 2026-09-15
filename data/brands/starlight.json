@@ -1,0 +1,13 @@
+{
+  "id": 5858,
+  "name": "STARLIGHT",
+  "slug": "starlight",
+  "logo": "logos/starlight.svg",
+  "models": [
+    {
+      "id": 15296,
+      "name": "Starlight Trailer",
+      "slug": "starlight-trailer"
+    }
+  ]
+}

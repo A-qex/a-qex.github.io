@@ -1,0 +1,133 @@
+{
+  "id": 6040,
+  "name": "ELITE",
+  "slug": "elite",
+  "logo": "logos/elite.svg",
+  "models": [
+    {
+      "id": 4348,
+      "name": "Elite Equipment",
+      "slug": "elite-equipment"
+    },
+    {
+      "id": 4356,
+      "name": "Elite Tool",
+      "slug": "elite-tool"
+    },
+    {
+      "id": 4366,
+      "name": "Elite Trailer Manufacturing",
+      "slug": "elite-trailer-manufacturing"
+    },
+    {
+      "id": 4371,
+      "name": "Elite Trailers",
+      "slug": "elite-trailers"
+    },
+    {
+      "id": 7392,
+      "name": "TareLite Trailer",
+      "slug": "tarelite-trailer"
+    },
+    {
+      "id": 7808,
+      "name": "Cubelite",
+      "slug": "cubelite"
+    },
+    {
+      "id": 8820,
+      "name": "Elite Custom Trailers",
+      "slug": "elite-custom-trailers"
+    },
+    {
+      "id": 9937,
+      "name": "Elite Cart",
+      "slug": "elite-cart"
+    },
+    {
+      "id": 12240,
+      "name": "Elite Custom Trailer,LLC",
+      "slug": "elite-custom-trailer-llc"
+    },
+    {
+      "id": 15818,
+      "name": "Elite Trailers",
+      "slug": "elite-trailers"
+    },
+    {
+      "id": 19455,
+      "name": "ELITE TRAILERS, INC",
+      "slug": "elite-trailers-inc"
+    },
+    {
+      "id": 20578,
+      "name": "Elite Cottages",
+      "slug": "elite-cottages"
+    },
+    {
+      "id": 22541,
+      "name": "Elite Specialty Trailers, LLC",
+      "slug": "elite-specialty-trailers-llc"
+    },
+    {
+      "id": 27259,
+      "name": "Elite Industries",
+      "slug": "elite-industries"
+    },
+    {
+      "id": 28222,
+      "name": "Elite LSV",
+      "slug": "elite-lsv"
+    },
+    {
+      "id": 29073,
+      "name": "ELITE AIRBOAT COMPANY",
+      "slug": "elite-airboat-company"
+    },
+    {
+      "id": 29446,
+      "name": "Elite Cargo Trailers",
+      "slug": "elite-cargo-trailers"
+    },
+    {
+      "id": 29649,
+      "name": "Elite",
+      "slug": "elite"
+    },
+    {
+      "id": 30261,
+      "name": "EV2",
+      "slug": "ev2"
+    },
+    {
+      "id": 30262,
+      "name": "EV4",
+      "slug": "ev4"
+    },
+    {
+      "id": 30263,
+      "name": "EV6",
+      "slug": "ev6"
+    },
+    {
+      "id": 30723,
+      "name": "Elite Retreat Homes",
+      "slug": "elite-retreat-homes"
+    },
+    {
+      "id": 33529,
+      "name": "Western Elite",
+      "slug": "western-elite"
+    },
+    {
+      "id": 34855,
+      "name": "ELITE WELDING & FABRICATION",
+      "slug": "elite-welding-fabrication"
+    },
+    {
+      "id": 37946,
+      "name": "Elite",
+      "slug": "elite"
+    }
+  ]
+}

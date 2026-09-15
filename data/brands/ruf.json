@@ -1,0 +1,43 @@
+{
+  "id": 12550,
+  "name": "RUF",
+  "slug": "ruf",
+  "logo": "logos/ruf.svg",
+  "models": [
+    {
+      "id": 7225,
+      "name": "Ruff & Tuff Electric Vehicles",
+      "slug": "ruff-tuff-electric-vehicles"
+    },
+    {
+      "id": 7236,
+      "name": "Ruffneck Custom Trailers",
+      "slug": "ruffneck-custom-trailers"
+    },
+    {
+      "id": 17634,
+      "name": "RUFFNECK TRAILER COMPANY, INC.",
+      "slug": "ruffneck-trailer-company-inc"
+    },
+    {
+      "id": 32842,
+      "name": "SCR / R Spyder / Speedster",
+      "slug": "scr-r-spyder-speedster"
+    },
+    {
+      "id": 32843,
+      "name": "CTR1",
+      "slug": "ctr1"
+    },
+    {
+      "id": 32844,
+      "name": "CTR Anniversary / CTR2 / Turbo R / BTR / RCT",
+      "slug": "ctr-anniversary-ctr2-turbo-r-btr-rct"
+    },
+    {
+      "id": 32845,
+      "name": "CTR3 / RtR / Rt12",
+      "slug": "ctr3-rtr-rt12"
+    }
+  ]
+}

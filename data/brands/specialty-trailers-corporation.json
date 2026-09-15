@@ -1,0 +1,43 @@
+{
+  "id": 7789,
+  "name": "SPECIALTY TRAILERS CORPORATION",
+  "slug": "specialty-trailers-corporation",
+  "logo": "logos/specialty-trailers-corporation.svg",
+  "models": [
+    {
+      "id": 20907,
+      "name": "Line Up",
+      "slug": "line-up"
+    },
+    {
+      "id": 20908,
+      "name": "Cargo",
+      "slug": "cargo"
+    },
+    {
+      "id": 20909,
+      "name": "Center",
+      "slug": "center"
+    },
+    {
+      "id": 20910,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 20911,
+      "name": "Racecar",
+      "slug": "racecar"
+    },
+    {
+      "id": 20912,
+      "name": "Horse",
+      "slug": "horse"
+    },
+    {
+      "id": 20913,
+      "name": "Special",
+      "slug": "special"
+    }
+  ]
+}

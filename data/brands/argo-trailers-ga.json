@@ -1,0 +1,13 @@
+{
+  "id": 11461,
+  "name": "ARGO TRAILERS GA",
+  "slug": "argo-trailers-ga",
+  "logo": "logos/argo-trailers-ga.svg",
+  "models": [
+    {
+      "id": 29646,
+      "name": "Argo Trailers GA",
+      "slug": "argo-trailers-ga"
+    }
+  ]
+}

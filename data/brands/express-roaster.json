@@ -1,0 +1,13 @@
+{
+  "id": 8483,
+  "name": "EXPRESS ROASTER",
+  "slug": "express-roaster",
+  "logo": "logos/express-roaster.svg",
+  "models": [
+    {
+      "id": 22416,
+      "name": "Express Roaster",
+      "slug": "express-roaster"
+    }
+  ]
+}

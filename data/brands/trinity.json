@@ -1,0 +1,78 @@
+{
+  "id": 12169,
+  "name": "TRINITY",
+  "slug": "trinity",
+  "logo": "logos/trinity.svg",
+  "models": [
+    {
+      "id": 7903,
+      "name": "TRINITY TRAILER MFG., INC.",
+      "slug": "trinity-trailer-mfg-inc"
+    },
+    {
+      "id": 7965,
+      "name": "Replica",
+      "slug": "replica"
+    },
+    {
+      "id": 7966,
+      "name": "Faith",
+      "slug": "faith"
+    },
+    {
+      "id": 7967,
+      "name": "Protorype",
+      "slug": "protorype"
+    },
+    {
+      "id": 7968,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 7969,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 7970,
+      "name": "Trinity Industries",
+      "slug": "trinity-industries"
+    },
+    {
+      "id": 9803,
+      "name": "A Trinity Trailer",
+      "slug": "a-trinity-trailer"
+    },
+    {
+      "id": 22018,
+      "name": "Tubular Trailer",
+      "slug": "tubular-trailer"
+    },
+    {
+      "id": 24952,
+      "name": "Trinity Trailers (Trinity Truck & Trailer Service)",
+      "slug": "trinity-trailers-trinity-truck-trailer-service"
+    },
+    {
+      "id": 26094,
+      "name": "SST",
+      "slug": "sst"
+    },
+    {
+      "id": 26095,
+      "name": "SMT",
+      "slug": "smt"
+    },
+    {
+      "id": 26096,
+      "name": "VORTEQ",
+      "slug": "vorteq"
+    },
+    {
+      "id": 31660,
+      "name": "TRINITY",
+      "slug": "trinity"
+    }
+  ]
+}

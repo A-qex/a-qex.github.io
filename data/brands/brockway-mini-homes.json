@@ -1,0 +1,13 @@
+{
+  "id": 13372,
+  "name": "BROCKWAY MINI HOMES",
+  "slug": "brockway-mini-homes",
+  "logo": "logos/brockway-mini-homes.svg",
+  "models": [
+    {
+      "id": 35436,
+      "name": "Brockway Mini Homes",
+      "slug": "brockway-mini-homes"
+    }
+  ]
+}

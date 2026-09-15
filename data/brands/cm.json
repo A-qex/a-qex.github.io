@@ -1,0 +1,223 @@
+{
+  "id": 10258,
+  "name": "CM",
+  "slug": "cm",
+  "logo": "logos/cm.svg",
+  "models": [
+    {
+      "id": 3802,
+      "name": "CMI",
+      "slug": "cmi"
+    },
+    {
+      "id": 3943,
+      "name": "Acme Group",
+      "slug": "acme-group"
+    },
+    {
+      "id": 3945,
+      "name": "Acme Trailer Works",
+      "slug": "acme-trailer-works"
+    },
+    {
+      "id": 4224,
+      "name": "FCM-Group",
+      "slug": "fcm-group"
+    },
+    {
+      "id": 5166,
+      "name": "CM&W",
+      "slug": "cm-w"
+    },
+    {
+      "id": 5169,
+      "name": "CMD POWERSYSTEMS",
+      "slug": "cmd-powersystems"
+    },
+    {
+      "id": 5170,
+      "name": "CMI TEREX",
+      "slug": "cmi-terex"
+    },
+    {
+      "id": 6031,
+      "name": "McMiller's Chop Shop",
+      "slug": "mcmiller-s-chop-shop"
+    },
+    {
+      "id": 6974,
+      "name": "Southwest CMF, LLC",
+      "slug": "southwest-cmf-llc"
+    },
+    {
+      "id": 7409,
+      "name": "TCM LLC",
+      "slug": "tcm-llc"
+    },
+    {
+      "id": 8887,
+      "name": "CMS WELDING",
+      "slug": "cms-welding"
+    },
+    {
+      "id": 13903,
+      "name": "RCM Motorcycles",
+      "slug": "rcm-motorcycles"
+    },
+    {
+      "id": 14276,
+      "name": "A16",
+      "slug": "a16"
+    },
+    {
+      "id": 17840,
+      "name": "ACME CRYOGENICS, INC.",
+      "slug": "acme-cryogenics-inc"
+    },
+    {
+      "id": 17985,
+      "name": "CYGNUS MANUFACTURING COMPANY (CMC)",
+      "slug": "cygnus-manufacturing-company-cmc"
+    },
+    {
+      "id": 19728,
+      "name": "XJ",
+      "slug": "xj"
+    },
+    {
+      "id": 19749,
+      "name": "Cabrillo King",
+      "slug": "cabrillo-king"
+    },
+    {
+      "id": 19750,
+      "name": "Diablo",
+      "slug": "diablo"
+    },
+    {
+      "id": 19751,
+      "name": "Rocket 88",
+      "slug": "rocket-88"
+    },
+    {
+      "id": 19752,
+      "name": "Stingrey",
+      "slug": "stingrey"
+    },
+    {
+      "id": 19753,
+      "name": "Vaquero",
+      "slug": "vaquero"
+    },
+    {
+      "id": 19754,
+      "name": "Ventana",
+      "slug": "ventana"
+    },
+    {
+      "id": 19814,
+      "name": "Popper Chopper",
+      "slug": "popper-chopper"
+    },
+    {
+      "id": 19815,
+      "name": "Captain America",
+      "slug": "captain-america"
+    },
+    {
+      "id": 19816,
+      "name": "The Billy Bike",
+      "slug": "the-billy-bike"
+    },
+    {
+      "id": 21500,
+      "name": "VACMASTERS OF DENVER INC",
+      "slug": "vacmasters-of-denver-inc"
+    },
+    {
+      "id": 22019,
+      "name": "Eagle Custom Motorcycles",
+      "slug": "eagle-custom-motorcycles"
+    },
+    {
+      "id": 22094,
+      "name": "ACME Motorcycle",
+      "slug": "acme-motorcycle"
+    },
+    {
+      "id": 22159,
+      "name": "MCM Company",
+      "slug": "mcm-company"
+    },
+    {
+      "id": 22163,
+      "name": "CMMC Machine, Inc.",
+      "slug": "cmmc-machine-inc"
+    },
+    {
+      "id": 22467,
+      "name": "CMG Custom Trailers, Inc.",
+      "slug": "cmg-custom-trailers-inc"
+    },
+    {
+      "id": 27091,
+      "name": "LC02",
+      "slug": "lc02"
+    },
+    {
+      "id": 27727,
+      "name": "MCMULLEN MANUFACTURING",
+      "slug": "mcmullen-manufacturing"
+    },
+    {
+      "id": 27742,
+      "name": "CMP",
+      "slug": "cmp"
+    },
+    {
+      "id": 28393,
+      "name": "LCM",
+      "slug": "lcm"
+    },
+    {
+      "id": 28800,
+      "name": "CM",
+      "slug": "cm"
+    },
+    {
+      "id": 29448,
+      "name": "CMW",
+      "slug": "cmw"
+    },
+    {
+      "id": 29744,
+      "name": "ABCMFG, Inc",
+      "slug": "abcmfg-inc"
+    },
+    {
+      "id": 29763,
+      "name": "ArcticMax",
+      "slug": "arcticmax"
+    },
+    {
+      "id": 30369,
+      "name": "CM TRAILERS",
+      "slug": "cm-trailers"
+    },
+    {
+      "id": 31122,
+      "name": "RCM MANUFACTURING",
+      "slug": "rcm-manufacturing"
+    },
+    {
+      "id": 34704,
+      "name": "TCM",
+      "slug": "tcm"
+    },
+    {
+      "id": 36981,
+      "name": "WCM Trailers",
+      "slug": "wcm-trailers"
+    }
+  ]
+}

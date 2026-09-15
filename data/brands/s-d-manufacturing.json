@@ -1,0 +1,13 @@
+{
+  "id": 7413,
+  "name": "S & D MANUFACTURING",
+  "slug": "s-d-manufacturing",
+  "logo": "logos/s-d-manufacturing.svg",
+  "models": [
+    {
+      "id": 35001,
+      "name": "S & D Manufacturing",
+      "slug": "s-d-manufacturing"
+    }
+  ]
+}

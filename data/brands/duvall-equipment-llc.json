@@ -1,0 +1,13 @@
+{
+  "id": 5169,
+  "name": "DUVALL EQUIPMENT LLC",
+  "slug": "duvall-equipment-llc",
+  "logo": "logos/duvall-equipment-llc.svg",
+  "models": [
+    {
+      "id": 13005,
+      "name": "Duvall Equipment LLC",
+      "slug": "duvall-equipment-llc"
+    }
+  ]
+}

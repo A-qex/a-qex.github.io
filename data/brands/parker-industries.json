@@ -1,0 +1,13 @@
+{
+  "id": 7855,
+  "name": "PARKER INDUSTRIES",
+  "slug": "parker-industries",
+  "logo": "logos/parker-industries.svg",
+  "models": [
+    {
+      "id": 21049,
+      "name": "Duca",
+      "slug": "duca"
+    }
+  ]
+}

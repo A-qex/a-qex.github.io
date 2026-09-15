@@ -1,0 +1,13 @@
+{
+  "id": 7981,
+  "name": "CASCADE GENERAL INC",
+  "slug": "cascade-general-inc",
+  "logo": "logos/cascade-general-inc.svg",
+  "models": [
+    {
+      "id": 21363,
+      "name": "Special",
+      "slug": "special"
+    }
+  ]
+}

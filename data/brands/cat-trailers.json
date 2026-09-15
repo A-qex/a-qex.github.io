@@ -1,0 +1,13 @@
+{
+  "id": 8961,
+  "name": "CAT TRAILERS",
+  "slug": "cat-trailers",
+  "logo": "logos/cat-trailers.svg",
+  "models": [
+    {
+      "id": 23088,
+      "name": "Cat Trailers",
+      "slug": "cat-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7937,
+  "name": "CIRCLE M TRAILERS",
+  "slug": "circle-m-trailers",
+  "logo": "logos/circle-m-trailers.svg",
+  "models": [
+    {
+      "id": 21222,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    }
+  ]
+}

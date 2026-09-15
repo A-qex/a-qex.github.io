@@ -1,0 +1,13 @@
+{
+  "id": 11028,
+  "name": "SCF TRAILERS",
+  "slug": "scf-trailers",
+  "logo": "logos/scf-trailers.svg",
+  "models": [
+    {
+      "id": 28804,
+      "name": "SCF Trailers",
+      "slug": "scf-trailers"
+    }
+  ]
+}

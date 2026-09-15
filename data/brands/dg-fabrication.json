@@ -1,0 +1,13 @@
+{
+  "id": 819,
+  "name": "DG FABRICATION",
+  "slug": "dg-fabrication",
+  "logo": "logos/dg-fabrication.svg",
+  "models": [
+    {
+      "id": 3987,
+      "name": "DG Fabrication",
+      "slug": "dg-fabrication"
+    }
+  ]
+}

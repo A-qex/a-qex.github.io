@@ -1,0 +1,18 @@
+{
+  "id": 13848,
+  "name": "PRIME TRAILERS",
+  "slug": "prime-trailers",
+  "logo": "logos/prime-trailers.svg",
+  "models": [
+    {
+      "id": 34812,
+      "name": "Prime Trailers LLC",
+      "slug": "prime-trailers-llc"
+    },
+    {
+      "id": 37191,
+      "name": "PRIME Trailers",
+      "slug": "prime-trailers"
+    }
+  ]
+}

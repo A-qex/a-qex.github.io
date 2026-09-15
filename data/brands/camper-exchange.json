@@ -1,0 +1,13 @@
+{
+  "id": 7042,
+  "name": "CAMPER EXCHANGE",
+  "slug": "camper-exchange",
+  "logo": "logos/camper-exchange.svg",
+  "models": [
+    {
+      "id": 18771,
+      "name": "Camper Exchange",
+      "slug": "camper-exchange"
+    }
+  ]
+}

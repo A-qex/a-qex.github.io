@@ -1,0 +1,38 @@
+{
+  "id": 13591,
+  "name": "QJTEC",
+  "slug": "qjtec",
+  "logo": "logos/qjtec.svg",
+  "models": [
+    {
+      "id": 36153,
+      "name": "SRT",
+      "slug": "srt"
+    },
+    {
+      "id": 36155,
+      "name": "Fort",
+      "slug": "fort"
+    },
+    {
+      "id": 36163,
+      "name": "ATR",
+      "slug": "atr"
+    },
+    {
+      "id": 36165,
+      "name": "SRV",
+      "slug": "srv"
+    },
+    {
+      "id": 36167,
+      "name": "SRK",
+      "slug": "srk"
+    },
+    {
+      "id": 36169,
+      "name": "SVT",
+      "slug": "svt"
+    }
+  ]
+}

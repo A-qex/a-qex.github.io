@@ -1,0 +1,28 @@
+{
+  "id": 5991,
+  "name": "APACHE",
+  "slug": "apache",
+  "logo": "logos/apache.svg",
+  "models": [
+    {
+      "id": 4005,
+      "name": "Apache Golf Cars",
+      "slug": "apache-golf-cars"
+    },
+    {
+      "id": 15730,
+      "name": "Apache Trailer",
+      "slug": "apache-trailer"
+    },
+    {
+      "id": 18165,
+      "name": "APACHE SINCA INDUSTRIES INC",
+      "slug": "apache-sinca-industries-inc"
+    },
+    {
+      "id": 22387,
+      "name": "Apache Trailer",
+      "slug": "apache-trailer"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 1790,
+  "name": "BAY MANUFACTURING",
+  "slug": "bay-manufacturing",
+  "logo": "logos/bay-manufacturing.svg",
+  "models": [
+    {
+      "id": 5231,
+      "name": "Bay Manufacturing",
+      "slug": "bay-manufacturing"
+    },
+    {
+      "id": 23104,
+      "name": "Northern Bay Manufacturing",
+      "slug": "northern-bay-manufacturing"
+    }
+  ]
+}

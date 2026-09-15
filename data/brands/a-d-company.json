@@ -1,0 +1,13 @@
+{
+  "id": 8220,
+  "name": "A & D COMPANY",
+  "slug": "a-d-company",
+  "logo": "logos/a-d-company.svg",
+  "models": [
+    {
+      "id": 21899,
+      "name": "A & D Company",
+      "slug": "a-d-company"
+    }
+  ]
+}

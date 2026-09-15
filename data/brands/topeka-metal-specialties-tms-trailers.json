@@ -1,0 +1,13 @@
+{
+  "id": 3697,
+  "name": "TOPEKA METAL SPECIALTIES (TMS TRAILERS)",
+  "slug": "topeka-metal-specialties-tms-trailers",
+  "logo": "logos/topeka-metal-specialties-tms-trailers.svg",
+  "models": [
+    {
+      "id": 8120,
+      "name": "TMS Trailers",
+      "slug": "tms-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10976,
+  "name": "BVSW",
+  "slug": "bvsw",
+  "logo": "logos/bvsw.svg",
+  "models": [
+    {
+      "id": 28718,
+      "name": "BVSW",
+      "slug": "bvsw"
+    }
+  ]
+}

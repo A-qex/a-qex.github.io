@@ -1,0 +1,13 @@
+{
+  "id": 6105,
+  "name": "DRAKE TRAILERS",
+  "slug": "drake-trailers",
+  "logo": "logos/drake-trailers.svg",
+  "models": [
+    {
+      "id": 16211,
+      "name": "Drake Trailers",
+      "slug": "drake-trailers"
+    }
+  ]
+}

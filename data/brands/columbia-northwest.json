@@ -1,0 +1,28 @@
+{
+  "id": 1795,
+  "name": "COLUMBIA NORTHWEST",
+  "slug": "columbia-northwest",
+  "logo": "logos/columbia-northwest.svg",
+  "models": [
+    {
+      "id": 5244,
+      "name": "Columbia Northwest",
+      "slug": "columbia-northwest"
+    },
+    {
+      "id": 5256,
+      "name": "Somerset",
+      "slug": "somerset"
+    },
+    {
+      "id": 29687,
+      "name": "Aliner",
+      "slug": "aliner"
+    },
+    {
+      "id": 30004,
+      "name": "Ascape",
+      "slug": "ascape"
+    }
+  ]
+}

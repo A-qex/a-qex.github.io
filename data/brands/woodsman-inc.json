@@ -1,0 +1,13 @@
+{
+  "id": 7596,
+  "name": "WOODSMAN, INC",
+  "slug": "woodsman-inc",
+  "logo": "logos/woodsman-inc.svg",
+  "models": [
+    {
+      "id": 20537,
+      "name": "Woodsman, Inc Trailer",
+      "slug": "woodsman-inc-trailer"
+    }
+  ]
+}

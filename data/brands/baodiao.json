@@ -1,0 +1,98 @@
+{
+  "id": 3115,
+  "name": "BAODIAO",
+  "slug": "baodiao",
+  "logo": "logos/baodiao.svg",
+  "models": [
+    {
+      "id": 7193,
+      "name": "BAODIAO",
+      "slug": "baodiao"
+    },
+    {
+      "id": 7194,
+      "name": "BOOM",
+      "slug": "boom"
+    },
+    {
+      "id": 15091,
+      "name": "1 line",
+      "slug": "1-line"
+    },
+    {
+      "id": 15093,
+      "name": "2 lines",
+      "slug": "2-lines"
+    },
+    {
+      "id": 15095,
+      "name": "3 lines",
+      "slug": "3-lines"
+    },
+    {
+      "id": 15097,
+      "name": "4 lines",
+      "slug": "4-lines"
+    },
+    {
+      "id": 15099,
+      "name": "5 lines",
+      "slug": "5-lines"
+    },
+    {
+      "id": 15101,
+      "name": "6 lines",
+      "slug": "6-lines"
+    },
+    {
+      "id": 15103,
+      "name": "7 lines",
+      "slug": "7-lines"
+    },
+    {
+      "id": 15105,
+      "name": "8 lines",
+      "slug": "8-lines"
+    },
+    {
+      "id": 15107,
+      "name": "9 lines",
+      "slug": "9-lines"
+    },
+    {
+      "id": 15109,
+      "name": "10 lines",
+      "slug": "10-lines"
+    },
+    {
+      "id": 15111,
+      "name": "11 lines",
+      "slug": "11-lines"
+    },
+    {
+      "id": 15113,
+      "name": "12 lines",
+      "slug": "12-lines"
+    },
+    {
+      "id": 15115,
+      "name": "13 lines",
+      "slug": "13-lines"
+    },
+    {
+      "id": 15117,
+      "name": "14 lines",
+      "slug": "14-lines"
+    },
+    {
+      "id": 15119,
+      "name": "15 lines",
+      "slug": "15-lines"
+    },
+    {
+      "id": 15121,
+      "name": "16 lines",
+      "slug": "16-lines"
+    }
+  ]
+}

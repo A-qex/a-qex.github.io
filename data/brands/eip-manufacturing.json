@@ -1,0 +1,13 @@
+{
+  "id": 7939,
+  "name": "EIP MANUFACTURING",
+  "slug": "eip-manufacturing",
+  "logo": "logos/eip-manufacturing.svg",
+  "models": [
+    {
+      "id": 21224,
+      "name": "EIP Manufacturing",
+      "slug": "eip-manufacturing"
+    }
+  ]
+}

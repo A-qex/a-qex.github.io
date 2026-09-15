@@ -1,0 +1,13 @@
+{
+  "id": 8266,
+  "name": "TNT ALUMINUM TRAILERS INC",
+  "slug": "tnt-aluminum-trailers-inc",
+  "logo": "logos/tnt-aluminum-trailers-inc.svg",
+  "models": [
+    {
+      "id": 22009,
+      "name": "TNT Aluminum Trailers Inc",
+      "slug": "tnt-aluminum-trailers-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11994,
+  "name": "TITAN TRUSS",
+  "slug": "titan-truss",
+  "logo": "logos/titan-truss.svg",
+  "models": [
+    {
+      "id": 31105,
+      "name": "Titan Truss",
+      "slug": "titan-truss"
+    }
+  ]
+}

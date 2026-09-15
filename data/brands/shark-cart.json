@@ -1,0 +1,13 @@
+{
+  "id": 4845,
+  "name": "SHARK CART",
+  "slug": "shark-cart",
+  "logo": "logos/shark-cart.svg",
+  "models": [
+    {
+      "id": 10924,
+      "name": "Shark Cart",
+      "slug": "shark-cart"
+    }
+  ]
+}

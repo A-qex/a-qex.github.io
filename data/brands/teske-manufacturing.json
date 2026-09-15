@@ -1,0 +1,13 @@
+{
+  "id": 3300,
+  "name": "TESKE MANUFACTURING",
+  "slug": "teske-manufacturing",
+  "logo": "logos/teske-manufacturing.svg",
+  "models": [
+    {
+      "id": 7450,
+      "name": "Teske Manufacturing",
+      "slug": "teske-manufacturing"
+    }
+  ]
+}

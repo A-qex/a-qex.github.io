@@ -1,0 +1,13 @@
+{
+  "id": 5519,
+  "name": "SUMSTAD MFG",
+  "slug": "sumstad-mfg",
+  "logo": "logos/sumstad-mfg.svg",
+  "models": [
+    {
+      "id": 14287,
+      "name": "Sumstad Mfg",
+      "slug": "sumstad-mfg"
+    }
+  ]
+}

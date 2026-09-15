@@ -1,0 +1,13 @@
+{
+  "id": 2669,
+  "name": "PEDAL CRAWLER",
+  "slug": "pedal-crawler",
+  "logo": "logos/pedal-crawler.svg",
+  "models": [
+    {
+      "id": 6554,
+      "name": "Pedal Crawler",
+      "slug": "pedal-crawler"
+    }
+  ]
+}

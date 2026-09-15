@@ -1,0 +1,13 @@
+{
+  "id": 11966,
+  "name": "SPECIALIZED TRAILERS SA DE CV",
+  "slug": "specialized-trailers-sa-de-cv",
+  "logo": "logos/specialized-trailers-sa-de-cv.svg",
+  "models": [
+    {
+      "id": 30918,
+      "name": "SPECIALIZED TRAILERS",
+      "slug": "specialized-trailers"
+    }
+  ]
+}

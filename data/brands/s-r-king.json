@@ -1,0 +1,13 @@
+{
+  "id": 8119,
+  "name": "S & R KING",
+  "slug": "s-r-king",
+  "logo": "logos/s-r-king.svg",
+  "models": [
+    {
+      "id": 21655,
+      "name": "S & R King Trailers",
+      "slug": "s-r-king-trailers"
+    }
+  ]
+}

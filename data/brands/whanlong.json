@@ -1,0 +1,38 @@
+{
+  "id": 14013,
+  "name": "WHANLONG",
+  "slug": "whanlong",
+  "logo": "logos/whanlong.svg",
+  "models": [
+    {
+      "id": 37610,
+      "name": "Model C",
+      "slug": "model-c"
+    },
+    {
+      "id": 37611,
+      "name": "Model D",
+      "slug": "model-d"
+    },
+    {
+      "id": 37612,
+      "name": "Model F",
+      "slug": "model-f"
+    },
+    {
+      "id": 37613,
+      "name": "Model G",
+      "slug": "model-g"
+    },
+    {
+      "id": 37614,
+      "name": "Model J",
+      "slug": "model-j"
+    },
+    {
+      "id": 37615,
+      "name": "Model L",
+      "slug": "model-l"
+    }
+  ]
+}

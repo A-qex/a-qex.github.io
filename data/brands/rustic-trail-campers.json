@@ -1,0 +1,13 @@
+{
+  "id": 11342,
+  "name": "RUSTIC TRAIL CAMPERS",
+  "slug": "rustic-trail-campers",
+  "logo": "logos/rustic-trail-campers.svg",
+  "models": [
+    {
+      "id": 29416,
+      "name": "Rustic Trail Campers",
+      "slug": "rustic-trail-campers"
+    }
+  ]
+}

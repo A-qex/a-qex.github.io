@@ -1,0 +1,13 @@
+{
+  "id": 7738,
+  "name": "BACKTREK",
+  "slug": "backtrek",
+  "logo": "logos/backtrek.svg",
+  "models": [
+    {
+      "id": 20789,
+      "name": "BackTrek Trailers",
+      "slug": "backtrek-trailers"
+    }
+  ]
+}

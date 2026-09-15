@@ -1,0 +1,63 @@
+{
+  "id": 5654,
+  "name": "PATRIOT CAMPERS",
+  "slug": "patriot-campers",
+  "logo": "logos/patriot-campers.svg",
+  "models": [
+    {
+      "id": 14556,
+      "name": "X Series",
+      "slug": "x-series"
+    },
+    {
+      "id": 14557,
+      "name": "TH Series",
+      "slug": "th-series"
+    },
+    {
+      "id": 14558,
+      "name": "Hybrid Series",
+      "slug": "hybrid-series"
+    },
+    {
+      "id": 36563,
+      "name": "X1",
+      "slug": "x1"
+    },
+    {
+      "id": 36564,
+      "name": "X2",
+      "slug": "x2"
+    },
+    {
+      "id": 36565,
+      "name": "X3",
+      "slug": "x3"
+    },
+    {
+      "id": 36566,
+      "name": "MX",
+      "slug": "mx"
+    },
+    {
+      "id": 36567,
+      "name": "TH610",
+      "slug": "th610"
+    },
+    {
+      "id": 36568,
+      "name": "TH730/TT730",
+      "slug": "th730-tt730"
+    },
+    {
+      "id": 36569,
+      "name": "Caravan",
+      "slug": "caravan"
+    },
+    {
+      "id": 36570,
+      "name": "Supertourer",
+      "slug": "supertourer"
+    }
+  ]
+}

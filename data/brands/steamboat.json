@@ -1,0 +1,13 @@
+{
+  "id": 11350,
+  "name": "STEAMBOAT",
+  "slug": "steamboat",
+  "logo": "logos/steamboat.svg",
+  "models": [
+    {
+      "id": 29440,
+      "name": "STEAMBOAT",
+      "slug": "steamboat"
+    }
+  ]
+}

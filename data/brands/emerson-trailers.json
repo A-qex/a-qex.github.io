@@ -1,0 +1,13 @@
+{
+  "id": 4114,
+  "name": "EMERSON TRAILERS",
+  "slug": "emerson-trailers",
+  "logo": "logos/emerson-trailers.svg",
+  "models": [
+    {
+      "id": 8833,
+      "name": "Emerson Trailers",
+      "slug": "emerson-trailers"
+    }
+  ]
+}

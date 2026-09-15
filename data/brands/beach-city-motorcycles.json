@@ -1,0 +1,13 @@
+{
+  "id": 7723,
+  "name": "BEACH CITY MOTORCYCLES",
+  "slug": "beach-city-motorcycles",
+  "logo": "logos/beach-city-motorcycles.svg",
+  "models": [
+    {
+      "id": 20747,
+      "name": "Beach City Motorcycles",
+      "slug": "beach-city-motorcycles"
+    }
+  ]
+}

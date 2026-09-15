@@ -1,0 +1,13 @@
+{
+  "id": 3889,
+  "name": "ADVANCED WELDING AND MANUFACTURING",
+  "slug": "advanced-welding-and-manufacturing",
+  "logo": "logos/advanced-welding-and-manufacturing.svg",
+  "models": [
+    {
+      "id": 8476,
+      "name": "Advanced Welding and Manufacturing",
+      "slug": "advanced-welding-and-manufacturing"
+    }
+  ]
+}

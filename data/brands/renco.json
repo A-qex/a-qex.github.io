@@ -1,0 +1,13 @@
+{
+  "id": 7015,
+  "name": "RENCO",
+  "slug": "renco",
+  "logo": "logos/renco.svg",
+  "models": [
+    {
+      "id": 18646,
+      "name": "Renco Inc",
+      "slug": "renco-inc"
+    }
+  ]
+}

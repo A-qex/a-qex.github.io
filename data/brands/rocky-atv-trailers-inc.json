@@ -1,0 +1,13 @@
+{
+  "id": 7474,
+  "name": "ROCKY ATV TRAILERS INC",
+  "slug": "rocky-atv-trailers-inc",
+  "logo": "logos/rocky-atv-trailers-inc.svg",
+  "models": [
+    {
+      "id": 20301,
+      "name": "Rocky ATV Trailers Inc",
+      "slug": "rocky-atv-trailers-inc"
+    }
+  ]
+}

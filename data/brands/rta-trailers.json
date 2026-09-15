@@ -1,0 +1,13 @@
+{
+  "id": 3237,
+  "name": "RTA TRAILERS",
+  "slug": "rta-trailers",
+  "logo": "logos/rta-trailers.svg",
+  "models": [
+    {
+      "id": 7372,
+      "name": "RTA Trailers",
+      "slug": "rta-trailers"
+    }
+  ]
+}

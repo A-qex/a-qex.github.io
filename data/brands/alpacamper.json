@@ -1,0 +1,13 @@
+{
+  "id": 11725,
+  "name": "ALPACAMPER",
+  "slug": "alpacamper",
+  "logo": "logos/alpacamper.svg",
+  "models": [
+    {
+      "id": 30321,
+      "name": "ALPACAMPER",
+      "slug": "alpacamper"
+    }
+  ]
+}

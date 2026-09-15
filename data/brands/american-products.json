@@ -1,0 +1,13 @@
+{
+  "id": 715,
+  "name": "AMERICAN PRODUCTS",
+  "slug": "american-products",
+  "logo": "logos/american-products.svg",
+  "models": [
+    {
+      "id": 3844,
+      "name": "AMERICAN PRODUCTS",
+      "slug": "american-products"
+    }
+  ]
+}

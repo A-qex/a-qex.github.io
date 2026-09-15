@@ -1,0 +1,13 @@
+{
+  "id": 11064,
+  "name": "AMERICAN Q-TEC",
+  "slug": "american-q-tec",
+  "logo": "logos/american-q-tec.svg",
+  "models": [
+    {
+      "id": 28953,
+      "name": "AMERICAN Q-TEC",
+      "slug": "american-q-tec"
+    }
+  ]
+}

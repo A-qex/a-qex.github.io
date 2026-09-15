@@ -1,0 +1,13 @@
+{
+  "id": 7076,
+  "name": "SILVER MOTOR COACH",
+  "slug": "silver-motor-coach",
+  "logo": "logos/silver-motor-coach.svg",
+  "models": [
+    {
+      "id": 18860,
+      "name": "SILVER MOTOR COACH",
+      "slug": "silver-motor-coach"
+    }
+  ]
+}

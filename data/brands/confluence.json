@@ -1,0 +1,13 @@
+{
+  "id": 13206,
+  "name": "CONFLUENCE",
+  "slug": "confluence",
+  "logo": "logos/confluence.svg",
+  "models": [
+    {
+      "id": 35091,
+      "name": "Confluence",
+      "slug": "confluence"
+    }
+  ]
+}

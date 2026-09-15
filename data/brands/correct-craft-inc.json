@@ -1,0 +1,78 @@
+{
+  "id": 6192,
+  "name": "CORRECT CRAFT INC",
+  "slug": "correct-craft-inc",
+  "logo": "logos/correct-craft-inc.svg",
+  "models": [
+    {
+      "id": 16830,
+      "name": "#3",
+      "slug": "3"
+    },
+    {
+      "id": 16831,
+      "name": "#4DVT",
+      "slug": "4dvt"
+    },
+    {
+      "id": 16833,
+      "name": "Bass",
+      "slug": "bass"
+    },
+    {
+      "id": 16834,
+      "name": "#4DV",
+      "slug": "4dv"
+    },
+    {
+      "id": 16835,
+      "name": "#6DV",
+      "slug": "6dv"
+    },
+    {
+      "id": 24041,
+      "name": "#2",
+      "slug": "2"
+    },
+    {
+      "id": 24042,
+      "name": "#30S",
+      "slug": "30s"
+    },
+    {
+      "id": 24043,
+      "name": "SPSA",
+      "slug": "spsa"
+    },
+    {
+      "id": 24044,
+      "name": "BFSA",
+      "slug": "bfsa"
+    },
+    {
+      "id": 24045,
+      "name": "#5DV",
+      "slug": "5dv"
+    },
+    {
+      "id": 24046,
+      "name": "SNSA",
+      "slug": "snsa"
+    },
+    {
+      "id": 24047,
+      "name": "SNTA",
+      "slug": "snta"
+    },
+    {
+      "id": 24048,
+      "name": "SPTA",
+      "slug": "spta"
+    },
+    {
+      "id": 24049,
+      "name": "BFTA",
+      "slug": "bfta"
+    }
+  ]
+}

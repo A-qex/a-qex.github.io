@@ -1,0 +1,13 @@
+{
+  "id": 11769,
+  "name": "ALL STATE",
+  "slug": "all-state",
+  "logo": "logos/all-state.svg",
+  "models": [
+    {
+      "id": 30411,
+      "name": "ALL STATE",
+      "slug": "all-state"
+    }
+  ]
+}

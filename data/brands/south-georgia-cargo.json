@@ -1,0 +1,28 @@
+{
+  "id": 12780,
+  "name": "SOUTH GEORGIA CARGO",
+  "slug": "south-georgia-cargo",
+  "logo": "logos/south-georgia-cargo.svg",
+  "models": [
+    {
+      "id": 33651,
+      "name": "Cargo",
+      "slug": "cargo"
+    },
+    {
+      "id": 33652,
+      "name": "Open",
+      "slug": "open"
+    },
+    {
+      "id": 33653,
+      "name": "Round Front",
+      "slug": "round-front"
+    },
+    {
+      "id": 33654,
+      "name": "V Nose",
+      "slug": "v-nose"
+    }
+  ]
+}

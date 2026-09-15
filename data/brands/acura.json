@@ -1,0 +1,93 @@
+{
+  "id": 475,
+  "name": "ACURA",
+  "slug": "acura",
+  "logo": "logos/acura.svg",
+  "models": [
+    {
+      "id": 1867,
+      "name": "ZDX",
+      "slug": "zdx"
+    },
+    {
+      "id": 1871,
+      "name": "RDX",
+      "slug": "rdx"
+    },
+    {
+      "id": 1872,
+      "name": "RL",
+      "slug": "rl"
+    },
+    {
+      "id": 1873,
+      "name": "TL",
+      "slug": "tl"
+    },
+    {
+      "id": 1874,
+      "name": "TSX",
+      "slug": "tsx"
+    },
+    {
+      "id": 2147,
+      "name": "MDX",
+      "slug": "mdx"
+    },
+    {
+      "id": 2149,
+      "name": "RLX",
+      "slug": "rlx"
+    },
+    {
+      "id": 2150,
+      "name": "ILX",
+      "slug": "ilx"
+    },
+    {
+      "id": 3183,
+      "name": "RSX",
+      "slug": "rsx"
+    },
+    {
+      "id": 5063,
+      "name": "Integra",
+      "slug": "integra"
+    },
+    {
+      "id": 5145,
+      "name": "CL",
+      "slug": "cl"
+    },
+    {
+      "id": 5168,
+      "name": "NSX",
+      "slug": "nsx"
+    },
+    {
+      "id": 5339,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 5354,
+      "name": "TLX",
+      "slug": "tlx"
+    },
+    {
+      "id": 6004,
+      "name": "SLX",
+      "slug": "slx"
+    },
+    {
+      "id": 11495,
+      "name": "Vigor",
+      "slug": "vigor"
+    },
+    {
+      "id": 35664,
+      "name": "ADX",
+      "slug": "adx"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4907,
+  "name": "DAKOTA TRAILERS",
+  "slug": "dakota-trailers",
+  "logo": "logos/dakota-trailers.svg",
+  "models": [
+    {
+      "id": 11973,
+      "name": "Dakota Trailers",
+      "slug": "dakota-trailers"
+    }
+  ]
+}

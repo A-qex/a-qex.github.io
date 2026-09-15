@@ -1,0 +1,13 @@
+{
+  "id": 5095,
+  "name": "BOCK INDUSTRIES",
+  "slug": "bock-industries",
+  "logo": "logos/bock-industries.svg",
+  "models": [
+    {
+      "id": 12665,
+      "name": "Bock Industries",
+      "slug": "bock-industries"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8574,
+  "name": "WOLFGANG CYCLES",
+  "slug": "wolfgang-cycles",
+  "logo": "logos/wolfgang-cycles.svg",
+  "models": [
+    {
+      "id": 22546,
+      "name": "Wolfgang Cycles",
+      "slug": "wolfgang-cycles"
+    }
+  ]
+}

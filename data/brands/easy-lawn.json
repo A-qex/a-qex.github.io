@@ -1,0 +1,13 @@
+{
+  "id": 13333,
+  "name": "EASY LAWN",
+  "slug": "easy-lawn",
+  "logo": "logos/easy-lawn.svg",
+  "models": [
+    {
+      "id": 35344,
+      "name": "Easy Lawn",
+      "slug": "easy-lawn"
+    }
+  ]
+}

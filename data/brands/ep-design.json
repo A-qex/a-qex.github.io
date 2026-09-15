@@ -1,0 +1,13 @@
+{
+  "id": 4126,
+  "name": "EP DESIGN",
+  "slug": "ep-design",
+  "logo": "logos/ep-design.svg",
+  "models": [
+    {
+      "id": 8863,
+      "name": "EP Design",
+      "slug": "ep-design"
+    }
+  ]
+}

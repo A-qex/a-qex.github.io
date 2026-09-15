@@ -1,0 +1,13 @@
+{
+  "id": 8702,
+  "name": "VALLEY TRUCK TRUCKBEDS & REPAIR",
+  "slug": "valley-truck-truckbeds-repair",
+  "logo": "logos/valley-truck-truckbeds-repair.svg",
+  "models": [
+    {
+      "id": 22760,
+      "name": "Valley Truck Truckbeds & Repair",
+      "slug": "valley-truck-truckbeds-repair"
+    }
+  ]
+}

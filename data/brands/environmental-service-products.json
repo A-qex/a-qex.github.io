@@ -1,0 +1,13 @@
+{
+  "id": 4125,
+  "name": "ENVIRONMENTAL SERVICE PRODUCTS",
+  "slug": "environmental-service-products",
+  "logo": "logos/environmental-service-products.svg",
+  "models": [
+    {
+      "id": 22246,
+      "name": "Standard Trailer",
+      "slug": "standard-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7429,
+  "name": "WILKENS INDUSTRIES, INC",
+  "slug": "wilkens-industries-inc",
+  "logo": "logos/wilkens-industries-inc.svg",
+  "models": [
+    {
+      "id": 19819,
+      "name": "Wilkens Industries, Inc Trailer",
+      "slug": "wilkens-industries-inc-trailer"
+    }
+  ]
+}

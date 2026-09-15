@@ -1,0 +1,13 @@
+{
+  "id": 579,
+  "name": "ROCKET ROGERS VICTORY OLD 97 CHOPPERS",
+  "slug": "rocket-rogers-victory-old-97-choppers",
+  "logo": "logos/rocket-rogers-victory-old-97-choppers.svg",
+  "models": [
+    {
+      "id": 3004,
+      "name": "Rocket Rogers Victory Old 97 Choppers",
+      "slug": "rocket-rogers-victory-old-97-choppers"
+    }
+  ]
+}

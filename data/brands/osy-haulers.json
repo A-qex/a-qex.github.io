@@ -1,0 +1,13 @@
+{
+  "id": 13685,
+  "name": "OSY HAULERS",
+  "slug": "osy-haulers",
+  "logo": "logos/osy-haulers.svg",
+  "models": [
+    {
+      "id": 36524,
+      "name": "OSY Haulers",
+      "slug": "osy-haulers"
+    }
+  ]
+}

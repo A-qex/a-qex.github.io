@@ -1,0 +1,13 @@
+{
+  "id": 11308,
+  "name": "ENGLOBAL",
+  "slug": "englobal",
+  "logo": "logos/englobal.svg",
+  "models": [
+    {
+      "id": 29361,
+      "name": "ENGLOBAL",
+      "slug": "englobal"
+    }
+  ]
+}

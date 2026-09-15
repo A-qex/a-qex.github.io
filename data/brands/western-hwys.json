@@ -1,0 +1,13 @@
+{
+  "id": 12776,
+  "name": "WESTERN HWYS",
+  "slug": "western-hwys",
+  "logo": "logos/western-hwys.svg",
+  "models": [
+    {
+      "id": 33636,
+      "name": "Western Hwys",
+      "slug": "western-hwys"
+    }
+  ]
+}

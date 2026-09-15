@@ -1,0 +1,13 @@
+{
+  "id": 9408,
+  "name": "WEGNER WELDING",
+  "slug": "wegner-welding",
+  "logo": "logos/wegner-welding.svg",
+  "models": [
+    {
+      "id": 23669,
+      "name": "Wegner Welding",
+      "slug": "wegner-welding"
+    }
+  ]
+}

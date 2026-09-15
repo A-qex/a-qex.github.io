@@ -1,0 +1,13 @@
+{
+  "id": 13782,
+  "name": "NORTH EAST JL TRAILERS",
+  "slug": "north-east-jl-trailers",
+  "logo": "logos/north-east-jl-trailers.svg",
+  "models": [
+    {
+      "id": 36944,
+      "name": "North East JL Trailers",
+      "slug": "north-east-jl-trailers"
+    }
+  ]
+}

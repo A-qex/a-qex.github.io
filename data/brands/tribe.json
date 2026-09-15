@@ -1,0 +1,13 @@
+{
+  "id": 10952,
+  "name": "TRIBE",
+  "slug": "tribe",
+  "logo": "logos/tribe.svg",
+  "models": [
+    {
+      "id": 28663,
+      "name": "TRIBE",
+      "slug": "tribe"
+    }
+  ]
+}

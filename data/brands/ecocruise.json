@@ -1,0 +1,23 @@
+{
+  "id": 4648,
+  "name": "ECOCRUISE",
+  "slug": "ecocruise",
+  "logo": "logos/ecocruise.svg",
+  "models": [
+    {
+      "id": 9863,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 27032,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 37864,
+      "name": "Ecocruise",
+      "slug": "ecocruise"
+    }
+  ]
+}

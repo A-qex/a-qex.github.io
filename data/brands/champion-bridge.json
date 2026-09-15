@@ -1,0 +1,13 @@
+{
+  "id": 1828,
+  "name": "CHAMPION BRIDGE",
+  "slug": "champion-bridge",
+  "logo": "logos/champion-bridge.svg",
+  "models": [
+    {
+      "id": 2870,
+      "name": "Champion Bridge Company",
+      "slug": "champion-bridge-company"
+    }
+  ]
+}

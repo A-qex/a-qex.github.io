@@ -1,0 +1,13 @@
+{
+  "id": 11436,
+  "name": "YFT",
+  "slug": "yft",
+  "logo": "logos/yft.svg",
+  "models": [
+    {
+      "id": 29577,
+      "name": "YFT",
+      "slug": "yft"
+    }
+  ]
+}

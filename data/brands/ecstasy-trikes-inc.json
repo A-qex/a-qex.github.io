@@ -1,0 +1,28 @@
+{
+  "id": 6091,
+  "name": "ECSTASY TRIKES INC",
+  "slug": "ecstasy-trikes-inc",
+  "logo": "logos/ecstasy-trikes-inc.svg",
+  "models": [
+    {
+      "id": 16186,
+      "name": "ROADSTER",
+      "slug": "roadster"
+    },
+    {
+      "id": 16187,
+      "name": "HARD TOP",
+      "slug": "hard-top"
+    },
+    {
+      "id": 16188,
+      "name": "ROADSTER PICK-UP",
+      "slug": "roadster-pick-up"
+    },
+    {
+      "id": 16189,
+      "name": "HARD TOP PICK-UP",
+      "slug": "hard-top-pick-up"
+    }
+  ]
+}

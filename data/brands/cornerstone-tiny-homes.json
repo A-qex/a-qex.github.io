@@ -1,0 +1,13 @@
+{
+  "id": 5404,
+  "name": "CORNERSTONE TINY HOMES",
+  "slug": "cornerstone-tiny-homes",
+  "logo": "logos/cornerstone-tiny-homes.svg",
+  "models": [
+    {
+      "id": 13960,
+      "name": "Cornerstone",
+      "slug": "cornerstone"
+    }
+  ]
+}

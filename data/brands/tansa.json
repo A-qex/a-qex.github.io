@@ -1,0 +1,13 @@
+{
+  "id": 5934,
+  "name": "TANSA",
+  "slug": "tansa",
+  "logo": "logos/tansa.svg",
+  "models": [
+    {
+      "id": 15604,
+      "name": "Tansa Trailer",
+      "slug": "tansa-trailer"
+    }
+  ]
+}

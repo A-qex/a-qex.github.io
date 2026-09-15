@@ -1,0 +1,13 @@
+{
+  "id": 9259,
+  "name": "WISER TRAILER AND EQUIPMENT",
+  "slug": "wiser-trailer-and-equipment",
+  "logo": "logos/wiser-trailer-and-equipment.svg",
+  "models": [
+    {
+      "id": 23495,
+      "name": "Wiser Trailer and Equipment",
+      "slug": "wiser-trailer-and-equipment"
+    }
+  ]
+}

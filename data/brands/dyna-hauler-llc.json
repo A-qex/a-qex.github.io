@@ -1,0 +1,13 @@
+{
+  "id": 8362,
+  "name": "DYNA HAULER LLC",
+  "slug": "dyna-hauler-llc",
+  "logo": "logos/dyna-hauler-llc.svg",
+  "models": [
+    {
+      "id": 22204,
+      "name": "Dyna Hauler LLC",
+      "slug": "dyna-hauler-llc"
+    }
+  ]
+}

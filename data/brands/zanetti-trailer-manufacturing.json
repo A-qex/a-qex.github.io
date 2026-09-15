@@ -1,0 +1,13 @@
+{
+  "id": 4541,
+  "name": "ZANETTI TRAILER MANUFACTURING",
+  "slug": "zanetti-trailer-manufacturing",
+  "logo": "logos/zanetti-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 9629,
+      "name": "Zanetti Trailer Manufacturing",
+      "slug": "zanetti-trailer-manufacturing"
+    }
+  ]
+}

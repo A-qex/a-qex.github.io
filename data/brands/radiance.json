@@ -1,0 +1,33 @@
+{
+  "id": 13458,
+  "name": "RADIANCE",
+  "slug": "radiance",
+  "logo": "logos/radiance.svg",
+  "models": [
+    {
+      "id": 34232,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 34233,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 34234,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 34235,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 35738,
+      "name": "Radiance",
+      "slug": "radiance"
+    }
+  ]
+}

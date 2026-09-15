@@ -1,0 +1,13 @@
+{
+  "id": 13700,
+  "name": "TYCROP",
+  "slug": "tycrop",
+  "logo": "logos/tycrop.svg",
+  "models": [
+    {
+      "id": 36580,
+      "name": "Tycrop",
+      "slug": "tycrop"
+    }
+  ]
+}

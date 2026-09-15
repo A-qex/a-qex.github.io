@@ -1,0 +1,13 @@
+{
+  "id": 12582,
+  "name": "VOLTEX",
+  "slug": "voltex",
+  "logo": "logos/voltex.svg",
+  "models": [
+    {
+      "id": 33007,
+      "name": "Voltex",
+      "slug": "voltex"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1435,
+  "name": "BLUE STEEL MANUFACTURING",
+  "slug": "blue-steel-manufacturing",
+  "logo": "logos/blue-steel-manufacturing.svg",
+  "models": [
+    {
+      "id": 11178,
+      "name": "Blue Steel Manufacturing",
+      "slug": "blue-steel-manufacturing"
+    }
+  ]
+}

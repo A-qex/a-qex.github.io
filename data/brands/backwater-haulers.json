@@ -1,0 +1,13 @@
+{
+  "id": 13850,
+  "name": "BACKWATER HAULERS",
+  "slug": "backwater-haulers",
+  "logo": "logos/backwater-haulers.svg",
+  "models": [
+    {
+      "id": 37193,
+      "name": "Backwater Haulers",
+      "slug": "backwater-haulers"
+    }
+  ]
+}

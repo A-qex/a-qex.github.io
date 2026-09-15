@@ -1,0 +1,13 @@
+{
+  "id": 2629,
+  "name": "OUTKAST CYCLES",
+  "slug": "outkast-cycles",
+  "logo": "logos/outkast-cycles.svg",
+  "models": [
+    {
+      "id": 6247,
+      "name": "Outkast Cycles",
+      "slug": "outkast-cycles"
+    }
+  ]
+}

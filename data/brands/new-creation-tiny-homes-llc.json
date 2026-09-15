@@ -1,0 +1,33 @@
+{
+  "id": 11886,
+  "name": "NEW CREATION TINY HOMES LLC",
+  "slug": "new-creation-tiny-homes-llc",
+  "logo": "logos/new-creation-tiny-homes-llc.svg",
+  "models": [
+    {
+      "id": 30659,
+      "name": "Behati",
+      "slug": "behati"
+    },
+    {
+      "id": 30660,
+      "name": "Milagro",
+      "slug": "milagro"
+    },
+    {
+      "id": 30661,
+      "name": "Sashi",
+      "slug": "sashi"
+    },
+    {
+      "id": 30662,
+      "name": "Celestial",
+      "slug": "celestial"
+    },
+    {
+      "id": 30663,
+      "name": "Amari",
+      "slug": "amari"
+    }
+  ]
+}

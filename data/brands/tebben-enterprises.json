@@ -1,0 +1,33 @@
+{
+  "id": 3273,
+  "name": "TEBBEN ENTERPRISES",
+  "slug": "tebben-enterprises",
+  "logo": "logos/tebben-enterprises.svg",
+  "models": [
+    {
+      "id": 7411,
+      "name": "Spartan",
+      "slug": "spartan"
+    },
+    {
+      "id": 7412,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 7413,
+      "name": "Tournament",
+      "slug": "tournament"
+    },
+    {
+      "id": 7414,
+      "name": "Tebben",
+      "slug": "tebben"
+    },
+    {
+      "id": 7415,
+      "name": "Loadshark",
+      "slug": "loadshark"
+    }
+  ]
+}

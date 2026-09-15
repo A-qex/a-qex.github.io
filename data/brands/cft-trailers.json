@@ -1,0 +1,13 @@
+{
+  "id": 11329,
+  "name": "CFT TRAILERS",
+  "slug": "cft-trailers",
+  "logo": "logos/cft-trailers.svg",
+  "models": [
+    {
+      "id": 29393,
+      "name": "CFT Trailers",
+      "slug": "cft-trailers"
+    }
+  ]
+}

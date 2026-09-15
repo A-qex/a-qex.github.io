@@ -1,0 +1,13 @@
+{
+  "id": 8121,
+  "name": "PHASE LL TRUCK BODY, LNC",
+  "slug": "phase-ll-truck-body-lnc",
+  "logo": "logos/phase-ll-truck-body-lnc.svg",
+  "models": [
+    {
+      "id": 21657,
+      "name": "Phase ll Truck Body, lnc",
+      "slug": "phase-ll-truck-body-lnc"
+    }
+  ]
+}

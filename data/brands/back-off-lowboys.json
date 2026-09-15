@@ -1,0 +1,13 @@
+{
+  "id": 9476,
+  "name": "BACK OFF LOWBOYS",
+  "slug": "back-off-lowboys",
+  "logo": "logos/back-off-lowboys.svg",
+  "models": [
+    {
+      "id": 23740,
+      "name": "Back Off Lowboys",
+      "slug": "back-off-lowboys"
+    }
+  ]
+}

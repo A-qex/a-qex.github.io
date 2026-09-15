@@ -1,0 +1,13 @@
+{
+  "id": 8246,
+  "name": "OSW EQUIPMENT & REPAIR INC",
+  "slug": "osw-equipment-repair-inc",
+  "logo": "logos/osw-equipment-repair-inc.svg",
+  "models": [
+    {
+      "id": 21942,
+      "name": "OSW Equipment & Repair Inc Trailer",
+      "slug": "osw-equipment-repair-inc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": 487,
+  "name": "VOLVO TRUCK",
+  "slug": "volvo-truck",
+  "logo": "logos/volvo-truck.svg",
+  "models": [
+    {
+      "id": 1965,
+      "name": "VHD",
+      "slug": "vhd"
+    },
+    {
+      "id": 1966,
+      "name": "VNM",
+      "slug": "vnm"
+    },
+    {
+      "id": 1967,
+      "name": "VNL",
+      "slug": "vnl"
+    },
+    {
+      "id": 1968,
+      "name": "VAH",
+      "slug": "vah"
+    },
+    {
+      "id": 1969,
+      "name": "VNX",
+      "slug": "vnx"
+    },
+    {
+      "id": 3108,
+      "name": "VT",
+      "slug": "vt"
+    },
+    {
+      "id": 3110,
+      "name": "FM10",
+      "slug": "fm10"
+    },
+    {
+      "id": 9353,
+      "name": "WX",
+      "slug": "wx"
+    },
+    {
+      "id": 9354,
+      "name": "WHL",
+      "slug": "whl"
+    },
+    {
+      "id": 9355,
+      "name": "WXLL",
+      "slug": "wxll"
+    },
+    {
+      "id": 9356,
+      "name": "WG",
+      "slug": "wg"
+    },
+    {
+      "id": 9357,
+      "name": "WHR",
+      "slug": "whr"
+    },
+    {
+      "id": 9358,
+      "name": "WHLB",
+      "slug": "whlb"
+    },
+    {
+      "id": 9359,
+      "name": "WHEB",
+      "slug": "wheb"
+    },
+    {
+      "id": 9360,
+      "name": "WAH",
+      "slug": "wah"
+    },
+    {
+      "id": 9361,
+      "name": "ACL",
+      "slug": "acl"
+    },
+    {
+      "id": 9362,
+      "name": "WXLM",
+      "slug": "wxlm"
+    },
+    {
+      "id": 9363,
+      "name": "WCA",
+      "slug": "wca"
+    },
+    {
+      "id": 9364,
+      "name": "WIA",
+      "slug": "wia"
+    },
+    {
+      "id": 9365,
+      "name": "CACL",
+      "slug": "cacl"
+    },
+    {
+      "id": 9366,
+      "name": "FE",
+      "slug": "fe"
+    },
+    {
+      "id": 9367,
+      "name": "CWG",
+      "slug": "cwg"
+    },
+    {
+      "id": 9368,
+      "name": "NE64",
+      "slug": "ne64"
+    },
+    {
+      "id": 9369,
+      "name": "NR64",
+      "slug": "nr64"
+    },
+    {
+      "id": 9370,
+      "name": "VN",
+      "slug": "vn"
+    },
+    {
+      "id": 9371,
+      "name": "NE42",
+      "slug": "ne42"
+    },
+    {
+      "id": 9375,
+      "name": "VNC",
+      "slug": "vnc"
+    },
+    {
+      "id": 9376,
+      "name": "FML",
+      "slug": "fml"
+    },
+    {
+      "id": 9377,
+      "name": "WXR",
+      "slug": "wxr"
+    },
+    {
+      "id": 14104,
+      "name": "CNE",
+      "slug": "cne"
+    },
+    {
+      "id": 14105,
+      "name": "NE",
+      "slug": "ne"
+    },
+    {
+      "id": 14106,
+      "name": "NR",
+      "slug": "nr"
+    },
+    {
+      "id": 14107,
+      "name": "CNR",
+      "slug": "cnr"
+    },
+    {
+      "id": 15808,
+      "name": "VNR",
+      "slug": "vnr"
+    },
+    {
+      "id": 33584,
+      "name": "VNL (4)",
+      "slug": "vnl-4"
+    },
+    {
+      "id": 35479,
+      "name": "VNR (4)",
+      "slug": "vnr-4"
+    },
+    {
+      "id": 38413,
+      "name": "VNX (4)",
+      "slug": "vnx-4"
+    }
+  ]
+}

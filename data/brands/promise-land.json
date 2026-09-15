@@ -1,0 +1,13 @@
+{
+  "id": 10505,
+  "name": "PROMISE LAND",
+  "slug": "promise-land",
+  "logo": "logos/promise-land.svg",
+  "models": [
+    {
+      "id": 27645,
+      "name": "Promise Land",
+      "slug": "promise-land"
+    }
+  ]
+}

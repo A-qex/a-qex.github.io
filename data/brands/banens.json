@@ -1,0 +1,13 @@
+{
+  "id": 5351,
+  "name": "BANENS",
+  "slug": "banens",
+  "logo": "logos/banens.svg",
+  "models": [
+    {
+      "id": 13729,
+      "name": "Implementos Banens SA de CV",
+      "slug": "implementos-banens-sa-de-cv"
+    }
+  ]
+}

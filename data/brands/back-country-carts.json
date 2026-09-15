@@ -1,0 +1,13 @@
+{
+  "id": 13873,
+  "name": "BACK COUNTRY CARTS",
+  "slug": "back-country-carts",
+  "logo": "logos/back-country-carts.svg",
+  "models": [
+    {
+      "id": 37243,
+      "name": "Back Country Carts",
+      "slug": "back-country-carts"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1105,
+  "name": "ELK VALLEY",
+  "slug": "elk-valley",
+  "logo": "logos/elk-valley.svg",
+  "models": [
+    {
+      "id": 4393,
+      "name": "Elk Valley",
+      "slug": "elk-valley"
+    }
+  ]
+}

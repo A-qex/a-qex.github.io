@@ -1,0 +1,13 @@
+{
+  "id": 6101,
+  "name": "UNICELL BODY COMPANY",
+  "slug": "unicell-body-company",
+  "logo": "logos/unicell-body-company.svg",
+  "models": [
+    {
+      "id": 16202,
+      "name": "Unicell Body Company",
+      "slug": "unicell-body-company"
+    }
+  ]
+}

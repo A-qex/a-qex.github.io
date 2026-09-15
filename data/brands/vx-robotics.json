@@ -1,0 +1,13 @@
+{
+  "id": 14019,
+  "name": "VX ROBOTICS",
+  "slug": "vx-robotics",
+  "logo": "logos/vx-robotics.svg",
+  "models": [
+    {
+      "id": 37621,
+      "name": "VX Robotics",
+      "slug": "vx-robotics"
+    }
+  ]
+}

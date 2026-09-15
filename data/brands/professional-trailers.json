@@ -1,0 +1,13 @@
+{
+  "id": 13249,
+  "name": "PROFESSIONAL TRAILERS",
+  "slug": "professional-trailers",
+  "logo": "logos/professional-trailers.svg",
+  "models": [
+    {
+      "id": 35169,
+      "name": "PROFESSIONAL TRAILERS",
+      "slug": "professional-trailers"
+    }
+  ]
+}

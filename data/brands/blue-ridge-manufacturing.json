@@ -1,0 +1,13 @@
+{
+  "id": 7741,
+  "name": "BLUE RIDGE MANUFACTURING",
+  "slug": "blue-ridge-manufacturing",
+  "logo": "logos/blue-ridge-manufacturing.svg",
+  "models": [
+    {
+      "id": 20792,
+      "name": "Blue Ridge Manufacturing Trailer",
+      "slug": "blue-ridge-manufacturing-trailer"
+    }
+  ]
+}

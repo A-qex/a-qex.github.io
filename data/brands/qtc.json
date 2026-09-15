@@ -1,0 +1,13 @@
+{
+  "id": 10563,
+  "name": "QTC",
+  "slug": "qtc",
+  "logo": "logos/qtc.svg",
+  "models": [
+    {
+      "id": 27753,
+      "name": "QTC",
+      "slug": "qtc"
+    }
+  ]
+}

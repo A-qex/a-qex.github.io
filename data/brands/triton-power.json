@@ -1,0 +1,13 @@
+{
+  "id": 12427,
+  "name": "TRITON POWER",
+  "slug": "triton-power",
+  "logo": "logos/triton-power.svg",
+  "models": [
+    {
+      "id": 32384,
+      "name": "Triton Power",
+      "slug": "triton-power"
+    }
+  ]
+}

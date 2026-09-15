@@ -1,0 +1,13 @@
+{
+  "id": 2947,
+  "name": "RIVERWOLF BOATS",
+  "slug": "riverwolf-boats",
+  "logo": "logos/riverwolf-boats.svg",
+  "models": [
+    {
+      "id": 6901,
+      "name": "Riverwolf Boats Inc.",
+      "slug": "riverwolf-boats-inc"
+    }
+  ]
+}

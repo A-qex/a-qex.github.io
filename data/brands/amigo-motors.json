@@ -1,0 +1,18 @@
+{
+  "id": 10018,
+  "name": "AMIGO MOTORS",
+  "slug": "amigo-motors",
+  "logo": "logos/amigo-motors.svg",
+  "models": [
+    {
+      "id": 25885,
+      "name": "Madass125",
+      "slug": "madass125"
+    },
+    {
+      "id": 25886,
+      "name": "Badass125",
+      "slug": "badass125"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3610,
+  "name": "CONTINENTAL TRAILERS",
+  "slug": "continental-trailers",
+  "logo": "logos/continental-trailers.svg",
+  "models": [
+    {
+      "id": 7984,
+      "name": "Continental Trailers",
+      "slug": "continental-trailers"
+    }
+  ]
+}

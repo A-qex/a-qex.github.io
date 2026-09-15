@@ -1,0 +1,13 @@
+{
+  "id": 11799,
+  "name": "WOLF MFG, LLC",
+  "slug": "wolf-mfg-llc",
+  "logo": "logos/wolf-mfg-llc.svg",
+  "models": [
+    {
+      "id": 30488,
+      "name": "Wolf Mfg, LLC",
+      "slug": "wolf-mfg-llc"
+    }
+  ]
+}

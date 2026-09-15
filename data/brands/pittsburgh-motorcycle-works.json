@@ -1,0 +1,13 @@
+{
+  "id": 8844,
+  "name": "PITTSBURGH MOTORCYCLE WORKS",
+  "slug": "pittsburgh-motorcycle-works",
+  "logo": "logos/pittsburgh-motorcycle-works.svg",
+  "models": [
+    {
+      "id": 22946,
+      "name": "Pittsburgh Motorcycle Works",
+      "slug": "pittsburgh-motorcycle-works"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11526,
+  "name": "PANUS",
+  "slug": "panus",
+  "logo": "logos/panus.svg",
+  "models": [
+    {
+      "id": 29783,
+      "name": "PANUS",
+      "slug": "panus"
+    }
+  ]
+}

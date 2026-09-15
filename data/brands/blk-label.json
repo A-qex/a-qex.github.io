@@ -1,0 +1,13 @@
+{
+  "id": 11741,
+  "name": "BLK LABEL",
+  "slug": "blk-label",
+  "logo": "logos/blk-label.svg",
+  "models": [
+    {
+      "id": 30376,
+      "name": "Blk Label",
+      "slug": "blk-label"
+    }
+  ]
+}

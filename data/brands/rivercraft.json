@@ -1,0 +1,13 @@
+{
+  "id": 13731,
+  "name": "RIVERCRAFT",
+  "slug": "rivercraft",
+  "logo": "logos/rivercraft.svg",
+  "models": [
+    {
+      "id": 36697,
+      "name": "Rivercraft",
+      "slug": "rivercraft"
+    }
+  ]
+}

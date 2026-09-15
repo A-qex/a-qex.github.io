@@ -1,0 +1,13 @@
+{
+  "id": 13132,
+  "name": "SCORPION RIDES",
+  "slug": "scorpion-rides",
+  "logo": "logos/scorpion-rides.svg",
+  "models": [
+    {
+      "id": 34893,
+      "name": "Emperor",
+      "slug": "emperor"
+    }
+  ]
+}

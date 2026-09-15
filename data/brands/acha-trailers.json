@@ -1,0 +1,13 @@
+{
+  "id": 13361,
+  "name": "ACHA TRAILERS",
+  "slug": "acha-trailers",
+  "logo": "logos/acha-trailers.svg",
+  "models": [
+    {
+      "id": 35410,
+      "name": "Acha Trailers",
+      "slug": "acha-trailers"
+    }
+  ]
+}

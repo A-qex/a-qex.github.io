@@ -1,0 +1,78 @@
+{
+  "id": 3216,
+  "name": "SKYLINE CORPORATION",
+  "slug": "skyline-corporation",
+  "logo": "logos/skyline-corporation.svg",
+  "models": [
+    {
+      "id": 7320,
+      "name": "Skyline Corporation",
+      "slug": "skyline-corporation"
+    },
+    {
+      "id": 18066,
+      "name": "Key Largo",
+      "slug": "key-largo"
+    },
+    {
+      "id": 18067,
+      "name": "Funtime",
+      "slug": "funtime"
+    },
+    {
+      "id": 18068,
+      "name": "Golden Falcon",
+      "slug": "golden-falcon"
+    },
+    {
+      "id": 18069,
+      "name": "Weekender",
+      "slug": "weekender"
+    },
+    {
+      "id": 18070,
+      "name": "Layton",
+      "slug": "layton"
+    },
+    {
+      "id": 18071,
+      "name": "Nomad",
+      "slug": "nomad"
+    },
+    {
+      "id": 18072,
+      "name": "Skyline Park",
+      "slug": "skyline-park"
+    },
+    {
+      "id": 18073,
+      "name": "Aljo Aly",
+      "slug": "aljo-aly"
+    },
+    {
+      "id": 18074,
+      "name": "Seaview",
+      "slug": "seaview"
+    },
+    {
+      "id": 18075,
+      "name": "Crestwood Lite",
+      "slug": "crestwood-lite"
+    },
+    {
+      "id": 18076,
+      "name": "Outland",
+      "slug": "outland"
+    },
+    {
+      "id": 18077,
+      "name": "Mountain View",
+      "slug": "mountain-view"
+    },
+    {
+      "id": 18078,
+      "name": "Boomer",
+      "slug": "boomer"
+    }
+  ]
+}

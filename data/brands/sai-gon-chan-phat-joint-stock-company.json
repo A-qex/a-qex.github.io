@@ -1,0 +1,58 @@
+{
+  "id": 6629,
+  "name": "SAI GON CHAN PHAT JOINT STOCK COMPANY",
+  "slug": "sai-gon-chan-phat-joint-stock-company",
+  "logo": "logos/sai-gon-chan-phat-joint-stock-company.svg",
+  "models": [
+    {
+      "id": 20606,
+      "name": "CPT20F2T1",
+      "slug": "cpt20f2t1"
+    },
+    {
+      "id": 20607,
+      "name": "CPT20F2T2",
+      "slug": "cpt20f2t2"
+    },
+    {
+      "id": 20608,
+      "name": "CPT33F3T1",
+      "slug": "cpt33f3t1"
+    },
+    {
+      "id": 20609,
+      "name": "CPT33F3T2",
+      "slug": "cpt33f3t2"
+    },
+    {
+      "id": 20610,
+      "name": "CPT40F2G1",
+      "slug": "cpt40f2g1"
+    },
+    {
+      "id": 20611,
+      "name": "CPT40F2G2",
+      "slug": "cpt40f2g2"
+    },
+    {
+      "id": 20612,
+      "name": "CPT40F3C1",
+      "slug": "cpt40f3c1"
+    },
+    {
+      "id": 20613,
+      "name": "CPT40F3C2",
+      "slug": "cpt40f3c2"
+    },
+    {
+      "id": 20614,
+      "name": "CPT45F3E1",
+      "slug": "cpt45f3e1"
+    },
+    {
+      "id": 20615,
+      "name": "CPT45F3E2",
+      "slug": "cpt45f3e2"
+    }
+  ]
+}

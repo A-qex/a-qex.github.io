@@ -1,0 +1,13 @@
+{
+  "id": 11467,
+  "name": "B AND L TRAILERS",
+  "slug": "b-and-l-trailers",
+  "logo": "logos/b-and-l-trailers.svg",
+  "models": [
+    {
+      "id": 29662,
+      "name": "B AND L TRAILERS",
+      "slug": "b-and-l-trailers"
+    }
+  ]
+}

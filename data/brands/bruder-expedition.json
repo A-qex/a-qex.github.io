@@ -1,0 +1,13 @@
+{
+  "id": 9686,
+  "name": "BRUDER EXPEDITION",
+  "slug": "bruder-expedition",
+  "logo": "logos/bruder-expedition.svg",
+  "models": [
+    {
+      "id": 24722,
+      "name": "Bruder Expedition",
+      "slug": "bruder-expedition"
+    }
+  ]
+}

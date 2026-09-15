@@ -1,0 +1,13 @@
+{
+  "id": 2825,
+  "name": "PITBULL FABRICATION",
+  "slug": "pitbull-fabrication",
+  "logo": "logos/pitbull-fabrication.svg",
+  "models": [
+    {
+      "id": 6766,
+      "name": "Pitbull Fabrication",
+      "slug": "pitbull-fabrication"
+    }
+  ]
+}

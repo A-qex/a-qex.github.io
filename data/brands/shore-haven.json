@@ -1,0 +1,13 @@
+{
+  "id": 13774,
+  "name": "SHORE HAVEN",
+  "slug": "shore-haven",
+  "logo": "logos/shore-haven.svg",
+  "models": [
+    {
+      "id": 36899,
+      "name": "Shore Haven",
+      "slug": "shore-haven"
+    }
+  ]
+}

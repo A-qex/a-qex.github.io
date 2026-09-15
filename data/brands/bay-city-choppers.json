@@ -1,0 +1,13 @@
+{
+  "id": 1787,
+  "name": "BAY CITY CHOPPERS",
+  "slug": "bay-city-choppers",
+  "logo": "logos/bay-city-choppers.svg",
+  "models": [
+    {
+      "id": 5223,
+      "name": "Bay City Choppers",
+      "slug": "bay-city-choppers"
+    }
+  ]
+}

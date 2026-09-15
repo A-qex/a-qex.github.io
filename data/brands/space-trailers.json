@@ -1,0 +1,13 @@
+{
+  "id": 10808,
+  "name": "SPACE TRAILERS",
+  "slug": "space-trailers",
+  "logo": "logos/space-trailers.svg",
+  "models": [
+    {
+      "id": 28343,
+      "name": "Space Trailers",
+      "slug": "space-trailers"
+    }
+  ]
+}

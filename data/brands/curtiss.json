@@ -1,0 +1,28 @@
+{
+  "id": 9059,
+  "name": "CURTISS",
+  "slug": "curtiss",
+  "logo": "logos/curtiss.svg",
+  "models": [
+    {
+      "id": 23285,
+      "name": "Hercules",
+      "slug": "hercules"
+    },
+    {
+      "id": 23286,
+      "name": "Zeus T Block",
+      "slug": "zeus-t-block"
+    },
+    {
+      "id": 23287,
+      "name": "Starfire V Block",
+      "slug": "starfire-v-block"
+    },
+    {
+      "id": 23288,
+      "name": "Warhawk",
+      "slug": "warhawk"
+    }
+  ]
+}

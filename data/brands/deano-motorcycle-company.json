@@ -1,0 +1,13 @@
+{
+  "id": 743,
+  "name": "DEANO MOTORCYCLE COMPANY",
+  "slug": "deano-motorcycle-company",
+  "logo": "logos/deano-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 3890,
+      "name": "Deano Motorcycle Company",
+      "slug": "deano-motorcycle-company"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3662,
+  "name": "TOMMY 2-WAY TRAILER",
+  "slug": "tommy-2-way-trailer",
+  "logo": "logos/tommy-2-way-trailer.svg",
+  "models": [
+    {
+      "id": 8060,
+      "name": "Tommy 2-Way Trailer",
+      "slug": "tommy-2-way-trailer"
+    }
+  ]
+}

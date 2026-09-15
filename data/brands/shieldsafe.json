@@ -1,0 +1,13 @@
+{
+  "id": 9472,
+  "name": "SHIELDSAFE",
+  "slug": "shieldsafe",
+  "logo": "logos/shieldsafe.svg",
+  "models": [
+    {
+      "id": 23735,
+      "name": "ShieldSafe",
+      "slug": "shieldsafe"
+    }
+  ]
+}

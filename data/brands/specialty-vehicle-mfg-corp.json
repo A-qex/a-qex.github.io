@@ -1,0 +1,28 @@
+{
+  "id": 5910,
+  "name": "SPECIALTY VEHICLE MFG CORP",
+  "slug": "specialty-vehicle-mfg-corp",
+  "logo": "logos/specialty-vehicle-mfg-corp.svg",
+  "models": [
+    {
+      "id": 15386,
+      "name": "Specialty Vehicle - Trailer",
+      "slug": "specialty-vehicle-trailer"
+    },
+    {
+      "id": 26545,
+      "name": "Specialty Vehicle - Bus",
+      "slug": "specialty-vehicle-bus"
+    },
+    {
+      "id": 26546,
+      "name": "Specialty Vehicle - Multipurpose",
+      "slug": "specialty-vehicle-multipurpose"
+    },
+    {
+      "id": 26547,
+      "name": "Specialty Vehicle - Paratransit",
+      "slug": "specialty-vehicle-paratransit"
+    }
+  ]
+}

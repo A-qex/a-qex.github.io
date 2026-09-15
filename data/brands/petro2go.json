@@ -1,0 +1,13 @@
+{
+  "id": 2724,
+  "name": "PETRO2GO",
+  "slug": "petro2go",
+  "logo": "logos/petro2go.svg",
+  "models": [
+    {
+      "id": 6641,
+      "name": "Petro2Go",
+      "slug": "petro2go"
+    }
+  ]
+}

@@ -1,0 +1,903 @@
+{
+  "id": 509,
+  "name": "SUZUKI",
+  "slug": "suzuki",
+  "logo": "logos/suzuki.svg",
+  "models": [
+    {
+      "id": 2097,
+      "name": "Marauder 250",
+      "slug": "marauder-250"
+    },
+    {
+      "id": 2104,
+      "name": "Bandit 650",
+      "slug": "bandit-650"
+    },
+    {
+      "id": 2105,
+      "name": "Bandit 650S",
+      "slug": "bandit-650s"
+    },
+    {
+      "id": 2116,
+      "name": "Intruder 800",
+      "slug": "intruder-800"
+    },
+    {
+      "id": 2122,
+      "name": "Bandit 1250S",
+      "slug": "bandit-1250s"
+    },
+    {
+      "id": 2125,
+      "name": "Boulevard C90/C90T",
+      "slug": "boulevard-c90-c90t"
+    },
+    {
+      "id": 2138,
+      "name": "QuadSport Z250",
+      "slug": "quadsport-z250"
+    },
+    {
+      "id": 2144,
+      "name": "QuadRunner 500",
+      "slug": "quadrunner-500"
+    },
+    {
+      "id": 2145,
+      "name": "QuadMaster 500",
+      "slug": "quadmaster-500"
+    },
+    {
+      "id": 3139,
+      "name": "Aerio",
+      "slug": "aerio"
+    },
+    {
+      "id": 3143,
+      "name": "XL7",
+      "slug": "xl7"
+    },
+    {
+      "id": 3152,
+      "name": "SX4",
+      "slug": "sx4"
+    },
+    {
+      "id": 3156,
+      "name": "Equator",
+      "slug": "equator"
+    },
+    {
+      "id": 3157,
+      "name": "Kizashi",
+      "slug": "kizashi"
+    },
+    {
+      "id": 3186,
+      "name": "DR-Z70",
+      "slug": "dr-z70"
+    },
+    {
+      "id": 3187,
+      "name": "DR-Z125L",
+      "slug": "dr-z125l"
+    },
+    {
+      "id": 3189,
+      "name": "DR-Z250",
+      "slug": "dr-z250"
+    },
+    {
+      "id": 3191,
+      "name": "RM85",
+      "slug": "rm85"
+    },
+    {
+      "id": 3196,
+      "name": "RM-Z450L",
+      "slug": "rm-z450l"
+    },
+    {
+      "id": 3208,
+      "name": "KingQuad 450 Axi",
+      "slug": "kingquad-450-axi"
+    },
+    {
+      "id": 3272,
+      "name": "JR80",
+      "slug": "jr80"
+    },
+    {
+      "id": 3394,
+      "name": "Boulevard C109R/C109RT",
+      "slug": "boulevard-c109r-c109rt"
+    },
+    {
+      "id": 3396,
+      "name": "Gladius 650",
+      "slug": "gladius-650"
+    },
+    {
+      "id": 3397,
+      "name": "GSX650F",
+      "slug": "gsx650f"
+    },
+    {
+      "id": 3400,
+      "name": "B-King",
+      "slug": "b-king"
+    },
+    {
+      "id": 3402,
+      "name": "Boulevard M109",
+      "slug": "boulevard-m109"
+    },
+    {
+      "id": 6105,
+      "name": "Swift",
+      "slug": "swift"
+    },
+    {
+      "id": 6106,
+      "name": "Forenza",
+      "slug": "forenza"
+    },
+    {
+      "id": 6107,
+      "name": "Reno",
+      "slug": "reno"
+    },
+    {
+      "id": 8564,
+      "name": "Esteem",
+      "slug": "esteem"
+    },
+    {
+      "id": 8568,
+      "name": "Vitara",
+      "slug": "vitara"
+    },
+    {
+      "id": 8572,
+      "name": "Sidekick",
+      "slug": "sidekick"
+    },
+    {
+      "id": 8574,
+      "name": "Sidekick Sport",
+      "slug": "sidekick-sport"
+    },
+    {
+      "id": 8575,
+      "name": "X-90",
+      "slug": "x-90"
+    },
+    {
+      "id": 8588,
+      "name": "TL1000R",
+      "slug": "tl1000r"
+    },
+    {
+      "id": 8590,
+      "name": "DR350S",
+      "slug": "dr350s"
+    },
+    {
+      "id": 8592,
+      "name": "Bandit 600S",
+      "slug": "bandit-600s"
+    },
+    {
+      "id": 8593,
+      "name": "Savage",
+      "slug": "savage"
+    },
+    {
+      "id": 8595,
+      "name": "RF900R",
+      "slug": "rf900r"
+    },
+    {
+      "id": 8596,
+      "name": "TL1000S",
+      "slug": "tl1000s"
+    },
+    {
+      "id": 10211,
+      "name": "Boulevard C90/C90T, C90 B.O.S.S./C90T B.O.S.S.",
+      "slug": "boulevard-c90-c90t-c90-b-o-s-s-c90t-b-o-s-s"
+    },
+    {
+      "id": 10244,
+      "name": "GW250",
+      "slug": "gw250"
+    },
+    {
+      "id": 10246,
+      "name": "GSX-S1000",
+      "slug": "gsx-s1000"
+    },
+    {
+      "id": 10248,
+      "name": "GSX-S1000F",
+      "slug": "gsx-s1000f"
+    },
+    {
+      "id": 10255,
+      "name": "QuadMaster 50",
+      "slug": "quadmaster-50"
+    },
+    {
+      "id": 10256,
+      "name": "QuadSport 80",
+      "slug": "quadsport-80"
+    },
+    {
+      "id": 10257,
+      "name": "QuadRunner 160",
+      "slug": "quadrunner-160"
+    },
+    {
+      "id": 10258,
+      "name": "Ozark 250",
+      "slug": "ozark-250"
+    },
+    {
+      "id": 10259,
+      "name": "QuadRunner 250",
+      "slug": "quadrunner-250"
+    },
+    {
+      "id": 10260,
+      "name": "KingQuad 300",
+      "slug": "kingquad-300"
+    },
+    {
+      "id": 10267,
+      "name": "GS500",
+      "slug": "gs500"
+    },
+    {
+      "id": 10268,
+      "name": "Katana 600",
+      "slug": "katana-600"
+    },
+    {
+      "id": 10269,
+      "name": "Bandit 600",
+      "slug": "bandit-600"
+    },
+    {
+      "id": 10271,
+      "name": "Katana 750",
+      "slug": "katana-750"
+    },
+    {
+      "id": 10272,
+      "name": "Boulevard C50",
+      "slug": "boulevard-c50"
+    },
+    {
+      "id": 10274,
+      "name": "Intruder 1400",
+      "slug": "intruder-1400"
+    },
+    {
+      "id": 10275,
+      "name": "Intruder 1500 LC",
+      "slug": "intruder-1500-lc"
+    },
+    {
+      "id": 10276,
+      "name": "JR50",
+      "slug": "jr50"
+    },
+    {
+      "id": 10277,
+      "name": "DR-Z400",
+      "slug": "dr-z400"
+    },
+    {
+      "id": 10278,
+      "name": "RM125",
+      "slug": "rm125"
+    },
+    {
+      "id": 10279,
+      "name": "RM250",
+      "slug": "rm250"
+    },
+    {
+      "id": 10282,
+      "name": "DR-Z110",
+      "slug": "dr-z110"
+    },
+    {
+      "id": 10286,
+      "name": "RM60",
+      "slug": "rm60"
+    },
+    {
+      "id": 10287,
+      "name": "RM65",
+      "slug": "rm65"
+    },
+    {
+      "id": 10288,
+      "name": "RM100",
+      "slug": "rm100"
+    },
+    {
+      "id": 10291,
+      "name": "Grand Vitara",
+      "slug": "grand-vitara"
+    },
+    {
+      "id": 10292,
+      "name": "Grand Vitara XL-7",
+      "slug": "grand-vitara-xl-7"
+    },
+    {
+      "id": 10294,
+      "name": "Bandit 1200S",
+      "slug": "bandit-1200s"
+    },
+    {
+      "id": 10296,
+      "name": "SV650",
+      "slug": "sv650"
+    },
+    {
+      "id": 10987,
+      "name": "Verona",
+      "slug": "verona"
+    },
+    {
+      "id": 11605,
+      "name": "Samurai",
+      "slug": "samurai"
+    },
+    {
+      "id": 12756,
+      "name": "VanVan 200",
+      "slug": "vanvan-200"
+    },
+    {
+      "id": 12766,
+      "name": "GSX-R1000R",
+      "slug": "gsx-r1000r"
+    },
+    {
+      "id": 13145,
+      "name": "KingQuad 500 Axi",
+      "slug": "kingquad-500-axi"
+    },
+    {
+      "id": 13148,
+      "name": "QuadRacer 450",
+      "slug": "quadracer-450"
+    },
+    {
+      "id": 13152,
+      "name": "QuadSport Z400",
+      "slug": "quadsport-z400"
+    },
+    {
+      "id": 13155,
+      "name": "RM-Z250",
+      "slug": "rm-z250"
+    },
+    {
+      "id": 13156,
+      "name": "RM-Z450",
+      "slug": "rm-z450"
+    },
+    {
+      "id": 13157,
+      "name": "DR-Z400S",
+      "slug": "dr-z400s"
+    },
+    {
+      "id": 13159,
+      "name": "DR-Z125",
+      "slug": "dr-z125"
+    },
+    {
+      "id": 13160,
+      "name": "RMX450",
+      "slug": "rmx450"
+    },
+    {
+      "id": 13162,
+      "name": "GSX-R600",
+      "slug": "gsx-r600"
+    },
+    {
+      "id": 13163,
+      "name": "GSX-R750",
+      "slug": "gsx-r750"
+    },
+    {
+      "id": 13164,
+      "name": "Bandit 1250F",
+      "slug": "bandit-1250f"
+    },
+    {
+      "id": 13170,
+      "name": "TU250X",
+      "slug": "tu250x"
+    },
+    {
+      "id": 13173,
+      "name": "Boulevard M109R",
+      "slug": "boulevard-m109r"
+    },
+    {
+      "id": 13177,
+      "name": "Address V125",
+      "slug": "address-v125"
+    },
+    {
+      "id": 13179,
+      "name": "GSX-R1000",
+      "slug": "gsx-r1000"
+    },
+    {
+      "id": 13180,
+      "name": "Boulevard S83",
+      "slug": "boulevard-s83"
+    },
+    {
+      "id": 13188,
+      "name": "Marauder 800",
+      "slug": "marauder-800"
+    },
+    {
+      "id": 13189,
+      "name": "SV1000S",
+      "slug": "sv1000s"
+    },
+    {
+      "id": 13197,
+      "name": "KingQuad 400 Fsi",
+      "slug": "kingquad-400-fsi"
+    },
+    {
+      "id": 13205,
+      "name": "Bandit 1200",
+      "slug": "bandit-1200"
+    },
+    {
+      "id": 13219,
+      "name": "KingQuad 400 Asi",
+      "slug": "kingquad-400-asi"
+    },
+    {
+      "id": 13223,
+      "name": "QUV620F",
+      "slug": "quv620f"
+    },
+    {
+      "id": 13229,
+      "name": "Twin Peaks 700",
+      "slug": "twin-peaks-700"
+    },
+    {
+      "id": 13230,
+      "name": "Boulevard M95",
+      "slug": "boulevard-m95"
+    },
+    {
+      "id": 13232,
+      "name": "GS500F",
+      "slug": "gs500f"
+    },
+    {
+      "id": 13269,
+      "name": "Eiger 400",
+      "slug": "eiger-400"
+    },
+    {
+      "id": 13275,
+      "name": "Vinson 500",
+      "slug": "vinson-500"
+    },
+    {
+      "id": 13281,
+      "name": "Marauder 1600",
+      "slug": "marauder-1600"
+    },
+    {
+      "id": 13293,
+      "name": "RM80",
+      "slug": "rm80"
+    },
+    {
+      "id": 13295,
+      "name": "DS80",
+      "slug": "ds80"
+    },
+    {
+      "id": 13298,
+      "name": "DR350",
+      "slug": "dr350"
+    },
+    {
+      "id": 13299,
+      "name": "GN125",
+      "slug": "gn125"
+    },
+    {
+      "id": 13300,
+      "name": "RMX250",
+      "slug": "rmx250"
+    },
+    {
+      "id": 13302,
+      "name": "KingQuad 280",
+      "slug": "kingquad-280"
+    },
+    {
+      "id": 13304,
+      "name": "RF600R",
+      "slug": "rf600r"
+    },
+    {
+      "id": 13305,
+      "name": "DR125S",
+      "slug": "dr125s"
+    },
+    {
+      "id": 13307,
+      "name": "DR250S",
+      "slug": "dr250s"
+    },
+    {
+      "id": 14393,
+      "name": "Low Speed Vehicle",
+      "slug": "low-speed-vehicle"
+    },
+    {
+      "id": 14592,
+      "name": "Bandit 400",
+      "slug": "bandit-400"
+    },
+    {
+      "id": 14593,
+      "name": "GSX1100G",
+      "slug": "gsx1100g"
+    },
+    {
+      "id": 14594,
+      "name": "DR650S",
+      "slug": "dr650s"
+    },
+    {
+      "id": 14597,
+      "name": "Forsa",
+      "slug": "forsa"
+    },
+    {
+      "id": 14607,
+      "name": "GSX-R1100",
+      "slug": "gsx-r1100"
+    },
+    {
+      "id": 14608,
+      "name": "GS550L",
+      "slug": "gs550l"
+    },
+    {
+      "id": 14609,
+      "name": "GS700E",
+      "slug": "gs700e"
+    },
+    {
+      "id": 14610,
+      "name": "GS1150",
+      "slug": "gs1150"
+    },
+    {
+      "id": 14611,
+      "name": "SP600",
+      "slug": "sp600"
+    },
+    {
+      "id": 14612,
+      "name": "Madura",
+      "slug": "madura"
+    },
+    {
+      "id": 14812,
+      "name": "Business",
+      "slug": "business"
+    },
+    {
+      "id": 14814,
+      "name": "Family",
+      "slug": "family"
+    },
+    {
+      "id": 14815,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 14816,
+      "name": "Leisure",
+      "slug": "leisure"
+    },
+    {
+      "id": 14817,
+      "name": "Enduro",
+      "slug": "enduro"
+    },
+    {
+      "id": 14818,
+      "name": "Off Road Play",
+      "slug": "off-road-play"
+    },
+    {
+      "id": 14819,
+      "name": "Mini-Leisure",
+      "slug": "mini-leisure"
+    },
+    {
+      "id": 14820,
+      "name": "Moto-Cross",
+      "slug": "moto-cross"
+    },
+    {
+      "id": 18900,
+      "name": "GSX250R",
+      "slug": "gsx250r"
+    },
+    {
+      "id": 18917,
+      "name": "Boulevard C90 B.O.S.S.",
+      "slug": "boulevard-c90-b-o-s-s"
+    },
+    {
+      "id": 18921,
+      "name": "V-Strom 650XT",
+      "slug": "v-strom-650xt"
+    },
+    {
+      "id": 18922,
+      "name": "V-Strom 1000",
+      "slug": "v-strom-1000"
+    },
+    {
+      "id": 18963,
+      "name": "Burgman 650",
+      "slug": "burgman-650"
+    },
+    {
+      "id": 24802,
+      "name": "Boulevard M90",
+      "slug": "boulevard-m90"
+    },
+    {
+      "id": 24803,
+      "name": "Boulevard M50",
+      "slug": "boulevard-m50"
+    },
+    {
+      "id": 24804,
+      "name": "Boulevard C90 B.O.S.S./Boulevard C90T",
+      "slug": "boulevard-c90-b-o-s-s-boulevard-c90t"
+    },
+    {
+      "id": 24805,
+      "name": "Boulevard C50/C50T",
+      "slug": "boulevard-c50-c50t"
+    },
+    {
+      "id": 24806,
+      "name": "Boulevard S40",
+      "slug": "boulevard-s40"
+    },
+    {
+      "id": 24905,
+      "name": "RMX450Z",
+      "slug": "rmx450z"
+    },
+    {
+      "id": 24934,
+      "name": "QuadSport Z90",
+      "slug": "quadsport-z90"
+    },
+    {
+      "id": 24935,
+      "name": "QuadSport Z50",
+      "slug": "quadsport-z50"
+    },
+    {
+      "id": 25565,
+      "name": "V-Strom 1000XT",
+      "slug": "v-strom-1000xt"
+    },
+    {
+      "id": 26271,
+      "name": "Boulevard C50T",
+      "slug": "boulevard-c50t"
+    },
+    {
+      "id": 26277,
+      "name": "Burgman 400",
+      "slug": "burgman-400"
+    },
+    {
+      "id": 26278,
+      "name": "Burgman 200",
+      "slug": "burgman-200"
+    },
+    {
+      "id": 26827,
+      "name": "Cavalcade",
+      "slug": "cavalcade"
+    },
+    {
+      "id": 26828,
+      "name": "VS700",
+      "slug": "vs700"
+    },
+    {
+      "id": 26845,
+      "name": "Intruder 750",
+      "slug": "intruder-750"
+    },
+    {
+      "id": 26846,
+      "name": "GSX1100",
+      "slug": "gsx1100"
+    },
+    {
+      "id": 26848,
+      "name": "GS750",
+      "slug": "gs750"
+    },
+    {
+      "id": 26855,
+      "name": "SP200",
+      "slug": "sp200"
+    },
+    {
+      "id": 26856,
+      "name": "GS450",
+      "slug": "gs450"
+    },
+    {
+      "id": 27299,
+      "name": "DR-Z400SM",
+      "slug": "dr-z400sm"
+    },
+    {
+      "id": 27300,
+      "name": "DR200S",
+      "slug": "dr200s"
+    },
+    {
+      "id": 27303,
+      "name": "V-Strom 1050",
+      "slug": "v-strom-1050"
+    },
+    {
+      "id": 27304,
+      "name": "V-Strom 1050XT",
+      "slug": "v-strom-1050xt"
+    },
+    {
+      "id": 27454,
+      "name": "Boulevard M109R B.O.S.S.",
+      "slug": "boulevard-m109r-b-o-s-s"
+    },
+    {
+      "id": 27457,
+      "name": "GSX-S750",
+      "slug": "gsx-s750"
+    },
+    {
+      "id": 27458,
+      "name": "V-Strom 650",
+      "slug": "v-strom-650"
+    },
+    {
+      "id": 29463,
+      "name": "Boulevard",
+      "slug": "boulevard"
+    },
+    {
+      "id": 30371,
+      "name": "DR250F",
+      "slug": "dr250f"
+    },
+    {
+      "id": 30390,
+      "name": "DR-Z50",
+      "slug": "dr-z50"
+    },
+    {
+      "id": 30574,
+      "name": "Hayabusa",
+      "slug": "hayabusa"
+    },
+    {
+      "id": 30575,
+      "name": "Katana 1000",
+      "slug": "katana-1000"
+    },
+    {
+      "id": 30784,
+      "name": "DL1050",
+      "slug": "dl1050"
+    },
+    {
+      "id": 31489,
+      "name": "V-Strom 800DE",
+      "slug": "v-strom-800de"
+    },
+    {
+      "id": 31490,
+      "name": "GSX-8S",
+      "slug": "gsx-8s"
+    },
+    {
+      "id": 32478,
+      "name": "GSX-S1000GT/GSX-S1000GT+",
+      "slug": "gsx-s1000gt-gsx-s1000gt"
+    },
+    {
+      "id": 33171,
+      "name": "V-Strom 800",
+      "slug": "v-strom-800"
+    },
+    {
+      "id": 33295,
+      "name": "GSX-8R",
+      "slug": "gsx-8r"
+    },
+    {
+      "id": 36685,
+      "name": "GSX-8T",
+      "slug": "gsx-8t"
+    },
+    {
+      "id": 36686,
+      "name": "GSX-8TT",
+      "slug": "gsx-8tt"
+    },
+    {
+      "id": 36985,
+      "name": "GSX-S1000GT",
+      "slug": "gsx-s1000gt"
+    },
+    {
+      "id": 36992,
+      "name": "DR-Z4S",
+      "slug": "dr-z4s"
+    },
+    {
+      "id": 38075,
+      "name": "KingQuad 750 Axi",
+      "slug": "kingquad-750-axi"
+    },
+    {
+      "id": 38078,
+      "name": "KingQuad 700 Axi",
+      "slug": "kingquad-700-axi"
+    },
+    {
+      "id": 38105,
+      "name": "QuadSport 50",
+      "slug": "quadsport-50"
+    },
+    {
+      "id": 38106,
+      "name": "Boulevard S50",
+      "slug": "boulevard-s50"
+    }
+  ]
+}

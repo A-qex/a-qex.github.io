@@ -1,0 +1,13 @@
+{
+  "id": 12155,
+  "name": "EDGE-EV",
+  "slug": "edge-ev",
+  "logo": "logos/edge-ev.svg",
+  "models": [
+    {
+      "id": 31579,
+      "name": "Edge-EV",
+      "slug": "edge-ev"
+    }
+  ]
+}

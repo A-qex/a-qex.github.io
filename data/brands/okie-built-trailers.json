@@ -1,0 +1,13 @@
+{
+  "id": 4878,
+  "name": "OKIE BUILT TRAILERS",
+  "slug": "okie-built-trailers",
+  "logo": "logos/okie-built-trailers.svg",
+  "models": [
+    {
+      "id": 11787,
+      "name": "Okie Built Trailers",
+      "slug": "okie-built-trailers"
+    }
+  ]
+}

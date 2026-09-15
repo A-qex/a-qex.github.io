@@ -1,0 +1,18 @@
+{
+  "id": 13925,
+  "name": "EXPRESS CUSTOM",
+  "slug": "express-custom",
+  "logo": "logos/express-custom.svg",
+  "models": [
+    {
+      "id": 22398,
+      "name": "Express Custom Trailer Mfg. Inc.",
+      "slug": "express-custom-trailer-mfg-inc"
+    },
+    {
+      "id": 37324,
+      "name": "Express Custom",
+      "slug": "express-custom"
+    }
+  ]
+}

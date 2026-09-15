@@ -1,0 +1,473 @@
+{
+  "id": 3395,
+  "name": "ZNEN",
+  "slug": "znen",
+  "logo": "logos/znen.svg",
+  "models": [
+    {
+      "id": 7683,
+      "name": "ZNEN",
+      "slug": "znen"
+    },
+    {
+      "id": 13525,
+      "name": "ZN50QT/ ZN150T",
+      "slug": "zn50qt-zn150t"
+    },
+    {
+      "id": 13537,
+      "name": "ZN50QT/ ZN150T/ZN250T/ZN300T",
+      "slug": "zn50qt-zn150t-zn250t-zn300t"
+    },
+    {
+      "id": 13538,
+      "name": "ZN150T/ZN250T/ZN300T",
+      "slug": "zn150t-zn250t-zn300t"
+    },
+    {
+      "id": 27082,
+      "name": "Electric Motorcycle",
+      "slug": "electric-motorcycle"
+    },
+    {
+      "id": 27083,
+      "name": "Electric Mopeds",
+      "slug": "electric-mopeds"
+    },
+    {
+      "id": 28525,
+      "name": "Twist N' Go (TNG)",
+      "slug": "twist-n-go-tng"
+    },
+    {
+      "id": 32463,
+      "name": "ZN50QT/ZN150T/ZN175T",
+      "slug": "zn50qt-zn150t-zn175t"
+    },
+    {
+      "id": 32464,
+      "name": "ZN50QT/ZN150T/ZN250T/ZN300T/ZN175T",
+      "slug": "zn50qt-zn150t-zn250t-zn300t-zn175t"
+    },
+    {
+      "id": 32466,
+      "name": "ZN150T/ZN175T/ZN250T/ZN300T",
+      "slug": "zn150t-zn175t-zn250t-zn300t"
+    },
+    {
+      "id": 32467,
+      "name": "ZN150/ZN175/ZN250/ZN300/ZN350",
+      "slug": "zn150-zn175-zn250-zn300-zn350"
+    },
+    {
+      "id": 33878,
+      "name": "F10, Cruise",
+      "slug": "f10-cruise"
+    },
+    {
+      "id": 33879,
+      "name": "Snail, Islander",
+      "slug": "snail-islander"
+    },
+    {
+      "id": 33880,
+      "name": "Aurora, Heritage",
+      "slug": "aurora-heritage"
+    },
+    {
+      "id": 33881,
+      "name": "Jet Classic, Palazzo",
+      "slug": "jet-classic-palazzo"
+    },
+    {
+      "id": 33882,
+      "name": "The Legend",
+      "slug": "the-legend"
+    },
+    {
+      "id": 33883,
+      "name": "Premier",
+      "slug": "premier"
+    },
+    {
+      "id": 33884,
+      "name": "BeMine",
+      "slug": "bemine"
+    },
+    {
+      "id": 33885,
+      "name": "Falcon, BeMine",
+      "slug": "falcon-bemine"
+    },
+    {
+      "id": 33886,
+      "name": "Prestige",
+      "slug": "prestige"
+    },
+    {
+      "id": 33887,
+      "name": "Sport Edition",
+      "slug": "sport-edition"
+    },
+    {
+      "id": 33888,
+      "name": "Trophy",
+      "slug": "trophy"
+    },
+    {
+      "id": 33889,
+      "name": "Sun",
+      "slug": "sun"
+    },
+    {
+      "id": 33890,
+      "name": "Sun3, RX",
+      "slug": "sun3-rx"
+    },
+    {
+      "id": 33891,
+      "name": "Breezys",
+      "slug": "breezys"
+    },
+    {
+      "id": 33892,
+      "name": "Bomb, Tuscan",
+      "slug": "bomb-tuscan"
+    },
+    {
+      "id": 33893,
+      "name": "Shuttle, Pug",
+      "slug": "shuttle-pug"
+    },
+    {
+      "id": 33894,
+      "name": "Kerrigan",
+      "slug": "kerrigan"
+    },
+    {
+      "id": 33895,
+      "name": "Roman",
+      "slug": "roman"
+    },
+    {
+      "id": 33896,
+      "name": "R8, Blaze, Valkyrie",
+      "slug": "r8-blaze-valkyrie"
+    },
+    {
+      "id": 33897,
+      "name": "Hound, Astro",
+      "slug": "hound-astro"
+    },
+    {
+      "id": 33898,
+      "name": "Chelsea",
+      "slug": "chelsea"
+    },
+    {
+      "id": 33899,
+      "name": "VPA, Bella",
+      "slug": "vpa-bella"
+    },
+    {
+      "id": 33900,
+      "name": "Lucky",
+      "slug": "lucky"
+    },
+    {
+      "id": 33901,
+      "name": "Roguestar",
+      "slug": "roguestar"
+    },
+    {
+      "id": 33902,
+      "name": "Cross, R-X, Cavalier",
+      "slug": "cross-r-x-cavalier"
+    },
+    {
+      "id": 33903,
+      "name": "Rugby, Marshal",
+      "slug": "rugby-marshal"
+    },
+    {
+      "id": 33904,
+      "name": "V-50, V-150",
+      "slug": "v-50-v-150"
+    },
+    {
+      "id": 33905,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 33906,
+      "name": "H7",
+      "slug": "h7"
+    },
+    {
+      "id": 33907,
+      "name": "Frigate",
+      "slug": "frigate"
+    },
+    {
+      "id": 33908,
+      "name": "Revival2, Lightning",
+      "slug": "revival2-lightning"
+    },
+    {
+      "id": 33909,
+      "name": "Hound II",
+      "slug": "hound-ii"
+    },
+    {
+      "id": 33910,
+      "name": "Honeystar, CONCEPT",
+      "slug": "honeystar-concept"
+    },
+    {
+      "id": 33911,
+      "name": "Vogue",
+      "slug": "vogue"
+    },
+    {
+      "id": 33912,
+      "name": "Racestar",
+      "slug": "racestar"
+    },
+    {
+      "id": 33913,
+      "name": "Nitro Sport, Lightning II",
+      "slug": "nitro-sport-lightning-ii"
+    },
+    {
+      "id": 33914,
+      "name": "JOC",
+      "slug": "joc"
+    },
+    {
+      "id": 33915,
+      "name": "Grace",
+      "slug": "grace"
+    },
+    {
+      "id": 33916,
+      "name": "JOG",
+      "slug": "jog"
+    },
+    {
+      "id": 33917,
+      "name": "Angel",
+      "slug": "angel"
+    },
+    {
+      "id": 33918,
+      "name": "Superhawk",
+      "slug": "superhawk"
+    },
+    {
+      "id": 33919,
+      "name": "S-JOG",
+      "slug": "s-jog"
+    },
+    {
+      "id": 33920,
+      "name": "Lightning III",
+      "slug": "lightning-iii"
+    },
+    {
+      "id": 33921,
+      "name": "TANK",
+      "slug": "tank"
+    },
+    {
+      "id": 33922,
+      "name": "BACKPACKER",
+      "slug": "backpacker"
+    },
+    {
+      "id": 33923,
+      "name": "AMAX",
+      "slug": "amax"
+    },
+    {
+      "id": 33924,
+      "name": "Veracruz",
+      "slug": "veracruz"
+    },
+    {
+      "id": 33925,
+      "name": "Tiger",
+      "slug": "tiger"
+    },
+    {
+      "id": 33926,
+      "name": "Coral",
+      "slug": "coral"
+    },
+    {
+      "id": 33927,
+      "name": "R9",
+      "slug": "r9"
+    },
+    {
+      "id": 33928,
+      "name": "NMAX",
+      "slug": "nmax"
+    },
+    {
+      "id": 33929,
+      "name": "Jumbo",
+      "slug": "jumbo"
+    },
+    {
+      "id": 33930,
+      "name": "V12",
+      "slug": "v12"
+    },
+    {
+      "id": 33931,
+      "name": "K25",
+      "slug": "k25"
+    },
+    {
+      "id": 33932,
+      "name": "NVH",
+      "slug": "nvh"
+    },
+    {
+      "id": 33933,
+      "name": "V11",
+      "slug": "v11"
+    },
+    {
+      "id": 33934,
+      "name": "Valiant",
+      "slug": "valiant"
+    },
+    {
+      "id": 33935,
+      "name": "Tiggo",
+      "slug": "tiggo"
+    },
+    {
+      "id": 33936,
+      "name": "K26",
+      "slug": "k26"
+    },
+    {
+      "id": 33939,
+      "name": "TANK II",
+      "slug": "tank-ii"
+    },
+    {
+      "id": 33940,
+      "name": "TANK III",
+      "slug": "tank-iii"
+    },
+    {
+      "id": 34767,
+      "name": "E-S1",
+      "slug": "e-s1"
+    },
+    {
+      "id": 35105,
+      "name": "Nitro Sport",
+      "slug": "nitro-sport"
+    },
+    {
+      "id": 35106,
+      "name": "Lightning II",
+      "slug": "lightning-ii"
+    },
+    {
+      "id": 35179,
+      "name": "Sand",
+      "slug": "sand"
+    },
+    {
+      "id": 35180,
+      "name": "Fairfax, Backpacker",
+      "slug": "fairfax-backpacker"
+    },
+    {
+      "id": 35181,
+      "name": "XRV",
+      "slug": "xrv"
+    },
+    {
+      "id": 35182,
+      "name": "Monkey, Breezy",
+      "slug": "monkey-breezy"
+    },
+    {
+      "id": 35183,
+      "name": "Montage",
+      "slug": "montage"
+    },
+    {
+      "id": 35184,
+      "name": "Melody",
+      "slug": "melody"
+    },
+    {
+      "id": 35185,
+      "name": "Action",
+      "slug": "action"
+    },
+    {
+      "id": 35186,
+      "name": "Mirage",
+      "slug": "mirage"
+    },
+    {
+      "id": 35187,
+      "name": "Tesla",
+      "slug": "tesla"
+    },
+    {
+      "id": 35188,
+      "name": "Fairy",
+      "slug": "fairy"
+    },
+    {
+      "id": 35189,
+      "name": "Revival",
+      "slug": "revival"
+    },
+    {
+      "id": 36936,
+      "name": "Gaia",
+      "slug": "gaia"
+    },
+    {
+      "id": 36937,
+      "name": "P1",
+      "slug": "p1"
+    },
+    {
+      "id": 36938,
+      "name": "Kingkong",
+      "slug": "kingkong"
+    },
+    {
+      "id": 36939,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 36940,
+      "name": "BMS",
+      "slug": "bms"
+    },
+    {
+      "id": 37197,
+      "name": "Infinite Machine P1",
+      "slug": "infinite-machine-p1"
+    },
+    {
+      "id": 37987,
+      "name": "ADV",
+      "slug": "adv"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10251,
+  "name": "RETRIEVER TRAILERS",
+  "slug": "retriever-trailers",
+  "logo": "logos/retriever-trailers.svg",
+  "models": [
+    {
+      "id": 5303,
+      "name": "Retriever Trailers",
+      "slug": "retriever-trailers"
+    }
+  ]
+}

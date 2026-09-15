@@ -1,0 +1,13 @@
+{
+  "id": 12929,
+  "name": "TRETTER BUILT",
+  "slug": "tretter-built",
+  "logo": "logos/tretter-built.svg",
+  "models": [
+    {
+      "id": 33997,
+      "name": "TRETTER BUILT",
+      "slug": "tretter-built"
+    }
+  ]
+}

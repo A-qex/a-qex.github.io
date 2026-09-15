@@ -1,0 +1,13 @@
+{
+  "id": 14055,
+  "name": "RYDON",
+  "slug": "rydon",
+  "logo": "logos/rydon.svg",
+  "models": [
+    {
+      "id": 37856,
+      "name": "Rydon",
+      "slug": "rydon"
+    }
+  ]
+}

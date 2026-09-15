@@ -1,0 +1,13 @@
+{
+  "id": 9333,
+  "name": "TAILORED TRAILERS",
+  "slug": "tailored-trailers",
+  "logo": "logos/tailored-trailers.svg",
+  "models": [
+    {
+      "id": 23569,
+      "name": "Tailored Trailers",
+      "slug": "tailored-trailers"
+    }
+  ]
+}

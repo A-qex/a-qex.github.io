@@ -1,0 +1,13 @@
+{
+  "id": 2752,
+  "name": "R&D PRECISION MACHINE & FAB INC",
+  "slug": "r-d-precision-machine-fab-inc",
+  "logo": "logos/r-d-precision-machine-fab-inc.svg",
+  "models": [
+    {
+      "id": 6677,
+      "name": "R&D Precision Machine & Fab Inc",
+      "slug": "r-d-precision-machine-fab-inc"
+    }
+  ]
+}

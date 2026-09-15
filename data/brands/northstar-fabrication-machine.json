@@ -1,0 +1,13 @@
+{
+  "id": 4322,
+  "name": "NORTHSTAR FABRICATION & MACHINE",
+  "slug": "northstar-fabrication-machine",
+  "logo": "logos/northstar-fabrication-machine.svg",
+  "models": [
+    {
+      "id": 9123,
+      "name": "NorthStar Fabrication & Machine",
+      "slug": "northstar-fabrication-machine"
+    }
+  ]
+}

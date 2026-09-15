@@ -1,0 +1,148 @@
+{
+  "id": 4474,
+  "name": "YAMASAKI",
+  "slug": "yamasaki",
+  "logo": "logos/yamasaki.svg",
+  "models": [
+    {
+      "id": 9335,
+      "name": "Yamasaki Two wheel",
+      "slug": "yamasaki-two-wheel"
+    },
+    {
+      "id": 26792,
+      "name": "Motofino",
+      "slug": "motofino"
+    },
+    {
+      "id": 26793,
+      "name": "MF/YM Scooter",
+      "slug": "mf-ym-scooter"
+    },
+    {
+      "id": 26794,
+      "name": "MF/YM Dune Buggy",
+      "slug": "mf-ym-dune-buggy"
+    },
+    {
+      "id": 26795,
+      "name": "Yamasaki Three wheel",
+      "slug": "yamasaki-three-wheel"
+    },
+    {
+      "id": 26957,
+      "name": "MB50 series",
+      "slug": "mb50-series"
+    },
+    {
+      "id": 26958,
+      "name": "YM50 series",
+      "slug": "ym50-series"
+    },
+    {
+      "id": 26959,
+      "name": "RT50 series",
+      "slug": "rt50-series"
+    },
+    {
+      "id": 26960,
+      "name": "YZ50 series",
+      "slug": "yz50-series"
+    },
+    {
+      "id": 26961,
+      "name": "YM125 series",
+      "slug": "ym125-series"
+    },
+    {
+      "id": 26962,
+      "name": "YM150 series",
+      "slug": "ym150-series"
+    },
+    {
+      "id": 26963,
+      "name": "YM200 series",
+      "slug": "ym200-series"
+    },
+    {
+      "id": 26964,
+      "name": "YM250 series and above",
+      "slug": "ym250-series-and-above"
+    },
+    {
+      "id": 26965,
+      "name": "YUM169 series",
+      "slug": "yum169-series"
+    },
+    {
+      "id": 26966,
+      "name": "N Lite series/NQi Lite series",
+      "slug": "n-lite-series-nqi-lite-series"
+    },
+    {
+      "id": 26967,
+      "name": "N Sport series/NQi Sport series",
+      "slug": "n-sport-series-nqi-sport-series"
+    },
+    {
+      "id": 26968,
+      "name": "N Pro series/NQi Pro series",
+      "slug": "n-pro-series-nqi-pro-series"
+    },
+    {
+      "id": 26970,
+      "name": "N Sharing series/NQi Sharing series",
+      "slug": "n-sharing-series-nqi-sharing-series"
+    },
+    {
+      "id": 26971,
+      "name": "N Cargo series/NQi Cargo series",
+      "slug": "n-cargo-series-nqi-cargo-series"
+    },
+    {
+      "id": 26972,
+      "name": "M+Lite series/MQi+ Lite series",
+      "slug": "m-lite-series-mqi-lite-series"
+    },
+    {
+      "id": 26973,
+      "name": "M+Sport series/MQi+ Sport series",
+      "slug": "m-sport-series-mqi-sport-series"
+    },
+    {
+      "id": 26974,
+      "name": "U Pro series/UQi Pro series",
+      "slug": "u-pro-series-uqi-pro-series"
+    },
+    {
+      "id": 26975,
+      "name": "UM series",
+      "slug": "um-series"
+    },
+    {
+      "id": 26976,
+      "name": "YM series",
+      "slug": "ym-series"
+    },
+    {
+      "id": 26977,
+      "name": "MB series",
+      "slug": "mb-series"
+    },
+    {
+      "id": 27095,
+      "name": "N -GT series/NQi GT series",
+      "slug": "n-gt-series-nqi-gt-series"
+    },
+    {
+      "id": 27096,
+      "name": "NQi GTS series",
+      "slug": "nqi-gts-series"
+    },
+    {
+      "id": 27097,
+      "name": "UQi GT series",
+      "slug": "uqi-gt-series"
+    }
+  ]
+}

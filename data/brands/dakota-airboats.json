@@ -1,0 +1,13 @@
+{
+  "id": 5427,
+  "name": "DAKOTA AIRBOATS",
+  "slug": "dakota-airboats",
+  "logo": "logos/dakota-airboats.svg",
+  "models": [
+    {
+      "id": 14103,
+      "name": "Dakota Airboats",
+      "slug": "dakota-airboats"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 3687,
+  "name": "WHEELER REELER",
+  "slug": "wheeler-reeler",
+  "logo": "logos/wheeler-reeler.svg",
+  "models": [
+    {
+      "id": 8096,
+      "name": "SLABACH ENTERPRISES",
+      "slug": "slabach-enterprises"
+    },
+    {
+      "id": 20786,
+      "name": "Model 35",
+      "slug": "model-35"
+    },
+    {
+      "id": 20787,
+      "name": "Model 60",
+      "slug": "model-60"
+    },
+    {
+      "id": 20788,
+      "name": "Model 85/ Vac/ Multi-Reel",
+      "slug": "model-85-vac-multi-reel"
+    }
+  ]
+}

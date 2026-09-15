@@ -1,0 +1,13 @@
+{
+  "id": 1547,
+  "name": "CHUY'S C&5 TRAILERS",
+  "slug": "chuy-s-c-5-trailers",
+  "logo": "logos/chuy-s-c-5-trailers.svg",
+  "models": [
+    {
+      "id": 4990,
+      "name": "Chuy's C& 5 Trailer",
+      "slug": "chuy-s-c-5-trailer"
+    }
+  ]
+}

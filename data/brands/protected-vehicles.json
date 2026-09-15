@@ -1,0 +1,23 @@
+{
+  "id": 2558,
+  "name": "PROTECTED VEHICLES",
+  "slug": "protected-vehicles",
+  "logo": "logos/protected-vehicles.svg",
+  "models": [
+    {
+      "id": 6385,
+      "name": "Light Mine Protective Vehicle",
+      "slug": "light-mine-protective-vehicle"
+    },
+    {
+      "id": 6386,
+      "name": "Medium Mine Protective Vehicle",
+      "slug": "medium-mine-protective-vehicle"
+    },
+    {
+      "id": 6387,
+      "name": "Heavy Mine Protective Vehicle",
+      "slug": "heavy-mine-protective-vehicle"
+    }
+  ]
+}

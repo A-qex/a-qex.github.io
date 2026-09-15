@@ -1,0 +1,13 @@
+{
+  "id": 11223,
+  "name": "BUZZ BODIES",
+  "slug": "buzz-bodies",
+  "logo": "logos/buzz-bodies.svg",
+  "models": [
+    {
+      "id": 29231,
+      "name": "Buzz Bodies",
+      "slug": "buzz-bodies"
+    }
+  ]
+}

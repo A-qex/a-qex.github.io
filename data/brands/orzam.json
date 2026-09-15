@@ -1,0 +1,13 @@
+{
+  "id": 11482,
+  "name": "ORZAM",
+  "slug": "orzam",
+  "logo": "logos/orzam.svg",
+  "models": [
+    {
+      "id": 29693,
+      "name": "ORZAM",
+      "slug": "orzam"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13993,
+  "name": "CENFLO MARINE",
+  "slug": "cenflo-marine",
+  "logo": "logos/cenflo-marine.svg",
+  "models": [
+    {
+      "id": 37484,
+      "name": "CenFlo Marine",
+      "slug": "cenflo-marine"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5540,
+  "name": "STIRLING",
+  "slug": "stirling",
+  "logo": "logos/stirling.svg",
+  "models": [
+    {
+      "id": 14310,
+      "name": "Stirling Innovative Products",
+      "slug": "stirling-innovative-products"
+    }
+  ]
+}

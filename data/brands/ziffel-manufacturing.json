@@ -1,0 +1,13 @@
+{
+  "id": 8172,
+  "name": "ZIFFEL MANUFACTURING",
+  "slug": "ziffel-manufacturing",
+  "logo": "logos/ziffel-manufacturing.svg",
+  "models": [
+    {
+      "id": 21822,
+      "name": "Steel Construction",
+      "slug": "steel-construction"
+    }
+  ]
+}

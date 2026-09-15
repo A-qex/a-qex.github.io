@@ -1,0 +1,13 @@
+{
+  "id": 4060,
+  "name": "EUROSPEED",
+  "slug": "eurospeed",
+  "logo": "logos/eurospeed.svg",
+  "models": [
+    {
+      "id": 8739,
+      "name": "Eurospeed, Inc.",
+      "slug": "eurospeed-inc"
+    }
+  ]
+}

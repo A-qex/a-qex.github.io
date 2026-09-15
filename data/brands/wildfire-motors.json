@@ -1,0 +1,23 @@
+{
+  "id": 3848,
+  "name": "WILDFIRE MOTORS",
+  "slug": "wildfire-motors",
+  "logo": "logos/wildfire-motors.svg",
+  "models": [
+    {
+      "id": 11278,
+      "name": "78",
+      "slug": "78"
+    },
+    {
+      "id": 11279,
+      "name": "87",
+      "slug": "87"
+    },
+    {
+      "id": 11280,
+      "name": "97",
+      "slug": "97"
+    }
+  ]
+}

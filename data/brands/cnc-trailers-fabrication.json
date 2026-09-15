@@ -1,0 +1,13 @@
+{
+  "id": 1751,
+  "name": "CNC TRAILERS FABRICATION",
+  "slug": "cnc-trailers-fabrication",
+  "logo": "logos/cnc-trailers-fabrication.svg",
+  "models": [
+    {
+      "id": 5175,
+      "name": "CnC TRAILERS FABRICATION",
+      "slug": "cnc-trailers-fabrication"
+    }
+  ]
+}

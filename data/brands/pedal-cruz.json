@@ -1,0 +1,13 @@
+{
+  "id": 13035,
+  "name": "PEDAL CRUZ",
+  "slug": "pedal-cruz",
+  "logo": "logos/pedal-cruz.svg",
+  "models": [
+    {
+      "id": 34329,
+      "name": "Pedal Cruz",
+      "slug": "pedal-cruz"
+    }
+  ]
+}

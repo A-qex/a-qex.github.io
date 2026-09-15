@@ -1,0 +1,33 @@
+{
+  "id": 5945,
+  "name": "TRAILMASTER",
+  "slug": "trailmaster",
+  "logo": "logos/trailmaster.svg",
+  "models": [
+    {
+      "id": 15640,
+      "name": "Trailmaster Trailer",
+      "slug": "trailmaster-trailer"
+    },
+    {
+      "id": 15641,
+      "name": "Trailmaster Jeep",
+      "slug": "trailmaster-jeep"
+    },
+    {
+      "id": 22893,
+      "name": "Arizona",
+      "slug": "arizona"
+    },
+    {
+      "id": 23566,
+      "name": "Trailmaster, Inc.",
+      "slug": "trailmaster-inc"
+    },
+    {
+      "id": 25369,
+      "name": "Trailmaster/Vanguard",
+      "slug": "trailmaster-vanguard"
+    }
+  ]
+}

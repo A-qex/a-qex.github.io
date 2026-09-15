@@ -1,0 +1,13 @@
+{
+  "id": 10971,
+  "name": "SAWTOOTH CARGO CARRIER",
+  "slug": "sawtooth-cargo-carrier",
+  "logo": "logos/sawtooth-cargo-carrier.svg",
+  "models": [
+    {
+      "id": 28708,
+      "name": "SAWTOOTH CARGO CARRIER",
+      "slug": "sawtooth-cargo-carrier"
+    }
+  ]
+}

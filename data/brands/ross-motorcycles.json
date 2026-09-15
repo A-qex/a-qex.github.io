@@ -1,0 +1,13 @@
+{
+  "id": 2972,
+  "name": "ROSS MOTORCYCLES",
+  "slug": "ross-motorcycles",
+  "logo": "logos/ross-motorcycles.svg",
+  "models": [
+    {
+      "id": 6978,
+      "name": "Ross Motorcycles",
+      "slug": "ross-motorcycles"
+    }
+  ]
+}

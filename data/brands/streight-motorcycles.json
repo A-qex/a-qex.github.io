@@ -1,0 +1,23 @@
+{
+  "id": 4342,
+  "name": "STREIGHT MOTORCYCLES",
+  "slug": "streight-motorcycles",
+  "logo": "logos/streight-motorcycles.svg",
+  "models": [
+    {
+      "id": 9144,
+      "name": "Joker",
+      "slug": "joker"
+    },
+    {
+      "id": 9145,
+      "name": "Jack Pot",
+      "slug": "jack-pot"
+    },
+    {
+      "id": 9146,
+      "name": "Pay Off",
+      "slug": "pay-off"
+    }
+  ]
+}

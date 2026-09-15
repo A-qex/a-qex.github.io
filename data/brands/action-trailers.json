@@ -1,0 +1,13 @@
+{
+  "id": 4799,
+  "name": "ACTION TRAILERS",
+  "slug": "action-trailers",
+  "logo": "logos/action-trailers.svg",
+  "models": [
+    {
+      "id": 10580,
+      "name": "Action Trailers",
+      "slug": "action-trailers"
+    }
+  ]
+}

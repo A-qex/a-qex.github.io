@@ -1,0 +1,28 @@
+{
+  "id": 1388,
+  "name": "CIMC",
+  "slug": "cimc",
+  "logo": "logos/cimc.svg",
+  "models": [
+    {
+      "id": 4736,
+      "name": "CIMC",
+      "slug": "cimc"
+    },
+    {
+      "id": 4978,
+      "name": "CIMC REEFER TRAILER,INC.",
+      "slug": "cimc-reefer-trailer-inc"
+    },
+    {
+      "id": 8811,
+      "name": "CIMC VEHICLES GROUP CO",
+      "slug": "cimc-vehicles-group-co"
+    },
+    {
+      "id": 13222,
+      "name": "Shenzhen Cimc Heavy Industries Co., LTD",
+      "slug": "shenzhen-cimc-heavy-industries-co-ltd"
+    }
+  ]
+}

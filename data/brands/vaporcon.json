@@ -1,0 +1,13 @@
+{
+  "id": 3366,
+  "name": "VAPORCON",
+  "slug": "vaporcon",
+  "logo": "logos/vaporcon.svg",
+  "models": [
+    {
+      "id": 7626,
+      "name": "Vaporcon, LLC",
+      "slug": "vaporcon-llc"
+    }
+  ]
+}

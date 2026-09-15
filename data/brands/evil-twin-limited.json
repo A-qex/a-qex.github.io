@@ -1,0 +1,18 @@
+{
+  "id": 8375,
+  "name": "EVIL TWIN LIMITED",
+  "slug": "evil-twin-limited",
+  "logo": "logos/evil-twin-limited.svg",
+  "models": [
+    {
+      "id": 22244,
+      "name": "Base",
+      "slug": "base"
+    },
+    {
+      "id": 22245,
+      "name": "Deluxe",
+      "slug": "deluxe"
+    }
+  ]
+}

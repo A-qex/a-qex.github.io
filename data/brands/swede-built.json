@@ -1,0 +1,13 @@
+{
+  "id": 3142,
+  "name": "SWEDE BUILT",
+  "slug": "swede-built",
+  "logo": "logos/swede-built.svg",
+  "models": [
+    {
+      "id": 7240,
+      "name": "Swede Built",
+      "slug": "swede-built"
+    }
+  ]
+}

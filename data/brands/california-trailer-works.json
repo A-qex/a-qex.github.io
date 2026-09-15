@@ -1,0 +1,13 @@
+{
+  "id": 1089,
+  "name": "CALIFORNIA TRAILER WORKS",
+  "slug": "california-trailer-works",
+  "logo": "logos/california-trailer-works.svg",
+  "models": [
+    {
+      "id": 4369,
+      "name": "California Trailer Works",
+      "slug": "california-trailer-works"
+    }
+  ]
+}

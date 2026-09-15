@@ -1,0 +1,13 @@
+{
+  "id": 12084,
+  "name": "ROUND HOUSE",
+  "slug": "round-house",
+  "logo": "logos/round-house.svg",
+  "models": [
+    {
+      "id": 31427,
+      "name": "ROUND HOUSE",
+      "slug": "round-house"
+    }
+  ]
+}

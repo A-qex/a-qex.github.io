@@ -1,0 +1,388 @@
+{
+  "id": 1518,
+  "name": "ACE",
+  "slug": "ace",
+  "logo": "logos/ace.svg",
+  "models": [
+    {
+      "id": 3942,
+      "name": "Ace of Spades",
+      "slug": "ace-of-spades"
+    },
+    {
+      "id": 4910,
+      "name": "Ace",
+      "slug": "ace"
+    },
+    {
+      "id": 6324,
+      "name": "Pace American Trailer",
+      "slug": "pace-american-trailer"
+    },
+    {
+      "id": 6358,
+      "name": "Pace America Trailer",
+      "slug": "pace-america-trailer"
+    },
+    {
+      "id": 6462,
+      "name": "Nanfang Space Navigation Science & Technology",
+      "slug": "nanfang-space-navigation-science-technology"
+    },
+    {
+      "id": 6594,
+      "name": "JCH Solutions/Mace Welding",
+      "slug": "jch-solutions-mace-welding"
+    },
+    {
+      "id": 6711,
+      "name": "Raceport Custom Trailers",
+      "slug": "raceport-custom-trailers"
+    },
+    {
+      "id": 6780,
+      "name": "Placer Fire Equipment",
+      "slug": "placer-fire-equipment"
+    },
+    {
+      "id": 6802,
+      "name": "Grace Industries",
+      "slug": "grace-industries"
+    },
+    {
+      "id": 6832,
+      "name": "Rat Race Trikes",
+      "slug": "rat-race-trikes"
+    },
+    {
+      "id": 6983,
+      "name": "Space Coast Industries, Inc.",
+      "slug": "space-coast-industries-inc"
+    },
+    {
+      "id": 7300,
+      "name": "Rondar Raceboats Ltd.",
+      "slug": "rondar-raceboats-ltd"
+    },
+    {
+      "id": 7885,
+      "name": "Wallace Lowboys, Inc.",
+      "slug": "wallace-lowboys-inc"
+    },
+    {
+      "id": 8861,
+      "name": "ENVASES DE ACERO, S.A. DE C.V.",
+      "slug": "envases-de-acero-s-a-de-c-v"
+    },
+    {
+      "id": 9134,
+      "name": "Pacesetter Boat",
+      "slug": "pacesetter-boat"
+    },
+    {
+      "id": 10084,
+      "name": "Ace Trailers",
+      "slug": "ace-trailers"
+    },
+    {
+      "id": 11955,
+      "name": "Kace Trailers, LLC",
+      "slug": "kace-trailers-llc"
+    },
+    {
+      "id": 13476,
+      "name": "RACE TRAILERS",
+      "slug": "race-trailers"
+    },
+    {
+      "id": 14919,
+      "name": "Ace Custom Trailers",
+      "slug": "ace-custom-trailers"
+    },
+    {
+      "id": 15130,
+      "name": "Race Tech Trailers",
+      "slug": "race-tech-trailers"
+    },
+    {
+      "id": 17758,
+      "name": "Pacesetter",
+      "slug": "pacesetter"
+    },
+    {
+      "id": 17875,
+      "name": "ACES CHOPPERWORKS",
+      "slug": "aces-chopperworks"
+    },
+    {
+      "id": 18353,
+      "name": "EAST COAST RACE CARS, INC.",
+      "slug": "east-coast-race-cars-inc"
+    },
+    {
+      "id": 18369,
+      "name": "PULVER RACE FAB",
+      "slug": "pulver-race-fab"
+    },
+    {
+      "id": 18475,
+      "name": "RACEMASTER ENGINEERING TIRE AND PERFORMANCE",
+      "slug": "racemaster-engineering-tire-and-performance"
+    },
+    {
+      "id": 18527,
+      "name": "RACE COACHES LLC",
+      "slug": "race-coaches-llc"
+    },
+    {
+      "id": 19394,
+      "name": "CHEETAH",
+      "slug": "cheetah"
+    },
+    {
+      "id": 19396,
+      "name": "SUPER CHEETAH",
+      "slug": "super-cheetah"
+    },
+    {
+      "id": 19547,
+      "name": "GOOD PACE INC",
+      "slug": "good-pace-inc"
+    },
+    {
+      "id": 19714,
+      "name": "Ace Motorcycle",
+      "slug": "ace-motorcycle"
+    },
+    {
+      "id": 21028,
+      "name": "Race Rigs & Trailers, L.L.C",
+      "slug": "race-rigs-trailers-l-l-c"
+    },
+    {
+      "id": 23778,
+      "name": "ACE Truck Body Co.",
+      "slug": "ace-truck-body-co"
+    },
+    {
+      "id": 25838,
+      "name": "RacersRig",
+      "slug": "racersrig"
+    },
+    {
+      "id": 26548,
+      "name": "Ace Mfg",
+      "slug": "ace-mfg"
+    },
+    {
+      "id": 27676,
+      "name": "Carapace Campers",
+      "slug": "carapace-campers"
+    },
+    {
+      "id": 28343,
+      "name": "Space Trailers",
+      "slug": "space-trailers"
+    },
+    {
+      "id": 28421,
+      "name": "SPACE Trailer",
+      "slug": "space-trailer"
+    },
+    {
+      "id": 29202,
+      "name": "IN PLACE TECHNOLOGY INC.",
+      "slug": "in-place-technology-inc"
+    },
+    {
+      "id": 29212,
+      "name": "ACELA, INC",
+      "slug": "acela-inc"
+    },
+    {
+      "id": 29996,
+      "name": "Racetek",
+      "slug": "racetek"
+    },
+    {
+      "id": 30030,
+      "name": "Pace Trailers",
+      "slug": "pace-trailers"
+    },
+    {
+      "id": 30540,
+      "name": "ACE Metalworks",
+      "slug": "ace-metalworks"
+    },
+    {
+      "id": 30543,
+      "name": "WALLACE",
+      "slug": "wallace"
+    },
+    {
+      "id": 30835,
+      "name": "Racer Chaser",
+      "slug": "racer-chaser"
+    },
+    {
+      "id": 35675,
+      "name": "KING RACE TRAILERS",
+      "slug": "king-race-trailers"
+    },
+    {
+      "id": 35743,
+      "name": "Embrace",
+      "slug": "embrace"
+    },
+    {
+      "id": 37765,
+      "name": "ACE6000D",
+      "slug": "ace6000d"
+    },
+    {
+      "id": 37766,
+      "name": "ACE5000D",
+      "slug": "ace5000d"
+    },
+    {
+      "id": 37767,
+      "name": "ACE3000D",
+      "slug": "ace3000d"
+    },
+    {
+      "id": 37768,
+      "name": "ACE2000D",
+      "slug": "ace2000d"
+    },
+    {
+      "id": 37769,
+      "name": "ACE1500D",
+      "slug": "ace1500d"
+    },
+    {
+      "id": 37770,
+      "name": "ACE1200D",
+      "slug": "ace1200d"
+    },
+    {
+      "id": 37771,
+      "name": "ACE1000D",
+      "slug": "ace1000d"
+    },
+    {
+      "id": 37772,
+      "name": "ACE800D",
+      "slug": "ace800d"
+    },
+    {
+      "id": 37773,
+      "name": "ACE500D",
+      "slug": "ace500d"
+    },
+    {
+      "id": 37774,
+      "name": "ACE350D",
+      "slug": "ace350d"
+    },
+    {
+      "id": 37775,
+      "name": "ACE800YS",
+      "slug": "ace800ys"
+    },
+    {
+      "id": 37776,
+      "name": "ACE700YS",
+      "slug": "ace700ys"
+    },
+    {
+      "id": 37777,
+      "name": "ACE600YS",
+      "slug": "ace600ys"
+    },
+    {
+      "id": 37778,
+      "name": "ACE500YS",
+      "slug": "ace500ys"
+    },
+    {
+      "id": 37779,
+      "name": "ACE350YS",
+      "slug": "ace350ys"
+    },
+    {
+      "id": 37780,
+      "name": "ACE300YS",
+      "slug": "ace300ys"
+    },
+    {
+      "id": 37781,
+      "name": "ACE250YS",
+      "slug": "ace250ys"
+    },
+    {
+      "id": 37782,
+      "name": "ACE200YS",
+      "slug": "ace200ys"
+    },
+    {
+      "id": 37783,
+      "name": "ACE150YS",
+      "slug": "ace150ys"
+    },
+    {
+      "id": 37784,
+      "name": "ACE125YS",
+      "slug": "ace125ys"
+    },
+    {
+      "id": 37785,
+      "name": "ACE800GY",
+      "slug": "ace800gy"
+    },
+    {
+      "id": 37786,
+      "name": "ACE700GY",
+      "slug": "ace700gy"
+    },
+    {
+      "id": 37787,
+      "name": "ACE500GY",
+      "slug": "ace500gy"
+    },
+    {
+      "id": 37788,
+      "name": "ACE350GY",
+      "slug": "ace350gy"
+    },
+    {
+      "id": 37789,
+      "name": "ACE300GY",
+      "slug": "ace300gy"
+    },
+    {
+      "id": 37790,
+      "name": "ACE250GY",
+      "slug": "ace250gy"
+    },
+    {
+      "id": 37791,
+      "name": "ACE200GY",
+      "slug": "ace200gy"
+    },
+    {
+      "id": 37792,
+      "name": "ACE150GY",
+      "slug": "ace150gy"
+    },
+    {
+      "id": 37793,
+      "name": "ACE125GY",
+      "slug": "ace125gy"
+    },
+    {
+      "id": 38255,
+      "name": "Monterra II",
+      "slug": "monterra-ii"
+    }
+  ]
+}

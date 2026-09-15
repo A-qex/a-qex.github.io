@@ -1,0 +1,13 @@
+{
+  "id": 11035,
+  "name": "ZTM",
+  "slug": "ztm",
+  "logo": "logos/ztm.svg",
+  "models": [
+    {
+      "id": 28814,
+      "name": "ZTM",
+      "slug": "ztm"
+    }
+  ]
+}

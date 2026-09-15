@@ -1,0 +1,133 @@
+{
+  "id": 3223,
+  "name": "TAIZHOU OMING MOTORCYCLE",
+  "slug": "taizhou-oming-motorcycle",
+  "logo": "logos/taizhou-oming-motorcycle.svg",
+  "models": [
+    {
+      "id": 7333,
+      "name": "LY50QT-2",
+      "slug": "ly50qt-2"
+    },
+    {
+      "id": 7334,
+      "name": "LY50QT-5",
+      "slug": "ly50qt-5"
+    },
+    {
+      "id": 7335,
+      "name": "LY50QT-7",
+      "slug": "ly50qt-7"
+    },
+    {
+      "id": 7336,
+      "name": "LY50QT-8",
+      "slug": "ly50qt-8"
+    },
+    {
+      "id": 7337,
+      "name": "LY50QT-9",
+      "slug": "ly50qt-9"
+    },
+    {
+      "id": 7338,
+      "name": "LY50QT-21",
+      "slug": "ly50qt-21"
+    },
+    {
+      "id": 7339,
+      "name": "LY50QT-22",
+      "slug": "ly50qt-22"
+    },
+    {
+      "id": 7340,
+      "name": "LY50QT-26",
+      "slug": "ly50qt-26"
+    },
+    {
+      "id": 7341,
+      "name": "LY50QT-27",
+      "slug": "ly50qt-27"
+    },
+    {
+      "id": 7342,
+      "name": "LY125T-9",
+      "slug": "ly125t-9"
+    },
+    {
+      "id": 7343,
+      "name": "LY125T-22",
+      "slug": "ly125t-22"
+    },
+    {
+      "id": 7344,
+      "name": "LY125T-24",
+      "slug": "ly125t-24"
+    },
+    {
+      "id": 7345,
+      "name": "LY125T-26",
+      "slug": "ly125t-26"
+    },
+    {
+      "id": 7346,
+      "name": "LY125T-27",
+      "slug": "ly125t-27"
+    },
+    {
+      "id": 7347,
+      "name": "LY125T-28",
+      "slug": "ly125t-28"
+    },
+    {
+      "id": 7348,
+      "name": "LY150T",
+      "slug": "ly150t"
+    },
+    {
+      "id": 7349,
+      "name": "LY150T-7",
+      "slug": "ly150t-7"
+    },
+    {
+      "id": 7350,
+      "name": "LY150T-8",
+      "slug": "ly150t-8"
+    },
+    {
+      "id": 7351,
+      "name": "LY150T-9",
+      "slug": "ly150t-9"
+    },
+    {
+      "id": 7352,
+      "name": "LY150T-14",
+      "slug": "ly150t-14"
+    },
+    {
+      "id": 7353,
+      "name": "LY150T-22",
+      "slug": "ly150t-22"
+    },
+    {
+      "id": 7354,
+      "name": "LY150T-26",
+      "slug": "ly150t-26"
+    },
+    {
+      "id": 7355,
+      "name": "LY150T-27",
+      "slug": "ly150t-27"
+    },
+    {
+      "id": 7356,
+      "name": "LY150T-28",
+      "slug": "ly150t-28"
+    },
+    {
+      "id": 7358,
+      "name": "LY150T-30",
+      "slug": "ly150t-30"
+    }
+  ]
+}

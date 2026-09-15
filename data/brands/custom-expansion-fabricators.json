@@ -1,0 +1,13 @@
+{
+  "id": 646,
+  "name": "CUSTOM EXPANSION FABRICATORS",
+  "slug": "custom-expansion-fabricators",
+  "logo": "logos/custom-expansion-fabricators.svg",
+  "models": [
+    {
+      "id": 3716,
+      "name": "Custom Expansion Fabricators",
+      "slug": "custom-expansion-fabricators"
+    }
+  ]
+}

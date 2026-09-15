@@ -1,0 +1,13 @@
+{
+  "id": 3081,
+  "name": "PREDATOR CUSTOM TRAILERS",
+  "slug": "predator-custom-trailers",
+  "logo": "logos/predator-custom-trailers.svg",
+  "models": [
+    {
+      "id": 7103,
+      "name": "Predator Custom Trailers",
+      "slug": "predator-custom-trailers"
+    }
+  ]
+}

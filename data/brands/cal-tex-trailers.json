@@ -1,0 +1,13 @@
+{
+  "id": 9970,
+  "name": "CAL-TEX TRAILERS",
+  "slug": "cal-tex-trailers",
+  "logo": "logos/cal-tex-trailers.svg",
+  "models": [
+    {
+      "id": 25771,
+      "name": "Cal-Tex Trailers",
+      "slug": "cal-tex-trailers"
+    }
+  ]
+}

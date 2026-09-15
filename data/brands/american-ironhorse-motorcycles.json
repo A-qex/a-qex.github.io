@@ -1,0 +1,98 @@
+{
+  "id": 1649,
+  "name": "AMERICAN IRONHORSE MOTORCYCLES",
+  "slug": "american-ironhorse-motorcycles",
+  "logo": "logos/american-ironhorse-motorcycles.svg",
+  "models": [
+    {
+      "id": 10533,
+      "name": "Firefighter Special Edition",
+      "slug": "firefighter-special-edition"
+    },
+    {
+      "id": 10534,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 10535,
+      "name": "Ranger",
+      "slug": "ranger"
+    },
+    {
+      "id": 10536,
+      "name": "Tejas",
+      "slug": "tejas"
+    },
+    {
+      "id": 10537,
+      "name": "Stalker",
+      "slug": "stalker"
+    },
+    {
+      "id": 10538,
+      "name": "Signature Series",
+      "slug": "signature-series"
+    },
+    {
+      "id": 10539,
+      "name": "Bandit",
+      "slug": "bandit"
+    },
+    {
+      "id": 10540,
+      "name": "Thunder",
+      "slug": "thunder"
+    },
+    {
+      "id": 10541,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 10542,
+      "name": "Bandera",
+      "slug": "bandera"
+    },
+    {
+      "id": 10543,
+      "name": "Classic Chop",
+      "slug": "classic-chop"
+    },
+    {
+      "id": 10544,
+      "name": "Roadster/Outlaw",
+      "slug": "roadster-outlaw"
+    },
+    {
+      "id": 10545,
+      "name": "Texas Chopper",
+      "slug": "texas-chopper"
+    },
+    {
+      "id": 10546,
+      "name": "Slammer",
+      "slug": "slammer"
+    },
+    {
+      "id": 10547,
+      "name": "The Judge",
+      "slug": "the-judge"
+    },
+    {
+      "id": 10548,
+      "name": "Tenth Anniversary Chopper",
+      "slug": "tenth-anniversary-chopper"
+    },
+    {
+      "id": 10549,
+      "name": "R & D",
+      "slug": "r-d"
+    },
+    {
+      "id": 18086,
+      "name": "Roadster",
+      "slug": "roadster"
+    }
+  ]
+}

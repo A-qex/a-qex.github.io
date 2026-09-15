@@ -1,0 +1,13 @@
+{
+  "id": 5456,
+  "name": "BRAVE",
+  "slug": "brave",
+  "logo": "logos/brave.svg",
+  "models": [
+    {
+      "id": 14187,
+      "name": "Great Northern Equipment Distributing, Inc.",
+      "slug": "great-northern-equipment-distributing-inc"
+    }
+  ]
+}

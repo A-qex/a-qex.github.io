@@ -1,0 +1,18 @@
+{
+  "id": 10028,
+  "name": "COASTAL CAR",
+  "slug": "coastal-car",
+  "logo": "logos/coastal-car.svg",
+  "models": [
+    {
+      "id": 25897,
+      "name": "Coastal Car",
+      "slug": "coastal-car"
+    },
+    {
+      "id": 28801,
+      "name": "ICON",
+      "slug": "icon"
+    }
+  ]
+}

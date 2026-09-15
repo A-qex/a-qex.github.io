@@ -1,0 +1,13 @@
+{
+  "id": 4546,
+  "name": "BUY ENTERPRISE",
+  "slug": "buy-enterprise",
+  "logo": "logos/buy-enterprise.svg",
+  "models": [
+    {
+      "id": 9647,
+      "name": "Buy Enterprise",
+      "slug": "buy-enterprise"
+    }
+  ]
+}

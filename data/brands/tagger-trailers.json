@@ -1,0 +1,13 @@
+{
+  "id": 8937,
+  "name": "TAGGER TRAILERS",
+  "slug": "tagger-trailers",
+  "logo": "logos/tagger-trailers.svg",
+  "models": [
+    {
+      "id": 23053,
+      "name": "Tagger Trailers",
+      "slug": "tagger-trailers"
+    }
+  ]
+}

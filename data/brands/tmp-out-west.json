@@ -1,0 +1,13 @@
+{
+  "id": 3635,
+  "name": "TMP OUT WEST",
+  "slug": "tmp-out-west",
+  "logo": "logos/tmp-out-west.svg",
+  "models": [
+    {
+      "id": 8018,
+      "name": "TMP Out West",
+      "slug": "tmp-out-west"
+    }
+  ]
+}

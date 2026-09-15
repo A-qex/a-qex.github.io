@@ -1,0 +1,18 @@
+{
+  "id": 5661,
+  "name": "PININFARINA",
+  "slug": "pininfarina",
+  "logo": "logos/pininfarina.svg",
+  "models": [
+    {
+      "id": 14706,
+      "name": "Azzurra",
+      "slug": "azzurra"
+    },
+    {
+      "id": 29433,
+      "name": "Battista",
+      "slug": "battista"
+    }
+  ]
+}

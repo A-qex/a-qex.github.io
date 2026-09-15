@@ -1,0 +1,13 @@
+{
+  "id": 11946,
+  "name": "AFCR",
+  "slug": "afcr",
+  "logo": "logos/afcr.svg",
+  "models": [
+    {
+      "id": 30885,
+      "name": "AFCR",
+      "slug": "afcr"
+    }
+  ]
+}

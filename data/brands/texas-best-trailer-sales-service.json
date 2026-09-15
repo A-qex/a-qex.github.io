@@ -1,0 +1,13 @@
+{
+  "id": 7805,
+  "name": "TEXAS BEST TRAILER SALES & SERVICE",
+  "slug": "texas-best-trailer-sales-service",
+  "logo": "logos/texas-best-trailer-sales-service.svg",
+  "models": [
+    {
+      "id": 20963,
+      "name": "Texas Best Trailer Sales & Service",
+      "slug": "texas-best-trailer-sales-service"
+    }
+  ]
+}

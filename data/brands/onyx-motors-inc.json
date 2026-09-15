@@ -1,0 +1,13 @@
+{
+  "id": 13806,
+  "name": "ONYX MOTORS INC",
+  "slug": "onyx-motors-inc",
+  "logo": "logos/onyx-motors-inc.svg",
+  "models": [
+    {
+      "id": 36984,
+      "name": "RCR 80v",
+      "slug": "rcr-80v"
+    }
+  ]
+}

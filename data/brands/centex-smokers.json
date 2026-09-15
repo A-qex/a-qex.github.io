@@ -1,0 +1,13 @@
+{
+  "id": 11185,
+  "name": "CENTEX SMOKERS",
+  "slug": "centex-smokers",
+  "logo": "logos/centex-smokers.svg",
+  "models": [
+    {
+      "id": 29180,
+      "name": "CenTex",
+      "slug": "centex"
+    }
+  ]
+}

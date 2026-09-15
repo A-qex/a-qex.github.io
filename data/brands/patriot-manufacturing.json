@@ -1,0 +1,13 @@
+{
+  "id": 2580,
+  "name": "PATRIOT MANUFACTURING",
+  "slug": "patriot-manufacturing",
+  "logo": "logos/patriot-manufacturing.svg",
+  "models": [
+    {
+      "id": 6410,
+      "name": "Patriot Manufacturing",
+      "slug": "patriot-manufacturing"
+    }
+  ]
+}

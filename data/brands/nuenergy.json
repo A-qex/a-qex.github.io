@@ -1,0 +1,23 @@
+{
+  "id": 12969,
+  "name": "NUENERGY",
+  "slug": "nuenergy",
+  "logo": "logos/nuenergy.svg",
+  "models": [
+    {
+      "id": 34063,
+      "name": "ECB",
+      "slug": "ecb"
+    },
+    {
+      "id": 34064,
+      "name": "ESB",
+      "slug": "esb"
+    },
+    {
+      "id": 34065,
+      "name": "EPT",
+      "slug": "ept"
+    }
+  ]
+}

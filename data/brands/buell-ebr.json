@@ -1,0 +1,53 @@
+{
+  "id": 446,
+  "name": "BUELL (EBR)",
+  "slug": "buell-ebr",
+  "logo": "logos/buell-ebr.svg",
+  "models": [
+    {
+      "id": 1692,
+      "name": "R series",
+      "slug": "r-series"
+    },
+    {
+      "id": 1693,
+      "name": "S Series",
+      "slug": "s-series"
+    },
+    {
+      "id": 1694,
+      "name": "A Series",
+      "slug": "a-series"
+    },
+    {
+      "id": 29747,
+      "name": "Hammerhead",
+      "slug": "hammerhead"
+    },
+    {
+      "id": 29748,
+      "name": "1190SX",
+      "slug": "1190sx"
+    },
+    {
+      "id": 30577,
+      "name": "CX",
+      "slug": "cx"
+    },
+    {
+      "id": 36389,
+      "name": "AX",
+      "slug": "ax"
+    },
+    {
+      "id": 36390,
+      "name": "1190 SuperTouring",
+      "slug": "1190-supertouring"
+    },
+    {
+      "id": 36391,
+      "name": "Super Cruiser",
+      "slug": "super-cruiser"
+    }
+  ]
+}

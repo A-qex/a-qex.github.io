@@ -1,0 +1,13 @@
+{
+  "id": 14008,
+  "name": "AXE TRAILERS",
+  "slug": "axe-trailers",
+  "logo": "logos/axe-trailers.svg",
+  "models": [
+    {
+      "id": 37600,
+      "name": "Axe Trailers",
+      "slug": "axe-trailers"
+    }
+  ]
+}

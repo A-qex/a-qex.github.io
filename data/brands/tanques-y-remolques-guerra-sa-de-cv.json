@@ -1,0 +1,13 @@
+{
+  "id": 10066,
+  "name": "TANQUES Y REMOLQUES GUERRA, SA DE CV",
+  "slug": "tanques-y-remolques-guerra-sa-de-cv",
+  "logo": "logos/tanques-y-remolques-guerra-sa-de-cv.svg",
+  "models": [
+    {
+      "id": 26017,
+      "name": "Tanques Y Remolques Guerra, SA de CV",
+      "slug": "tanques-y-remolques-guerra-sa-de-cv"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6236,
+  "name": "RIDLEY",
+  "slug": "ridley",
+  "logo": "logos/ridley.svg",
+  "models": [
+    {
+      "id": 17303,
+      "name": "Cruiseaire",
+      "slug": "cruiseaire"
+    }
+  ]
+}

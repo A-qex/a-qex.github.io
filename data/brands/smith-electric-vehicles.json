@@ -1,0 +1,13 @@
+{
+  "id": 3757,
+  "name": "SMITH ELECTRIC VEHICLES",
+  "slug": "smith-electric-vehicles",
+  "logo": "logos/smith-electric-vehicles.svg",
+  "models": [
+    {
+      "id": 8224,
+      "name": "SMITH ELECTRIC VEHICLES",
+      "slug": "smith-electric-vehicles"
+    }
+  ]
+}

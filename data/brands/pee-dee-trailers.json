@@ -1,0 +1,13 @@
+{
+  "id": 12197,
+  "name": "PEE DEE TRAILERS",
+  "slug": "pee-dee-trailers",
+  "logo": "logos/pee-dee-trailers.svg",
+  "models": [
+    {
+      "id": 31775,
+      "name": "Pee Dee Trailers",
+      "slug": "pee-dee-trailers"
+    }
+  ]
+}

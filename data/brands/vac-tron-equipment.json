@@ -1,0 +1,13 @@
+{
+  "id": 3782,
+  "name": "VAC-TRON EQUIPMENT",
+  "slug": "vac-tron-equipment",
+  "logo": "logos/vac-tron-equipment.svg",
+  "models": [
+    {
+      "id": 8288,
+      "name": "Vac-Tron Equipment",
+      "slug": "vac-tron-equipment"
+    }
+  ]
+}

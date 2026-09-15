@@ -1,0 +1,13 @@
+{
+  "id": 13660,
+  "name": "ABERDEEN POWER GROUP",
+  "slug": "aberdeen-power-group",
+  "logo": "logos/aberdeen-power-group.svg",
+  "models": [
+    {
+      "id": 36468,
+      "name": "Aberdeen Power Group",
+      "slug": "aberdeen-power-group"
+    }
+  ]
+}

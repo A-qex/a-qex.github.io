@@ -1,0 +1,13 @@
+{
+  "id": 2489,
+  "name": "NORTH PARK MANUFACTURING",
+  "slug": "north-park-manufacturing",
+  "logo": "logos/north-park-manufacturing.svg",
+  "models": [
+    {
+      "id": 6313,
+      "name": "North park Manufacturing",
+      "slug": "north-park-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 807,
+  "name": "AEP NORTH AMERICA",
+  "slug": "aep-north-america",
+  "logo": "logos/aep-north-america.svg",
+  "models": [
+    {
+      "id": 3960,
+      "name": "AEP North America",
+      "slug": "aep-north-america"
+    }
+  ]
+}

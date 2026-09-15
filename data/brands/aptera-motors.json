@@ -1,0 +1,13 @@
+{
+  "id": 3938,
+  "name": "APTERA MOTORS",
+  "slug": "aptera-motors",
+  "logo": "logos/aptera-motors.svg",
+  "models": [
+    {
+      "id": 8569,
+      "name": "Aptera Motors",
+      "slug": "aptera-motors"
+    }
+  ]
+}

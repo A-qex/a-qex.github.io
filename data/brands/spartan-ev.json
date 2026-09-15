@@ -1,0 +1,13 @@
+{
+  "id": 11890,
+  "name": "SPARTAN-EV",
+  "slug": "spartan-ev",
+  "logo": "logos/spartan-ev.svg",
+  "models": [
+    {
+      "id": 30706,
+      "name": "Hawk",
+      "slug": "hawk"
+    }
+  ]
+}

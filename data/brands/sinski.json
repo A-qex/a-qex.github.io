@@ -1,0 +1,68 @@
+{
+  "id": 12018,
+  "name": "SINSKI",
+  "slug": "sinski",
+  "logo": "logos/sinski.svg",
+  "models": [
+    {
+      "id": 5333,
+      "name": "Jiangsu Sinski Sonik Motor Technology Co.",
+      "slug": "jiangsu-sinski-sonik-motor-technology-co"
+    },
+    {
+      "id": 5334,
+      "name": "Jiangsu Sinski Vehicle Science & Technology Co.,",
+      "slug": "jiangsu-sinski-vehicle-science-technology-co"
+    },
+    {
+      "id": 31135,
+      "name": "XSJ800DQT",
+      "slug": "xsj800dqt"
+    },
+    {
+      "id": 31137,
+      "name": "XSJ",
+      "slug": "xsj"
+    },
+    {
+      "id": 31139,
+      "name": "XSJ2000",
+      "slug": "xsj2000"
+    },
+    {
+      "id": 31141,
+      "name": "XSJ3000",
+      "slug": "xsj3000"
+    },
+    {
+      "id": 31143,
+      "name": "XSJ5000",
+      "slug": "xsj5000"
+    },
+    {
+      "id": 31145,
+      "name": "XSJ8000",
+      "slug": "xsj8000"
+    },
+    {
+      "id": 31147,
+      "name": "XSJT",
+      "slug": "xsjt"
+    },
+    {
+      "id": 31149,
+      "name": "XSJ50",
+      "slug": "xsj50"
+    },
+    {
+      "id": 31151,
+      "name": "XSJ125",
+      "slug": "xsj125"
+    },
+    {
+      "id": 31153,
+      "name": "XSJ150",
+      "slug": "xsj150"
+    }
+  ]
+}

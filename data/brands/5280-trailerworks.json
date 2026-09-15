@@ -1,0 +1,13 @@
+{
+  "id": 6521,
+  "name": "5280 TRAILERWORKS",
+  "slug": "5280-trailerworks",
+  "logo": "logos/5280-trailerworks.svg",
+  "models": [
+    {
+      "id": 17842,
+      "name": "5280 Trailerworks",
+      "slug": "5280-trailerworks"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2674,
+  "name": "PEEL",
+  "slug": "peel",
+  "logo": "logos/peel.svg",
+  "models": [
+    {
+      "id": 6559,
+      "name": "P50",
+      "slug": "p50"
+    },
+    {
+      "id": 6560,
+      "name": "Trident",
+      "slug": "trident"
+    }
+  ]
+}

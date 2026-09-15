@@ -1,0 +1,13 @@
+{
+  "id": 1669,
+  "name": "BADLANDS STEEL WORX",
+  "slug": "badlands-steel-worx",
+  "logo": "logos/badlands-steel-worx.svg",
+  "models": [
+    {
+      "id": 5079,
+      "name": "Mono",
+      "slug": "mono"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": 6142,
+  "name": "ALUMA",
+  "slug": "aluma",
+  "logo": "logos/aluma.svg",
+  "models": [
+    {
+      "id": 4866,
+      "name": "Aluma Tower Company",
+      "slug": "aluma-tower-company"
+    },
+    {
+      "id": 4868,
+      "name": "2P",
+      "slug": "2p"
+    },
+    {
+      "id": 4869,
+      "name": "4PS",
+      "slug": "4ps"
+    },
+    {
+      "id": 4870,
+      "name": "4PL",
+      "slug": "4pl"
+    },
+    {
+      "id": 4871,
+      "name": "6PS",
+      "slug": "6ps"
+    },
+    {
+      "id": 4873,
+      "name": "6PL",
+      "slug": "6pl"
+    },
+    {
+      "id": 4874,
+      "name": "8P",
+      "slug": "8p"
+    },
+    {
+      "id": 4876,
+      "name": "Viper 4x4",
+      "slug": "viper-4x4"
+    },
+    {
+      "id": 4884,
+      "name": "2P AAS",
+      "slug": "2p-aas"
+    },
+    {
+      "id": 4885,
+      "name": "4PS AAS",
+      "slug": "4ps-aas"
+    },
+    {
+      "id": 4886,
+      "name": "4PL AAS",
+      "slug": "4pl-aas"
+    },
+    {
+      "id": 4887,
+      "name": "6PS AAS",
+      "slug": "6ps-aas"
+    },
+    {
+      "id": 4888,
+      "name": "6PL AAS",
+      "slug": "6pl-aas"
+    },
+    {
+      "id": 7887,
+      "name": "Wahoo Marine Construction Company dba Aluma Technologies, Aluma Tek",
+      "slug": "wahoo-marine-construction-company-dba-aluma-technologies-aluma-tek"
+    },
+    {
+      "id": 11941,
+      "name": "Aluma Pro Trailers, LLC.",
+      "slug": "aluma-pro-trailers-llc"
+    },
+    {
+      "id": 16269,
+      "name": "Aluma",
+      "slug": "aluma"
+    },
+    {
+      "id": 19521,
+      "name": "AlumaTrek",
+      "slug": "alumatrek"
+    },
+    {
+      "id": 20784,
+      "name": "Alumax Trailers",
+      "slug": "alumax-trailers"
+    },
+    {
+      "id": 23451,
+      "name": "AlumaIce",
+      "slug": "alumaice"
+    },
+    {
+      "id": 24880,
+      "name": "Alumatech Trailers",
+      "slug": "alumatech-trailers"
+    },
+    {
+      "id": 34035,
+      "name": "AlumaTrek",
+      "slug": "alumatrek"
+    }
+  ]
+}

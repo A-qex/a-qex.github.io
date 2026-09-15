@@ -1,0 +1,13 @@
+{
+  "id": 11487,
+  "name": "TAQUERIAS MOBILES",
+  "slug": "taquerias-mobiles",
+  "logo": "logos/taquerias-mobiles.svg",
+  "models": [
+    {
+      "id": 29697,
+      "name": "Taquerias Mobiles",
+      "slug": "taquerias-mobiles"
+    }
+  ]
+}

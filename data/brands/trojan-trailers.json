@@ -1,0 +1,13 @@
+{
+  "id": 4594,
+  "name": "TROJAN TRAILERS",
+  "slug": "trojan-trailers",
+  "logo": "logos/trojan-trailers.svg",
+  "models": [
+    {
+      "id": 9761,
+      "name": "Trojan Trailers",
+      "slug": "trojan-trailers"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 3627,
+  "name": "WELD SHOP",
+  "slug": "weld-shop",
+  "logo": "logos/weld-shop.svg",
+  "models": [
+    {
+      "id": 7489,
+      "name": "TRAILER WELD SHOP",
+      "slug": "trailer-weld-shop"
+    },
+    {
+      "id": 8009,
+      "name": "Weld Shop Inc.",
+      "slug": "weld-shop-inc"
+    }
+  ]
+}

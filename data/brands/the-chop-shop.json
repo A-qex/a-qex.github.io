@@ -1,0 +1,18 @@
+{
+  "id": 12277,
+  "name": "THE CHOP SHOP",
+  "slug": "the-chop-shop",
+  "logo": "logos/the-chop-shop.svg",
+  "models": [
+    {
+      "id": 13313,
+      "name": "The Chop Shop",
+      "slug": "the-chop-shop"
+    },
+    {
+      "id": 32008,
+      "name": "THE CHOP SHOP",
+      "slug": "the-chop-shop"
+    }
+  ]
+}

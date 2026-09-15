@@ -1,0 +1,18 @@
+{
+  "id": 944,
+  "name": "CAPONE",
+  "slug": "capone",
+  "logo": "logos/capone.svg",
+  "models": [
+    {
+      "id": 4147,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 26758,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

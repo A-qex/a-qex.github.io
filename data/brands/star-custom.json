@@ -1,0 +1,28 @@
+{
+  "id": 5915,
+  "name": "STAR CUSTOM",
+  "slug": "star-custom",
+  "logo": "logos/star-custom.svg",
+  "models": [
+    {
+      "id": 6815,
+      "name": "Gold Star Custom Trailers",
+      "slug": "gold-star-custom-trailers"
+    },
+    {
+      "id": 8789,
+      "name": "Five Star Custom Trailer",
+      "slug": "five-star-custom-trailer"
+    },
+    {
+      "id": 15391,
+      "name": "Star Custom",
+      "slug": "star-custom"
+    },
+    {
+      "id": 20833,
+      "name": "Star Custom Creations, LLC",
+      "slug": "star-custom-creations-llc"
+    }
+  ]
+}

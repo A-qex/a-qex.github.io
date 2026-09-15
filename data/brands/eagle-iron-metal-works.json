@@ -1,0 +1,13 @@
+{
+  "id": 9078,
+  "name": "EAGLE IRON METAL WORKS",
+  "slug": "eagle-iron-metal-works",
+  "logo": "logos/eagle-iron-metal-works.svg",
+  "models": [
+    {
+      "id": 23311,
+      "name": "Eagle Iron Metal Works",
+      "slug": "eagle-iron-metal-works"
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "id": 2408,
+  "name": "EAGLE",
+  "slug": "eagle",
+  "logo": "logos/eagle.svg",
+  "models": [
+    {
+      "id": 4587,
+      "name": "Eagle Welding & Machine",
+      "slug": "eagle-welding-machine"
+    },
+    {
+      "id": 4590,
+      "name": "Eagle Craft, INC.",
+      "slug": "eagle-craft-inc"
+    },
+    {
+      "id": 4597,
+      "name": "Eagle Erectors INC.",
+      "slug": "eagle-erectors-inc"
+    },
+    {
+      "id": 4645,
+      "name": "Eagle Ford Tanks & Trailers LLC",
+      "slug": "eagle-ford-tanks-trailers-llc"
+    },
+    {
+      "id": 4655,
+      "name": "Eagle Head Lifts",
+      "slug": "eagle-head-lifts"
+    },
+    {
+      "id": 4660,
+      "name": "Eagle Trailer CO., INC",
+      "slug": "eagle-trailer-co-inc"
+    },
+    {
+      "id": 4663,
+      "name": "Eagle Trailer Manufacturing",
+      "slug": "eagle-trailer-manufacturing"
+    },
+    {
+      "id": 4672,
+      "name": "Eagle Trailer Sales",
+      "slug": "eagle-trailer-sales"
+    },
+    {
+      "id": 5058,
+      "name": "American Eagle Trailers, Inc.",
+      "slug": "american-eagle-trailers-inc"
+    },
+    {
+      "id": 6268,
+      "name": "Summit",
+      "slug": "summit"
+    },
+    {
+      "id": 6269,
+      "name": "Talon",
+      "slug": "talon"
+    },
+    {
+      "id": 6494,
+      "name": "Vision",
+      "slug": "vision"
+    },
+    {
+      "id": 7216,
+      "name": "Suzhou Eagle Electric Vehicle",
+      "slug": "suzhou-eagle-electric-vehicle"
+    },
+    {
+      "id": 7879,
+      "name": "War Eagle Motorcycles",
+      "slug": "war-eagle-motorcycles"
+    },
+    {
+      "id": 7978,
+      "name": "SILVER EAGLE BUS MANUFACTURING",
+      "slug": "silver-eagle-bus-manufacturing"
+    },
+    {
+      "id": 7979,
+      "name": "SILVER EAGLE MANUFACTURING",
+      "slug": "silver-eagle-manufacturing"
+    },
+    {
+      "id": 7980,
+      "name": "SILVER EAGLE MANUFACTURING COMPANY",
+      "slug": "silver-eagle-manufacturing-company"
+    },
+    {
+      "id": 8941,
+      "name": "Iron Eagle Motorcycles",
+      "slug": "iron-eagle-motorcycles"
+    },
+    {
+      "id": 8942,
+      "name": "Iron Eagle Trailers, Inc.",
+      "slug": "iron-eagle-trailers-inc"
+    },
+    {
+      "id": 11405,
+      "name": "Double Eagle USA",
+      "slug": "double-eagle-usa"
+    },
+    {
+      "id": 12173,
+      "name": "Eagle Trailers",
+      "slug": "eagle-trailers"
+    },
+    {
+      "id": 12896,
+      "name": "Chariot Eagle West",
+      "slug": "chariot-eagle-west"
+    },
+    {
+      "id": 13013,
+      "name": "Eagle Trailers LLC",
+      "slug": "eagle-trailers-llc"
+    },
+    {
+      "id": 14384,
+      "name": "2000 GTX",
+      "slug": "2000-gtx"
+    },
+    {
+      "id": 14390,
+      "name": "PREMIER",
+      "slug": "premier"
+    },
+    {
+      "id": 14391,
+      "name": "VISTA",
+      "slug": "vista"
+    },
+    {
+      "id": 14944,
+      "name": "Hawkeye Eagle",
+      "slug": "hawkeye-eagle"
+    },
+    {
+      "id": 17125,
+      "name": "Eagle Trailers Inc",
+      "slug": "eagle-trailers-inc"
+    },
+    {
+      "id": 17327,
+      "name": "SILVER EAGLE COACH, INC.",
+      "slug": "silver-eagle-coach-inc"
+    },
+    {
+      "id": 17389,
+      "name": "Predator Eagle",
+      "slug": "predator-eagle"
+    },
+    {
+      "id": 17390,
+      "name": "Predator",
+      "slug": "predator"
+    },
+    {
+      "id": 17415,
+      "name": "MEDALLION",
+      "slug": "medallion"
+    },
+    {
+      "id": 18168,
+      "name": "EAGLE BRIDGE",
+      "slug": "eagle-bridge"
+    },
+    {
+      "id": 18169,
+      "name": "PELICAN HOPPER",
+      "slug": "pelican-hopper"
+    },
+    {
+      "id": 19656,
+      "name": "Eagle Car Carriers",
+      "slug": "eagle-car-carriers"
+    },
+    {
+      "id": 19682,
+      "name": "Spirit",
+      "slug": "spirit"
+    },
+    {
+      "id": 19683,
+      "name": "Special Edition",
+      "slug": "special-edition"
+    },
+    {
+      "id": 19684,
+      "name": "Premier",
+      "slug": "premier"
+    },
+    {
+      "id": 19685,
+      "name": "Marlin",
+      "slug": "marlin"
+    },
+    {
+      "id": 19686,
+      "name": "Motorcyle",
+      "slug": "motorcyle"
+    },
+    {
+      "id": 19733,
+      "name": "Model 15",
+      "slug": "model-15"
+    },
+    {
+      "id": 19734,
+      "name": "Model 20",
+      "slug": "model-20"
+    },
+    {
+      "id": 19857,
+      "name": "Port -O-John Trailer",
+      "slug": "port-o-john-trailer"
+    },
+    {
+      "id": 20955,
+      "name": "EAGLE INDUSTRIES TRAILER",
+      "slug": "eagle-industries-trailer"
+    },
+    {
+      "id": 21056,
+      "name": "Model 10",
+      "slug": "model-10"
+    },
+    {
+      "id": 21057,
+      "name": "Model 15S",
+      "slug": "model-15s"
+    },
+    {
+      "id": 21058,
+      "name": "Model 20S",
+      "slug": "model-20s"
+    },
+    {
+      "id": 21059,
+      "name": "Model 35",
+      "slug": "model-35"
+    },
+    {
+      "id": 21060,
+      "name": "Model 45",
+      "slug": "model-45"
+    },
+    {
+      "id": 21444,
+      "name": "American Eagle",
+      "slug": "american-eagle"
+    },
+    {
+      "id": 22101,
+      "name": "Eagle Trailers Mfg",
+      "slug": "eagle-trailers-mfg"
+    },
+    {
+      "id": 22851,
+      "name": "Eaglerock Trailers, Inc.",
+      "slug": "eaglerock-trailers-inc"
+    },
+    {
+      "id": 23311,
+      "name": "Eagle Iron Metal Works",
+      "slug": "eagle-iron-metal-works"
+    },
+    {
+      "id": 23502,
+      "name": "Golden Eagle Trailer Manufacturing & Welding Works",
+      "slug": "golden-eagle-trailer-manufacturing-welding-works"
+    },
+    {
+      "id": 26300,
+      "name": "YONGKANG EAGLE MOTOR CO., LTD",
+      "slug": "yongkang-eagle-motor-co-ltd"
+    },
+    {
+      "id": 29477,
+      "name": "Fearless Eagle Trailers",
+      "slug": "fearless-eagle-trailers"
+    },
+    {
+      "id": 30986,
+      "name": "284BHOK",
+      "slug": "284bhok"
+    },
+    {
+      "id": 30987,
+      "name": "280RSOK",
+      "slug": "280rsok"
+    },
+    {
+      "id": 30988,
+      "name": "312BHOK",
+      "slug": "312bhok"
+    },
+    {
+      "id": 30989,
+      "name": "294CKBS",
+      "slug": "294ckbs"
+    },
+    {
+      "id": 30990,
+      "name": "320FBOK",
+      "slug": "320fbok"
+    },
+    {
+      "id": 30991,
+      "name": "330RSTS",
+      "slug": "330rsts"
+    },
+    {
+      "id": 30992,
+      "name": "332CBOK",
+      "slug": "332cbok"
+    },
+    {
+      "id": 30993,
+      "name": "30.5CKTS",
+      "slug": "30-5ckts"
+    },
+    {
+      "id": 30994,
+      "name": "24RE",
+      "slug": "24re"
+    },
+    {
+      "id": 30995,
+      "name": "27RS",
+      "slug": "27rs"
+    },
+    {
+      "id": 30996,
+      "name": "27RL",
+      "slug": "27rl"
+    },
+    {
+      "id": 30997,
+      "name": "31MB",
+      "slug": "31mb"
+    },
+    {
+      "id": 30998,
+      "name": "30.5RSOK",
+      "slug": "30-5rsok"
+    },
+    {
+      "id": 30999,
+      "name": "26RU",
+      "slug": "26ru"
+    },
+    {
+      "id": 31000,
+      "name": "29.5BHDS",
+      "slug": "29-5bhds"
+    },
+    {
+      "id": 31001,
+      "name": "28.5RSTS",
+      "slug": "28-5rsts"
+    },
+    {
+      "id": 31002,
+      "name": "29.5BHOK",
+      "slug": "29-5bhok"
+    },
+    {
+      "id": 31003,
+      "name": "355MBQS",
+      "slug": "355mbqs"
+    },
+    {
+      "id": 31004,
+      "name": "370FB",
+      "slug": "370fb"
+    },
+    {
+      "id": 31005,
+      "name": "321RSTS",
+      "slug": "321rsts"
+    },
+    {
+      "id": 31006,
+      "name": "317RLOK",
+      "slug": "317rlok"
+    },
+    {
+      "id": 31007,
+      "name": "319MLOK",
+      "slug": "319mlok"
+    },
+    {
+      "id": 31008,
+      "name": "335RDOK",
+      "slug": "335rdok"
+    },
+    {
+      "id": 32087,
+      "name": "26REC",
+      "slug": "26rec"
+    },
+    {
+      "id": 32088,
+      "name": "29 RLC",
+      "slug": "29-rlc"
+    },
+    {
+      "id": 32089,
+      "name": "25RUC",
+      "slug": "25ruc"
+    },
+    {
+      "id": 32090,
+      "name": "29 DDB",
+      "slug": "29-ddb"
+    },
+    {
+      "id": 32091,
+      "name": "370FBTS",
+      "slug": "370fbts"
+    },
+    {
+      "id": 32092,
+      "name": "360DBOK",
+      "slug": "360dbok"
+    },
+    {
+      "id": 34068,
+      "name": "2 GOLDEN EAGLES",
+      "slug": "2-golden-eagles"
+    },
+    {
+      "id": 34085,
+      "name": "Elite",
+      "slug": "elite"
+    },
+    {
+      "id": 34086,
+      "name": "Proview",
+      "slug": "proview"
+    },
+    {
+      "id": 34181,
+      "name": "230 MLCS",
+      "slug": "230-mlcs"
+    },
+    {
+      "id": 34182,
+      "name": "275 RBCS",
+      "slug": "275-rbcs"
+    },
+    {
+      "id": 34183,
+      "name": "295 RUCD",
+      "slug": "295-rucd"
+    },
+    {
+      "id": 34184,
+      "name": "274 FKDS",
+      "slug": "274-fkds"
+    },
+    {
+      "id": 34185,
+      "name": "27 MLC",
+      "slug": "27-mlc"
+    },
+    {
+      "id": 34186,
+      "name": "31 MBT",
+      "slug": "31-mbt"
+    },
+    {
+      "id": 34187,
+      "name": "29 CBD",
+      "slug": "29-cbd"
+    },
+    {
+      "id": 34188,
+      "name": "28 CRT",
+      "slug": "28-crt"
+    },
+    {
+      "id": 34189,
+      "name": "30 CRT",
+      "slug": "30-crt"
+    },
+    {
+      "id": 34190,
+      "name": "31 QCD",
+      "slug": "31-qcd"
+    },
+    {
+      "id": 36218,
+      "name": "320 MKTS",
+      "slug": "320-mkts"
+    },
+    {
+      "id": 36219,
+      "name": "265 FKDS",
+      "slug": "265-fkds"
+    },
+    {
+      "id": 36259,
+      "name": "364 UKTS",
+      "slug": "364-ukts"
+    },
+    {
+      "id": 36260,
+      "name": "335 STS",
+      "slug": "335-sts"
+    },
+    {
+      "id": 36261,
+      "name": "325 MKTS",
+      "slug": "325-mkts"
+    },
+    {
+      "id": 36262,
+      "name": "24 MLE",
+      "slug": "24-mle"
+    },
+    {
+      "id": 36263,
+      "name": "28 BHU",
+      "slug": "28-bhu"
+    },
+    {
+      "id": 36920,
+      "name": "365 TBTS",
+      "slug": "365-tbts"
+    },
+    {
+      "id": 36921,
+      "name": "28 RKS",
+      "slug": "28-rks"
+    },
+    {
+      "id": 36922,
+      "name": "30 RLT",
+      "slug": "30-rlt"
+    },
+    {
+      "id": 37346,
+      "name": "Eagle Mobile Offices",
+      "slug": "eagle-mobile-offices"
+    },
+    {
+      "id": 37501,
+      "name": "250RLCS",
+      "slug": "250rlcs"
+    },
+    {
+      "id": 37502,
+      "name": "325 BROK",
+      "slug": "325-brok"
+    },
+    {
+      "id": 37503,
+      "name": "270 DBR",
+      "slug": "270-dbr"
+    },
+    {
+      "id": 37504,
+      "name": "28 RLT",
+      "slug": "28-rlt"
+    },
+    {
+      "id": 37505,
+      "name": "31 RLT",
+      "slug": "31-rlt"
+    },
+    {
+      "id": 37506,
+      "name": "31 QBH",
+      "slug": "31-qbh"
+    },
+    {
+      "id": 37508,
+      "name": "25 RRKC",
+      "slug": "25-rrkc"
+    },
+    {
+      "id": 37553,
+      "name": "Twin Eagle Trailers",
+      "slug": "twin-eagle-trailers"
+    }
+  ]
+}

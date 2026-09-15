@@ -1,0 +1,13 @@
+{
+  "id": 10174,
+  "name": "TRAILERS BY SOUTHERN LLC",
+  "slug": "trailers-by-southern-llc",
+  "logo": "logos/trailers-by-southern-llc.svg",
+  "models": [
+    {
+      "id": 26479,
+      "name": "Trailers By Southern LLC",
+      "slug": "trailers-by-southern-llc"
+    }
+  ]
+}

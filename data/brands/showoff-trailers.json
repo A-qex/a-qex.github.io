@@ -1,0 +1,13 @@
+{
+  "id": 3560,
+  "name": "SHOWOFF TRAILERS",
+  "slug": "showoff-trailers",
+  "logo": "logos/showoff-trailers.svg",
+  "models": [
+    {
+      "id": 7913,
+      "name": "Showoff Trailers",
+      "slug": "showoff-trailers"
+    }
+  ]
+}

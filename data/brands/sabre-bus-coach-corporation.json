@@ -1,0 +1,13 @@
+{
+  "id": 9626,
+  "name": "SABRE BUS & COACH CORPORATION",
+  "slug": "sabre-bus-coach-corporation",
+  "logo": "logos/sabre-bus-coach-corporation.svg",
+  "models": [
+    {
+      "id": 24095,
+      "name": "Sabre Bus & Coach Corporation",
+      "slug": "sabre-bus-coach-corporation"
+    }
+  ]
+}

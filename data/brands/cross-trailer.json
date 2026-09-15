@@ -1,0 +1,18 @@
+{
+  "id": 879,
+  "name": "CROSS TRAILER",
+  "slug": "cross-trailer",
+  "logo": "logos/cross-trailer.svg",
+  "models": [
+    {
+      "id": 5616,
+      "name": "Cross Trailer",
+      "slug": "cross-trailer"
+    },
+    {
+      "id": 11988,
+      "name": "Cross Trailers",
+      "slug": "cross-trailers"
+    }
+  ]
+}

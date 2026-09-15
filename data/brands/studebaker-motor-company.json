@@ -1,0 +1,23 @@
+{
+  "id": 8845,
+  "name": "STUDEBAKER MOTOR COMPANY",
+  "slug": "studebaker-motor-company",
+  "logo": "logos/studebaker-motor-company.svg",
+  "models": [
+    {
+      "id": 22947,
+      "name": "Fatcat",
+      "slug": "fatcat"
+    },
+    {
+      "id": 22948,
+      "name": "TomTom Tail",
+      "slug": "tomtom-tail"
+    },
+    {
+      "id": 22949,
+      "name": "Wild West",
+      "slug": "wild-west"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5240,
+  "name": "STRATOS BOATS INC",
+  "slug": "stratos-boats-inc",
+  "logo": "logos/stratos-boats-inc.svg",
+  "models": [
+    {
+      "id": 13294,
+      "name": "Stratos Boats Inc",
+      "slug": "stratos-boats-inc"
+    }
+  ]
+}

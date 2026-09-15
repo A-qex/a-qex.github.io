@@ -1,0 +1,13 @@
+{
+  "id": 1097,
+  "name": "BURCH TANK & TRUCK",
+  "slug": "burch-tank-truck",
+  "logo": "logos/burch-tank-truck.svg",
+  "models": [
+    {
+      "id": 4387,
+      "name": "Burch Tank & Truck",
+      "slug": "burch-tank-truck"
+    }
+  ]
+}

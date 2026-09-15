@@ -1,0 +1,13 @@
+{
+  "id": 9464,
+  "name": "WAYNE'S SCREEN MACHINE",
+  "slug": "wayne-s-screen-machine",
+  "logo": "logos/wayne-s-screen-machine.svg",
+  "models": [
+    {
+      "id": 23727,
+      "name": "Wayne's Screen Machine",
+      "slug": "wayne-s-screen-machine"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 12234,
+  "name": "VEECO",
+  "slug": "veeco",
+  "logo": "logos/veeco.svg",
+  "models": [
+    {
+      "id": 31877,
+      "name": "Veeco",
+      "slug": "veeco"
+    },
+    {
+      "id": 31880,
+      "name": "RT",
+      "slug": "rt"
+    },
+    {
+      "id": 31883,
+      "name": "LT",
+      "slug": "lt"
+    }
+  ]
+}

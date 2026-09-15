@@ -1,0 +1,13 @@
+{
+  "id": 2698,
+  "name": "PENN JERSEY CYCLES",
+  "slug": "penn-jersey-cycles",
+  "logo": "logos/penn-jersey-cycles.svg",
+  "models": [
+    {
+      "id": 6619,
+      "name": "Penn Jersey Cycles",
+      "slug": "penn-jersey-cycles"
+    }
+  ]
+}

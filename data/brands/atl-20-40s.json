@@ -1,0 +1,13 @@
+{
+  "id": 13633,
+  "name": "ATL 20-40S",
+  "slug": "atl-20-40s",
+  "logo": "logos/atl-20-40s.svg",
+  "models": [
+    {
+      "id": 36384,
+      "name": "ATL 20-40S",
+      "slug": "atl-20-40s"
+    }
+  ]
+}

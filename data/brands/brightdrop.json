@@ -1,0 +1,13 @@
+{
+  "id": 11949,
+  "name": "BRIGHTDROP",
+  "slug": "brightdrop",
+  "logo": "logos/brightdrop.svg",
+  "models": [
+    {
+      "id": 29458,
+      "name": "Zevo",
+      "slug": "zevo"
+    }
+  ]
+}

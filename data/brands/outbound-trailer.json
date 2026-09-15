@@ -1,0 +1,13 @@
+{
+  "id": 10286,
+  "name": "OUTBOUND TRAILER",
+  "slug": "outbound-trailer",
+  "logo": "logos/outbound-trailer.svg",
+  "models": [
+    {
+      "id": 27209,
+      "name": "Outbound Trailer",
+      "slug": "outbound-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 550,
+  "name": "SUPREME CORPORATION",
+  "slug": "supreme-corporation",
+  "logo": "logos/supreme-corporation.svg",
+  "models": [
+    {
+      "id": 2854,
+      "name": "Supreme Corporation",
+      "slug": "supreme-corporation"
+    }
+  ]
+}

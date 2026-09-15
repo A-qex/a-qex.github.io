@@ -1,0 +1,73 @@
+{
+  "id": 6038,
+  "name": "UNIVERSAL",
+  "slug": "universal",
+  "logo": "logos/universal.svg",
+  "models": [
+    {
+      "id": 5464,
+      "name": "LIANYUNGANG UNIVERSAL SPECIAL PURPOSE",
+      "slug": "lianyungang-universal-special-purpose"
+    },
+    {
+      "id": 8049,
+      "name": "Universal Cycle",
+      "slug": "universal-cycle"
+    },
+    {
+      "id": 8050,
+      "name": "Universal Hovercraft",
+      "slug": "universal-hovercraft"
+    },
+    {
+      "id": 9245,
+      "name": "Universal Composite LLC",
+      "slug": "universal-composite-llc"
+    },
+    {
+      "id": 11940,
+      "name": "Universal Trailer Corporation Horse/Livestock Group",
+      "slug": "universal-trailer-corporation-horse-livestock-group"
+    },
+    {
+      "id": 13332,
+      "name": "Universal Specialty Vehicles, Inc.",
+      "slug": "universal-specialty-vehicles-inc"
+    },
+    {
+      "id": 15816,
+      "name": "D.P. Enterprises Trailer",
+      "slug": "d-p-enterprises-trailer"
+    },
+    {
+      "id": 22087,
+      "name": "Universal Trailers",
+      "slug": "universal-trailers"
+    },
+    {
+      "id": 23178,
+      "name": "Universal MFG",
+      "slug": "universal-mfg"
+    },
+    {
+      "id": 25940,
+      "name": "Universal Enterprises Inc.",
+      "slug": "universal-enterprises-inc"
+    },
+    {
+      "id": 31580,
+      "name": "Universal",
+      "slug": "universal"
+    },
+    {
+      "id": 32343,
+      "name": "UNIVERSAL FOOD TRAILERS LLC",
+      "slug": "universal-food-trailers-llc"
+    },
+    {
+      "id": 34703,
+      "name": "RS UNIVERSAL MANUFACTURA",
+      "slug": "rs-universal-manufactura"
+    }
+  ]
+}

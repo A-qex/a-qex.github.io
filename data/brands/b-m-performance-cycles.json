@@ -1,0 +1,13 @@
+{
+  "id": 1595,
+  "name": "B&M PERFORMANCE CYCLES",
+  "slug": "b-m-performance-cycles",
+  "logo": "logos/b-m-performance-cycles.svg",
+  "models": [
+    {
+      "id": 4999,
+      "name": "B&M Performance Cycles",
+      "slug": "b-m-performance-cycles"
+    }
+  ]
+}

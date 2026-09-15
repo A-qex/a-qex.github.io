@@ -1,0 +1,13 @@
+{
+  "id": 13401,
+  "name": "WIENS ENERGY",
+  "slug": "wiens-energy",
+  "logo": "logos/wiens-energy.svg",
+  "models": [
+    {
+      "id": 35515,
+      "name": "Wiens Energy",
+      "slug": "wiens-energy"
+    }
+  ]
+}

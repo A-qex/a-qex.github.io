@@ -1,0 +1,48 @@
+{
+  "id": 7666,
+  "name": "BLACK SUNSHINE CUSTOMS",
+  "slug": "black-sunshine-customs",
+  "logo": "logos/black-sunshine-customs.svg",
+  "models": [
+    {
+      "id": 20651,
+      "name": "RRHT",
+      "slug": "rrht"
+    },
+    {
+      "id": 20652,
+      "name": "RRHTS",
+      "slug": "rrhts"
+    },
+    {
+      "id": 20653,
+      "name": "RRHTC",
+      "slug": "rrhtc"
+    },
+    {
+      "id": 20654,
+      "name": "RRHT1",
+      "slug": "rrht1"
+    },
+    {
+      "id": 20655,
+      "name": "HRST",
+      "slug": "hrst"
+    },
+    {
+      "id": 20656,
+      "name": "HRSTS",
+      "slug": "hrsts"
+    },
+    {
+      "id": 20657,
+      "name": "HRSTC",
+      "slug": "hrstc"
+    },
+    {
+      "id": 20658,
+      "name": "HRST1",
+      "slug": "hrst1"
+    }
+  ]
+}

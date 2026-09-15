@@ -1,0 +1,343 @@
+{
+  "id": 5015,
+  "name": "EMA",
+  "slug": "ema",
+  "logo": "logos/ema.svg",
+  "models": [
+    {
+      "id": 4426,
+      "name": "SV3",
+      "slug": "sv3"
+    },
+    {
+      "id": 4428,
+      "name": "Westlake",
+      "slug": "westlake"
+    },
+    {
+      "id": 4429,
+      "name": "Yuma",
+      "slug": "yuma"
+    },
+    {
+      "id": 4430,
+      "name": "Sedona",
+      "slug": "sedona"
+    },
+    {
+      "id": 4431,
+      "name": "Sea Pine",
+      "slug": "sea-pine"
+    },
+    {
+      "id": 4432,
+      "name": "Santa Fe",
+      "slug": "santa-fe"
+    },
+    {
+      "id": 4433,
+      "name": "Sun Valley",
+      "slug": "sun-valley"
+    },
+    {
+      "id": 4434,
+      "name": "Cheyenne",
+      "slug": "cheyenne"
+    },
+    {
+      "id": 4435,
+      "name": "Mesa",
+      "slug": "mesa"
+    },
+    {
+      "id": 4436,
+      "name": "Bayside",
+      "slug": "bayside"
+    },
+    {
+      "id": 4437,
+      "name": "Utah",
+      "slug": "utah"
+    },
+    {
+      "id": 4438,
+      "name": "Niagra",
+      "slug": "niagra"
+    },
+    {
+      "id": 4439,
+      "name": "Avalon",
+      "slug": "avalon"
+    },
+    {
+      "id": 4440,
+      "name": "Tacoma",
+      "slug": "tacoma"
+    },
+    {
+      "id": 4441,
+      "name": "E1",
+      "slug": "e1"
+    },
+    {
+      "id": 4442,
+      "name": "E2",
+      "slug": "e2"
+    },
+    {
+      "id": 4443,
+      "name": "E3",
+      "slug": "e3"
+    },
+    {
+      "id": 4444,
+      "name": "E4",
+      "slug": "e4"
+    },
+    {
+      "id": 4445,
+      "name": "Switchback",
+      "slug": "switchback"
+    },
+    {
+      "id": 4452,
+      "name": "Saratoga",
+      "slug": "saratoga"
+    },
+    {
+      "id": 4454,
+      "name": "Cobalt",
+      "slug": "cobalt"
+    },
+    {
+      "id": 4543,
+      "name": "Freeman Choppers, LLC",
+      "slug": "freeman-choppers-llc"
+    },
+    {
+      "id": 8889,
+      "name": "Hageman's Custom Welding",
+      "slug": "hageman-s-custom-welding"
+    },
+    {
+      "id": 8900,
+      "name": "COLEMAN CUSTOM CHOPPERS",
+      "slug": "coleman-custom-choppers"
+    },
+    {
+      "id": 9976,
+      "name": "Lineman & Son",
+      "slug": "lineman-son"
+    },
+    {
+      "id": 10400,
+      "name": "Limo Bus",
+      "slug": "limo-bus"
+    },
+    {
+      "id": 12281,
+      "name": "Limo",
+      "slug": "limo"
+    },
+    {
+      "id": 14282,
+      "name": "Four Horseman Motorcycle Co LLC",
+      "slug": "four-horseman-motorcycle-co-llc"
+    },
+    {
+      "id": 18145,
+      "name": "FOGLEMAN MANUFACTLURING, INC.",
+      "slug": "fogleman-manufactluring-inc"
+    },
+    {
+      "id": 18229,
+      "name": "GARDEN STATE CHASSIS REMANUFACTURING INC",
+      "slug": "garden-state-chassis-remanufacturing-inc"
+    },
+    {
+      "id": 18475,
+      "name": "RACEMASTER ENGINEERING TIRE AND PERFORMANCE",
+      "slug": "racemaster-engineering-tire-and-performance"
+    },
+    {
+      "id": 20806,
+      "name": "Freeman's Trailers",
+      "slug": "freeman-s-trailers"
+    },
+    {
+      "id": 22399,
+      "name": "Minuteman",
+      "slug": "minuteman"
+    },
+    {
+      "id": 26998,
+      "name": "Two-wheeled Street Cruiser",
+      "slug": "two-wheeled-street-cruiser"
+    },
+    {
+      "id": 26999,
+      "name": "Three-wheeled Street Cruiser",
+      "slug": "three-wheeled-street-cruiser"
+    },
+    {
+      "id": 27734,
+      "name": "eMa Motorworks LLC",
+      "slug": "ema-motorworks-llc"
+    },
+    {
+      "id": 28588,
+      "name": "BRIO",
+      "slug": "brio"
+    },
+    {
+      "id": 28589,
+      "name": "TAOS",
+      "slug": "taos"
+    },
+    {
+      "id": 28590,
+      "name": "BERTAN",
+      "slug": "bertan"
+    },
+    {
+      "id": 28591,
+      "name": "PROFI",
+      "slug": "profi"
+    },
+    {
+      "id": 28592,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 28925,
+      "name": "Coleman",
+      "slug": "coleman"
+    },
+    {
+      "id": 29047,
+      "name": "REMACKEL TRAILERS",
+      "slug": "remackel-trailers"
+    },
+    {
+      "id": 29254,
+      "name": "TRACTOCAMIONES Y CARROCERIAS \"REMADA\"",
+      "slug": "tractocamiones-y-carrocerias-remada"
+    },
+    {
+      "id": 31750,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31755,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31760,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31764,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    },
+    {
+      "id": 31769,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    },
+    {
+      "id": 31779,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31780,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31781,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31782,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    },
+    {
+      "id": 31783,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    },
+    {
+      "id": 32085,
+      "name": "NEIBOR",
+      "slug": "neibor"
+    },
+    {
+      "id": 33868,
+      "name": "Emagineered Solutions, Inc.",
+      "slug": "emagineered-solutions-inc"
+    },
+    {
+      "id": 34017,
+      "name": "Aleman",
+      "slug": "aleman"
+    },
+    {
+      "id": 35000,
+      "name": "ShoreMaster",
+      "slug": "shoremaster"
+    },
+    {
+      "id": 35018,
+      "name": "Homemade",
+      "slug": "homemade"
+    },
+    {
+      "id": 35203,
+      "name": "39 Roadster",
+      "slug": "39-roadster"
+    },
+    {
+      "id": 35204,
+      "name": "Brooklyn",
+      "slug": "brooklyn"
+    },
+    {
+      "id": 35205,
+      "name": "California Roadster",
+      "slug": "california-roadster"
+    },
+    {
+      "id": 35206,
+      "name": "E-Wagon",
+      "slug": "e-wagon"
+    },
+    {
+      "id": 35207,
+      "name": "Moke",
+      "slug": "moke"
+    },
+    {
+      "id": 35208,
+      "name": "T-Sport",
+      "slug": "t-sport"
+    },
+    {
+      "id": 35209,
+      "name": "Custom Order Vehicle",
+      "slug": "custom-order-vehicle"
+    },
+    {
+      "id": 35336,
+      "name": "BOZEMAN TRAILERS",
+      "slug": "bozeman-trailers"
+    }
+  ]
+}

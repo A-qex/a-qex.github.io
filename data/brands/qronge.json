@@ -1,0 +1,38 @@
+{
+  "id": 14095,
+  "name": "QRONGE",
+  "slug": "qronge",
+  "logo": "logos/qronge.svg",
+  "models": [
+    {
+      "id": 37950,
+      "name": "Q1",
+      "slug": "q1"
+    },
+    {
+      "id": 37953,
+      "name": "Q2",
+      "slug": "q2"
+    },
+    {
+      "id": 37956,
+      "name": "SS-6",
+      "slug": "ss-6"
+    },
+    {
+      "id": 37959,
+      "name": "SS-8",
+      "slug": "ss-8"
+    },
+    {
+      "id": 37962,
+      "name": "SS-9",
+      "slug": "ss-9"
+    },
+    {
+      "id": 37965,
+      "name": "HM1",
+      "slug": "hm1"
+    }
+  ]
+}

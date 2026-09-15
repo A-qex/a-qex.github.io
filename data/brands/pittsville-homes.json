@@ -1,0 +1,13 @@
+{
+  "id": 5876,
+  "name": "PITTSVILLE HOMES",
+  "slug": "pittsville-homes",
+  "logo": "logos/pittsville-homes.svg",
+  "models": [
+    {
+      "id": 15320,
+      "name": "Park Model",
+      "slug": "park-model"
+    }
+  ]
+}

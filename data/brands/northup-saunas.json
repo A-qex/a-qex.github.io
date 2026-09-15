@@ -1,0 +1,13 @@
+{
+  "id": 13835,
+  "name": "NORTHUP SAUNAS",
+  "slug": "northup-saunas",
+  "logo": "logos/northup-saunas.svg",
+  "models": [
+    {
+      "id": 37157,
+      "name": "NorthUp Saunas",
+      "slug": "northup-saunas"
+    }
+  ]
+}

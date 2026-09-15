@@ -1,0 +1,13 @@
+{
+  "id": 5446,
+  "name": "TRAIL STAR TRAILER",
+  "slug": "trail-star-trailer",
+  "logo": "logos/trail-star-trailer.svg",
+  "models": [
+    {
+      "id": 14163,
+      "name": "Trail Star",
+      "slug": "trail-star"
+    }
+  ]
+}

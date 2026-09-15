@@ -1,0 +1,13 @@
+{
+  "id": 816,
+  "name": "DEVIANT DESIGN",
+  "slug": "deviant-design",
+  "logo": "logos/deviant-design.svg",
+  "models": [
+    {
+      "id": 3983,
+      "name": "Deviant Design",
+      "slug": "deviant-design"
+    }
+  ]
+}

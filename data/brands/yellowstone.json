@@ -1,0 +1,13 @@
+{
+  "id": 12256,
+  "name": "YELLOWSTONE",
+  "slug": "yellowstone",
+  "logo": "logos/yellowstone.svg",
+  "models": [
+    {
+      "id": 31955,
+      "name": "YELLOWSTONE",
+      "slug": "yellowstone"
+    }
+  ]
+}

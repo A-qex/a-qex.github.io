@@ -1,0 +1,13 @@
+{
+  "id": 9785,
+  "name": "AAA MARINE",
+  "slug": "aaa-marine",
+  "logo": "logos/aaa-marine.svg",
+  "models": [
+    {
+      "id": 25126,
+      "name": "AAA Marine",
+      "slug": "aaa-marine"
+    }
+  ]
+}

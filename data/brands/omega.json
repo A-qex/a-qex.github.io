@@ -1,0 +1,43 @@
+{
+  "id": 13989,
+  "name": "OMEGA",
+  "slug": "omega",
+  "logo": "logos/omega.svg",
+  "models": [
+    {
+      "id": 6206,
+      "name": "Omega RV",
+      "slug": "omega-rv"
+    },
+    {
+      "id": 21265,
+      "name": "Transporter",
+      "slug": "transporter"
+    },
+    {
+      "id": 23501,
+      "name": "Omega Southwest Mfg., Inc.",
+      "slug": "omega-southwest-mfg-inc"
+    },
+    {
+      "id": 28965,
+      "name": "Others",
+      "slug": "others"
+    },
+    {
+      "id": 37465,
+      "name": "First Design",
+      "slug": "first-design"
+    },
+    {
+      "id": 37467,
+      "name": "Second Design",
+      "slug": "second-design"
+    },
+    {
+      "id": 37470,
+      "name": "Third Design",
+      "slug": "third-design"
+    }
+  ]
+}

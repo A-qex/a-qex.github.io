@@ -1,0 +1,13 @@
+{
+  "id": 10597,
+  "name": "NOMAD OFF ROAD",
+  "slug": "nomad-off-road",
+  "logo": "logos/nomad-off-road.svg",
+  "models": [
+    {
+      "id": 27849,
+      "name": "Nomad Off Road",
+      "slug": "nomad-off-road"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7847,
+  "name": "WOLVERINE RACING",
+  "slug": "wolverine-racing",
+  "logo": "logos/wolverine-racing.svg",
+  "models": [
+    {
+      "id": 21031,
+      "name": "WOLVERINE RACING",
+      "slug": "wolverine-racing"
+    }
+  ]
+}

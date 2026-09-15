@@ -1,0 +1,13 @@
+{
+  "id": 14058,
+  "name": "TURF COMMANDER LSV",
+  "slug": "turf-commander-lsv",
+  "logo": "logos/turf-commander-lsv.svg",
+  "models": [
+    {
+      "id": 37861,
+      "name": "Turf Commander LSV",
+      "slug": "turf-commander-lsv"
+    }
+  ]
+}

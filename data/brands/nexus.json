@@ -1,0 +1,13 @@
+{
+  "id": 13793,
+  "name": "NEXUS",
+  "slug": "nexus",
+  "logo": "logos/nexus.svg",
+  "models": [
+    {
+      "id": 36958,
+      "name": "ERV",
+      "slug": "erv"
+    }
+  ]
+}

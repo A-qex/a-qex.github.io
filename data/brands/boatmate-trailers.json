@@ -1,0 +1,13 @@
+{
+  "id": 1456,
+  "name": "BOATMATE TRAILERS",
+  "slug": "boatmate-trailers",
+  "logo": "logos/boatmate-trailers.svg",
+  "models": [
+    {
+      "id": 5667,
+      "name": "Boatmate Trailers",
+      "slug": "boatmate-trailers"
+    }
+  ]
+}

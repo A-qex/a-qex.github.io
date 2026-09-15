@@ -1,0 +1,13 @@
+{
+  "id": 11934,
+  "name": "BEAVERFIT USA",
+  "slug": "beaverfit-usa",
+  "logo": "logos/beaverfit-usa.svg",
+  "models": [
+    {
+      "id": 30817,
+      "name": "Beaverfit USA",
+      "slug": "beaverfit-usa"
+    }
+  ]
+}

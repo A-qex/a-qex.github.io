@@ -1,0 +1,38 @@
+{
+  "id": 13686,
+  "name": "ALSET",
+  "slug": "alset",
+  "logo": "logos/alset.svg",
+  "models": [
+    {
+      "id": 36526,
+      "name": "EV2",
+      "slug": "ev2"
+    },
+    {
+      "id": 36527,
+      "name": "EV4",
+      "slug": "ev4"
+    },
+    {
+      "id": 36528,
+      "name": "EV4L",
+      "slug": "ev4l"
+    },
+    {
+      "id": 36529,
+      "name": "EV6",
+      "slug": "ev6"
+    },
+    {
+      "id": 36530,
+      "name": "EV6L",
+      "slug": "ev6l"
+    },
+    {
+      "id": 36531,
+      "name": "EV4F",
+      "slug": "ev4f"
+    }
+  ]
+}

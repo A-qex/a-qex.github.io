@@ -1,0 +1,13 @@
+{
+  "id": 11459,
+  "name": "ROYAL BENGAL ENGINEERING",
+  "slug": "royal-bengal-engineering",
+  "logo": "logos/royal-bengal-engineering.svg",
+  "models": [
+    {
+      "id": 30531,
+      "name": "Great Bobcat",
+      "slug": "great-bobcat"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13944,
+  "name": "EAGLE MOBILE OFFICES",
+  "slug": "eagle-mobile-offices",
+  "logo": "logos/eagle-mobile-offices.svg",
+  "models": [
+    {
+      "id": 37346,
+      "name": "Eagle Mobile Offices",
+      "slug": "eagle-mobile-offices"
+    }
+  ]
+}

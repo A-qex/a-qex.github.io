@@ -1,0 +1,13 @@
+{
+  "id": 13465,
+  "name": "EMBRACE",
+  "slug": "embrace",
+  "logo": "logos/embrace.svg",
+  "models": [
+    {
+      "id": 35743,
+      "name": "Embrace",
+      "slug": "embrace"
+    }
+  ]
+}

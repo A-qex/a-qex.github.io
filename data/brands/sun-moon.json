@@ -1,0 +1,13 @@
+{
+  "id": 9853,
+  "name": "SUN MOON",
+  "slug": "sun-moon",
+  "logo": "logos/sun-moon.svg",
+  "models": [
+    {
+      "id": 25364,
+      "name": "Sun Moon",
+      "slug": "sun-moon"
+    }
+  ]
+}

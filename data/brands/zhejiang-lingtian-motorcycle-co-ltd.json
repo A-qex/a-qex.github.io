@@ -1,0 +1,23 @@
+{
+  "id": 6506,
+  "name": "ZHEJIANG LINGTIAN MOTORCYCLE CO LTD",
+  "slug": "zhejiang-lingtian-motorcycle-co-ltd",
+  "logo": "logos/zhejiang-lingtian-motorcycle-co-ltd.svg",
+  "models": [
+    {
+      "id": 17824,
+      "name": "LT50QT-28",
+      "slug": "lt50qt-28"
+    },
+    {
+      "id": 17825,
+      "name": "LT50QT-29",
+      "slug": "lt50qt-29"
+    },
+    {
+      "id": 17826,
+      "name": "LT50QT-30",
+      "slug": "lt50qt-30"
+    }
+  ]
+}

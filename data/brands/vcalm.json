@@ -1,0 +1,13 @@
+{
+  "id": 12772,
+  "name": "VCALM",
+  "slug": "vcalm",
+  "logo": "logos/vcalm.svg",
+  "models": [
+    {
+      "id": 33628,
+      "name": "VCalm",
+      "slug": "vcalm"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8497,
+  "name": "EQUIBUILT LLC TRAILER",
+  "slug": "equibuilt-llc-trailer",
+  "logo": "logos/equibuilt-llc-trailer.svg",
+  "models": [
+    {
+      "id": 22431,
+      "name": "Equibuilt LLC Trailer",
+      "slug": "equibuilt-llc-trailer"
+    }
+  ]
+}

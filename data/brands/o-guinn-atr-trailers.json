@@ -1,0 +1,13 @@
+{
+  "id": 13379,
+  "name": "O’GUINN ATR TRAILERS",
+  "slug": "o-guinn-atr-trailers",
+  "logo": "logos/o-guinn-atr-trailers.svg",
+  "models": [
+    {
+      "id": 35443,
+      "name": "O’Guinn ATR Trailers",
+      "slug": "o-guinn-atr-trailers"
+    }
+  ]
+}

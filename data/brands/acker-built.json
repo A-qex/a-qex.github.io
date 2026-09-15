@@ -1,0 +1,13 @@
+{
+  "id": 10332,
+  "name": "ACKER-BUILT",
+  "slug": "acker-built",
+  "logo": "logos/acker-built.svg",
+  "models": [
+    {
+      "id": 27406,
+      "name": "Acker-Built",
+      "slug": "acker-built"
+    }
+  ]
+}

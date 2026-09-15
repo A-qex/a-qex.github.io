@@ -1,0 +1,13 @@
+{
+  "id": 759,
+  "name": "DELL RAPIDS CUSTOM TRAILERS",
+  "slug": "dell-rapids-custom-trailers",
+  "logo": "logos/dell-rapids-custom-trailers.svg",
+  "models": [
+    {
+      "id": 3927,
+      "name": "Dell Rapids Custom Trailers",
+      "slug": "dell-rapids-custom-trailers"
+    }
+  ]
+}

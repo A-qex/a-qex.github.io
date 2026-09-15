@@ -1,0 +1,113 @@
+{
+  "id": 1068,
+  "name": "BIG DOG MOTORCYCLES",
+  "slug": "big-dog-motorcycles",
+  "logo": "logos/big-dog-motorcycles.svg",
+  "models": [
+    {
+      "id": 10015,
+      "name": "Vintage Classic",
+      "slug": "vintage-classic"
+    },
+    {
+      "id": 10016,
+      "name": "ProSport (ProGlide)",
+      "slug": "prosport-proglide"
+    },
+    {
+      "id": 10017,
+      "name": "Coyote",
+      "slug": "coyote"
+    },
+    {
+      "id": 10018,
+      "name": "Vintage Light",
+      "slug": "vintage-light"
+    },
+    {
+      "id": 10019,
+      "name": "AeroGlide",
+      "slug": "aeroglide"
+    },
+    {
+      "id": 10020,
+      "name": "AeroSport",
+      "slug": "aerosport"
+    },
+    {
+      "id": 10021,
+      "name": "Bulldog",
+      "slug": "bulldog"
+    },
+    {
+      "id": 10022,
+      "name": "Pitbull",
+      "slug": "pitbull"
+    },
+    {
+      "id": 10023,
+      "name": "Boxer",
+      "slug": "boxer"
+    },
+    {
+      "id": 10024,
+      "name": "Vintage Sport",
+      "slug": "vintage-sport"
+    },
+    {
+      "id": 10025,
+      "name": "Husky",
+      "slug": "husky"
+    },
+    {
+      "id": 10026,
+      "name": "Mastiff",
+      "slug": "mastiff"
+    },
+    {
+      "id": 10027,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 10028,
+      "name": "Wolf",
+      "slug": "wolf"
+    },
+    {
+      "id": 10029,
+      "name": "Ridgeback",
+      "slug": "ridgeback"
+    },
+    {
+      "id": 10030,
+      "name": "Chopper - DT",
+      "slug": "chopper-dt"
+    },
+    {
+      "id": 10031,
+      "name": "Mutt",
+      "slug": "mutt"
+    },
+    {
+      "id": 10032,
+      "name": "K9",
+      "slug": "k9"
+    },
+    {
+      "id": 10033,
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "id": 10525,
+      "name": "Underdog",
+      "slug": "underdog"
+    },
+    {
+      "id": 29167,
+      "name": "Bagger",
+      "slug": "bagger"
+    }
+  ]
+}

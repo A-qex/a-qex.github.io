@@ -1,0 +1,28 @@
+{
+  "id": 11026,
+  "name": "TSI",
+  "slug": "tsi",
+  "logo": "logos/tsi.svg",
+  "models": [
+    {
+      "id": 3801,
+      "name": "Westside Trailers",
+      "slug": "westside-trailers"
+    },
+    {
+      "id": 11356,
+      "name": "Tourist, Patrol, & Gear Up",
+      "slug": "tourist-patrol-gear-up"
+    },
+    {
+      "id": 23077,
+      "name": "Westside Welding & Radiator",
+      "slug": "westside-welding-radiator"
+    },
+    {
+      "id": 28802,
+      "name": "TSI",
+      "slug": "tsi"
+    }
+  ]
+}

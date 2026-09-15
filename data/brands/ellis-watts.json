@@ -1,0 +1,28 @@
+{
+  "id": 9573,
+  "name": "ELLIS & WATTS",
+  "slug": "ellis-watts",
+  "logo": "logos/ellis-watts.svg",
+  "models": [
+    {
+      "id": 23883,
+      "name": "Walk-in Van",
+      "slug": "walk-in-van"
+    },
+    {
+      "id": 27014,
+      "name": "Truck Chassis",
+      "slug": "truck-chassis"
+    },
+    {
+      "id": 27015,
+      "name": "Motorhome",
+      "slug": "motorhome"
+    },
+    {
+      "id": 27016,
+      "name": "Bus Chassis",
+      "slug": "bus-chassis"
+    }
+  ]
+}

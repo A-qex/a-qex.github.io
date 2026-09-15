@@ -1,0 +1,13 @@
+{
+  "id": 11376,
+  "name": "OBX",
+  "slug": "obx",
+  "logo": "logos/obx.svg",
+  "models": [
+    {
+      "id": 29482,
+      "name": "OBX",
+      "slug": "obx"
+    }
+  ]
+}

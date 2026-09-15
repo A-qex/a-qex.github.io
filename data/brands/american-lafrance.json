@@ -1,0 +1,93 @@
+{
+  "id": 1979,
+  "name": "AMERICAN LAFRANCE",
+  "slug": "american-lafrance",
+  "logo": "logos/american-lafrance.svg",
+  "models": [
+    {
+      "id": 5525,
+      "name": "Eagle",
+      "slug": "eagle"
+    },
+    {
+      "id": 5526,
+      "name": "Metropolitan",
+      "slug": "metropolitan"
+    },
+    {
+      "id": 5527,
+      "name": "Eagle Mid Engine",
+      "slug": "eagle-mid-engine"
+    },
+    {
+      "id": 5528,
+      "name": "Liberty",
+      "slug": "liberty"
+    },
+    {
+      "id": 5529,
+      "name": "American LaFrance Condor",
+      "slug": "american-lafrance-condor"
+    },
+    {
+      "id": 5530,
+      "name": "Freightliner Condor",
+      "slug": "freightliner-condor"
+    },
+    {
+      "id": 5531,
+      "name": "Sterling Condor",
+      "slug": "sterling-condor"
+    },
+    {
+      "id": 5539,
+      "name": "Loadstar",
+      "slug": "loadstar"
+    },
+    {
+      "id": 5540,
+      "name": "Pioneer",
+      "slug": "pioneer"
+    },
+    {
+      "id": 5541,
+      "name": "Condor Crew Cab",
+      "slug": "condor-crew-cab"
+    },
+    {
+      "id": 5542,
+      "name": "Protector",
+      "slug": "protector"
+    },
+    {
+      "id": 5543,
+      "name": "Golan",
+      "slug": "golan"
+    },
+    {
+      "id": 5544,
+      "name": "Argus",
+      "slug": "argus"
+    },
+    {
+      "id": 5545,
+      "name": "Beast",
+      "slug": "beast"
+    },
+    {
+      "id": 5546,
+      "name": "Alpha",
+      "slug": "alpha"
+    },
+    {
+      "id": 5569,
+      "name": "Sentron",
+      "slug": "sentron"
+    },
+    {
+      "id": 5575,
+      "name": "Trailer",
+      "slug": "trailer"
+    }
+  ]
+}

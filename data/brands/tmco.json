@@ -1,0 +1,13 @@
+{
+  "id": 4679,
+  "name": "TMCO",
+  "slug": "tmco",
+  "logo": "logos/tmco.svg",
+  "models": [
+    {
+      "id": 9933,
+      "name": "TMCO Inc.",
+      "slug": "tmco-inc"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 8446,
+  "name": "STROKER CYCLES INC",
+  "slug": "stroker-cycles-inc",
+  "logo": "logos/stroker-cycles-inc.svg",
+  "models": [
+    {
+      "id": 18523,
+      "name": "Fat Jack",
+      "slug": "fat-jack"
+    },
+    {
+      "id": 18524,
+      "name": "Pounder Power",
+      "slug": "pounder-power"
+    },
+    {
+      "id": 18525,
+      "name": "Scorpion",
+      "slug": "scorpion"
+    }
+  ]
+}

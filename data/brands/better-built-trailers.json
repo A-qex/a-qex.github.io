@@ -1,0 +1,18 @@
+{
+  "id": 6910,
+  "name": "BETTER BUILT TRAILERS",
+  "slug": "better-built-trailers",
+  "logo": "logos/better-built-trailers.svg",
+  "models": [
+    {
+      "id": 18439,
+      "name": "BETTER BUILT TRAILERS",
+      "slug": "better-built-trailers"
+    },
+    {
+      "id": 18656,
+      "name": "FOX BETTER BUILT TRAILERS",
+      "slug": "fox-better-built-trailers"
+    }
+  ]
+}

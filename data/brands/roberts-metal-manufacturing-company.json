@@ -1,0 +1,13 @@
+{
+  "id": 8930,
+  "name": "ROBERTS METAL MANUFACTURING COMPANY",
+  "slug": "roberts-metal-manufacturing-company",
+  "logo": "logos/roberts-metal-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 23046,
+      "name": "Roberts Metal Manufacturing COmpany",
+      "slug": "roberts-metal-manufacturing-company"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2878,
+  "name": "SOUTH VALLEY MANUFACTURING",
+  "slug": "south-valley-manufacturing",
+  "logo": "logos/south-valley-manufacturing.svg",
+  "models": [
+    {
+      "id": 6830,
+      "name": "South Valley Manufacturing",
+      "slug": "south-valley-manufacturing"
+    }
+  ]
+}

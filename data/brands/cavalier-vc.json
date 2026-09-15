@@ -1,0 +1,13 @@
+{
+  "id": 9716,
+  "name": "CAVALIER - VC",
+  "slug": "cavalier-vc",
+  "logo": "logos/cavalier-vc.svg",
+  "models": [
+    {
+      "id": 24876,
+      "name": "Cavalier - VC",
+      "slug": "cavalier-vc"
+    }
+  ]
+}

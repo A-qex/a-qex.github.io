@@ -1,0 +1,18 @@
+{
+  "id": 12794,
+  "name": "WOLVERINE TRAILERS",
+  "slug": "wolverine-trailers",
+  "logo": "logos/wolverine-trailers.svg",
+  "models": [
+    {
+      "id": 8130,
+      "name": "Wolverine Trailers LLC",
+      "slug": "wolverine-trailers-llc"
+    },
+    {
+      "id": 33669,
+      "name": "WOLVERINE TRAILERS",
+      "slug": "wolverine-trailers"
+    }
+  ]
+}

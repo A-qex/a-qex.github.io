@@ -1,0 +1,13 @@
+{
+  "id": 720,
+  "name": "AMERICAN SPORT TRAILER",
+  "slug": "american-sport-trailer",
+  "logo": "logos/american-sport-trailer.svg",
+  "models": [
+    {
+      "id": 3857,
+      "name": "American Sport Trailer",
+      "slug": "american-sport-trailer"
+    }
+  ]
+}

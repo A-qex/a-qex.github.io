@@ -1,0 +1,48 @@
+{
+  "id": 2156,
+  "name": "CROSSED PISTONS",
+  "slug": "crossed-pistons",
+  "logo": "logos/crossed-pistons.svg",
+  "models": [
+    {
+      "id": 5931,
+      "name": "Cross",
+      "slug": "cross"
+    },
+    {
+      "id": 26878,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 26879,
+      "name": "Enduro",
+      "slug": "enduro"
+    },
+    {
+      "id": 26880,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 26881,
+      "name": "Hardtail",
+      "slug": "hardtail"
+    },
+    {
+      "id": 26882,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 26883,
+      "name": "Softail Classic",
+      "slug": "softail-classic"
+    },
+    {
+      "id": 26884,
+      "name": "Softail Springer",
+      "slug": "softail-springer"
+    }
+  ]
+}

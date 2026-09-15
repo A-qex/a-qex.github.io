@@ -1,0 +1,13 @@
+{
+  "id": 8452,
+  "name": "EASTMOND TRAILER COMPANY",
+  "slug": "eastmond-trailer-company",
+  "logo": "logos/eastmond-trailer-company.svg",
+  "models": [
+    {
+      "id": 22385,
+      "name": "Eastmond Trailer Company",
+      "slug": "eastmond-trailer-company"
+    }
+  ]
+}

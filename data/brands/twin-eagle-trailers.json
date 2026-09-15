@@ -1,0 +1,13 @@
+{
+  "id": 14001,
+  "name": "TWIN EAGLE TRAILERS",
+  "slug": "twin-eagle-trailers",
+  "logo": "logos/twin-eagle-trailers.svg",
+  "models": [
+    {
+      "id": 37553,
+      "name": "Twin Eagle Trailers",
+      "slug": "twin-eagle-trailers"
+    }
+  ]
+}

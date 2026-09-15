@@ -1,0 +1,13 @@
+{
+  "id": 11362,
+  "name": "DIY",
+  "slug": "diy",
+  "logo": "logos/diy.svg",
+  "models": [
+    {
+      "id": 29455,
+      "name": "DIY",
+      "slug": "diy"
+    }
+  ]
+}

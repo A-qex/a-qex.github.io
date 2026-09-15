@@ -1,0 +1,13 @@
+{
+  "id": 12835,
+  "name": "BW SAUNA",
+  "slug": "bw-sauna",
+  "logo": "logos/bw-sauna.svg",
+  "models": [
+    {
+      "id": 33764,
+      "name": "BW Sauna",
+      "slug": "bw-sauna"
+    }
+  ]
+}

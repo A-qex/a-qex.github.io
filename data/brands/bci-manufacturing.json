@@ -1,0 +1,18 @@
+{
+  "id": 7951,
+  "name": "BCI MANUFACTURING",
+  "slug": "bci-manufacturing",
+  "logo": "logos/bci-manufacturing.svg",
+  "models": [
+    {
+      "id": 21252,
+      "name": "SPA DOLLY",
+      "slug": "spa-dolly"
+    },
+    {
+      "id": 21253,
+      "name": "MULTI SPA",
+      "slug": "multi-spa"
+    }
+  ]
+}

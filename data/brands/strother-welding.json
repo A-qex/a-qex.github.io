@@ -1,0 +1,13 @@
+{
+  "id": 3027,
+  "name": "STROTHER WELDING",
+  "slug": "strother-welding",
+  "logo": "logos/strother-welding.svg",
+  "models": [
+    {
+      "id": 7050,
+      "name": "Strother Welding",
+      "slug": "strother-welding"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11439,
+  "name": "CAMEX",
+  "slug": "camex",
+  "logo": "logos/camex.svg",
+  "models": [
+    {
+      "id": 29582,
+      "name": "CAMEX",
+      "slug": "camex"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3642,
+  "name": "ULTRA TRAILER",
+  "slug": "ultra-trailer",
+  "logo": "logos/ultra-trailer.svg",
+  "models": [
+    {
+      "id": 8026,
+      "name": "Ultra Trailer",
+      "slug": "ultra-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9457,
+  "name": "PACIFIC TRAILERS",
+  "slug": "pacific-trailers",
+  "logo": "logos/pacific-trailers.svg",
+  "models": [
+    {
+      "id": 23720,
+      "name": "Pacific Trailers",
+      "slug": "pacific-trailers"
+    }
+  ]
+}

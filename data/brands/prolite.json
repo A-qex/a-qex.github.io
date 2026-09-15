@@ -1,0 +1,123 @@
+{
+  "id": 2996,
+  "name": "PROLITE",
+  "slug": "prolite",
+  "logo": "logos/prolite.svg",
+  "models": [
+    {
+      "id": 7002,
+      "name": "ProLite",
+      "slug": "prolite"
+    },
+    {
+      "id": 19649,
+      "name": "Prolite Trailers",
+      "slug": "prolite-trailers"
+    },
+    {
+      "id": 35369,
+      "name": "Xtreme",
+      "slug": "xtreme"
+    },
+    {
+      "id": 35370,
+      "name": "Escapade",
+      "slug": "escapade"
+    },
+    {
+      "id": 35371,
+      "name": "Profil",
+      "slug": "profil"
+    },
+    {
+      "id": 35372,
+      "name": "Mini",
+      "slug": "mini"
+    },
+    {
+      "id": 35373,
+      "name": "Evasion",
+      "slug": "evasion"
+    },
+    {
+      "id": 35374,
+      "name": "Eco",
+      "slug": "eco"
+    },
+    {
+      "id": 35375,
+      "name": "Max",
+      "slug": "max"
+    },
+    {
+      "id": 35376,
+      "name": "Fusion",
+      "slug": "fusion"
+    },
+    {
+      "id": 35377,
+      "name": "Cool",
+      "slug": "cool"
+    },
+    {
+      "id": 35378,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 35379,
+      "name": "Lounge",
+      "slug": "lounge"
+    },
+    {
+      "id": 35380,
+      "name": "Suite",
+      "slug": "suite"
+    },
+    {
+      "id": 35381,
+      "name": "Plus",
+      "slug": "plus"
+    },
+    {
+      "id": 35425,
+      "name": "Suite De Luxe",
+      "slug": "suite-de-luxe"
+    },
+    {
+      "id": 35426,
+      "name": "eMini",
+      "slug": "emini"
+    },
+    {
+      "id": 35427,
+      "name": "E-Vasion",
+      "slug": "e-vasion"
+    },
+    {
+      "id": 35428,
+      "name": "eLounge",
+      "slug": "elounge"
+    },
+    {
+      "id": 35429,
+      "name": "Plus S",
+      "slug": "plus-s"
+    },
+    {
+      "id": 36977,
+      "name": "Mini Eco",
+      "slug": "mini-eco"
+    },
+    {
+      "id": 36978,
+      "name": "Lounge Eco",
+      "slug": "lounge-eco"
+    },
+    {
+      "id": 36979,
+      "name": "Evasion Eco",
+      "slug": "evasion-eco"
+    }
+  ]
+}

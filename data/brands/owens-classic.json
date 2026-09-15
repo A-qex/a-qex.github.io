@@ -1,0 +1,18 @@
+{
+  "id": 5865,
+  "name": "OWENS CLASSIC",
+  "slug": "owens-classic",
+  "logo": "logos/owens-classic.svg",
+  "models": [
+    {
+      "id": 15307,
+      "name": "Owen Classic",
+      "slug": "owen-classic"
+    },
+    {
+      "id": 15308,
+      "name": "OTT8000",
+      "slug": "ott8000"
+    }
+  ]
+}

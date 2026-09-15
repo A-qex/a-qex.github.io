@@ -1,0 +1,18 @@
+{
+  "id": 7257,
+  "name": "B & B TRAILER SALES",
+  "slug": "b-b-trailer-sales",
+  "logo": "logos/b-b-trailer-sales.svg",
+  "models": [
+    {
+      "id": 19578,
+      "name": "HORSEMAN",
+      "slug": "horseman"
+    },
+    {
+      "id": 19601,
+      "name": "FLATBED",
+      "slug": "flatbed"
+    }
+  ]
+}

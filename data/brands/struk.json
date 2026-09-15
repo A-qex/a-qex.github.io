@@ -1,0 +1,13 @@
+{
+  "id": 3032,
+  "name": "STRUK",
+  "slug": "struk",
+  "logo": "logos/struk.svg",
+  "models": [
+    {
+      "id": 7056,
+      "name": "STRUK",
+      "slug": "struk"
+    }
+  ]
+}

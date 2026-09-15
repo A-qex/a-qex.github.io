@@ -1,0 +1,13 @@
+{
+  "id": 8607,
+  "name": "EXECUTIVE CHOPPERS",
+  "slug": "executive-choppers",
+  "logo": "logos/executive-choppers.svg",
+  "models": [
+    {
+      "id": 22611,
+      "name": "Executive Choppers",
+      "slug": "executive-choppers"
+    }
+  ]
+}

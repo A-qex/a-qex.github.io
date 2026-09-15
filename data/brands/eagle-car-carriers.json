@@ -1,0 +1,13 @@
+{
+  "id": 7320,
+  "name": "EAGLE CAR CARRIERS",
+  "slug": "eagle-car-carriers",
+  "logo": "logos/eagle-car-carriers.svg",
+  "models": [
+    {
+      "id": 19656,
+      "name": "Eagle Car Carriers",
+      "slug": "eagle-car-carriers"
+    }
+  ]
+}

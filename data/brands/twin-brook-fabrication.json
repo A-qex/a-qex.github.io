@@ -1,0 +1,13 @@
+{
+  "id": 13537,
+  "name": "TWIN BROOK FABRICATION",
+  "slug": "twin-brook-fabrication",
+  "logo": "logos/twin-brook-fabrication.svg",
+  "models": [
+    {
+      "id": 36060,
+      "name": "Twin Brook Fabrication",
+      "slug": "twin-brook-fabrication"
+    }
+  ]
+}

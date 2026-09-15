@@ -1,0 +1,13 @@
+{
+  "id": 7168,
+  "name": "AJAX TRAILERS, INC",
+  "slug": "ajax-trailers-inc",
+  "logo": "logos/ajax-trailers-inc.svg",
+  "models": [
+    {
+      "id": 19257,
+      "name": "AJAX TRAILERS",
+      "slug": "ajax-trailers"
+    }
+  ]
+}

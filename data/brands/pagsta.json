@@ -1,0 +1,13 @@
+{
+  "id": 4810,
+  "name": "PAGSTA",
+  "slug": "pagsta",
+  "logo": "logos/pagsta.svg",
+  "models": [
+    {
+      "id": 10597,
+      "name": "Pagsta",
+      "slug": "pagsta"
+    }
+  ]
+}

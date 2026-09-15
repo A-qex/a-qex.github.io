@@ -1,0 +1,13 @@
+{
+  "id": 8519,
+  "name": "COOSE TRAILER MFG INC",
+  "slug": "coose-trailer-mfg-inc",
+  "logo": "logos/coose-trailer-mfg-inc.svg",
+  "models": [
+    {
+      "id": 22464,
+      "name": "Coose Trailer Mfg Inc",
+      "slug": "coose-trailer-mfg-inc"
+    }
+  ]
+}

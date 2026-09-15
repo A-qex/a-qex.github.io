@@ -1,0 +1,18 @@
+{
+  "id": 5442,
+  "name": "SOMERSET",
+  "slug": "somerset",
+  "logo": "logos/somerset.svg",
+  "models": [
+    {
+      "id": 21144,
+      "name": "Tow Dolly",
+      "slug": "tow-dolly"
+    },
+    {
+      "id": 37658,
+      "name": "Somerset",
+      "slug": "somerset"
+    }
+  ]
+}

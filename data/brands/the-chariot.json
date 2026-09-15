@@ -1,0 +1,13 @@
+{
+  "id": 4387,
+  "name": "THE CHARIOT",
+  "slug": "the-chariot",
+  "logo": "logos/the-chariot.svg",
+  "models": [
+    {
+      "id": 9191,
+      "name": "The Chariot",
+      "slug": "the-chariot"
+    }
+  ]
+}

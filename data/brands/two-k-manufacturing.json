@@ -1,0 +1,13 @@
+{
+  "id": 8996,
+  "name": "TWO-K MANUFACTURING",
+  "slug": "two-k-manufacturing",
+  "logo": "logos/two-k-manufacturing.svg",
+  "models": [
+    {
+      "id": 23123,
+      "name": "Two-K Manufacturing",
+      "slug": "two-k-manufacturing"
+    }
+  ]
+}

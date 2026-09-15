@@ -1,0 +1,13 @@
+{
+  "id": 8485,
+  "name": "DOUBLE D DISTRIBUTORS",
+  "slug": "double-d-distributors",
+  "logo": "logos/double-d-distributors.svg",
+  "models": [
+    {
+      "id": 22418,
+      "name": "Double D",
+      "slug": "double-d"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7597,
+  "name": "BUCHANAN WELDING",
+  "slug": "buchanan-welding",
+  "logo": "logos/buchanan-welding.svg",
+  "models": [
+    {
+      "id": 20538,
+      "name": "Buchanan Welding Trailer",
+      "slug": "buchanan-welding-trailer"
+    }
+  ]
+}

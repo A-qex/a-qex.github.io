@@ -1,0 +1,13 @@
+{
+  "id": 1281,
+  "name": "DREWS IRONWORKS",
+  "slug": "drews-ironworks",
+  "logo": "logos/drews-ironworks.svg",
+  "models": [
+    {
+      "id": 5646,
+      "name": "Drews Ironworks",
+      "slug": "drews-ironworks"
+    }
+  ]
+}

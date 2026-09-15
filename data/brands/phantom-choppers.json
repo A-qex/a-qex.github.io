@@ -1,0 +1,13 @@
+{
+  "id": 2731,
+  "name": "PHANTOM CHOPPERS",
+  "slug": "phantom-choppers",
+  "logo": "logos/phantom-choppers.svg",
+  "models": [
+    {
+      "id": 6649,
+      "name": "Phantom Choppers",
+      "slug": "phantom-choppers"
+    }
+  ]
+}

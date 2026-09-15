@@ -1,0 +1,13 @@
+{
+  "id": 11188,
+  "name": "U-TRAIL",
+  "slug": "u-trail",
+  "logo": "logos/u-trail.svg",
+  "models": [
+    {
+      "id": 29184,
+      "name": "U-Trail",
+      "slug": "u-trail"
+    }
+  ]
+}

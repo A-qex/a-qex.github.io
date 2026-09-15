@@ -1,0 +1,43 @@
+{
+  "id": 8087,
+  "name": "PROGRESS",
+  "slug": "progress",
+  "logo": "logos/progress.svg",
+  "models": [
+    {
+      "id": 4007,
+      "name": "Progressive Products",
+      "slug": "progressive-products"
+    },
+    {
+      "id": 6361,
+      "name": "Progressive Trailers",
+      "slug": "progressive-trailers"
+    },
+    {
+      "id": 7224,
+      "name": "Progress Solar Solutions",
+      "slug": "progress-solar-solutions"
+    },
+    {
+      "id": 9111,
+      "name": "PROGRESSIVE DESIGNS",
+      "slug": "progressive-designs"
+    },
+    {
+      "id": 17688,
+      "name": "Progress Tank",
+      "slug": "progress-tank"
+    },
+    {
+      "id": 18819,
+      "name": "NEW PROGRESS INCORPORATED",
+      "slug": "new-progress-incorporated"
+    },
+    {
+      "id": 25208,
+      "name": "Progressive Trailers Inc.",
+      "slug": "progressive-trailers-inc"
+    }
+  ]
+}

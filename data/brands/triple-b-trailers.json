@@ -1,0 +1,13 @@
+{
+  "id": 6153,
+  "name": "TRIPLE B TRAILERS",
+  "slug": "triple-b-trailers",
+  "logo": "logos/triple-b-trailers.svg",
+  "models": [
+    {
+      "id": 16286,
+      "name": "TRIPLE B TRAILERS",
+      "slug": "triple-b-trailers"
+    }
+  ]
+}

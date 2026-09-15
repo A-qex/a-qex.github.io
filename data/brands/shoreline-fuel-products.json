@@ -1,0 +1,13 @@
+{
+  "id": 9870,
+  "name": "SHORELINE FUEL PRODUCTS",
+  "slug": "shoreline-fuel-products",
+  "logo": "logos/shoreline-fuel-products.svg",
+  "models": [
+    {
+      "id": 25396,
+      "name": "Fuelly",
+      "slug": "fuelly"
+    }
+  ]
+}

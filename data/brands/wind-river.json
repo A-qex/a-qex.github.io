@@ -1,0 +1,18 @@
+{
+  "id": 11317,
+  "name": "WIND RIVER",
+  "slug": "wind-river",
+  "logo": "logos/wind-river.svg",
+  "models": [
+    {
+      "id": 22013,
+      "name": "Wind River Manufacturing Trailer",
+      "slug": "wind-river-manufacturing-trailer"
+    },
+    {
+      "id": 29377,
+      "name": "WIND RIVER",
+      "slug": "wind-river"
+    }
+  ]
+}

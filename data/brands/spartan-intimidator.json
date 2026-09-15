@@ -1,0 +1,13 @@
+{
+  "id": 13703,
+  "name": "SPARTAN INTIMIDATOR",
+  "slug": "spartan-intimidator",
+  "logo": "logos/spartan-intimidator.svg",
+  "models": [
+    {
+      "id": 36583,
+      "name": "FRX",
+      "slug": "frx"
+    }
+  ]
+}

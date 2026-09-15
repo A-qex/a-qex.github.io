@@ -1,0 +1,13 @@
+{
+  "id": 9192,
+  "name": "BOOTHEEL CUSTOM TRAILERS",
+  "slug": "bootheel-custom-trailers",
+  "logo": "logos/bootheel-custom-trailers.svg",
+  "models": [
+    {
+      "id": 23427,
+      "name": "Bootheel Custom Trailers",
+      "slug": "bootheel-custom-trailers"
+    }
+  ]
+}

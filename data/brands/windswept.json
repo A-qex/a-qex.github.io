@@ -1,0 +1,13 @@
+{
+  "id": 3858,
+  "name": "WINDSWEPT",
+  "slug": "windswept",
+  "logo": "logos/windswept.svg",
+  "models": [
+    {
+      "id": 8387,
+      "name": "Windswept",
+      "slug": "windswept"
+    }
+  ]
+}

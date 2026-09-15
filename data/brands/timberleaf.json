@@ -1,0 +1,13 @@
+{
+  "id": 5484,
+  "name": "TIMBERLEAF",
+  "slug": "timberleaf",
+  "logo": "logos/timberleaf.svg",
+  "models": [
+    {
+      "id": 14219,
+      "name": "Timberleaf Trailers",
+      "slug": "timberleaf-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10666,
+  "name": "STAMPEDE",
+  "slug": "stampede",
+  "logo": "logos/stampede.svg",
+  "models": [
+    {
+      "id": 28049,
+      "name": "Stampede",
+      "slug": "stampede"
+    }
+  ]
+}

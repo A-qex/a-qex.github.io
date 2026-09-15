@@ -1,0 +1,13 @@
+{
+  "id": 3199,
+  "name": "RONDAR RACEBOATS",
+  "slug": "rondar-raceboats",
+  "logo": "logos/rondar-raceboats.svg",
+  "models": [
+    {
+      "id": 7300,
+      "name": "Rondar Raceboats Ltd.",
+      "slug": "rondar-raceboats-ltd"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11283,
+  "name": "PACIFICTEK",
+  "slug": "pacifictek",
+  "logo": "logos/pacifictek.svg",
+  "models": [
+    {
+      "id": 29330,
+      "name": "PacificTek",
+      "slug": "pacifictek"
+    }
+  ]
+}

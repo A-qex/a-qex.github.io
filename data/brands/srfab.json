@@ -1,0 +1,13 @@
+{
+  "id": 13419,
+  "name": "SRFAB",
+  "slug": "srfab",
+  "logo": "logos/srfab.svg",
+  "models": [
+    {
+      "id": 35558,
+      "name": "SRFab",
+      "slug": "srfab"
+    }
+  ]
+}

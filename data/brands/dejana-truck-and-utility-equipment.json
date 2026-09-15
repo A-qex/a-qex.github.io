@@ -1,0 +1,13 @@
+{
+  "id": 746,
+  "name": "DEJANA TRUCK AND UTILITY EQUIPMENT",
+  "slug": "dejana-truck-and-utility-equipment",
+  "logo": "logos/dejana-truck-and-utility-equipment.svg",
+  "models": [
+    {
+      "id": 3893,
+      "name": "Dejana Truck and Utility Equipment",
+      "slug": "dejana-truck-and-utility-equipment"
+    }
+  ]
+}

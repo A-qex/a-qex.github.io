@@ -1,0 +1,13 @@
+{
+  "id": 4748,
+  "name": "DV MANUFACTURING",
+  "slug": "dv-manufacturing",
+  "logo": "logos/dv-manufacturing.svg",
+  "models": [
+    {
+      "id": 10039,
+      "name": "DV Manufacturing, Inc.",
+      "slug": "dv-manufacturing-inc"
+    }
+  ]
+}

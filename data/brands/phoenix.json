@@ -1,0 +1,108 @@
+{
+  "id": 5874,
+  "name": "PHOENIX",
+  "slug": "phoenix",
+  "logo": "logos/phoenix.svg",
+  "models": [
+    {
+      "id": 6663,
+      "name": "Phoenix Motorcars",
+      "slug": "phoenix-motorcars"
+    },
+    {
+      "id": 6669,
+      "name": "Phoenix Trailers INC.",
+      "slug": "phoenix-trailers-inc"
+    },
+    {
+      "id": 6674,
+      "name": "Phoenix Trailers LLC",
+      "slug": "phoenix-trailers-llc"
+    },
+    {
+      "id": 6676,
+      "name": "Phoenix Global",
+      "slug": "phoenix-global"
+    },
+    {
+      "id": 9021,
+      "name": "PHOENIX MOTORCYCLE WORKS",
+      "slug": "phoenix-motorcycle-works"
+    },
+    {
+      "id": 15318,
+      "name": "Phoenix Garage Trailer",
+      "slug": "phoenix-garage-trailer"
+    },
+    {
+      "id": 19000,
+      "name": "PHOENIX TRAILERS",
+      "slug": "phoenix-trailers"
+    },
+    {
+      "id": 21146,
+      "name": "Phoenix Rotary Equipment Ltd. Trailer",
+      "slug": "phoenix-rotary-equipment-ltd-trailer"
+    },
+    {
+      "id": 21898,
+      "name": "Mixer",
+      "slug": "mixer"
+    },
+    {
+      "id": 22293,
+      "name": "Phoenix USA Impex, Inc.",
+      "slug": "phoenix-usa-impex-inc"
+    },
+    {
+      "id": 22880,
+      "name": "Phoenix Sports Cars, Inc.",
+      "slug": "phoenix-sports-cars-inc"
+    },
+    {
+      "id": 23485,
+      "name": "Phoenix Industries & Apparatus, Inc.",
+      "slug": "phoenix-industries-apparatus-inc"
+    },
+    {
+      "id": 23631,
+      "name": "Phoenix Modular R.V., Inc.",
+      "slug": "phoenix-modular-r-v-inc"
+    },
+    {
+      "id": 25877,
+      "name": "PK6801BEV",
+      "slug": "pk6801bev"
+    },
+    {
+      "id": 25878,
+      "name": "PK6800BEV",
+      "slug": "pk6800bev"
+    },
+    {
+      "id": 25879,
+      "name": "AY540",
+      "slug": "ay540"
+    },
+    {
+      "id": 27488,
+      "name": "Phoenix Cruiser",
+      "slug": "phoenix-cruiser"
+    },
+    {
+      "id": 27489,
+      "name": "Phoenix TRX",
+      "slug": "phoenix-trx"
+    },
+    {
+      "id": 31087,
+      "name": "PHOENIX BUILDING SOLUTIONS",
+      "slug": "phoenix-building-solutions"
+    },
+    {
+      "id": 35409,
+      "name": "Phoenix Coach Works",
+      "slug": "phoenix-coach-works"
+    }
+  ]
+}

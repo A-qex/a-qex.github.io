@@ -1,0 +1,13 @@
+{
+  "id": 4606,
+  "name": "NEXT DOOR INC",
+  "slug": "next-door-inc",
+  "logo": "logos/next-door-inc.svg",
+  "models": [
+    {
+      "id": 9779,
+      "name": "Next Door Inc",
+      "slug": "next-door-inc"
+    }
+  ]
+}

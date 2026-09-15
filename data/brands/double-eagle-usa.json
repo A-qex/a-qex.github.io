@@ -1,0 +1,13 @@
+{
+  "id": 4868,
+  "name": "DOUBLE EAGLE USA",
+  "slug": "double-eagle-usa",
+  "logo": "logos/double-eagle-usa.svg",
+  "models": [
+    {
+      "id": 11405,
+      "name": "Double Eagle USA",
+      "slug": "double-eagle-usa"
+    }
+  ]
+}

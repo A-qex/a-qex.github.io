@@ -1,0 +1,13 @@
+{
+  "id": 1389,
+  "name": "ELECTRIC CITY MOTORS, NORTH AMERICA",
+  "slug": "electric-city-motors-north-america",
+  "logo": "logos/electric-city-motors-north-america.svg",
+  "models": [
+    {
+      "id": 4737,
+      "name": "Electric City Motors",
+      "slug": "electric-city-motors"
+    }
+  ]
+}

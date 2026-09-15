@@ -1,0 +1,18 @@
+{
+  "id": 3130,
+  "name": "PROFORM TRAILERS",
+  "slug": "proform-trailers",
+  "logo": "logos/proform-trailers.svg",
+  "models": [
+    {
+      "id": 7218,
+      "name": "Proform Trailers",
+      "slug": "proform-trailers"
+    },
+    {
+      "id": 30160,
+      "name": "Proform Trailers, Inc.",
+      "slug": "proform-trailers-inc"
+    }
+  ]
+}

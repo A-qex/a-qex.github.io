@@ -1,0 +1,13 @@
+{
+  "id": 3629,
+  "name": "WELD-IT COMPANY",
+  "slug": "weld-it-company",
+  "logo": "logos/weld-it-company.svg",
+  "models": [
+    {
+      "id": 29540,
+      "name": "Weld-It Company",
+      "slug": "weld-it-company"
+    }
+  ]
+}

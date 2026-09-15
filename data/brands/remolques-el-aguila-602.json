@@ -1,0 +1,13 @@
+{
+  "id": 12011,
+  "name": "REMOLQUES EL AGUILA 602",
+  "slug": "remolques-el-aguila-602",
+  "logo": "logos/remolques-el-aguila-602.svg",
+  "models": [
+    {
+      "id": 31125,
+      "name": "REMOLQUES EL AGUILA 602",
+      "slug": "remolques-el-aguila-602"
+    }
+  ]
+}

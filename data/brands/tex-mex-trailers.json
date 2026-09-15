@@ -1,0 +1,13 @@
+{
+  "id": 9169,
+  "name": "TEX MEX TRAILERS",
+  "slug": "tex-mex-trailers",
+  "logo": "logos/tex-mex-trailers.svg",
+  "models": [
+    {
+      "id": 23405,
+      "name": "Tex Mex Trailers",
+      "slug": "tex-mex-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11378,
+  "name": "RGR TRAILERS",
+  "slug": "rgr-trailers",
+  "logo": "logos/rgr-trailers.svg",
+  "models": [
+    {
+      "id": 29489,
+      "name": "RGR Trailers",
+      "slug": "rgr-trailers"
+    }
+  ]
+}

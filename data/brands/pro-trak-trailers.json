@@ -1,0 +1,13 @@
+{
+  "id": 4319,
+  "name": "PRO-TRAK TRAILERS",
+  "slug": "pro-trak-trailers",
+  "logo": "logos/pro-trak-trailers.svg",
+  "models": [
+    {
+      "id": 9112,
+      "name": "PRO-TRAK TRAILERS",
+      "slug": "pro-trak-trailers"
+    }
+  ]
+}

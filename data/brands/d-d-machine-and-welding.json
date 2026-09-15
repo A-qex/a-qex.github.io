@@ -1,0 +1,13 @@
+{
+  "id": 8708,
+  "name": "D&D MACHINE AND WELDING",
+  "slug": "d-d-machine-and-welding",
+  "logo": "logos/d-d-machine-and-welding.svg",
+  "models": [
+    {
+      "id": 22772,
+      "name": "D&D Machine and Welding",
+      "slug": "d-d-machine-and-welding"
+    }
+  ]
+}

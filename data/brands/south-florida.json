@@ -1,0 +1,28 @@
+{
+  "id": 11774,
+  "name": "SOUTH FLORIDA",
+  "slug": "south-florida",
+  "logo": "logos/south-florida.svg",
+  "models": [
+    {
+      "id": 6797,
+      "name": "South Florida Choppers Inc.",
+      "slug": "south-florida-choppers-inc"
+    },
+    {
+      "id": 8803,
+      "name": "Florida Trailers, Inc. dba South Florida Trailers",
+      "slug": "florida-trailers-inc-dba-south-florida-trailers"
+    },
+    {
+      "id": 22456,
+      "name": "South Florida Trailers of FL, Inc.",
+      "slug": "south-florida-trailers-of-fl-inc"
+    },
+    {
+      "id": 30417,
+      "name": "SOUTH FLORIDA",
+      "slug": "south-florida"
+    }
+  ]
+}

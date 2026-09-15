@@ -1,0 +1,13 @@
+{
+  "id": 1442,
+  "name": "DONS TRUCK SALES",
+  "slug": "dons-truck-sales",
+  "logo": "logos/dons-truck-sales.svg",
+  "models": [
+    {
+      "id": 4791,
+      "name": "Dons Truck Sales",
+      "slug": "dons-truck-sales"
+    }
+  ]
+}

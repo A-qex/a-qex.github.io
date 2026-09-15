@@ -1,0 +1,13 @@
+{
+  "id": 3499,
+  "name": "CUBELITE",
+  "slug": "cubelite",
+  "logo": "logos/cubelite.svg",
+  "models": [
+    {
+      "id": 7808,
+      "name": "Cubelite",
+      "slug": "cubelite"
+    }
+  ]
+}

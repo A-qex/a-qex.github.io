@@ -1,0 +1,18 @@
+{
+  "id": 2485,
+  "name": "WESCO",
+  "slug": "wesco",
+  "logo": "logos/wesco.svg",
+  "models": [
+    {
+      "id": 6308,
+      "name": "WESCO",
+      "slug": "wesco"
+    },
+    {
+      "id": 23004,
+      "name": "Wesco Trailer Sales",
+      "slug": "wesco-trailer-sales"
+    }
+  ]
+}

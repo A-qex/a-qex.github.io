@@ -1,0 +1,13 @@
+{
+  "id": 12199,
+  "name": "DISCOUNT DUMPS",
+  "slug": "discount-dumps",
+  "logo": "logos/discount-dumps.svg",
+  "models": [
+    {
+      "id": 31778,
+      "name": "DISCOUNT DUMPS",
+      "slug": "discount-dumps"
+    }
+  ]
+}

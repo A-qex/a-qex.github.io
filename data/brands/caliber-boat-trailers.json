@@ -1,0 +1,13 @@
+{
+  "id": 8499,
+  "name": "CALIBER BOAT TRAILERS",
+  "slug": "caliber-boat-trailers",
+  "logo": "logos/caliber-boat-trailers.svg",
+  "models": [
+    {
+      "id": 22441,
+      "name": "Caliber Boat Trailers",
+      "slug": "caliber-boat-trailers"
+    }
+  ]
+}

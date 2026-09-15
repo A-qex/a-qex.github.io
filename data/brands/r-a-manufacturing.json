@@ -1,0 +1,13 @@
+{
+  "id": 2679,
+  "name": "R & A MANUFACTURING",
+  "slug": "r-a-manufacturing",
+  "logo": "logos/r-a-manufacturing.svg",
+  "models": [
+    {
+      "id": 6570,
+      "name": "R & A Manufacturing",
+      "slug": "r-a-manufacturing"
+    }
+  ]
+}

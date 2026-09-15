@@ -1,0 +1,13 @@
+{
+  "id": 7289,
+  "name": "AMERIQUIP",
+  "slug": "ameriquip",
+  "logo": "logos/ameriquip.svg",
+  "models": [
+    {
+      "id": 19621,
+      "name": "AmeriQuip",
+      "slug": "ameriquip"
+    }
+  ]
+}

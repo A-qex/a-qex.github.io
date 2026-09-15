@@ -1,0 +1,23 @@
+{
+  "id": 10368,
+  "name": "NIMBUS",
+  "slug": "nimbus",
+  "logo": "logos/nimbus.svg",
+  "models": [
+    {
+      "id": 27378,
+      "name": "Halo",
+      "slug": "halo"
+    },
+    {
+      "id": 27380,
+      "name": "NanoVan",
+      "slug": "nanovan"
+    },
+    {
+      "id": 27381,
+      "name": "Nanovan LWB",
+      "slug": "nanovan-lwb"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10101,
+  "name": "WORLD INDUSTRIAL EQUIPMENT",
+  "slug": "world-industrial-equipment",
+  "logo": "logos/world-industrial-equipment.svg",
+  "models": [
+    {
+      "id": 26082,
+      "name": "World Industrial Equipment",
+      "slug": "world-industrial-equipment"
+    }
+  ]
+}

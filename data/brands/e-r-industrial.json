@@ -1,0 +1,13 @@
+{
+  "id": 9052,
+  "name": "E&R INDUSTRIAL",
+  "slug": "e-r-industrial",
+  "logo": "logos/e-r-industrial.svg",
+  "models": [
+    {
+      "id": 23278,
+      "name": "E&R INDUSTRIAL",
+      "slug": "e-r-industrial"
+    }
+  ]
+}

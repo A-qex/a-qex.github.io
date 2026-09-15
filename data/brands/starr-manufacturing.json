@@ -1,0 +1,13 @@
+{
+  "id": 8780,
+  "name": "STARR MANUFACTURING",
+  "slug": "starr-manufacturing",
+  "logo": "logos/starr-manufacturing.svg",
+  "models": [
+    {
+      "id": 22875,
+      "name": "Starr Manufacturing",
+      "slug": "starr-manufacturing"
+    }
+  ]
+}

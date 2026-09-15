@@ -1,0 +1,13 @@
+{
+  "id": 12325,
+  "name": "E-CHOPPER",
+  "slug": "e-chopper",
+  "logo": "logos/e-chopper.svg",
+  "models": [
+    {
+      "id": 32084,
+      "name": "E-Chopper",
+      "slug": "e-chopper"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13072,
+  "name": "ERIE INDUSTRIES",
+  "slug": "erie-industries",
+  "logo": "logos/erie-industries.svg",
+  "models": [
+    {
+      "id": 34701,
+      "name": "Erie Industries",
+      "slug": "erie-industries"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10799,
+  "name": "TEEMS FABRICATION",
+  "slug": "teems-fabrication",
+  "logo": "logos/teems-fabrication.svg",
+  "models": [
+    {
+      "id": 28320,
+      "name": "TEEMS FABRICATION",
+      "slug": "teems-fabrication"
+    }
+  ]
+}

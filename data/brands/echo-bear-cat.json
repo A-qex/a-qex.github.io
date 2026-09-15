@@ -1,0 +1,13 @@
+{
+  "id": 4941,
+  "name": "ECHO BEAR CAT",
+  "slug": "echo-bear-cat",
+  "logo": "logos/echo-bear-cat.svg",
+  "models": [
+    {
+      "id": 12062,
+      "name": "ECHO Bear Cat",
+      "slug": "echo-bear-cat"
+    }
+  ]
+}

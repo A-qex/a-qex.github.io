@@ -1,0 +1,208 @@
+{
+  "id": 4847,
+  "name": "WABASH",
+  "slug": "wabash",
+  "logo": "logos/wabash.svg",
+  "models": [
+    {
+      "id": 10942,
+      "name": "Dry Van Duraplate",
+      "slug": "dry-van-duraplate"
+    },
+    {
+      "id": 10943,
+      "name": "Dry Van Sheet & Post",
+      "slug": "dry-van-sheet-post"
+    },
+    {
+      "id": 10944,
+      "name": "Roadrailer Van",
+      "slug": "roadrailer-van"
+    },
+    {
+      "id": 10945,
+      "name": "Refrigerated Van",
+      "slug": "refrigerated-van"
+    },
+    {
+      "id": 10946,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 10947,
+      "name": "Tank Code",
+      "slug": "tank-code"
+    },
+    {
+      "id": 10948,
+      "name": "Tank Non-Code",
+      "slug": "tank-non-code"
+    },
+    {
+      "id": 10949,
+      "name": "Enclosed Cargo Trailer",
+      "slug": "enclosed-cargo-trailer"
+    },
+    {
+      "id": 10950,
+      "name": "Chassis",
+      "slug": "chassis"
+    },
+    {
+      "id": 13327,
+      "name": "Wabash National Corporation",
+      "slug": "wabash-national-corporation"
+    },
+    {
+      "id": 22472,
+      "name": "Smooth Side Can",
+      "slug": "smooth-side-can"
+    },
+    {
+      "id": 22474,
+      "name": "FRP Standard",
+      "slug": "frp-standard"
+    },
+    {
+      "id": 22475,
+      "name": "FRP Semi-Can",
+      "slug": "frp-semi-can"
+    },
+    {
+      "id": 22476,
+      "name": "FRP Can",
+      "slug": "frp-can"
+    },
+    {
+      "id": 22477,
+      "name": "Smooth Side Standard",
+      "slug": "smooth-side-standard"
+    },
+    {
+      "id": 22478,
+      "name": "Smooth Side Semi-Can",
+      "slug": "smooth-side-semi-can"
+    },
+    {
+      "id": 22479,
+      "name": "Smooth Side Drop Frame",
+      "slug": "smooth-side-drop-frame"
+    },
+    {
+      "id": 22480,
+      "name": "Exterior Post Standard",
+      "slug": "exterior-post-standard"
+    },
+    {
+      "id": 22481,
+      "name": "Exterior Post Semi-Can",
+      "slug": "exterior-post-semi-can"
+    },
+    {
+      "id": 22482,
+      "name": "Exterior Post Can",
+      "slug": "exterior-post-can"
+    },
+    {
+      "id": 22483,
+      "name": "FRP Drop Frame",
+      "slug": "frp-drop-frame"
+    },
+    {
+      "id": 22484,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 22485,
+      "name": "20' Slider",
+      "slug": "20-slider"
+    },
+    {
+      "id": 22486,
+      "name": "Extendable",
+      "slug": "extendable"
+    },
+    {
+      "id": 22487,
+      "name": "40' Gooseneck",
+      "slug": "40-gooseneck"
+    },
+    {
+      "id": 22488,
+      "name": "20' - 40' Gooseneck",
+      "slug": "20-40-gooseneck"
+    },
+    {
+      "id": 22489,
+      "name": "96\" Wide",
+      "slug": "96-wide"
+    },
+    {
+      "id": 22490,
+      "name": "102\" Wide",
+      "slug": "102-wide"
+    },
+    {
+      "id": 22492,
+      "name": "Exterior Post Drop Frame",
+      "slug": "exterior-post-drop-frame"
+    },
+    {
+      "id": 27662,
+      "name": "Steel Flatbed",
+      "slug": "steel-flatbed"
+    },
+    {
+      "id": 27663,
+      "name": "Combo Steel/Alum Flatbed",
+      "slug": "combo-steel-alum-flatbed"
+    },
+    {
+      "id": 27664,
+      "name": "Aluminium Flatbed",
+      "slug": "aluminium-flatbed"
+    },
+    {
+      "id": 31156,
+      "name": "Steel Platform",
+      "slug": "steel-platform"
+    },
+    {
+      "id": 31157,
+      "name": "Combo Steel / Alum Platform",
+      "slug": "combo-steel-alum-platform"
+    },
+    {
+      "id": 31158,
+      "name": "Aluminum Platform",
+      "slug": "aluminum-platform"
+    },
+    {
+      "id": 32080,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 32628,
+      "name": "DOT/TC Specification",
+      "slug": "dot-tc-specification"
+    },
+    {
+      "id": 32629,
+      "name": "NON-DOT/TC Spec",
+      "slug": "non-dot-tc-spec"
+    },
+    {
+      "id": 32630,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 34799,
+      "name": "ARCTIC LITE",
+      "slug": "arctic-lite"
+    }
+  ]
+}

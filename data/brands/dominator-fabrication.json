@@ -1,0 +1,13 @@
+{
+  "id": 14102,
+  "name": "DOMINATOR FABRICATION",
+  "slug": "dominator-fabrication",
+  "logo": "logos/dominator-fabrication.svg",
+  "models": [
+    {
+      "id": 37976,
+      "name": "Dominator Fabrication",
+      "slug": "dominator-fabrication"
+    }
+  ]
+}

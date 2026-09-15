@@ -1,0 +1,103 @@
+{
+  "id": 10961,
+  "name": "DST",
+  "slug": "dst",
+  "logo": "logos/dst.svg",
+  "models": [
+    {
+      "id": 5681,
+      "name": "Boydstun Metal Works",
+      "slug": "boydstun-metal-works"
+    },
+    {
+      "id": 9199,
+      "name": "ROADSTERTEC",
+      "slug": "roadstertec"
+    },
+    {
+      "id": 14141,
+      "name": "Loadcraft Trailers",
+      "slug": "loadcraft-trailers"
+    },
+    {
+      "id": 18380,
+      "name": "Duchess",
+      "slug": "duchess"
+    },
+    {
+      "id": 18381,
+      "name": "Duke",
+      "slug": "duke"
+    },
+    {
+      "id": 18382,
+      "name": "Marlene",
+      "slug": "marlene"
+    },
+    {
+      "id": 18386,
+      "name": "Saxon",
+      "slug": "saxon"
+    },
+    {
+      "id": 18387,
+      "name": "Sebring",
+      "slug": "sebring"
+    },
+    {
+      "id": 18388,
+      "name": "MX",
+      "slug": "mx"
+    },
+    {
+      "id": 18389,
+      "name": "Cobra",
+      "slug": "cobra"
+    },
+    {
+      "id": 19845,
+      "name": "DiamondStar Trailer Industries, Inc.",
+      "slug": "diamondstar-trailer-industries-inc"
+    },
+    {
+      "id": 23542,
+      "name": "Woodstream Mfg.",
+      "slug": "woodstream-mfg"
+    },
+    {
+      "id": 28258,
+      "name": "Endurance",
+      "slug": "endurance"
+    },
+    {
+      "id": 28673,
+      "name": "Dweller",
+      "slug": "dweller"
+    },
+    {
+      "id": 28677,
+      "name": "Graveler",
+      "slug": "graveler"
+    },
+    {
+      "id": 28681,
+      "name": "Graveler XT",
+      "slug": "graveler-xt"
+    },
+    {
+      "id": 28685,
+      "name": "Summit",
+      "slug": "summit"
+    },
+    {
+      "id": 28689,
+      "name": "UEV",
+      "slug": "uev"
+    },
+    {
+      "id": 35666,
+      "name": "Windstrong",
+      "slug": "windstrong"
+    }
+  ]
+}

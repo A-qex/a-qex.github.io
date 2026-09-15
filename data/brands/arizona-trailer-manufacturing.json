@@ -1,0 +1,13 @@
+{
+  "id": 1139,
+  "name": "ARIZONA TRAILER MANUFACTURING",
+  "slug": "arizona-trailer-manufacturing",
+  "logo": "logos/arizona-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 4427,
+      "name": "Arizona Trailer Manufacturing",
+      "slug": "arizona-trailer-manufacturing"
+    }
+  ]
+}

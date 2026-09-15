@@ -1,0 +1,13 @@
+{
+  "id": 1772,
+  "name": "CGS PREMIER",
+  "slug": "cgs-premier",
+  "logo": "logos/cgs-premier.svg",
+  "models": [
+    {
+      "id": 5207,
+      "name": "CGS Premier",
+      "slug": "cgs-premier"
+    }
+  ]
+}

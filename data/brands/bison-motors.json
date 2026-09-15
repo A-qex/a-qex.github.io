@@ -1,0 +1,13 @@
+{
+  "id": 13501,
+  "name": "BISON MOTORS",
+  "slug": "bison-motors",
+  "logo": "logos/bison-motors.svg",
+  "models": [
+    {
+      "id": 36003,
+      "name": "BM860",
+      "slug": "bm860"
+    }
+  ]
+}

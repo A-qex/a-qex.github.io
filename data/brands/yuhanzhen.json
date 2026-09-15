@@ -1,0 +1,68 @@
+{
+  "id": 13066,
+  "name": "YUHANZHEN",
+  "slug": "yuhanzhen",
+  "logo": "logos/yuhanzhen.svg",
+  "models": [
+    {
+      "id": 34629,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 34640,
+      "name": "V6",
+      "slug": "v6"
+    },
+    {
+      "id": 34646,
+      "name": "CP",
+      "slug": "cp"
+    },
+    {
+      "id": 34647,
+      "name": "Yale",
+      "slug": "yale"
+    },
+    {
+      "id": 34653,
+      "name": "Swagger",
+      "slug": "swagger"
+    },
+    {
+      "id": 34659,
+      "name": "Bumblebee",
+      "slug": "bumblebee"
+    },
+    {
+      "id": 34665,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 34671,
+      "name": "TSL",
+      "slug": "tsl"
+    },
+    {
+      "id": 34677,
+      "name": "CP4P MAX2",
+      "slug": "cp4p-max2"
+    },
+    {
+      "id": 34683,
+      "name": "HM",
+      "slug": "hm"
+    },
+    {
+      "id": 34689,
+      "name": "V8",
+      "slug": "v8"
+    },
+    {
+      "id": 34695,
+      "name": "JSQ1",
+      "slug": "jsq1"
+    }
+  ]
+}

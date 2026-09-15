@@ -1,0 +1,13 @@
+{
+  "id": 1259,
+  "name": "CT FABRICATION",
+  "slug": "ct-fabrication",
+  "logo": "logos/ct-fabrication.svg",
+  "models": [
+    {
+      "id": 5641,
+      "name": "CT Fabrication",
+      "slug": "ct-fabrication"
+    }
+  ]
+}

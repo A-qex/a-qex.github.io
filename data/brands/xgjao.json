@@ -1,0 +1,153 @@
+{
+  "id": 14046,
+  "name": "XGJAO",
+  "slug": "xgjao",
+  "logo": "logos/xgjao.svg",
+  "models": [
+    {
+      "id": 37678,
+      "name": "XGJ6000D",
+      "slug": "xgj6000d"
+    },
+    {
+      "id": 37679,
+      "name": "XGJ5000D",
+      "slug": "xgj5000d"
+    },
+    {
+      "id": 37680,
+      "name": "XGJ3000D",
+      "slug": "xgj3000d"
+    },
+    {
+      "id": 37681,
+      "name": "XGJ2000D",
+      "slug": "xgj2000d"
+    },
+    {
+      "id": 37682,
+      "name": "XGJ1500D",
+      "slug": "xgj1500d"
+    },
+    {
+      "id": 37683,
+      "name": "XGJ1200D",
+      "slug": "xgj1200d"
+    },
+    {
+      "id": 37684,
+      "name": "XGJ1000D",
+      "slug": "xgj1000d"
+    },
+    {
+      "id": 37685,
+      "name": "XGJ800D",
+      "slug": "xgj800d"
+    },
+    {
+      "id": 37686,
+      "name": "XGJ500D",
+      "slug": "xgj500d"
+    },
+    {
+      "id": 37687,
+      "name": "XGJ350D",
+      "slug": "xgj350d"
+    },
+    {
+      "id": 37688,
+      "name": "XGJ800YS",
+      "slug": "xgj800ys"
+    },
+    {
+      "id": 37689,
+      "name": "XGJ700YS",
+      "slug": "xgj700ys"
+    },
+    {
+      "id": 37690,
+      "name": "XGJ600YS",
+      "slug": "xgj600ys"
+    },
+    {
+      "id": 37691,
+      "name": "XGJ500YS",
+      "slug": "xgj500ys"
+    },
+    {
+      "id": 37692,
+      "name": "XGJ350YS",
+      "slug": "xgj350ys"
+    },
+    {
+      "id": 37693,
+      "name": "XGJ300YS",
+      "slug": "xgj300ys"
+    },
+    {
+      "id": 37694,
+      "name": "XGJ250YS",
+      "slug": "xgj250ys"
+    },
+    {
+      "id": 37695,
+      "name": "XGJ200YS",
+      "slug": "xgj200ys"
+    },
+    {
+      "id": 37696,
+      "name": "XGJ150YS",
+      "slug": "xgj150ys"
+    },
+    {
+      "id": 37697,
+      "name": "XGJ125YS",
+      "slug": "xgj125ys"
+    },
+    {
+      "id": 37698,
+      "name": "XGJ800GY",
+      "slug": "xgj800gy"
+    },
+    {
+      "id": 37699,
+      "name": "XGJ700GY",
+      "slug": "xgj700gy"
+    },
+    {
+      "id": 37700,
+      "name": "XGJ500GY",
+      "slug": "xgj500gy"
+    },
+    {
+      "id": 37701,
+      "name": "XGJ350GY",
+      "slug": "xgj350gy"
+    },
+    {
+      "id": 37702,
+      "name": "XGJ300GY",
+      "slug": "xgj300gy"
+    },
+    {
+      "id": 37703,
+      "name": "XGJ250GY",
+      "slug": "xgj250gy"
+    },
+    {
+      "id": 37704,
+      "name": "XGJ200GY",
+      "slug": "xgj200gy"
+    },
+    {
+      "id": 37705,
+      "name": "XGJ150GY",
+      "slug": "xgj150gy"
+    },
+    {
+      "id": 37706,
+      "name": "XGJ125GY",
+      "slug": "xgj125gy"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11744,
+  "name": "DYNAMIC DRIVES",
+  "slug": "dynamic-drives",
+  "logo": "logos/dynamic-drives.svg",
+  "models": [
+    {
+      "id": 30378,
+      "name": "DYNAMIC DRIVES",
+      "slug": "dynamic-drives"
+    }
+  ]
+}

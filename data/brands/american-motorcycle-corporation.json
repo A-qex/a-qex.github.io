@@ -1,0 +1,48 @@
+{
+  "id": 689,
+  "name": "AMERICAN MOTORCYCLE CORPORATION",
+  "slug": "american-motorcycle-corporation",
+  "logo": "logos/american-motorcycle-corporation.svg",
+  "models": [
+    {
+      "id": 3812,
+      "name": "King Scorpion",
+      "slug": "king-scorpion"
+    },
+    {
+      "id": 3813,
+      "name": "Scorpion",
+      "slug": "scorpion"
+    },
+    {
+      "id": 3814,
+      "name": "96R6",
+      "slug": "96r6"
+    },
+    {
+      "id": 3815,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 3816,
+      "name": "Fat Jack",
+      "slug": "fat-jack"
+    },
+    {
+      "id": 3817,
+      "name": "Pavement Powder",
+      "slug": "pavement-powder"
+    },
+    {
+      "id": 3818,
+      "name": "Z-40",
+      "slug": "z-40"
+    },
+    {
+      "id": 3819,
+      "name": "\"S\" Series",
+      "slug": "s-series"
+    }
+  ]
+}

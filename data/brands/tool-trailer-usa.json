@@ -1,0 +1,18 @@
+{
+  "id": 12523,
+  "name": "TOOL TRAILER USA",
+  "slug": "tool-trailer-usa",
+  "logo": "logos/tool-trailer-usa.svg",
+  "models": [
+    {
+      "id": 32642,
+      "name": "Tool Trailer USA",
+      "slug": "tool-trailer-usa"
+    },
+    {
+      "id": 35132,
+      "name": "Jinhua Better Trailer Manufacturing Co., LTD",
+      "slug": "jinhua-better-trailer-manufacturing-co-ltd"
+    }
+  ]
+}

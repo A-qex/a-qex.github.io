@@ -1,0 +1,18 @@
+{
+  "id": 10979,
+  "name": "BEAR RIVER TRAILERS",
+  "slug": "bear-river-trailers",
+  "logo": "logos/bear-river-trailers.svg",
+  "models": [
+    {
+      "id": 22120,
+      "name": "Bear River Trailers LLC",
+      "slug": "bear-river-trailers-llc"
+    },
+    {
+      "id": 28733,
+      "name": "BEAR RIVER TRAILERS",
+      "slug": "bear-river-trailers"
+    }
+  ]
+}

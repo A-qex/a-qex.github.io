@@ -1,0 +1,13 @@
+{
+  "id": 2426,
+  "name": "NOR-TECH FABRICATION LLC",
+  "slug": "nor-tech-fabrication-llc",
+  "logo": "logos/nor-tech-fabrication-llc.svg",
+  "models": [
+    {
+      "id": 34811,
+      "name": "Nor-Tech Fabrication",
+      "slug": "nor-tech-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 10766,
+  "name": "STREET LEGAL",
+  "slug": "street-legal",
+  "logo": "logos/street-legal.svg",
+  "models": [
+    {
+      "id": 8351,
+      "name": "Street & Golf",
+      "slug": "street-golf"
+    },
+    {
+      "id": 8352,
+      "name": "Volt Power",
+      "slug": "volt-power"
+    },
+    {
+      "id": 8353,
+      "name": "Sunday Special",
+      "slug": "sunday-special"
+    },
+    {
+      "id": 28256,
+      "name": "STREET LEGAL",
+      "slug": "street-legal"
+    },
+    {
+      "id": 31695,
+      "name": "Street Legal Carts (SLC)",
+      "slug": "street-legal-carts-slc"
+    }
+  ]
+}

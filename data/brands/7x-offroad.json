@@ -1,0 +1,13 @@
+{
+  "id": 10955,
+  "name": "7X OFFROAD",
+  "slug": "7x-offroad",
+  "logo": "logos/7x-offroad.svg",
+  "models": [
+    {
+      "id": 28666,
+      "name": "7X Offroad",
+      "slug": "7x-offroad"
+    }
+  ]
+}

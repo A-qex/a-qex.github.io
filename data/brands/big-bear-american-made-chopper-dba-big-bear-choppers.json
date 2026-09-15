@@ -1,0 +1,63 @@
+{
+  "id": 1043,
+  "name": "BIG BEAR AMERICAN MADE CHOPPER DBA BIG BEAR CHOPPERS",
+  "slug": "big-bear-american-made-chopper-dba-big-bear-choppers",
+  "logo": "logos/big-bear-american-made-chopper-dba-big-bear-choppers.svg",
+  "models": [
+    {
+      "id": 10009,
+      "name": "Screamin Demon",
+      "slug": "screamin-demon"
+    },
+    {
+      "id": 10010,
+      "name": "Devils Advocate",
+      "slug": "devils-advocate"
+    },
+    {
+      "id": 10011,
+      "name": "Merc",
+      "slug": "merc"
+    },
+    {
+      "id": 10012,
+      "name": "Reaper",
+      "slug": "reaper"
+    },
+    {
+      "id": 10013,
+      "name": "The Sled",
+      "slug": "the-sled"
+    },
+    {
+      "id": 10014,
+      "name": "Venom",
+      "slug": "venom"
+    },
+    {
+      "id": 11828,
+      "name": "Athena",
+      "slug": "athena"
+    },
+    {
+      "id": 11829,
+      "name": "GTX",
+      "slug": "gtx"
+    },
+    {
+      "id": 11830,
+      "name": "Miss Behavin",
+      "slug": "miss-behavin"
+    },
+    {
+      "id": 11831,
+      "name": "Paradox",
+      "slug": "paradox"
+    },
+    {
+      "id": 22717,
+      "name": "Big Bear Choppers",
+      "slug": "big-bear-choppers"
+    }
+  ]
+}

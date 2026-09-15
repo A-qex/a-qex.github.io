@@ -1,0 +1,13 @@
+{
+  "id": 10470,
+  "name": "CLUB CAR PRECEDENT",
+  "slug": "club-car-precedent",
+  "logo": "logos/club-car-precedent.svg",
+  "models": [
+    {
+      "id": 27581,
+      "name": "70E",
+      "slug": "70e"
+    }
+  ]
+}

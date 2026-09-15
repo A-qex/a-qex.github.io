@@ -1,0 +1,13 @@
+{
+  "id": 1324,
+  "name": "DUESWAY",
+  "slug": "duesway",
+  "logo": "logos/duesway.svg",
+  "models": [
+    {
+      "id": 5650,
+      "name": "Duesway",
+      "slug": "duesway"
+    }
+  ]
+}

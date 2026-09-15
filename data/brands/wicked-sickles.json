@@ -1,0 +1,13 @@
+{
+  "id": 3795,
+  "name": "WICKED SICKLES",
+  "slug": "wicked-sickles",
+  "logo": "logos/wicked-sickles.svg",
+  "models": [
+    {
+      "id": 8309,
+      "name": "Wicked Sickles LLC",
+      "slug": "wicked-sickles-llc"
+    }
+  ]
+}

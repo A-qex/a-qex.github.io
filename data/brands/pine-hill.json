@@ -1,0 +1,23 @@
+{
+  "id": 13748,
+  "name": "PINE HILL",
+  "slug": "pine-hill",
+  "logo": "logos/pine-hill.svg",
+  "models": [
+    {
+      "id": 23437,
+      "name": "Pine Hill Trailers, Inc.",
+      "slug": "pine-hill-trailers-inc"
+    },
+    {
+      "id": 26955,
+      "name": "Pine Hill/Bauxlite",
+      "slug": "pine-hill-bauxlite"
+    },
+    {
+      "id": 36827,
+      "name": "Pine Hill",
+      "slug": "pine-hill"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11037,
+  "name": "UTILIQUIP UMI",
+  "slug": "utiliquip-umi",
+  "logo": "logos/utiliquip-umi.svg",
+  "models": [
+    {
+      "id": 28817,
+      "name": "Utiliquip UMI",
+      "slug": "utiliquip-umi"
+    }
+  ]
+}

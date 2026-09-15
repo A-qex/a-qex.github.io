@@ -1,0 +1,13 @@
+{
+  "id": 9025,
+  "name": "DAY'S STEEL & TRAILER BARN",
+  "slug": "day-s-steel-trailer-barn",
+  "logo": "logos/day-s-steel-trailer-barn.svg",
+  "models": [
+    {
+      "id": 23165,
+      "name": "Day's Steel & Trailer Barn",
+      "slug": "day-s-steel-trailer-barn"
+    }
+  ]
+}

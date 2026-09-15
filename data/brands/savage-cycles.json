@@ -1,0 +1,13 @@
+{
+  "id": 4357,
+  "name": "SAVAGE CYCLES",
+  "slug": "savage-cycles",
+  "logo": "logos/savage-cycles.svg",
+  "models": [
+    {
+      "id": 9159,
+      "name": "Savage Cycles Inc.",
+      "slug": "savage-cycles-inc"
+    }
+  ]
+}

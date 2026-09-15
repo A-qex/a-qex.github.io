@@ -1,0 +1,13 @@
+{
+  "id": 12985,
+  "name": "RAVENNA BOAT WORKS",
+  "slug": "ravenna-boat-works",
+  "logo": "logos/ravenna-boat-works.svg",
+  "models": [
+    {
+      "id": 34098,
+      "name": "Ravenna Boat Works",
+      "slug": "ravenna-boat-works"
+    }
+  ]
+}

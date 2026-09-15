@@ -1,0 +1,38 @@
+{
+  "id": 6059,
+  "name": "STC",
+  "slug": "stc",
+  "logo": "logos/stc.svg",
+  "models": [
+    {
+      "id": 5657,
+      "name": "Blastcrete Equipment",
+      "slug": "blastcrete-equipment"
+    },
+    {
+      "id": 8817,
+      "name": "Eastcoast Bikeworks",
+      "slug": "eastcoast-bikeworks"
+    },
+    {
+      "id": 15851,
+      "name": "Southland/RENN/Royal",
+      "slug": "southland-renn-royal"
+    },
+    {
+      "id": 23480,
+      "name": "Westcar Industries Ltd.",
+      "slug": "westcar-industries-ltd"
+    },
+    {
+      "id": 24510,
+      "name": "STC",
+      "slug": "stc"
+    },
+    {
+      "id": 35407,
+      "name": "70E",
+      "slug": "70e"
+    }
+  ]
+}

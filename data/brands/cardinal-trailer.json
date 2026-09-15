@@ -1,0 +1,13 @@
+{
+  "id": 10225,
+  "name": "CARDINAL TRAILER",
+  "slug": "cardinal-trailer",
+  "logo": "logos/cardinal-trailer.svg",
+  "models": [
+    {
+      "id": 26858,
+      "name": "CARDINAL TRAILER",
+      "slug": "cardinal-trailer"
+    }
+  ]
+}

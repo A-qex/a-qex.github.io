@@ -1,0 +1,18 @@
+{
+  "id": 12262,
+  "name": "ALLBETTER",
+  "slug": "allbetter",
+  "logo": "logos/allbetter.svg",
+  "models": [
+    {
+      "id": 31971,
+      "name": "Allbetter",
+      "slug": "allbetter"
+    },
+    {
+      "id": 37282,
+      "name": "300ACT, 400ACT, 500ACT, 600ACT, SACT",
+      "slug": "300act-400act-500act-600act-sact"
+    }
+  ]
+}

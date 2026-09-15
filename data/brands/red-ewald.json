@@ -1,0 +1,13 @@
+{
+  "id": 5365,
+  "name": "RED EWALD",
+  "slug": "red-ewald",
+  "logo": "logos/red-ewald.svg",
+  "models": [
+    {
+      "id": 13760,
+      "name": "Red Ewald, Inc",
+      "slug": "red-ewald-inc"
+    }
+  ]
+}

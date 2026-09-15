@@ -1,0 +1,23 @@
+{
+  "id": 11124,
+  "name": "WTM",
+  "slug": "wtm",
+  "logo": "logos/wtm.svg",
+  "models": [
+    {
+      "id": 23073,
+      "name": "WTM Communications",
+      "slug": "wtm-communications"
+    },
+    {
+      "id": 25837,
+      "name": "WTM, Inc.",
+      "slug": "wtm-inc"
+    },
+    {
+      "id": 28997,
+      "name": "WTM",
+      "slug": "wtm"
+    }
+  ]
+}

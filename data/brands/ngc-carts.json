@@ -1,0 +1,13 @@
+{
+  "id": 14185,
+  "name": "NGC CARTS",
+  "slug": "ngc-carts",
+  "logo": "logos/ngc-carts.svg",
+  "models": [
+    {
+      "id": 38366,
+      "name": "NGC Carts",
+      "slug": "ngc-carts"
+    }
+  ]
+}

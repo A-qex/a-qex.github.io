@@ -1,0 +1,13 @@
+{
+  "id": 7077,
+  "name": "ADVANCED CONTAINMENT SYSTEMS, INC",
+  "slug": "advanced-containment-systems-inc",
+  "logo": "logos/advanced-containment-systems-inc.svg",
+  "models": [
+    {
+      "id": 18863,
+      "name": "DECON",
+      "slug": "decon"
+    }
+  ]
+}

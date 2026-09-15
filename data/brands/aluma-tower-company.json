@@ -1,0 +1,13 @@
+{
+  "id": 1495,
+  "name": "ALUMA TOWER COMPANY",
+  "slug": "aluma-tower-company",
+  "logo": "logos/aluma-tower-company.svg",
+  "models": [
+    {
+      "id": 4866,
+      "name": "Aluma Tower Company",
+      "slug": "aluma-tower-company"
+    }
+  ]
+}

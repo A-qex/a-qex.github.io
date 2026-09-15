@@ -1,0 +1,13 @@
+{
+  "id": 3932,
+  "name": "BIG EASY CHOPPERS",
+  "slug": "big-easy-choppers",
+  "logo": "logos/big-easy-choppers.svg",
+  "models": [
+    {
+      "id": 8557,
+      "name": "Big Easy Choppers",
+      "slug": "big-easy-choppers"
+    }
+  ]
+}

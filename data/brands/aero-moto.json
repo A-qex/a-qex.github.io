@@ -1,0 +1,58 @@
+{
+  "id": 11431,
+  "name": "AERO MOTO",
+  "slug": "aero-moto",
+  "logo": "logos/aero-moto.svg",
+  "models": [
+    {
+      "id": 10594,
+      "name": "Luxury Edition",
+      "slug": "luxury-edition"
+    },
+    {
+      "id": 23012,
+      "name": "DIO",
+      "slug": "dio"
+    },
+    {
+      "id": 23013,
+      "name": "ZX5",
+      "slug": "zx5"
+    },
+    {
+      "id": 26553,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 26554,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 29568,
+      "name": "1100",
+      "slug": "1100"
+    },
+    {
+      "id": 29569,
+      "name": "1100i",
+      "slug": "1100i"
+    },
+    {
+      "id": 29570,
+      "name": "950",
+      "slug": "950"
+    },
+    {
+      "id": 29571,
+      "name": "850",
+      "slug": "850"
+    },
+    {
+      "id": 37858,
+      "name": "Aero Motors",
+      "slug": "aero-motors"
+    }
+  ]
+}

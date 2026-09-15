@@ -1,0 +1,13 @@
+{
+  "id": 11838,
+  "name": "ALUMMIKON TRAILERS",
+  "slug": "alummikon-trailers",
+  "logo": "logos/alummikon-trailers.svg",
+  "models": [
+    {
+      "id": 30578,
+      "name": "Alummikon Trailers",
+      "slug": "alummikon-trailers"
+    }
+  ]
+}

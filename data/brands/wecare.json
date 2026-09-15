@@ -1,0 +1,13 @@
+{
+  "id": 11315,
+  "name": "WECARE",
+  "slug": "wecare",
+  "logo": "logos/wecare.svg",
+  "models": [
+    {
+      "id": 29375,
+      "name": "WECARE",
+      "slug": "wecare"
+    }
+  ]
+}

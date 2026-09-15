@@ -1,0 +1,133 @@
+{
+  "id": 5316,
+  "name": "PATRIOT",
+  "slug": "patriot",
+  "logo": "logos/patriot.svg",
+  "models": [
+    {
+      "id": 6399,
+      "name": "FF",
+      "slug": "ff"
+    },
+    {
+      "id": 6410,
+      "name": "Patriot Manufacturing",
+      "slug": "patriot-manufacturing"
+    },
+    {
+      "id": 6423,
+      "name": "Patriot Motorcycles",
+      "slug": "patriot-motorcycles"
+    },
+    {
+      "id": 13582,
+      "name": "Minden Machine Shop, Inc. & Patriot Equipment",
+      "slug": "minden-machine-shop-inc-patriot-equipment"
+    },
+    {
+      "id": 14556,
+      "name": "X Series",
+      "slug": "x-series"
+    },
+    {
+      "id": 14557,
+      "name": "TH Series",
+      "slug": "th-series"
+    },
+    {
+      "id": 14558,
+      "name": "Hybrid Series",
+      "slug": "hybrid-series"
+    },
+    {
+      "id": 19598,
+      "name": "Patriot",
+      "slug": "patriot"
+    },
+    {
+      "id": 20557,
+      "name": "Patriot Steel Fabrication",
+      "slug": "patriot-steel-fabrication"
+    },
+    {
+      "id": 23406,
+      "name": "Patriot Trailer Sales",
+      "slug": "patriot-trailer-sales"
+    },
+    {
+      "id": 23944,
+      "name": "Patriot Trailer Manufacturing",
+      "slug": "patriot-trailer-manufacturing"
+    },
+    {
+      "id": 25560,
+      "name": "Patriot Products Group",
+      "slug": "patriot-products-group"
+    },
+    {
+      "id": 30154,
+      "name": "Patriot Trailer",
+      "slug": "patriot-trailer"
+    },
+    {
+      "id": 32207,
+      "name": "PATRIOT BOAT TRAILERS",
+      "slug": "patriot-boat-trailers"
+    },
+    {
+      "id": 33947,
+      "name": "Country View",
+      "slug": "country-view"
+    },
+    {
+      "id": 33948,
+      "name": "Wrangler",
+      "slug": "wrangler"
+    },
+    {
+      "id": 35660,
+      "name": "PSRV",
+      "slug": "psrv"
+    },
+    {
+      "id": 36563,
+      "name": "X1",
+      "slug": "x1"
+    },
+    {
+      "id": 36564,
+      "name": "X2",
+      "slug": "x2"
+    },
+    {
+      "id": 36565,
+      "name": "X3",
+      "slug": "x3"
+    },
+    {
+      "id": 36566,
+      "name": "MX",
+      "slug": "mx"
+    },
+    {
+      "id": 36567,
+      "name": "TH610",
+      "slug": "th610"
+    },
+    {
+      "id": 36568,
+      "name": "TH730/TT730",
+      "slug": "th730-tt730"
+    },
+    {
+      "id": 36569,
+      "name": "Caravan",
+      "slug": "caravan"
+    },
+    {
+      "id": 36570,
+      "name": "Supertourer",
+      "slug": "supertourer"
+    }
+  ]
+}

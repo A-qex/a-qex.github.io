@@ -1,0 +1,13 @@
+{
+  "id": 4029,
+  "name": "CHEETAH CHASSIS",
+  "slug": "cheetah-chassis",
+  "logo": "logos/cheetah-chassis.svg",
+  "models": [
+    {
+      "id": 8699,
+      "name": "CHEETAH CHASSIS",
+      "slug": "cheetah-chassis"
+    }
+  ]
+}

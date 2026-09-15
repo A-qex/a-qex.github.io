@@ -1,0 +1,13 @@
+{
+  "id": 1792,
+  "name": "BAZOOKA FARMSTAR TRAILERS",
+  "slug": "bazooka-farmstar-trailers",
+  "logo": "logos/bazooka-farmstar-trailers.svg",
+  "models": [
+    {
+      "id": 5235,
+      "name": "Bazooka Farmstar Trailers",
+      "slug": "bazooka-farmstar-trailers"
+    }
+  ]
+}

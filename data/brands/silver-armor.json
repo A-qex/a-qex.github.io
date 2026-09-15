@@ -1,0 +1,13 @@
+{
+  "id": 12514,
+  "name": "SILVER ARMOR",
+  "slug": "silver-armor",
+  "logo": "logos/silver-armor.svg",
+  "models": [
+    {
+      "id": 32624,
+      "name": "Silver Armor",
+      "slug": "silver-armor"
+    }
+  ]
+}

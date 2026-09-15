@@ -1,0 +1,13 @@
+{
+  "id": 3707,
+  "name": "UNKNOWN CHOPPERS",
+  "slug": "unknown-choppers",
+  "logo": "logos/unknown-choppers.svg",
+  "models": [
+    {
+      "id": 8145,
+      "name": "Unknown Choppers",
+      "slug": "unknown-choppers"
+    }
+  ]
+}

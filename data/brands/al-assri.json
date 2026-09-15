@@ -1,0 +1,13 @@
+{
+  "id": 13272,
+  "name": "AL-ASSRI",
+  "slug": "al-assri",
+  "logo": "logos/al-assri.svg",
+  "models": [
+    {
+      "id": 35223,
+      "name": "Al-Assri",
+      "slug": "al-assri"
+    }
+  ]
+}

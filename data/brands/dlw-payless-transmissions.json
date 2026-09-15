@@ -1,0 +1,18 @@
+{
+  "id": 1591,
+  "name": "DLW PAYLESS TRANSMISSIONS",
+  "slug": "dlw-payless-transmissions",
+  "logo": "logos/dlw-payless-transmissions.svg",
+  "models": [
+    {
+      "id": 4994,
+      "name": "Base",
+      "slug": "base"
+    },
+    {
+      "id": 27048,
+      "name": "Tour",
+      "slug": "tour"
+    }
+  ]
+}

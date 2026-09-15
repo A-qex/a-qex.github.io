@@ -1,0 +1,13 @@
+{
+  "id": 9958,
+  "name": "DRIFTER TRAILERS",
+  "slug": "drifter-trailers",
+  "logo": "logos/drifter-trailers.svg",
+  "models": [
+    {
+      "id": 25743,
+      "name": "Drifter Trailers",
+      "slug": "drifter-trailers"
+    }
+  ]
+}

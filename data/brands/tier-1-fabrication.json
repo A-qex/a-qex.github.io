@@ -1,0 +1,13 @@
+{
+  "id": 10388,
+  "name": "TIER 1 FABRICATION",
+  "slug": "tier-1-fabrication",
+  "logo": "logos/tier-1-fabrication.svg",
+  "models": [
+    {
+      "id": 27419,
+      "name": "TIER 1 FABRICATION,LLC",
+      "slug": "tier-1-fabrication-llc"
+    }
+  ]
+}

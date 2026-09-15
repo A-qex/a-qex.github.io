@@ -1,0 +1,13 @@
+{
+  "id": 8797,
+  "name": "TRAILCO EQUIPMENT SALES",
+  "slug": "trailco-equipment-sales",
+  "logo": "logos/trailco-equipment-sales.svg",
+  "models": [
+    {
+      "id": 22892,
+      "name": "Trailco Equipment Sales",
+      "slug": "trailco-equipment-sales"
+    }
+  ]
+}

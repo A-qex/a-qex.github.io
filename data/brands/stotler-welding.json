@@ -1,0 +1,13 @@
+{
+  "id": 9338,
+  "name": "STOTLER WELDING",
+  "slug": "stotler-welding",
+  "logo": "logos/stotler-welding.svg",
+  "models": [
+    {
+      "id": 23574,
+      "name": "Stotler Welding",
+      "slug": "stotler-welding"
+    }
+  ]
+}

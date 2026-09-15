@@ -1,0 +1,13 @@
+{
+  "id": 12968,
+  "name": "WILSON (WILLIAM E WILSON JR LLC)",
+  "slug": "wilson-william-e-wilson-jr-llc",
+  "logo": "logos/wilson-william-e-wilson-jr-llc.svg",
+  "models": [
+    {
+      "id": 34060,
+      "name": "Wilson",
+      "slug": "wilson"
+    }
+  ]
+}

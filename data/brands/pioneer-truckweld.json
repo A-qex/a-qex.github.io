@@ -1,0 +1,13 @@
+{
+  "id": 12104,
+  "name": "PIONEER TRUCKWELD",
+  "slug": "pioneer-truckweld",
+  "logo": "logos/pioneer-truckweld.svg",
+  "models": [
+    {
+      "id": 31481,
+      "name": "Pioneer Truckweld",
+      "slug": "pioneer-truckweld"
+    }
+  ]
+}

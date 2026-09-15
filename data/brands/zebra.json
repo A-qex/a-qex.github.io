@@ -1,0 +1,18 @@
+{
+  "id": 10572,
+  "name": "ZEBRA",
+  "slug": "zebra",
+  "logo": "logos/zebra.svg",
+  "models": [
+    {
+      "id": 27782,
+      "name": "Zebra",
+      "slug": "zebra"
+    },
+    {
+      "id": 34011,
+      "name": "Zebra",
+      "slug": "zebra"
+    }
+  ]
+}

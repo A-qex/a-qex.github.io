@@ -1,0 +1,13 @@
+{
+  "id": 13222,
+  "name": "THE OFF-ROAD TRAILERS",
+  "slug": "the-off-road-trailers",
+  "logo": "logos/the-off-road-trailers.svg",
+  "models": [
+    {
+      "id": 35109,
+      "name": "The Off-Road Trailers",
+      "slug": "the-off-road-trailers"
+    }
+  ]
+}

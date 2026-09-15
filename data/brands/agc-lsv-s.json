@@ -1,0 +1,13 @@
+{
+  "id": 11715,
+  "name": "AGC LSV'S",
+  "slug": "agc-lsv-s",
+  "logo": "logos/agc-lsv-s.svg",
+  "models": [
+    {
+      "id": 30293,
+      "name": "AGC LSV's",
+      "slug": "agc-lsv-s"
+    }
+  ]
+}

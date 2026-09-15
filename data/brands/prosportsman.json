@@ -1,0 +1,13 @@
+{
+  "id": 9033,
+  "name": "PROSPORTSMAN",
+  "slug": "prosportsman",
+  "logo": "logos/prosportsman.svg",
+  "models": [
+    {
+      "id": 23176,
+      "name": "ProSportsman",
+      "slug": "prosportsman"
+    }
+  ]
+}

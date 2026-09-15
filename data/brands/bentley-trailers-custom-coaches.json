@@ -1,0 +1,13 @@
+{
+  "id": 805,
+  "name": "BENTLEY TRAILERS & CUSTOM COACHES",
+  "slug": "bentley-trailers-custom-coaches",
+  "logo": "logos/bentley-trailers-custom-coaches.svg",
+  "models": [
+    {
+      "id": 5607,
+      "name": "Bentley Trailers & Custom Coaches",
+      "slug": "bentley-trailers-custom-coaches"
+    }
+  ]
+}

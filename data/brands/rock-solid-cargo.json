@@ -1,0 +1,13 @@
+{
+  "id": 8360,
+  "name": "ROCK SOLID CARGO",
+  "slug": "rock-solid-cargo",
+  "logo": "logos/rock-solid-cargo.svg",
+  "models": [
+    {
+      "id": 22203,
+      "name": "Rock Solid Cargo",
+      "slug": "rock-solid-cargo"
+    }
+  ]
+}

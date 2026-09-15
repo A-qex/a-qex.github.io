@@ -1,0 +1,13 @@
+{
+  "id": 1318,
+  "name": "DIAMOND CARGO",
+  "slug": "diamond-cargo",
+  "logo": "logos/diamond-cargo.svg",
+  "models": [
+    {
+      "id": 4667,
+      "name": "Diamond Cargo",
+      "slug": "diamond-cargo"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13667,
+  "name": "B AND B TRAILERS OF MISSISSIPPI",
+  "slug": "b-and-b-trailers-of-mississippi",
+  "logo": "logos/b-and-b-trailers-of-mississippi.svg",
+  "models": [
+    {
+      "id": 36477,
+      "name": "B and B Trailers of Mississippi",
+      "slug": "b-and-b-trailers-of-mississippi"
+    }
+  ]
+}

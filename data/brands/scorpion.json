@@ -1,0 +1,53 @@
+{
+  "id": 12917,
+  "name": "SCORPION",
+  "slug": "scorpion",
+  "logo": "logos/scorpion.svg",
+  "models": [
+    {
+      "id": 7030,
+      "name": "SCORPION CHOPPERS",
+      "slug": "scorpion-choppers"
+    },
+    {
+      "id": 7032,
+      "name": "SCORPION CHOPPERS INC.",
+      "slug": "scorpion-choppers-inc"
+    },
+    {
+      "id": 7048,
+      "name": "SCORPION MOTORSPORTS, INC.",
+      "slug": "scorpion-motorsports-inc"
+    },
+    {
+      "id": 9958,
+      "name": "Black Scorpion Off Road",
+      "slug": "black-scorpion-off-road"
+    },
+    {
+      "id": 20677,
+      "name": "Scorpion Customs",
+      "slug": "scorpion-customs"
+    },
+    {
+      "id": 32039,
+      "name": "Scorpion Trailers",
+      "slug": "scorpion-trailers"
+    },
+    {
+      "id": 33960,
+      "name": "Scorpion",
+      "slug": "scorpion"
+    },
+    {
+      "id": 34893,
+      "name": "Emperor",
+      "slug": "emperor"
+    },
+    {
+      "id": 37319,
+      "name": "Scorpion Trailers USA",
+      "slug": "scorpion-trailers-usa"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5166,
+  "name": "DOUBLE R TRAILER MFG",
+  "slug": "double-r-trailer-mfg",
+  "logo": "logos/double-r-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 13001,
+      "name": "Double R Trailer MFG",
+      "slug": "double-r-trailer-mfg"
+    }
+  ]
+}

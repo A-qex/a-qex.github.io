@@ -1,0 +1,13 @@
+{
+  "id": 3751,
+  "name": "WESTERN INT'L",
+  "slug": "western-int-l",
+  "logo": "logos/western-int-l.svg",
+  "models": [
+    {
+      "id": 8219,
+      "name": "Western Int'l Inc.",
+      "slug": "western-int-l-inc"
+    }
+  ]
+}

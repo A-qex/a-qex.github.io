@@ -1,0 +1,73 @@
+{
+  "id": 3022,
+  "name": "STRONG MANUFACTURING",
+  "slug": "strong-manufacturing",
+  "logo": "logos/strong-manufacturing.svg",
+  "models": [
+    {
+      "id": 7034,
+      "name": "Lil-Gyp-C",
+      "slug": "lil-gyp-c"
+    },
+    {
+      "id": 7035,
+      "name": "Groutmate 80",
+      "slug": "groutmate-80"
+    },
+    {
+      "id": 7036,
+      "name": "Spraymate 35C",
+      "slug": "spraymate-35c"
+    },
+    {
+      "id": 7037,
+      "name": "Spraymate 35D",
+      "slug": "spraymate-35d"
+    },
+    {
+      "id": 7038,
+      "name": "Spraymate 60",
+      "slug": "spraymate-60"
+    },
+    {
+      "id": 7039,
+      "name": "Grout-A-Matic IV",
+      "slug": "grout-a-matic-iv"
+    },
+    {
+      "id": 7040,
+      "name": "Placer",
+      "slug": "placer"
+    },
+    {
+      "id": 7041,
+      "name": "Gypcrete",
+      "slug": "gypcrete"
+    },
+    {
+      "id": 7042,
+      "name": "Deckmate D2F",
+      "slug": "deckmate-d2f"
+    },
+    {
+      "id": 7043,
+      "name": "Bulker",
+      "slug": "bulker"
+    },
+    {
+      "id": 7044,
+      "name": "Gyp-C-Matic",
+      "slug": "gyp-c-matic"
+    },
+    {
+      "id": 7045,
+      "name": "Groutmate 420/80",
+      "slug": "groutmate-420-80"
+    },
+    {
+      "id": 7046,
+      "name": "Bulk-A-Matic 3",
+      "slug": "bulk-a-matic-3"
+    }
+  ]
+}

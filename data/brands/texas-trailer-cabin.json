@@ -1,0 +1,13 @@
+{
+  "id": 6465,
+  "name": "TEXAS TRAILER CABIN",
+  "slug": "texas-trailer-cabin",
+  "logo": "logos/texas-trailer-cabin.svg",
+  "models": [
+    {
+      "id": 17768,
+      "name": "Texas Trailer Cabin",
+      "slug": "texas-trailer-cabin"
+    }
+  ]
+}

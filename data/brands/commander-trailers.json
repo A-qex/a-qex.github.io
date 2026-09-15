@@ -1,0 +1,18 @@
+{
+  "id": 11606,
+  "name": "COMMANDER TRAILERS",
+  "slug": "commander-trailers",
+  "logo": "logos/commander-trailers.svg",
+  "models": [
+    {
+      "id": 23509,
+      "name": "New Commander Trailers, Inc.",
+      "slug": "new-commander-trailers-inc"
+    },
+    {
+      "id": 30029,
+      "name": "Commander Trailers",
+      "slug": "commander-trailers"
+    }
+  ]
+}

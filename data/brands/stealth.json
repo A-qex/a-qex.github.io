@@ -1,0 +1,23 @@
+{
+  "id": 7277,
+  "name": "STEALTH",
+  "slug": "stealth",
+  "logo": "logos/stealth.svg",
+  "models": [
+    {
+      "id": 7759,
+      "name": "Stealth Trailers",
+      "slug": "stealth-trailers"
+    },
+    {
+      "id": 19600,
+      "name": "Stealth",
+      "slug": "stealth"
+    },
+    {
+      "id": 24391,
+      "name": "StealthCraft Boats",
+      "slug": "stealthcraft-boats"
+    }
+  ]
+}

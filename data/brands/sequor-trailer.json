@@ -1,0 +1,13 @@
+{
+  "id": 10297,
+  "name": "SEQUOR TRAILER",
+  "slug": "sequor-trailer",
+  "logo": "logos/sequor-trailer.svg",
+  "models": [
+    {
+      "id": 27225,
+      "name": "Sequor Trailer)",
+      "slug": "sequor-trailer"
+    }
+  ]
+}

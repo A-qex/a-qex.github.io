@@ -1,0 +1,13 @@
+{
+  "id": 4424,
+  "name": "UNIVERSAL COMPOSITE",
+  "slug": "universal-composite",
+  "logo": "logos/universal-composite.svg",
+  "models": [
+    {
+      "id": 9245,
+      "name": "Universal Composite LLC",
+      "slug": "universal-composite-llc"
+    }
+  ]
+}

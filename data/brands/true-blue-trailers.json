@@ -1,0 +1,13 @@
+{
+  "id": 11511,
+  "name": "TRUE BLUE TRAILERS",
+  "slug": "true-blue-trailers",
+  "logo": "logos/true-blue-trailers.svg",
+  "models": [
+    {
+      "id": 29740,
+      "name": "True Blue Trailers",
+      "slug": "true-blue-trailers"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 13760,
+  "name": "SUNHOU",
+  "slug": "sunhou",
+  "logo": "logos/sunhou.svg",
+  "models": [
+    {
+      "id": 36842,
+      "name": "XH150T",
+      "slug": "xh150t"
+    },
+    {
+      "id": 36844,
+      "name": "XH125T",
+      "slug": "xh125t"
+    },
+    {
+      "id": 36846,
+      "name": "XH200T",
+      "slug": "xh200t"
+    },
+    {
+      "id": 36848,
+      "name": "XH150QT",
+      "slug": "xh150qt"
+    }
+  ]
+}

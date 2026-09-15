@@ -1,0 +1,508 @@
+{
+  "id": 11784,
+  "name": "CC",
+  "slug": "cc",
+  "logo": "logos/cc.svg",
+  "models": [
+    {
+      "id": 3712,
+      "name": "ABASTECEDORA DE TRACTOPARTES Y REFACCIONES",
+      "slug": "abastecedora-de-tractopartes-y-refacciones"
+    },
+    {
+      "id": 3941,
+      "name": "ACcustomX",
+      "slug": "accustomx"
+    },
+    {
+      "id": 4402,
+      "name": "Accelerated Tanks and Trailers",
+      "slug": "accelerated-tanks-and-trailers"
+    },
+    {
+      "id": 5130,
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "id": 5365,
+      "name": "Ravenhawk",
+      "slug": "ravenhawk"
+    },
+    {
+      "id": 5366,
+      "name": "D&B Cycle Parts & Accessories",
+      "slug": "d-b-cycle-parts-accessories"
+    },
+    {
+      "id": 5791,
+      "name": "LiVecchi Cycle",
+      "slug": "livecchi-cycle"
+    },
+    {
+      "id": 6240,
+      "name": "Mike Olsefski's Auto Accessories",
+      "slug": "mike-olsefski-s-auto-accessories"
+    },
+    {
+      "id": 6599,
+      "name": "CCC",
+      "slug": "ccc"
+    },
+    {
+      "id": 6606,
+      "name": "LET2",
+      "slug": "let2"
+    },
+    {
+      "id": 6608,
+      "name": "LDT2",
+      "slug": "ldt2"
+    },
+    {
+      "id": 6609,
+      "name": "LDT2CC",
+      "slug": "ldt2cc"
+    },
+    {
+      "id": 6610,
+      "name": "COE2",
+      "slug": "coe2"
+    },
+    {
+      "id": 6611,
+      "name": "COE3",
+      "slug": "coe3"
+    },
+    {
+      "id": 6612,
+      "name": "DR",
+      "slug": "dr"
+    },
+    {
+      "id": 6613,
+      "name": "WS",
+      "slug": "ws"
+    },
+    {
+      "id": 6614,
+      "name": "AG",
+      "slug": "ag"
+    },
+    {
+      "id": 6750,
+      "name": "Ricco Trailers S.A. DE C.V.",
+      "slug": "ricco-trailers-s-a-de-c-v"
+    },
+    {
+      "id": 6976,
+      "name": "SCHOOLHOUSE",
+      "slug": "schoolhouse"
+    },
+    {
+      "id": 6995,
+      "name": "Global Vaccum Systems",
+      "slug": "global-vaccum-systems"
+    },
+    {
+      "id": 7128,
+      "name": "Base",
+      "slug": "base"
+    },
+    {
+      "id": 7129,
+      "name": "Premium",
+      "slug": "premium"
+    },
+    {
+      "id": 8538,
+      "name": "McCartney Trailers",
+      "slug": "mccartney-trailers"
+    },
+    {
+      "id": 8793,
+      "name": "Bike Performance & Accessories",
+      "slug": "bike-performance-accessories"
+    },
+    {
+      "id": 8819,
+      "name": "ECC",
+      "slug": "ecc"
+    },
+    {
+      "id": 9031,
+      "name": "McCann's Customs",
+      "slug": "mccann-s-customs"
+    },
+    {
+      "id": 9032,
+      "name": "McClain Trailers, Inc",
+      "slug": "mcclain-trailers-inc"
+    },
+    {
+      "id": 9646,
+      "name": "Echo Accessories",
+      "slug": "echo-accessories"
+    },
+    {
+      "id": 10036,
+      "name": "Morocco Electric Inc.",
+      "slug": "morocco-electric-inc"
+    },
+    {
+      "id": 10569,
+      "name": "Touring/Retro/Classic",
+      "slug": "touring-retro-classic"
+    },
+    {
+      "id": 10570,
+      "name": "Adventure",
+      "slug": "adventure"
+    },
+    {
+      "id": 10571,
+      "name": "MAX",
+      "slug": "max"
+    },
+    {
+      "id": 10572,
+      "name": "Mini-Scooter",
+      "slug": "mini-scooter"
+    },
+    {
+      "id": 15261,
+      "name": "McCullough Aluminum Trailer",
+      "slug": "mccullough-aluminum-trailer"
+    },
+    {
+      "id": 15795,
+      "name": "Echo Tec 2",
+      "slug": "echo-tec-2"
+    },
+    {
+      "id": 15796,
+      "name": "Echo Tec 5",
+      "slug": "echo-tec-5"
+    },
+    {
+      "id": 15899,
+      "name": "427",
+      "slug": "427"
+    },
+    {
+      "id": 15900,
+      "name": "32",
+      "slug": "32"
+    },
+    {
+      "id": 15901,
+      "name": "53",
+      "slug": "53"
+    },
+    {
+      "id": 16237,
+      "name": "Gerald L. McCoy",
+      "slug": "gerald-l-mccoy"
+    },
+    {
+      "id": 17707,
+      "name": "Stephenville Trailers & Truck Accessories",
+      "slug": "stephenville-trailers-truck-accessories"
+    },
+    {
+      "id": 17797,
+      "name": "ACCU-TEK TRAILER MANUFACTURING, INC.",
+      "slug": "accu-tek-trailer-manufacturing-inc"
+    },
+    {
+      "id": 17987,
+      "name": "McCOY Manufacturing, LLC",
+      "slug": "mccoy-manufacturing-llc"
+    },
+    {
+      "id": 18019,
+      "name": "ACCURATE CYCLE ENGINEERING",
+      "slug": "accurate-cycle-engineering"
+    },
+    {
+      "id": 18406,
+      "name": "MCCORD MANUFACTURING INC",
+      "slug": "mccord-manufacturing-inc"
+    },
+    {
+      "id": 18654,
+      "name": "CONSTRUCCIONES INDUSTRIALES EL-AR, S.A. DE C.V.",
+      "slug": "construcciones-industriales-el-ar-s-a-de-c-v"
+    },
+    {
+      "id": 19259,
+      "name": "CLASSIC (Buccaneer from SSR Motorsports)",
+      "slug": "classic-buccaneer-from-ssr-motorsports"
+    },
+    {
+      "id": 19260,
+      "name": "CAFE (Buccaneer from SSR Motorsports)",
+      "slug": "cafe-buccaneer-from-ssr-motorsports"
+    },
+    {
+      "id": 19261,
+      "name": "Buccaneer (Longjia)",
+      "slug": "buccaneer-longjia"
+    },
+    {
+      "id": 20392,
+      "name": "McClain",
+      "slug": "mcclain"
+    },
+    {
+      "id": 20572,
+      "name": "SOLO",
+      "slug": "solo"
+    },
+    {
+      "id": 20994,
+      "name": "CCG Corporation Trailer",
+      "slug": "ccg-corporation-trailer"
+    },
+    {
+      "id": 21249,
+      "name": "Verucci Motorcycles LLC",
+      "slug": "verucci-motorcycles-llc"
+    },
+    {
+      "id": 22012,
+      "name": "McCormick Machine Trailer",
+      "slug": "mccormick-machine-trailer"
+    },
+    {
+      "id": 22382,
+      "name": "Morocco Welding Company",
+      "slug": "morocco-welding-company"
+    },
+    {
+      "id": 22413,
+      "name": "McClain Trailer Co.",
+      "slug": "mcclain-trailer-co"
+    },
+    {
+      "id": 22613,
+      "name": "Accu-Weld Truck Body & Trailer Inc",
+      "slug": "accu-weld-truck-body-trailer-inc"
+    },
+    {
+      "id": 22630,
+      "name": "Southern Style Trailers & Truck Accessories",
+      "slug": "southern-style-trailers-truck-accessories"
+    },
+    {
+      "id": 23146,
+      "name": "McCullough Trailer Corporation",
+      "slug": "mccullough-trailer-corporation"
+    },
+    {
+      "id": 23466,
+      "name": "Accel Trailers Inc.",
+      "slug": "accel-trailers-inc"
+    },
+    {
+      "id": 23576,
+      "name": "McCullugh Trailers",
+      "slug": "mccullugh-trailers"
+    },
+    {
+      "id": 23732,
+      "name": "New Dribbling",
+      "slug": "new-dribbling"
+    },
+    {
+      "id": 23754,
+      "name": "Accelerated Speed Dynamics, Inc",
+      "slug": "accelerated-speed-dynamics-inc"
+    },
+    {
+      "id": 23795,
+      "name": "WCCT, Inc.",
+      "slug": "wcct-inc"
+    },
+    {
+      "id": 23866,
+      "name": "Accelerated Media Technologies",
+      "slug": "accelerated-media-technologies"
+    },
+    {
+      "id": 26047,
+      "name": "McCormic",
+      "slug": "mccormic"
+    },
+    {
+      "id": 26303,
+      "name": "LET2",
+      "slug": "let2"
+    },
+    {
+      "id": 26304,
+      "name": "LET2CC",
+      "slug": "let2cc"
+    },
+    {
+      "id": 26305,
+      "name": "LDT2",
+      "slug": "ldt2"
+    },
+    {
+      "id": 26306,
+      "name": "LDT2CC",
+      "slug": "ldt2cc"
+    },
+    {
+      "id": 26307,
+      "name": "COE2",
+      "slug": "coe2"
+    },
+    {
+      "id": 26308,
+      "name": "COE3",
+      "slug": "coe3"
+    },
+    {
+      "id": 26309,
+      "name": "DR",
+      "slug": "dr"
+    },
+    {
+      "id": 26310,
+      "name": "WS",
+      "slug": "ws"
+    },
+    {
+      "id": 26311,
+      "name": "AG",
+      "slug": "ag"
+    },
+    {
+      "id": 26312,
+      "name": "C3100",
+      "slug": "c3100"
+    },
+    {
+      "id": 26313,
+      "name": "KF3200C",
+      "slug": "kf3200c"
+    },
+    {
+      "id": 26314,
+      "name": "C3300",
+      "slug": "c3300"
+    },
+    {
+      "id": 26315,
+      "name": "C6000",
+      "slug": "c6000"
+    },
+    {
+      "id": 26317,
+      "name": "Crane Carrier Company",
+      "slug": "crane-carrier-company"
+    },
+    {
+      "id": 26782,
+      "name": "Slingblade",
+      "slug": "slingblade"
+    },
+    {
+      "id": 26783,
+      "name": "Switchblade",
+      "slug": "switchblade"
+    },
+    {
+      "id": 26784,
+      "name": "VW",
+      "slug": "vw"
+    },
+    {
+      "id": 26785,
+      "name": "Trizilia",
+      "slug": "trizilia"
+    },
+    {
+      "id": 28055,
+      "name": "OEM",
+      "slug": "oem"
+    },
+    {
+      "id": 28056,
+      "name": "LNT",
+      "slug": "lnt"
+    },
+    {
+      "id": 28057,
+      "name": "LETOE",
+      "slug": "letoe"
+    },
+    {
+      "id": 28348,
+      "name": "CC Tiny",
+      "slug": "cc-tiny"
+    },
+    {
+      "id": 29312,
+      "name": "CC LSV",
+      "slug": "cc-lsv"
+    },
+    {
+      "id": 29589,
+      "name": "COE4",
+      "slug": "coe4"
+    },
+    {
+      "id": 30272,
+      "name": "AJAX TOCCO MAGNETHERMIC CORPORATION",
+      "slug": "ajax-tocco-magnethermic-corporation"
+    },
+    {
+      "id": 30429,
+      "name": "CC",
+      "slug": "cc"
+    },
+    {
+      "id": 32387,
+      "name": "JCCWE",
+      "slug": "jccwe"
+    },
+    {
+      "id": 32392,
+      "name": "ALCC",
+      "slug": "alcc"
+    },
+    {
+      "id": 34280,
+      "name": "CC WELDING & SANDBLASTING SERVICES LLC",
+      "slug": "cc-welding-sandblasting-services-llc"
+    },
+    {
+      "id": 35407,
+      "name": "70E",
+      "slug": "70e"
+    },
+    {
+      "id": 35559,
+      "name": "CAZGIRCAZGIR-TOCCAZGIR CRYOGENICS",
+      "slug": "cazgircazgir-toccazgir-cryogenics"
+    },
+    {
+      "id": 36024,
+      "name": "Accelerate",
+      "slug": "accelerate"
+    },
+    {
+      "id": 36361,
+      "name": "VCC",
+      "slug": "vcc"
+    },
+    {
+      "id": 37622,
+      "name": "McCown Technology Corporation",
+      "slug": "mccown-technology-corporation"
+    }
+  ]
+}

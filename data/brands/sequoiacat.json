@@ -1,0 +1,13 @@
+{
+  "id": 13280,
+  "name": "SEQUOIACAT",
+  "slug": "sequoiacat",
+  "logo": "logos/sequoiacat.svg",
+  "models": [
+    {
+      "id": 35238,
+      "name": "SequoiaCAT",
+      "slug": "sequoiacat"
+    }
+  ]
+}

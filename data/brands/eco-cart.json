@@ -1,0 +1,13 @@
+{
+  "id": 11771,
+  "name": "ECO-CART",
+  "slug": "eco-cart",
+  "logo": "logos/eco-cart.svg",
+  "models": [
+    {
+      "id": 30414,
+      "name": "Eco-Cart",
+      "slug": "eco-cart"
+    }
+  ]
+}

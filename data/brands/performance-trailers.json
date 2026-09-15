@@ -1,0 +1,23 @@
+{
+  "id": 5630,
+  "name": "PERFORMANCE TRAILERS",
+  "slug": "performance-trailers",
+  "logo": "logos/performance-trailers.svg",
+  "models": [
+    {
+      "id": 7772,
+      "name": "Quality Performance Trailers",
+      "slug": "quality-performance-trailers"
+    },
+    {
+      "id": 14524,
+      "name": "Performance Trailers",
+      "slug": "performance-trailers"
+    },
+    {
+      "id": 20776,
+      "name": "Performance Trailers Inc",
+      "slug": "performance-trailers-inc"
+    }
+  ]
+}

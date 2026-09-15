@@ -1,0 +1,13 @@
+{
+  "id": 5899,
+  "name": "SCAMMELL",
+  "slug": "scammell",
+  "logo": "logos/scammell.svg",
+  "models": [
+    {
+      "id": 15355,
+      "name": "S26",
+      "slug": "s26"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6485,
+  "name": "BBK",
+  "slug": "bbk",
+  "logo": "logos/bbk.svg",
+  "models": [
+    {
+      "id": 17798,
+      "name": "BBK",
+      "slug": "bbk"
+    }
+  ]
+}

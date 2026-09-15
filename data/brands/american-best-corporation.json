@@ -1,0 +1,13 @@
+{
+  "id": 4673,
+  "name": "AMERICAN BEST CORPORATION",
+  "slug": "american-best-corporation",
+  "logo": "logos/american-best-corporation.svg",
+  "models": [
+    {
+      "id": 9919,
+      "name": "American Best Corporation",
+      "slug": "american-best-corporation"
+    }
+  ]
+}

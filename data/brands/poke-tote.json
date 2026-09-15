@@ -1,0 +1,13 @@
+{
+  "id": 8079,
+  "name": "POKE TOTE",
+  "slug": "poke-tote",
+  "logo": "logos/poke-tote.svg",
+  "models": [
+    {
+      "id": 21554,
+      "name": "Poke Tote",
+      "slug": "poke-tote"
+    }
+  ]
+}

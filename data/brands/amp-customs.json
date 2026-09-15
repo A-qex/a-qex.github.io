@@ -1,0 +1,13 @@
+{
+  "id": 3936,
+  "name": "AMP CUSTOMS",
+  "slug": "amp-customs",
+  "logo": "logos/amp-customs.svg",
+  "models": [
+    {
+      "id": 8566,
+      "name": "AMP Customs",
+      "slug": "amp-customs"
+    }
+  ]
+}

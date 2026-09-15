@@ -1,0 +1,18 @@
+{
+  "id": 4872,
+  "name": "BG CYCLES",
+  "slug": "bg-cycles",
+  "logo": "logos/bg-cycles.svg",
+  "models": [
+    {
+      "id": 11449,
+      "name": "Real Street",
+      "slug": "real-street"
+    },
+    {
+      "id": 11450,
+      "name": "Super Street",
+      "slug": "super-street"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3065,
+  "name": "ROAD KING TRAILERS",
+  "slug": "road-king-trailers",
+  "logo": "logos/road-king-trailers.svg",
+  "models": [
+    {
+      "id": 7081,
+      "name": "Road King Trailers",
+      "slug": "road-king-trailers"
+    }
+  ]
+}

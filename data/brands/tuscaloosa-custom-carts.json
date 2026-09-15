@@ -1,0 +1,13 @@
+{
+  "id": 11469,
+  "name": "TUSCALOOSA CUSTOM CARTS",
+  "slug": "tuscaloosa-custom-carts",
+  "logo": "logos/tuscaloosa-custom-carts.svg",
+  "models": [
+    {
+      "id": 29664,
+      "name": "Tuscaloosa Custom Carts",
+      "slug": "tuscaloosa-custom-carts"
+    }
+  ]
+}

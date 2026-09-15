@@ -1,0 +1,28 @@
+{
+  "id": 7706,
+  "name": "DINA AUTOBUSES",
+  "slug": "dina-autobuses",
+  "logo": "logos/dina-autobuses.svg",
+  "models": [
+    {
+      "id": 20701,
+      "name": "Viaggio",
+      "slug": "viaggio"
+    },
+    {
+      "id": 20702,
+      "name": "Paradiso",
+      "slug": "paradiso"
+    },
+    {
+      "id": 20703,
+      "name": "Quadro",
+      "slug": "quadro"
+    },
+    {
+      "id": 20704,
+      "name": "Citus",
+      "slug": "citus"
+    }
+  ]
+}

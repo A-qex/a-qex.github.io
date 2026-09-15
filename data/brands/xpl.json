@@ -1,0 +1,48 @@
+{
+  "id": 12307,
+  "name": "XPL",
+  "slug": "xpl",
+  "logo": "logos/xpl.svg",
+  "models": [
+    {
+      "id": 14780,
+      "name": "Xplor Campers",
+      "slug": "xplor-campers"
+    },
+    {
+      "id": 18392,
+      "name": "EXPLORER VAN COMPANY",
+      "slug": "explorer-van-company"
+    },
+    {
+      "id": 27340,
+      "name": "Explorer Rear Fold",
+      "slug": "explorer-rear-fold"
+    },
+    {
+      "id": 27341,
+      "name": "Explorer Forward Fold",
+      "slug": "explorer-forward-fold"
+    },
+    {
+      "id": 30387,
+      "name": "Xplorer",
+      "slug": "xplorer"
+    },
+    {
+      "id": 32052,
+      "name": "Xplorer",
+      "slug": "xplorer"
+    },
+    {
+      "id": 34873,
+      "name": "Go Explore",
+      "slug": "go-explore"
+    },
+    {
+      "id": 35315,
+      "name": "Xplorer",
+      "slug": "xplorer"
+    }
+  ]
+}

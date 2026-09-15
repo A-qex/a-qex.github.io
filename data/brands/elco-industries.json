@@ -1,0 +1,13 @@
+{
+  "id": 5177,
+  "name": "ELCO INDUSTRIES",
+  "slug": "elco-industries",
+  "logo": "logos/elco-industries.svg",
+  "models": [
+    {
+      "id": 13023,
+      "name": "Elco Industries",
+      "slug": "elco-industries"
+    }
+  ]
+}

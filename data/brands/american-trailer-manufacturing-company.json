@@ -1,0 +1,13 @@
+{
+  "id": 7878,
+  "name": "AMERICAN TRAILER MANUFACTURING COMPANY",
+  "slug": "american-trailer-manufacturing-company",
+  "logo": "logos/american-trailer-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 21105,
+      "name": "American Trailer Manufacturing Company",
+      "slug": "american-trailer-manufacturing-company"
+    }
+  ]
+}

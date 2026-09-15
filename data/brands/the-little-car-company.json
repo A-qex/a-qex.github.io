@@ -1,0 +1,13 @@
+{
+  "id": 13385,
+  "name": "THE LITTLE CAR COMPANY",
+  "slug": "the-little-car-company",
+  "logo": "logos/the-little-car-company.svg",
+  "models": [
+    {
+      "id": 35450,
+      "name": "Blower",
+      "slug": "blower"
+    }
+  ]
+}

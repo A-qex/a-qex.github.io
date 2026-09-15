@@ -1,0 +1,23 @@
+{
+  "id": 4977,
+  "name": "STRICK COMMERCIAL TRAILER",
+  "slug": "strick-commercial-trailer",
+  "logo": "logos/strick-commercial-trailer.svg",
+  "models": [
+    {
+      "id": 12174,
+      "name": "Model 70",
+      "slug": "model-70"
+    },
+    {
+      "id": 12175,
+      "name": "Model 80",
+      "slug": "model-80"
+    },
+    {
+      "id": 12176,
+      "name": "Strick Commercial Trailer",
+      "slug": "strick-commercial-trailer"
+    }
+  ]
+}

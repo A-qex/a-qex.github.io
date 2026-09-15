@@ -1,0 +1,18 @@
+{
+  "id": 6209,
+  "name": "S & S WELDING",
+  "slug": "s-s-welding",
+  "logo": "logos/s-s-welding.svg",
+  "models": [
+    {
+      "id": 17222,
+      "name": "S & S Welding",
+      "slug": "s-s-welding"
+    },
+    {
+      "id": 27255,
+      "name": "S & S Welding, Inc.",
+      "slug": "s-s-welding-inc"
+    }
+  ]
+}

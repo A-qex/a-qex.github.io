@@ -1,0 +1,13 @@
+{
+  "id": 8165,
+  "name": "QUALITY MODULAR STRUCTURES",
+  "slug": "quality-modular-structures",
+  "logo": "logos/quality-modular-structures.svg",
+  "models": [
+    {
+      "id": 21808,
+      "name": "Quality Modular Structures Trailer",
+      "slug": "quality-modular-structures-trailer"
+    }
+  ]
+}

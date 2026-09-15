@@ -1,0 +1,33 @@
+{
+  "id": 5009,
+  "name": "COMMANDER",
+  "slug": "commander",
+  "logo": "logos/commander.svg",
+  "models": [
+    {
+      "id": 9315,
+      "name": "Commander SCRV LLC.",
+      "slug": "commander-scrv-llc"
+    },
+    {
+      "id": 12275,
+      "name": "Commander",
+      "slug": "commander"
+    },
+    {
+      "id": 23509,
+      "name": "New Commander Trailers, Inc.",
+      "slug": "new-commander-trailers-inc"
+    },
+    {
+      "id": 30029,
+      "name": "Commander Trailers",
+      "slug": "commander-trailers"
+    },
+    {
+      "id": 37861,
+      "name": "Turf Commander LSV",
+      "slug": "turf-commander-lsv"
+    }
+  ]
+}

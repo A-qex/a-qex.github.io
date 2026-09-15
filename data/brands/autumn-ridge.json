@@ -1,0 +1,183 @@
+{
+  "id": 11730,
+  "name": "AUTUMN RIDGE",
+  "slug": "autumn-ridge",
+  "logo": "logos/autumn-ridge.svg",
+  "models": [
+    {
+      "id": 30339,
+      "name": "20FBS",
+      "slug": "20fbs"
+    },
+    {
+      "id": 30340,
+      "name": "26BH",
+      "slug": "26bh"
+    },
+    {
+      "id": 30341,
+      "name": "26BHS",
+      "slug": "26bhs"
+    },
+    {
+      "id": 30342,
+      "name": "20MB",
+      "slug": "20mb"
+    },
+    {
+      "id": 30343,
+      "name": "26RLS",
+      "slug": "26rls"
+    },
+    {
+      "id": 30344,
+      "name": "28BHS",
+      "slug": "28bhs"
+    },
+    {
+      "id": 30345,
+      "name": "182RB",
+      "slug": "182rb"
+    },
+    {
+      "id": 30346,
+      "name": "19BH",
+      "slug": "19bh"
+    },
+    {
+      "id": 30347,
+      "name": "180BHS",
+      "slug": "180bhs"
+    },
+    {
+      "id": 30348,
+      "name": "172FB",
+      "slug": "172fb"
+    },
+    {
+      "id": 30928,
+      "name": "25TH",
+      "slug": "25th"
+    },
+    {
+      "id": 30929,
+      "name": "233TH",
+      "slug": "233th"
+    },
+    {
+      "id": 30930,
+      "name": "263TH",
+      "slug": "263th"
+    },
+    {
+      "id": 30931,
+      "name": "188BHS",
+      "slug": "188bhs"
+    },
+    {
+      "id": 33990,
+      "name": "27BHP",
+      "slug": "27bhp"
+    },
+    {
+      "id": 34198,
+      "name": "22 MLS",
+      "slug": "22-mls"
+    },
+    {
+      "id": 34200,
+      "name": "27 BH",
+      "slug": "27-bh"
+    },
+    {
+      "id": 34913,
+      "name": "23RKS",
+      "slug": "23rks"
+    },
+    {
+      "id": 34914,
+      "name": "29QBS",
+      "slug": "29qbs"
+    },
+    {
+      "id": 36292,
+      "name": "177 BH",
+      "slug": "177-bh"
+    },
+    {
+      "id": 36293,
+      "name": "173 MD",
+      "slug": "173-md"
+    },
+    {
+      "id": 36294,
+      "name": "231 BH",
+      "slug": "231-bh"
+    },
+    {
+      "id": 36295,
+      "name": "20 DB",
+      "slug": "20-db"
+    },
+    {
+      "id": 36296,
+      "name": "25 BH",
+      "slug": "25-bh"
+    },
+    {
+      "id": 36297,
+      "name": "27 BPS",
+      "slug": "27-bps"
+    },
+    {
+      "id": 36298,
+      "name": "28 DBS",
+      "slug": "28-dbs"
+    },
+    {
+      "id": 36299,
+      "name": "22 MDS",
+      "slug": "22-mds"
+    },
+    {
+      "id": 36300,
+      "name": "21 QB",
+      "slug": "21-qb"
+    },
+    {
+      "id": 36301,
+      "name": "21 RBS",
+      "slug": "21-rbs"
+    },
+    {
+      "id": 36302,
+      "name": "26 DB",
+      "slug": "26-db"
+    },
+    {
+      "id": 36303,
+      "name": "26 DBS",
+      "slug": "26-dbs"
+    },
+    {
+      "id": 36304,
+      "name": "26 RCS",
+      "slug": "26-rcs"
+    },
+    {
+      "id": 36305,
+      "name": "17 QB",
+      "slug": "17-qb"
+    },
+    {
+      "id": 36306,
+      "name": "17 BH",
+      "slug": "17-bh"
+    },
+    {
+      "id": 36307,
+      "name": "18 MBS",
+      "slug": "18-mbs"
+    }
+  ]
+}

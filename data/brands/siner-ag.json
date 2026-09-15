@@ -1,0 +1,13 @@
+{
+  "id": 13357,
+  "name": "SINER AG",
+  "slug": "siner-ag",
+  "logo": "logos/siner-ag.svg",
+  "models": [
+    {
+      "id": 35404,
+      "name": "Siner AG",
+      "slug": "siner-ag"
+    }
+  ]
+}

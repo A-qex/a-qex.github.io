@@ -1,0 +1,13 @@
+{
+  "id": 13755,
+  "name": "WATERSNAKE BOATS",
+  "slug": "watersnake-boats",
+  "logo": "logos/watersnake-boats.svg",
+  "models": [
+    {
+      "id": 36835,
+      "name": "Watersnake Boats",
+      "slug": "watersnake-boats"
+    }
+  ]
+}

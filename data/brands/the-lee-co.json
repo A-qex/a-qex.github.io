@@ -1,0 +1,13 @@
+{
+  "id": 9465,
+  "name": "THE LEE CO",
+  "slug": "the-lee-co",
+  "logo": "logos/the-lee-co.svg",
+  "models": [
+    {
+      "id": 23728,
+      "name": "The Lee Co",
+      "slug": "the-lee-co"
+    }
+  ]
+}

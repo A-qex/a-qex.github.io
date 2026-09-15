@@ -1,0 +1,13 @@
+{
+  "id": 3151,
+  "name": "RVC TRAILERS",
+  "slug": "rvc-trailers",
+  "logo": "logos/rvc-trailers.svg",
+  "models": [
+    {
+      "id": 7253,
+      "name": "RVC Trailers",
+      "slug": "rvc-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9250,
+  "name": "VECTOR AEROMOTIVE CORPORATION",
+  "slug": "vector-aeromotive-corporation",
+  "logo": "logos/vector-aeromotive-corporation.svg",
+  "models": [
+    {
+      "id": 23486,
+      "name": "Vector",
+      "slug": "vector"
+    }
+  ]
+}

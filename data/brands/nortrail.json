@@ -1,0 +1,13 @@
+{
+  "id": 5859,
+  "name": "NORTRAIL",
+  "slug": "nortrail",
+  "logo": "logos/nortrail.svg",
+  "models": [
+    {
+      "id": 15297,
+      "name": "Nortrail Products Company Inc",
+      "slug": "nortrail-products-company-inc"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 14132,
+  "name": "SWM",
+  "slug": "swm",
+  "logo": "logos/swm.svg",
+  "models": [
+    {
+      "id": 9932,
+      "name": "SWM Enterprises LLC",
+      "slug": "swm-enterprises-llc"
+    },
+    {
+      "id": 38082,
+      "name": "SWM650",
+      "slug": "swm650"
+    },
+    {
+      "id": 38083,
+      "name": "SWM500B",
+      "slug": "swm500b"
+    },
+    {
+      "id": 38084,
+      "name": "SWM650GY",
+      "slug": "swm650gy"
+    },
+    {
+      "id": 38085,
+      "name": "SWM150GY",
+      "slug": "swm150gy"
+    },
+    {
+      "id": 38086,
+      "name": "SWM500",
+      "slug": "swm500"
+    },
+    {
+      "id": 38087,
+      "name": "SWM650A",
+      "slug": "swm650a"
+    },
+    {
+      "id": 38088,
+      "name": "SWM650AS",
+      "slug": "swm650as"
+    },
+    {
+      "id": 38089,
+      "name": "SWM650U",
+      "slug": "swm650u"
+    },
+    {
+      "id": 38090,
+      "name": "SWM650US",
+      "slug": "swm650us"
+    }
+  ]
+}

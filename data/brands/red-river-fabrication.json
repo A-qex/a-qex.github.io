@@ -1,0 +1,13 @@
+{
+  "id": 11700,
+  "name": "RED RIVER FABRICATION",
+  "slug": "red-river-fabrication",
+  "logo": "logos/red-river-fabrication.svg",
+  "models": [
+    {
+      "id": 30249,
+      "name": "Red River Fabrication",
+      "slug": "red-river-fabrication"
+    }
+  ]
+}

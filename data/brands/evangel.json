@@ -1,0 +1,18 @@
+{
+  "id": 6815,
+  "name": "EVANGEL",
+  "slug": "evangel",
+  "logo": "logos/evangel.svg",
+  "models": [
+    {
+      "id": 18274,
+      "name": "EV100",
+      "slug": "ev100"
+    },
+    {
+      "id": 18275,
+      "name": "EV150",
+      "slug": "ev150"
+    }
+  ]
+}

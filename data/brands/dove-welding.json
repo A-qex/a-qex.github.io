@@ -1,0 +1,13 @@
+{
+  "id": 11626,
+  "name": "DOVE WELDING",
+  "slug": "dove-welding",
+  "logo": "logos/dove-welding.svg",
+  "models": [
+    {
+      "id": 30060,
+      "name": "DOVE WELDING",
+      "slug": "dove-welding"
+    }
+  ]
+}

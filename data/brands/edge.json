@@ -1,0 +1,73 @@
+{
+  "id": 11503,
+  "name": "EDGE",
+  "slug": "edge",
+  "logo": "logos/edge.svg",
+  "models": [
+    {
+      "id": 4814,
+      "name": "Edge Marine INC. dba Edge Marine",
+      "slug": "edge-marine-inc-dba-edge-marine"
+    },
+    {
+      "id": 7516,
+      "name": "The Concrete Edge Co",
+      "slug": "the-concrete-edge-co"
+    },
+    {
+      "id": 16191,
+      "name": "EDGE MANUFACTURING INC.",
+      "slug": "edge-manufacturing-inc"
+    },
+    {
+      "id": 21255,
+      "name": "Reality's Edge Inc.",
+      "slug": "reality-s-edge-inc"
+    },
+    {
+      "id": 22937,
+      "name": "Edge Recreation Vehicles",
+      "slug": "edge-recreation-vehicles"
+    },
+    {
+      "id": 25849,
+      "name": "Edgewood Welding & Fabrication, Inc.",
+      "slug": "edgewood-welding-fabrication-inc"
+    },
+    {
+      "id": 27491,
+      "name": "New Edge",
+      "slug": "new-edge"
+    },
+    {
+      "id": 29732,
+      "name": "Edge",
+      "slug": "edge"
+    },
+    {
+      "id": 31183,
+      "name": "Cutting Edge Trailers",
+      "slug": "cutting-edge-trailers"
+    },
+    {
+      "id": 31579,
+      "name": "Edge-EV",
+      "slug": "edge-ev"
+    },
+    {
+      "id": 34073,
+      "name": "Hedger",
+      "slug": "hedger"
+    },
+    {
+      "id": 34290,
+      "name": "Cutting Edge",
+      "slug": "cutting-edge"
+    },
+    {
+      "id": 37301,
+      "name": "Rivers Edge Boatworks",
+      "slug": "rivers-edge-boatworks"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6169,
+  "name": "STUART SCOTSMAN",
+  "slug": "stuart-scotsman",
+  "logo": "logos/stuart-scotsman.svg",
+  "models": [
+    {
+      "id": 16307,
+      "name": "Stuart Scotsman",
+      "slug": "stuart-scotsman"
+    }
+  ]
+}

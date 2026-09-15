@@ -1,0 +1,18 @@
+{
+  "id": 1014,
+  "name": "BEYOND ROADS",
+  "slug": "beyond-roads",
+  "logo": "logos/beyond-roads.svg",
+  "models": [
+    {
+      "id": 25781,
+      "name": "Maverick BR1000",
+      "slug": "maverick-br1000"
+    },
+    {
+      "id": 25782,
+      "name": "Maverick BR2000",
+      "slug": "maverick-br2000"
+    }
+  ]
+}

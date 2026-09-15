@@ -1,0 +1,18 @@
+{
+  "id": 8057,
+  "name": "SPECIALTY WELDING",
+  "slug": "specialty-welding",
+  "logo": "logos/specialty-welding.svg",
+  "models": [
+    {
+      "id": 19304,
+      "name": "SOUTHERN SPECIALTY WELDING",
+      "slug": "southern-specialty-welding"
+    },
+    {
+      "id": 21513,
+      "name": "SPECIALTY WELDING TRAILER",
+      "slug": "specialty-welding-trailer"
+    }
+  ]
+}

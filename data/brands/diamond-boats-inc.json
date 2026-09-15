@@ -1,0 +1,18 @@
+{
+  "id": 6114,
+  "name": "DIAMOND BOATS INC",
+  "slug": "diamond-boats-inc",
+  "logo": "logos/diamond-boats-inc.svg",
+  "models": [
+    {
+      "id": 16228,
+      "name": "CG600",
+      "slug": "cg600"
+    },
+    {
+      "id": 16229,
+      "name": "TG1100",
+      "slug": "tg1100"
+    }
+  ]
+}

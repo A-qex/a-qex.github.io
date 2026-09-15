@@ -1,0 +1,248 @@
+{
+  "id": 5322,
+  "name": "VALLEY",
+  "slug": "valley",
+  "logo": "logos/valley.svg",
+  "models": [
+    {
+      "id": 3925,
+      "name": "Del Val",
+      "slug": "del-val"
+    },
+    {
+      "id": 4393,
+      "name": "Elk Valley",
+      "slug": "elk-valley"
+    },
+    {
+      "id": 4847,
+      "name": "GREEN VALLEY MANUFACTURING",
+      "slug": "green-valley-manufacturing"
+    },
+    {
+      "id": 6291,
+      "name": "HIDDEN VALLEY MFG, LLC",
+      "slug": "hidden-valley-mfg-llc"
+    },
+    {
+      "id": 6587,
+      "name": "Mohawk Valley Welding & Stainless Steel",
+      "slug": "mohawk-valley-welding-stainless-steel"
+    },
+    {
+      "id": 6805,
+      "name": "Pleasant Valley Teardrop Trailers",
+      "slug": "pleasant-valley-teardrop-trailers"
+    },
+    {
+      "id": 6830,
+      "name": "South Valley Manufacturing",
+      "slug": "south-valley-manufacturing"
+    },
+    {
+      "id": 7871,
+      "name": "TREAD WAREHOUSE, INC",
+      "slug": "tread-warehouse-inc"
+    },
+    {
+      "id": 8291,
+      "name": "Valley Farm Industries",
+      "slug": "valley-farm-industries"
+    },
+    {
+      "id": 8292,
+      "name": "Valley Vessel Fabric",
+      "slug": "valley-vessel-fabric"
+    },
+    {
+      "id": 9056,
+      "name": "Legend Valley Products / O'Brien MFG",
+      "slug": "legend-valley-products-o-brien-mfg"
+    },
+    {
+      "id": 9254,
+      "name": "Valley View Custom Trailer Manufacturers",
+      "slug": "valley-view-custom-trailer-manufacturers"
+    },
+    {
+      "id": 9812,
+      "name": "Victor Valley Steel Fabricators LLC",
+      "slug": "victor-valley-steel-fabricators-llc"
+    },
+    {
+      "id": 10038,
+      "name": "Valley",
+      "slug": "valley"
+    },
+    {
+      "id": 10612,
+      "name": "Happy Valley Campers",
+      "slug": "happy-valley-campers"
+    },
+    {
+      "id": 11976,
+      "name": "River Valley Trailer LLC",
+      "slug": "river-valley-trailer-llc"
+    },
+    {
+      "id": 12280,
+      "name": "Pleasant Valley Homes, Inc.",
+      "slug": "pleasant-valley-homes-inc"
+    },
+    {
+      "id": 13615,
+      "name": "Valley",
+      "slug": "valley"
+    },
+    {
+      "id": 18476,
+      "name": "VALLEY TRAILER MFG INC",
+      "slug": "valley-trailer-mfg-inc"
+    },
+    {
+      "id": 18829,
+      "name": "VALLEY MANUFACTURING, INC",
+      "slug": "valley-manufacturing-inc"
+    },
+    {
+      "id": 18998,
+      "name": "NORTH VALLEY INDUSTRIES, INC",
+      "slug": "north-valley-industries-inc"
+    },
+    {
+      "id": 19313,
+      "name": "MINNESOTA VALLEY ENGINEERING, INC",
+      "slug": "minnesota-valley-engineering-inc"
+    },
+    {
+      "id": 19569,
+      "name": "RIVER VALLEY SALES",
+      "slug": "river-valley-sales"
+    },
+    {
+      "id": 19678,
+      "name": "Lubrication Trailer",
+      "slug": "lubrication-trailer"
+    },
+    {
+      "id": 19691,
+      "name": "VALLEY WELDING & EQUIPMENT, INC",
+      "slug": "valley-welding-equipment-inc"
+    },
+    {
+      "id": 19781,
+      "name": "Victor Valley Trailers",
+      "slug": "victor-valley-trailers"
+    },
+    {
+      "id": 19831,
+      "name": "Pleasant Valley Trailers, Inc.",
+      "slug": "pleasant-valley-trailers-inc"
+    },
+    {
+      "id": 21833,
+      "name": "Fox Valley Metal Tech, Inc  Trailer",
+      "slug": "fox-valley-metal-tech-inc-trailer"
+    },
+    {
+      "id": 21897,
+      "name": "Hunting Stand",
+      "slug": "hunting-stand"
+    },
+    {
+      "id": 22760,
+      "name": "Valley Truck Truckbeds & Repair",
+      "slug": "valley-truck-truckbeds-repair"
+    },
+    {
+      "id": 23407,
+      "name": "Valley Welding & Repair",
+      "slug": "valley-welding-repair"
+    },
+    {
+      "id": 23648,
+      "name": "Valley Trailer Mfg. Custom Built Trailers",
+      "slug": "valley-trailer-mfg-custom-built-trailers"
+    },
+    {
+      "id": 26497,
+      "name": "Valley Manufacturing LLC",
+      "slug": "valley-manufacturing-llc"
+    },
+    {
+      "id": 28597,
+      "name": "VALLEY STEEL WORKS",
+      "slug": "valley-steel-works"
+    },
+    {
+      "id": 28783,
+      "name": "FOX VALLEY",
+      "slug": "fox-valley"
+    },
+    {
+      "id": 30503,
+      "name": "TAB",
+      "slug": "tab"
+    },
+    {
+      "id": 30504,
+      "name": "TAG",
+      "slug": "tag"
+    },
+    {
+      "id": 30505,
+      "name": "Barefoot",
+      "slug": "barefoot"
+    },
+    {
+      "id": 30506,
+      "name": "AVIA",
+      "slug": "avia"
+    },
+    {
+      "id": 30507,
+      "name": "TADA",
+      "slug": "tada"
+    },
+    {
+      "id": 30508,
+      "name": "510",
+      "slug": "510"
+    },
+    {
+      "id": 30509,
+      "name": "Ultimate Camper",
+      "slug": "ultimate-camper"
+    },
+    {
+      "id": 31126,
+      "name": "WEST VALLEY MANUFACTURING",
+      "slug": "west-valley-manufacturing"
+    },
+    {
+      "id": 33000,
+      "name": "Metal Valley MFG",
+      "slug": "metal-valley-mfg"
+    },
+    {
+      "id": 33670,
+      "name": "ValleyBilt",
+      "slug": "valleybilt"
+    },
+    {
+      "id": 33869,
+      "name": "Hidden Valley",
+      "slug": "hidden-valley"
+    },
+    {
+      "id": 37379,
+      "name": "Deer Valley Homebuilders",
+      "slug": "deer-valley-homebuilders"
+    },
+    {
+      "id": 37997,
+      "name": "Rapid Deployables",
+      "slug": "rapid-deployables"
+    }
+  ]
+}

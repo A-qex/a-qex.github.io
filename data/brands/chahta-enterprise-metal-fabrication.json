@@ -1,0 +1,13 @@
+{
+  "id": 1773,
+  "name": "CHAHTA ENTERPRISE METAL FABRICATION",
+  "slug": "chahta-enterprise-metal-fabrication",
+  "logo": "logos/chahta-enterprise-metal-fabrication.svg",
+  "models": [
+    {
+      "id": 5208,
+      "name": "Chahta Enterprise Metal Fabrication",
+      "slug": "chahta-enterprise-metal-fabrication"
+    }
+  ]
+}

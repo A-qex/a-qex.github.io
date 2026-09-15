@@ -1,0 +1,13 @@
+{
+  "id": 5252,
+  "name": "TMS, INC",
+  "slug": "tms-inc",
+  "logo": "logos/tms-inc.svg",
+  "models": [
+    {
+      "id": 13318,
+      "name": "TMS, Inc",
+      "slug": "tms-inc"
+    }
+  ]
+}

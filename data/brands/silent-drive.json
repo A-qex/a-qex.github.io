@@ -1,0 +1,13 @@
+{
+  "id": 3594,
+  "name": "SILENT DRIVE",
+  "slug": "silent-drive",
+  "logo": "logos/silent-drive.svg",
+  "models": [
+    {
+      "id": 7976,
+      "name": "SILENT DRIVE",
+      "slug": "silent-drive"
+    }
+  ]
+}

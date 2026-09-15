@@ -1,0 +1,53 @@
+{
+  "id": 5896,
+  "name": "UNITED MOTORS",
+  "slug": "united-motors",
+  "logo": "logos/united-motors.svg",
+  "models": [
+    {
+      "id": 15356,
+      "name": "City",
+      "slug": "city"
+    },
+    {
+      "id": 15357,
+      "name": "Easy Rider",
+      "slug": "easy-rider"
+    },
+    {
+      "id": 15358,
+      "name": "4U",
+      "slug": "4u"
+    },
+    {
+      "id": 15359,
+      "name": "Rough Rider",
+      "slug": "rough-rider"
+    },
+    {
+      "id": 15360,
+      "name": "Street Rider",
+      "slug": "street-rider"
+    },
+    {
+      "id": 15361,
+      "name": "4UEV",
+      "slug": "4uev"
+    },
+    {
+      "id": 15362,
+      "name": "Wild West",
+      "slug": "wild-west"
+    },
+    {
+      "id": 16299,
+      "name": "On Road Motorcycle",
+      "slug": "on-road-motorcycle"
+    },
+    {
+      "id": 16300,
+      "name": "Scooter",
+      "slug": "scooter"
+    }
+  ]
+}

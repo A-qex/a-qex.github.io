@@ -1,0 +1,13 @@
+{
+  "id": 13572,
+  "name": "DFP",
+  "slug": "dfp",
+  "logo": "logos/dfp.svg",
+  "models": [
+    {
+      "id": 36117,
+      "name": "DFP",
+      "slug": "dfp"
+    }
+  ]
+}

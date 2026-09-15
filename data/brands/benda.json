@@ -1,0 +1,43 @@
+{
+  "id": 12709,
+  "name": "BENDA",
+  "slug": "benda",
+  "logo": "logos/benda.svg",
+  "models": [
+    {
+      "id": 33329,
+      "name": "Benda",
+      "slug": "benda"
+    },
+    {
+      "id": 36381,
+      "name": "Chinchilla, Napoleon Bob",
+      "slug": "chinchilla-napoleon-bob"
+    },
+    {
+      "id": 36393,
+      "name": "Chinchilla",
+      "slug": "chinchilla"
+    },
+    {
+      "id": 36394,
+      "name": "Napoleon Bob",
+      "slug": "napoleon-bob"
+    },
+    {
+      "id": 36395,
+      "name": "LFC",
+      "slug": "lfc"
+    },
+    {
+      "id": 36894,
+      "name": "Rock",
+      "slug": "rock"
+    },
+    {
+      "id": 38527,
+      "name": "Dark Flag",
+      "slug": "dark-flag"
+    }
+  ]
+}

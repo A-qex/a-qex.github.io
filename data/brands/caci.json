@@ -1,0 +1,28 @@
+{
+  "id": 12324,
+  "name": "CACI",
+  "slug": "caci",
+  "logo": "logos/caci.svg",
+  "models": [
+    {
+      "id": 4092,
+      "name": "Fabricacion y Comercializacion Pena",
+      "slug": "fabricacion-y-comercializacion-pena"
+    },
+    {
+      "id": 30608,
+      "name": "FABRICACIONES Y SERVICIOS DE MEXICO SA DE CV ( FASEMEX/ LIDDELL)",
+      "slug": "fabricaciones-y-servicios-de-mexico-sa-de-cv-fasemex-liddell"
+    },
+    {
+      "id": 32083,
+      "name": "CACI",
+      "slug": "caci"
+    },
+    {
+      "id": 37321,
+      "name": "FABRICACIONES Y SERVICIOS JUMAVI",
+      "slug": "fabricaciones-y-servicios-jumavi"
+    }
+  ]
+}

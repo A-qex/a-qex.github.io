@@ -1,0 +1,13 @@
+{
+  "id": 3731,
+  "name": "TOW ZONE TRAILER",
+  "slug": "tow-zone-trailer",
+  "logo": "logos/tow-zone-trailer.svg",
+  "models": [
+    {
+      "id": 8172,
+      "name": "Tow Zone Trailer",
+      "slug": "tow-zone-trailer"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 8727,
+  "name": "CARE IND",
+  "slug": "care-ind",
+  "logo": "logos/care-ind.svg",
+  "models": [
+    {
+      "id": 22792,
+      "name": "Single",
+      "slug": "single"
+    },
+    {
+      "id": 22793,
+      "name": "Slant",
+      "slug": "slant"
+    },
+    {
+      "id": 22794,
+      "name": "Double",
+      "slug": "double"
+    },
+    {
+      "id": 22795,
+      "name": "Care Ind",
+      "slug": "care-ind"
+    }
+  ]
+}

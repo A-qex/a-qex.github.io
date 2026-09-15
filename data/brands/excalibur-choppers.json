@@ -1,0 +1,13 @@
+{
+  "id": 882,
+  "name": "EXCALIBUR CHOPPERS",
+  "slug": "excalibur-choppers",
+  "logo": "logos/excalibur-choppers.svg",
+  "models": [
+    {
+      "id": 4057,
+      "name": "Excalibur Choppers",
+      "slug": "excalibur-choppers"
+    }
+  ]
+}

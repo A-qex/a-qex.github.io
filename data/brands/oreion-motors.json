@@ -1,0 +1,13 @@
+{
+  "id": 2503,
+  "name": "OREION MOTORS",
+  "slug": "oreion-motors",
+  "logo": "logos/oreion-motors.svg",
+  "models": [
+    {
+      "id": 6327,
+      "name": "Oreion Motors",
+      "slug": "oreion-motors"
+    }
+  ]
+}

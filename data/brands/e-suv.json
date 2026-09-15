@@ -1,0 +1,28 @@
+{
+  "id": 4089,
+  "name": "E-SUV",
+  "slug": "e-suv",
+  "logo": "logos/e-suv.svg",
+  "models": [
+    {
+      "id": 8797,
+      "name": "Patriot",
+      "slug": "patriot"
+    },
+    {
+      "id": 8798,
+      "name": "C Line",
+      "slug": "c-line"
+    },
+    {
+      "id": 8799,
+      "name": "J Line",
+      "slug": "j-line"
+    },
+    {
+      "id": 8800,
+      "name": "O Line",
+      "slug": "o-line"
+    }
+  ]
+}

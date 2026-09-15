@@ -1,0 +1,13 @@
+{
+  "id": 8288,
+  "name": "TEKSOL INC",
+  "slug": "teksol-inc",
+  "logo": "logos/teksol-inc.svg",
+  "models": [
+    {
+      "id": 22054,
+      "name": "Teksol Inc Trailer",
+      "slug": "teksol-inc-trailer"
+    }
+  ]
+}

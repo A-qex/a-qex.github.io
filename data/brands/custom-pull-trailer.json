@@ -1,0 +1,13 @@
+{
+  "id": 4022,
+  "name": "CUSTOM PULL TRAILER",
+  "slug": "custom-pull-trailer",
+  "logo": "logos/custom-pull-trailer.svg",
+  "models": [
+    {
+      "id": 8693,
+      "name": "Custom Pull Trailer",
+      "slug": "custom-pull-trailer"
+    }
+  ]
+}

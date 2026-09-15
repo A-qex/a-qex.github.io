@@ -1,0 +1,13 @@
+{
+  "id": 14113,
+  "name": "ROADHOUND",
+  "slug": "roadhound",
+  "logo": "logos/roadhound.svg",
+  "models": [
+    {
+      "id": 38003,
+      "name": "ROADHOUND",
+      "slug": "roadhound"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1153,
+  "name": "BIG W SALES",
+  "slug": "big-w-sales",
+  "logo": "logos/big-w-sales.svg",
+  "models": [
+    {
+      "id": 5626,
+      "name": "Big W Sales",
+      "slug": "big-w-sales"
+    }
+  ]
+}

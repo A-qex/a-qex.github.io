@@ -1,0 +1,18 @@
+{
+  "id": 1938,
+  "name": "PA INTERNATIONAL",
+  "slug": "pa-international",
+  "logo": "logos/pa-international.svg",
+  "models": [
+    {
+      "id": 4409,
+      "name": "Campa International",
+      "slug": "campa-international"
+    },
+    {
+      "id": 5469,
+      "name": "PA International",
+      "slug": "pa-international"
+    }
+  ]
+}

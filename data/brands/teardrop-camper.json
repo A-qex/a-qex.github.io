@@ -1,0 +1,13 @@
+{
+  "id": 1401,
+  "name": "TEARDROP CAMPER",
+  "slug": "teardrop-camper",
+  "logo": "logos/teardrop-camper.svg",
+  "models": [
+    {
+      "id": 4749,
+      "name": "Teardrop Camper",
+      "slug": "teardrop-camper"
+    }
+  ]
+}

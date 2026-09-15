@@ -1,0 +1,18 @@
+{
+  "id": 12696,
+  "name": "CONSTRUCTION HAULERS",
+  "slug": "construction-haulers",
+  "logo": "logos/construction-haulers.svg",
+  "models": [
+    {
+      "id": 33267,
+      "name": "Construction Haulers",
+      "slug": "construction-haulers"
+    },
+    {
+      "id": 37299,
+      "name": "Construction Haulers",
+      "slug": "construction-haulers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10524,
+  "name": "CARAPACE CAMPERS",
+  "slug": "carapace-campers",
+  "logo": "logos/carapace-campers.svg",
+  "models": [
+    {
+      "id": 27676,
+      "name": "Carapace Campers",
+      "slug": "carapace-campers"
+    }
+  ]
+}

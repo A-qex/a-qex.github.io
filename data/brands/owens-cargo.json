@@ -1,0 +1,13 @@
+{
+  "id": 2497,
+  "name": "OWENS CARGO",
+  "slug": "owens-cargo",
+  "logo": "logos/owens-cargo.svg",
+  "models": [
+    {
+      "id": 6319,
+      "name": "Owens Cargo",
+      "slug": "owens-cargo"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7887,
+  "name": "THE EGG RANCH OF OREGON",
+  "slug": "the-egg-ranch-of-oregon",
+  "logo": "logos/the-egg-ranch-of-oregon.svg",
+  "models": [
+    {
+      "id": 21131,
+      "name": "The Egg Ranch of Oregon Trailer",
+      "slug": "the-egg-ranch-of-oregon-trailer"
+    }
+  ]
+}

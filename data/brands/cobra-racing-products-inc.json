@@ -1,0 +1,13 @@
+{
+  "id": 8073,
+  "name": "COBRA RACING PRODUCTS INC",
+  "slug": "cobra-racing-products-inc",
+  "logo": "logos/cobra-racing-products-inc.svg",
+  "models": [
+    {
+      "id": 21548,
+      "name": "Cobra Racing Products Inc Trailer",
+      "slug": "cobra-racing-products-inc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": 789,
+  "name": "BEAST CUSTOM CYCLE",
+  "slug": "beast-custom-cycle",
+  "logo": "logos/beast-custom-cycle.svg",
+  "models": [
+    {
+      "id": 25796,
+      "name": "Chopper Hardtail",
+      "slug": "chopper-hardtail"
+    },
+    {
+      "id": 25797,
+      "name": "Chopper Softtail",
+      "slug": "chopper-softtail"
+    },
+    {
+      "id": 25798,
+      "name": "Chopper Swingarm",
+      "slug": "chopper-swingarm"
+    },
+    {
+      "id": 25799,
+      "name": "Chopper Four Link",
+      "slug": "chopper-four-link"
+    },
+    {
+      "id": 25800,
+      "name": "Pro-Street Hardtail",
+      "slug": "pro-street-hardtail"
+    },
+    {
+      "id": 25801,
+      "name": "Pro-Street Softtail",
+      "slug": "pro-street-softtail"
+    },
+    {
+      "id": 25802,
+      "name": "Pro-Street Swingarm",
+      "slug": "pro-street-swingarm"
+    },
+    {
+      "id": 25803,
+      "name": "Pro-Street Four Link",
+      "slug": "pro-street-four-link"
+    },
+    {
+      "id": 25804,
+      "name": "Stock Hardtail",
+      "slug": "stock-hardtail"
+    },
+    {
+      "id": 25805,
+      "name": "Stock Softtail",
+      "slug": "stock-softtail"
+    },
+    {
+      "id": 25806,
+      "name": "Stock Swingarm",
+      "slug": "stock-swingarm"
+    },
+    {
+      "id": 25807,
+      "name": "Stock Four Link",
+      "slug": "stock-four-link"
+    },
+    {
+      "id": 25808,
+      "name": "Bobber Hardtail",
+      "slug": "bobber-hardtail"
+    },
+    {
+      "id": 25809,
+      "name": "Bobber Softtail",
+      "slug": "bobber-softtail"
+    },
+    {
+      "id": 25810,
+      "name": "Bobber Swingarm",
+      "slug": "bobber-swingarm"
+    },
+    {
+      "id": 25811,
+      "name": "Bobber Four Link",
+      "slug": "bobber-four-link"
+    }
+  ]
+}

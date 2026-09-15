@@ -1,0 +1,28 @@
+{
+  "id": 5361,
+  "name": "ALTA",
+  "slug": "alta",
+  "logo": "logos/alta.svg",
+  "models": [
+    {
+      "id": 13745,
+      "name": "REDSHIFT",
+      "slug": "redshift"
+    },
+    {
+      "id": 18258,
+      "name": "ALTAMONT TECHNOLOGIES, INC",
+      "slug": "altamont-technologies-inc"
+    },
+    {
+      "id": 25170,
+      "name": "Malta Dynamics",
+      "slug": "malta-dynamics"
+    },
+    {
+      "id": 29296,
+      "name": "GIBRALTAR",
+      "slug": "gibraltar"
+    }
+  ]
+}

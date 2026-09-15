@@ -1,0 +1,13 @@
+{
+  "id": 2480,
+  "name": "ORANGE COUNTY CHOPPERS",
+  "slug": "orange-county-choppers",
+  "logo": "logos/orange-county-choppers.svg",
+  "models": [
+    {
+      "id": 6292,
+      "name": "Orange County Choppers",
+      "slug": "orange-county-choppers"
+    }
+  ]
+}

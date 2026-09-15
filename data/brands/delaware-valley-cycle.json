@@ -1,0 +1,13 @@
+{
+  "id": 757,
+  "name": "DELAWARE VALLEY CYCLE",
+  "slug": "delaware-valley-cycle",
+  "logo": "logos/delaware-valley-cycle.svg",
+  "models": [
+    {
+      "id": 3925,
+      "name": "Del Val",
+      "slug": "del-val"
+    }
+  ]
+}

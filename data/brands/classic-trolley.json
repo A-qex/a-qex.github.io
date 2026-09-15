@@ -1,0 +1,13 @@
+{
+  "id": 9723,
+  "name": "CLASSIC TROLLEY",
+  "slug": "classic-trolley",
+  "logo": "logos/classic-trolley.svg",
+  "models": [
+    {
+      "id": 24895,
+      "name": "Classic Trolley",
+      "slug": "classic-trolley"
+    }
+  ]
+}

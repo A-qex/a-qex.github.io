@@ -1,0 +1,53 @@
+{
+  "id": 1720,
+  "name": "CENTRAL FLORIDA CHOPPERS",
+  "slug": "central-florida-choppers",
+  "logo": "logos/central-florida-choppers.svg",
+  "models": [
+    {
+      "id": 5161,
+      "name": "Central Florida Choppers",
+      "slug": "central-florida-choppers"
+    },
+    {
+      "id": 6717,
+      "name": "Pure Attitude",
+      "slug": "pure-attitude"
+    },
+    {
+      "id": 6718,
+      "name": "Addiction",
+      "slug": "addiction"
+    },
+    {
+      "id": 6719,
+      "name": "Raptor",
+      "slug": "raptor"
+    },
+    {
+      "id": 6720,
+      "name": "Hard Time",
+      "slug": "hard-time"
+    },
+    {
+      "id": 6721,
+      "name": "Threesome",
+      "slug": "threesome"
+    },
+    {
+      "id": 6722,
+      "name": "Heart Breaker",
+      "slug": "heart-breaker"
+    },
+    {
+      "id": 6723,
+      "name": "Bagger Envy",
+      "slug": "bagger-envy"
+    },
+    {
+      "id": 6724,
+      "name": "Bagger Affliction",
+      "slug": "bagger-affliction"
+    }
+  ]
+}

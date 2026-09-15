@@ -1,0 +1,38 @@
+{
+  "id": 506,
+  "name": "OPTIMA",
+  "slug": "optima",
+  "logo": "logos/optima.svg",
+  "models": [
+    {
+      "id": 2094,
+      "name": "Streetcar",
+      "slug": "streetcar"
+    },
+    {
+      "id": 2095,
+      "name": "Low Floor Bus",
+      "slug": "low-floor-bus"
+    },
+    {
+      "id": 28210,
+      "name": "AH-28D",
+      "slug": "ah-28d"
+    },
+    {
+      "id": 28214,
+      "name": "Opus29D",
+      "slug": "opus29d"
+    },
+    {
+      "id": 28215,
+      "name": "Opus34D",
+      "slug": "opus34d"
+    },
+    {
+      "id": 28220,
+      "name": "Opus32D",
+      "slug": "opus32d"
+    }
+  ]
+}

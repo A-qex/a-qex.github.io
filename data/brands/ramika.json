@@ -1,0 +1,13 @@
+{
+  "id": 5883,
+  "name": "RAMIKA",
+  "slug": "ramika",
+  "logo": "logos/ramika.svg",
+  "models": [
+    {
+      "id": 15330,
+      "name": "Ramika Industries Trailer",
+      "slug": "ramika-industries-trailer"
+    }
+  ]
+}

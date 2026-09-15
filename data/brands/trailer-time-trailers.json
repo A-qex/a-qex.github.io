@@ -1,0 +1,13 @@
+{
+  "id": 6631,
+  "name": "TRAILER TIME TRAILERS",
+  "slug": "trailer-time-trailers",
+  "logo": "logos/trailer-time-trailers.svg",
+  "models": [
+    {
+      "id": 17994,
+      "name": "Trailer Time Trailers",
+      "slug": "trailer-time-trailers"
+    }
+  ]
+}

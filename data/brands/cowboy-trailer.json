@@ -1,0 +1,18 @@
+{
+  "id": 702,
+  "name": "COWBOY TRAILER",
+  "slug": "cowboy-trailer",
+  "logo": "logos/cowboy-trailer.svg",
+  "models": [
+    {
+      "id": 3830,
+      "name": "Cowboy Trailer",
+      "slug": "cowboy-trailer"
+    },
+    {
+      "id": 19657,
+      "name": "Cowboy Trailers",
+      "slug": "cowboy-trailers"
+    }
+  ]
+}

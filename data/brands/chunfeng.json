@@ -1,0 +1,28 @@
+{
+  "id": 1540,
+  "name": "CHUNFENG",
+  "slug": "chunfeng",
+  "logo": "logos/chunfeng.svg",
+  "models": [
+    {
+      "id": 4951,
+      "name": "Chunfeng Scooter",
+      "slug": "chunfeng-scooter"
+    },
+    {
+      "id": 30831,
+      "name": "Chunfeng ATV",
+      "slug": "chunfeng-atv"
+    },
+    {
+      "id": 30832,
+      "name": "Chunfeng On Road Motorcycle",
+      "slug": "chunfeng-on-road-motorcycle"
+    },
+    {
+      "id": 30833,
+      "name": "Chunfeng Off Road Motorcycle",
+      "slug": "chunfeng-off-road-motorcycle"
+    }
+  ]
+}

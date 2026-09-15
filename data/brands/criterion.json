@@ -1,0 +1,18 @@
+{
+  "id": 10158,
+  "name": "CRITERION",
+  "slug": "criterion",
+  "logo": "logos/criterion.svg",
+  "models": [
+    {
+      "id": 24742,
+      "name": "Criterion Trailers LLC",
+      "slug": "criterion-trailers-llc"
+    },
+    {
+      "id": 26301,
+      "name": "Criterion",
+      "slug": "criterion"
+    }
+  ]
+}

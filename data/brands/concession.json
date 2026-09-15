@@ -1,0 +1,103 @@
+{
+  "id": 9215,
+  "name": "CONCESSION",
+  "slug": "concession",
+  "logo": "logos/concession.svg",
+  "models": [
+    {
+      "id": 6548,
+      "name": "Pearson and Pearson Chasony Concession",
+      "slug": "pearson-and-pearson-chasony-concession"
+    },
+    {
+      "id": 6628,
+      "name": "Quality Concession Trailers",
+      "slug": "quality-concession-trailers"
+    },
+    {
+      "id": 8152,
+      "name": "Upstate Concessions",
+      "slug": "upstate-concessions"
+    },
+    {
+      "id": 9987,
+      "name": "Custom Concessions, LLC",
+      "slug": "custom-concessions-llc"
+    },
+    {
+      "id": 10575,
+      "name": "Forever Concession Trailers LLC",
+      "slug": "forever-concession-trailers-llc"
+    },
+    {
+      "id": 23120,
+      "name": "B & S Concession",
+      "slug": "b-s-concession"
+    },
+    {
+      "id": 23281,
+      "name": "California's Custom Concession Trailers",
+      "slug": "california-s-custom-concession-trailers"
+    },
+    {
+      "id": 23450,
+      "name": "Concession",
+      "slug": "concession"
+    },
+    {
+      "id": 23759,
+      "name": "MC Concession Trailers",
+      "slug": "mc-concession-trailers"
+    },
+    {
+      "id": 24961,
+      "name": "Concession Corp.",
+      "slug": "concession-corp"
+    },
+    {
+      "id": 25178,
+      "name": "New Millennium Builders/Curbside Concessions",
+      "slug": "new-millennium-builders-curbside-concessions"
+    },
+    {
+      "id": 28755,
+      "name": "CALIFORNIA CONCESSION INNOVATIONS",
+      "slug": "california-concession-innovations"
+    },
+    {
+      "id": 29332,
+      "name": "DESIGN SOLUTION CONCESSION INC.",
+      "slug": "design-solution-concession-inc"
+    },
+    {
+      "id": 30231,
+      "name": "California Custom Concession Trailers LLC",
+      "slug": "california-custom-concession-trailers-llc"
+    },
+    {
+      "id": 31873,
+      "name": "BOKI CONCESSION TRAILERS",
+      "slug": "boki-concession-trailers"
+    },
+    {
+      "id": 31943,
+      "name": "Express Concession Trailers",
+      "slug": "express-concession-trailers"
+    },
+    {
+      "id": 34572,
+      "name": "Midwest Concession Trailers",
+      "slug": "midwest-concession-trailers"
+    },
+    {
+      "id": 36595,
+      "name": "Cali Concession Trailers",
+      "slug": "cali-concession-trailers"
+    },
+    {
+      "id": 37623,
+      "name": "Delhi 15 Concession",
+      "slug": "delhi-15-concession"
+    }
+  ]
+}

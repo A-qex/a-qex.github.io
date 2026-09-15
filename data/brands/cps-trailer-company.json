@@ -1,0 +1,68 @@
+{
+  "id": 6277,
+  "name": "CPS TRAILER COMPANY",
+  "slug": "cps-trailer-company",
+  "logo": "logos/cps-trailer-company.svg",
+  "models": [
+    {
+      "id": 21203,
+      "name": "Bottom Dump Trailer",
+      "slug": "bottom-dump-trailer"
+    },
+    {
+      "id": 21204,
+      "name": "Flatbed Trailer",
+      "slug": "flatbed-trailer"
+    },
+    {
+      "id": 21205,
+      "name": "Grain Trailer",
+      "slug": "grain-trailer"
+    },
+    {
+      "id": 21206,
+      "name": "Van Trailer",
+      "slug": "van-trailer"
+    },
+    {
+      "id": 21207,
+      "name": "End Dump Trailer",
+      "slug": "end-dump-trailer"
+    },
+    {
+      "id": 21208,
+      "name": "Bumper Hitch Pup Trailer",
+      "slug": "bumper-hitch-pup-trailer"
+    },
+    {
+      "id": 21209,
+      "name": "Container Roll Off Trailer",
+      "slug": "container-roll-off-trailer"
+    },
+    {
+      "id": 21210,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 21211,
+      "name": "Hopper Trailer",
+      "slug": "hopper-trailer"
+    },
+    {
+      "id": 21212,
+      "name": "Drop Deck Trailer",
+      "slug": "drop-deck-trailer"
+    },
+    {
+      "id": 21213,
+      "name": "Gooseneck Trailer",
+      "slug": "gooseneck-trailer"
+    },
+    {
+      "id": 21214,
+      "name": "Bumper Hitch",
+      "slug": "bumper-hitch"
+    }
+  ]
+}

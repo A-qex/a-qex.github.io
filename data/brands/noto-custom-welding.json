@@ -1,0 +1,13 @@
+{
+  "id": 6258,
+  "name": "NOTO CUSTOM WELDING",
+  "slug": "noto-custom-welding",
+  "logo": "logos/noto-custom-welding.svg",
+  "models": [
+    {
+      "id": 17336,
+      "name": "NOTO CUSTOM WELDING",
+      "slug": "noto-custom-welding"
+    }
+  ]
+}

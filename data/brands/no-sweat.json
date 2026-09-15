@@ -1,0 +1,13 @@
+{
+  "id": 13104,
+  "name": "NO SWEAT",
+  "slug": "no-sweat",
+  "logo": "logos/no-sweat.svg",
+  "models": [
+    {
+      "id": 34751,
+      "name": "No Sweat",
+      "slug": "no-sweat"
+    }
+  ]
+}

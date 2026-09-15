@@ -1,0 +1,13 @@
+{
+  "id": 4058,
+  "name": "EQUIQUEST HORSE TRAILERS",
+  "slug": "equiquest-horse-trailers",
+  "logo": "logos/equiquest-horse-trailers.svg",
+  "models": [
+    {
+      "id": 8741,
+      "name": "Equiquest Horse Trailers, Inc.",
+      "slug": "equiquest-horse-trailers-inc"
+    }
+  ]
+}

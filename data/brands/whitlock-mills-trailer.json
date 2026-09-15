@@ -1,0 +1,13 @@
+{
+  "id": 7963,
+  "name": "WHITLOCK MILLS TRAILER",
+  "slug": "whitlock-mills-trailer",
+  "logo": "logos/whitlock-mills-trailer.svg",
+  "models": [
+    {
+      "id": 21269,
+      "name": "Rail Trailer",
+      "slug": "rail-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1204,
+  "name": "ENGINEERED MANUFACTURING",
+  "slug": "engineered-manufacturing",
+  "logo": "logos/engineered-manufacturing.svg",
+  "models": [
+    {
+      "id": 4531,
+      "name": "ENGINEERED MANUFACTURING",
+      "slug": "engineered-manufacturing"
+    }
+  ]
+}

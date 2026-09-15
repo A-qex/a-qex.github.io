@@ -1,0 +1,13 @@
+{
+  "id": 14029,
+  "name": "CAMPINAWE",
+  "slug": "campinawe",
+  "logo": "logos/campinawe.svg",
+  "models": [
+    {
+      "id": 37643,
+      "name": "Campinawe",
+      "slug": "campinawe"
+    }
+  ]
+}

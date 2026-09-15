@@ -1,0 +1,13 @@
+{
+  "id": 3736,
+  "name": "TOWERWORX",
+  "slug": "towerworx",
+  "logo": "logos/towerworx.svg",
+  "models": [
+    {
+      "id": 8178,
+      "name": "Towerworx",
+      "slug": "towerworx"
+    }
+  ]
+}

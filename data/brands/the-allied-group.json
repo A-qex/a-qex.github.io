@@ -1,0 +1,13 @@
+{
+  "id": 7106,
+  "name": "THE ALLIED GROUP",
+  "slug": "the-allied-group",
+  "logo": "logos/the-allied-group.svg",
+  "models": [
+    {
+      "id": 18937,
+      "name": "Allied Industrial Distributors Trailer",
+      "slug": "allied-industrial-distributors-trailer"
+    }
+  ]
+}

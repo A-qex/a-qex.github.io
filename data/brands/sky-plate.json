@@ -1,0 +1,13 @@
+{
+  "id": 14023,
+  "name": "SKY PLATE",
+  "slug": "sky-plate",
+  "logo": "logos/sky-plate.svg",
+  "models": [
+    {
+      "id": 37625,
+      "name": "Sky Plate",
+      "slug": "sky-plate"
+    }
+  ]
+}

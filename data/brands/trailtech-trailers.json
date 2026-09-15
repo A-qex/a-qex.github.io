@@ -1,0 +1,13 @@
+{
+  "id": 9452,
+  "name": "TRAILTECH TRAILERS",
+  "slug": "trailtech-trailers",
+  "logo": "logos/trailtech-trailers.svg",
+  "models": [
+    {
+      "id": 23715,
+      "name": "Trailtech Trailers",
+      "slug": "trailtech-trailers"
+    }
+  ]
+}

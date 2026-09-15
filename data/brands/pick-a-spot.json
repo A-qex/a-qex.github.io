@@ -1,0 +1,13 @@
+{
+  "id": 2759,
+  "name": "PICK A SPOT",
+  "slug": "pick-a-spot",
+  "logo": "logos/pick-a-spot.svg",
+  "models": [
+    {
+      "id": 6685,
+      "name": "Pick A Spot",
+      "slug": "pick-a-spot"
+    }
+  ]
+}

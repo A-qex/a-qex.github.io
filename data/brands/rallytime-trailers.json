@@ -1,0 +1,13 @@
+{
+  "id": 2832,
+  "name": "RALLYTIME TRAILERS",
+  "slug": "rallytime-trailers",
+  "logo": "logos/rallytime-trailers.svg",
+  "models": [
+    {
+      "id": 6776,
+      "name": "RallyTime Trailers",
+      "slug": "rallytime-trailers"
+    }
+  ]
+}

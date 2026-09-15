@@ -1,0 +1,13 @@
+{
+  "id": 7329,
+  "name": "CLACKAMAS BODY AND EQUIPMENT",
+  "slug": "clackamas-body-and-equipment",
+  "logo": "logos/clackamas-body-and-equipment.svg",
+  "models": [
+    {
+      "id": 19665,
+      "name": "Pup or Pony End Dump Trailer",
+      "slug": "pup-or-pony-end-dump-trailer"
+    }
+  ]
+}

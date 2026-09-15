@@ -1,0 +1,33 @@
+{
+  "id": 3587,
+  "name": "TRINITY FRAME & FAB",
+  "slug": "trinity-frame-fab",
+  "logo": "logos/trinity-frame-fab.svg",
+  "models": [
+    {
+      "id": 7965,
+      "name": "Replica",
+      "slug": "replica"
+    },
+    {
+      "id": 7966,
+      "name": "Faith",
+      "slug": "faith"
+    },
+    {
+      "id": 7967,
+      "name": "Protorype",
+      "slug": "protorype"
+    },
+    {
+      "id": 7968,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 7969,
+      "name": "Chopper",
+      "slug": "chopper"
+    }
+  ]
+}

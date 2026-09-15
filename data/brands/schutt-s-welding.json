@@ -1,0 +1,13 @@
+{
+  "id": 9226,
+  "name": "SCHUTT'S WELDING",
+  "slug": "schutt-s-welding",
+  "logo": "logos/schutt-s-welding.svg",
+  "models": [
+    {
+      "id": 23461,
+      "name": "Schutt's Welding",
+      "slug": "schutt-s-welding"
+    }
+  ]
+}

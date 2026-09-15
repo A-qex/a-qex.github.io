@@ -1,0 +1,18 @@
+{
+  "id": 8440,
+  "name": "COUNTY ROAD TRAILERS",
+  "slug": "county-road-trailers",
+  "logo": "logos/county-road-trailers.svg",
+  "models": [
+    {
+      "id": 10713,
+      "name": "County Road Trailers LLC",
+      "slug": "county-road-trailers-llc"
+    },
+    {
+      "id": 22370,
+      "name": "County Road Trailers",
+      "slug": "county-road-trailers"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 11567,
+  "name": "VICINITY",
+  "slug": "vicinity",
+  "logo": "logos/vicinity.svg",
+  "models": [
+    {
+      "id": 29867,
+      "name": "VICINITY",
+      "slug": "vicinity"
+    },
+    {
+      "id": 34710,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 34711,
+      "name": "Lightning",
+      "slug": "lightning"
+    }
+  ]
+}

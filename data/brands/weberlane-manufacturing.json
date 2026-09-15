@@ -1,0 +1,13 @@
+{
+  "id": 13717,
+  "name": "WEBERLANE MANUFACTURING",
+  "slug": "weberlane-manufacturing",
+  "logo": "logos/weberlane-manufacturing.svg",
+  "models": [
+    {
+      "id": 36626,
+      "name": "Weberlane Manufacturing",
+      "slug": "weberlane-manufacturing"
+    }
+  ]
+}

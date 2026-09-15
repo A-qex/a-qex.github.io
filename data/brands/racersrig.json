@@ -1,0 +1,13 @@
+{
+  "id": 9986,
+  "name": "RACERSRIG",
+  "slug": "racersrig",
+  "logo": "logos/racersrig.svg",
+  "models": [
+    {
+      "id": 25838,
+      "name": "RacersRig",
+      "slug": "racersrig"
+    }
+  ]
+}

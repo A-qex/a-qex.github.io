@@ -1,0 +1,13 @@
+{
+  "id": 3352,
+  "name": "THE GLASS HAND",
+  "slug": "the-glass-hand",
+  "logo": "logos/the-glass-hand.svg",
+  "models": [
+    {
+      "id": 7568,
+      "name": "The Glass Hand",
+      "slug": "the-glass-hand"
+    }
+  ]
+}

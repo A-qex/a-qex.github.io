@@ -1,0 +1,23 @@
+{
+  "id": 3924,
+  "name": "AMERICAN TRAILERS",
+  "slug": "american-trailers",
+  "logo": "logos/american-trailers.svg",
+  "models": [
+    {
+      "id": 8553,
+      "name": "American Trailers",
+      "slug": "american-trailers"
+    },
+    {
+      "id": 19593,
+      "name": "AMERICAN TRAILERS CO",
+      "slug": "american-trailers-co"
+    },
+    {
+      "id": 30162,
+      "name": "Making American Trailers",
+      "slug": "making-american-trailers"
+    }
+  ]
+}

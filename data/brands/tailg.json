@@ -1,0 +1,208 @@
+{
+  "id": 14144,
+  "name": "TAILG",
+  "slug": "tailg",
+  "logo": "logos/tailg.svg",
+  "models": [
+    {
+      "id": 6289,
+      "name": "Hester and Walton Tailgating Trailers",
+      "slug": "hester-and-walton-tailgating-trailers"
+    },
+    {
+      "id": 7309,
+      "name": "Tailgator Concepts",
+      "slug": "tailgator-concepts"
+    },
+    {
+      "id": 13297,
+      "name": "Tailgater Party Trailers",
+      "slug": "tailgater-party-trailers"
+    },
+    {
+      "id": 22173,
+      "name": "TailGator Trailers",
+      "slug": "tailgator-trailers"
+    },
+    {
+      "id": 22931,
+      "name": "Mobility Solutions LLC dba TailGator Trailers",
+      "slug": "mobility-solutions-llc-dba-tailgator-trailers"
+    },
+    {
+      "id": 24867,
+      "name": "Tailgate Pop Up, LLC",
+      "slug": "tailgate-pop-up-llc"
+    },
+    {
+      "id": 26171,
+      "name": "Tailgater Trailers",
+      "slug": "tailgater-trailers"
+    },
+    {
+      "id": 38123,
+      "name": "Design NO.1",
+      "slug": "design-no-1"
+    },
+    {
+      "id": 38124,
+      "name": "Design NO.2",
+      "slug": "design-no-2"
+    },
+    {
+      "id": 38125,
+      "name": "Design NO.3",
+      "slug": "design-no-3"
+    },
+    {
+      "id": 38126,
+      "name": "Design NO.4",
+      "slug": "design-no-4"
+    },
+    {
+      "id": 38127,
+      "name": "Design NO.5",
+      "slug": "design-no-5"
+    },
+    {
+      "id": 38128,
+      "name": "Design NO.6",
+      "slug": "design-no-6"
+    },
+    {
+      "id": 38129,
+      "name": "Design NO.7",
+      "slug": "design-no-7"
+    },
+    {
+      "id": 38130,
+      "name": "Design NO.8",
+      "slug": "design-no-8"
+    },
+    {
+      "id": 38131,
+      "name": "Design NO.9",
+      "slug": "design-no-9"
+    },
+    {
+      "id": 38132,
+      "name": "Design NO.10",
+      "slug": "design-no-10"
+    },
+    {
+      "id": 38133,
+      "name": "Design NO.11",
+      "slug": "design-no-11"
+    },
+    {
+      "id": 38134,
+      "name": "Design NO.12",
+      "slug": "design-no-12"
+    },
+    {
+      "id": 38135,
+      "name": "Design NO.13",
+      "slug": "design-no-13"
+    },
+    {
+      "id": 38136,
+      "name": "Design NO.14",
+      "slug": "design-no-14"
+    },
+    {
+      "id": 38137,
+      "name": "Design NO.15",
+      "slug": "design-no-15"
+    },
+    {
+      "id": 38138,
+      "name": "Design NO.16",
+      "slug": "design-no-16"
+    },
+    {
+      "id": 38139,
+      "name": "Design NO.17",
+      "slug": "design-no-17"
+    },
+    {
+      "id": 38140,
+      "name": "Design NO.18",
+      "slug": "design-no-18"
+    },
+    {
+      "id": 38141,
+      "name": "Design NO.19",
+      "slug": "design-no-19"
+    },
+    {
+      "id": 38142,
+      "name": "Design NO.20",
+      "slug": "design-no-20"
+    },
+    {
+      "id": 38143,
+      "name": "Design NO.21",
+      "slug": "design-no-21"
+    },
+    {
+      "id": 38144,
+      "name": "Design NO.22",
+      "slug": "design-no-22"
+    },
+    {
+      "id": 38145,
+      "name": "Design NO.23",
+      "slug": "design-no-23"
+    },
+    {
+      "id": 38146,
+      "name": "Design NO.24",
+      "slug": "design-no-24"
+    },
+    {
+      "id": 38147,
+      "name": "Design NO.25",
+      "slug": "design-no-25"
+    },
+    {
+      "id": 38148,
+      "name": "Design NO.26",
+      "slug": "design-no-26"
+    },
+    {
+      "id": 38149,
+      "name": "Design NO.27",
+      "slug": "design-no-27"
+    },
+    {
+      "id": 38150,
+      "name": "Design NO.28",
+      "slug": "design-no-28"
+    },
+    {
+      "id": 38151,
+      "name": "Design NO.29",
+      "slug": "design-no-29"
+    },
+    {
+      "id": 38152,
+      "name": "Design NO.30",
+      "slug": "design-no-30"
+    },
+    {
+      "id": 38153,
+      "name": "Design NO.31",
+      "slug": "design-no-31"
+    },
+    {
+      "id": 38154,
+      "name": "Design NO.32",
+      "slug": "design-no-32"
+    },
+    {
+      "id": 38155,
+      "name": "Design NO.33",
+      "slug": "design-no-33"
+    }
+  ]
+}

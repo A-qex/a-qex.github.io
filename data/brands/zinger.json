@@ -1,0 +1,18 @@
+{
+  "id": 11115,
+  "name": "ZINGER",
+  "slug": "zinger",
+  "logo": "logos/zinger.svg",
+  "models": [
+    {
+      "id": 27053,
+      "name": "21C",
+      "slug": "21c"
+    },
+    {
+      "id": 28949,
+      "name": "Zinger",
+      "slug": "zinger"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3785,
+  "name": "VALLEY FARM INDUSTRIES",
+  "slug": "valley-farm-industries",
+  "logo": "logos/valley-farm-industries.svg",
+  "models": [
+    {
+      "id": 8291,
+      "name": "Valley Farm Industries",
+      "slug": "valley-farm-industries"
+    }
+  ]
+}

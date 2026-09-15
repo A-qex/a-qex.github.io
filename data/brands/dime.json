@@ -1,0 +1,183 @@
+{
+  "id": 12388,
+  "name": "DIME",
+  "slug": "dime",
+  "logo": "logos/dime.svg",
+  "models": [
+    {
+      "id": 8207,
+      "name": "Southern Dimensions Group",
+      "slug": "southern-dimensions-group"
+    },
+    {
+      "id": 32308,
+      "name": "Wastow",
+      "slug": "wastow"
+    },
+    {
+      "id": 34236,
+      "name": "DP01",
+      "slug": "dp01"
+    },
+    {
+      "id": 34237,
+      "name": "DP03",
+      "slug": "dp03"
+    },
+    {
+      "id": 34238,
+      "name": "DME1",
+      "slug": "dme1"
+    },
+    {
+      "id": 34239,
+      "name": "DME3",
+      "slug": "dme3"
+    },
+    {
+      "id": 34240,
+      "name": "DT01",
+      "slug": "dt01"
+    },
+    {
+      "id": 34241,
+      "name": "DT03",
+      "slug": "dt03"
+    },
+    {
+      "id": 34242,
+      "name": "CN",
+      "slug": "cn"
+    },
+    {
+      "id": 34243,
+      "name": "DJ",
+      "slug": "dj"
+    },
+    {
+      "id": 34244,
+      "name": "DY",
+      "slug": "dy"
+    },
+    {
+      "id": 34245,
+      "name": "Z6",
+      "slug": "z6"
+    },
+    {
+      "id": 34246,
+      "name": "RZ",
+      "slug": "rz"
+    },
+    {
+      "id": 34247,
+      "name": "XJL",
+      "slug": "xjl"
+    },
+    {
+      "id": 34248,
+      "name": "XYZ",
+      "slug": "xyz"
+    },
+    {
+      "id": 34249,
+      "name": "D60",
+      "slug": "d60"
+    },
+    {
+      "id": 34250,
+      "name": "B35",
+      "slug": "b35"
+    },
+    {
+      "id": 34251,
+      "name": "B70",
+      "slug": "b70"
+    },
+    {
+      "id": 34252,
+      "name": "C55",
+      "slug": "c55"
+    },
+    {
+      "id": 34253,
+      "name": "B57",
+      "slug": "b57"
+    },
+    {
+      "id": 34254,
+      "name": "DJL",
+      "slug": "djl"
+    },
+    {
+      "id": 34255,
+      "name": "DMR3",
+      "slug": "dmr3"
+    },
+    {
+      "id": 34256,
+      "name": "DTPRO",
+      "slug": "dtpro"
+    },
+    {
+      "id": 34257,
+      "name": "DPPRO",
+      "slug": "dppro"
+    },
+    {
+      "id": 34258,
+      "name": "DMPRO",
+      "slug": "dmpro"
+    },
+    {
+      "id": 34259,
+      "name": "DM998",
+      "slug": "dm998"
+    },
+    {
+      "id": 34260,
+      "name": "H1",
+      "slug": "h1"
+    },
+    {
+      "id": 34261,
+      "name": "D35",
+      "slug": "d35"
+    },
+    {
+      "id": 34262,
+      "name": "DP11",
+      "slug": "dp11"
+    },
+    {
+      "id": 34263,
+      "name": "DP13",
+      "slug": "dp13"
+    },
+    {
+      "id": 34264,
+      "name": "DM21",
+      "slug": "dm21"
+    },
+    {
+      "id": 34265,
+      "name": "DM23",
+      "slug": "dm23"
+    },
+    {
+      "id": 34266,
+      "name": "LG",
+      "slug": "lg"
+    },
+    {
+      "id": 34267,
+      "name": "H8",
+      "slug": "h8"
+    },
+    {
+      "id": 34274,
+      "name": "DM99",
+      "slug": "dm99"
+    }
+  ]
+}

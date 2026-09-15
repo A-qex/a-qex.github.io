@@ -1,0 +1,18 @@
+{
+  "id": 12146,
+  "name": "SUMEC",
+  "slug": "sumec",
+  "logo": "logos/sumec.svg",
+  "models": [
+    {
+      "id": 31560,
+      "name": "Rocker",
+      "slug": "rocker"
+    },
+    {
+      "id": 31561,
+      "name": "Mod",
+      "slug": "mod"
+    }
+  ]
+}

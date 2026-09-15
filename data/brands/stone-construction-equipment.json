@@ -1,0 +1,13 @@
+{
+  "id": 7958,
+  "name": "STONE CONSTRUCTION EQUIPMENT",
+  "slug": "stone-construction-equipment",
+  "logo": "logos/stone-construction-equipment.svg",
+  "models": [
+    {
+      "id": 21263,
+      "name": "Stone Construction Equipment Trailer",
+      "slug": "stone-construction-equipment-trailer"
+    }
+  ]
+}

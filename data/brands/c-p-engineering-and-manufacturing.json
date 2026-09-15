@@ -1,0 +1,13 @@
+{
+  "id": 1114,
+  "name": "C & P ENGINEERING AND MANUFACTURING",
+  "slug": "c-p-engineering-and-manufacturing",
+  "logo": "logos/c-p-engineering-and-manufacturing.svg",
+  "models": [
+    {
+      "id": 4403,
+      "name": "C & P Engineering and Manufacturing",
+      "slug": "c-p-engineering-and-manufacturing"
+    }
+  ]
+}

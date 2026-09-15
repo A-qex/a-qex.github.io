@@ -1,0 +1,23 @@
+{
+  "id": 1432,
+  "name": "BLUE RIBBON CUSTOMS",
+  "slug": "blue-ribbon-customs",
+  "logo": "logos/blue-ribbon-customs.svg",
+  "models": [
+    {
+      "id": 26729,
+      "name": "BRC Rigid",
+      "slug": "brc-rigid"
+    },
+    {
+      "id": 26730,
+      "name": "BRC Chop",
+      "slug": "brc-chop"
+    },
+    {
+      "id": 26731,
+      "name": "BRC Old Skool",
+      "slug": "brc-old-skool"
+    }
+  ]
+}

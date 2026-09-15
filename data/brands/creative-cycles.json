@@ -1,0 +1,13 @@
+{
+  "id": 4010,
+  "name": "CREATIVE CYCLES",
+  "slug": "creative-cycles",
+  "logo": "logos/creative-cycles.svg",
+  "models": [
+    {
+      "id": 8679,
+      "name": "Creative Cycles",
+      "slug": "creative-cycles"
+    }
+  ]
+}

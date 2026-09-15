@@ -1,0 +1,13 @@
+{
+  "id": 11048,
+  "name": "UKANCAMP",
+  "slug": "ukancamp",
+  "logo": "logos/ukancamp.svg",
+  "models": [
+    {
+      "id": 28836,
+      "name": "UKANCAMP",
+      "slug": "ukancamp"
+    }
+  ]
+}

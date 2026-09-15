@@ -1,0 +1,13 @@
+{
+  "id": 11455,
+  "name": "VAZA TRAILERS",
+  "slug": "vaza-trailers",
+  "logo": "logos/vaza-trailers.svg",
+  "models": [
+    {
+      "id": 29638,
+      "name": "Vaza Trailers",
+      "slug": "vaza-trailers"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 10629,
+  "name": "ROADRUNNER",
+  "slug": "roadrunner",
+  "logo": "logos/roadrunner.svg",
+  "models": [
+    {
+      "id": 27971,
+      "name": "Roadrunner",
+      "slug": "roadrunner"
+    },
+    {
+      "id": 29549,
+      "name": "Roadrunner Trailers, LLC",
+      "slug": "roadrunner-trailers-llc"
+    },
+    {
+      "id": 36572,
+      "name": "Roadrunner Teardrops",
+      "slug": "roadrunner-teardrops"
+    }
+  ]
+}

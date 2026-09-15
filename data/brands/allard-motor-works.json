@@ -1,0 +1,13 @@
+{
+  "id": 11792,
+  "name": "ALLARD MOTOR WORKS",
+  "slug": "allard-motor-works",
+  "logo": "logos/allard-motor-works.svg",
+  "models": [
+    {
+      "id": 30467,
+      "name": "J2X",
+      "slug": "j2x"
+    }
+  ]
+}

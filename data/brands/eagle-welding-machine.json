@@ -1,0 +1,13 @@
+{
+  "id": 1264,
+  "name": "EAGLE WELDING & MACHINE",
+  "slug": "eagle-welding-machine",
+  "logo": "logos/eagle-welding-machine.svg",
+  "models": [
+    {
+      "id": 4587,
+      "name": "Eagle Welding & Machine",
+      "slug": "eagle-welding-machine"
+    }
+  ]
+}

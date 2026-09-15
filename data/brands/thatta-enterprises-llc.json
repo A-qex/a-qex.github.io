@@ -1,0 +1,13 @@
+{
+  "id": 8500,
+  "name": "THATTA ENTERPRISES LLC",
+  "slug": "thatta-enterprises-llc",
+  "logo": "logos/thatta-enterprises-llc.svg",
+  "models": [
+    {
+      "id": 22442,
+      "name": "Thatta Enterprises LLC Trailer",
+      "slug": "thatta-enterprises-llc-trailer"
+    }
+  ]
+}

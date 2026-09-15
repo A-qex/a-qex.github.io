@@ -1,0 +1,13 @@
+{
+  "id": 7617,
+  "name": "PATRIOT STEEL FABRICATION",
+  "slug": "patriot-steel-fabrication",
+  "logo": "logos/patriot-steel-fabrication.svg",
+  "models": [
+    {
+      "id": 20557,
+      "name": "Patriot Steel Fabrication",
+      "slug": "patriot-steel-fabrication"
+    }
+  ]
+}

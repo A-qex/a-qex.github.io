@@ -1,0 +1,13 @@
+{
+  "id": 1109,
+  "name": "CAM SUPERLINE",
+  "slug": "cam-superline",
+  "logo": "logos/cam-superline.svg",
+  "models": [
+    {
+      "id": 4398,
+      "name": "Cam Superline",
+      "slug": "cam-superline"
+    }
+  ]
+}

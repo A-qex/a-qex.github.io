@@ -1,0 +1,58 @@
+{
+  "id": 5997,
+  "name": "BAKER",
+  "slug": "baker",
+  "logo": "logos/baker.svg",
+  "models": [
+    {
+      "id": 5089,
+      "name": "Bakers Trailer",
+      "slug": "bakers-trailer"
+    },
+    {
+      "id": 6490,
+      "name": "Drift Boat",
+      "slug": "drift-boat"
+    },
+    {
+      "id": 6491,
+      "name": "Flat Bottom",
+      "slug": "flat-bottom"
+    },
+    {
+      "id": 6492,
+      "name": "V Bottom",
+      "slug": "v-bottom"
+    },
+    {
+      "id": 6493,
+      "name": "Motor Cycle",
+      "slug": "motor-cycle"
+    },
+    {
+      "id": 6680,
+      "name": "Kayak",
+      "slug": "kayak"
+    },
+    {
+      "id": 15744,
+      "name": "Baker Enterprise Trailer",
+      "slug": "baker-enterprise-trailer"
+    },
+    {
+      "id": 22947,
+      "name": "Fatcat",
+      "slug": "fatcat"
+    },
+    {
+      "id": 22948,
+      "name": "TomTom Tail",
+      "slug": "tomtom-tail"
+    },
+    {
+      "id": 22949,
+      "name": "Wild West",
+      "slug": "wild-west"
+    }
+  ]
+}

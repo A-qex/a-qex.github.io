@@ -1,0 +1,13 @@
+{
+  "id": 11690,
+  "name": "ALASKA SEA KING",
+  "slug": "alaska-sea-king",
+  "logo": "logos/alaska-sea-king.svg",
+  "models": [
+    {
+      "id": 30236,
+      "name": "ALASKA SEA KING",
+      "slug": "alaska-sea-king"
+    }
+  ]
+}

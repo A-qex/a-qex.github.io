@@ -1,0 +1,33 @@
+{
+  "id": 1180,
+  "name": "ART IN MOTION",
+  "slug": "art-in-motion",
+  "logo": "logos/art-in-motion.svg",
+  "models": [
+    {
+      "id": 4488,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 4489,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 4490,
+      "name": "Ladies",
+      "slug": "ladies"
+    },
+    {
+      "id": 4491,
+      "name": "Rat",
+      "slug": "rat"
+    },
+    {
+      "id": 35217,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

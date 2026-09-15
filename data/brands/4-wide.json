@@ -1,0 +1,13 @@
+{
+  "id": 12443,
+  "name": "4 WIDE",
+  "slug": "4-wide",
+  "logo": "logos/4-wide.svg",
+  "models": [
+    {
+      "id": 32402,
+      "name": "4 Wide",
+      "slug": "4-wide"
+    }
+  ]
+}

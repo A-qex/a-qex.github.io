@@ -1,0 +1,13 @@
+{
+  "id": 4013,
+  "name": "CROSLEY TRAILERS, INC",
+  "slug": "crosley-trailers-inc",
+  "logo": "logos/crosley-trailers-inc.svg",
+  "models": [
+    {
+      "id": 8682,
+      "name": "Crosley Trailers",
+      "slug": "crosley-trailers"
+    }
+  ]
+}

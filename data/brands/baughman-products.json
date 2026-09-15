@@ -1,0 +1,13 @@
+{
+  "id": 1780,
+  "name": "BAUGHMAN PRODUCTS",
+  "slug": "baughman-products",
+  "logo": "logos/baughman-products.svg",
+  "models": [
+    {
+      "id": 5218,
+      "name": "Baughman Products",
+      "slug": "baughman-products"
+    }
+  ]
+}

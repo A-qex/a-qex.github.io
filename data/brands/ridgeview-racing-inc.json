@@ -1,0 +1,13 @@
+{
+  "id": 6235,
+  "name": "RIDGEVIEW RACING INC",
+  "slug": "ridgeview-racing-inc",
+  "logo": "logos/ridgeview-racing-inc.svg",
+  "models": [
+    {
+      "id": 17302,
+      "name": "Ridgeview Racing Inc",
+      "slug": "ridgeview-racing-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11525,
+  "name": "PWRW",
+  "slug": "pwrw",
+  "logo": "logos/pwrw.svg",
+  "models": [
+    {
+      "id": 29782,
+      "name": "PWRW",
+      "slug": "pwrw"
+    }
+  ]
+}

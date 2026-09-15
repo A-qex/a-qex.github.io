@@ -1,0 +1,13 @@
+{
+  "id": 3878,
+  "name": "AIR RESPONDER",
+  "slug": "air-responder",
+  "logo": "logos/air-responder.svg",
+  "models": [
+    {
+      "id": 8466,
+      "name": "Air Responder",
+      "slug": "air-responder"
+    }
+  ]
+}

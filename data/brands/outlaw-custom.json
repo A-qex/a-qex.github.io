@@ -1,0 +1,13 @@
+{
+  "id": 2447,
+  "name": "OUTLAW CUSTOM",
+  "slug": "outlaw-custom",
+  "logo": "logos/outlaw-custom.svg",
+  "models": [
+    {
+      "id": 6249,
+      "name": "Outlaw Custom",
+      "slug": "outlaw-custom"
+    }
+  ]
+}

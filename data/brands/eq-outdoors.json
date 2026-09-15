@@ -1,0 +1,13 @@
+{
+  "id": 13554,
+  "name": "EQ OUTDOORS",
+  "slug": "eq-outdoors",
+  "logo": "logos/eq-outdoors.svg",
+  "models": [
+    {
+      "id": 36086,
+      "name": "EQ Outdoors",
+      "slug": "eq-outdoors"
+    }
+  ]
+}

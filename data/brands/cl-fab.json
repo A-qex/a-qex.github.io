@@ -1,0 +1,18 @@
+{
+  "id": 13063,
+  "name": "CL FAB",
+  "slug": "cl-fab",
+  "logo": "logos/cl-fab.svg",
+  "models": [
+    {
+      "id": 27089,
+      "name": "BCL Fabrication",
+      "slug": "bcl-fabrication"
+    },
+    {
+      "id": 34620,
+      "name": "CL FAB",
+      "slug": "cl-fab"
+    }
+  ]
+}

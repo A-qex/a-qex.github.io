@@ -1,0 +1,13 @@
+{
+  "id": 639,
+  "name": "CUSTOM CONCESSIONS TRAILERS",
+  "slug": "custom-concessions-trailers",
+  "logo": "logos/custom-concessions-trailers.svg",
+  "models": [
+    {
+      "id": 9987,
+      "name": "Custom Concessions, LLC",
+      "slug": "custom-concessions-llc"
+    }
+  ]
+}

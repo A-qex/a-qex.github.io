@@ -1,0 +1,38 @@
+{
+  "id": 10097,
+  "name": "SUNDOWNER",
+  "slug": "sundowner",
+  "logo": "logos/sundowner.svg",
+  "models": [
+    {
+      "id": 26078,
+      "name": "Sunlite",
+      "slug": "sunlite"
+    },
+    {
+      "id": 28415,
+      "name": "Steel",
+      "slug": "steel"
+    },
+    {
+      "id": 28416,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 28417,
+      "name": "ValueLite",
+      "slug": "valuelite"
+    },
+    {
+      "id": 28418,
+      "name": "Sunlite Living Quarters",
+      "slug": "sunlite-living-quarters"
+    },
+    {
+      "id": 28419,
+      "name": "ValueLite Living Quarters",
+      "slug": "valuelite-living-quarters"
+    }
+  ]
+}

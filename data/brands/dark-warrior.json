@@ -1,0 +1,108 @@
+{
+  "id": 750,
+  "name": "DARK WARRIOR",
+  "slug": "dark-warrior",
+  "logo": "logos/dark-warrior.svg",
+  "models": [
+    {
+      "id": 3905,
+      "name": "D1",
+      "slug": "d1"
+    },
+    {
+      "id": 3906,
+      "name": "D2",
+      "slug": "d2"
+    },
+    {
+      "id": 3907,
+      "name": "D3",
+      "slug": "d3"
+    },
+    {
+      "id": 3908,
+      "name": "D4",
+      "slug": "d4"
+    },
+    {
+      "id": 3909,
+      "name": "D5",
+      "slug": "d5"
+    },
+    {
+      "id": 3910,
+      "name": "D6",
+      "slug": "d6"
+    },
+    {
+      "id": 3911,
+      "name": "D7",
+      "slug": "d7"
+    },
+    {
+      "id": 3912,
+      "name": "D8",
+      "slug": "d8"
+    },
+    {
+      "id": 3913,
+      "name": "D9",
+      "slug": "d9"
+    },
+    {
+      "id": 3914,
+      "name": "D10",
+      "slug": "d10"
+    },
+    {
+      "id": 36369,
+      "name": "THUNDER 250",
+      "slug": "thunder-250"
+    },
+    {
+      "id": 36370,
+      "name": "X-DAX",
+      "slug": "x-dax"
+    },
+    {
+      "id": 36371,
+      "name": "DAXSTER",
+      "slug": "daxster"
+    },
+    {
+      "id": 36372,
+      "name": "BULMA#19",
+      "slug": "bulma-19"
+    },
+    {
+      "id": 36373,
+      "name": "TRAIL ONE",
+      "slug": "trail-one"
+    },
+    {
+      "id": 36374,
+      "name": "PISTA V4R+",
+      "slug": "pista-v4r"
+    },
+    {
+      "id": 36375,
+      "name": "STRADALE V4",
+      "slug": "stradale-v4"
+    },
+    {
+      "id": 36376,
+      "name": "PRO GORILLA",
+      "slug": "pro-gorilla"
+    },
+    {
+      "id": 36377,
+      "name": "TC-120",
+      "slug": "tc-120"
+    },
+    {
+      "id": 36378,
+      "name": "TRACKER NEO",
+      "slug": "tracker-neo"
+    }
+  ]
+}

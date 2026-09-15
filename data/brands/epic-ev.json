@@ -1,0 +1,28 @@
+{
+  "id": 13031,
+  "name": "EPIC EV",
+  "slug": "epic-ev",
+  "logo": "logos/epic-ev.svg",
+  "models": [
+    {
+      "id": 34316,
+      "name": "E20",
+      "slug": "e20"
+    },
+    {
+      "id": 34317,
+      "name": "E40",
+      "slug": "e40"
+    },
+    {
+      "id": 34318,
+      "name": "E60",
+      "slug": "e60"
+    },
+    {
+      "id": 34319,
+      "name": "E80",
+      "slug": "e80"
+    }
+  ]
+}

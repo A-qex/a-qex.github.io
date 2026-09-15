@@ -1,0 +1,23 @@
+{
+  "id": 4377,
+  "name": "SHANGHAI MEITIAN MOTORCYCLE COMPANY",
+  "slug": "shanghai-meitian-motorcycle-company",
+  "logo": "logos/shanghai-meitian-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 9182,
+      "name": "Shanghai Meitian Motorcycle Company., LTD.",
+      "slug": "shanghai-meitian-motorcycle-company-ltd"
+    },
+    {
+      "id": 16206,
+      "name": "MT800GK/GK-1/GK-2/GK-3",
+      "slug": "mt800gk-gk-1-gk-2-gk-3"
+    },
+    {
+      "id": 16207,
+      "name": "MT150(T-A/T-2/T-8D/T-3E/T-26/T-27/T-18B/T-29/T-21)(GK/GK-2/GK-3)/125(T-15/T-24/T-21)",
+      "slug": "mt150-t-a-t-2-t-8d-t-3e-t-26-t-27-t-18b-t-29-t-21-gk-gk-2-gk-3-125-t-15-t-24-t-21"
+    }
+  ]
+}

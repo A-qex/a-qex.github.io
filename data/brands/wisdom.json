@@ -1,0 +1,108 @@
+{
+  "id": 5978,
+  "name": "WISDOM",
+  "slug": "wisdom",
+  "logo": "logos/wisdom.svg",
+  "models": [
+    {
+      "id": 8465,
+      "name": "Wisdom Rides",
+      "slug": "wisdom-rides"
+    },
+    {
+      "id": 15686,
+      "name": "Astroliner",
+      "slug": "astroliner"
+    },
+    {
+      "id": 15687,
+      "name": "Boomerang",
+      "slug": "boomerang"
+    },
+    {
+      "id": 15688,
+      "name": "Clatterpillar",
+      "slug": "clatterpillar"
+    },
+    {
+      "id": 15689,
+      "name": "Go-Gator",
+      "slug": "go-gator"
+    },
+    {
+      "id": 15690,
+      "name": "Clown Around",
+      "slug": "clown-around"
+    },
+    {
+      "id": 15691,
+      "name": "Ferris Wheel",
+      "slug": "ferris-wheel"
+    },
+    {
+      "id": 15692,
+      "name": "Gravitron",
+      "slug": "gravitron"
+    },
+    {
+      "id": 15693,
+      "name": "Double Kid Ride",
+      "slug": "double-kid-ride"
+    },
+    {
+      "id": 15694,
+      "name": "Sooper Jet",
+      "slug": "sooper-jet"
+    },
+    {
+      "id": 15695,
+      "name": "Rock -O-Plane",
+      "slug": "rock-o-plane"
+    },
+    {
+      "id": 15696,
+      "name": "London Fog",
+      "slug": "london-fog"
+    },
+    {
+      "id": 15697,
+      "name": "Magic Carpet",
+      "slug": "magic-carpet"
+    },
+    {
+      "id": 15698,
+      "name": "Roll-O-Plane",
+      "slug": "roll-o-plane"
+    },
+    {
+      "id": 15699,
+      "name": "Merry-Go-Round",
+      "slug": "merry-go-round"
+    },
+    {
+      "id": 15700,
+      "name": "Raiders",
+      "slug": "raiders"
+    },
+    {
+      "id": 15701,
+      "name": "Sizzler",
+      "slug": "sizzler"
+    },
+    {
+      "id": 15702,
+      "name": "Sky Train",
+      "slug": "sky-train"
+    },
+    {
+      "id": 15703,
+      "name": "Tilt-A-Whirl",
+      "slug": "tilt-a-whirl"
+    },
+    {
+      "id": 15704,
+      "name": "Octopus",
+      "slug": "octopus"
+    }
+  ]
+}

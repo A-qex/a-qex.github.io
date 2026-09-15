@@ -1,0 +1,13 @@
+{
+  "id": 10839,
+  "name": "BI TRAILERS",
+  "slug": "bi-trailers",
+  "logo": "logos/bi-trailers.svg",
+  "models": [
+    {
+      "id": 28380,
+      "name": "BI Trailers",
+      "slug": "bi-trailers"
+    }
+  ]
+}

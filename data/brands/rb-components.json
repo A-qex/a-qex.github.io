@@ -1,0 +1,13 @@
+{
+  "id": 2923,
+  "name": "RB COMPONENTS",
+  "slug": "rb-components",
+  "logo": "logos/rb-components.svg",
+  "models": [
+    {
+      "id": 6876,
+      "name": "RB Components",
+      "slug": "rb-components"
+    }
+  ]
+}

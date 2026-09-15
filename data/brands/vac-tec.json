@@ -1,0 +1,13 @@
+{
+  "id": 9311,
+  "name": "VAC-TEC",
+  "slug": "vac-tec",
+  "logo": "logos/vac-tec.svg",
+  "models": [
+    {
+      "id": 23546,
+      "name": "Vac-Tec",
+      "slug": "vac-tec"
+    }
+  ]
+}

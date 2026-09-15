@@ -1,0 +1,73 @@
+{
+  "id": 1024,
+  "name": "CALIFORNIA SCOOTER",
+  "slug": "california-scooter",
+  "logo": "logos/california-scooter.svg",
+  "models": [
+    {
+      "id": 4288,
+      "name": "Classic 150 US",
+      "slug": "classic-150-us"
+    },
+    {
+      "id": 4289,
+      "name": "Vintage 150 US",
+      "slug": "vintage-150-us"
+    },
+    {
+      "id": 4290,
+      "name": "Greaser 150 US",
+      "slug": "greaser-150-us"
+    },
+    {
+      "id": 4291,
+      "name": "Babydoll 150 US",
+      "slug": "babydoll-150-us"
+    },
+    {
+      "id": 4292,
+      "name": "Custom 150 US",
+      "slug": "custom-150-us"
+    },
+    {
+      "id": 4297,
+      "name": "Military 150 US",
+      "slug": "military-150-us"
+    },
+    {
+      "id": 4298,
+      "name": "Classic 250 US",
+      "slug": "classic-250-us"
+    },
+    {
+      "id": 4299,
+      "name": "Greaser 250 US",
+      "slug": "greaser-250-us"
+    },
+    {
+      "id": 4301,
+      "name": "Babydoll 250 US",
+      "slug": "babydoll-250-us"
+    },
+    {
+      "id": 4302,
+      "name": "Custom 250 US",
+      "slug": "custom-250-us"
+    },
+    {
+      "id": 4304,
+      "name": "Military 250 US",
+      "slug": "military-250-us"
+    },
+    {
+      "id": 4305,
+      "name": "Thoroughbred",
+      "slug": "thoroughbred"
+    },
+    {
+      "id": 4306,
+      "name": "Delivery Cycle",
+      "slug": "delivery-cycle"
+    }
+  ]
+}

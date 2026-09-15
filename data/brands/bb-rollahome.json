@@ -1,0 +1,13 @@
+{
+  "id": 1794,
+  "name": "BB ROLLAHOME",
+  "slug": "bb-rollahome",
+  "logo": "logos/bb-rollahome.svg",
+  "models": [
+    {
+      "id": 5243,
+      "name": "BB Rollahome",
+      "slug": "bb-rollahome"
+    }
+  ]
+}

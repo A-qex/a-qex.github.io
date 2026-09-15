@@ -1,0 +1,28 @@
+{
+  "id": 3086,
+  "name": "SUNBEAM RENTALS",
+  "slug": "sunbeam-rentals",
+  "logo": "logos/sunbeam-rentals.svg",
+  "models": [
+    {
+      "id": 7108,
+      "name": "SolarLite Trailer",
+      "slug": "solarlite-trailer"
+    },
+    {
+      "id": 7109,
+      "name": "APU Trailer",
+      "slug": "apu-trailer"
+    },
+    {
+      "id": 7110,
+      "name": "Hybrid Solar/APU Trailer",
+      "slug": "hybrid-solar-apu-trailer"
+    },
+    {
+      "id": 7111,
+      "name": "UrbanLite Trailer",
+      "slug": "urbanlite-trailer"
+    }
+  ]
+}

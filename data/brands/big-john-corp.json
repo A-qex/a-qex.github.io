@@ -1,0 +1,23 @@
+{
+  "id": 13505,
+  "name": "BIG JOHN CORP",
+  "slug": "big-john-corp",
+  "logo": "logos/big-john-corp.svg",
+  "models": [
+    {
+      "id": 36008,
+      "name": "Trail Boss I",
+      "slug": "trail-boss-i"
+    },
+    {
+      "id": 36009,
+      "name": "Trail Boss II",
+      "slug": "trail-boss-ii"
+    },
+    {
+      "id": 36010,
+      "name": "E-Z Way",
+      "slug": "e-z-way"
+    }
+  ]
+}

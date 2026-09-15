@@ -1,0 +1,13 @@
+{
+  "id": 11709,
+  "name": "CUSTOM FOOD",
+  "slug": "custom-food",
+  "logo": "logos/custom-food.svg",
+  "models": [
+    {
+      "id": 30276,
+      "name": "Custom Food",
+      "slug": "custom-food"
+    }
+  ]
+}

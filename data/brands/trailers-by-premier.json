@@ -1,0 +1,13 @@
+{
+  "id": 10641,
+  "name": "TRAILERS BY PREMIER",
+  "slug": "trailers-by-premier",
+  "logo": "logos/trailers-by-premier.svg",
+  "models": [
+    {
+      "id": 27988,
+      "name": "Trailers by Premier",
+      "slug": "trailers-by-premier"
+    }
+  ]
+}

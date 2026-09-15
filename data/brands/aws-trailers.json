@@ -1,0 +1,13 @@
+{
+  "id": 11928,
+  "name": "AWS TRAILERS",
+  "slug": "aws-trailers",
+  "logo": "logos/aws-trailers.svg",
+  "models": [
+    {
+      "id": 30786,
+      "name": "AWS Trailers",
+      "slug": "aws-trailers"
+    }
+  ]
+}

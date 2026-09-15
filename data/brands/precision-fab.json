@@ -1,0 +1,23 @@
+{
+  "id": 10474,
+  "name": "PRECISION FAB",
+  "slug": "precision-fab",
+  "logo": "logos/precision-fab.svg",
+  "models": [
+    {
+      "id": 18351,
+      "name": "PRECISION FABRICATING & CLEANING",
+      "slug": "precision-fabricating-cleaning"
+    },
+    {
+      "id": 27588,
+      "name": "Precision Fab",
+      "slug": "precision-fab"
+    },
+    {
+      "id": 28344,
+      "name": "PRECISION FABRICATING",
+      "slug": "precision-fabricating"
+    }
+  ]
+}

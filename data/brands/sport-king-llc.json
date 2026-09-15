@@ -1,0 +1,13 @@
+{
+  "id": 7365,
+  "name": "SPORT KING LLC",
+  "slug": "sport-king-llc",
+  "logo": "logos/sport-king-llc.svg",
+  "models": [
+    {
+      "id": 19725,
+      "name": "Dinette",
+      "slug": "dinette"
+    }
+  ]
+}

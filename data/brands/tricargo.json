@@ -1,0 +1,13 @@
+{
+  "id": 13434,
+  "name": "TRICARGO",
+  "slug": "tricargo",
+  "logo": "logos/tricargo.svg",
+  "models": [
+    {
+      "id": 35658,
+      "name": "Tricargo",
+      "slug": "tricargo"
+    }
+  ]
+}

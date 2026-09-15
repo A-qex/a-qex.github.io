@@ -1,0 +1,13 @@
+{
+  "id": 5775,
+  "name": "RACE TECH",
+  "slug": "race-tech",
+  "logo": "logos/race-tech.svg",
+  "models": [
+    {
+      "id": 15130,
+      "name": "Race Tech Trailers",
+      "slug": "race-tech-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3182,
+  "name": "ROCKY MOUNTAIN WELDING & FABRICATING",
+  "slug": "rocky-mountain-welding-fabricating",
+  "logo": "logos/rocky-mountain-welding-fabricating.svg",
+  "models": [
+    {
+      "id": 7283,
+      "name": "Rocky Mountain Welding & Fabricating Inc.",
+      "slug": "rocky-mountain-welding-fabricating-inc"
+    }
+  ]
+}

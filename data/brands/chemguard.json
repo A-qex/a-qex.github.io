@@ -1,0 +1,13 @@
+{
+  "id": 6468,
+  "name": "CHEMGUARD",
+  "slug": "chemguard",
+  "logo": "logos/chemguard.svg",
+  "models": [
+    {
+      "id": 17771,
+      "name": "CHEMGUARD",
+      "slug": "chemguard"
+    }
+  ]
+}

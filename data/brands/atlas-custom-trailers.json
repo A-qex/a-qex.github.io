@@ -1,0 +1,13 @@
+{
+  "id": 1239,
+  "name": "ATLAS CUSTOM TRAILERS",
+  "slug": "atlas-custom-trailers",
+  "logo": "logos/atlas-custom-trailers.svg",
+  "models": [
+    {
+      "id": 4565,
+      "name": "Atlas Custom Trailers",
+      "slug": "atlas-custom-trailers"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": 13641,
+  "name": "ROG",
+  "slug": "rog",
+  "logo": "logos/rog.svg",
+  "models": [
+    {
+      "id": 3004,
+      "name": "Rocket Rogers Victory Old 97 Choppers",
+      "slug": "rocket-rogers-victory-old-97-choppers"
+    },
+    {
+      "id": 4007,
+      "name": "Progressive Products",
+      "slug": "progressive-products"
+    },
+    {
+      "id": 6361,
+      "name": "Progressive Trailers",
+      "slug": "progressive-trailers"
+    },
+    {
+      "id": 7224,
+      "name": "Progress Solar Solutions",
+      "slug": "progress-solar-solutions"
+    },
+    {
+      "id": 7287,
+      "name": "Roger King dba Myers Welding",
+      "slug": "roger-king-dba-myers-welding"
+    },
+    {
+      "id": 9111,
+      "name": "PROGRESSIVE DESIGNS",
+      "slug": "progressive-designs"
+    },
+    {
+      "id": 15605,
+      "name": "Hydroglide Trailer",
+      "slug": "hydroglide-trailer"
+    },
+    {
+      "id": 17688,
+      "name": "Progress Tank",
+      "slug": "progress-tank"
+    },
+    {
+      "id": 18819,
+      "name": "NEW PROGRESS INCORPORATED",
+      "slug": "new-progress-incorporated"
+    },
+    {
+      "id": 19736,
+      "name": "Aeroglas Trailer",
+      "slug": "aeroglas-trailer"
+    },
+    {
+      "id": 20513,
+      "name": "ROGUE CHOPPERS",
+      "slug": "rogue-choppers"
+    },
+    {
+      "id": 22908,
+      "name": "Rogue Industries, Inc.",
+      "slug": "rogue-industries-inc"
+    },
+    {
+      "id": 25208,
+      "name": "Progressive Trailers Inc.",
+      "slug": "progressive-trailers-inc"
+    },
+    {
+      "id": 26859,
+      "name": "ROGERS",
+      "slug": "rogers"
+    },
+    {
+      "id": 27776,
+      "name": "Rogue",
+      "slug": "rogue"
+    },
+    {
+      "id": 28754,
+      "name": "FROG",
+      "slug": "frog"
+    },
+    {
+      "id": 30566,
+      "name": "Rog/Venu",
+      "slug": "rog-venu"
+    },
+    {
+      "id": 34769,
+      "name": "ROGERS WELDING",
+      "slug": "rogers-welding"
+    },
+    {
+      "id": 35259,
+      "name": "Rogue",
+      "slug": "rogue"
+    },
+    {
+      "id": 36398,
+      "name": "Rog",
+      "slug": "rog"
+    },
+    {
+      "id": 38040,
+      "name": "Rogue Carts",
+      "slug": "rogue-carts"
+    }
+  ]
+}

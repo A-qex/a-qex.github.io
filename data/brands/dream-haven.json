@@ -1,0 +1,13 @@
+{
+  "id": 12753,
+  "name": "DREAM HAVEN",
+  "slug": "dream-haven",
+  "logo": "logos/dream-haven.svg",
+  "models": [
+    {
+      "id": 33582,
+      "name": "Dream Haven",
+      "slug": "dream-haven"
+    }
+  ]
+}

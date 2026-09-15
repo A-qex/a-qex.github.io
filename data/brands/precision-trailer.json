@@ -1,0 +1,13 @@
+{
+  "id": 3076,
+  "name": "PRECISION TRAILER",
+  "slug": "precision-trailer",
+  "logo": "logos/precision-trailer.svg",
+  "models": [
+    {
+      "id": 7098,
+      "name": "Precision Trailer",
+      "slug": "precision-trailer"
+    }
+  ]
+}

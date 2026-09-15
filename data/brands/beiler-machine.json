@@ -1,0 +1,13 @@
+{
+  "id": 794,
+  "name": "BEILER MACHINE",
+  "slug": "beiler-machine",
+  "logo": "logos/beiler-machine.svg",
+  "models": [
+    {
+      "id": 5601,
+      "name": "Beiler Machine",
+      "slug": "beiler-machine"
+    }
+  ]
+}

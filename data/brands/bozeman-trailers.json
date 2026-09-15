@@ -1,0 +1,13 @@
+{
+  "id": 13326,
+  "name": "BOZEMAN TRAILERS",
+  "slug": "bozeman-trailers",
+  "logo": "logos/bozeman-trailers.svg",
+  "models": [
+    {
+      "id": 35336,
+      "name": "BOZEMAN TRAILERS",
+      "slug": "bozeman-trailers"
+    }
+  ]
+}

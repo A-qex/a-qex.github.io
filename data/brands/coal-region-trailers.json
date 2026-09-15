@@ -1,0 +1,13 @@
+{
+  "id": 11481,
+  "name": "COAL REGION TRAILERS",
+  "slug": "coal-region-trailers",
+  "logo": "logos/coal-region-trailers.svg",
+  "models": [
+    {
+      "id": 29692,
+      "name": "COAL REGION TRAILERS",
+      "slug": "coal-region-trailers"
+    }
+  ]
+}

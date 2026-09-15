@@ -1,0 +1,13 @@
+{
+  "id": 3794,
+  "name": "WICOMICO CUSTOM CYCLES",
+  "slug": "wicomico-custom-cycles",
+  "logo": "logos/wicomico-custom-cycles.svg",
+  "models": [
+    {
+      "id": 8310,
+      "name": "Wicomico Custom Cycles Inc.",
+      "slug": "wicomico-custom-cycles-inc"
+    }
+  ]
+}

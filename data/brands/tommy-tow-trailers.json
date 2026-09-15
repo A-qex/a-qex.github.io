@@ -1,0 +1,13 @@
+{
+  "id": 3668,
+  "name": "TOMMY TOW TRAILERS",
+  "slug": "tommy-tow-trailers",
+  "logo": "logos/tommy-tow-trailers.svg",
+  "models": [
+    {
+      "id": 8067,
+      "name": "Tommy Tow Trailers",
+      "slug": "tommy-tow-trailers"
+    }
+  ]
+}

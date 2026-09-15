@@ -1,0 +1,13 @@
+{
+  "id": 4817,
+  "name": "POTHOLE PATROL",
+  "slug": "pothole-patrol",
+  "logo": "logos/pothole-patrol.svg",
+  "models": [
+    {
+      "id": 10621,
+      "name": "Pothole Patrol",
+      "slug": "pothole-patrol"
+    }
+  ]
+}

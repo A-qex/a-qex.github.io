@@ -1,0 +1,13 @@
+{
+  "id": 10779,
+  "name": "TASK",
+  "slug": "task",
+  "logo": "logos/task.svg",
+  "models": [
+    {
+      "id": 28271,
+      "name": "Task",
+      "slug": "task"
+    }
+  ]
+}

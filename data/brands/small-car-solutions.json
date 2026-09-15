@@ -1,0 +1,13 @@
+{
+  "id": 3691,
+  "name": "SMALL CAR SOLUTIONS",
+  "slug": "small-car-solutions",
+  "logo": "logos/small-car-solutions.svg",
+  "models": [
+    {
+      "id": 8100,
+      "name": "SMALL CAR SOLUTIONS",
+      "slug": "small-car-solutions"
+    }
+  ]
+}

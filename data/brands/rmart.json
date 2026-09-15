@@ -1,0 +1,13 @@
+{
+  "id": 10358,
+  "name": "RMART",
+  "slug": "rmart",
+  "logo": "logos/rmart.svg",
+  "models": [
+    {
+      "id": 27360,
+      "name": "RMART",
+      "slug": "rmart"
+    }
+  ]
+}

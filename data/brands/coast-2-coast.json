@@ -1,0 +1,18 @@
+{
+  "id": 12205,
+  "name": "COAST 2 COAST",
+  "slug": "coast-2-coast",
+  "logo": "logos/coast-2-coast.svg",
+  "models": [
+    {
+      "id": 8899,
+      "name": "COAST 2 COAST CHOPPERS",
+      "slug": "coast-2-coast-choppers"
+    },
+    {
+      "id": 31834,
+      "name": "Coast 2 Coast",
+      "slug": "coast-2-coast"
+    }
+  ]
+}

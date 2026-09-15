@@ -1,0 +1,13 @@
+{
+  "id": 10968,
+  "name": "AUTOCYCLE LLC",
+  "slug": "autocycle-llc",
+  "logo": "logos/autocycle-llc.svg",
+  "models": [
+    {
+      "id": 28702,
+      "name": "Litestart",
+      "slug": "litestart"
+    }
+  ]
+}

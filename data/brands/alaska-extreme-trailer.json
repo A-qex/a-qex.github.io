@@ -1,0 +1,13 @@
+{
+  "id": 1783,
+  "name": "ALASKA EXTREME TRAILER",
+  "slug": "alaska-extreme-trailer",
+  "logo": "logos/alaska-extreme-trailer.svg",
+  "models": [
+    {
+      "id": 5219,
+      "name": "Alaska Extreme Trailer",
+      "slug": "alaska-extreme-trailer"
+    }
+  ]
+}

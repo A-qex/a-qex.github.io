@@ -1,0 +1,13 @@
+{
+  "id": 11649,
+  "name": "RO-ME",
+  "slug": "ro-me",
+  "logo": "logos/ro-me.svg",
+  "models": [
+    {
+      "id": 30164,
+      "name": "RO-ME",
+      "slug": "ro-me"
+    }
+  ]
+}

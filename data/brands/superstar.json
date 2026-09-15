@@ -1,0 +1,18 @@
+{
+  "id": 12294,
+  "name": "SUPERSTAR",
+  "slug": "superstar",
+  "logo": "logos/superstar.svg",
+  "models": [
+    {
+      "id": 28752,
+      "name": "AMERICAN SUPERSTAR",
+      "slug": "american-superstar"
+    },
+    {
+      "id": 32033,
+      "name": "Superstar",
+      "slug": "superstar"
+    }
+  ]
+}

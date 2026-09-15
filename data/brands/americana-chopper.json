@@ -1,0 +1,13 @@
+{
+  "id": 812,
+  "name": "AMERICANA CHOPPER",
+  "slug": "americana-chopper",
+  "logo": "logos/americana-chopper.svg",
+  "models": [
+    {
+      "id": 3970,
+      "name": "Americana Chopper",
+      "slug": "americana-chopper"
+    }
+  ]
+}

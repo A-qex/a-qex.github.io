@@ -1,0 +1,18 @@
+{
+  "id": 11912,
+  "name": "CELLTECH",
+  "slug": "celltech",
+  "logo": "logos/celltech.svg",
+  "models": [
+    {
+      "id": 30753,
+      "name": "CELLTECH",
+      "slug": "celltech"
+    },
+    {
+      "id": 30888,
+      "name": "CellTech Trailers",
+      "slug": "celltech-trailers"
+    }
+  ]
+}

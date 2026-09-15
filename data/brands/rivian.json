@@ -1,0 +1,33 @@
+{
+  "id": 10887,
+  "name": "RIVIAN",
+  "slug": "rivian",
+  "logo": "logos/rivian.svg",
+  "models": [
+    {
+      "id": 28467,
+      "name": "R1T",
+      "slug": "r1t"
+    },
+    {
+      "id": 29173,
+      "name": "R1S",
+      "slug": "r1s"
+    },
+    {
+      "id": 29345,
+      "name": "RCV",
+      "slug": "rcv"
+    },
+    {
+      "id": 29437,
+      "name": "EDV",
+      "slug": "edv"
+    },
+    {
+      "id": 37617,
+      "name": "R2",
+      "slug": "r2"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1242,
+  "name": "CONNER FARM AND RANCH SUPPLY",
+  "slug": "conner-farm-and-ranch-supply",
+  "logo": "logos/conner-farm-and-ranch-supply.svg",
+  "models": [
+    {
+      "id": 4568,
+      "name": "Conner Farm and Ranch Supply",
+      "slug": "conner-farm-and-ranch-supply"
+    }
+  ]
+}

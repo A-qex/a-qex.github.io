@@ -1,0 +1,18 @@
+{
+  "id": 6195,
+  "name": "EAGLE TRAILERS INC",
+  "slug": "eagle-trailers-inc",
+  "logo": "logos/eagle-trailers-inc.svg",
+  "models": [
+    {
+      "id": 17125,
+      "name": "Eagle Trailers Inc",
+      "slug": "eagle-trailers-inc"
+    },
+    {
+      "id": 21444,
+      "name": "American Eagle",
+      "slug": "american-eagle"
+    }
+  ]
+}

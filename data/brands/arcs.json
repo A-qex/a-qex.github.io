@@ -1,0 +1,13 @@
+{
+  "id": 12162,
+  "name": "ARCS",
+  "slug": "arcs",
+  "logo": "logos/arcs.svg",
+  "models": [
+    {
+      "id": 31655,
+      "name": "Arcs",
+      "slug": "arcs"
+    }
+  ]
+}

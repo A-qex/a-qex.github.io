@@ -1,0 +1,13 @@
+{
+  "id": 3987,
+  "name": "CALHOME",
+  "slug": "calhome",
+  "logo": "logos/calhome.svg",
+  "models": [
+    {
+      "id": 8649,
+      "name": "Calhome Inc.",
+      "slug": "calhome-inc"
+    }
+  ]
+}

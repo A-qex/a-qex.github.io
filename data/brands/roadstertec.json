@@ -1,0 +1,13 @@
+{
+  "id": 4397,
+  "name": "ROADSTERTEC",
+  "slug": "roadstertec",
+  "logo": "logos/roadstertec.svg",
+  "models": [
+    {
+      "id": 9199,
+      "name": "ROADSTERTEC",
+      "slug": "roadstertec"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8179,
+  "name": "RELIANCE TRAILERS",
+  "slug": "reliance-trailers",
+  "logo": "logos/reliance-trailers.svg",
+  "models": [
+    {
+      "id": 21830,
+      "name": "Reliance Trailers",
+      "slug": "reliance-trailers"
+    }
+  ]
+}

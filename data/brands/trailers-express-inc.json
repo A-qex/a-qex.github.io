@@ -1,0 +1,13 @@
+{
+  "id": 6255,
+  "name": "TRAILERS EXPRESS INC",
+  "slug": "trailers-express-inc",
+  "logo": "logos/trailers-express-inc.svg",
+  "models": [
+    {
+      "id": 34763,
+      "name": "Trailers Express Inc",
+      "slug": "trailers-express-inc"
+    }
+  ]
+}

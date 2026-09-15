@@ -1,0 +1,13 @@
+{
+  "id": 3747,
+  "name": "WEST SIDE CYCLE",
+  "slug": "west-side-cycle",
+  "logo": "logos/west-side-cycle.svg",
+  "models": [
+    {
+      "id": 8215,
+      "name": "West Side Cycle LLC",
+      "slug": "west-side-cycle-llc"
+    }
+  ]
+}

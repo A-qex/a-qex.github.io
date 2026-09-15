@@ -1,0 +1,13 @@
+{
+  "id": 11380,
+  "name": "PRATT INTERMODAL CHASSIS LLC",
+  "slug": "pratt-intermodal-chassis-llc",
+  "logo": "logos/pratt-intermodal-chassis-llc.svg",
+  "models": [
+    {
+      "id": 29491,
+      "name": "PRATT INTERMODAL CHASSIS LLC",
+      "slug": "pratt-intermodal-chassis-llc"
+    }
+  ]
+}

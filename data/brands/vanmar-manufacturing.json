@@ -1,0 +1,13 @@
+{
+  "id": 3361,
+  "name": "VANMAR MANUFACTURING",
+  "slug": "vanmar-manufacturing",
+  "logo": "logos/vanmar-manufacturing.svg",
+  "models": [
+    {
+      "id": 7618,
+      "name": "Vanmar Manufacturing Inc.",
+      "slug": "vanmar-manufacturing-inc"
+    }
+  ]
+}

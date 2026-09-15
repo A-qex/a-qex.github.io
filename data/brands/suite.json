@@ -1,0 +1,58 @@
+{
+  "id": 8459,
+  "name": "SUITE",
+  "slug": "suite",
+  "logo": "logos/suite.svg",
+  "models": [
+    {
+      "id": 3665,
+      "name": "DRV",
+      "slug": "drv"
+    },
+    {
+      "id": 12291,
+      "name": "Travel Suites",
+      "slug": "travel-suites"
+    },
+    {
+      "id": 22392,
+      "name": "Suite",
+      "slug": "suite"
+    },
+    {
+      "id": 26221,
+      "name": "Satellite Industries dba Satellite Suites",
+      "slug": "satellite-industries-dba-satellite-suites"
+    },
+    {
+      "id": 32366,
+      "name": "Mobile Suites",
+      "slug": "mobile-suites"
+    },
+    {
+      "id": 32368,
+      "name": "Travel Suites",
+      "slug": "travel-suites"
+    },
+    {
+      "id": 32370,
+      "name": "All Aluminum Structure",
+      "slug": "all-aluminum-structure"
+    },
+    {
+      "id": 32371,
+      "name": "Tradition",
+      "slug": "tradition"
+    },
+    {
+      "id": 37538,
+      "name": "39 RKTS",
+      "slug": "39-rkts"
+    },
+    {
+      "id": 37539,
+      "name": "40 FBRL",
+      "slug": "40-fbrl"
+    }
+  ]
+}

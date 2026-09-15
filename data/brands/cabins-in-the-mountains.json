@@ -1,0 +1,13 @@
+{
+  "id": 8531,
+  "name": "CABINS IN THE MOUNTAINS",
+  "slug": "cabins-in-the-mountains",
+  "logo": "logos/cabins-in-the-mountains.svg",
+  "models": [
+    {
+      "id": 22491,
+      "name": "Cabins in the Mountains",
+      "slug": "cabins-in-the-mountains"
+    }
+  ]
+}

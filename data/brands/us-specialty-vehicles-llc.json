@@ -1,0 +1,23 @@
+{
+  "id": 9776,
+  "name": "US SPECIALTY VEHICLES LLC",
+  "slug": "us-specialty-vehicles-llc",
+  "logo": "logos/us-specialty-vehicles-llc.svg",
+  "models": [
+    {
+      "id": 25100,
+      "name": "XT",
+      "slug": "xt"
+    },
+    {
+      "id": 25101,
+      "name": "GX",
+      "slug": "gx"
+    },
+    {
+      "id": 25102,
+      "name": "GP",
+      "slug": "gp"
+    }
+  ]
+}

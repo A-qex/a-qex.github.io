@@ -1,0 +1,13 @@
+{
+  "id": 10333,
+  "name": "CARRANZA TRAILERS",
+  "slug": "carranza-trailers",
+  "logo": "logos/carranza-trailers.svg",
+  "models": [
+    {
+      "id": 27312,
+      "name": "CARRANZA TRAILERS",
+      "slug": "carranza-trailers"
+    }
+  ]
+}

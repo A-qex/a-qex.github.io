@@ -1,0 +1,13 @@
+{
+  "id": 2734,
+  "name": "PHAT CUSTOM CYCLES",
+  "slug": "phat-custom-cycles",
+  "logo": "logos/phat-custom-cycles.svg",
+  "models": [
+    {
+      "id": 6652,
+      "name": "Phat Custom Cycles",
+      "slug": "phat-custom-cycles"
+    }
+  ]
+}

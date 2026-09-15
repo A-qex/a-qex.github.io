@@ -1,0 +1,43 @@
+{
+  "id": 5358,
+  "name": "ROSENBAUER MOTORS,LLC",
+  "slug": "rosenbauer-motors-llc",
+  "logo": "logos/rosenbauer-motors-llc.svg",
+  "models": [
+    {
+      "id": 13736,
+      "name": "Rosenbauer Motors,LLC",
+      "slug": "rosenbauer-motors-llc"
+    },
+    {
+      "id": 13743,
+      "name": "RIV,Narrow",
+      "slug": "riv-narrow"
+    },
+    {
+      "id": 13744,
+      "name": "RIV,Wide",
+      "slug": "riv-wide"
+    },
+    {
+      "id": 21962,
+      "name": "RIV,A14",
+      "slug": "riv-a14"
+    },
+    {
+      "id": 34576,
+      "name": "Avenger",
+      "slug": "avenger"
+    },
+    {
+      "id": 34577,
+      "name": "Commander",
+      "slug": "commander"
+    },
+    {
+      "id": 34578,
+      "name": "Warrior",
+      "slug": "warrior"
+    }
+  ]
+}

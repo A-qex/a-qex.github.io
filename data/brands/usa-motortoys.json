@@ -1,0 +1,13 @@
+{
+  "id": 3721,
+  "name": "USA MOTORTOYS",
+  "slug": "usa-motortoys",
+  "logo": "logos/usa-motortoys.svg",
+  "models": [
+    {
+      "id": 8160,
+      "name": "USA Motortoys",
+      "slug": "usa-motortoys"
+    }
+  ]
+}

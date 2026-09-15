@@ -1,0 +1,13 @@
+{
+  "id": 7752,
+  "name": "PACKUP TRAILERS",
+  "slug": "packup-trailers",
+  "logo": "logos/packup-trailers.svg",
+  "models": [
+    {
+      "id": 20802,
+      "name": "PackUp Trailers",
+      "slug": "packup-trailers"
+    }
+  ]
+}

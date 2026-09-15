@@ -1,0 +1,18 @@
+{
+  "id": 1268,
+  "name": "ENTECH INDUSTRIES",
+  "slug": "entech-industries",
+  "logo": "logos/entech-industries.svg",
+  "models": [
+    {
+      "id": 4600,
+      "name": "ENTECH INDUSTRIES",
+      "slug": "entech-industries"
+    },
+    {
+      "id": 17980,
+      "name": "BENTECH INDUSTRIES",
+      "slug": "bentech-industries"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12428,
+  "name": "PGT TRAILERS",
+  "slug": "pgt-trailers",
+  "logo": "logos/pgt-trailers.svg",
+  "models": [
+    {
+      "id": 32385,
+      "name": "PGT TRAILERS",
+      "slug": "pgt-trailers"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 4862,
+  "name": "BEALL",
+  "slug": "beall",
+  "logo": "logos/beall.svg",
+  "models": [
+    {
+      "id": 11201,
+      "name": "Beall",
+      "slug": "beall"
+    },
+    {
+      "id": 21578,
+      "name": "NON-CODE",
+      "slug": "non-code"
+    },
+    {
+      "id": 21579,
+      "name": "DRY BULK",
+      "slug": "dry-bulk"
+    },
+    {
+      "id": 21580,
+      "name": "DOT 406",
+      "slug": "dot-406"
+    },
+    {
+      "id": 21581,
+      "name": "DOT 407",
+      "slug": "dot-407"
+    },
+    {
+      "id": 21582,
+      "name": "DOT 412",
+      "slug": "dot-412"
+    },
+    {
+      "id": 21583,
+      "name": "CONTAINER CHASSIS",
+      "slug": "container-chassis"
+    },
+    {
+      "id": 21584,
+      "name": "RESERVED",
+      "slug": "reserved"
+    },
+    {
+      "id": 21585,
+      "name": "NON-CODE ETM",
+      "slug": "non-code-etm"
+    }
+  ]
+}

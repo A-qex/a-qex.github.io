@@ -1,0 +1,23 @@
+{
+  "id": 12518,
+  "name": "WABASH TANKS",
+  "slug": "wabash-tanks",
+  "logo": "logos/wabash-tanks.svg",
+  "models": [
+    {
+      "id": 32628,
+      "name": "DOT/TC Specification",
+      "slug": "dot-tc-specification"
+    },
+    {
+      "id": 32629,
+      "name": "NON-DOT/TC Spec",
+      "slug": "non-dot-tc-spec"
+    },
+    {
+      "id": 32630,
+      "name": "Other",
+      "slug": "other"
+    }
+  ]
+}

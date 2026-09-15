@@ -1,0 +1,5973 @@
+{
+  "id": 6161,
+  "name": "RC",
+  "slug": "rc",
+  "logo": "logos/rc.svg",
+  "models": [
+    {
+      "id": 1703,
+      "name": "Sprinter",
+      "slug": "sprinter"
+    },
+    {
+      "id": 1726,
+      "name": "Brighton Comet",
+      "slug": "brighton-comet"
+    },
+    {
+      "id": 1792,
+      "name": "Grand Marquis",
+      "slug": "grand-marquis"
+    },
+    {
+      "id": 1793,
+      "name": "Milan",
+      "slug": "milan"
+    },
+    {
+      "id": 1815,
+      "name": "Mariner",
+      "slug": "mariner"
+    },
+    {
+      "id": 1816,
+      "name": "Mountaineer",
+      "slug": "mountaineer"
+    },
+    {
+      "id": 2079,
+      "name": "SL-Class",
+      "slug": "sl-class"
+    },
+    {
+      "id": 2080,
+      "name": "SLK-Class",
+      "slug": "slk-class"
+    },
+    {
+      "id": 2081,
+      "name": "E-Class",
+      "slug": "e-class"
+    },
+    {
+      "id": 2082,
+      "name": "CLS-Class",
+      "slug": "cls-class"
+    },
+    {
+      "id": 2083,
+      "name": "CLA-Class",
+      "slug": "cla-class"
+    },
+    {
+      "id": 2084,
+      "name": "GLA-Class",
+      "slug": "gla-class"
+    },
+    {
+      "id": 2085,
+      "name": "C-Class",
+      "slug": "c-class"
+    },
+    {
+      "id": 2086,
+      "name": "S-Class",
+      "slug": "s-class"
+    },
+    {
+      "id": 2087,
+      "name": "SLS-Class",
+      "slug": "sls-class"
+    },
+    {
+      "id": 2113,
+      "name": "B-Class",
+      "slug": "b-class"
+    },
+    {
+      "id": 2129,
+      "name": "M-Class",
+      "slug": "m-class"
+    },
+    {
+      "id": 2130,
+      "name": "GL-Class",
+      "slug": "gl-class"
+    },
+    {
+      "id": 2131,
+      "name": "G-Class",
+      "slug": "g-class"
+    },
+    {
+      "id": 2132,
+      "name": "GLK-Class",
+      "slug": "glk-class"
+    },
+    {
+      "id": 2365,
+      "name": "Sable",
+      "slug": "sable"
+    },
+    {
+      "id": 2366,
+      "name": "Montego",
+      "slug": "montego"
+    },
+    {
+      "id": 2555,
+      "name": "Monterey",
+      "slug": "monterey"
+    },
+    {
+      "id": 2678,
+      "name": "CL-Class",
+      "slug": "cl-class"
+    },
+    {
+      "id": 2822,
+      "name": "CLK-Class",
+      "slug": "clk-class"
+    },
+    {
+      "id": 2873,
+      "name": "Arrow XT",
+      "slug": "arrow-xt"
+    },
+    {
+      "id": 2874,
+      "name": "Custom Contender",
+      "slug": "custom-contender"
+    },
+    {
+      "id": 2875,
+      "name": "Enforcer",
+      "slug": "enforcer"
+    },
+    {
+      "id": 2876,
+      "name": "Dash",
+      "slug": "dash"
+    },
+    {
+      "id": 2877,
+      "name": "Impel",
+      "slug": "impel"
+    },
+    {
+      "id": 2878,
+      "name": "Lance",
+      "slug": "lance"
+    },
+    {
+      "id": 2879,
+      "name": "Saber",
+      "slug": "saber"
+    },
+    {
+      "id": 2880,
+      "name": "Quantum",
+      "slug": "quantum"
+    },
+    {
+      "id": 2881,
+      "name": "Velocity",
+      "slug": "velocity"
+    },
+    {
+      "id": 2936,
+      "name": "SLR McLaren",
+      "slug": "slr-mclaren"
+    },
+    {
+      "id": 2939,
+      "name": "R-Class",
+      "slug": "r-class"
+    },
+    {
+      "id": 3812,
+      "name": "King Scorpion",
+      "slug": "king-scorpion"
+    },
+    {
+      "id": 3813,
+      "name": "Scorpion",
+      "slug": "scorpion"
+    },
+    {
+      "id": 3814,
+      "name": "96R6",
+      "slug": "96r6"
+    },
+    {
+      "id": 3815,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 3816,
+      "name": "Fat Jack",
+      "slug": "fat-jack"
+    },
+    {
+      "id": 3817,
+      "name": "Pavement Powder",
+      "slug": "pavement-powder"
+    },
+    {
+      "id": 3818,
+      "name": "Z-40",
+      "slug": "z-40"
+    },
+    {
+      "id": 3819,
+      "name": "\"S\" Series",
+      "slug": "s-series"
+    },
+    {
+      "id": 3873,
+      "name": "Dakota Motorcycle",
+      "slug": "dakota-motorcycle"
+    },
+    {
+      "id": 3890,
+      "name": "Deano Motorcycle Company",
+      "slug": "deano-motorcycle-company"
+    },
+    {
+      "id": 3921,
+      "name": "Darwin Motorcycle",
+      "slug": "darwin-motorcycle"
+    },
+    {
+      "id": 4019,
+      "name": "Applied Research/Vertek",
+      "slug": "applied-research-vertek"
+    },
+    {
+      "id": 4032,
+      "name": "Arcade Iron Motorcycle Company",
+      "slug": "arcade-iron-motorcycle-company"
+    },
+    {
+      "id": 4033,
+      "name": "Origin A",
+      "slug": "origin-a"
+    },
+    {
+      "id": 4034,
+      "name": "Arcweld",
+      "slug": "arcweld"
+    },
+    {
+      "id": 4035,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 4092,
+      "name": "Fabricacion y Comercializacion Pena",
+      "slug": "fabricacion-y-comercializacion-pena"
+    },
+    {
+      "id": 4148,
+      "name": "Capstone Commerce",
+      "slug": "capstone-commerce"
+    },
+    {
+      "id": 4198,
+      "name": "Economy",
+      "slug": "economy"
+    },
+    {
+      "id": 4199,
+      "name": "Family",
+      "slug": "family"
+    },
+    {
+      "id": 4200,
+      "name": "Green",
+      "slug": "green"
+    },
+    {
+      "id": 4201,
+      "name": "Performance",
+      "slug": "performance"
+    },
+    {
+      "id": 4202,
+      "name": "Luxury",
+      "slug": "luxury"
+    },
+    {
+      "id": 4203,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 4204,
+      "name": "Commercial",
+      "slug": "commercial"
+    },
+    {
+      "id": 4205,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 4206,
+      "name": "Off Road",
+      "slug": "off-road"
+    },
+    {
+      "id": 4207,
+      "name": "Racing",
+      "slug": "racing"
+    },
+    {
+      "id": 4208,
+      "name": "Specialty",
+      "slug": "specialty"
+    },
+    {
+      "id": 4248,
+      "name": "Hardtail",
+      "slug": "hardtail"
+    },
+    {
+      "id": 4249,
+      "name": "Softail",
+      "slug": "softail"
+    },
+    {
+      "id": 4250,
+      "name": "Rubber Mount",
+      "slug": "rubber-mount"
+    },
+    {
+      "id": 4284,
+      "name": "Titanium",
+      "slug": "titanium"
+    },
+    {
+      "id": 4285,
+      "name": "Neon",
+      "slug": "neon"
+    },
+    {
+      "id": 4286,
+      "name": "Helium",
+      "slug": "helium"
+    },
+    {
+      "id": 4387,
+      "name": "Burch Tank & Truck",
+      "slug": "burch-tank-truck"
+    },
+    {
+      "id": 4388,
+      "name": "Burchland Mfg.",
+      "slug": "burchland-mfg"
+    },
+    {
+      "id": 4466,
+      "name": "Foshan Fosti Motorcycle Manufacturing Co.",
+      "slug": "foshan-fosti-motorcycle-manufacturing-co"
+    },
+    {
+      "id": 4539,
+      "name": "Freedom Motorcycle Company",
+      "slug": "freedom-motorcycle-company"
+    },
+    {
+      "id": 4714,
+      "name": "Easyrider Motorcycle Company",
+      "slug": "easyrider-motorcycle-company"
+    },
+    {
+      "id": 4715,
+      "name": "Chongqing Hi-Bird Motorcycle",
+      "slug": "chongqing-hi-bird-motorcycle"
+    },
+    {
+      "id": 4724,
+      "name": "Chongqing Kaier Motorcycle",
+      "slug": "chongqing-kaier-motorcycle"
+    },
+    {
+      "id": 4738,
+      "name": "Easyrider Motorcycle company trailers",
+      "slug": "easyrider-motorcycle-company-trailers"
+    },
+    {
+      "id": 4779,
+      "name": "GUANGZHOU PANYU HAOJIAN MOTORCYCLE",
+      "slug": "guangzhou-panyu-haojian-motorcycle"
+    },
+    {
+      "id": 4815,
+      "name": "Guangzhou tianma group",
+      "slug": "guangzhou-tianma-group"
+    },
+    {
+      "id": 4857,
+      "name": "Beta",
+      "slug": "beta"
+    },
+    {
+      "id": 4892,
+      "name": "Amego",
+      "slug": "amego"
+    },
+    {
+      "id": 4893,
+      "name": "Tianma",
+      "slug": "tianma"
+    },
+    {
+      "id": 4894,
+      "name": "EcoQuest",
+      "slug": "ecoquest"
+    },
+    {
+      "id": 4896,
+      "name": "EVTAmerica",
+      "slug": "evtamerica"
+    },
+    {
+      "id": 4897,
+      "name": "ZunZun",
+      "slug": "zunzun"
+    },
+    {
+      "id": 4958,
+      "name": "Churchill Holdings, Inc",
+      "slug": "churchill-holdings-inc"
+    },
+    {
+      "id": 5066,
+      "name": "AHRMC",
+      "slug": "ahrmc"
+    },
+    {
+      "id": 5068,
+      "name": "Circle J Trailers",
+      "slug": "circle-j-trailers"
+    },
+    {
+      "id": 5069,
+      "name": "Circus City Custom Cycles",
+      "slug": "circus-city-custom-cycles"
+    },
+    {
+      "id": 5191,
+      "name": "Cougar",
+      "slug": "cougar"
+    },
+    {
+      "id": 5258,
+      "name": "Villager",
+      "slug": "villager"
+    },
+    {
+      "id": 5304,
+      "name": "COMMERCIAL TRAILER",
+      "slug": "commercial-trailer"
+    },
+    {
+      "id": 5442,
+      "name": "Johnny Pag Motorcycles",
+      "slug": "johnny-pag-motorcycles"
+    },
+    {
+      "id": 5508,
+      "name": "JRC Custom Fabrication, Inc.",
+      "slug": "jrc-custom-fabrication-inc"
+    },
+    {
+      "id": 5547,
+      "name": "Lightning Rod Motorcycles",
+      "slug": "lightning-rod-motorcycles"
+    },
+    {
+      "id": 5594,
+      "name": "CRC Cemetery Services",
+      "slug": "crc-cemetery-services"
+    },
+    {
+      "id": 5604,
+      "name": "Benchmark Motorcycles and Utility Trailers",
+      "slug": "benchmark-motorcycles-and-utility-trailers"
+    },
+    {
+      "id": 5643,
+      "name": "Bittercreek Hunting Blinds & Dog Boxes, Inc.",
+      "slug": "bittercreek-hunting-blinds-dog-boxes-inc"
+    },
+    {
+      "id": 5765,
+      "name": "Karcher North America (KNA)",
+      "slug": "karcher-north-america-kna"
+    },
+    {
+      "id": 5818,
+      "name": "Lakeshore Watercraft",
+      "slug": "lakeshore-watercraft"
+    },
+    {
+      "id": 5861,
+      "name": "Kingdom Customs Motorcycle Company LLC",
+      "slug": "kingdom-customs-motorcycle-company-llc"
+    },
+    {
+      "id": 5881,
+      "name": "AMG GT",
+      "slug": "amg-gt"
+    },
+    {
+      "id": 5885,
+      "name": "GLC-Class",
+      "slug": "glc-class"
+    },
+    {
+      "id": 5886,
+      "name": "GLE-Class",
+      "slug": "gle-class"
+    },
+    {
+      "id": 5912,
+      "name": "Marceaux Cycle Works",
+      "slug": "marceaux-cycle-works"
+    },
+    {
+      "id": 5916,
+      "name": "Malachi Motorcycles",
+      "slug": "malachi-motorcycles"
+    },
+    {
+      "id": 5922,
+      "name": "China Baotian Motorcycle",
+      "slug": "china-baotian-motorcycle"
+    },
+    {
+      "id": 5929,
+      "name": "Longbow Motorcycles",
+      "slug": "longbow-motorcycles"
+    },
+    {
+      "id": 6007,
+      "name": "NEW YORK CITY CUSTOM MOTORCYCLES INC. dba NYC CHOPPERS",
+      "slug": "new-york-city-custom-motorcycles-inc-dba-nyc-choppers"
+    },
+    {
+      "id": 6049,
+      "name": "Chief",
+      "slug": "chief"
+    },
+    {
+      "id": 6102,
+      "name": "Ninth Circle Customs",
+      "slug": "ninth-circle-customs"
+    },
+    {
+      "id": 6119,
+      "name": "Commando",
+      "slug": "commando"
+    },
+    {
+      "id": 6126,
+      "name": "Merch Motorcycle Co., Inc.",
+      "slug": "merch-motorcycle-co-inc"
+    },
+    {
+      "id": 6127,
+      "name": "Merchants Trailers and Grills LLC",
+      "slug": "merchants-trailers-and-grills-llc"
+    },
+    {
+      "id": 6165,
+      "name": "HellBilly Motorcycles",
+      "slug": "hellbilly-motorcycles"
+    },
+    {
+      "id": 6177,
+      "name": "Legion Motorcycle Company",
+      "slug": "legion-motorcycle-company"
+    },
+    {
+      "id": 6205,
+      "name": "NST Motrocycle",
+      "slug": "nst-motrocycle"
+    },
+    {
+      "id": 6224,
+      "name": "NY Motorcycle",
+      "slug": "ny-motorcycle"
+    },
+    {
+      "id": 6261,
+      "name": "Oakland County Chopper Motorcycle",
+      "slug": "oakland-county-chopper-motorcycle"
+    },
+    {
+      "id": 6271,
+      "name": "Open Road Motorcycles, Inc.",
+      "slug": "open-road-motorcycles-inc"
+    },
+    {
+      "id": 6280,
+      "name": "Garcia Industries",
+      "slug": "garcia-industries"
+    },
+    {
+      "id": 6281,
+      "name": "Motorcycle",
+      "slug": "motorcycle"
+    },
+    {
+      "id": 6296,
+      "name": "Orchard Hill",
+      "slug": "orchard-hill"
+    },
+    {
+      "id": 6312,
+      "name": "Old School Motorcycle",
+      "slug": "old-school-motorcycle"
+    },
+    {
+      "id": 6320,
+      "name": "North Shore Motorcycle",
+      "slug": "north-shore-motorcycle"
+    },
+    {
+      "id": 6374,
+      "name": "National Oilwell Varco",
+      "slug": "national-oilwell-varco"
+    },
+    {
+      "id": 6423,
+      "name": "Patriot Motorcycles",
+      "slug": "patriot-motorcycles"
+    },
+    {
+      "id": 6474,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 6591,
+      "name": "Qianjiang Motorcycles",
+      "slug": "qianjiang-motorcycles"
+    },
+    {
+      "id": 6622,
+      "name": "Qingqi Group Ningbo Rhon Motorcycle",
+      "slug": "qingqi-group-ningbo-rhon-motorcycle"
+    },
+    {
+      "id": 6663,
+      "name": "Phoenix Motorcars",
+      "slug": "phoenix-motorcars"
+    },
+    {
+      "id": 6732,
+      "name": "Tracer",
+      "slug": "tracer"
+    },
+    {
+      "id": 6733,
+      "name": "Mystique",
+      "slug": "mystique"
+    },
+    {
+      "id": 6741,
+      "name": "Renegade Motorcycles, Inc.",
+      "slug": "renegade-motorcycles-inc"
+    },
+    {
+      "id": 6748,
+      "name": "Rhino Motorcycles",
+      "slug": "rhino-motorcycles"
+    },
+    {
+      "id": 6761,
+      "name": "Radical Curves Custom Motorcycles",
+      "slug": "radical-curves-custom-motorcycles"
+    },
+    {
+      "id": 6784,
+      "name": "Ness Motorcycles",
+      "slug": "ness-motorcycles"
+    },
+    {
+      "id": 6814,
+      "name": "Good Thunder Motorcycles",
+      "slug": "good-thunder-motorcycles"
+    },
+    {
+      "id": 6865,
+      "name": "Southern Motorcycle Works",
+      "slug": "southern-motorcycle-works"
+    },
+    {
+      "id": 6976,
+      "name": "SCHOOLHOUSE",
+      "slug": "schoolhouse"
+    },
+    {
+      "id": 6978,
+      "name": "Ross Motorcycles",
+      "slug": "ross-motorcycles"
+    },
+    {
+      "id": 6990,
+      "name": "GForce Fabrication",
+      "slug": "gforce-fabrication"
+    },
+    {
+      "id": 7087,
+      "name": "Roar Motorcycles LLC",
+      "slug": "roar-motorcycles-llc"
+    },
+    {
+      "id": 7090,
+      "name": "Precision Motorcycle Concepts",
+      "slug": "precision-motorcycle-concepts"
+    },
+    {
+      "id": 7094,
+      "name": "Precision Performance Motorcycles",
+      "slug": "precision-performance-motorcycles"
+    },
+    {
+      "id": 7124,
+      "name": "JIANGMEN SINO-HONGKONG BAOTIAN MOTORCYCLE INDUSTRIAL CO., LTD.",
+      "slug": "jiangmen-sino-hongkong-baotian-motorcycle-industrial-co-ltd"
+    },
+    {
+      "id": 7210,
+      "name": "Round 2 Motorcycles",
+      "slug": "round-2-motorcycles"
+    },
+    {
+      "id": 7248,
+      "name": "Bobsta'",
+      "slug": "bobsta"
+    },
+    {
+      "id": 7249,
+      "name": "Chopsta'",
+      "slug": "chopsta"
+    },
+    {
+      "id": 7250,
+      "name": "Thugsta'",
+      "slug": "thugsta"
+    },
+    {
+      "id": 7258,
+      "name": "Sullivans Motorcycles",
+      "slug": "sullivans-motorcycles"
+    },
+    {
+      "id": 7286,
+      "name": "Roehr Motorcycles LLC",
+      "slug": "roehr-motorcycles-llc"
+    },
+    {
+      "id": 7319,
+      "name": "Taixing Sandi Motorcycle",
+      "slug": "taixing-sandi-motorcycle"
+    },
+    {
+      "id": 7324,
+      "name": "Azteca",
+      "slug": "azteca"
+    },
+    {
+      "id": 7325,
+      "name": "Stallion",
+      "slug": "stallion"
+    },
+    {
+      "id": 7326,
+      "name": "Fox",
+      "slug": "fox"
+    },
+    {
+      "id": 7327,
+      "name": "Spree",
+      "slug": "spree"
+    },
+    {
+      "id": 7328,
+      "name": "Dart",
+      "slug": "dart"
+    },
+    {
+      "id": 7329,
+      "name": "Rabbit",
+      "slug": "rabbit"
+    },
+    {
+      "id": 7330,
+      "name": "Taizhou Jiaojiang Zhiwei Motorcycle",
+      "slug": "taizhou-jiaojiang-zhiwei-motorcycle"
+    },
+    {
+      "id": 7333,
+      "name": "LY50QT-2",
+      "slug": "ly50qt-2"
+    },
+    {
+      "id": 7334,
+      "name": "LY50QT-5",
+      "slug": "ly50qt-5"
+    },
+    {
+      "id": 7335,
+      "name": "LY50QT-7",
+      "slug": "ly50qt-7"
+    },
+    {
+      "id": 7336,
+      "name": "LY50QT-8",
+      "slug": "ly50qt-8"
+    },
+    {
+      "id": 7337,
+      "name": "LY50QT-9",
+      "slug": "ly50qt-9"
+    },
+    {
+      "id": 7338,
+      "name": "LY50QT-21",
+      "slug": "ly50qt-21"
+    },
+    {
+      "id": 7339,
+      "name": "LY50QT-22",
+      "slug": "ly50qt-22"
+    },
+    {
+      "id": 7340,
+      "name": "LY50QT-26",
+      "slug": "ly50qt-26"
+    },
+    {
+      "id": 7341,
+      "name": "LY50QT-27",
+      "slug": "ly50qt-27"
+    },
+    {
+      "id": 7342,
+      "name": "LY125T-9",
+      "slug": "ly125t-9"
+    },
+    {
+      "id": 7343,
+      "name": "LY125T-22",
+      "slug": "ly125t-22"
+    },
+    {
+      "id": 7344,
+      "name": "LY125T-24",
+      "slug": "ly125t-24"
+    },
+    {
+      "id": 7345,
+      "name": "LY125T-26",
+      "slug": "ly125t-26"
+    },
+    {
+      "id": 7346,
+      "name": "LY125T-27",
+      "slug": "ly125t-27"
+    },
+    {
+      "id": 7347,
+      "name": "LY125T-28",
+      "slug": "ly125t-28"
+    },
+    {
+      "id": 7348,
+      "name": "LY150T",
+      "slug": "ly150t"
+    },
+    {
+      "id": 7349,
+      "name": "LY150T-7",
+      "slug": "ly150t-7"
+    },
+    {
+      "id": 7350,
+      "name": "LY150T-8",
+      "slug": "ly150t-8"
+    },
+    {
+      "id": 7351,
+      "name": "LY150T-9",
+      "slug": "ly150t-9"
+    },
+    {
+      "id": 7352,
+      "name": "LY150T-14",
+      "slug": "ly150t-14"
+    },
+    {
+      "id": 7353,
+      "name": "LY150T-22",
+      "slug": "ly150t-22"
+    },
+    {
+      "id": 7354,
+      "name": "LY150T-26",
+      "slug": "ly150t-26"
+    },
+    {
+      "id": 7355,
+      "name": "LY150T-27",
+      "slug": "ly150t-27"
+    },
+    {
+      "id": 7356,
+      "name": "LY150T-28",
+      "slug": "ly150t-28"
+    },
+    {
+      "id": 7358,
+      "name": "LY150T-30",
+      "slug": "ly150t-30"
+    },
+    {
+      "id": 7438,
+      "name": "Terco Manufacturing",
+      "slug": "terco-manufacturing"
+    },
+    {
+      "id": 7458,
+      "name": "GL1800",
+      "slug": "gl1800"
+    },
+    {
+      "id": 7626,
+      "name": "Vaporcon, LLC",
+      "slug": "vaporcon-llc"
+    },
+    {
+      "id": 7717,
+      "name": "SHANGHAI JMSTAR MOTORCYCLE",
+      "slug": "shanghai-jmstar-motorcycle"
+    },
+    {
+      "id": 7738,
+      "name": "Viper Motorcycle Company",
+      "slug": "viper-motorcycle-company"
+    },
+    {
+      "id": 7743,
+      "name": "V-Force Customs",
+      "slug": "v-force-customs"
+    },
+    {
+      "id": 7768,
+      "name": "Steamroller Motorcycle Company LLC",
+      "slug": "steamroller-motorcycle-company-llc"
+    },
+    {
+      "id": 7809,
+      "name": "JSD50QT-2/JSD150T-2/JDS250T-2",
+      "slug": "jsd50qt-2-jsd150t-2-jds250t-2"
+    },
+    {
+      "id": 7810,
+      "name": "JSD250T",
+      "slug": "jsd250t"
+    },
+    {
+      "id": 7811,
+      "name": "JSD50QT-3/JSD150T-3",
+      "slug": "jsd50qt-3-jsd150t-3"
+    },
+    {
+      "id": 7812,
+      "name": "JSD50QT-4/JSD150T-4",
+      "slug": "jsd50qt-4-jsd150t-4"
+    },
+    {
+      "id": 7813,
+      "name": "JSD50QT-5/JSD125T-5/JSD250T-5",
+      "slug": "jsd50qt-5-jsd125t-5-jsd250t-5"
+    },
+    {
+      "id": 7814,
+      "name": "JSD50QT-6/JSD125T-6/JSD250T-6",
+      "slug": "jsd50qt-6-jsd125t-6-jsd250t-6"
+    },
+    {
+      "id": 7815,
+      "name": "JSD125T-7",
+      "slug": "jsd125t-7"
+    },
+    {
+      "id": 7816,
+      "name": "JSD125T-8/JSD150T-8",
+      "slug": "jsd125t-8-jsd150t-8"
+    },
+    {
+      "id": 7817,
+      "name": "JSD50QT-9A/JSD125T-9/JSD150T-9",
+      "slug": "jsd50qt-9a-jsd125t-9-jsd150t-9"
+    },
+    {
+      "id": 7818,
+      "name": "JSD50QT-11/JSD125T-11/JSD150T-11",
+      "slug": "jsd50qt-11-jsd125t-11-jsd150t-11"
+    },
+    {
+      "id": 7819,
+      "name": "JSD50QT-13",
+      "slug": "jsd50qt-13"
+    },
+    {
+      "id": 7821,
+      "name": "JSD50QT-14",
+      "slug": "jsd50qt-14"
+    },
+    {
+      "id": 7822,
+      "name": "JSD50QT-15/JSD150T-15",
+      "slug": "jsd50qt-15-jsd150t-15"
+    },
+    {
+      "id": 7823,
+      "name": "JSD50QT-16/JSD150T-16",
+      "slug": "jsd50qt-16-jsd150t-16"
+    },
+    {
+      "id": 7824,
+      "name": "JSD50QT-17/JSD125T-17/",
+      "slug": "jsd50qt-17-jsd125t-17"
+    },
+    {
+      "id": 7825,
+      "name": "JSD50QT-18/JSD125T-18/JSD150T-18/SD250T-18",
+      "slug": "jsd50qt-18-jsd125t-18-jsd150t-18-sd250t-18"
+    },
+    {
+      "id": 7826,
+      "name": "JSD50QT-19/JSD125T-19/JSD150T-19",
+      "slug": "jsd50qt-19-jsd125t-19-jsd150t-19"
+    },
+    {
+      "id": 7827,
+      "name": "JSD50QT-20/JSD125-20/JSD150T-20",
+      "slug": "jsd50qt-20-jsd125-20-jsd150t-20"
+    },
+    {
+      "id": 7828,
+      "name": "JSD50QT-21/JSD150T-21/JSD125T-21",
+      "slug": "jsd50qt-21-jsd150t-21-jsd125t-21"
+    },
+    {
+      "id": 7830,
+      "name": "JSD50QT-23",
+      "slug": "jsd50qt-23"
+    },
+    {
+      "id": 7831,
+      "name": "JSD125T-22/JSD150T-22",
+      "slug": "jsd125t-22-jsd150t-22"
+    },
+    {
+      "id": 7859,
+      "name": "Twistercity Cycle Works",
+      "slug": "twistercity-cycle-works"
+    },
+    {
+      "id": 7875,
+      "name": "TRICKFIGHTERCUSTOMS LLC",
+      "slug": "trickfightercustoms-llc"
+    },
+    {
+      "id": 7879,
+      "name": "War Eagle Motorcycles",
+      "slug": "war-eagle-motorcycles"
+    },
+    {
+      "id": 7918,
+      "name": "SICK PIGS MOTORCYCLE COMPANY",
+      "slug": "sick-pigs-motorcycle-company"
+    },
+    {
+      "id": 8020,
+      "name": "T-N-A Custom Motorcycles",
+      "slug": "t-n-a-custom-motorcycles"
+    },
+    {
+      "id": 8050,
+      "name": "Universal Hovercraft",
+      "slug": "universal-hovercraft"
+    },
+    {
+      "id": 8217,
+      "name": "Westbury Handcrafted Motorcycles",
+      "slug": "westbury-handcrafted-motorcycles"
+    },
+    {
+      "id": 8321,
+      "name": "ZENGCHENG HAILI MOTORCYCLE CO",
+      "slug": "zengcheng-haili-motorcycle-co"
+    },
+    {
+      "id": 8338,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 8339,
+      "name": "Rescue",
+      "slug": "rescue"
+    },
+    {
+      "id": 8340,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 8341,
+      "name": "Airport",
+      "slug": "airport"
+    },
+    {
+      "id": 8432,
+      "name": "ZHEJIANG JMSTAR SHENKE MOTORCYCLE CO",
+      "slug": "zhejiang-jmstar-shenke-motorcycle-co"
+    },
+    {
+      "id": 8433,
+      "name": "YY150T/YY250T/YY150/YY250",
+      "slug": "yy150t-yy250t-yy150-yy250"
+    },
+    {
+      "id": 8434,
+      "name": "YY150T-2/YY250T-2/YY150-2/YY250-2",
+      "slug": "yy150t-2-yy250t-2-yy150-2-yy250-2"
+    },
+    {
+      "id": 8435,
+      "name": "YY50QT-3/YY150T-3/YY250T-3",
+      "slug": "yy50qt-3-yy150t-3-yy250t-3"
+    },
+    {
+      "id": 8436,
+      "name": "YY150T-4",
+      "slug": "yy150t-4"
+    },
+    {
+      "id": 8437,
+      "name": "YY50QT-5/YY150T-5",
+      "slug": "yy50qt-5-yy150t-5"
+    },
+    {
+      "id": 8438,
+      "name": "YY50QT-6",
+      "slug": "yy50qt-6"
+    },
+    {
+      "id": 8439,
+      "name": "YY50QT-7",
+      "slug": "yy50qt-7"
+    },
+    {
+      "id": 8440,
+      "name": "YY50QT-8/YY150T-8/YY250T-8",
+      "slug": "yy50qt-8-yy150t-8-yy250t-8"
+    },
+    {
+      "id": 8441,
+      "name": "YY50QT-10/YY150T-10",
+      "slug": "yy50qt-10-yy150t-10"
+    },
+    {
+      "id": 8442,
+      "name": "YY50QT-12/YY150T-12/YY250T-12",
+      "slug": "yy50qt-12-yy150t-12-yy250t-12"
+    },
+    {
+      "id": 8443,
+      "name": "YY50QT-16",
+      "slug": "yy50qt-16"
+    },
+    {
+      "id": 8444,
+      "name": "YY50QT-21/YY150T-21",
+      "slug": "yy50qt-21-yy150t-21"
+    },
+    {
+      "id": 8445,
+      "name": "YY50QT-28/YY150T-28",
+      "slug": "yy50qt-28-yy150t-28"
+    },
+    {
+      "id": 8446,
+      "name": "YY50QT-29/YY150T-29",
+      "slug": "yy50qt-29-yy150t-29"
+    },
+    {
+      "id": 8447,
+      "name": "YY50QT-30/YY150T-30",
+      "slug": "yy50qt-30-yy150t-30"
+    },
+    {
+      "id": 8448,
+      "name": "YY150T-19/YY250T-19",
+      "slug": "yy150t-19-yy250t-19"
+    },
+    {
+      "id": 8449,
+      "name": "YY250T-2A",
+      "slug": "yy250t-2a"
+    },
+    {
+      "id": 8530,
+      "name": "Manufacturas Hercules S.A.DE C.V.",
+      "slug": "manufacturas-hercules-s-a-de-c-v"
+    },
+    {
+      "id": 8536,
+      "name": "Mastercraft Tools Florida, Inc. dba Altocraft USA",
+      "slug": "mastercraft-tools-florida-inc-dba-altocraft-usa"
+    },
+    {
+      "id": 8585,
+      "name": "BMC Motorcycle Co.",
+      "slug": "bmc-motorcycle-co"
+    },
+    {
+      "id": 8628,
+      "name": "ZHEJIANG RIYA MOTORCYCLE CO",
+      "slug": "zhejiang-riya-motorcycle-co"
+    },
+    {
+      "id": 8661,
+      "name": "CENTRAL PURCHASING",
+      "slug": "central-purchasing"
+    },
+    {
+      "id": 8694,
+      "name": "Custom Motorcycle Works",
+      "slug": "custom-motorcycle-works"
+    },
+    {
+      "id": 8697,
+      "name": "CHANGSHU LIGHT MOTORCYCLE FACTORY",
+      "slug": "changshu-light-motorcycle-factory"
+    },
+    {
+      "id": 8742,
+      "name": "MD50QT",
+      "slug": "md50qt"
+    },
+    {
+      "id": 8743,
+      "name": "MD50QT-2",
+      "slug": "md50qt-2"
+    },
+    {
+      "id": 8744,
+      "name": "MD50QT-3",
+      "slug": "md50qt-3"
+    },
+    {
+      "id": 8745,
+      "name": "MD50QT-4",
+      "slug": "md50qt-4"
+    },
+    {
+      "id": 8746,
+      "name": "MD50QT-5",
+      "slug": "md50qt-5"
+    },
+    {
+      "id": 8747,
+      "name": "MD50QT-6",
+      "slug": "md50qt-6"
+    },
+    {
+      "id": 8748,
+      "name": "MD50QT-7",
+      "slug": "md50qt-7"
+    },
+    {
+      "id": 8749,
+      "name": "MD50QT-8",
+      "slug": "md50qt-8"
+    },
+    {
+      "id": 8750,
+      "name": "MD50QT-9",
+      "slug": "md50qt-9"
+    },
+    {
+      "id": 8751,
+      "name": "MD50QT-10",
+      "slug": "md50qt-10"
+    },
+    {
+      "id": 8752,
+      "name": "MD50QT-11",
+      "slug": "md50qt-11"
+    },
+    {
+      "id": 8753,
+      "name": "MD150T",
+      "slug": "md150t"
+    },
+    {
+      "id": 8754,
+      "name": "MD150T-2",
+      "slug": "md150t-2"
+    },
+    {
+      "id": 8755,
+      "name": "MD150T-3",
+      "slug": "md150t-3"
+    },
+    {
+      "id": 8756,
+      "name": "MD150T-4",
+      "slug": "md150t-4"
+    },
+    {
+      "id": 8757,
+      "name": "MD150T-5",
+      "slug": "md150t-5"
+    },
+    {
+      "id": 8758,
+      "name": "MD150T-6",
+      "slug": "md150t-6"
+    },
+    {
+      "id": 8759,
+      "name": "MD150T-7",
+      "slug": "md150t-7"
+    },
+    {
+      "id": 8760,
+      "name": "MD150T-8",
+      "slug": "md150t-8"
+    },
+    {
+      "id": 8762,
+      "name": "MD150T-10",
+      "slug": "md150t-10"
+    },
+    {
+      "id": 8763,
+      "name": "MD250T",
+      "slug": "md250t"
+    },
+    {
+      "id": 8764,
+      "name": "MD250T-2",
+      "slug": "md250t-2"
+    },
+    {
+      "id": 8765,
+      "name": "MD250T-3",
+      "slug": "md250t-3"
+    },
+    {
+      "id": 8766,
+      "name": "MD250T-4",
+      "slug": "md250t-4"
+    },
+    {
+      "id": 8769,
+      "name": "CHONGQUING DAJIANG MOTORCYCLES",
+      "slug": "chongquing-dajiang-motorcycles"
+    },
+    {
+      "id": 8810,
+      "name": "CIRCLE CITY CHOPPERS",
+      "slug": "circle-city-choppers"
+    },
+    {
+      "id": 8814,
+      "name": "CIRCLE D TRAILERS",
+      "slug": "circle-d-trailers"
+    },
+    {
+      "id": 8815,
+      "name": "CIRCLE H TRAILERS",
+      "slug": "circle-h-trailers"
+    },
+    {
+      "id": 8816,
+      "name": "CIRCLE R TRAILER MANUFACTURING",
+      "slug": "circle-r-trailer-manufacturing"
+    },
+    {
+      "id": 8851,
+      "name": "Pedal Style",
+      "slug": "pedal-style"
+    },
+    {
+      "id": 8854,
+      "name": "Grumpys Custom Motorcycles",
+      "slug": "grumpys-custom-motorcycles"
+    },
+    {
+      "id": 8941,
+      "name": "Iron Eagle Motorcycles",
+      "slug": "iron-eagle-motorcycles"
+    },
+    {
+      "id": 8968,
+      "name": "Junior Motorcycle Manufacturing Inc.",
+      "slug": "junior-motorcycle-manufacturing-inc"
+    },
+    {
+      "id": 8977,
+      "name": "Lambda",
+      "slug": "lambda"
+    },
+    {
+      "id": 8978,
+      "name": "Upsilon",
+      "slug": "upsilon"
+    },
+    {
+      "id": 8980,
+      "name": "Epsilon",
+      "slug": "epsilon"
+    },
+    {
+      "id": 8981,
+      "name": "Delta",
+      "slug": "delta"
+    },
+    {
+      "id": 8982,
+      "name": "Diablo",
+      "slug": "diablo"
+    },
+    {
+      "id": 9021,
+      "name": "PHOENIX MOTORCYCLE WORKS",
+      "slug": "phoenix-motorcycle-works"
+    },
+    {
+      "id": 9041,
+      "name": "Pierce Manufacturing",
+      "slug": "pierce-manufacturing"
+    },
+    {
+      "id": 9058,
+      "name": "Liberator Motorcycles, Inc.",
+      "slug": "liberator-motorcycles-inc"
+    },
+    {
+      "id": 9097,
+      "name": "Ningbo Motorcycle Factory",
+      "slug": "ningbo-motorcycle-factory"
+    },
+    {
+      "id": 9104,
+      "name": "Rockem & Sockem Motorcycle Co.",
+      "slug": "rockem-sockem-motorcycle-co"
+    },
+    {
+      "id": 9124,
+      "name": "Novak Custom Motorcycle",
+      "slug": "novak-custom-motorcycle"
+    },
+    {
+      "id": 9142,
+      "name": "Streamliner Motorcycles",
+      "slug": "streamliner-motorcycles"
+    },
+    {
+      "id": 9144,
+      "name": "Joker",
+      "slug": "joker"
+    },
+    {
+      "id": 9145,
+      "name": "Jack Pot",
+      "slug": "jack-pot"
+    },
+    {
+      "id": 9146,
+      "name": "Pay Off",
+      "slug": "pay-off"
+    },
+    {
+      "id": 9169,
+      "name": "RC MOTORSPORTS",
+      "slug": "rc-motorsports"
+    },
+    {
+      "id": 9182,
+      "name": "Shanghai Meitian Motorcycle Company., LTD.",
+      "slug": "shanghai-meitian-motorcycle-company-ltd"
+    },
+    {
+      "id": 9264,
+      "name": "Wenzhou Light Motorcycle Co. LTD. (Powersports)",
+      "slug": "wenzhou-light-motorcycle-co-ltd-powersports"
+    },
+    {
+      "id": 9280,
+      "name": "Xkeleton Motorcycle",
+      "slug": "xkeleton-motorcycle"
+    },
+    {
+      "id": 9318,
+      "name": "PMD Motorcycles",
+      "slug": "pmd-motorcycles"
+    },
+    {
+      "id": 9329,
+      "name": "Power Sports Factory dba Yamati Motorcycles",
+      "slug": "power-sports-factory-dba-yamati-motorcycles"
+    },
+    {
+      "id": 9634,
+      "name": "High Roller Custom Motorcycles, LLC",
+      "slug": "high-roller-custom-motorcycles-llc"
+    },
+    {
+      "id": 9641,
+      "name": "Fixed Cab",
+      "slug": "fixed-cab"
+    },
+    {
+      "id": 9642,
+      "name": "Tilt Cab",
+      "slug": "tilt-cab"
+    },
+    {
+      "id": 9760,
+      "name": "Calmarc Cabs",
+      "slug": "calmarc-cabs"
+    },
+    {
+      "id": 9798,
+      "name": "Maine Source Machining Co, Inc.",
+      "slug": "maine-source-machining-co-inc"
+    },
+    {
+      "id": 9817,
+      "name": "Circle N Trailers",
+      "slug": "circle-n-trailers"
+    },
+    {
+      "id": 9834,
+      "name": "BRC Custom Coaches & Trailers",
+      "slug": "brc-custom-coaches-trailers"
+    },
+    {
+      "id": 9865,
+      "name": "North American Motorcycles",
+      "slug": "north-american-motorcycles"
+    },
+    {
+      "id": 9935,
+      "name": "Equipment Source, Inc.",
+      "slug": "equipment-source-inc"
+    },
+    {
+      "id": 9949,
+      "name": "Monarch, LLC",
+      "slug": "monarch-llc"
+    },
+    {
+      "id": 10015,
+      "name": "Vintage Classic",
+      "slug": "vintage-classic"
+    },
+    {
+      "id": 10016,
+      "name": "ProSport (ProGlide)",
+      "slug": "prosport-proglide"
+    },
+    {
+      "id": 10017,
+      "name": "Coyote",
+      "slug": "coyote"
+    },
+    {
+      "id": 10018,
+      "name": "Vintage Light",
+      "slug": "vintage-light"
+    },
+    {
+      "id": 10019,
+      "name": "AeroGlide",
+      "slug": "aeroglide"
+    },
+    {
+      "id": 10020,
+      "name": "AeroSport",
+      "slug": "aerosport"
+    },
+    {
+      "id": 10021,
+      "name": "Bulldog",
+      "slug": "bulldog"
+    },
+    {
+      "id": 10022,
+      "name": "Pitbull",
+      "slug": "pitbull"
+    },
+    {
+      "id": 10023,
+      "name": "Boxer",
+      "slug": "boxer"
+    },
+    {
+      "id": 10024,
+      "name": "Vintage Sport",
+      "slug": "vintage-sport"
+    },
+    {
+      "id": 10025,
+      "name": "Husky",
+      "slug": "husky"
+    },
+    {
+      "id": 10026,
+      "name": "Mastiff",
+      "slug": "mastiff"
+    },
+    {
+      "id": 10027,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 10028,
+      "name": "Wolf",
+      "slug": "wolf"
+    },
+    {
+      "id": 10029,
+      "name": "Ridgeback",
+      "slug": "ridgeback"
+    },
+    {
+      "id": 10030,
+      "name": "Chopper - DT",
+      "slug": "chopper-dt"
+    },
+    {
+      "id": 10031,
+      "name": "Mutt",
+      "slug": "mutt"
+    },
+    {
+      "id": 10032,
+      "name": "K9",
+      "slug": "k9"
+    },
+    {
+      "id": 10033,
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "id": 10188,
+      "name": "Pedal",
+      "slug": "pedal"
+    },
+    {
+      "id": 10189,
+      "name": "Common",
+      "slug": "common"
+    },
+    {
+      "id": 10190,
+      "name": "Off-Road",
+      "slug": "off-road"
+    },
+    {
+      "id": 10469,
+      "name": "DRC Trailer and Sport",
+      "slug": "drc-trailer-and-sport"
+    },
+    {
+      "id": 10483,
+      "name": "Matri-Arc Creations LLC",
+      "slug": "matri-arc-creations-llc"
+    },
+    {
+      "id": 10504,
+      "name": "YY350S or YY350L To YY800S or YY800L",
+      "slug": "yy350s-or-yy350l-to-yy800s-or-yy800l"
+    },
+    {
+      "id": 10505,
+      "name": "YY350S-2 or YY350L-2 To YY8000S-2 or YY8000L-2",
+      "slug": "yy350s-2-or-yy350l-2-to-yy8000s-2-or-yy8000l-2"
+    },
+    {
+      "id": 10506,
+      "name": "YY305S-3 or YY350L-3 To YY8000S-3 or YY8000L-3",
+      "slug": "yy305s-3-or-yy350l-3-to-yy8000s-3-or-yy8000l-3"
+    },
+    {
+      "id": 10508,
+      "name": "YY350S-4 or YY350L-4 To YY8000S-4 or YY8000L-4",
+      "slug": "yy350s-4-or-yy350l-4-to-yy8000s-4-or-yy8000l-4"
+    },
+    {
+      "id": 10509,
+      "name": "YY350S-5 or YY350L-5 To YY8000S-5 or YY8000L-5",
+      "slug": "yy350s-5-or-yy350l-5-to-yy8000s-5-or-yy8000l-5"
+    },
+    {
+      "id": 10510,
+      "name": "YY350S-6 or YY350L-6 To YY8000S-6 or YY8000L-6",
+      "slug": "yy350s-6-or-yy350l-6-to-yy8000s-6-or-yy8000l-6"
+    },
+    {
+      "id": 10511,
+      "name": "YY350S-7 or YY350L-7 To YY8000S-7 or YY8000L-7",
+      "slug": "yy350s-7-or-yy350l-7-to-yy8000s-7-or-yy8000l-7"
+    },
+    {
+      "id": 10512,
+      "name": "YY350S-8 or YY350L-8 To YY8000S-8 or YY8000L-8",
+      "slug": "yy350s-8-or-yy350l-8-to-yy8000s-8-or-yy8000l-8"
+    },
+    {
+      "id": 10513,
+      "name": "YY350S-10 or YY350L-10 To YY8000S-10 or YY8000L-10",
+      "slug": "yy350s-10-or-yy350l-10-to-yy8000s-10-or-yy8000l-10"
+    },
+    {
+      "id": 10514,
+      "name": "YY350S-12 or YY350L-12 To YY8000S-10 or YY8000L-12",
+      "slug": "yy350s-12-or-yy350l-12-to-yy8000s-10-or-yy8000l-12"
+    },
+    {
+      "id": 10515,
+      "name": "YY350S-16 or YY350L-16 To YY8000S-16 or YY8000L-16",
+      "slug": "yy350s-16-or-yy350l-16-to-yy8000s-16-or-yy8000l-16"
+    },
+    {
+      "id": 10516,
+      "name": "YY350S-19 or YY350L-19 To YY8000S-19 or YY8000L-19",
+      "slug": "yy350s-19-or-yy350l-19-to-yy8000s-19-or-yy8000l-19"
+    },
+    {
+      "id": 10517,
+      "name": "YY350S-21 or YY350L-21 To YY8000S-21 or YY8000L-21",
+      "slug": "yy350s-21-or-yy350l-21-to-yy8000s-21-or-yy8000l-21"
+    },
+    {
+      "id": 10518,
+      "name": "YY350S-28 or YY350L-28 To YY8000S-28 or YY8000L-28",
+      "slug": "yy350s-28-or-yy350l-28-to-yy8000s-28-or-yy8000l-28"
+    },
+    {
+      "id": 10519,
+      "name": "YY350S-29 or YY350L-29 To YY8000S-29 or YY8000L-29",
+      "slug": "yy350s-29-or-yy350l-29-to-yy8000s-29-or-yy8000l-29"
+    },
+    {
+      "id": 10520,
+      "name": "YY350S-30 or YY350L-30 To YY8000S-30 or YY8000L-30",
+      "slug": "yy350s-30-or-yy350l-30-to-yy8000s-30-or-yy8000l-30"
+    },
+    {
+      "id": 10522,
+      "name": "Twist N' Go -TNG",
+      "slug": "twist-n-go-tng"
+    },
+    {
+      "id": 10525,
+      "name": "Underdog",
+      "slug": "underdog"
+    },
+    {
+      "id": 10533,
+      "name": "Firefighter Special Edition",
+      "slug": "firefighter-special-edition"
+    },
+    {
+      "id": 10534,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 10535,
+      "name": "Ranger",
+      "slug": "ranger"
+    },
+    {
+      "id": 10536,
+      "name": "Tejas",
+      "slug": "tejas"
+    },
+    {
+      "id": 10537,
+      "name": "Stalker",
+      "slug": "stalker"
+    },
+    {
+      "id": 10538,
+      "name": "Signature Series",
+      "slug": "signature-series"
+    },
+    {
+      "id": 10539,
+      "name": "Bandit",
+      "slug": "bandit"
+    },
+    {
+      "id": 10540,
+      "name": "Thunder",
+      "slug": "thunder"
+    },
+    {
+      "id": 10541,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 10542,
+      "name": "Bandera",
+      "slug": "bandera"
+    },
+    {
+      "id": 10543,
+      "name": "Classic Chop",
+      "slug": "classic-chop"
+    },
+    {
+      "id": 10544,
+      "name": "Roadster/Outlaw",
+      "slug": "roadster-outlaw"
+    },
+    {
+      "id": 10545,
+      "name": "Texas Chopper",
+      "slug": "texas-chopper"
+    },
+    {
+      "id": 10546,
+      "name": "Slammer",
+      "slug": "slammer"
+    },
+    {
+      "id": 10547,
+      "name": "The Judge",
+      "slug": "the-judge"
+    },
+    {
+      "id": 10548,
+      "name": "Tenth Anniversary Chopper",
+      "slug": "tenth-anniversary-chopper"
+    },
+    {
+      "id": 10549,
+      "name": "R & D",
+      "slug": "r-d"
+    },
+    {
+      "id": 10569,
+      "name": "Touring/Retro/Classic",
+      "slug": "touring-retro-classic"
+    },
+    {
+      "id": 10570,
+      "name": "Adventure",
+      "slug": "adventure"
+    },
+    {
+      "id": 10571,
+      "name": "MAX",
+      "slug": "max"
+    },
+    {
+      "id": 10572,
+      "name": "Mini-Scooter",
+      "slug": "mini-scooter"
+    },
+    {
+      "id": 10615,
+      "name": "TRAYLORCO",
+      "slug": "traylorco"
+    },
+    {
+      "id": 10971,
+      "name": "Bristol",
+      "slug": "bristol"
+    },
+    {
+      "id": 10972,
+      "name": "911",
+      "slug": "911"
+    },
+    {
+      "id": 10973,
+      "name": "Fairview",
+      "slug": "fairview"
+    },
+    {
+      "id": 11204,
+      "name": "Heavyweight Cruiser",
+      "slug": "heavyweight-cruiser"
+    },
+    {
+      "id": 11205,
+      "name": "Road Crew",
+      "slug": "road-crew"
+    },
+    {
+      "id": 11219,
+      "name": "Captain America",
+      "slug": "captain-america"
+    },
+    {
+      "id": 11220,
+      "name": "Billy Bike",
+      "slug": "billy-bike"
+    },
+    {
+      "id": 11221,
+      "name": "Clipper",
+      "slug": "clipper"
+    },
+    {
+      "id": 11222,
+      "name": "Indestructible",
+      "slug": "indestructible"
+    },
+    {
+      "id": 11223,
+      "name": "Excalibur",
+      "slug": "excalibur"
+    },
+    {
+      "id": 11224,
+      "name": "Freedom",
+      "slug": "freedom"
+    },
+    {
+      "id": 11225,
+      "name": "Nostalgia",
+      "slug": "nostalgia"
+    },
+    {
+      "id": 11226,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 11227,
+      "name": "Independence",
+      "slug": "independence"
+    },
+    {
+      "id": 11228,
+      "name": "200SL",
+      "slug": "200sl"
+    },
+    {
+      "id": 11229,
+      "name": "Liberty",
+      "slug": "liberty"
+    },
+    {
+      "id": 11230,
+      "name": "Revolution",
+      "slug": "revolution"
+    },
+    {
+      "id": 11231,
+      "name": "Nomad",
+      "slug": "nomad"
+    },
+    {
+      "id": 11232,
+      "name": "Patriot",
+      "slug": "patriot"
+    },
+    {
+      "id": 11233,
+      "name": "Roamer",
+      "slug": "roamer"
+    },
+    {
+      "id": 11234,
+      "name": "Invincible",
+      "slug": "invincible"
+    },
+    {
+      "id": 11235,
+      "name": "Thug",
+      "slug": "thug"
+    },
+    {
+      "id": 11236,
+      "name": "Xtasy",
+      "slug": "xtasy"
+    },
+    {
+      "id": 11237,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 11241,
+      "name": "280",
+      "slug": "280"
+    },
+    {
+      "id": 11242,
+      "name": "250",
+      "slug": "250"
+    },
+    {
+      "id": 11243,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 11246,
+      "name": "150",
+      "slug": "150"
+    },
+    {
+      "id": 11247,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 11248,
+      "name": "250",
+      "slug": "250"
+    },
+    {
+      "id": 11249,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 11250,
+      "name": "330",
+      "slug": "330"
+    },
+    {
+      "id": 11297,
+      "name": "Digger",
+      "slug": "digger"
+    },
+    {
+      "id": 11298,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 11299,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 11300,
+      "name": "69 Chopper",
+      "slug": "69-chopper"
+    },
+    {
+      "id": 11301,
+      "name": "Brawler",
+      "slug": "brawler"
+    },
+    {
+      "id": 11302,
+      "name": "Rockateer",
+      "slug": "rockateer"
+    },
+    {
+      "id": 11303,
+      "name": "V2",
+      "slug": "v2"
+    },
+    {
+      "id": 11451,
+      "name": "Metris",
+      "slug": "metris"
+    },
+    {
+      "id": 11452,
+      "name": "SLC-Class",
+      "slug": "slc-class"
+    },
+    {
+      "id": 11514,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 11515,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 11516,
+      "name": "Cub",
+      "slug": "cub"
+    },
+    {
+      "id": 11906,
+      "name": "Performance Street",
+      "slug": "performance-street"
+    },
+    {
+      "id": 11907,
+      "name": "Standard Street",
+      "slug": "standard-street"
+    },
+    {
+      "id": 11912,
+      "name": "Chief Classic",
+      "slug": "chief-classic"
+    },
+    {
+      "id": 11914,
+      "name": "Chief Dark Horse",
+      "slug": "chief-dark-horse"
+    },
+    {
+      "id": 11915,
+      "name": "Chief Vintage",
+      "slug": "chief-vintage"
+    },
+    {
+      "id": 11916,
+      "name": "Springfield",
+      "slug": "springfield"
+    },
+    {
+      "id": 11917,
+      "name": "Chieftain Dark Horse",
+      "slug": "chieftain-dark-horse"
+    },
+    {
+      "id": 11918,
+      "name": "Chieftan",
+      "slug": "chieftan"
+    },
+    {
+      "id": 11919,
+      "name": "Chief Roadmaster",
+      "slug": "chief-roadmaster"
+    },
+    {
+      "id": 11920,
+      "name": "Scout ABS",
+      "slug": "scout-abs"
+    },
+    {
+      "id": 11922,
+      "name": "Scout",
+      "slug": "scout"
+    },
+    {
+      "id": 11923,
+      "name": "Scout Sixty ABS",
+      "slug": "scout-sixty-abs"
+    },
+    {
+      "id": 11924,
+      "name": "Scout Sixty",
+      "slug": "scout-sixty"
+    },
+    {
+      "id": 11992,
+      "name": "Barclay Truck Rebuilders",
+      "slug": "barclay-truck-rebuilders"
+    },
+    {
+      "id": 12003,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 12004,
+      "name": "ATV",
+      "slug": "atv"
+    },
+    {
+      "id": 12086,
+      "name": "Rampless Motorcycle Trailers",
+      "slug": "rampless-motorcycle-trailers"
+    },
+    {
+      "id": 12138,
+      "name": "Circle R Trailers",
+      "slug": "circle-r-trailers"
+    },
+    {
+      "id": 12174,
+      "name": "Model 70",
+      "slug": "model-70"
+    },
+    {
+      "id": 12175,
+      "name": "Model 80",
+      "slug": "model-80"
+    },
+    {
+      "id": 12176,
+      "name": "Strick Commercial Trailer",
+      "slug": "strick-commercial-trailer"
+    },
+    {
+      "id": 12270,
+      "name": "Genave/NRC",
+      "slug": "genave-nrc"
+    },
+    {
+      "id": 12428,
+      "name": "Burch Body Works, Inc.",
+      "slug": "burch-body-works-inc"
+    },
+    {
+      "id": 12864,
+      "name": "LB150T",
+      "slug": "lb150t"
+    },
+    {
+      "id": 12867,
+      "name": "LB200Y-4",
+      "slug": "lb200y-4"
+    },
+    {
+      "id": 12868,
+      "name": "LB150T-26",
+      "slug": "lb150t-26"
+    },
+    {
+      "id": 12869,
+      "name": "LB150T-12",
+      "slug": "lb150t-12"
+    },
+    {
+      "id": 12871,
+      "name": "LB50QT-4",
+      "slug": "lb50qt-4"
+    },
+    {
+      "id": 12872,
+      "name": "LB250T-2",
+      "slug": "lb250t-2"
+    },
+    {
+      "id": 12874,
+      "name": "LB50QT-6",
+      "slug": "lb50qt-6"
+    },
+    {
+      "id": 12875,
+      "name": "LB150T-19",
+      "slug": "lb150t-19"
+    },
+    {
+      "id": 12876,
+      "name": "LB250-3",
+      "slug": "lb250-3"
+    },
+    {
+      "id": 12878,
+      "name": "LB200-2",
+      "slug": "lb200-2"
+    },
+    {
+      "id": 12880,
+      "name": "LB50QT-3",
+      "slug": "lb50qt-3"
+    },
+    {
+      "id": 12885,
+      "name": "Blue Thunder Custom Motorcycles Inc.",
+      "slug": "blue-thunder-custom-motorcycles-inc"
+    },
+    {
+      "id": 12892,
+      "name": "LB50QT-23",
+      "slug": "lb50qt-23"
+    },
+    {
+      "id": 12898,
+      "name": "Circle G Trailers",
+      "slug": "circle-g-trailers"
+    },
+    {
+      "id": 12956,
+      "name": "Dan Gurney Alligator Motorcycles, Inc.",
+      "slug": "dan-gurney-alligator-motorcycles-inc"
+    },
+    {
+      "id": 12985,
+      "name": "DayStar Motorcycles of America, Inc.",
+      "slug": "daystar-motorcycles-of-america-inc"
+    },
+    {
+      "id": 13134,
+      "name": "Mastercarry Trailer Manufacturing",
+      "slug": "mastercarry-trailer-manufacturing"
+    },
+    {
+      "id": 13225,
+      "name": "Skorczewski Welding",
+      "slug": "skorczewski-welding"
+    },
+    {
+      "id": 13323,
+      "name": "Groundpounder",
+      "slug": "groundpounder"
+    },
+    {
+      "id": 13324,
+      "name": "Fat Pounder",
+      "slug": "fat-pounder"
+    },
+    {
+      "id": 13378,
+      "name": "S",
+      "slug": "s"
+    },
+    {
+      "id": 13379,
+      "name": "S/SP",
+      "slug": "s-sp"
+    },
+    {
+      "id": 13381,
+      "name": "DS/DSP",
+      "slug": "ds-dsp"
+    },
+    {
+      "id": 13384,
+      "name": "FXP/FXRP",
+      "slug": "fxp-fxrp"
+    },
+    {
+      "id": 13385,
+      "name": "MX/MMX",
+      "slug": "mx-mmx"
+    },
+    {
+      "id": 13386,
+      "name": "FX/FXR",
+      "slug": "fx-fxr"
+    },
+    {
+      "id": 13388,
+      "name": "DS & DS Police",
+      "slug": "ds-ds-police"
+    },
+    {
+      "id": 13391,
+      "name": "XU",
+      "slug": "xu"
+    },
+    {
+      "id": 13393,
+      "name": "FXP",
+      "slug": "fxp"
+    },
+    {
+      "id": 13394,
+      "name": "DS",
+      "slug": "ds"
+    },
+    {
+      "id": 13395,
+      "name": "FX",
+      "slug": "fx"
+    },
+    {
+      "id": 13396,
+      "name": "XU-M",
+      "slug": "xu-m"
+    },
+    {
+      "id": 13397,
+      "name": "XD",
+      "slug": "xd"
+    },
+    {
+      "id": 13398,
+      "name": "MXD",
+      "slug": "mxd"
+    },
+    {
+      "id": 13399,
+      "name": "XU-LSM",
+      "slug": "xu-lsm"
+    },
+    {
+      "id": 13401,
+      "name": "X",
+      "slug": "x"
+    },
+    {
+      "id": 13558,
+      "name": "Legacy",
+      "slug": "legacy"
+    },
+    {
+      "id": 13559,
+      "name": "Eagle",
+      "slug": "eagle"
+    },
+    {
+      "id": 13604,
+      "name": "MST",
+      "slug": "mst"
+    },
+    {
+      "id": 13605,
+      "name": "MST-R",
+      "slug": "mst-r"
+    },
+    {
+      "id": 13641,
+      "name": "Pierce Mfg",
+      "slug": "pierce-mfg"
+    },
+    {
+      "id": 13730,
+      "name": "Chief Deluxe",
+      "slug": "chief-deluxe"
+    },
+    {
+      "id": 13795,
+      "name": "Vintage American",
+      "slug": "vintage-american"
+    },
+    {
+      "id": 13819,
+      "name": "ML-Class",
+      "slug": "ml-class"
+    },
+    {
+      "id": 13840,
+      "name": "XSPEED 50",
+      "slug": "xspeed-50"
+    },
+    {
+      "id": 13903,
+      "name": "RCM Motorcycles",
+      "slug": "rcm-motorcycles"
+    },
+    {
+      "id": 13962,
+      "name": "Capri",
+      "slug": "capri"
+    },
+    {
+      "id": 13963,
+      "name": "Topaz",
+      "slug": "topaz"
+    },
+    {
+      "id": 14005,
+      "name": "GLS-Class",
+      "slug": "gls-class"
+    },
+    {
+      "id": 14013,
+      "name": "190",
+      "slug": "190"
+    },
+    {
+      "id": 14014,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 14015,
+      "name": "500",
+      "slug": "500"
+    },
+    {
+      "id": 14051,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 14081,
+      "name": "L1013",
+      "slug": "l1013"
+    },
+    {
+      "id": 14082,
+      "name": "L1113",
+      "slug": "l1113"
+    },
+    {
+      "id": 14083,
+      "name": "L1116",
+      "slug": "l1116"
+    },
+    {
+      "id": 14084,
+      "name": "L1316",
+      "slug": "l1316"
+    },
+    {
+      "id": 14085,
+      "name": "L1418",
+      "slug": "l1418"
+    },
+    {
+      "id": 14087,
+      "name": "L1117",
+      "slug": "l1117"
+    },
+    {
+      "id": 14088,
+      "name": "L1317",
+      "slug": "l1317"
+    },
+    {
+      "id": 14089,
+      "name": "L1419",
+      "slug": "l1419"
+    },
+    {
+      "id": 14090,
+      "name": "LP1419",
+      "slug": "lp1419"
+    },
+    {
+      "id": 14091,
+      "name": "LPS1525",
+      "slug": "lps1525"
+    },
+    {
+      "id": 14092,
+      "name": "LP1219",
+      "slug": "lp1219"
+    },
+    {
+      "id": 14093,
+      "name": "L1319",
+      "slug": "l1319"
+    },
+    {
+      "id": 14195,
+      "name": "Lynx",
+      "slug": "lynx"
+    },
+    {
+      "id": 14201,
+      "name": "MARQUIS",
+      "slug": "marquis"
+    },
+    {
+      "id": 14276,
+      "name": "A16",
+      "slug": "a16"
+    },
+    {
+      "id": 14280,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 14282,
+      "name": "Four Horseman Motorcycle Co LLC",
+      "slug": "four-horseman-motorcycle-co-llc"
+    },
+    {
+      "id": 14300,
+      "name": "Intercontinental Truck Body",
+      "slug": "intercontinental-truck-body"
+    },
+    {
+      "id": 14620,
+      "name": "Zephyr",
+      "slug": "zephyr"
+    },
+    {
+      "id": 14708,
+      "name": "Flying Tiger",
+      "slug": "flying-tiger"
+    },
+    {
+      "id": 14709,
+      "name": "Twist N Go (TNG)",
+      "slug": "twist-n-go-tng"
+    },
+    {
+      "id": 14710,
+      "name": "L Series",
+      "slug": "l-series"
+    },
+    {
+      "id": 14713,
+      "name": "TNG Off Road",
+      "slug": "tng-off-road"
+    },
+    {
+      "id": 14714,
+      "name": "SR",
+      "slug": "sr"
+    },
+    {
+      "id": 14715,
+      "name": "MD50QT-12",
+      "slug": "md50qt-12"
+    },
+    {
+      "id": 14717,
+      "name": "MD150T-11",
+      "slug": "md150t-11"
+    },
+    {
+      "id": 14718,
+      "name": "MD150T-12",
+      "slug": "md150t-12"
+    },
+    {
+      "id": 14719,
+      "name": "MD250T-5",
+      "slug": "md250t-5"
+    },
+    {
+      "id": 14720,
+      "name": "MD300",
+      "slug": "md300"
+    },
+    {
+      "id": 14732,
+      "name": "HL50 series",
+      "slug": "hl50-series"
+    },
+    {
+      "id": 14733,
+      "name": "HL 100 series",
+      "slug": "hl-100-series"
+    },
+    {
+      "id": 14734,
+      "name": "HL 125 series",
+      "slug": "hl-125-series"
+    },
+    {
+      "id": 14735,
+      "name": "HL 150 series",
+      "slug": "hl-150-series"
+    },
+    {
+      "id": 14736,
+      "name": "HL 200 series",
+      "slug": "hl-200-series"
+    },
+    {
+      "id": 14737,
+      "name": "HL 250 series",
+      "slug": "hl-250-series"
+    },
+    {
+      "id": 14738,
+      "name": "HL 80 series",
+      "slug": "hl-80-series"
+    },
+    {
+      "id": 14739,
+      "name": "HL 90 series",
+      "slug": "hl-90-series"
+    },
+    {
+      "id": 14740,
+      "name": "HL 110 series",
+      "slug": "hl-110-series"
+    },
+    {
+      "id": 14741,
+      "name": "HL 350 series",
+      "slug": "hl-350-series"
+    },
+    {
+      "id": 14742,
+      "name": "HL 650 series",
+      "slug": "hl-650-series"
+    },
+    {
+      "id": 14773,
+      "name": "280",
+      "slug": "280"
+    },
+    {
+      "id": 14774,
+      "name": "240",
+      "slug": "240"
+    },
+    {
+      "id": 14775,
+      "name": "380",
+      "slug": "380"
+    },
+    {
+      "id": 14783,
+      "name": "Sirchie",
+      "slug": "sirchie"
+    },
+    {
+      "id": 14785,
+      "name": "Roadmaster",
+      "slug": "roadmaster"
+    },
+    {
+      "id": 14786,
+      "name": "Chieftain Limited",
+      "slug": "chieftain-limited"
+    },
+    {
+      "id": 14787,
+      "name": "Chieftain Elite/Jack Daniel's Limited Edition Indian Chieftain",
+      "slug": "chieftain-elite-jack-daniel-s-limited-edition-indian-chieftain"
+    },
+    {
+      "id": 15139,
+      "name": "Starlite 14",
+      "slug": "starlite-14"
+    },
+    {
+      "id": 15140,
+      "name": "Starlite 16",
+      "slug": "starlite-16"
+    },
+    {
+      "id": 15141,
+      "name": "Starlite 17",
+      "slug": "starlite-17"
+    },
+    {
+      "id": 15142,
+      "name": "Starlite 19",
+      "slug": "starlite-19"
+    },
+    {
+      "id": 15143,
+      "name": "Starlite 21",
+      "slug": "starlite-21"
+    },
+    {
+      "id": 15144,
+      "name": "Starlite 21 TD",
+      "slug": "starlite-21-td"
+    },
+    {
+      "id": 15145,
+      "name": "Starlite 21 SD",
+      "slug": "starlite-21-sd"
+    },
+    {
+      "id": 15146,
+      "name": "2000",
+      "slug": "2000"
+    },
+    {
+      "id": 15147,
+      "name": "2001",
+      "slug": "2001"
+    },
+    {
+      "id": 15148,
+      "name": "2002",
+      "slug": "2002"
+    },
+    {
+      "id": 15149,
+      "name": "2300",
+      "slug": "2300"
+    },
+    {
+      "id": 15150,
+      "name": "2301",
+      "slug": "2301"
+    },
+    {
+      "id": 15151,
+      "name": "Aerostar 700",
+      "slug": "aerostar-700"
+    },
+    {
+      "id": 15152,
+      "name": "Aerostar 800",
+      "slug": "aerostar-800"
+    },
+    {
+      "id": 15153,
+      "name": "Aerostar 1000",
+      "slug": "aerostar-1000"
+    },
+    {
+      "id": 15157,
+      "name": "750",
+      "slug": "750"
+    },
+    {
+      "id": 15189,
+      "name": "Commercial Structures Trailer",
+      "slug": "commercial-structures-trailer"
+    },
+    {
+      "id": 15199,
+      "name": "Suspended Style",
+      "slug": "suspended-style"
+    },
+    {
+      "id": 15200,
+      "name": "JL125 Series",
+      "slug": "jl125-series"
+    },
+    {
+      "id": 15201,
+      "name": "JL150 Series",
+      "slug": "jl150-series"
+    },
+    {
+      "id": 15202,
+      "name": "JL250 Series",
+      "slug": "jl250-series"
+    },
+    {
+      "id": 15863,
+      "name": "Monarch Trailer",
+      "slug": "monarch-trailer"
+    },
+    {
+      "id": 16206,
+      "name": "MT800GK/GK-1/GK-2/GK-3",
+      "slug": "mt800gk-gk-1-gk-2-gk-3"
+    },
+    {
+      "id": 16207,
+      "name": "MT150(T-A/T-2/T-8D/T-3E/T-26/T-27/T-18B/T-29/T-21)(GK/GK-2/GK-3)/125(T-15/T-24/T-21)",
+      "slug": "mt150-t-a-t-2-t-8d-t-3e-t-26-t-27-t-18b-t-29-t-21-gk-gk-2-gk-3-125-t-15-t-24-t-21"
+    },
+    {
+      "id": 16233,
+      "name": "Barcroft Welding and Ornamental Iron",
+      "slug": "barcroft-welding-and-ornamental-iron"
+    },
+    {
+      "id": 16294,
+      "name": "RC Trailers",
+      "slug": "rc-trailers"
+    },
+    {
+      "id": 17227,
+      "name": "Lerch RV",
+      "slug": "lerch-rv"
+    },
+    {
+      "id": 17251,
+      "name": "1 series",
+      "slug": "1-series"
+    },
+    {
+      "id": 17252,
+      "name": "2 series",
+      "slug": "2-series"
+    },
+    {
+      "id": 17253,
+      "name": "3 series",
+      "slug": "3-series"
+    },
+    {
+      "id": 17254,
+      "name": "4 series",
+      "slug": "4-series"
+    },
+    {
+      "id": 17255,
+      "name": "5 series",
+      "slug": "5-series"
+    },
+    {
+      "id": 17256,
+      "name": "6 series",
+      "slug": "6-series"
+    },
+    {
+      "id": 17257,
+      "name": "7 series",
+      "slug": "7-series"
+    },
+    {
+      "id": 17258,
+      "name": "8 series",
+      "slug": "8-series"
+    },
+    {
+      "id": 17259,
+      "name": "9 series",
+      "slug": "9-series"
+    },
+    {
+      "id": 17260,
+      "name": "10 series",
+      "slug": "10-series"
+    },
+    {
+      "id": 17261,
+      "name": "11 series",
+      "slug": "11-series"
+    },
+    {
+      "id": 17262,
+      "name": "12 series",
+      "slug": "12-series"
+    },
+    {
+      "id": 17263,
+      "name": "13 series",
+      "slug": "13-series"
+    },
+    {
+      "id": 17264,
+      "name": "14 series",
+      "slug": "14-series"
+    },
+    {
+      "id": 17413,
+      "name": "MD150T9",
+      "slug": "md150t9"
+    },
+    {
+      "id": 17544,
+      "name": "MANUFACTURERS RESOURCES INTERNATIONAL",
+      "slug": "manufacturers-resources-international"
+    },
+    {
+      "id": 17597,
+      "name": "400",
+      "slug": "400"
+    },
+    {
+      "id": 17598,
+      "name": "600",
+      "slug": "600"
+    },
+    {
+      "id": 17599,
+      "name": "350",
+      "slug": "350"
+    },
+    {
+      "id": 17600,
+      "name": "420",
+      "slug": "420"
+    },
+    {
+      "id": 17601,
+      "name": "560",
+      "slug": "560"
+    },
+    {
+      "id": 17602,
+      "name": "260",
+      "slug": "260"
+    },
+    {
+      "id": 17641,
+      "name": "Cleveland",
+      "slug": "cleveland"
+    },
+    {
+      "id": 17642,
+      "name": "Tornado",
+      "slug": "tornado"
+    },
+    {
+      "id": 17643,
+      "name": "Century",
+      "slug": "century"
+    },
+    {
+      "id": 17673,
+      "name": "WAGS MOTORCYCLE TRAILERS, LLC",
+      "slug": "wags-motorcycle-trailers-llc"
+    },
+    {
+      "id": 17699,
+      "name": "22 Magnum",
+      "slug": "22-magnum"
+    },
+    {
+      "id": 17700,
+      "name": "357 Magnum",
+      "slug": "357-magnum"
+    },
+    {
+      "id": 17701,
+      "name": "44 Magnum",
+      "slug": "44-magnum"
+    },
+    {
+      "id": 17702,
+      "name": "50 Caliber Magnum",
+      "slug": "50-caliber-magnum"
+    },
+    {
+      "id": 17703,
+      "name": "Bazooka",
+      "slug": "bazooka"
+    },
+    {
+      "id": 17761,
+      "name": "WAGS UNIQUE MOTORCYCLE TRAILERS",
+      "slug": "wags-unique-motorcycle-trailers"
+    },
+    {
+      "id": 17762,
+      "name": "System \"1\"",
+      "slug": "system-1"
+    },
+    {
+      "id": 17763,
+      "name": "System \"2\"",
+      "slug": "system-2"
+    },
+    {
+      "id": 17764,
+      "name": "System \"3\"",
+      "slug": "system-3"
+    },
+    {
+      "id": 17765,
+      "name": "System \"4\"",
+      "slug": "system-4"
+    },
+    {
+      "id": 17766,
+      "name": "System \"5\"",
+      "slug": "system-5"
+    },
+    {
+      "id": 17775,
+      "name": "Lambretta",
+      "slug": "lambretta"
+    },
+    {
+      "id": 17776,
+      "name": "Ural",
+      "slug": "ural"
+    },
+    {
+      "id": 17818,
+      "name": "TAKATI MOTORCYCLES LLC",
+      "slug": "takati-motorcycles-llc"
+    },
+    {
+      "id": 17823,
+      "name": "VORTEX MOTORCYCLES CO",
+      "slug": "vortex-motorcycles-co"
+    },
+    {
+      "id": 17824,
+      "name": "LT50QT-28",
+      "slug": "lt50qt-28"
+    },
+    {
+      "id": 17825,
+      "name": "LT50QT-29",
+      "slug": "lt50qt-29"
+    },
+    {
+      "id": 17826,
+      "name": "LT50QT-30",
+      "slug": "lt50qt-30"
+    },
+    {
+      "id": 17845,
+      "name": "WILDCAT MOTORCYCLES",
+      "slug": "wildcat-motorcycles"
+    },
+    {
+      "id": 17899,
+      "name": "SPECIAL CONSTRUCTION MOTORCYCLES",
+      "slug": "special-construction-motorcycles"
+    },
+    {
+      "id": 17967,
+      "name": "Arch Cargo Trailers",
+      "slug": "arch-cargo-trailers"
+    },
+    {
+      "id": 18086,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 18107,
+      "name": "DORCHEAT MANUFACTURING COMPANY",
+      "slug": "dorcheat-manufacturing-company"
+    },
+    {
+      "id": 18175,
+      "name": "Kahn",
+      "slug": "kahn"
+    },
+    {
+      "id": 18227,
+      "name": "INNOVATOR MOTORCYCLES",
+      "slug": "innovator-motorcycles"
+    },
+    {
+      "id": 18244,
+      "name": "HERCULES AJAX",
+      "slug": "hercules-ajax"
+    },
+    {
+      "id": 18338,
+      "name": "Power Tail",
+      "slug": "power-tail"
+    },
+    {
+      "id": 18339,
+      "name": "Power Dyna",
+      "slug": "power-dyna"
+    },
+    {
+      "id": 18340,
+      "name": "Power Rider",
+      "slug": "power-rider"
+    },
+    {
+      "id": 18341,
+      "name": "Power Boy",
+      "slug": "power-boy"
+    },
+    {
+      "id": 18342,
+      "name": "Power King",
+      "slug": "power-king"
+    },
+    {
+      "id": 18429,
+      "name": "ProStar 190 S",
+      "slug": "prostar-190-s"
+    },
+    {
+      "id": 18430,
+      "name": "ProStar 190 T",
+      "slug": "prostar-190-t"
+    },
+    {
+      "id": 18431,
+      "name": "Barefoot 200 S",
+      "slug": "barefoot-200-s"
+    },
+    {
+      "id": 18432,
+      "name": "ProStar 205 S",
+      "slug": "prostar-205-s"
+    },
+    {
+      "id": 18433,
+      "name": "ProStar 205 T",
+      "slug": "prostar-205-t"
+    },
+    {
+      "id": 18434,
+      "name": "Mari Star 225V T",
+      "slug": "mari-star-225v-t"
+    },
+    {
+      "id": 18435,
+      "name": "Mari Star 200V T",
+      "slug": "mari-star-200v-t"
+    },
+    {
+      "id": 18436,
+      "name": "Mari Star 200V S",
+      "slug": "mari-star-200v-s"
+    },
+    {
+      "id": 18576,
+      "name": "J & T MERCHANDISE INC",
+      "slug": "j-t-merchandise-inc"
+    },
+    {
+      "id": 18616,
+      "name": "Chaing Jaing 750-B",
+      "slug": "chaing-jaing-750-b"
+    },
+    {
+      "id": 18617,
+      "name": "Chaing Jaing 750-B-4",
+      "slug": "chaing-jaing-750-b-4"
+    },
+    {
+      "id": 18618,
+      "name": "Chaing Jaing 750-Z",
+      "slug": "chaing-jaing-750-z"
+    },
+    {
+      "id": 18619,
+      "name": "Hongdu 125",
+      "slug": "hongdu-125"
+    },
+    {
+      "id": 18627,
+      "name": "HERCULES MOTOR COACH",
+      "slug": "hercules-motor-coach"
+    },
+    {
+      "id": 18630,
+      "name": "Commercial Office",
+      "slug": "commercial-office"
+    },
+    {
+      "id": 18670,
+      "name": "HARCO TRAILERS",
+      "slug": "harco-trailers"
+    },
+    {
+      "id": 18792,
+      "name": "FORCE MANUFACTURING",
+      "slug": "force-manufacturing"
+    },
+    {
+      "id": 18826,
+      "name": "VRC INDUSTRIES TRAILER",
+      "slug": "vrc-industries-trailer"
+    },
+    {
+      "id": 18830,
+      "name": "Leisurestar 22D",
+      "slug": "leisurestar-22d"
+    },
+    {
+      "id": 18831,
+      "name": "Leisurestar 26S",
+      "slug": "leisurestar-26s"
+    },
+    {
+      "id": 18832,
+      "name": "Leisurestar 26K",
+      "slug": "leisurestar-26k"
+    },
+    {
+      "id": 18834,
+      "name": "Meteor",
+      "slug": "meteor"
+    },
+    {
+      "id": 18835,
+      "name": "Starmate",
+      "slug": "starmate"
+    },
+    {
+      "id": 18836,
+      "name": "Starmaster",
+      "slug": "starmaster"
+    },
+    {
+      "id": 18837,
+      "name": "Starflyer",
+      "slug": "starflyer"
+    },
+    {
+      "id": 18838,
+      "name": "Starstream",
+      "slug": "starstream"
+    },
+    {
+      "id": 18839,
+      "name": "Nova",
+      "slug": "nova"
+    },
+    {
+      "id": 18840,
+      "name": "Constellation",
+      "slug": "constellation"
+    },
+    {
+      "id": 18841,
+      "name": "Starliner (BSMT)",
+      "slug": "starliner-bsmt"
+    },
+    {
+      "id": 18842,
+      "name": "Meteorite",
+      "slug": "meteorite"
+    },
+    {
+      "id": 18843,
+      "name": "Starburst",
+      "slug": "starburst"
+    },
+    {
+      "id": 18844,
+      "name": "Starmaster Vista",
+      "slug": "starmaster-vista"
+    },
+    {
+      "id": 18845,
+      "name": "Starflyer Vista",
+      "slug": "starflyer-vista"
+    },
+    {
+      "id": 18846,
+      "name": "Starflite",
+      "slug": "starflite"
+    },
+    {
+      "id": 18847,
+      "name": "Sportstar",
+      "slug": "sportstar"
+    },
+    {
+      "id": 18848,
+      "name": "Roadstar",
+      "slug": "roadstar"
+    },
+    {
+      "id": 18849,
+      "name": "Lonestar",
+      "slug": "lonestar"
+    },
+    {
+      "id": 18850,
+      "name": "Leisurestar 850",
+      "slug": "leisurestar-850"
+    },
+    {
+      "id": 18851,
+      "name": "Leisurestar 851",
+      "slug": "leisurestar-851"
+    },
+    {
+      "id": 18852,
+      "name": "Leisurestar 852",
+      "slug": "leisurestar-852"
+    },
+    {
+      "id": 18853,
+      "name": "Leisurestar 950",
+      "slug": "leisurestar-950"
+    },
+    {
+      "id": 18854,
+      "name": "Leisurestar 1050",
+      "slug": "leisurestar-1050"
+    },
+    {
+      "id": 18855,
+      "name": "Leisurestar 951",
+      "slug": "leisurestar-951"
+    },
+    {
+      "id": 18856,
+      "name": "Leisurestar 30K",
+      "slug": "leisurestar-30k"
+    },
+    {
+      "id": 18948,
+      "name": "Springfield Dark Horse",
+      "slug": "springfield-dark-horse"
+    },
+    {
+      "id": 18952,
+      "name": "Chieftain Classic",
+      "slug": "chieftain-classic"
+    },
+    {
+      "id": 18954,
+      "name": "Roadmaster Elite",
+      "slug": "roadmaster-elite"
+    },
+    {
+      "id": 18955,
+      "name": "Scout Bobber ABS",
+      "slug": "scout-bobber-abs"
+    },
+    {
+      "id": 18956,
+      "name": "Scout Bobber",
+      "slug": "scout-bobber"
+    },
+    {
+      "id": 18982,
+      "name": "ARC Manufacturing",
+      "slug": "arc-manufacturing"
+    },
+    {
+      "id": 19271,
+      "name": "M & T RESEARCH AND DEVELOPMENT",
+      "slug": "m-t-research-and-development"
+    },
+    {
+      "id": 19520,
+      "name": "Wicked Cool Motorcycles",
+      "slug": "wicked-cool-motorcycles"
+    },
+    {
+      "id": 19529,
+      "name": "Brown's Welding and Steel Inc. dba North Force Mfg.",
+      "slug": "brown-s-welding-and-steel-inc-dba-north-force-mfg"
+    },
+    {
+      "id": 19703,
+      "name": "KR-1 Supersportt",
+      "slug": "kr-1-supersportt"
+    },
+    {
+      "id": 19704,
+      "name": "KR-2 Supersportt",
+      "slug": "kr-2-supersportt"
+    },
+    {
+      "id": 19705,
+      "name": "KR-3 Supersportt",
+      "slug": "kr-3-supersportt"
+    },
+    {
+      "id": 19706,
+      "name": "A1",
+      "slug": "a1"
+    },
+    {
+      "id": 19714,
+      "name": "Ace Motorcycle",
+      "slug": "ace-motorcycle"
+    },
+    {
+      "id": 19749,
+      "name": "Cabrillo King",
+      "slug": "cabrillo-king"
+    },
+    {
+      "id": 19750,
+      "name": "Diablo",
+      "slug": "diablo"
+    },
+    {
+      "id": 19751,
+      "name": "Rocket 88",
+      "slug": "rocket-88"
+    },
+    {
+      "id": 19752,
+      "name": "Stingrey",
+      "slug": "stingrey"
+    },
+    {
+      "id": 19753,
+      "name": "Vaquero",
+      "slug": "vaquero"
+    },
+    {
+      "id": 19754,
+      "name": "Ventana",
+      "slug": "ventana"
+    },
+    {
+      "id": 19783,
+      "name": "Luggage Trailer",
+      "slug": "luggage-trailer"
+    },
+    {
+      "id": 19794,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 19795,
+      "name": "Parachute",
+      "slug": "parachute"
+    },
+    {
+      "id": 19796,
+      "name": "Single",
+      "slug": "single"
+    },
+    {
+      "id": 19797,
+      "name": "Double",
+      "slug": "double"
+    },
+    {
+      "id": 19798,
+      "name": "Narrow",
+      "slug": "narrow"
+    },
+    {
+      "id": 19814,
+      "name": "Popper Chopper",
+      "slug": "popper-chopper"
+    },
+    {
+      "id": 19815,
+      "name": "Captain America",
+      "slug": "captain-america"
+    },
+    {
+      "id": 19816,
+      "name": "The Billy Bike",
+      "slug": "the-billy-bike"
+    },
+    {
+      "id": 20376,
+      "name": "Route Sixty Six Motorcycles LLC",
+      "slug": "route-sixty-six-motorcycles-llc"
+    },
+    {
+      "id": 20492,
+      "name": "BARCO Industrial Supply",
+      "slug": "barco-industrial-supply"
+    },
+    {
+      "id": 20534,
+      "name": "Independence Motorcycle Company",
+      "slug": "independence-motorcycle-company"
+    },
+    {
+      "id": 20569,
+      "name": "Demon Motorcycle",
+      "slug": "demon-motorcycle"
+    },
+    {
+      "id": 20579,
+      "name": "Taboo Motorcycle Co.",
+      "slug": "taboo-motorcycle-co"
+    },
+    {
+      "id": 20586,
+      "name": "Dominion Motorcycle",
+      "slug": "dominion-motorcycle"
+    },
+    {
+      "id": 20592,
+      "name": "Joe's Motorcycles",
+      "slug": "joe-s-motorcycles"
+    },
+    {
+      "id": 20632,
+      "name": "Sicilian",
+      "slug": "sicilian"
+    },
+    {
+      "id": 20747,
+      "name": "Beach City Motorcycles",
+      "slug": "beach-city-motorcycles"
+    },
+    {
+      "id": 20828,
+      "name": "Infamous Motorcycle",
+      "slug": "infamous-motorcycle"
+    },
+    {
+      "id": 20835,
+      "name": "King Custom Motorcycles",
+      "slug": "king-custom-motorcycles"
+    },
+    {
+      "id": 20965,
+      "name": "Hog Motorcycle Trailers",
+      "slug": "hog-motorcycle-trailers"
+    },
+    {
+      "id": 20967,
+      "name": "Chief Special Edition",
+      "slug": "chief-special-edition"
+    },
+    {
+      "id": 20968,
+      "name": "Chief T3 Special Edition",
+      "slug": "chief-t3-special-edition"
+    },
+    {
+      "id": 20969,
+      "name": "Scout Special Edition",
+      "slug": "scout-special-edition"
+    },
+    {
+      "id": 20970,
+      "name": "Scout Standard/Deluxe/Springfield",
+      "slug": "scout-standard-deluxe-springfield"
+    },
+    {
+      "id": 20971,
+      "name": "Scout Centennial",
+      "slug": "scout-centennial"
+    },
+    {
+      "id": 20972,
+      "name": "Spirit Standard/Deluxe/Raodmaster/Springfield",
+      "slug": "spirit-standard-deluxe-raodmaster-springfield"
+    },
+    {
+      "id": 20973,
+      "name": "Spirit Special Edition",
+      "slug": "spirit-special-edition"
+    },
+    {
+      "id": 20974,
+      "name": "Chief Standard/Springfield",
+      "slug": "chief-standard-springfield"
+    },
+    {
+      "id": 20975,
+      "name": "Chief Centennial",
+      "slug": "chief-centennial"
+    },
+    {
+      "id": 21107,
+      "name": "Standard Open Trailer",
+      "slug": "standard-open-trailer"
+    },
+    {
+      "id": 21108,
+      "name": "Enclosed Trailer",
+      "slug": "enclosed-trailer"
+    },
+    {
+      "id": 21139,
+      "name": "FDS0QT9",
+      "slug": "fds0qt9"
+    },
+    {
+      "id": 21160,
+      "name": "Marci's Diesel Service Inc",
+      "slug": "marci-s-diesel-service-inc"
+    },
+    {
+      "id": 21222,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    },
+    {
+      "id": 21249,
+      "name": "Verucci Motorcycles LLC",
+      "slug": "verucci-motorcycles-llc"
+    },
+    {
+      "id": 21390,
+      "name": "Mari Star 225 T",
+      "slug": "mari-star-225-t"
+    },
+    {
+      "id": 21391,
+      "name": "Mari Star 200 S",
+      "slug": "mari-star-200-s"
+    },
+    {
+      "id": 21462,
+      "name": "Mt Customs Motorcycles and Choppers LLC",
+      "slug": "mt-customs-motorcycles-and-choppers-llc"
+    },
+    {
+      "id": 21563,
+      "name": "Millennium Motorcycle Corporation",
+      "slug": "millennium-motorcycle-corporation"
+    },
+    {
+      "id": 21621,
+      "name": "Centennial Chief",
+      "slug": "centennial-chief"
+    },
+    {
+      "id": 21622,
+      "name": "Centennial Scout",
+      "slug": "centennial-scout"
+    },
+    {
+      "id": 21623,
+      "name": "Scout Rigid",
+      "slug": "scout-rigid"
+    },
+    {
+      "id": 21625,
+      "name": "Sport Chief",
+      "slug": "sport-chief"
+    },
+    {
+      "id": 21698,
+      "name": "Ambulance",
+      "slug": "ambulance"
+    },
+    {
+      "id": 21699,
+      "name": "Concrete",
+      "slug": "concrete"
+    },
+    {
+      "id": 21700,
+      "name": "Refuse",
+      "slug": "refuse"
+    },
+    {
+      "id": 21701,
+      "name": "H-Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 21702,
+      "name": "Tractor",
+      "slug": "tractor"
+    },
+    {
+      "id": 21703,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 21704,
+      "name": "Recovery",
+      "slug": "recovery"
+    },
+    {
+      "id": 21705,
+      "name": "Defense - Light",
+      "slug": "defense-light"
+    },
+    {
+      "id": 21706,
+      "name": "Defense - Medium",
+      "slug": "defense-medium"
+    },
+    {
+      "id": 21707,
+      "name": "Defense - Heavy",
+      "slug": "defense-heavy"
+    },
+    {
+      "id": 21901,
+      "name": "Kruzer Motorcycle Trailer",
+      "slug": "kruzer-motorcycle-trailer"
+    },
+    {
+      "id": 21923,
+      "name": "Standard A Frame Trailer",
+      "slug": "standard-a-frame-trailer"
+    },
+    {
+      "id": 21924,
+      "name": "Special Design",
+      "slug": "special-design"
+    },
+    {
+      "id": 21925,
+      "name": "Camper Frame",
+      "slug": "camper-frame"
+    },
+    {
+      "id": 22093,
+      "name": "Commercial Manufacturing & Industrial, Co.",
+      "slug": "commercial-manufacturing-industrial-co"
+    },
+    {
+      "id": 22230,
+      "name": "V-Nose",
+      "slug": "v-nose"
+    },
+    {
+      "id": 22231,
+      "name": "Inline",
+      "slug": "inline"
+    },
+    {
+      "id": 22232,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 22233,
+      "name": "ATV",
+      "slug": "atv"
+    },
+    {
+      "id": 22234,
+      "name": "PPT",
+      "slug": "ppt"
+    },
+    {
+      "id": 22235,
+      "name": "Camper",
+      "slug": "camper"
+    },
+    {
+      "id": 22286,
+      "name": "Neoteric Hovercraft, Inc.",
+      "slug": "neoteric-hovercraft-inc"
+    },
+    {
+      "id": 22296,
+      "name": "KAK Motorcycles, Inc",
+      "slug": "kak-motorcycles-inc"
+    },
+    {
+      "id": 22299,
+      "name": "Aggressor",
+      "slug": "aggressor"
+    },
+    {
+      "id": 22300,
+      "name": "Avenger",
+      "slug": "avenger"
+    },
+    {
+      "id": 22301,
+      "name": "Enforcer",
+      "slug": "enforcer"
+    },
+    {
+      "id": 22358,
+      "name": "Ordinary",
+      "slug": "ordinary"
+    },
+    {
+      "id": 22359,
+      "name": "Downward Sloping Frame",
+      "slug": "downward-sloping-frame"
+    },
+    {
+      "id": 22360,
+      "name": "Floor Panel Frame",
+      "slug": "floor-panel-frame"
+    },
+    {
+      "id": 22367,
+      "name": "BT50QT-9",
+      "slug": "bt50qt-9"
+    },
+    {
+      "id": 22415,
+      "name": "FX Motorcycle Design & Performance",
+      "slug": "fx-motorcycle-design-performance"
+    },
+    {
+      "id": 22458,
+      "name": "Speedfight2",
+      "slug": "speedfight2"
+    },
+    {
+      "id": 22459,
+      "name": "Vivacity",
+      "slug": "vivacity"
+    },
+    {
+      "id": 22460,
+      "name": "Looxor",
+      "slug": "looxor"
+    },
+    {
+      "id": 22461,
+      "name": "Trekker",
+      "slug": "trekker"
+    },
+    {
+      "id": 22462,
+      "name": "Chopper Works Performance Motorcycles",
+      "slug": "chopper-works-performance-motorcycles"
+    },
+    {
+      "id": 22473,
+      "name": "Boston Motorcycle Company",
+      "slug": "boston-motorcycle-company"
+    },
+    {
+      "id": 22517,
+      "name": "Heathen",
+      "slug": "heathen"
+    },
+    {
+      "id": 22518,
+      "name": "Instigator",
+      "slug": "instigator"
+    },
+    {
+      "id": 22519,
+      "name": "Forsaken",
+      "slug": "forsaken"
+    },
+    {
+      "id": 22520,
+      "name": "Punisher",
+      "slug": "punisher"
+    },
+    {
+      "id": 22547,
+      "name": "Dave Finn Motorcycles",
+      "slug": "dave-finn-motorcycles"
+    },
+    {
+      "id": 22549,
+      "name": "Death Row Motorcycles, LLC",
+      "slug": "death-row-motorcycles-llc"
+    },
+    {
+      "id": 22610,
+      "name": "Anarchy Motorcycle Company, LLC",
+      "slug": "anarchy-motorcycle-company-llc"
+    },
+    {
+      "id": 22650,
+      "name": "Run A Bout",
+      "slug": "run-a-bout"
+    },
+    {
+      "id": 22651,
+      "name": "Speedster",
+      "slug": "speedster"
+    },
+    {
+      "id": 22652,
+      "name": "Boardtracker",
+      "slug": "boardtracker"
+    },
+    {
+      "id": 22653,
+      "name": "Boardwalker",
+      "slug": "boardwalker"
+    },
+    {
+      "id": 22654,
+      "name": "Beachcomber",
+      "slug": "beachcomber"
+    },
+    {
+      "id": 22655,
+      "name": "Sprinter",
+      "slug": "sprinter"
+    },
+    {
+      "id": 22656,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 22659,
+      "name": "Bagster",
+      "slug": "bagster"
+    },
+    {
+      "id": 22660,
+      "name": "Prostreet",
+      "slug": "prostreet"
+    },
+    {
+      "id": 22661,
+      "name": "Barfly",
+      "slug": "barfly"
+    },
+    {
+      "id": 22662,
+      "name": "Bobster",
+      "slug": "bobster"
+    },
+    {
+      "id": 22663,
+      "name": "Texas Special",
+      "slug": "texas-special"
+    },
+    {
+      "id": 22664,
+      "name": "Reaper",
+      "slug": "reaper"
+    },
+    {
+      "id": 22665,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 22796,
+      "name": "Chieftain Elite",
+      "slug": "chieftain-elite"
+    },
+    {
+      "id": 22844,
+      "name": "Unique Motorcycle Co.",
+      "slug": "unique-motorcycle-co"
+    },
+    {
+      "id": 22855,
+      "name": "Stone's Motorcycle Company, Inc.",
+      "slug": "stone-s-motorcycle-company-inc"
+    },
+    {
+      "id": 22912,
+      "name": "Predator Motorcycle Company",
+      "slug": "predator-motorcycle-company"
+    },
+    {
+      "id": 22924,
+      "name": "TerraMarc Industries",
+      "slug": "terramarc-industries"
+    },
+    {
+      "id": 22942,
+      "name": "Moto Aupa",
+      "slug": "moto-aupa"
+    },
+    {
+      "id": 22946,
+      "name": "Pittsburgh Motorcycle Works",
+      "slug": "pittsburgh-motorcycle-works"
+    },
+    {
+      "id": 23023,
+      "name": "Digger HT",
+      "slug": "digger-ht"
+    },
+    {
+      "id": 23024,
+      "name": "Digger ST",
+      "slug": "digger-st"
+    },
+    {
+      "id": 23025,
+      "name": "Digger STF",
+      "slug": "digger-stf"
+    },
+    {
+      "id": 23026,
+      "name": "Digger DXF",
+      "slug": "digger-dxf"
+    },
+    {
+      "id": 23027,
+      "name": "Big Red Machine",
+      "slug": "big-red-machine"
+    },
+    {
+      "id": 23028,
+      "name": "The Captain",
+      "slug": "the-captain"
+    },
+    {
+      "id": 23029,
+      "name": "Billy Bike",
+      "slug": "billy-bike"
+    },
+    {
+      "id": 23030,
+      "name": "Premier",
+      "slug": "premier"
+    },
+    {
+      "id": 23031,
+      "name": "Digger DXFC",
+      "slug": "digger-dxfc"
+    },
+    {
+      "id": 23049,
+      "name": "Monarch Trailers Co",
+      "slug": "monarch-trailers-co"
+    },
+    {
+      "id": 23086,
+      "name": "Bivouac Commercial Vehicles",
+      "slug": "bivouac-commercial-vehicles"
+    },
+    {
+      "id": 23131,
+      "name": "CIRCLE W TRAILER MFG INC",
+      "slug": "circle-w-trailer-mfg-inc"
+    },
+    {
+      "id": 23185,
+      "name": "Balbi Rimorchi Srl",
+      "slug": "balbi-rimorchi-srl"
+    },
+    {
+      "id": 23225,
+      "name": "EZCS",
+      "slug": "ezcs"
+    },
+    {
+      "id": 23226,
+      "name": "TEZCS",
+      "slug": "tezcs"
+    },
+    {
+      "id": 23227,
+      "name": "EZY",
+      "slug": "ezy"
+    },
+    {
+      "id": 23228,
+      "name": "EZS",
+      "slug": "ezs"
+    },
+    {
+      "id": 23229,
+      "name": "STCB80/STCLE80",
+      "slug": "stcb80-stcle80"
+    },
+    {
+      "id": 23230,
+      "name": "STC",
+      "slug": "stc"
+    },
+    {
+      "id": 23231,
+      "name": "STC80",
+      "slug": "stc80"
+    },
+    {
+      "id": 23232,
+      "name": "STC90",
+      "slug": "stc90"
+    },
+    {
+      "id": 23234,
+      "name": "STC102",
+      "slug": "stc102"
+    },
+    {
+      "id": 23235,
+      "name": "TSTC96",
+      "slug": "tstc96"
+    },
+    {
+      "id": 23236,
+      "name": "TSTCL96",
+      "slug": "tstcl96"
+    },
+    {
+      "id": 23237,
+      "name": "EZTSC",
+      "slug": "eztsc"
+    },
+    {
+      "id": 23238,
+      "name": "EZLSC80",
+      "slug": "ezlsc80"
+    },
+    {
+      "id": 23239,
+      "name": "EZLSC90",
+      "slug": "ezlsc90"
+    },
+    {
+      "id": 23240,
+      "name": "EZLSC96",
+      "slug": "ezlsc96"
+    },
+    {
+      "id": 23241,
+      "name": "SMK",
+      "slug": "smk"
+    },
+    {
+      "id": 23242,
+      "name": "EZSC",
+      "slug": "ezsc"
+    },
+    {
+      "id": 23243,
+      "name": "EZLSC102",
+      "slug": "ezlsc102"
+    },
+    {
+      "id": 23244,
+      "name": "TEZLSC102",
+      "slug": "tezlsc102"
+    },
+    {
+      "id": 23245,
+      "name": "TEZSC",
+      "slug": "tezsc"
+    },
+    {
+      "id": 23269,
+      "name": "EZCSX",
+      "slug": "ezcsx"
+    },
+    {
+      "id": 23349,
+      "name": "Archer Manufacturing Corporation",
+      "slug": "archer-manufacturing-corporation"
+    },
+    {
+      "id": 23429,
+      "name": "Trailer Source, Inc.",
+      "slug": "trailer-source-inc"
+    },
+    {
+      "id": 23550,
+      "name": "Circle J",
+      "slug": "circle-j"
+    },
+    {
+      "id": 23709,
+      "name": "Architectural Welding & Design",
+      "slug": "architectural-welding-design"
+    },
+    {
+      "id": 23712,
+      "name": "Goodman HDS",
+      "slug": "goodman-hds"
+    },
+    {
+      "id": 23763,
+      "name": "G-Force Trailers LLC",
+      "slug": "g-force-trailers-llc"
+    },
+    {
+      "id": 23844,
+      "name": "MasterCraft Boat Company",
+      "slug": "mastercraft-boat-company"
+    },
+    {
+      "id": 23847,
+      "name": "Commercial Vehicles CV",
+      "slug": "commercial-vehicles-cv"
+    },
+    {
+      "id": 23885,
+      "name": "100",
+      "slug": "100"
+    },
+    {
+      "id": 23886,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 23887,
+      "name": "300/3000",
+      "slug": "300-3000"
+    },
+    {
+      "id": 23888,
+      "name": "400/4000",
+      "slug": "400-4000"
+    },
+    {
+      "id": 23889,
+      "name": "500/5000",
+      "slug": "500-5000"
+    },
+    {
+      "id": 23890,
+      "name": "600/6000",
+      "slug": "600-6000"
+    },
+    {
+      "id": 23891,
+      "name": "700/7000",
+      "slug": "700-7000"
+    },
+    {
+      "id": 23892,
+      "name": "8000",
+      "slug": "8000"
+    },
+    {
+      "id": 23893,
+      "name": "900",
+      "slug": "900"
+    },
+    {
+      "id": 23894,
+      "name": "T-4",
+      "slug": "t-4"
+    },
+    {
+      "id": 24057,
+      "name": "Circle H Trailer Company",
+      "slug": "circle-h-trailer-company"
+    },
+    {
+      "id": 24325,
+      "name": "Jack Daniel's Limited Edition Scout Bobber",
+      "slug": "jack-daniel-s-limited-edition-scout-bobber"
+    },
+    {
+      "id": 24326,
+      "name": "1 series",
+      "slug": "1-series"
+    },
+    {
+      "id": 24327,
+      "name": "2 series",
+      "slug": "2-series"
+    },
+    {
+      "id": 24328,
+      "name": "3 series",
+      "slug": "3-series"
+    },
+    {
+      "id": 24329,
+      "name": "4 series",
+      "slug": "4-series"
+    },
+    {
+      "id": 24330,
+      "name": "5 series",
+      "slug": "5-series"
+    },
+    {
+      "id": 24331,
+      "name": "6 series",
+      "slug": "6-series"
+    },
+    {
+      "id": 24332,
+      "name": "7 series",
+      "slug": "7-series"
+    },
+    {
+      "id": 24333,
+      "name": "8 series",
+      "slug": "8-series"
+    },
+    {
+      "id": 24334,
+      "name": "9 series",
+      "slug": "9-series"
+    },
+    {
+      "id": 24335,
+      "name": "10 series",
+      "slug": "10-series"
+    },
+    {
+      "id": 24336,
+      "name": "11 series",
+      "slug": "11-series"
+    },
+    {
+      "id": 24337,
+      "name": "12 series",
+      "slug": "12-series"
+    },
+    {
+      "id": 24338,
+      "name": "13 series",
+      "slug": "13-series"
+    },
+    {
+      "id": 24339,
+      "name": "14 series",
+      "slug": "14-series"
+    },
+    {
+      "id": 24340,
+      "name": "15 series",
+      "slug": "15-series"
+    },
+    {
+      "id": 24878,
+      "name": "Monarch - VC",
+      "slug": "monarch-vc"
+    },
+    {
+      "id": 24879,
+      "name": "A-Class",
+      "slug": "a-class"
+    },
+    {
+      "id": 24953,
+      "name": "ERC TRADING",
+      "slug": "erc-trading"
+    },
+    {
+      "id": 24985,
+      "name": "NKD",
+      "slug": "nkd"
+    },
+    {
+      "id": 25134,
+      "name": "Marauder",
+      "slug": "marauder"
+    },
+    {
+      "id": 25184,
+      "name": "RC Trailers",
+      "slug": "rc-trailers"
+    },
+    {
+      "id": 25533,
+      "name": "Churchill Manufacturing",
+      "slug": "churchill-manufacturing"
+    },
+    {
+      "id": 25666,
+      "name": "Arc Zone",
+      "slug": "arc-zone"
+    },
+    {
+      "id": 25786,
+      "name": "Boss Hawg",
+      "slug": "boss-hawg"
+    },
+    {
+      "id": 25787,
+      "name": "Boss Bagger",
+      "slug": "boss-bagger"
+    },
+    {
+      "id": 25788,
+      "name": "Fatback",
+      "slug": "fatback"
+    },
+    {
+      "id": 25789,
+      "name": "Swayback",
+      "slug": "swayback"
+    },
+    {
+      "id": 25790,
+      "name": "Razorback",
+      "slug": "razorback"
+    },
+    {
+      "id": 25860,
+      "name": "SR/F",
+      "slug": "sr-f"
+    },
+    {
+      "id": 25925,
+      "name": "FTR 1200",
+      "slug": "ftr-1200"
+    },
+    {
+      "id": 25926,
+      "name": "FTR 1200 S",
+      "slug": "ftr-1200-s"
+    },
+    {
+      "id": 25927,
+      "name": "FTR 1200 S Race Replica",
+      "slug": "ftr-1200-s-race-replica"
+    },
+    {
+      "id": 26252,
+      "name": "Roadmaster Dark Horse",
+      "slug": "roadmaster-dark-horse"
+    },
+    {
+      "id": 26329,
+      "name": "FT50QT-69A/FT125T-69A/FT150T-69A",
+      "slug": "ft50qt-69a-ft125t-69a-ft150t-69a"
+    },
+    {
+      "id": 26330,
+      "name": "FT50QT-A/FT125T-A/FT150T-A",
+      "slug": "ft50qt-a-ft125t-a-ft150t-a"
+    },
+    {
+      "id": 26331,
+      "name": "FT50QT-D/FT125T-D/FT150T-D",
+      "slug": "ft50qt-d-ft125t-d-ft150t-d"
+    },
+    {
+      "id": 26332,
+      "name": "FT50QT-E/FT125T-E/FT150T-E",
+      "slug": "ft50qt-e-ft125t-e-ft150t-e"
+    },
+    {
+      "id": 26333,
+      "name": "FT50QT-G/FT125T-G/FT150T-G",
+      "slug": "ft50qt-g-ft125t-g-ft150t-g"
+    },
+    {
+      "id": 26334,
+      "name": "FT50QT-E3/FT125T-E3/FT150T-E3",
+      "slug": "ft50qt-e3-ft125t-e3-ft150t-e3"
+    },
+    {
+      "id": 26335,
+      "name": "FT50QT-H/FT125T-H/FT150T-H",
+      "slug": "ft50qt-h-ft125t-h-ft150t-h"
+    },
+    {
+      "id": 26336,
+      "name": "FT50QT-K/FT125T-K/FT150T-K",
+      "slug": "ft50qt-k-ft125t-k-ft150t-k"
+    },
+    {
+      "id": 26337,
+      "name": "FT50QT-15A/FT125T-15A/FT150T-15A",
+      "slug": "ft50qt-15a-ft125t-15a-ft150t-15a"
+    },
+    {
+      "id": 26338,
+      "name": "FT50QT-F/FT125T-F/FT150T-F",
+      "slug": "ft50qt-f-ft125t-f-ft150t-f"
+    },
+    {
+      "id": 26339,
+      "name": "FT50QT-8B/FT125T-7B/FT150T-7B",
+      "slug": "ft50qt-8b-ft125t-7b-ft150t-7b"
+    },
+    {
+      "id": 26340,
+      "name": "FT50QT-8C/FT125T-8C/FT150T-8C",
+      "slug": "ft50qt-8c-ft125t-8c-ft150t-8c"
+    },
+    {
+      "id": 26341,
+      "name": "FT50QT-8/FT125T-7/FT150T-7",
+      "slug": "ft50qt-8-ft125t-7-ft150t-7"
+    },
+    {
+      "id": 26342,
+      "name": "FT50QT-8A/FT125T-7A/FT150T-7A",
+      "slug": "ft50qt-8a-ft125t-7a-ft150t-7a"
+    },
+    {
+      "id": 26343,
+      "name": "FT50QT-8E/FT125T-7E/FT150T-7E",
+      "slug": "ft50qt-8e-ft125t-7e-ft150t-7e"
+    },
+    {
+      "id": 26344,
+      "name": "FT50QT-8F/FT125T-7F/FT150T-7F",
+      "slug": "ft50qt-8f-ft125t-7f-ft150t-7f"
+    },
+    {
+      "id": 26345,
+      "name": "FT50QT-8G/FT125T-7G/FT150T-7G",
+      "slug": "ft50qt-8g-ft125t-7g-ft150t-7g"
+    },
+    {
+      "id": 26346,
+      "name": "FT50QT-8H/FT125T-7H/FT150T-7H",
+      "slug": "ft50qt-8h-ft125t-7h-ft150t-7h"
+    },
+    {
+      "id": 26347,
+      "name": "FT50QT-9/FT150T-9/FT250T-9/FT300T-9",
+      "slug": "ft50qt-9-ft150t-9-ft250t-9-ft300t-9"
+    },
+    {
+      "id": 26348,
+      "name": "FT50QT-10/FT150T-10/FT250T-10/FT300T-10",
+      "slug": "ft50qt-10-ft150t-10-ft250t-10-ft300t-10"
+    },
+    {
+      "id": 26349,
+      "name": "FT50QT-11/FT150T-11/FT250T-11/FT300T-11",
+      "slug": "ft50qt-11-ft150t-11-ft250t-11-ft300t-11"
+    },
+    {
+      "id": 26350,
+      "name": "FT50QT-11B/FT150T-11B/FT250T-11B/FT300T-11B",
+      "slug": "ft50qt-11b-ft150t-11b-ft250t-11b-ft300t-11b"
+    },
+    {
+      "id": 26351,
+      "name": "FT50QT-11D/FT150T-11D/FT250T-11D/FT300T-11D",
+      "slug": "ft50qt-11d-ft150t-11d-ft250t-11d-ft300t-11d"
+    },
+    {
+      "id": 26352,
+      "name": "FT50QT-12/FT125T-12/FT150T-12",
+      "slug": "ft50qt-12-ft125t-12-ft150t-12"
+    },
+    {
+      "id": 26353,
+      "name": "FT50QT-E5/FT125T-E5/FT150T-E5",
+      "slug": "ft50qt-e5-ft125t-e5-ft150t-e5"
+    },
+    {
+      "id": 26354,
+      "name": "FT50QT-15B/FT125T-15B/FT150T-15B",
+      "slug": "ft50qt-15b-ft125t-15b-ft150t-15b"
+    },
+    {
+      "id": 26355,
+      "name": "FT50QT-15D/FT125T-15D/FT150T-15D",
+      "slug": "ft50qt-15d-ft125t-15d-ft150t-15d"
+    },
+    {
+      "id": 26356,
+      "name": "FT50QT-18/FT150T-18/FT250T-18/FT300T-18",
+      "slug": "ft50qt-18-ft150t-18-ft250t-18-ft300t-18"
+    },
+    {
+      "id": 26357,
+      "name": "FT50QT-18AT150T-18A/FT250T-18A/FT300T-18A",
+      "slug": "ft50qt-18at150t-18a-ft250t-18a-ft300t-18a"
+    },
+    {
+      "id": 26358,
+      "name": "FT50QT-19/FT125T-19/FT150T-19",
+      "slug": "ft50qt-19-ft125t-19-ft150t-19"
+    },
+    {
+      "id": 26359,
+      "name": "FT50QT-20/FT125T-20/FT150T-20",
+      "slug": "ft50qt-20-ft125t-20-ft150t-20"
+    },
+    {
+      "id": 26360,
+      "name": "FT50QT-22/FT125T-22/FT150T-22",
+      "slug": "ft50qt-22-ft125t-22-ft150t-22"
+    },
+    {
+      "id": 26361,
+      "name": "FT50QT-23/FT125T-23/FT150T-23",
+      "slug": "ft50qt-23-ft125t-23-ft150t-23"
+    },
+    {
+      "id": 26362,
+      "name": "FT50QT-24/FT125T-24/FT150T-24/FT250T-24/FT300T-24",
+      "slug": "ft50qt-24-ft125t-24-ft150t-24-ft250t-24-ft300t-24"
+    },
+    {
+      "id": 26363,
+      "name": "FT50QT-27/FT125T-27/FT150T-27",
+      "slug": "ft50qt-27-ft125t-27-ft150t-27"
+    },
+    {
+      "id": 26364,
+      "name": "FT50QT-28/FT125T-28/FT150T-28",
+      "slug": "ft50qt-28-ft125t-28-ft150t-28"
+    },
+    {
+      "id": 26365,
+      "name": "FT50QT-30A/FT125T-30A/FT150T-30A",
+      "slug": "ft50qt-30a-ft125t-30a-ft150t-30a"
+    },
+    {
+      "id": 26366,
+      "name": "FT50QT-31/FT125T-31/FT150T-31",
+      "slug": "ft50qt-31-ft125t-31-ft150t-31"
+    },
+    {
+      "id": 26367,
+      "name": "FT50QT-31A/FT125T-31A/FT150T-31A",
+      "slug": "ft50qt-31a-ft125t-31a-ft150t-31a"
+    },
+    {
+      "id": 26368,
+      "name": "FT50QT-31B/FT125T-31B/FT150T-31B",
+      "slug": "ft50qt-31b-ft125t-31b-ft150t-31b"
+    },
+    {
+      "id": 26369,
+      "name": "FT50QT-32/FT150T-32",
+      "slug": "ft50qt-32-ft150t-32"
+    },
+    {
+      "id": 26370,
+      "name": "FT50QT-32A/FT150T-32A",
+      "slug": "ft50qt-32a-ft150t-32a"
+    },
+    {
+      "id": 26371,
+      "name": "FT50QT-34/FT150T-34",
+      "slug": "ft50qt-34-ft150t-34"
+    },
+    {
+      "id": 26372,
+      "name": "FT50QT-35/FT150T-35",
+      "slug": "ft50qt-35-ft150t-35"
+    },
+    {
+      "id": 26373,
+      "name": "FT50QT-36/FT125T-36/FT150T-36",
+      "slug": "ft50qt-36-ft125t-36-ft150t-36"
+    },
+    {
+      "id": 26374,
+      "name": "FT50QT-36A/FT125T-36A/FT150T-36A",
+      "slug": "ft50qt-36a-ft125t-36a-ft150t-36a"
+    },
+    {
+      "id": 26375,
+      "name": "FT50QT-37/FT125T-37/FT150T-37",
+      "slug": "ft50qt-37-ft125t-37-ft150t-37"
+    },
+    {
+      "id": 26376,
+      "name": "FT50QT-38/FT125T-38/FT150T-38",
+      "slug": "ft50qt-38-ft125t-38-ft150t-38"
+    },
+    {
+      "id": 26377,
+      "name": "FT50QT-39B/FT125T-39B/FT150T-39B",
+      "slug": "ft50qt-39b-ft125t-39b-ft150t-39b"
+    },
+    {
+      "id": 26378,
+      "name": "FT50QT-39C/FT125T-39C/FT150T-39C",
+      "slug": "ft50qt-39c-ft125t-39c-ft150t-39c"
+    },
+    {
+      "id": 26379,
+      "name": "FT50QT-40/FT125T-40/FT150T-40",
+      "slug": "ft50qt-40-ft125t-40-ft150t-40"
+    },
+    {
+      "id": 26380,
+      "name": "FT50QT-48/FT125T-48/FT150T-48",
+      "slug": "ft50qt-48-ft125t-48-ft150t-48"
+    },
+    {
+      "id": 26381,
+      "name": "FT50QT-50/FT125T-50/FT150T-50",
+      "slug": "ft50qt-50-ft125t-50-ft150t-50"
+    },
+    {
+      "id": 26382,
+      "name": "FT50QT-51/FT125T-51/FT150T-51",
+      "slug": "ft50qt-51-ft125t-51-ft150t-51"
+    },
+    {
+      "id": 26383,
+      "name": "FT50QT-51A/FT125T-51A/FT150T-51A",
+      "slug": "ft50qt-51a-ft125t-51a-ft150t-51a"
+    },
+    {
+      "id": 26384,
+      "name": "FT50QT-52/FT125T-52/FT150T-52",
+      "slug": "ft50qt-52-ft125t-52-ft150t-52"
+    },
+    {
+      "id": 26385,
+      "name": "FT50QT-52A/FT125T-52A/FT150T-52A",
+      "slug": "ft50qt-52a-ft125t-52a-ft150t-52a"
+    },
+    {
+      "id": 26386,
+      "name": "FT50QT-52C/FT125T-52C/FT150T-52C",
+      "slug": "ft50qt-52c-ft125t-52c-ft150t-52c"
+    },
+    {
+      "id": 26387,
+      "name": "FT50QT-55/FT125T-55/FT150T-55",
+      "slug": "ft50qt-55-ft125t-55-ft150t-55"
+    },
+    {
+      "id": 26388,
+      "name": "FT50QT-56/FT125T-56/FT150T-56",
+      "slug": "ft50qt-56-ft125t-56-ft150t-56"
+    },
+    {
+      "id": 26389,
+      "name": "FT50QT-57/FT125T-57/FT150T-57/FT250T-57/FT300T-57",
+      "slug": "ft50qt-57-ft125t-57-ft150t-57-ft250t-57-ft300t-57"
+    },
+    {
+      "id": 26390,
+      "name": "FT50QT-58/FT125T-58/FT150T-58/FT250T-58/FT300T-58",
+      "slug": "ft50qt-58-ft125t-58-ft150t-58-ft250t-58-ft300t-58"
+    },
+    {
+      "id": 26391,
+      "name": "FT50QT-59/FT125T-59/FT150T-59/FT250T-59/FT300T-59",
+      "slug": "ft50qt-59-ft125t-59-ft150t-59-ft250t-59-ft300t-59"
+    },
+    {
+      "id": 26392,
+      "name": "FT50QT-60/FT125T-60/FT150T-60/FT250T-60/FT300T-60",
+      "slug": "ft50qt-60-ft125t-60-ft150t-60-ft250t-60-ft300t-60"
+    },
+    {
+      "id": 26393,
+      "name": "FT50QT-61/FT125T-61/FT150T-61",
+      "slug": "ft50qt-61-ft125t-61-ft150t-61"
+    },
+    {
+      "id": 26394,
+      "name": "FT50QT-62/FT125T-62/FT150T-62",
+      "slug": "ft50qt-62-ft125t-62-ft150t-62"
+    },
+    {
+      "id": 26395,
+      "name": "FT50QT-63/FT125T-63/FT150T-63",
+      "slug": "ft50qt-63-ft125t-63-ft150t-63"
+    },
+    {
+      "id": 26396,
+      "name": "FT50QT-64/FT125T-64/FT150T-64",
+      "slug": "ft50qt-64-ft125t-64-ft150t-64"
+    },
+    {
+      "id": 26397,
+      "name": "FT50QT-65/FT125T-65/FT150T-65",
+      "slug": "ft50qt-65-ft125t-65-ft150t-65"
+    },
+    {
+      "id": 26398,
+      "name": "FT50QT-66/FT125T-66/FT150T-66",
+      "slug": "ft50qt-66-ft125t-66-ft150t-66"
+    },
+    {
+      "id": 26399,
+      "name": "FT50QT-67/FT125T-67/FT150T-67",
+      "slug": "ft50qt-67-ft125t-67-ft150t-67"
+    },
+    {
+      "id": 26400,
+      "name": "FT50QT-68/FT125T-68/FT150T-68",
+      "slug": "ft50qt-68-ft125t-68-ft150t-68"
+    },
+    {
+      "id": 26401,
+      "name": "FT50QT-69/FT125T-69/FT150T-69",
+      "slug": "ft50qt-69-ft125t-69-ft150t-69"
+    },
+    {
+      "id": 26402,
+      "name": "FT50QT-70/FT125T-70/FT150T-70",
+      "slug": "ft50qt-70-ft125t-70-ft150t-70"
+    },
+    {
+      "id": 26403,
+      "name": "FT50QT-71/FT125T-71/FT150T-71",
+      "slug": "ft50qt-71-ft125t-71-ft150t-71"
+    },
+    {
+      "id": 26404,
+      "name": "FT50QT-72/FT125T-72/FT150T-72",
+      "slug": "ft50qt-72-ft125t-72-ft150t-72"
+    },
+    {
+      "id": 26406,
+      "name": "FT150T-72/FT250T-72/FT300T-72",
+      "slug": "ft150t-72-ft250t-72-ft300t-72"
+    },
+    {
+      "id": 26407,
+      "name": "FT150T-73/FT250T-73/FT300T-73",
+      "slug": "ft150t-73-ft250t-73-ft300t-73"
+    },
+    {
+      "id": 26408,
+      "name": "FT150T-75/FT250T-75/FT300T-75",
+      "slug": "ft150t-75-ft250t-75-ft300t-75"
+    },
+    {
+      "id": 26409,
+      "name": "FT50QT-76/FT125T-76/FT150T-76",
+      "slug": "ft50qt-76-ft125t-76-ft150t-76"
+    },
+    {
+      "id": 26410,
+      "name": "FT50QT-77/FT125T-77/FT150T-77",
+      "slug": "ft50qt-77-ft125t-77-ft150t-77"
+    },
+    {
+      "id": 26411,
+      "name": "FT50QT-78/FT125T-78/FT150T-78",
+      "slug": "ft50qt-78-ft125t-78-ft150t-78"
+    },
+    {
+      "id": 26412,
+      "name": "FT50QT-79/FT125T-79/FT150T-79",
+      "slug": "ft50qt-79-ft125t-79-ft150t-79"
+    },
+    {
+      "id": 26413,
+      "name": "FT50QT-80/FT125T-80/FT150T-80",
+      "slug": "ft50qt-80-ft125t-80-ft150t-80"
+    },
+    {
+      "id": 26414,
+      "name": "FT50QT-81/FT125T-81/FT150T-81",
+      "slug": "ft50qt-81-ft125t-81-ft150t-81"
+    },
+    {
+      "id": 26415,
+      "name": "FT50QT-82/FT125T-82/FT150T-82",
+      "slug": "ft50qt-82-ft125t-82-ft150t-82"
+    },
+    {
+      "id": 26416,
+      "name": "FT50QT-83/FT125T-83/FT150T-83",
+      "slug": "ft50qt-83-ft125t-83-ft150t-83"
+    },
+    {
+      "id": 26417,
+      "name": "Electric Motorcycle - Lithium battery",
+      "slug": "electric-motorcycle-lithium-battery"
+    },
+    {
+      "id": 26418,
+      "name": "Electric Motorcycle - Lead Acid battery",
+      "slug": "electric-motorcycle-lead-acid-battery"
+    },
+    {
+      "id": 26419,
+      "name": "Electric Mopeds - Lithium battery",
+      "slug": "electric-mopeds-lithium-battery"
+    },
+    {
+      "id": 26420,
+      "name": "Electric Mopeds - Lead Acid battery",
+      "slug": "electric-mopeds-lead-acid-battery"
+    },
+    {
+      "id": 26455,
+      "name": "DSR Black Forest",
+      "slug": "dsr-black-forest"
+    },
+    {
+      "id": 26498,
+      "name": "GLB-Class",
+      "slug": "glb-class"
+    },
+    {
+      "id": 26499,
+      "name": "EQC-Class",
+      "slug": "eqc-class"
+    },
+    {
+      "id": 26508,
+      "name": "Arctic Cat",
+      "slug": "arctic-cat"
+    },
+    {
+      "id": 26568,
+      "name": "Shelby",
+      "slug": "shelby"
+    },
+    {
+      "id": 26586,
+      "name": "Warrior",
+      "slug": "warrior"
+    },
+    {
+      "id": 26587,
+      "name": "Police Special",
+      "slug": "police-special"
+    },
+    {
+      "id": 26588,
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "id": 26694,
+      "name": "ATV",
+      "slug": "atv"
+    },
+    {
+      "id": 26695,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 26721,
+      "name": "Black Widow Custom Motorcycle Works",
+      "slug": "black-widow-custom-motorcycle-works"
+    },
+    {
+      "id": 26781,
+      "name": "Castlerock Motorcycles",
+      "slug": "castlerock-motorcycles"
+    },
+    {
+      "id": 26876,
+      "name": "Circle M",
+      "slug": "circle-m"
+    },
+    {
+      "id": 26987,
+      "name": "E-Merge",
+      "slug": "e-merge"
+    },
+    {
+      "id": 27091,
+      "name": "LC02",
+      "slug": "lc02"
+    },
+    {
+      "id": 27143,
+      "name": "Rigid",
+      "slug": "rigid"
+    },
+    {
+      "id": 27144,
+      "name": "Softail",
+      "slug": "softail"
+    },
+    {
+      "id": 27145,
+      "name": "Dynamic Swing Arm",
+      "slug": "dynamic-swing-arm"
+    },
+    {
+      "id": 27166,
+      "name": "Hellbound Steel Motorcycles",
+      "slug": "hellbound-steel-motorcycles"
+    },
+    {
+      "id": 27168,
+      "name": "HUNS Motorcycles",
+      "slug": "huns-motorcycles"
+    },
+    {
+      "id": 27169,
+      "name": "3C",
+      "slug": "3c"
+    },
+    {
+      "id": 27170,
+      "name": "4C",
+      "slug": "4c"
+    },
+    {
+      "id": 27171,
+      "name": "5C",
+      "slug": "5c"
+    },
+    {
+      "id": 27172,
+      "name": "6C",
+      "slug": "6c"
+    },
+    {
+      "id": 27173,
+      "name": "7C",
+      "slug": "7c"
+    },
+    {
+      "id": 27174,
+      "name": "345",
+      "slug": "345"
+    },
+    {
+      "id": 27175,
+      "name": "338",
+      "slug": "338"
+    },
+    {
+      "id": 27176,
+      "name": "Drawworks Trailer",
+      "slug": "drawworks-trailer"
+    },
+    {
+      "id": 27177,
+      "name": "Equipment Trailer",
+      "slug": "equipment-trailer"
+    },
+    {
+      "id": 27226,
+      "name": "ONYX",
+      "slug": "onyx"
+    },
+    {
+      "id": 27227,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 27369,
+      "name": "Scout Bobber Sixty ABS",
+      "slug": "scout-bobber-sixty-abs"
+    },
+    {
+      "id": 27370,
+      "name": "Scout Bobber Sixty",
+      "slug": "scout-bobber-sixty"
+    },
+    {
+      "id": 27371,
+      "name": "FTR 1200 Rally",
+      "slug": "ftr-1200-rally"
+    },
+    {
+      "id": 27376,
+      "name": "Barco Pump Co.",
+      "slug": "barco-pump-co"
+    },
+    {
+      "id": 27391,
+      "name": "American Vintage Motorcycle",
+      "slug": "american-vintage-motorcycle"
+    },
+    {
+      "id": 27429,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 27430,
+      "name": "Small/Minibike",
+      "slug": "small-minibike"
+    },
+    {
+      "id": 27431,
+      "name": "Dual Sport",
+      "slug": "dual-sport"
+    },
+    {
+      "id": 27432,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 27433,
+      "name": "Touring/Sport Touring",
+      "slug": "touring-sport-touring"
+    },
+    {
+      "id": 27434,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 27435,
+      "name": "Cruising",
+      "slug": "cruising"
+    },
+    {
+      "id": 27436,
+      "name": "Dirt Bike",
+      "slug": "dirt-bike"
+    },
+    {
+      "id": 27437,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 27438,
+      "name": "Street/ProStreet",
+      "slug": "street-prostreet"
+    },
+    {
+      "id": 27439,
+      "name": "Moped/Mini-Bike",
+      "slug": "moped-mini-bike"
+    },
+    {
+      "id": 27654,
+      "name": "Challenger",
+      "slug": "challenger"
+    },
+    {
+      "id": 27677,
+      "name": "Independent Motorcycles",
+      "slug": "independent-motorcycles"
+    },
+    {
+      "id": 27833,
+      "name": "Spirit V8",
+      "slug": "spirit-v8"
+    },
+    {
+      "id": 28170,
+      "name": "BACK PORCH HOMES",
+      "slug": "back-porch-homes"
+    },
+    {
+      "id": 28275,
+      "name": "HERCULES ENTERPRISES LLC.",
+      "slug": "hercules-enterprises-llc"
+    },
+    {
+      "id": 28428,
+      "name": "Garcia's Trailers",
+      "slug": "garcia-s-trailers"
+    },
+    {
+      "id": 28429,
+      "name": "Circle 8",
+      "slug": "circle-8"
+    },
+    {
+      "id": 28454,
+      "name": "Super Chief",
+      "slug": "super-chief"
+    },
+    {
+      "id": 28455,
+      "name": "Chief Bobber",
+      "slug": "chief-bobber"
+    },
+    {
+      "id": 28456,
+      "name": "FTR",
+      "slug": "ftr"
+    },
+    {
+      "id": 28469,
+      "name": "Circle L",
+      "slug": "circle-l"
+    },
+    {
+      "id": 28849,
+      "name": "The Torch Chariot",
+      "slug": "the-torch-chariot"
+    },
+    {
+      "id": 28917,
+      "name": "Arcadia",
+      "slug": "arcadia"
+    },
+    {
+      "id": 28968,
+      "name": "S, SR",
+      "slug": "s-sr"
+    },
+    {
+      "id": 28969,
+      "name": "DS, DSP, DSR, DSRP",
+      "slug": "ds-dsp-dsr-dsrp"
+    },
+    {
+      "id": 28970,
+      "name": "FX, FXS, FXP",
+      "slug": "fx-fxs-fxp"
+    },
+    {
+      "id": 28971,
+      "name": "FXE",
+      "slug": "fxe"
+    },
+    {
+      "id": 29045,
+      "name": "EQS-Class Sedan",
+      "slug": "eqs-class-sedan"
+    },
+    {
+      "id": 29087,
+      "name": "ARC LINE MANUFACTURING LLC",
+      "slug": "arc-line-manufacturing-llc"
+    },
+    {
+      "id": 29167,
+      "name": "Bagger",
+      "slug": "bagger"
+    },
+    {
+      "id": 29297,
+      "name": "Vintage",
+      "slug": "vintage"
+    },
+    {
+      "id": 29381,
+      "name": "MX",
+      "slug": "mx"
+    },
+    {
+      "id": 29382,
+      "name": "Moto",
+      "slug": "moto"
+    },
+    {
+      "id": 29383,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 29384,
+      "name": "ST",
+      "slug": "st"
+    },
+    {
+      "id": 29557,
+      "name": "Scout Rogue",
+      "slug": "scout-rogue"
+    },
+    {
+      "id": 29558,
+      "name": "Scout Rogue Sixty",
+      "slug": "scout-rogue-sixty"
+    },
+    {
+      "id": 29559,
+      "name": "Scout Bobber Twenty",
+      "slug": "scout-bobber-twenty"
+    },
+    {
+      "id": 29586,
+      "name": "Pursuit",
+      "slug": "pursuit"
+    },
+    {
+      "id": 29625,
+      "name": "Vintage Dark Horse",
+      "slug": "vintage-dark-horse"
+    },
+    {
+      "id": 29626,
+      "name": "Roadmaster Limited",
+      "slug": "roadmaster-limited"
+    },
+    {
+      "id": 29627,
+      "name": "Jack Daniel's Limited Edition Roadmaster",
+      "slug": "jack-daniel-s-limited-edition-roadmaster"
+    },
+    {
+      "id": 29628,
+      "name": "Indian Challenger Dark Horse",
+      "slug": "indian-challenger-dark-horse"
+    },
+    {
+      "id": 29629,
+      "name": "Indian Challenger Limited",
+      "slug": "indian-challenger-limited"
+    },
+    {
+      "id": 29631,
+      "name": "Scout Bobber Twenty ABS",
+      "slug": "scout-bobber-twenty-abs"
+    },
+    {
+      "id": 29763,
+      "name": "ArcticMax",
+      "slug": "arcticmax"
+    },
+    {
+      "id": 29815,
+      "name": "Circle TM Trailers",
+      "slug": "circle-tm-trailers"
+    },
+    {
+      "id": 29849,
+      "name": "Silvercat Trailer Company LLC",
+      "slug": "silvercat-trailer-company-llc"
+    },
+    {
+      "id": 30119,
+      "name": "SR/S",
+      "slug": "sr-s"
+    },
+    {
+      "id": 30229,
+      "name": "EQE-Class Sedan",
+      "slug": "eqe-class-sedan"
+    },
+    {
+      "id": 30230,
+      "name": "EQB-Class",
+      "slug": "eqb-class"
+    },
+    {
+      "id": 30265,
+      "name": "EQS-Class SUV",
+      "slug": "eqs-class-suv"
+    },
+    {
+      "id": 30582,
+      "name": "S, SR, SP, SRP",
+      "slug": "s-sr-sp-srp"
+    },
+    {
+      "id": 30583,
+      "name": "FX, FXR, FXS, FXSR",
+      "slug": "fx-fxr-fxs-fxsr"
+    },
+    {
+      "id": 30596,
+      "name": "VECTOR",
+      "slug": "vector"
+    },
+    {
+      "id": 30790,
+      "name": "Indian Challenger Elite",
+      "slug": "indian-challenger-elite"
+    },
+    {
+      "id": 30791,
+      "name": "Indian Pursuit Dark Horse",
+      "slug": "indian-pursuit-dark-horse"
+    },
+    {
+      "id": 30793,
+      "name": "Indian Pursuit Limited",
+      "slug": "indian-pursuit-limited"
+    },
+    {
+      "id": 30795,
+      "name": "Scout Rogue Sixty ABS",
+      "slug": "scout-rogue-sixty-abs"
+    },
+    {
+      "id": 30886,
+      "name": "Perch & Nest",
+      "slug": "perch-nest"
+    },
+    {
+      "id": 30898,
+      "name": "DSR/X",
+      "slug": "dsr-x"
+    },
+    {
+      "id": 31085,
+      "name": "Chief Bobber Dark Horse",
+      "slug": "chief-bobber-dark-horse"
+    },
+    {
+      "id": 31097,
+      "name": "EQE-Class SUV",
+      "slug": "eqe-class-suv"
+    },
+    {
+      "id": 31119,
+      "name": "BA-2 - 170",
+      "slug": "ba-2-170"
+    },
+    {
+      "id": 31120,
+      "name": "BA-3 - 178",
+      "slug": "ba-3-178"
+    },
+    {
+      "id": 31122,
+      "name": "RCM MANUFACTURING",
+      "slug": "rcm-manufacturing"
+    },
+    {
+      "id": 31232,
+      "name": "S, SR, SRP",
+      "slug": "s-sr-srp"
+    },
+    {
+      "id": 31234,
+      "name": "S, SR, SP",
+      "slug": "s-sr-sp"
+    },
+    {
+      "id": 31350,
+      "name": "Arctic Blast",
+      "slug": "arctic-blast"
+    },
+    {
+      "id": 31382,
+      "name": "ROMARCO",
+      "slug": "romarco"
+    },
+    {
+      "id": 31419,
+      "name": "TRAILER SOURCES MANUFACTURER, LLC",
+      "slug": "trailer-sources-manufacturer-llc"
+    },
+    {
+      "id": 31532,
+      "name": "CharacterCarts",
+      "slug": "charactercarts"
+    },
+    {
+      "id": 31544,
+      "name": "FTR Z",
+      "slug": "ftr-z"
+    },
+    {
+      "id": 31649,
+      "name": "Scootercar",
+      "slug": "scootercar"
+    },
+    {
+      "id": 31652,
+      "name": "Jack Daniel's Limited Edition Chief Bobber Dark Horse",
+      "slug": "jack-daniel-s-limited-edition-chief-bobber-dark-horse"
+    },
+    {
+      "id": 31655,
+      "name": "Arcs",
+      "slug": "arcs"
+    },
+    {
+      "id": 31751,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31756,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31761,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31766,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    },
+    {
+      "id": 31771,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    },
+    {
+      "id": 31779,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31780,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31781,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31782,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    },
+    {
+      "id": 31783,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    },
+    {
+      "id": 31852,
+      "name": "JSD50QT - 12",
+      "slug": "jsd50qt-12"
+    },
+    {
+      "id": 32068,
+      "name": "ARCHE OLIVE COMPANY LLC.",
+      "slug": "arche-olive-company-llc"
+    },
+    {
+      "id": 32209,
+      "name": "Watercar",
+      "slug": "watercar"
+    },
+    {
+      "id": 32342,
+      "name": "B2",
+      "slug": "b2"
+    },
+    {
+      "id": 32351,
+      "name": "CIRCLE W TRAILERS",
+      "slug": "circle-w-trailers"
+    },
+    {
+      "id": 32530,
+      "name": "DSR",
+      "slug": "dsr"
+    },
+    {
+      "id": 32531,
+      "name": "FX, FXS",
+      "slug": "fx-fxs"
+    },
+    {
+      "id": 32653,
+      "name": "Chieftain",
+      "slug": "chieftain"
+    },
+    {
+      "id": 32654,
+      "name": "Super Chief Limited",
+      "slug": "super-chief-limited"
+    },
+    {
+      "id": 33099,
+      "name": "eSprinter",
+      "slug": "esprinter"
+    },
+    {
+      "id": 33274,
+      "name": "ARCAS TRAILER",
+      "slug": "arcas-trailer"
+    },
+    {
+      "id": 33495,
+      "name": "TRAILER SOURCE MANUFACTURING, LLC",
+      "slug": "trailer-source-manufacturing-llc"
+    },
+    {
+      "id": 33561,
+      "name": "Norcoast",
+      "slug": "norcoast"
+    },
+    {
+      "id": 33723,
+      "name": "BA-600",
+      "slug": "ba-600"
+    },
+    {
+      "id": 33724,
+      "name": "BA-700",
+      "slug": "ba-700"
+    },
+    {
+      "id": 33725,
+      "name": "BA-800",
+      "slug": "ba-800"
+    },
+    {
+      "id": 33726,
+      "name": "BA4L-600",
+      "slug": "ba4l-600"
+    },
+    {
+      "id": 33727,
+      "name": "BA4L-700",
+      "slug": "ba4l-700"
+    },
+    {
+      "id": 33728,
+      "name": "BA4L-800",
+      "slug": "ba4l-800"
+    },
+    {
+      "id": 33729,
+      "name": "BA4-700",
+      "slug": "ba4-700"
+    },
+    {
+      "id": 33730,
+      "name": "BA4-800",
+      "slug": "ba4-800"
+    },
+    {
+      "id": 33731,
+      "name": "BA4-1000",
+      "slug": "ba4-1000"
+    },
+    {
+      "id": 33732,
+      "name": "BA5-800",
+      "slug": "ba5-800"
+    },
+    {
+      "id": 33733,
+      "name": "BA5-1000",
+      "slug": "ba5-1000"
+    },
+    {
+      "id": 33734,
+      "name": "BA5-1200",
+      "slug": "ba5-1200"
+    },
+    {
+      "id": 33736,
+      "name": "CIRCLE A",
+      "slug": "circle-a"
+    },
+    {
+      "id": 33741,
+      "name": "FTR x RSD Super Hooligan",
+      "slug": "ftr-x-rsd-super-hooligan"
+    },
+    {
+      "id": 33769,
+      "name": "CLE",
+      "slug": "cle"
+    },
+    {
+      "id": 33816,
+      "name": "Deliverator",
+      "slug": "deliverator"
+    },
+    {
+      "id": 33817,
+      "name": "Camera Car",
+      "slug": "camera-car"
+    },
+    {
+      "id": 33818,
+      "name": "Rapid Responder",
+      "slug": "rapid-responder"
+    },
+    {
+      "id": 33819,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 33820,
+      "name": "FUV",
+      "slug": "fuv"
+    },
+    {
+      "id": 33861,
+      "name": "ARCANE TRAILERS",
+      "slug": "arcane-trailers"
+    },
+    {
+      "id": 33876,
+      "name": "Oso Loco Motorcycles",
+      "slug": "oso-loco-motorcycles"
+    },
+    {
+      "id": 33942,
+      "name": "Scout Classic",
+      "slug": "scout-classic"
+    },
+    {
+      "id": 33943,
+      "name": "Sport Scout",
+      "slug": "sport-scout"
+    },
+    {
+      "id": 33944,
+      "name": "101 Scout",
+      "slug": "101-scout"
+    },
+    {
+      "id": 33945,
+      "name": "Super Scout",
+      "slug": "super-scout"
+    },
+    {
+      "id": 33969,
+      "name": "Aggressor",
+      "slug": "aggressor"
+    },
+    {
+      "id": 33970,
+      "name": "Avenger",
+      "slug": "avenger"
+    },
+    {
+      "id": 33971,
+      "name": "Enforcer",
+      "slug": "enforcer"
+    },
+    {
+      "id": 34130,
+      "name": "BEARCO",
+      "slug": "bearco"
+    },
+    {
+      "id": 34275,
+      "name": "RCO",
+      "slug": "rco"
+    },
+    {
+      "id": 34296,
+      "name": "Ullman Motorcycle",
+      "slug": "ullman-motorcycle"
+    },
+    {
+      "id": 34582,
+      "name": "SE-F Factory (2T)",
+      "slug": "se-f-factory-2t"
+    },
+    {
+      "id": 34583,
+      "name": "SEF-F Factory (4T)",
+      "slug": "sef-f-factory-4t"
+    },
+    {
+      "id": 34584,
+      "name": "SE-RS Factory (4T)",
+      "slug": "se-rs-factory-4t"
+    },
+    {
+      "id": 34585,
+      "name": "SM-RS Factory (4T)",
+      "slug": "sm-rs-factory-4t"
+    },
+    {
+      "id": 34586,
+      "name": "ST-R Racing (2T)",
+      "slug": "st-r-racing-2t"
+    },
+    {
+      "id": 35051,
+      "name": "Saskarc Industries Inc",
+      "slug": "saskarc-industries-inc"
+    },
+    {
+      "id": 35166,
+      "name": "J-D's Motorcycle Stuff",
+      "slug": "j-d-s-motorcycle-stuff"
+    },
+    {
+      "id": 35194,
+      "name": "Bearcat",
+      "slug": "bearcat"
+    },
+    {
+      "id": 35241,
+      "name": "Scout Sixty Bobber",
+      "slug": "scout-sixty-bobber"
+    },
+    {
+      "id": 35242,
+      "name": "Sport Scout Sixty",
+      "slug": "sport-scout-sixty"
+    },
+    {
+      "id": 35243,
+      "name": "Scout Sixty Classic",
+      "slug": "scout-sixty-classic"
+    },
+    {
+      "id": 35417,
+      "name": "Ground Force Manufacturing",
+      "slug": "ground-force-manufacturing"
+    },
+    {
+      "id": 35554,
+      "name": "Bullet V8",
+      "slug": "bullet-v8"
+    },
+    {
+      "id": 35555,
+      "name": "Touring Motorcycle",
+      "slug": "touring-motorcycle"
+    },
+    {
+      "id": 35559,
+      "name": "CAZGIRCAZGIR-TOCCAZGIR CRYOGENICS",
+      "slug": "cazgircazgir-toccazgir-cryogenics"
+    },
+    {
+      "id": 36015,
+      "name": "Architecture Steel LLC",
+      "slug": "architecture-steel-llc"
+    },
+    {
+      "id": 36129,
+      "name": "Zurc Trailers",
+      "slug": "zurc-trailers"
+    },
+    {
+      "id": 36470,
+      "name": "Chieftain PowerPlus",
+      "slug": "chieftain-powerplus"
+    },
+    {
+      "id": 36471,
+      "name": "Roadmaster PowerPlus",
+      "slug": "roadmaster-powerplus"
+    },
+    {
+      "id": 36481,
+      "name": "XE",
+      "slug": "xe"
+    },
+    {
+      "id": 36482,
+      "name": "XB",
+      "slug": "xb"
+    },
+    {
+      "id": 36697,
+      "name": "Rivercraft",
+      "slug": "rivercraft"
+    },
+    {
+      "id": 36862,
+      "name": "Circle C",
+      "slug": "circle-c"
+    },
+    {
+      "id": 36957,
+      "name": "Zeus Force LLC",
+      "slug": "zeus-force-llc"
+    },
+    {
+      "id": 37170,
+      "name": "SEF-F 250 Factory",
+      "slug": "sef-f-250-factory"
+    },
+    {
+      "id": 37171,
+      "name": "SEF-F 300 Factory",
+      "slug": "sef-f-300-factory"
+    },
+    {
+      "id": 37172,
+      "name": "SEF-F 450 Factory",
+      "slug": "sef-f-450-factory"
+    },
+    {
+      "id": 37173,
+      "name": "SEF-F 500 Factory",
+      "slug": "sef-f-500-factory"
+    },
+    {
+      "id": 37174,
+      "name": "SE-F 125 Factory",
+      "slug": "se-f-125-factory"
+    },
+    {
+      "id": 37175,
+      "name": "SE-F 250 Factory",
+      "slug": "se-f-250-factory"
+    },
+    {
+      "id": 37176,
+      "name": "SE-F 300 Factory",
+      "slug": "se-f-300-factory"
+    },
+    {
+      "id": 37177,
+      "name": "ST-F 125 Factory",
+      "slug": "st-f-125-factory"
+    },
+    {
+      "id": 37178,
+      "name": "ST-F 250 Factory",
+      "slug": "st-f-250-factory"
+    },
+    {
+      "id": 37179,
+      "name": "ST-F 300 Factory",
+      "slug": "st-f-300-factory"
+    },
+    {
+      "id": 37339,
+      "name": "RSRCT",
+      "slug": "rsrct"
+    },
+    {
+      "id": 37342,
+      "name": "CIRCLE B TRAILERS",
+      "slug": "circle-b-trailers"
+    },
+    {
+      "id": 37417,
+      "name": "US ARC FORCE, INC.",
+      "slug": "us-arc-force-inc"
+    },
+    {
+      "id": 37984,
+      "name": "SCF-F 90 Factory",
+      "slug": "scf-f-90-factory"
+    },
+    {
+      "id": 38363,
+      "name": "ST-F 250",
+      "slug": "st-f-250"
+    },
+    {
+      "id": 38364,
+      "name": "SE-F 250",
+      "slug": "se-f-250"
+    },
+    {
+      "id": 38365,
+      "name": "SE-F 300",
+      "slug": "se-f-300"
+    },
+    {
+      "id": 38440,
+      "name": "Tourrider Business",
+      "slug": "tourrider-business"
+    },
+    {
+      "id": 38441,
+      "name": "Tourrider Premium",
+      "slug": "tourrider-premium"
+    }
+  ]
+}

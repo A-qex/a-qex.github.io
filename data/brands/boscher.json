@@ -1,0 +1,13 @@
+{
+  "id": 1528,
+  "name": "BOSCHER",
+  "slug": "boscher",
+  "logo": "logos/boscher.svg",
+  "models": [
+    {
+      "id": 5674,
+      "name": "Boscher",
+      "slug": "boscher"
+    }
+  ]
+}

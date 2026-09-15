@@ -1,0 +1,13 @@
+{
+  "id": 3561,
+  "name": "SIBERIAN TRAILERS",
+  "slug": "siberian-trailers",
+  "logo": "logos/siberian-trailers.svg",
+  "models": [
+    {
+      "id": 7914,
+      "name": "SIBERIAN TRAILERS",
+      "slug": "siberian-trailers"
+    }
+  ]
+}

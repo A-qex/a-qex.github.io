@@ -1,0 +1,13 @@
+{
+  "id": 7007,
+  "name": "TOY DOLLY",
+  "slug": "toy-dolly",
+  "logo": "logos/toy-dolly.svg",
+  "models": [
+    {
+      "id": 18629,
+      "name": "Toy Dolly",
+      "slug": "toy-dolly"
+    }
+  ]
+}

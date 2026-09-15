@@ -1,0 +1,13 @@
+{
+  "id": 3340,
+  "name": "CENTAURO",
+  "slug": "centauro",
+  "logo": "logos/centauro.svg",
+  "models": [
+    {
+      "id": 7532,
+      "name": "Centauro",
+      "slug": "centauro"
+    }
+  ]
+}

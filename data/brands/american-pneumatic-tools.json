@@ -1,0 +1,13 @@
+{
+  "id": 9522,
+  "name": "AMERICAN PNEUMATIC TOOLS",
+  "slug": "american-pneumatic-tools",
+  "logo": "logos/american-pneumatic-tools.svg",
+  "models": [
+    {
+      "id": 23802,
+      "name": "American Pneumatic Tools",
+      "slug": "american-pneumatic-tools"
+    }
+  ]
+}

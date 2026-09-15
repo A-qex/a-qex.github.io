@@ -1,0 +1,43 @@
+{
+  "id": 13751,
+  "name": "R & S",
+  "slug": "r-s",
+  "logo": "logos/r-s.svg",
+  "models": [
+    {
+      "id": 3879,
+      "name": "Dandy Digger & Supply",
+      "slug": "dandy-digger-supply"
+    },
+    {
+      "id": 6053,
+      "name": "M & M Trailer & Supply",
+      "slug": "m-m-trailer-supply"
+    },
+    {
+      "id": 8888,
+      "name": "H. Barber & Sons",
+      "slug": "h-barber-sons"
+    },
+    {
+      "id": 9204,
+      "name": "Spreuer & Son Inc.",
+      "slug": "spreuer-son-inc"
+    },
+    {
+      "id": 18827,
+      "name": "POTTER & SON TRAILER FABRICATING INC",
+      "slug": "potter-son-trailer-fabricating-inc"
+    },
+    {
+      "id": 35669,
+      "name": "ALL-EQUIP REPAIR & SERVICE LTD.",
+      "slug": "all-equip-repair-service-ltd"
+    },
+    {
+      "id": 36832,
+      "name": "R & S",
+      "slug": "r-s"
+    }
+  ]
+}

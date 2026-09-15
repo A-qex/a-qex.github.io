@@ -1,0 +1,13 @@
+{
+  "id": 8146,
+  "name": "CGM FABRICATIONS",
+  "slug": "cgm-fabrications",
+  "logo": "logos/cgm-fabrications.svg",
+  "models": [
+    {
+      "id": 21784,
+      "name": "CGM Fabrications Trailer",
+      "slug": "cgm-fabrications-trailer"
+    }
+  ]
+}

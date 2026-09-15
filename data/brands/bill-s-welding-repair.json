@@ -1,0 +1,13 @@
+{
+  "id": 7756,
+  "name": "BILL'S WELDING & REPAIR",
+  "slug": "bill-s-welding-repair",
+  "logo": "logos/bill-s-welding-repair.svg",
+  "models": [
+    {
+      "id": 20808,
+      "name": "Bill's Welding & Repair",
+      "slug": "bill-s-welding-repair"
+    }
+  ]
+}

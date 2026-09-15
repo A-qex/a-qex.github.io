@@ -1,0 +1,13 @@
+{
+  "id": 8655,
+  "name": "ALLSTATES PRODUCTION EQUIPMENT COMPANY",
+  "slug": "allstates-production-equipment-company",
+  "logo": "logos/allstates-production-equipment-company.svg",
+  "models": [
+    {
+      "id": 22706,
+      "name": "Allstates Production Equipment Company",
+      "slug": "allstates-production-equipment-company"
+    }
+  ]
+}

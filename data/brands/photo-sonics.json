@@ -1,0 +1,13 @@
+{
+  "id": 2753,
+  "name": "PHOTO-SONICS",
+  "slug": "photo-sonics",
+  "logo": "logos/photo-sonics.svg",
+  "models": [
+    {
+      "id": 6678,
+      "name": "Photo-Sonics",
+      "slug": "photo-sonics"
+    }
+  ]
+}

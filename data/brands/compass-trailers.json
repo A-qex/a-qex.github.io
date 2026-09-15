@@ -1,0 +1,13 @@
+{
+  "id": 11611,
+  "name": "COMPASS TRAILERS",
+  "slug": "compass-trailers",
+  "logo": "logos/compass-trailers.svg",
+  "models": [
+    {
+      "id": 30033,
+      "name": "Compass Trailers",
+      "slug": "compass-trailers"
+    }
+  ]
+}

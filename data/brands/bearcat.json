@@ -1,0 +1,68 @@
+{
+  "id": 7417,
+  "name": "BEARCAT",
+  "slug": "bearcat",
+  "logo": "logos/bearcat.svg",
+  "models": [
+    {
+      "id": 19794,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 19795,
+      "name": "Parachute",
+      "slug": "parachute"
+    },
+    {
+      "id": 19796,
+      "name": "Single",
+      "slug": "single"
+    },
+    {
+      "id": 19797,
+      "name": "Double",
+      "slug": "double"
+    },
+    {
+      "id": 19798,
+      "name": "Narrow",
+      "slug": "narrow"
+    },
+    {
+      "id": 22230,
+      "name": "V-Nose",
+      "slug": "v-nose"
+    },
+    {
+      "id": 22231,
+      "name": "Inline",
+      "slug": "inline"
+    },
+    {
+      "id": 22232,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 22233,
+      "name": "ATV",
+      "slug": "atv"
+    },
+    {
+      "id": 22234,
+      "name": "PPT",
+      "slug": "ppt"
+    },
+    {
+      "id": 22235,
+      "name": "Camper",
+      "slug": "camper"
+    },
+    {
+      "id": 35194,
+      "name": "Bearcat",
+      "slug": "bearcat"
+    }
+  ]
+}

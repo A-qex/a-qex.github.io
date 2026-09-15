@@ -1,0 +1,13 @@
+{
+  "id": 2660,
+  "name": "PEAK INDUSTRIES",
+  "slug": "peak-industries",
+  "logo": "logos/peak-industries.svg",
+  "models": [
+    {
+      "id": 6540,
+      "name": "Peak Industries",
+      "slug": "peak-industries"
+    }
+  ]
+}

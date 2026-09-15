@@ -1,0 +1,13 @@
+{
+  "id": 1785,
+  "name": "BAY BRIDGE MANUFACTURING",
+  "slug": "bay-bridge-manufacturing",
+  "logo": "logos/bay-bridge-manufacturing.svg",
+  "models": [
+    {
+      "id": 5221,
+      "name": "Bay Bridge Manufacturing",
+      "slug": "bay-bridge-manufacturing"
+    }
+  ]
+}

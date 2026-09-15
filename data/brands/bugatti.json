@@ -1,0 +1,38 @@
+{
+  "id": 454,
+  "name": "BUGATTI",
+  "slug": "bugatti",
+  "logo": "logos/bugatti.svg",
+  "models": [
+    {
+      "id": 1734,
+      "name": "Veyron",
+      "slug": "veyron"
+    },
+    {
+      "id": 19517,
+      "name": "Chiron",
+      "slug": "chiron"
+    },
+    {
+      "id": 23703,
+      "name": "EB110",
+      "slug": "eb110"
+    },
+    {
+      "id": 32270,
+      "name": "Chiron Pur Sport",
+      "slug": "chiron-pur-sport"
+    },
+    {
+      "id": 32271,
+      "name": "Chiron Supersport",
+      "slug": "chiron-supersport"
+    },
+    {
+      "id": 35729,
+      "name": "Mistral",
+      "slug": "mistral"
+    }
+  ]
+}

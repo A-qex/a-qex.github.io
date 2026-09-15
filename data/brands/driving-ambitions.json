@@ -1,0 +1,13 @@
+{
+  "id": 1283,
+  "name": "DRIVING AMBITIONS",
+  "slug": "driving-ambitions",
+  "logo": "logos/driving-ambitions.svg",
+  "models": [
+    {
+      "id": 5648,
+      "name": "Driving Ambitions",
+      "slug": "driving-ambitions"
+    }
+  ]
+}

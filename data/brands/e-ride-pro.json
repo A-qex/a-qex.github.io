@@ -1,0 +1,68 @@
+{
+  "id": 13389,
+  "name": "E RIDE PRO",
+  "slug": "e-ride-pro",
+  "logo": "logos/e-ride-pro.svg",
+  "models": [
+    {
+      "id": 35454,
+      "name": "Pro-S",
+      "slug": "pro-s"
+    },
+    {
+      "id": 35455,
+      "name": "Pro-SS",
+      "slug": "pro-ss"
+    },
+    {
+      "id": 35456,
+      "name": "Pro-SR",
+      "slug": "pro-sr"
+    },
+    {
+      "id": 35457,
+      "name": "Mini",
+      "slug": "mini"
+    },
+    {
+      "id": 35458,
+      "name": "Pro-SX",
+      "slug": "pro-sx"
+    },
+    {
+      "id": 35459,
+      "name": "Ventura",
+      "slug": "ventura"
+    },
+    {
+      "id": 38064,
+      "name": "Ventura X",
+      "slug": "ventura-x"
+    },
+    {
+      "id": 38065,
+      "name": "Mini R",
+      "slug": "mini-r"
+    },
+    {
+      "id": 38066,
+      "name": "Micro",
+      "slug": "micro"
+    },
+    {
+      "id": 38067,
+      "name": "DJ",
+      "slug": "dj"
+    },
+    {
+      "id": 38068,
+      "name": "DJR",
+      "slug": "djr"
+    },
+    {
+      "id": 38069,
+      "name": "50",
+      "slug": "50"
+    }
+  ]
+}

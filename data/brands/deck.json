@@ -1,0 +1,38 @@
+{
+  "id": 11412,
+  "name": "DECK",
+  "slug": "deck",
+  "logo": "logos/deck.svg",
+  "models": [
+    {
+      "id": 13491,
+      "name": "DECK OVER DOLLY",
+      "slug": "deck-over-dolly"
+    },
+    {
+      "id": 18522,
+      "name": "TOP DECK TRAILERS AND MOTORHOME INC.",
+      "slug": "top-deck-trailers-and-motorhome-inc"
+    },
+    {
+      "id": 25136,
+      "name": "Grainger Enterprises Inc. dba Cargo Deck LLC",
+      "slug": "grainger-enterprises-inc-dba-cargo-deck-llc"
+    },
+    {
+      "id": 29537,
+      "name": "DECK",
+      "slug": "deck"
+    },
+    {
+      "id": 31484,
+      "name": "MILLER’S CABINS AND DECKS",
+      "slug": "miller-s-cabins-and-decks"
+    },
+    {
+      "id": 32376,
+      "name": "SUPERIOR FLATDECKS",
+      "slug": "superior-flatdecks"
+    }
+  ]
+}

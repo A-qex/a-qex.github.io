@@ -1,0 +1,13 @@
+{
+  "id": 4629,
+  "name": "VICTOR VALLEY STEEL FABRICATORS",
+  "slug": "victor-valley-steel-fabricators",
+  "logo": "logos/victor-valley-steel-fabricators.svg",
+  "models": [
+    {
+      "id": 9812,
+      "name": "Victor Valley Steel Fabricators LLC",
+      "slug": "victor-valley-steel-fabricators-llc"
+    }
+  ]
+}

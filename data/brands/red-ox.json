@@ -1,0 +1,13 @@
+{
+  "id": 8078,
+  "name": "RED OX",
+  "slug": "red-ox",
+  "logo": "logos/red-ox.svg",
+  "models": [
+    {
+      "id": 21553,
+      "name": "Red Ox",
+      "slug": "red-ox"
+    }
+  ]
+}

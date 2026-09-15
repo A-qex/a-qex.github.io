@@ -1,0 +1,13 @@
+{
+  "id": 3376,
+  "name": "VESSEL SERVICE CO",
+  "slug": "vessel-service-co",
+  "logo": "logos/vessel-service-co.svg",
+  "models": [
+    {
+      "id": 7635,
+      "name": "Vessel Service Co",
+      "slug": "vessel-service-co"
+    }
+  ]
+}

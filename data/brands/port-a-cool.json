@@ -1,0 +1,13 @@
+{
+  "id": 2952,
+  "name": "PORT-A-COOL",
+  "slug": "port-a-cool",
+  "logo": "logos/port-a-cool.svg",
+  "models": [
+    {
+      "id": 6910,
+      "name": "Port-A-Cool",
+      "slug": "port-a-cool"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 11801,
+  "name": "RANKINS UNIQUES",
+  "slug": "rankins-uniques",
+  "logo": "logos/rankins-uniques.svg",
+  "models": [
+    {
+      "id": 30490,
+      "name": "Rankins Uniques",
+      "slug": "rankins-uniques"
+    },
+    {
+      "id": 30491,
+      "name": "M-80",
+      "slug": "m-80"
+    },
+    {
+      "id": 30492,
+      "name": "Unique Custom",
+      "slug": "unique-custom"
+    },
+    {
+      "id": 30493,
+      "name": "Reincarnated",
+      "slug": "reincarnated"
+    },
+    {
+      "id": 30494,
+      "name": "Ghost",
+      "slug": "ghost"
+    }
+  ]
+}

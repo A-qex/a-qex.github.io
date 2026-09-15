@@ -1,0 +1,13 @@
+{
+  "id": 11609,
+  "name": "EVERLITE TRAILERS",
+  "slug": "everlite-trailers",
+  "logo": "logos/everlite-trailers.svg",
+  "models": [
+    {
+      "id": 30032,
+      "name": "Everlite Trailers",
+      "slug": "everlite-trailers"
+    }
+  ]
+}

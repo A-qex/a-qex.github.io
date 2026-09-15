@@ -1,0 +1,13 @@
+{
+  "id": 8609,
+  "name": "STRICTLY CHOPPERS",
+  "slug": "strictly-choppers",
+  "logo": "logos/strictly-choppers.svg",
+  "models": [
+    {
+      "id": 22614,
+      "name": "Strictly Choppers",
+      "slug": "strictly-choppers"
+    }
+  ]
+}

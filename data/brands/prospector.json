@@ -1,0 +1,13 @@
+{
+  "id": 1933,
+  "name": "PROSPECTOR",
+  "slug": "prospector",
+  "logo": "logos/prospector.svg",
+  "models": [
+    {
+      "id": 5734,
+      "name": "Prospector",
+      "slug": "prospector"
+    }
+  ]
+}

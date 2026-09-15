@@ -1,0 +1,13 @@
+{
+  "id": 6561,
+  "name": "ALL STAR SOLUTIONS",
+  "slug": "all-star-solutions",
+  "logo": "logos/all-star-solutions.svg",
+  "models": [
+    {
+      "id": 17890,
+      "name": "All Star Solutions",
+      "slug": "all-star-solutions"
+    }
+  ]
+}

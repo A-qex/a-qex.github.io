@@ -1,0 +1,18 @@
+{
+  "id": 13208,
+  "name": "DURANGO",
+  "slug": "durango",
+  "logo": "logos/durango.svg",
+  "models": [
+    {
+      "id": 18789,
+      "name": "DURANGO TRAILER MFG.",
+      "slug": "durango-trailer-mfg"
+    },
+    {
+      "id": 35093,
+      "name": "Durango",
+      "slug": "durango"
+    }
+  ]
+}

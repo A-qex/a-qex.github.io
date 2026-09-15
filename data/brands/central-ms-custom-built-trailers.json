@@ -1,0 +1,13 @@
+{
+  "id": 1721,
+  "name": "CENTRAL MS CUSTOM BUILT TRAILERS",
+  "slug": "central-ms-custom-built-trailers",
+  "logo": "logos/central-ms-custom-built-trailers.svg",
+  "models": [
+    {
+      "id": 5162,
+      "name": "Central MS Custom Built Trailers",
+      "slug": "central-ms-custom-built-trailers"
+    }
+  ]
+}

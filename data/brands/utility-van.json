@@ -1,0 +1,13 @@
+{
+  "id": 8209,
+  "name": "UTILITY VAN",
+  "slug": "utility-van",
+  "logo": "logos/utility-van.svg",
+  "models": [
+    {
+      "id": 21885,
+      "name": "Utility Van",
+      "slug": "utility-van"
+    }
+  ]
+}

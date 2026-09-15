@@ -1,0 +1,13 @@
+{
+  "id": 11049,
+  "name": "DOUBLE H",
+  "slug": "double-h",
+  "logo": "logos/double-h.svg",
+  "models": [
+    {
+      "id": 28837,
+      "name": "DOUBLE H",
+      "slug": "double-h"
+    }
+  ]
+}

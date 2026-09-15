@@ -1,0 +1,13 @@
+{
+  "id": 7146,
+  "name": "NORTH STAR MFG",
+  "slug": "north-star-mfg",
+  "logo": "logos/north-star-mfg.svg",
+  "models": [
+    {
+      "id": 19012,
+      "name": "NORTH STAR MFG",
+      "slug": "north-star-mfg"
+    }
+  ]
+}

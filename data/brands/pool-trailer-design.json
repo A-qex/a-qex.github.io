@@ -1,0 +1,13 @@
+{
+  "id": 2931,
+  "name": "POOL TRAILER DESIGN",
+  "slug": "pool-trailer-design",
+  "logo": "logos/pool-trailer-design.svg",
+  "models": [
+    {
+      "id": 6887,
+      "name": "Pool Trailer Design",
+      "slug": "pool-trailer-design"
+    }
+  ]
+}

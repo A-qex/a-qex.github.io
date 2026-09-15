@@ -1,0 +1,33 @@
+{
+  "id": 4550,
+  "name": "VANLEIGH RV",
+  "slug": "vanleigh-rv",
+  "logo": "logos/vanleigh-rv.svg",
+  "models": [
+    {
+      "id": 9651,
+      "name": "Vanleigh RV",
+      "slug": "vanleigh-rv"
+    },
+    {
+      "id": 28339,
+      "name": "Beacon",
+      "slug": "beacon"
+    },
+    {
+      "id": 28340,
+      "name": "Pinecrest",
+      "slug": "pinecrest"
+    },
+    {
+      "id": 28341,
+      "name": "Vilano",
+      "slug": "vilano"
+    },
+    {
+      "id": 29640,
+      "name": "Ambition",
+      "slug": "ambition"
+    }
+  ]
+}

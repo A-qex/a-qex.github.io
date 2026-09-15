@@ -1,0 +1,13 @@
+{
+  "id": 8649,
+  "name": "ROBERTS AUTO SALES",
+  "slug": "roberts-auto-sales",
+  "logo": "logos/roberts-auto-sales.svg",
+  "models": [
+    {
+      "id": 22700,
+      "name": "Roberts Auto Sales",
+      "slug": "roberts-auto-sales"
+    }
+  ]
+}

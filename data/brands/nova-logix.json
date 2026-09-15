@@ -1,0 +1,13 @@
+{
+  "id": 12479,
+  "name": "NOVA LOGIX",
+  "slug": "nova-logix",
+  "logo": "logos/nova-logix.svg",
+  "models": [
+    {
+      "id": 32546,
+      "name": "NOVA LOGIX",
+      "slug": "nova-logix"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13153,
+  "name": "ST CROIX TRAILERS",
+  "slug": "st-croix-trailers",
+  "logo": "logos/st-croix-trailers.svg",
+  "models": [
+    {
+      "id": 34868,
+      "name": "St Croix Trailers",
+      "slug": "st-croix-trailers"
+    }
+  ]
+}

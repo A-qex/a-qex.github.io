@@ -1,0 +1,13 @@
+{
+  "id": 5747,
+  "name": "BERTOLINI",
+  "slug": "bertolini",
+  "logo": "logos/bertolini.svg",
+  "models": [
+    {
+      "id": 14997,
+      "name": "BERTOLINI TRAILERS",
+      "slug": "bertolini-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 855,
+  "name": "DURBIN'S CUSTOM WELD & DESIGN",
+  "slug": "durbin-s-custom-weld-design",
+  "logo": "logos/durbin-s-custom-weld-design.svg",
+  "models": [
+    {
+      "id": 4039,
+      "name": "Durbin's Custom Weld & Design",
+      "slug": "durbin-s-custom-weld-design"
+    }
+  ]
+}

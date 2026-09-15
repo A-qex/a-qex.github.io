@@ -1,0 +1,63 @@
+{
+  "id": 5271,
+  "name": "ESCAPE",
+  "slug": "escape",
+  "logo": "logos/escape.svg",
+  "models": [
+    {
+      "id": 13358,
+      "name": "Escape Trailer Industries Ltd.",
+      "slug": "escape-trailer-industries-ltd"
+    },
+    {
+      "id": 28179,
+      "name": "Escape",
+      "slug": "escape"
+    },
+    {
+      "id": 29201,
+      "name": "Lifescape",
+      "slug": "lifescape"
+    },
+    {
+      "id": 32623,
+      "name": "WS250",
+      "slug": "ws250"
+    },
+    {
+      "id": 38331,
+      "name": "E13",
+      "slug": "e13"
+    },
+    {
+      "id": 38332,
+      "name": "E17",
+      "slug": "e17"
+    },
+    {
+      "id": 38333,
+      "name": "E19",
+      "slug": "e19"
+    },
+    {
+      "id": 38334,
+      "name": "E21",
+      "slug": "e21"
+    },
+    {
+      "id": 38335,
+      "name": "E23",
+      "slug": "e23"
+    },
+    {
+      "id": 38336,
+      "name": "E5.0",
+      "slug": "e5-0"
+    },
+    {
+      "id": 38338,
+      "name": "E24",
+      "slug": "e24"
+    }
+  ]
+}

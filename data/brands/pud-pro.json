@@ -1,0 +1,13 @@
+{
+  "id": 10740,
+  "name": "PUD PRO",
+  "slug": "pud-pro",
+  "logo": "logos/pud-pro.svg",
+  "models": [
+    {
+      "id": 28185,
+      "name": "Pud Pro",
+      "slug": "pud-pro"
+    }
+  ]
+}

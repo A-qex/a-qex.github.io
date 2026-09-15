@@ -1,0 +1,13 @@
+{
+  "id": 828,
+  "name": "ANHUI ANKAI",
+  "slug": "anhui-ankai",
+  "logo": "logos/anhui-ankai.svg",
+  "models": [
+    {
+      "id": 4000,
+      "name": "Monocoque Long Distance",
+      "slug": "monocoque-long-distance"
+    }
+  ]
+}

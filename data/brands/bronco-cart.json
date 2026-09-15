@@ -1,0 +1,13 @@
+{
+  "id": 13425,
+  "name": "BRONCO CART",
+  "slug": "bronco-cart",
+  "logo": "logos/bronco-cart.svg",
+  "models": [
+    {
+      "id": 35564,
+      "name": "Bronco Cart",
+      "slug": "bronco-cart"
+    }
+  ]
+}

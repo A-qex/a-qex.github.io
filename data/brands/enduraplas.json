@@ -1,0 +1,13 @@
+{
+  "id": 1188,
+  "name": "ENDURAPLAS",
+  "slug": "enduraplas",
+  "logo": "logos/enduraplas.svg",
+  "models": [
+    {
+      "id": 4501,
+      "name": "Enduraplas",
+      "slug": "enduraplas"
+    }
+  ]
+}

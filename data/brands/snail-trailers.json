@@ -1,0 +1,13 @@
+{
+  "id": 14138,
+  "name": "SNAIL TRAILERS",
+  "slug": "snail-trailers",
+  "logo": "logos/snail-trailers.svg",
+  "models": [
+    {
+      "id": 38102,
+      "name": "Snail Trailers",
+      "slug": "snail-trailers"
+    }
+  ]
+}

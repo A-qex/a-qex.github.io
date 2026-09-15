@@ -1,0 +1,13 @@
+{
+  "id": 3447,
+  "name": "VOYAGER TRAILERS",
+  "slug": "voyager-trailers",
+  "logo": "logos/voyager-trailers.svg",
+  "models": [
+    {
+      "id": 7730,
+      "name": "Voyager Trailers, Inc.",
+      "slug": "voyager-trailers-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11415,
+  "name": "SWEET-HAUS",
+  "slug": "sweet-haus",
+  "logo": "logos/sweet-haus.svg",
+  "models": [
+    {
+      "id": 29544,
+      "name": "Sweet-Haus",
+      "slug": "sweet-haus"
+    }
+  ]
+}

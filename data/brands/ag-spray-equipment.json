@@ -1,0 +1,18 @@
+{
+  "id": 1015,
+  "name": "AG SPRAY EQUIPMENT",
+  "slug": "ag-spray-equipment",
+  "logo": "logos/ag-spray-equipment.svg",
+  "models": [
+    {
+      "id": 4243,
+      "name": "Ag Spray Equipment",
+      "slug": "ag-spray-equipment"
+    },
+    {
+      "id": 16105,
+      "name": "Ag Spray Equipment,Inc.",
+      "slug": "ag-spray-equipment-inc"
+    }
+  ]
+}

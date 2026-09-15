@@ -1,0 +1,38 @@
+{
+  "id": 10029,
+  "name": "VINTAGE CRUISER",
+  "slug": "vintage-cruiser",
+  "logo": "logos/vintage-cruiser.svg",
+  "models": [
+    {
+      "id": 25898,
+      "name": "LC79-R",
+      "slug": "lc79-r"
+    },
+    {
+      "id": 25899,
+      "name": "LC78-R",
+      "slug": "lc78-r"
+    },
+    {
+      "id": 25904,
+      "name": "LC40-R",
+      "slug": "lc40-r"
+    },
+    {
+      "id": 25905,
+      "name": "LC44-R",
+      "slug": "lc44-r"
+    },
+    {
+      "id": 25906,
+      "name": "LC45-R",
+      "slug": "lc45-r"
+    },
+    {
+      "id": 25907,
+      "name": "LC47-R",
+      "slug": "lc47-r"
+    }
+  ]
+}

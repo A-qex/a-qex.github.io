@@ -1,0 +1,13 @@
+{
+  "id": 8717,
+  "name": "DUWA",
+  "slug": "duwa",
+  "logo": "logos/duwa.svg",
+  "models": [
+    {
+      "id": 22781,
+      "name": "Duwa",
+      "slug": "duwa"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10386,
+  "name": "T-REX TRAILERS",
+  "slug": "t-rex-trailers",
+  "logo": "logos/t-rex-trailers.svg",
+  "models": [
+    {
+      "id": 27418,
+      "name": "T-Rex Trailers",
+      "slug": "t-rex-trailers"
+    }
+  ]
+}

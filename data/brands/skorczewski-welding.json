@@ -1,0 +1,13 @@
+{
+  "id": 5231,
+  "name": "SKORCZEWSKI WELDING",
+  "slug": "skorczewski-welding",
+  "logo": "logos/skorczewski-welding.svg",
+  "models": [
+    {
+      "id": 13225,
+      "name": "Skorczewski Welding",
+      "slug": "skorczewski-welding"
+    }
+  ]
+}

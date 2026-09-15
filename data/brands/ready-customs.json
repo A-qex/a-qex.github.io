@@ -1,0 +1,13 @@
+{
+  "id": 2926,
+  "name": "READY CUSTOMS",
+  "slug": "ready-customs",
+  "logo": "logos/ready-customs.svg",
+  "models": [
+    {
+      "id": 6879,
+      "name": "Ready Customs",
+      "slug": "ready-customs"
+    }
+  ]
+}

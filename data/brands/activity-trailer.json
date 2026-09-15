@@ -1,0 +1,13 @@
+{
+  "id": 782,
+  "name": "ACTIVITY TRAILER",
+  "slug": "activity-trailer",
+  "logo": "logos/activity-trailer.svg",
+  "models": [
+    {
+      "id": 3949,
+      "name": "Activity Trailer",
+      "slug": "activity-trailer"
+    }
+  ]
+}

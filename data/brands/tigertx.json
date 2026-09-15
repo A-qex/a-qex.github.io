@@ -1,0 +1,13 @@
+{
+  "id": 11227,
+  "name": "TIGERTX",
+  "slug": "tigertx",
+  "logo": "logos/tigertx.svg",
+  "models": [
+    {
+      "id": 29242,
+      "name": "TIGERTX",
+      "slug": "tigertx"
+    }
+  ]
+}

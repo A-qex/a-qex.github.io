@@ -1,0 +1,13 @@
+{
+  "id": 11703,
+  "name": "CAMPPAD",
+  "slug": "camppad",
+  "logo": "logos/camppad.svg",
+  "models": [
+    {
+      "id": 30267,
+      "name": "Camppad",
+      "slug": "camppad"
+    }
+  ]
+}

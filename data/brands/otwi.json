@@ -1,0 +1,13 @@
+{
+  "id": 11545,
+  "name": "OTWI",
+  "slug": "otwi",
+  "logo": "logos/otwi.svg",
+  "models": [
+    {
+      "id": 29819,
+      "name": "OTWI",
+      "slug": "otwi"
+    }
+  ]
+}

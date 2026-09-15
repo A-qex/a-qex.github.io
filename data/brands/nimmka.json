@@ -1,0 +1,13 @@
+{
+  "id": 10074,
+  "name": "NIMMKA",
+  "slug": "nimmka",
+  "logo": "logos/nimmka.svg",
+  "models": [
+    {
+      "id": 26027,
+      "name": "Nimmka",
+      "slug": "nimmka"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 5970,
+  "name": "WATSON",
+  "slug": "watson",
+  "logo": "logos/watson.svg",
+  "models": [
+    {
+      "id": 15679,
+      "name": "Watson Trailers",
+      "slug": "watson-trailers"
+    },
+    {
+      "id": 27939,
+      "name": "Watson RVs",
+      "slug": "watson-rvs"
+    }
+  ]
+}

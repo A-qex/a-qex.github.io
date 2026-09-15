@@ -1,0 +1,13 @@
+{
+  "id": 1733,
+  "name": "BARNYARD CUSTOMS",
+  "slug": "barnyard-customs",
+  "logo": "logos/barnyard-customs.svg",
+  "models": [
+    {
+      "id": 5144,
+      "name": "Barnyard Customs",
+      "slug": "barnyard-customs"
+    }
+  ]
+}

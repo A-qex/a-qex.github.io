@@ -1,0 +1,33 @@
+{
+  "id": 10377,
+  "name": "DOOLITTLE, FOXTRAIL",
+  "slug": "doolittle-foxtrail",
+  "logo": "logos/doolittle-foxtrail.svg",
+  "models": [
+    {
+      "id": 27393,
+      "name": "Utility, SS, CF, Xtreme, EZ Loader, MSS, Lil Woody, Rally Sport",
+      "slug": "utility-ss-cf-xtreme-ez-loader-mss-lil-woody-rally-sport"
+    },
+    {
+      "id": 27394,
+      "name": "Cargo, Bullitt",
+      "slug": "cargo-bullitt"
+    },
+    {
+      "id": 27395,
+      "name": "Deck Over, BruteForce",
+      "slug": "deck-over-bruteforce"
+    },
+    {
+      "id": 27396,
+      "name": "Master Dump",
+      "slug": "master-dump"
+    },
+    {
+      "id": 27397,
+      "name": "Parkhome Frame",
+      "slug": "parkhome-frame"
+    }
+  ]
+}

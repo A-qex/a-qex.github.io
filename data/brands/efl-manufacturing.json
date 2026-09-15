@@ -1,0 +1,13 @@
+{
+  "id": 1356,
+  "name": "EFL MANUFACTURING",
+  "slug": "efl-manufacturing",
+  "logo": "logos/efl-manufacturing.svg",
+  "models": [
+    {
+      "id": 4699,
+      "name": "EFL Manufacturing",
+      "slug": "efl-manufacturing"
+    }
+  ]
+}

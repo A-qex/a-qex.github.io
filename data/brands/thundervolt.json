@@ -1,0 +1,13 @@
+{
+  "id": 5353,
+  "name": "THUNDERVOLT",
+  "slug": "thundervolt",
+  "logo": "logos/thundervolt.svg",
+  "models": [
+    {
+      "id": 13732,
+      "name": "ISE Research Corporation",
+      "slug": "ise-research-corporation"
+    }
+  ]
+}

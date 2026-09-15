@@ -1,0 +1,18 @@
+{
+  "id": 11633,
+  "name": "TENCO",
+  "slug": "tenco",
+  "logo": "logos/tenco.svg",
+  "models": [
+    {
+      "id": 30132,
+      "name": "DR (DRILL RIG)",
+      "slug": "dr-drill-rig"
+    },
+    {
+      "id": 30133,
+      "name": "BC (BOOM CARRIER)",
+      "slug": "bc-boom-carrier"
+    }
+  ]
+}

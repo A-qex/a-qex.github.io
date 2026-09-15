@@ -1,0 +1,13 @@
+{
+  "id": 4708,
+  "name": "AA MUFFLER AND WELDING",
+  "slug": "aa-muffler-and-welding",
+  "logo": "logos/aa-muffler-and-welding.svg",
+  "models": [
+    {
+      "id": 9965,
+      "name": "AA Muffler and Welding LLC",
+      "slug": "aa-muffler-and-welding-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12738,
+  "name": "SC AUTOSPORTS",
+  "slug": "sc-autosports",
+  "logo": "logos/sc-autosports.svg",
+  "models": [
+    {
+      "id": 33544,
+      "name": "SC AUTOSPORTS",
+      "slug": "sc-autosports"
+    }
+  ]
+}

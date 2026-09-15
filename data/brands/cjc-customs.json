@@ -1,0 +1,13 @@
+{
+  "id": 12519,
+  "name": "CJC CUSTOMS",
+  "slug": "cjc-customs",
+  "logo": "logos/cjc-customs.svg",
+  "models": [
+    {
+      "id": 32635,
+      "name": "CJC CUSTOMS",
+      "slug": "cjc-customs"
+    }
+  ]
+}

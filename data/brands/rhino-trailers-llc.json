@@ -1,0 +1,18 @@
+{
+  "id": 9962,
+  "name": "RHINO TRAILERS LLC",
+  "slug": "rhino-trailers-llc",
+  "logo": "logos/rhino-trailers-llc.svg",
+  "models": [
+    {
+      "id": 25750,
+      "name": "Rhino Trailers LLC",
+      "slug": "rhino-trailers-llc"
+    },
+    {
+      "id": 27486,
+      "name": "Rhino",
+      "slug": "rhino"
+    }
+  ]
+}

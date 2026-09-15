@@ -1,0 +1,18 @@
+{
+  "id": 10217,
+  "name": "USA TRAILERS",
+  "slug": "usa-trailers",
+  "logo": "logos/usa-trailers.svg",
+  "models": [
+    {
+      "id": 26753,
+      "name": "USA Trailers",
+      "slug": "usa-trailers"
+    },
+    {
+      "id": 27578,
+      "name": "Karry USA Trailers",
+      "slug": "karry-usa-trailers"
+    }
+  ]
+}

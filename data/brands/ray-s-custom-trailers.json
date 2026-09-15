@@ -1,0 +1,13 @@
+{
+  "id": 2905,
+  "name": "RAY'S CUSTOM TRAILERS",
+  "slug": "ray-s-custom-trailers",
+  "logo": "logos/ray-s-custom-trailers.svg",
+  "models": [
+    {
+      "id": 6859,
+      "name": "Ray's Custom Trailers",
+      "slug": "ray-s-custom-trailers"
+    }
+  ]
+}

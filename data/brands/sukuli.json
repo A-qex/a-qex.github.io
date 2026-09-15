@@ -1,0 +1,33 @@
+{
+  "id": 14025,
+  "name": "SUKULI",
+  "slug": "sukuli",
+  "logo": "logos/sukuli.svg",
+  "models": [
+    {
+      "id": 37629,
+      "name": "LL250",
+      "slug": "ll250"
+    },
+    {
+      "id": 37630,
+      "name": "LL300",
+      "slug": "ll300"
+    },
+    {
+      "id": 37631,
+      "name": "LL400",
+      "slug": "ll400"
+    },
+    {
+      "id": 37632,
+      "name": "LL50QT",
+      "slug": "ll50qt"
+    },
+    {
+      "id": 37633,
+      "name": "LL150T",
+      "slug": "ll150t"
+    }
+  ]
+}

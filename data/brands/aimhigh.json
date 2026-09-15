@@ -1,0 +1,13 @@
+{
+  "id": 11428,
+  "name": "AIMHIGH",
+  "slug": "aimhigh",
+  "logo": "logos/aimhigh.svg",
+  "models": [
+    {
+      "id": 29565,
+      "name": "AimHigh",
+      "slug": "aimhigh"
+    }
+  ]
+}

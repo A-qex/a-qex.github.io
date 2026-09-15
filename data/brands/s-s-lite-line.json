@@ -1,0 +1,13 @@
+{
+  "id": 3260,
+  "name": "S & S LITE LINE",
+  "slug": "s-s-lite-line",
+  "logo": "logos/s-s-lite-line.svg",
+  "models": [
+    {
+      "id": 7398,
+      "name": "S & S Lite Line",
+      "slug": "s-s-lite-line"
+    }
+  ]
+}

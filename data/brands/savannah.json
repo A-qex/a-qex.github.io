@@ -1,0 +1,23 @@
+{
+  "id": 5719,
+  "name": "SAVANNAH",
+  "slug": "savannah",
+  "logo": "logos/savannah.svg",
+  "models": [
+    {
+      "id": 14941,
+      "name": "Park Model Homes",
+      "slug": "park-model-homes"
+    },
+    {
+      "id": 21364,
+      "name": "Savannah Machine Shop & Loader Co",
+      "slug": "savannah-machine-shop-loader-co"
+    },
+    {
+      "id": 34084,
+      "name": "B & B Trailers of Savannah",
+      "slug": "b-b-trailers-of-savannah"
+    }
+  ]
+}

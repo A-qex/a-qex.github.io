@@ -1,0 +1,13 @@
+{
+  "id": 5387,
+  "name": "RCM MOTORCYCLES",
+  "slug": "rcm-motorcycles",
+  "logo": "logos/rcm-motorcycles.svg",
+  "models": [
+    {
+      "id": 13903,
+      "name": "RCM Motorcycles",
+      "slug": "rcm-motorcycles"
+    }
+  ]
+}

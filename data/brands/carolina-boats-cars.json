@@ -1,0 +1,13 @@
+{
+  "id": 946,
+  "name": "CAROLINA BOATS & CARS",
+  "slug": "carolina-boats-cars",
+  "logo": "logos/carolina-boats-cars.svg",
+  "models": [
+    {
+      "id": 4149,
+      "name": "Carolina Boats & Cars",
+      "slug": "carolina-boats-cars"
+    }
+  ]
+}

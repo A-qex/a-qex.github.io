@@ -1,0 +1,13 @@
+{
+  "id": 9429,
+  "name": "PADGETT TRUCK BODIES AND EQUIPMENT",
+  "slug": "padgett-truck-bodies-and-equipment",
+  "logo": "logos/padgett-truck-bodies-and-equipment.svg",
+  "models": [
+    {
+      "id": 23690,
+      "name": "Padgett Truck Bodies and Equipment",
+      "slug": "padgett-truck-bodies-and-equipment"
+    }
+  ]
+}

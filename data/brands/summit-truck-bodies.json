@@ -1,0 +1,13 @@
+{
+  "id": 4808,
+  "name": "SUMMIT TRUCK BODIES",
+  "slug": "summit-truck-bodies",
+  "logo": "logos/summit-truck-bodies.svg",
+  "models": [
+    {
+      "id": 10595,
+      "name": "Summit Truck Bodies",
+      "slug": "summit-truck-bodies"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7458,
+  "name": "EAST PRAIRIE FABRICATION",
+  "slug": "east-prairie-fabrication",
+  "logo": "logos/east-prairie-fabrication.svg",
+  "models": [
+    {
+      "id": 19858,
+      "name": "East Prairie Fabrication Trailer",
+      "slug": "east-prairie-fabrication-trailer"
+    }
+  ]
+}

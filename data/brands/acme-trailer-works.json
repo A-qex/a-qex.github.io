@@ -1,0 +1,13 @@
+{
+  "id": 778,
+  "name": "ACME TRAILER WORKS",
+  "slug": "acme-trailer-works",
+  "logo": "logos/acme-trailer-works.svg",
+  "models": [
+    {
+      "id": 3945,
+      "name": "Acme Trailer Works",
+      "slug": "acme-trailer-works"
+    }
+  ]
+}

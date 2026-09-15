@@ -1,0 +1,13 @@
+{
+  "id": 2663,
+  "name": "PEARSON AND PEARSON DBA CHASONY CONCESSION",
+  "slug": "pearson-and-pearson-dba-chasony-concession",
+  "logo": "logos/pearson-and-pearson-dba-chasony-concession.svg",
+  "models": [
+    {
+      "id": 6548,
+      "name": "Pearson and Pearson Chasony Concession",
+      "slug": "pearson-and-pearson-chasony-concession"
+    }
+  ]
+}

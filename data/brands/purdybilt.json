@@ -1,0 +1,13 @@
+{
+  "id": 2675,
+  "name": "PURDYBILT",
+  "slug": "purdybilt",
+  "logo": "logos/purdybilt.svg",
+  "models": [
+    {
+      "id": 6561,
+      "name": "PurdyBilt",
+      "slug": "purdybilt"
+    }
+  ]
+}

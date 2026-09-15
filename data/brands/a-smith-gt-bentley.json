@@ -1,0 +1,13 @@
+{
+  "id": 5266,
+  "name": "A SMITH GT BENTLEY",
+  "slug": "a-smith-gt-bentley",
+  "logo": "logos/a-smith-gt-bentley.svg",
+  "models": [
+    {
+      "id": 13351,
+      "name": "A Smith GT Bentley",
+      "slug": "a-smith-gt-bentley"
+    }
+  ]
+}

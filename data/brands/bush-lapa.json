@@ -1,0 +1,13 @@
+{
+  "id": 10745,
+  "name": "BUSH LAPA",
+  "slug": "bush-lapa",
+  "logo": "logos/bush-lapa.svg",
+  "models": [
+    {
+      "id": 28190,
+      "name": "Bush Lapa",
+      "slug": "bush-lapa"
+    }
+  ]
+}

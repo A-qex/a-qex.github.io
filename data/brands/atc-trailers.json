@@ -1,0 +1,13 @@
+{
+  "id": 12085,
+  "name": "ATC TRAILERS",
+  "slug": "atc-trailers",
+  "logo": "logos/atc-trailers.svg",
+  "models": [
+    {
+      "id": 31428,
+      "name": "ATC TRAILERS",
+      "slug": "atc-trailers"
+    }
+  ]
+}

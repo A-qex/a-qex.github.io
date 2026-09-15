@@ -1,0 +1,13 @@
+{
+  "id": 3919,
+  "name": "AMERICAN CUSTOM COACH",
+  "slug": "american-custom-coach",
+  "logo": "logos/american-custom-coach.svg",
+  "models": [
+    {
+      "id": 8548,
+      "name": "American Custom Coach",
+      "slug": "american-custom-coach"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12257,
+  "name": "CUSTOM UPFITS",
+  "slug": "custom-upfits",
+  "logo": "logos/custom-upfits.svg",
+  "models": [
+    {
+      "id": 31956,
+      "name": "CUSTOM UPFITS",
+      "slug": "custom-upfits"
+    }
+  ]
+}

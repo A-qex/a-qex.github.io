@@ -1,0 +1,18 @@
+{
+  "id": 10248,
+  "name": "WRANGLER",
+  "slug": "wrangler",
+  "logo": "logos/wrangler.svg",
+  "models": [
+    {
+      "id": 23335,
+      "name": "Wrangler Trailers, Inc.",
+      "slug": "wrangler-trailers-inc"
+    },
+    {
+      "id": 26956,
+      "name": "Wrangler",
+      "slug": "wrangler"
+    }
+  ]
+}

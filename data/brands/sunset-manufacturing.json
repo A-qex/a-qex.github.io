@@ -1,0 +1,13 @@
+{
+  "id": 10588,
+  "name": "SUNSET MANUFACTURING",
+  "slug": "sunset-manufacturing",
+  "logo": "logos/sunset-manufacturing.svg",
+  "models": [
+    {
+      "id": 27822,
+      "name": "Sunset Manufacturing",
+      "slug": "sunset-manufacturing"
+    }
+  ]
+}

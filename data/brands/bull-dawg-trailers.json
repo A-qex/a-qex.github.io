@@ -1,0 +1,13 @@
+{
+  "id": 7733,
+  "name": "BULL-DAWG TRAILERS",
+  "slug": "bull-dawg-trailers",
+  "logo": "logos/bull-dawg-trailers.svg",
+  "models": [
+    {
+      "id": 20775,
+      "name": "Bull-Dawg Trailers",
+      "slug": "bull-dawg-trailers"
+    }
+  ]
+}

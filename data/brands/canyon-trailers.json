@@ -1,0 +1,13 @@
+{
+  "id": 1206,
+  "name": "CANYON TRAILERS",
+  "slug": "canyon-trailers",
+  "logo": "logos/canyon-trailers.svg",
+  "models": [
+    {
+      "id": 4533,
+      "name": "Canyon Trailers",
+      "slug": "canyon-trailers"
+    }
+  ]
+}

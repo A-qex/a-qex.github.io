@@ -1,0 +1,13 @@
+{
+  "id": 8692,
+  "name": "TECHSUN TRAILERS",
+  "slug": "techsun-trailers",
+  "logo": "logos/techsun-trailers.svg",
+  "models": [
+    {
+      "id": 22750,
+      "name": "TechSun Trailers",
+      "slug": "techsun-trailers"
+    }
+  ]
+}

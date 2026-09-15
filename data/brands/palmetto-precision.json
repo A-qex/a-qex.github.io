@@ -1,0 +1,13 @@
+{
+  "id": 2603,
+  "name": "PALMETTO PRECISION",
+  "slug": "palmetto-precision",
+  "logo": "logos/palmetto-precision.svg",
+  "models": [
+    {
+      "id": 6444,
+      "name": "Palmetto Precision Trailers",
+      "slug": "palmetto-precision-trailers"
+    }
+  ]
+}

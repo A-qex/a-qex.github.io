@@ -1,0 +1,13 @@
+{
+  "id": 2958,
+  "name": "PORTAFRAME",
+  "slug": "portaframe",
+  "logo": "logos/portaframe.svg",
+  "models": [
+    {
+      "id": 6927,
+      "name": "PortAFrame",
+      "slug": "portaframe"
+    }
+  ]
+}

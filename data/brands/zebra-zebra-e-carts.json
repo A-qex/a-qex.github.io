@@ -1,0 +1,13 @@
+{
+  "id": 12940,
+  "name": "ZEBRA (ZEBRA E-CARTS)",
+  "slug": "zebra-zebra-e-carts",
+  "logo": "logos/zebra-zebra-e-carts.svg",
+  "models": [
+    {
+      "id": 34011,
+      "name": "Zebra",
+      "slug": "zebra"
+    }
+  ]
+}

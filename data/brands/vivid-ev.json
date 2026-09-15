@@ -1,0 +1,13 @@
+{
+  "id": 11197,
+  "name": "VIVID EV",
+  "slug": "vivid-ev",
+  "logo": "logos/vivid-ev.svg",
+  "models": [
+    {
+      "id": 29198,
+      "name": "VIVID EV",
+      "slug": "vivid-ev"
+    }
+  ]
+}

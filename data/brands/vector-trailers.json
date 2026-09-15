@@ -1,0 +1,13 @@
+{
+  "id": 8721,
+  "name": "VECTOR TRAILERS",
+  "slug": "vector-trailers",
+  "logo": "logos/vector-trailers.svg",
+  "models": [
+    {
+      "id": 22785,
+      "name": "Vector Trailers",
+      "slug": "vector-trailers"
+    }
+  ]
+}

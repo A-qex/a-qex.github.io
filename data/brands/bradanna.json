@@ -1,0 +1,13 @@
+{
+  "id": 10013,
+  "name": "BRADANNA",
+  "slug": "bradanna",
+  "logo": "logos/bradanna.svg",
+  "models": [
+    {
+      "id": 25873,
+      "name": "Bradanna",
+      "slug": "bradanna"
+    }
+  ]
+}

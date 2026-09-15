@@ -1,0 +1,13 @@
+{
+  "id": 11529,
+  "name": "SUPER CHAMPION",
+  "slug": "super-champion",
+  "logo": "logos/super-champion.svg",
+  "models": [
+    {
+      "id": 29786,
+      "name": "Super Champion",
+      "slug": "super-champion"
+    }
+  ]
+}

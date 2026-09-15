@@ -1,0 +1,18 @@
+{
+  "id": 3103,
+  "name": "PRO CYCLES & ACCESSORIES",
+  "slug": "pro-cycles-accessories",
+  "logo": "logos/pro-cycles-accessories.svg",
+  "models": [
+    {
+      "id": 7128,
+      "name": "Base",
+      "slug": "base"
+    },
+    {
+      "id": 7129,
+      "name": "Premium",
+      "slug": "premium"
+    }
+  ]
+}

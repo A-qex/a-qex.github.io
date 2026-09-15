@@ -1,0 +1,13 @@
+{
+  "id": 783,
+  "name": "ACTIVMO AUTO",
+  "slug": "activmo-auto",
+  "logo": "logos/activmo-auto.svg",
+  "models": [
+    {
+      "id": 3950,
+      "name": "Activmo Auto",
+      "slug": "activmo-auto"
+    }
+  ]
+}

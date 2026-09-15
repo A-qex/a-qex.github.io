@@ -1,0 +1,13 @@
+{
+  "id": 7177,
+  "name": "UNILIFT",
+  "slug": "unilift",
+  "logo": "logos/unilift.svg",
+  "models": [
+    {
+      "id": 19267,
+      "name": "Unilift",
+      "slug": "unilift"
+    }
+  ]
+}

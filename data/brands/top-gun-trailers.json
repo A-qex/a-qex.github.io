@@ -1,0 +1,13 @@
+{
+  "id": 9846,
+  "name": "TOP GUN TRAILERS",
+  "slug": "top-gun-trailers",
+  "logo": "logos/top-gun-trailers.svg",
+  "models": [
+    {
+      "id": 25271,
+      "name": "Top Gun Trailers",
+      "slug": "top-gun-trailers"
+    }
+  ]
+}

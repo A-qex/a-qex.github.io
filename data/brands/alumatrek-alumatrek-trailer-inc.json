@@ -1,0 +1,13 @@
+{
+  "id": 12955,
+  "name": "ALUMATREK (ALUMATREK TRAILER INC)",
+  "slug": "alumatrek-alumatrek-trailer-inc",
+  "logo": "logos/alumatrek-alumatrek-trailer-inc.svg",
+  "models": [
+    {
+      "id": 34035,
+      "name": "AlumaTrek",
+      "slug": "alumatrek"
+    }
+  ]
+}

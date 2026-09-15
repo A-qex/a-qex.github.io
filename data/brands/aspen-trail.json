@@ -1,0 +1,23 @@
+{
+  "id": 11083,
+  "name": "ASPEN TRAIL",
+  "slug": "aspen-trail",
+  "logo": "logos/aspen-trail.svg",
+  "models": [
+    {
+      "id": 18245,
+      "name": "ASPEN TRAILER INC.",
+      "slug": "aspen-trailer-inc"
+    },
+    {
+      "id": 23831,
+      "name": "Aspen Trailer Company Ltd.",
+      "slug": "aspen-trailer-company-ltd"
+    },
+    {
+      "id": 28918,
+      "name": "Aspen Trail",
+      "slug": "aspen-trail"
+    }
+  ]
+}

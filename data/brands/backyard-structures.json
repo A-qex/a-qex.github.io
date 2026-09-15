@@ -1,0 +1,13 @@
+{
+  "id": 12102,
+  "name": "BACKYARD STRUCTURES",
+  "slug": "backyard-structures",
+  "logo": "logos/backyard-structures.svg",
+  "models": [
+    {
+      "id": 31478,
+      "name": "Backyard Structures",
+      "slug": "backyard-structures"
+    }
+  ]
+}

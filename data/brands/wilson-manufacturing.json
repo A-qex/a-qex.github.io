@@ -1,0 +1,13 @@
+{
+  "id": 4686,
+  "name": "WILSON MANUFACTURING",
+  "slug": "wilson-manufacturing",
+  "logo": "logos/wilson-manufacturing.svg",
+  "models": [
+    {
+      "id": 9950,
+      "name": "Wilson Manufacturing",
+      "slug": "wilson-manufacturing"
+    }
+  ]
+}

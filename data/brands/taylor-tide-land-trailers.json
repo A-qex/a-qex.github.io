@@ -1,0 +1,13 @@
+{
+  "id": 4375,
+  "name": "TAYLOR TIDE-LAND TRAILERS",
+  "slug": "taylor-tide-land-trailers",
+  "logo": "logos/taylor-tide-land-trailers.svg",
+  "models": [
+    {
+      "id": 9180,
+      "name": "Taylor Tide-Land Trailers",
+      "slug": "taylor-tide-land-trailers"
+    }
+  ]
+}

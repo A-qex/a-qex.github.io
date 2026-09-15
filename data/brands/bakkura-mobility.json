@@ -1,0 +1,13 @@
+{
+  "id": 1683,
+  "name": "BAKKURA MOBILITY",
+  "slug": "bakkura-mobility",
+  "logo": "logos/bakkura-mobility.svg",
+  "models": [
+    {
+      "id": 5091,
+      "name": "Bakkura Mobility",
+      "slug": "bakkura-mobility"
+    }
+  ]
+}

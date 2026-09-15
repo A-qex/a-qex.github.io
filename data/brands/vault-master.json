@@ -1,0 +1,13 @@
+{
+  "id": 9937,
+  "name": "VAULT MASTER",
+  "slug": "vault-master",
+  "logo": "logos/vault-master.svg",
+  "models": [
+    {
+      "id": 25608,
+      "name": "Vault Master",
+      "slug": "vault-master"
+    }
+  ]
+}

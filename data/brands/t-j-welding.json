@@ -1,0 +1,13 @@
+{
+  "id": 3154,
+  "name": "T & J WELDING",
+  "slug": "t-j-welding",
+  "logo": "logos/t-j-welding.svg",
+  "models": [
+    {
+      "id": 7256,
+      "name": "T & J Welding",
+      "slug": "t-j-welding"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3470,
+  "name": "TUFF TRAILER USA INC",
+  "slug": "tuff-trailer-usa-inc",
+  "logo": "logos/tuff-trailer-usa-inc.svg",
+  "models": [
+    {
+      "id": 7763,
+      "name": "Tuff Trailer",
+      "slug": "tuff-trailer"
+    }
+  ]
+}

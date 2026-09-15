@@ -1,0 +1,13 @@
+{
+  "id": 4365,
+  "name": "RC MOTORSPORTS",
+  "slug": "rc-motorsports",
+  "logo": "logos/rc-motorsports.svg",
+  "models": [
+    {
+      "id": 9169,
+      "name": "RC MOTORSPORTS",
+      "slug": "rc-motorsports"
+    }
+  ]
+}

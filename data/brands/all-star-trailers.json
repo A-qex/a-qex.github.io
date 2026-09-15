@@ -1,0 +1,18 @@
+{
+  "id": 1447,
+  "name": "ALL STAR TRAILERS",
+  "slug": "all-star-trailers",
+  "logo": "logos/all-star-trailers.svg",
+  "models": [
+    {
+      "id": 4796,
+      "name": "All Star Trailers",
+      "slug": "all-star-trailers"
+    },
+    {
+      "id": 29205,
+      "name": "ALL STAR TRAILERS FABRICATION",
+      "slug": "all-star-trailers-fabrication"
+    }
+  ]
+}

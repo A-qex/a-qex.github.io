@@ -1,0 +1,13 @@
+{
+  "id": 13691,
+  "name": "SPOG TRAILERS",
+  "slug": "spog-trailers",
+  "logo": "logos/spog-trailers.svg",
+  "models": [
+    {
+      "id": 36571,
+      "name": "SPOG Trailers",
+      "slug": "spog-trailers"
+    }
+  ]
+}

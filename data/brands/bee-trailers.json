@@ -1,0 +1,18 @@
+{
+  "id": 790,
+  "name": "BEE TRAILERS",
+  "slug": "bee-trailers",
+  "logo": "logos/bee-trailers.svg",
+  "models": [
+    {
+      "id": 5598,
+      "name": "Bee Trailers",
+      "slug": "bee-trailers"
+    },
+    {
+      "id": 23863,
+      "name": "Bigbee Trailers, Inc.",
+      "slug": "bigbee-trailers-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13544,
+  "name": "WARTHOG EV",
+  "slug": "warthog-ev",
+  "logo": "logos/warthog-ev.svg",
+  "models": [
+    {
+      "id": 36070,
+      "name": "Warthog EV",
+      "slug": "warthog-ev"
+    }
+  ]
+}

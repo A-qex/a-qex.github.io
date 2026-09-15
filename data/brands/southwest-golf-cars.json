@@ -1,0 +1,23 @@
+{
+  "id": 4411,
+  "name": "SOUTHWEST GOLF CARS",
+  "slug": "southwest-golf-cars",
+  "logo": "logos/southwest-golf-cars.svg",
+  "models": [
+    {
+      "id": 9235,
+      "name": "Standard Club Car",
+      "slug": "standard-club-car"
+    },
+    {
+      "id": 26663,
+      "name": "Custom Club Car",
+      "slug": "custom-club-car"
+    },
+    {
+      "id": 26664,
+      "name": "Utility Club Car",
+      "slug": "utility-club-car"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1834,
+  "name": "COMPACT CONSTRUCTION",
+  "slug": "compact-construction",
+  "logo": "logos/compact-construction.svg",
+  "models": [
+    {
+      "id": 5318,
+      "name": "COMPACT CONSTRUCTION",
+      "slug": "compact-construction"
+    },
+    {
+      "id": 5319,
+      "name": "Cub",
+      "slug": "cub"
+    },
+    {
+      "id": 5320,
+      "name": "Scout",
+      "slug": "scout"
+    },
+    {
+      "id": 5321,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 5322,
+      "name": "Venturer",
+      "slug": "venturer"
+    }
+  ]
+}

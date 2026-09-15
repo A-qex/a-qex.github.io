@@ -1,0 +1,13 @@
+{
+  "id": 8940,
+  "name": "CLAYPOOLE SPECIALTIES",
+  "slug": "claypoole-specialties",
+  "logo": "logos/claypoole-specialties.svg",
+  "models": [
+    {
+      "id": 23067,
+      "name": "Claypoole Specialties",
+      "slug": "claypoole-specialties"
+    }
+  ]
+}

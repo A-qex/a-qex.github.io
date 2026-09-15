@@ -1,0 +1,13 @@
+{
+  "id": 11002,
+  "name": "DSS",
+  "slug": "dss",
+  "logo": "logos/dss.svg",
+  "models": [
+    {
+      "id": 28774,
+      "name": "DSS",
+      "slug": "dss"
+    }
+  ]
+}

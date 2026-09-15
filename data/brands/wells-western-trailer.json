@@ -1,0 +1,13 @@
+{
+  "id": 7729,
+  "name": "WELLS WESTERN TRAILER",
+  "slug": "wells-western-trailer",
+  "logo": "logos/wells-western-trailer.svg",
+  "models": [
+    {
+      "id": 20765,
+      "name": "Wells Western Trailer",
+      "slug": "wells-western-trailer"
+    }
+  ]
+}

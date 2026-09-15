@@ -1,0 +1,13 @@
+{
+  "id": 3739,
+  "name": "SOUTHERN DIMENSIONS GROUP",
+  "slug": "southern-dimensions-group",
+  "logo": "logos/southern-dimensions-group.svg",
+  "models": [
+    {
+      "id": 8207,
+      "name": "Southern Dimensions Group",
+      "slug": "southern-dimensions-group"
+    }
+  ]
+}

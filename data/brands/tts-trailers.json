@@ -1,0 +1,18 @@
+{
+  "id": 13327,
+  "name": "TTS TRAILERS",
+  "slug": "tts-trailers",
+  "logo": "logos/tts-trailers.svg",
+  "models": [
+    {
+      "id": 6775,
+      "name": "Pitts Trailers",
+      "slug": "pitts-trailers"
+    },
+    {
+      "id": 35337,
+      "name": "TTS Trailers",
+      "slug": "tts-trailers"
+    }
+  ]
+}

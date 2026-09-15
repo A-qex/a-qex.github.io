@@ -1,0 +1,13 @@
+{
+  "id": 6799,
+  "name": "CARSON TRAILER",
+  "slug": "carson-trailer",
+  "logo": "logos/carson-trailer.svg",
+  "models": [
+    {
+      "id": 18243,
+      "name": "Carson Trailer",
+      "slug": "carson-trailer"
+    }
+  ]
+}

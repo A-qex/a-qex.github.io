@@ -1,0 +1,13 @@
+{
+  "id": 6822,
+  "name": "TEXAS TRAILER SERVICE",
+  "slug": "texas-trailer-service",
+  "logo": "logos/texas-trailer-service.svg",
+  "models": [
+    {
+      "id": 18284,
+      "name": "TEXAS TRAILER SERVICE",
+      "slug": "texas-trailer-service"
+    }
+  ]
+}

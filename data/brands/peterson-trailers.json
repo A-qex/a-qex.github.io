@@ -1,0 +1,13 @@
+{
+  "id": 2723,
+  "name": "PETERSON TRAILERS",
+  "slug": "peterson-trailers",
+  "logo": "logos/peterson-trailers.svg",
+  "models": [
+    {
+      "id": 6640,
+      "name": "Peterson Trailers",
+      "slug": "peterson-trailers"
+    }
+  ]
+}

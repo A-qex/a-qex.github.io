@@ -1,0 +1,13 @@
+{
+  "id": 6104,
+  "name": "DOVER TRAILER & FAB",
+  "slug": "dover-trailer-fab",
+  "logo": "logos/dover-trailer-fab.svg",
+  "models": [
+    {
+      "id": 16210,
+      "name": "Dover Trailer & Fab",
+      "slug": "dover-trailer-fab"
+    }
+  ]
+}

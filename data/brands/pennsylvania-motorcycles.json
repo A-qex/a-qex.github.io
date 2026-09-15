@@ -1,0 +1,23 @@
+{
+  "id": 4854,
+  "name": "PENNSYLVANIA MOTORCYCLES",
+  "slug": "pennsylvania-motorcycles",
+  "logo": "logos/pennsylvania-motorcycles.svg",
+  "models": [
+    {
+      "id": 10971,
+      "name": "Bristol",
+      "slug": "bristol"
+    },
+    {
+      "id": 10972,
+      "name": "911",
+      "slug": "911"
+    },
+    {
+      "id": 10973,
+      "name": "Fairview",
+      "slug": "fairview"
+    }
+  ]
+}

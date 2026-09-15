@@ -1,0 +1,13 @@
+{
+  "id": 9982,
+  "name": "PEAK OUTDOORS",
+  "slug": "peak-outdoors",
+  "logo": "logos/peak-outdoors.svg",
+  "models": [
+    {
+      "id": 25834,
+      "name": "Peak Outdoors",
+      "slug": "peak-outdoors"
+    }
+  ]
+}

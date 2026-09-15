@@ -1,0 +1,13 @@
+{
+  "id": 9721,
+  "name": "B AND S SUPPLY",
+  "slug": "b-and-s-supply",
+  "logo": "logos/b-and-s-supply.svg",
+  "models": [
+    {
+      "id": 24889,
+      "name": "B and S Supply",
+      "slug": "b-and-s-supply"
+    }
+  ]
+}

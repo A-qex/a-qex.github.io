@@ -1,0 +1,13 @@
+{
+  "id": 12450,
+  "name": "USA TRAILER MANUFACTURERS",
+  "slug": "usa-trailer-manufacturers",
+  "logo": "logos/usa-trailer-manufacturers.svg",
+  "models": [
+    {
+      "id": 32430,
+      "name": "USA TRAILERS",
+      "slug": "usa-trailers"
+    }
+  ]
+}

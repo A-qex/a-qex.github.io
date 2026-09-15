@@ -1,0 +1,18 @@
+{
+  "id": 710,
+  "name": "AMERICAN PERFORMANCE TECHNOLOGIES",
+  "slug": "american-performance-technologies",
+  "logo": "logos/american-performance-technologies.svg",
+  "models": [
+    {
+      "id": 3838,
+      "name": "Monoshock rear",
+      "slug": "monoshock-rear"
+    },
+    {
+      "id": 15627,
+      "name": "Dual shock rear",
+      "slug": "dual-shock-rear"
+    }
+  ]
+}

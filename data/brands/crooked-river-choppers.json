@@ -1,0 +1,13 @@
+{
+  "id": 721,
+  "name": "CROOKED RIVER CHOPPERS",
+  "slug": "crooked-river-choppers",
+  "logo": "logos/crooked-river-choppers.svg",
+  "models": [
+    {
+      "id": 3858,
+      "name": "Crooked River Choppers",
+      "slug": "crooked-river-choppers"
+    }
+  ]
+}

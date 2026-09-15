@@ -1,0 +1,33 @@
+{
+  "id": 5633,
+  "name": "COLORADO",
+  "slug": "colorado",
+  "logo": "logos/colorado.svg",
+  "models": [
+    {
+      "id": 9916,
+      "name": "Colorado Teardrop Trailers, LLC",
+      "slug": "colorado-teardrop-trailers-llc"
+    },
+    {
+      "id": 20840,
+      "name": "STEEL TRAILERS OF COLORADO",
+      "slug": "steel-trailers-of-colorado"
+    },
+    {
+      "id": 22115,
+      "name": "Colorado Custom Center, Inc.",
+      "slug": "colorado-custom-center-inc"
+    },
+    {
+      "id": 25199,
+      "name": "Colorado Backcountry Trailers, LLC",
+      "slug": "colorado-backcountry-trailers-llc"
+    },
+    {
+      "id": 28926,
+      "name": "Colorado",
+      "slug": "colorado"
+    }
+  ]
+}

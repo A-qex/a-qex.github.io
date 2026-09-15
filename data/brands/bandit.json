@@ -1,0 +1,18 @@
+{
+  "id": 10658,
+  "name": "BANDIT",
+  "slug": "bandit",
+  "logo": "logos/bandit.svg",
+  "models": [
+    {
+      "id": 28017,
+      "name": "Bandit",
+      "slug": "bandit"
+    },
+    {
+      "id": 30567,
+      "name": "BANDIT TRAILERS, LLC",
+      "slug": "bandit-trailers-llc"
+    }
+  ]
+}

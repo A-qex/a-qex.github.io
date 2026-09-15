@@ -1,0 +1,13 @@
+{
+  "id": 7728,
+  "name": "EDDY MOTORS",
+  "slug": "eddy-motors",
+  "logo": "logos/eddy-motors.svg",
+  "models": [
+    {
+      "id": 20763,
+      "name": "Eddy Motors",
+      "slug": "eddy-motors"
+    }
+  ]
+}

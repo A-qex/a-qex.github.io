@@ -1,0 +1,13 @@
+{
+  "id": 11298,
+  "name": "TEXINO",
+  "slug": "texino",
+  "logo": "logos/texino.svg",
+  "models": [
+    {
+      "id": 29347,
+      "name": "Texino",
+      "slug": "texino"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3708,
+  "name": "UNRUH",
+  "slug": "unruh",
+  "logo": "logos/unruh.svg",
+  "models": [
+    {
+      "id": 28518,
+      "name": "Unruh",
+      "slug": "unruh"
+    }
+  ]
+}

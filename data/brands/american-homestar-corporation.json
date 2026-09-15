@@ -1,0 +1,13 @@
+{
+  "id": 8131,
+  "name": "AMERICAN HOMESTAR CORPORATION",
+  "slug": "american-homestar-corporation",
+  "logo": "logos/american-homestar-corporation.svg",
+  "models": [
+    {
+      "id": 21678,
+      "name": "American Homestar Corporation",
+      "slug": "american-homestar-corporation"
+    }
+  ]
+}

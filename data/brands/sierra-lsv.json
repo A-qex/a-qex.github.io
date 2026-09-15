@@ -1,0 +1,13 @@
+{
+  "id": 12811,
+  "name": "SIERRA LSV",
+  "slug": "sierra-lsv",
+  "logo": "logos/sierra-lsv.svg",
+  "models": [
+    {
+      "id": 33682,
+      "name": "Sierra LSV",
+      "slug": "sierra-lsv"
+    }
+  ]
+}

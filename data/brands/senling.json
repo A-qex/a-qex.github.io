@@ -1,0 +1,163 @@
+{
+  "id": 11131,
+  "name": "SENLING",
+  "slug": "senling",
+  "logo": "logos/senling.svg",
+  "models": [
+    {
+      "id": 29048,
+      "name": "GN50QT",
+      "slug": "gn50qt"
+    },
+    {
+      "id": 29049,
+      "name": "GN150T",
+      "slug": "gn150t"
+    },
+    {
+      "id": 35750,
+      "name": "Bella",
+      "slug": "bella"
+    },
+    {
+      "id": 35751,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 35752,
+      "name": "Turuto",
+      "slug": "turuto"
+    },
+    {
+      "id": 35753,
+      "name": "NVX",
+      "slug": "nvx"
+    },
+    {
+      "id": 35754,
+      "name": "M8",
+      "slug": "m8"
+    },
+    {
+      "id": 35755,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 35756,
+      "name": "HU18",
+      "slug": "hu18"
+    },
+    {
+      "id": 35757,
+      "name": "LI",
+      "slug": "li"
+    },
+    {
+      "id": 35758,
+      "name": "Hunter",
+      "slug": "hunter"
+    },
+    {
+      "id": 35759,
+      "name": "Sun",
+      "slug": "sun"
+    },
+    {
+      "id": 35760,
+      "name": "Chaser",
+      "slug": "chaser"
+    },
+    {
+      "id": 35761,
+      "name": "Aventru",
+      "slug": "aventru"
+    },
+    {
+      "id": 35762,
+      "name": "F9",
+      "slug": "f9"
+    },
+    {
+      "id": 35763,
+      "name": "Macchiato",
+      "slug": "macchiato"
+    },
+    {
+      "id": 35764,
+      "name": "Adviser",
+      "slug": "adviser"
+    },
+    {
+      "id": 35765,
+      "name": "Jog",
+      "slug": "jog"
+    },
+    {
+      "id": 35766,
+      "name": "Advicon",
+      "slug": "advicon"
+    },
+    {
+      "id": 35767,
+      "name": "Flash",
+      "slug": "flash"
+    },
+    {
+      "id": 35768,
+      "name": "S9C",
+      "slug": "s9c"
+    },
+    {
+      "id": 35769,
+      "name": "AMG",
+      "slug": "amg"
+    },
+    {
+      "id": 35770,
+      "name": "Magari",
+      "slug": "magari"
+    },
+    {
+      "id": 35771,
+      "name": "Avenza",
+      "slug": "avenza"
+    },
+    {
+      "id": 35772,
+      "name": "Jogd",
+      "slug": "jogd"
+    },
+    {
+      "id": 35773,
+      "name": "Hero",
+      "slug": "hero"
+    },
+    {
+      "id": 35774,
+      "name": "Y1",
+      "slug": "y1"
+    },
+    {
+      "id": 35775,
+      "name": "Tuzum",
+      "slug": "tuzum"
+    },
+    {
+      "id": 35776,
+      "name": "Navi",
+      "slug": "navi"
+    },
+    {
+      "id": 35777,
+      "name": "MP50",
+      "slug": "mp50"
+    },
+    {
+      "id": 35778,
+      "name": "MP150",
+      "slug": "mp150"
+    }
+  ]
+}

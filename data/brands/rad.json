@@ -1,0 +1,498 @@
+{
+  "id": 10913,
+  "name": "RAD",
+  "slug": "rad",
+  "logo": "logos/rad.svg",
+  "models": [
+    {
+      "id": 2857,
+      "name": "Axess",
+      "slug": "axess"
+    },
+    {
+      "id": 2858,
+      "name": "Escort RE",
+      "slug": "escort-re"
+    },
+    {
+      "id": 2859,
+      "name": "EZ - Rider",
+      "slug": "ez-rider"
+    },
+    {
+      "id": 2860,
+      "name": "Transmark",
+      "slug": "transmark"
+    },
+    {
+      "id": 5265,
+      "name": "Integradora Maquirent, S.A DE C.V. dba Wink Equipment",
+      "slug": "integradora-maquirent-s-a-de-c-v-dba-wink-equipment"
+    },
+    {
+      "id": 5394,
+      "name": "Jim Glo Trailers, LLC Trading as Jimglo Trailers (Jim Glo Trailers)",
+      "slug": "jim-glo-trailers-llc-trading-as-jimglo-trailers-jim-glo-trailers"
+    },
+    {
+      "id": 6717,
+      "name": "Pure Attitude",
+      "slug": "pure-attitude"
+    },
+    {
+      "id": 6718,
+      "name": "Addiction",
+      "slug": "addiction"
+    },
+    {
+      "id": 6719,
+      "name": "Raptor",
+      "slug": "raptor"
+    },
+    {
+      "id": 6720,
+      "name": "Hard Time",
+      "slug": "hard-time"
+    },
+    {
+      "id": 6721,
+      "name": "Threesome",
+      "slug": "threesome"
+    },
+    {
+      "id": 6722,
+      "name": "Heart Breaker",
+      "slug": "heart-breaker"
+    },
+    {
+      "id": 6723,
+      "name": "Bagger Envy",
+      "slug": "bagger-envy"
+    },
+    {
+      "id": 6724,
+      "name": "Bagger Affliction",
+      "slug": "bagger-affliction"
+    },
+    {
+      "id": 6761,
+      "name": "Radical Curves Custom Motorcycles",
+      "slug": "radical-curves-custom-motorcycles"
+    },
+    {
+      "id": 7615,
+      "name": "TRAILGRADER FABRICATION, LLC",
+      "slug": "trailgrader-fabrication-llc"
+    },
+    {
+      "id": 7631,
+      "name": "Veradyn LLC",
+      "slug": "veradyn-llc"
+    },
+    {
+      "id": 8617,
+      "name": "B & W Mantrad",
+      "slug": "b-w-mantrad"
+    },
+    {
+      "id": 8950,
+      "name": "Jeff Nicklus Desperado Motorcycles LLC",
+      "slug": "jeff-nicklus-desperado-motorcycles-llc"
+    },
+    {
+      "id": 8975,
+      "name": "COWBOY TRADING COMPANY INC",
+      "slug": "cowboy-trading-company-inc"
+    },
+    {
+      "id": 9447,
+      "name": "Xinri E-Veh Hongkong Co., Limited dba Jiangsu Xinn International Trading",
+      "slug": "xinri-e-veh-hongkong-co-limited-dba-jiangsu-xinn-international-trading"
+    },
+    {
+      "id": 9916,
+      "name": "Colorado Teardrop Trailers, LLC",
+      "slug": "colorado-teardrop-trailers-llc"
+    },
+    {
+      "id": 9969,
+      "name": "Tradewinds Power Corp",
+      "slug": "tradewinds-power-corp"
+    },
+    {
+      "id": 10787,
+      "name": "Tradition",
+      "slug": "tradition"
+    },
+    {
+      "id": 11504,
+      "name": "EZ - Rider II",
+      "slug": "ez-rider-ii"
+    },
+    {
+      "id": 11505,
+      "name": "EZ - Rider II MAX",
+      "slug": "ez-rider-ii-max"
+    },
+    {
+      "id": 12027,
+      "name": "Tradesman Company",
+      "slug": "tradesman-company"
+    },
+    {
+      "id": 12087,
+      "name": "Game Day Traditions",
+      "slug": "game-day-traditions"
+    },
+    {
+      "id": 13021,
+      "name": "El Dorado Foundry Machine & Supply Company, Inc.",
+      "slug": "el-dorado-foundry-machine-supply-company-inc"
+    },
+    {
+      "id": 15635,
+      "name": "TRADERS MFG. GROUP INC",
+      "slug": "traders-mfg-group-inc"
+    },
+    {
+      "id": 16192,
+      "name": "Escort",
+      "slug": "escort"
+    },
+    {
+      "id": 16222,
+      "name": "Gun Runner",
+      "slug": "gun-runner"
+    },
+    {
+      "id": 16223,
+      "name": "Road Dog",
+      "slug": "road-dog"
+    },
+    {
+      "id": 16224,
+      "name": "Posse",
+      "slug": "posse"
+    },
+    {
+      "id": 16225,
+      "name": "Smuggler",
+      "slug": "smuggler"
+    },
+    {
+      "id": 16226,
+      "name": "Assassin",
+      "slug": "assassin"
+    },
+    {
+      "id": 16227,
+      "name": "DOC",
+      "slug": "doc"
+    },
+    {
+      "id": 17716,
+      "name": "RADIOACTIVE CYCLES",
+      "slug": "radioactive-cycles"
+    },
+    {
+      "id": 17910,
+      "name": "CRANFORD RADIATOR INC.",
+      "slug": "cranford-radiator-inc"
+    },
+    {
+      "id": 18064,
+      "name": "Bradford Built",
+      "slug": "bradford-built"
+    },
+    {
+      "id": 19552,
+      "name": "Radley Custom Trailers",
+      "slug": "radley-custom-trailers"
+    },
+    {
+      "id": 19644,
+      "name": "R & J TRADING",
+      "slug": "r-j-trading"
+    },
+    {
+      "id": 20423,
+      "name": "Paradise Trailers Mfg",
+      "slug": "paradise-trailers-mfg"
+    },
+    {
+      "id": 20832,
+      "name": "TERRADYNE EQUIPMENT COMPANY TRAILER",
+      "slug": "terradyne-equipment-company-trailer"
+    },
+    {
+      "id": 20840,
+      "name": "STEEL TRAILERS OF COLORADO",
+      "slug": "steel-trailers-of-colorado"
+    },
+    {
+      "id": 22115,
+      "name": "Colorado Custom Center, Inc.",
+      "slug": "colorado-custom-center-inc"
+    },
+    {
+      "id": 22551,
+      "name": "Bradford #1",
+      "slug": "bradford-1"
+    },
+    {
+      "id": 23077,
+      "name": "Westside Welding & Radiator",
+      "slug": "westside-welding-radiator"
+    },
+    {
+      "id": 23700,
+      "name": "T8120 S/U",
+      "slug": "t8120-s-u"
+    },
+    {
+      "id": 23701,
+      "name": "T8144V S/U",
+      "slug": "t8144v-s-u"
+    },
+    {
+      "id": 23744,
+      "name": "Light House Trades",
+      "slug": "light-house-trades"
+    },
+    {
+      "id": 24953,
+      "name": "ERC TRADING",
+      "slug": "erc-trading"
+    },
+    {
+      "id": 25199,
+      "name": "Colorado Backcountry Trailers, LLC",
+      "slug": "colorado-backcountry-trailers-llc"
+    },
+    {
+      "id": 25865,
+      "name": "Brad's Welding Shop, LLC",
+      "slug": "brad-s-welding-shop-llc"
+    },
+    {
+      "id": 25873,
+      "name": "Bradanna",
+      "slug": "bradanna"
+    },
+    {
+      "id": 26023,
+      "name": "Simmons",
+      "slug": "simmons"
+    },
+    {
+      "id": 26024,
+      "name": "Chateau",
+      "slug": "chateau"
+    },
+    {
+      "id": 26302,
+      "name": "Tradco",
+      "slug": "tradco"
+    },
+    {
+      "id": 26422,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 26424,
+      "name": "Signature Series",
+      "slug": "signature-series"
+    },
+    {
+      "id": 26425,
+      "name": "Limited Series",
+      "slug": "limited-series"
+    },
+    {
+      "id": 26426,
+      "name": "Sport Bike",
+      "slug": "sport-bike"
+    },
+    {
+      "id": 26427,
+      "name": "Hangman",
+      "slug": "hangman"
+    },
+    {
+      "id": 26428,
+      "name": "Fugitive",
+      "slug": "fugitive"
+    },
+    {
+      "id": 26429,
+      "name": "Tripod",
+      "slug": "tripod"
+    },
+    {
+      "id": 26430,
+      "name": "Shootist",
+      "slug": "shootist"
+    },
+    {
+      "id": 26431,
+      "name": "Pale Rider",
+      "slug": "pale-rider"
+    },
+    {
+      "id": 26432,
+      "name": "Retaliation",
+      "slug": "retaliation"
+    },
+    {
+      "id": 26433,
+      "name": "Unforgiven",
+      "slug": "unforgiven"
+    },
+    {
+      "id": 26434,
+      "name": "Pistolero",
+      "slug": "pistolero"
+    },
+    {
+      "id": 27824,
+      "name": "Haley20",
+      "slug": "haley20"
+    },
+    {
+      "id": 28196,
+      "name": "BRADY MFG, LLC",
+      "slug": "brady-mfg-llc"
+    },
+    {
+      "id": 28583,
+      "name": "RAD",
+      "slug": "rad"
+    },
+    {
+      "id": 28926,
+      "name": "Colorado",
+      "slug": "colorado"
+    },
+    {
+      "id": 29256,
+      "name": "Ellis",
+      "slug": "ellis"
+    },
+    {
+      "id": 29545,
+      "name": "KING HK INTERNATIONAL TRADING LIMITED",
+      "slug": "king-hk-international-trading-limited"
+    },
+    {
+      "id": 30637,
+      "name": "EZGO",
+      "slug": "ezgo"
+    },
+    {
+      "id": 30638,
+      "name": "Club Car",
+      "slug": "club-car"
+    },
+    {
+      "id": 30639,
+      "name": "Yamaha",
+      "slug": "yamaha"
+    },
+    {
+      "id": 30640,
+      "name": "Navitas",
+      "slug": "navitas"
+    },
+    {
+      "id": 31166,
+      "name": "Alpha",
+      "slug": "alpha"
+    },
+    {
+      "id": 33014,
+      "name": "Formula",
+      "slug": "formula"
+    },
+    {
+      "id": 33017,
+      "name": "Buccaneer",
+      "slug": "buccaneer"
+    },
+    {
+      "id": 33023,
+      "name": "V-Bob",
+      "slug": "v-bob"
+    },
+    {
+      "id": 33029,
+      "name": "Sixties",
+      "slug": "sixties"
+    },
+    {
+      "id": 33035,
+      "name": "Vieste (VMaxie)",
+      "slug": "vieste-vmaxie"
+    },
+    {
+      "id": 33041,
+      "name": "Vieste XDV",
+      "slug": "vieste-xdv"
+    },
+    {
+      "id": 33125,
+      "name": "Evolution",
+      "slug": "evolution"
+    },
+    {
+      "id": 33222,
+      "name": "RAD DOG CUSTOMS MOTOR CORP",
+      "slug": "rad-dog-customs-motor-corp"
+    },
+    {
+      "id": 34232,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 34233,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 34234,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 34235,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 34716,
+      "name": "Atlas",
+      "slug": "atlas"
+    },
+    {
+      "id": 35234,
+      "name": "Bradley",
+      "slug": "bradley"
+    },
+    {
+      "id": 35422,
+      "name": "Dorado",
+      "slug": "dorado"
+    },
+    {
+      "id": 35738,
+      "name": "Radiance",
+      "slug": "radiance"
+    },
+    {
+      "id": 36690,
+      "name": "Black Star Trading",
+      "slug": "black-star-trading"
+    }
+  ]
+}

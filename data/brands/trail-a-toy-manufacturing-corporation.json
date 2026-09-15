@@ -1,0 +1,13 @@
+{
+  "id": 3265,
+  "name": "TRAIL-A-TOY MANUFACTURING CORPORATION",
+  "slug": "trail-a-toy-manufacturing-corporation",
+  "logo": "logos/trail-a-toy-manufacturing-corporation.svg",
+  "models": [
+    {
+      "id": 7403,
+      "name": "TRAIL-A-TOY MANUFACTURING",
+      "slug": "trail-a-toy-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2732,
+  "name": "SALSCO INC",
+  "slug": "salsco-inc",
+  "logo": "logos/salsco-inc.svg",
+  "models": [
+    {
+      "id": 6650,
+      "name": "Salsco",
+      "slug": "salsco"
+    }
+  ]
+}

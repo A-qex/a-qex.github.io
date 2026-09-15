@@ -1,0 +1,13 @@
+{
+  "id": 12828,
+  "name": "BIG MO",
+  "slug": "big-mo",
+  "logo": "logos/big-mo.svg",
+  "models": [
+    {
+      "id": 33743,
+      "name": "Big Mo",
+      "slug": "big-mo"
+    }
+  ]
+}

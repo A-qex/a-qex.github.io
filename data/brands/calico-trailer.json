@@ -1,0 +1,13 @@
+{
+  "id": 3988,
+  "name": "CALICO TRAILER",
+  "slug": "calico-trailer",
+  "logo": "logos/calico-trailer.svg",
+  "models": [
+    {
+      "id": 8650,
+      "name": "Calico Trailer",
+      "slug": "calico-trailer"
+    }
+  ]
+}

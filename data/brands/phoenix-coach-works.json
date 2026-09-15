@@ -1,0 +1,13 @@
+{
+  "id": 13360,
+  "name": "PHOENIX COACH WORKS",
+  "slug": "phoenix-coach-works",
+  "logo": "logos/phoenix-coach-works.svg",
+  "models": [
+    {
+      "id": 35409,
+      "name": "Phoenix Coach Works",
+      "slug": "phoenix-coach-works"
+    }
+  ]
+}

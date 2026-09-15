@@ -1,0 +1,13 @@
+{
+  "id": 9492,
+  "name": "AUGUST METAL WORKS",
+  "slug": "august-metal-works",
+  "logo": "logos/august-metal-works.svg",
+  "models": [
+    {
+      "id": 23756,
+      "name": "August Metal Works",
+      "slug": "august-metal-works"
+    }
+  ]
+}

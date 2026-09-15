@@ -1,0 +1,13 @@
+{
+  "id": 2767,
+  "name": "PIK RITE",
+  "slug": "pik-rite",
+  "logo": "logos/pik-rite.svg",
+  "models": [
+    {
+      "id": 6692,
+      "name": "Pik Rite",
+      "slug": "pik-rite"
+    }
+  ]
+}

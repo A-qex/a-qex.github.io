@@ -1,0 +1,13 @@
+{
+  "id": 7478,
+  "name": "CARROCERIAS FEHR",
+  "slug": "carrocerias-fehr",
+  "logo": "logos/carrocerias-fehr.svg",
+  "models": [
+    {
+      "id": 20310,
+      "name": "Carrocerias Fehr",
+      "slug": "carrocerias-fehr"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": 5302,
+  "name": "YINGANG",
+  "slug": "yingang",
+  "logo": "logos/yingang.svg",
+  "models": [
+    {
+      "id": 13542,
+      "name": "Leopard 125",
+      "slug": "leopard-125"
+    },
+    {
+      "id": 13544,
+      "name": "Razkull 125",
+      "slug": "razkull-125"
+    },
+    {
+      "id": 13546,
+      "name": "Cafe Racer 125",
+      "slug": "cafe-racer-125"
+    },
+    {
+      "id": 13548,
+      "name": "Cafe Racer 200",
+      "slug": "cafe-racer-200"
+    },
+    {
+      "id": 13549,
+      "name": "Cafe Racer 250",
+      "slug": "cafe-racer-250"
+    },
+    {
+      "id": 13551,
+      "name": "Patroler 150",
+      "slug": "patroler-150"
+    },
+    {
+      "id": 29092,
+      "name": "Fighter 200",
+      "slug": "fighter-200"
+    },
+    {
+      "id": 29094,
+      "name": "Cherokee 200",
+      "slug": "cherokee-200"
+    },
+    {
+      "id": 29096,
+      "name": "Back Roads 200",
+      "slug": "back-roads-200"
+    },
+    {
+      "id": 29098,
+      "name": "Justice 200",
+      "slug": "justice-200"
+    },
+    {
+      "id": 29100,
+      "name": "Eagle 200",
+      "slug": "eagle-200"
+    },
+    {
+      "id": 29102,
+      "name": "Patriot 200",
+      "slug": "patriot-200"
+    },
+    {
+      "id": 29104,
+      "name": "Allegiance 200",
+      "slug": "allegiance-200"
+    },
+    {
+      "id": 29106,
+      "name": "General 200",
+      "slug": "general-200"
+    }
+  ]
+}

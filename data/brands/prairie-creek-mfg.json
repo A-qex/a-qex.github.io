@@ -1,0 +1,13 @@
+{
+  "id": 3006,
+  "name": "PRAIRIE CREEK MFG",
+  "slug": "prairie-creek-mfg",
+  "logo": "logos/prairie-creek-mfg.svg",
+  "models": [
+    {
+      "id": 7020,
+      "name": "Prairie Creek MFG",
+      "slug": "prairie-creek-mfg"
+    }
+  ]
+}

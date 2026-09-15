@@ -1,0 +1,18 @@
+{
+  "id": 8004,
+  "name": "BLUE MIST HOLDINGS",
+  "slug": "blue-mist-holdings",
+  "logo": "logos/blue-mist-holdings.svg",
+  "models": [
+    {
+      "id": 21408,
+      "name": "Tui",
+      "slug": "tui"
+    },
+    {
+      "id": 21409,
+      "name": "Kea",
+      "slug": "kea"
+    }
+  ]
+}

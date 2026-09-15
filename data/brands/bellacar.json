@@ -1,0 +1,68 @@
+{
+  "id": 6836,
+  "name": "BELLACAR",
+  "slug": "bellacar",
+  "logo": "logos/bellacar.svg",
+  "models": [
+    {
+      "id": 18308,
+      "name": "BeLEGAL 2e",
+      "slug": "belegal-2e"
+    },
+    {
+      "id": 18309,
+      "name": "BeLEGAL 2eT",
+      "slug": "belegal-2et"
+    },
+    {
+      "id": 18310,
+      "name": "BeLEGAL 2g",
+      "slug": "belegal-2g"
+    },
+    {
+      "id": 18311,
+      "name": "BeLEGAL 2gT",
+      "slug": "belegal-2gt"
+    },
+    {
+      "id": 18312,
+      "name": "BeLEGAL 4e",
+      "slug": "belegal-4e"
+    },
+    {
+      "id": 18313,
+      "name": "BeLEGAL 4eT",
+      "slug": "belegal-4et"
+    },
+    {
+      "id": 18314,
+      "name": "BeLEGAL 4g",
+      "slug": "belegal-4g"
+    },
+    {
+      "id": 18315,
+      "name": "BeLEGAL 4gT",
+      "slug": "belegal-4gt"
+    },
+    {
+      "id": 18316,
+      "name": "BeLEGAL 6e",
+      "slug": "belegal-6e"
+    },
+    {
+      "id": 18317,
+      "name": "BeLEGAL 6eT",
+      "slug": "belegal-6et"
+    },
+    {
+      "id": 18318,
+      "name": "BeLEGAL 6g",
+      "slug": "belegal-6g"
+    },
+    {
+      "id": 18319,
+      "name": "BeLEGAL 6gT",
+      "slug": "belegal-6gt"
+    }
+  ]
+}

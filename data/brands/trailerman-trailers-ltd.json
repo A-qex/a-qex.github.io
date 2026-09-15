@@ -1,0 +1,13 @@
+{
+  "id": 12386,
+  "name": "TRAILERMAN TRAILERS LTD",
+  "slug": "trailerman-trailers-ltd",
+  "logo": "logos/trailerman-trailers-ltd.svg",
+  "models": [
+    {
+      "id": 32305,
+      "name": "Trailerman Trailers Ltd",
+      "slug": "trailerman-trailers-ltd"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3307,
+  "name": "SUN COUNTRY TRAILERS",
+  "slug": "sun-country-trailers",
+  "logo": "logos/sun-country-trailers.svg",
+  "models": [
+    {
+      "id": 7457,
+      "name": "Sun Country Trailers",
+      "slug": "sun-country-trailers"
+    }
+  ]
+}

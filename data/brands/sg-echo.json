@@ -1,0 +1,13 @@
+{
+  "id": 11549,
+  "name": "SG ECHO",
+  "slug": "sg-echo",
+  "logo": "logos/sg-echo.svg",
+  "models": [
+    {
+      "id": 29838,
+      "name": "SG Echo",
+      "slug": "sg-echo"
+    }
+  ]
+}

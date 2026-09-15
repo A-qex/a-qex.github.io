@@ -1,0 +1,13 @@
+{
+  "id": 9292,
+  "name": "ROCKIN H",
+  "slug": "rockin-h",
+  "logo": "logos/rockin-h.svg",
+  "models": [
+    {
+      "id": 23526,
+      "name": "Rockin H",
+      "slug": "rockin-h"
+    }
+  ]
+}

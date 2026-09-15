@@ -1,0 +1,13 @@
+{
+  "id": 4062,
+  "name": "EXCEL TRUCK EQUIPMENT SPECIALTIES",
+  "slug": "excel-truck-equipment-specialties",
+  "logo": "logos/excel-truck-equipment-specialties.svg",
+  "models": [
+    {
+      "id": 8737,
+      "name": "Excel Truck Equipment Specialties",
+      "slug": "excel-truck-equipment-specialties"
+    }
+  ]
+}

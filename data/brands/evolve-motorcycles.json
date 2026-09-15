@@ -1,0 +1,23 @@
+{
+  "id": 1041,
+  "name": "EVOLVE MOTORCYCLES",
+  "slug": "evolve-motorcycles",
+  "logo": "logos/evolve-motorcycles.svg",
+  "models": [
+    {
+      "id": 4284,
+      "name": "Titanium",
+      "slug": "titanium"
+    },
+    {
+      "id": 4285,
+      "name": "Neon",
+      "slug": "neon"
+    },
+    {
+      "id": 4286,
+      "name": "Helium",
+      "slug": "helium"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": 877,
+  "name": "BETA",
+  "slug": "beta",
+  "logo": "logos/beta.svg",
+  "models": [
+    {
+      "id": 25791,
+      "name": "RS",
+      "slug": "rs"
+    },
+    {
+      "id": 26127,
+      "name": "RR",
+      "slug": "rr"
+    },
+    {
+      "id": 26129,
+      "name": "Xtrainer",
+      "slug": "xtrainer"
+    },
+    {
+      "id": 26133,
+      "name": "RR-S",
+      "slug": "rr-s"
+    },
+    {
+      "id": 26134,
+      "name": "Evo",
+      "slug": "evo"
+    },
+    {
+      "id": 27606,
+      "name": "ALP4",
+      "slug": "alp4"
+    },
+    {
+      "id": 27609,
+      "name": "ALP4T",
+      "slug": "alp4t"
+    },
+    {
+      "id": 27611,
+      "name": "RR 4T",
+      "slug": "rr-4t"
+    },
+    {
+      "id": 27613,
+      "name": "RR 2T",
+      "slug": "rr-2t"
+    },
+    {
+      "id": 31693,
+      "name": "RX",
+      "slug": "rx"
+    },
+    {
+      "id": 36514,
+      "name": "Alp",
+      "slug": "alp"
+    },
+    {
+      "id": 37372,
+      "name": "Beta",
+      "slug": "beta"
+    },
+    {
+      "id": 38474,
+      "name": "Sincro",
+      "slug": "sincro"
+    }
+  ]
+}

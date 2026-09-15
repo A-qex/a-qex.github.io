@@ -1,0 +1,18 @@
+{
+  "id": 5892,
+  "name": "SAMSON",
+  "slug": "samson",
+  "logo": "logos/samson.svg",
+  "models": [
+    {
+      "id": 15339,
+      "name": "Samson Steel Corp Trailer",
+      "slug": "samson-steel-corp-trailer"
+    },
+    {
+      "id": 20567,
+      "name": "SAMSON TRAILERS INC",
+      "slug": "samson-trailers-inc"
+    }
+  ]
+}

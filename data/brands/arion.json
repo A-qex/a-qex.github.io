@@ -1,0 +1,23 @@
+{
+  "id": 12442,
+  "name": "ARION",
+  "slug": "arion",
+  "logo": "logos/arion.svg",
+  "models": [
+    {
+      "id": 19263,
+      "name": "MARION FABTECH, INC",
+      "slug": "marion-fabtech-inc"
+    },
+    {
+      "id": 25825,
+      "name": "Coachmen",
+      "slug": "coachmen"
+    },
+    {
+      "id": 32401,
+      "name": "Arion",
+      "slug": "arion"
+    }
+  ]
+}

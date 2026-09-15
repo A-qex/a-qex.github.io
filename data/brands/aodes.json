@@ -1,0 +1,73 @@
+{
+  "id": 12778,
+  "name": "AODES",
+  "slug": "aodes",
+  "logo": "logos/aodes.svg",
+  "models": [
+    {
+      "id": 33638,
+      "name": "TrailCross",
+      "slug": "trailcross"
+    },
+    {
+      "id": 33639,
+      "name": "E-PathCross",
+      "slug": "e-pathcross"
+    },
+    {
+      "id": 33640,
+      "name": "WorkCross",
+      "slug": "workcross"
+    },
+    {
+      "id": 33641,
+      "name": "JungleCross",
+      "slug": "junglecross"
+    },
+    {
+      "id": 33642,
+      "name": "AlpineCross",
+      "slug": "alpinecross"
+    },
+    {
+      "id": 33643,
+      "name": "SiberiaCross",
+      "slug": "siberiacross"
+    },
+    {
+      "id": 33644,
+      "name": "SportsCross",
+      "slug": "sportscross"
+    },
+    {
+      "id": 33645,
+      "name": "DesertCross",
+      "slug": "desertcross"
+    },
+    {
+      "id": 33646,
+      "name": "E-Bully",
+      "slug": "e-bully"
+    },
+    {
+      "id": 33647,
+      "name": "E-Sierra",
+      "slug": "e-sierra"
+    },
+    {
+      "id": 33648,
+      "name": "E-WorkCross",
+      "slug": "e-workcross"
+    },
+    {
+      "id": 33649,
+      "name": "E-TrailCross",
+      "slug": "e-trailcross"
+    },
+    {
+      "id": 37327,
+      "name": "E-ShuttleCross",
+      "slug": "e-shuttlecross"
+    }
+  ]
+}

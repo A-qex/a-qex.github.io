@@ -1,0 +1,58 @@
+{
+  "id": 13432,
+  "name": "PULADA",
+  "slug": "pulada",
+  "logo": "logos/pulada.svg",
+  "models": [
+    {
+      "id": 35585,
+      "name": "H2",
+      "slug": "h2"
+    },
+    {
+      "id": 35593,
+      "name": "H3",
+      "slug": "h3"
+    },
+    {
+      "id": 35601,
+      "name": "Zorex",
+      "slug": "zorex"
+    },
+    {
+      "id": 35609,
+      "name": "PA6",
+      "slug": "pa6"
+    },
+    {
+      "id": 35617,
+      "name": "Plus",
+      "slug": "plus"
+    },
+    {
+      "id": 35625,
+      "name": "G500",
+      "slug": "g500"
+    },
+    {
+      "id": 35633,
+      "name": "G300",
+      "slug": "g300"
+    },
+    {
+      "id": 35641,
+      "name": "Stage",
+      "slug": "stage"
+    },
+    {
+      "id": 35649,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 35657,
+      "name": "Votex",
+      "slug": "votex"
+    }
+  ]
+}

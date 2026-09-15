@@ -1,0 +1,28 @@
+{
+  "id": 2469,
+  "name": "ZHEJIANG QIANJIANG MOTORCYCLE",
+  "slug": "zhejiang-qianjiang-motorcycle",
+  "logo": "logos/zhejiang-qianjiang-motorcycle.svg",
+  "models": [
+    {
+      "id": 6281,
+      "name": "Motorcycle",
+      "slug": "motorcycle"
+    },
+    {
+      "id": 10522,
+      "name": "Twist N' Go -TNG",
+      "slug": "twist-n-go-tng"
+    },
+    {
+      "id": 26694,
+      "name": "ATV",
+      "slug": "atv"
+    },
+    {
+      "id": 26695,
+      "name": "Scooter",
+      "slug": "scooter"
+    }
+  ]
+}

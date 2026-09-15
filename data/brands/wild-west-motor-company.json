@@ -1,0 +1,128 @@
+{
+  "id": 3843,
+  "name": "WILD WEST MOTOR COMPANY",
+  "slug": "wild-west-motor-company",
+  "logo": "logos/wild-west-motor-company.svg",
+  "models": [
+    {
+      "id": 8401,
+      "name": "Ambush",
+      "slug": "ambush"
+    },
+    {
+      "id": 10925,
+      "name": "Road Warrior",
+      "slug": "road-warrior"
+    },
+    {
+      "id": 10926,
+      "name": "Vigilante",
+      "slug": "vigilante"
+    },
+    {
+      "id": 10927,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 10928,
+      "name": "Frame",
+      "slug": "frame"
+    },
+    {
+      "id": 10929,
+      "name": "Shotgun",
+      "slug": "shotgun"
+    },
+    {
+      "id": 10930,
+      "name": "Wounded Warrior",
+      "slug": "wounded-warrior"
+    },
+    {
+      "id": 10931,
+      "name": "Special Addition",
+      "slug": "special-addition"
+    },
+    {
+      "id": 10932,
+      "name": "Cityslicker",
+      "slug": "cityslicker"
+    },
+    {
+      "id": 10933,
+      "name": "Gunslinger",
+      "slug": "gunslinger"
+    },
+    {
+      "id": 10934,
+      "name": "Peacemaker",
+      "slug": "peacemaker"
+    },
+    {
+      "id": 10935,
+      "name": "TR-Shooter",
+      "slug": "tr-shooter"
+    },
+    {
+      "id": 10936,
+      "name": "Dragoon",
+      "slug": "dragoon"
+    },
+    {
+      "id": 10937,
+      "name": "Highwayman",
+      "slug": "highwayman"
+    },
+    {
+      "id": 10938,
+      "name": "Gunfire",
+      "slug": "gunfire"
+    },
+    {
+      "id": 12292,
+      "name": "BG",
+      "slug": "bg"
+    },
+    {
+      "id": 17649,
+      "name": "HAVOC 113FTU",
+      "slug": "havoc-113ftu"
+    },
+    {
+      "id": 17650,
+      "name": "HAVOC SLAYER",
+      "slug": "havoc-slayer"
+    },
+    {
+      "id": 17651,
+      "name": "HAVOC IRON FLIGHT",
+      "slug": "havoc-iron-flight"
+    },
+    {
+      "id": 17652,
+      "name": "HAVOC 124SS",
+      "slug": "havoc-124ss"
+    },
+    {
+      "id": 23810,
+      "name": "Big Boy Toy",
+      "slug": "big-boy-toy"
+    },
+    {
+      "id": 23811,
+      "name": "Enforcer",
+      "slug": "enforcer"
+    },
+    {
+      "id": 23812,
+      "name": "Road-Bandit",
+      "slug": "road-bandit"
+    },
+    {
+      "id": 23813,
+      "name": "Tri-Shooter",
+      "slug": "tri-shooter"
+    }
+  ]
+}

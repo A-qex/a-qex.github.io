@@ -1,0 +1,13 @@
+{
+  "id": 2592,
+  "name": "QINGDAO SINGAMAS",
+  "slug": "qingdao-singamas",
+  "logo": "logos/qingdao-singamas.svg",
+  "models": [
+    {
+      "id": 6426,
+      "name": "Qingdao Singamas",
+      "slug": "qingdao-singamas"
+    }
+  ]
+}

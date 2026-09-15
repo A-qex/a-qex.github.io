@@ -1,0 +1,28 @@
+{
+  "id": 12354,
+  "name": "BUILT-RITE",
+  "slug": "built-rite",
+  "logo": "logos/built-rite.svg",
+  "models": [
+    {
+      "id": 21189,
+      "name": "BUILT-RITE TRAILERS, INC",
+      "slug": "built-rite-trailers-inc"
+    },
+    {
+      "id": 23126,
+      "name": "Built-Rite Trailer",
+      "slug": "built-rite-trailer"
+    },
+    {
+      "id": 32247,
+      "name": "BUILT-RITE",
+      "slug": "built-rite"
+    },
+    {
+      "id": 33709,
+      "name": "BUILT-RITE FORESTRY EQUIPMENT LLC",
+      "slug": "built-rite-forestry-equipment-llc"
+    }
+  ]
+}

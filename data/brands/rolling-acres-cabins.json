@@ -1,0 +1,13 @@
+{
+  "id": 9946,
+  "name": "ROLLING ACRES CABINS",
+  "slug": "rolling-acres-cabins",
+  "logo": "logos/rolling-acres-cabins.svg",
+  "models": [
+    {
+      "id": 25665,
+      "name": "Rolling Acres Cabins",
+      "slug": "rolling-acres-cabins"
+    }
+  ]
+}

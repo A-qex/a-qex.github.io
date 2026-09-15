@@ -1,0 +1,13 @@
+{
+  "id": 5220,
+  "name": "PRO WELDING & FABRICATING",
+  "slug": "pro-welding-fabricating",
+  "logo": "logos/pro-welding-fabricating.svg",
+  "models": [
+    {
+      "id": 13206,
+      "name": "Pro Welding & Fabricating",
+      "slug": "pro-welding-fabricating"
+    }
+  ]
+}

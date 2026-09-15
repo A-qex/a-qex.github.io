@@ -1,0 +1,18 @@
+{
+  "id": 3431,
+  "name": "SHARK TRAILERS",
+  "slug": "shark-trailers",
+  "logo": "logos/shark-trailers.svg",
+  "models": [
+    {
+      "id": 7718,
+      "name": "Shark Trailers",
+      "slug": "shark-trailers"
+    },
+    {
+      "id": 36968,
+      "name": "Sand Shark Trailers",
+      "slug": "sand-shark-trailers"
+    }
+  ]
+}

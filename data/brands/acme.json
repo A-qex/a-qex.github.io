@@ -1,0 +1,28 @@
+{
+  "id": 8307,
+  "name": "ACME",
+  "slug": "acme",
+  "logo": "logos/acme.svg",
+  "models": [
+    {
+      "id": 3943,
+      "name": "Acme Group",
+      "slug": "acme-group"
+    },
+    {
+      "id": 3945,
+      "name": "Acme Trailer Works",
+      "slug": "acme-trailer-works"
+    },
+    {
+      "id": 17840,
+      "name": "ACME CRYOGENICS, INC.",
+      "slug": "acme-cryogenics-inc"
+    },
+    {
+      "id": 22094,
+      "name": "ACME Motorcycle",
+      "slug": "acme-motorcycle"
+    }
+  ]
+}

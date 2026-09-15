@@ -1,0 +1,18 @@
+{
+  "id": 11193,
+  "name": "CAWLEY CREEK",
+  "slug": "cawley-creek",
+  "logo": "logos/cawley-creek.svg",
+  "models": [
+    {
+      "id": 29194,
+      "name": "CAWLEY CREEK",
+      "slug": "cawley-creek"
+    },
+    {
+      "id": 33671,
+      "name": "CAWLEY CREEK TRAILER",
+      "slug": "cawley-creek-trailer"
+    }
+  ]
+}

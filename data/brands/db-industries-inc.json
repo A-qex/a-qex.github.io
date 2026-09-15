@@ -1,0 +1,13 @@
+{
+  "id": 7668,
+  "name": "DB INDUSTRIES,INC",
+  "slug": "db-industries-inc",
+  "logo": "logos/db-industries-inc.svg",
+  "models": [
+    {
+      "id": 20663,
+      "name": "DB Industries,Inc Trailer",
+      "slug": "db-industries-inc-trailer"
+    }
+  ]
+}

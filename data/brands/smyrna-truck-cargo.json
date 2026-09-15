@@ -1,0 +1,13 @@
+{
+  "id": 11627,
+  "name": "SMYRNA TRUCK & CARGO",
+  "slug": "smyrna-truck-cargo",
+  "logo": "logos/smyrna-truck-cargo.svg",
+  "models": [
+    {
+      "id": 30061,
+      "name": "Smyrna Truck & Cargo",
+      "slug": "smyrna-truck-cargo"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6915,
+  "name": "WAYDE MFG CO INC",
+  "slug": "wayde-mfg-co-inc",
+  "logo": "logos/wayde-mfg-co-inc.svg",
+  "models": [
+    {
+      "id": 18456,
+      "name": "Wayde Mfg Co Inc",
+      "slug": "wayde-mfg-co-inc"
+    }
+  ]
+}

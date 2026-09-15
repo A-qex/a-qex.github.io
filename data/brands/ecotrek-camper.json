@@ -1,0 +1,13 @@
+{
+  "id": 1471,
+  "name": "ECOTREK CAMPER",
+  "slug": "ecotrek-camper",
+  "logo": "logos/ecotrek-camper.svg",
+  "models": [
+    {
+      "id": 4808,
+      "name": "Ecotrek Camper",
+      "slug": "ecotrek-camper"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3394,
+  "name": "THE VEHICLE PRODUCTION GROUP",
+  "slug": "the-vehicle-production-group",
+  "logo": "logos/the-vehicle-production-group.svg",
+  "models": [
+    {
+      "id": 7682,
+      "name": "MV 1",
+      "slug": "mv-1"
+    }
+  ]
+}

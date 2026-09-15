@@ -1,0 +1,13 @@
+{
+  "id": 1941,
+  "name": "VECTOR TRIKES",
+  "slug": "vector-trikes",
+  "logo": "logos/vector-trikes.svg",
+  "models": [
+    {
+      "id": 5473,
+      "name": "Custom Model",
+      "slug": "custom-model"
+    }
+  ]
+}

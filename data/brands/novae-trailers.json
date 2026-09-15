@@ -1,0 +1,13 @@
+{
+  "id": 2405,
+  "name": "NOVAE TRAILERS",
+  "slug": "novae-trailers",
+  "logo": "logos/novae-trailers.svg",
+  "models": [
+    {
+      "id": 6191,
+      "name": "Novae Trailer",
+      "slug": "novae-trailer"
+    }
+  ]
+}

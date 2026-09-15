@@ -1,0 +1,13 @@
+{
+  "id": 4136,
+  "name": "BLOOMER TRAILER MANUFACTURING",
+  "slug": "bloomer-trailer-manufacturing",
+  "logo": "logos/bloomer-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 8880,
+      "name": "Bloomer Trailer Manufacturing, Inc.",
+      "slug": "bloomer-trailer-manufacturing-inc"
+    }
+  ]
+}

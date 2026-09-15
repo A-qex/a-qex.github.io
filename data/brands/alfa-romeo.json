@@ -1,0 +1,53 @@
+{
+  "id": 493,
+  "name": "ALFA ROMEO",
+  "slug": "alfa-romeo",
+  "logo": "logos/alfa-romeo.svg",
+  "models": [
+    {
+      "id": 2035,
+      "name": "4C",
+      "slug": "4c"
+    },
+    {
+      "id": 2344,
+      "name": "8C Competizione Spider",
+      "slug": "8c-competizione-spider"
+    },
+    {
+      "id": 9953,
+      "name": "164",
+      "slug": "164"
+    },
+    {
+      "id": 10326,
+      "name": "Giulia (952)",
+      "slug": "giulia-952"
+    },
+    {
+      "id": 14326,
+      "name": "Spider",
+      "slug": "spider"
+    },
+    {
+      "id": 14328,
+      "name": "Milano",
+      "slug": "milano"
+    },
+    {
+      "id": 14330,
+      "name": "GTV6",
+      "slug": "gtv6"
+    },
+    {
+      "id": 18005,
+      "name": "Stelvio",
+      "slug": "stelvio"
+    },
+    {
+      "id": 31666,
+      "name": "Tonale",
+      "slug": "tonale"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1436,
+  "name": "ALL AROUND TRAILERS",
+  "slug": "all-around-trailers",
+  "logo": "logos/all-around-trailers.svg",
+  "models": [
+    {
+      "id": 4785,
+      "name": "All Around Trailers",
+      "slug": "all-around-trailers"
+    }
+  ]
+}

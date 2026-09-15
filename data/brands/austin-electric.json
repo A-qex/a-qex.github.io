@@ -1,0 +1,13 @@
+{
+  "id": 8245,
+  "name": "AUSTIN ELECTRIC",
+  "slug": "austin-electric",
+  "logo": "logos/austin-electric.svg",
+  "models": [
+    {
+      "id": 21941,
+      "name": "AUSTIN ELECTRIC",
+      "slug": "austin-electric"
+    }
+  ]
+}

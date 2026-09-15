@@ -1,0 +1,38 @@
+{
+  "id": 12476,
+  "name": "VCARTS",
+  "slug": "vcarts",
+  "logo": "logos/vcarts.svg",
+  "models": [
+    {
+      "id": 32535,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 32536,
+      "name": "Eco",
+      "slug": "eco"
+    },
+    {
+      "id": 32537,
+      "name": "Crz",
+      "slug": "crz"
+    },
+    {
+      "id": 32538,
+      "name": "4F",
+      "slug": "4f"
+    },
+    {
+      "id": 32539,
+      "name": "Lmo",
+      "slug": "lmo"
+    },
+    {
+      "id": 35395,
+      "name": "Quad",
+      "slug": "quad"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6044,
+  "name": "CAMP-LET",
+  "slug": "camp-let",
+  "logo": "logos/camp-let.svg",
+  "models": [
+    {
+      "id": 15822,
+      "name": "Camp-Let Trailer",
+      "slug": "camp-let-trailer"
+    }
+  ]
+}

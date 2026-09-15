@@ -1,0 +1,13 @@
+{
+  "id": 11236,
+  "name": "WELD PRO CUSTOM BUILT",
+  "slug": "weld-pro-custom-built",
+  "logo": "logos/weld-pro-custom-built.svg",
+  "models": [
+    {
+      "id": 29252,
+      "name": "Weld Pro Custom Built",
+      "slug": "weld-pro-custom-built"
+    }
+  ]
+}

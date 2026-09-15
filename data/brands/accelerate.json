@@ -1,0 +1,28 @@
+{
+  "id": 13517,
+  "name": "ACCELERATE",
+  "slug": "accelerate",
+  "logo": "logos/accelerate.svg",
+  "models": [
+    {
+      "id": 4402,
+      "name": "Accelerated Tanks and Trailers",
+      "slug": "accelerated-tanks-and-trailers"
+    },
+    {
+      "id": 23754,
+      "name": "Accelerated Speed Dynamics, Inc",
+      "slug": "accelerated-speed-dynamics-inc"
+    },
+    {
+      "id": 23866,
+      "name": "Accelerated Media Technologies",
+      "slug": "accelerated-media-technologies"
+    },
+    {
+      "id": 36024,
+      "name": "Accelerate",
+      "slug": "accelerate"
+    }
+  ]
+}

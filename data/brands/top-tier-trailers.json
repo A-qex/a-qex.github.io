@@ -1,0 +1,13 @@
+{
+  "id": 10504,
+  "name": "TOP TIER TRAILERS",
+  "slug": "top-tier-trailers",
+  "logo": "logos/top-tier-trailers.svg",
+  "models": [
+    {
+      "id": 27644,
+      "name": "Top Tier Trailers",
+      "slug": "top-tier-trailers"
+    }
+  ]
+}

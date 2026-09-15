@@ -1,0 +1,13 @@
+{
+  "id": 3601,
+  "name": "SILVER STAR TRAILERS",
+  "slug": "silver-star-trailers",
+  "logo": "logos/silver-star-trailers.svg",
+  "models": [
+    {
+      "id": 7982,
+      "name": "SILVER STAR TRAILERS",
+      "slug": "silver-star-trailers"
+    }
+  ]
+}

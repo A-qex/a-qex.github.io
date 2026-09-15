@@ -1,0 +1,13 @@
+{
+  "id": 9972,
+  "name": "QSB TRAILERS",
+  "slug": "qsb-trailers",
+  "logo": "logos/qsb-trailers.svg",
+  "models": [
+    {
+      "id": 25773,
+      "name": "QSB Trailers",
+      "slug": "qsb-trailers"
+    }
+  ]
+}

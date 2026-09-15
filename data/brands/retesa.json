@@ -1,0 +1,13 @@
+{
+  "id": 2802,
+  "name": "RETESA",
+  "slug": "retesa",
+  "logo": "logos/retesa.svg",
+  "models": [
+    {
+      "id": 6743,
+      "name": "Retesa",
+      "slug": "retesa"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 5509,
+  "name": "RCM",
+  "slug": "rcm",
+  "logo": "logos/rcm.svg",
+  "models": [
+    {
+      "id": 13903,
+      "name": "RCM Motorcycles",
+      "slug": "rcm-motorcycles"
+    },
+    {
+      "id": 14276,
+      "name": "A16",
+      "slug": "a16"
+    },
+    {
+      "id": 27091,
+      "name": "LC02",
+      "slug": "lc02"
+    },
+    {
+      "id": 31122,
+      "name": "RCM MANUFACTURING",
+      "slug": "rcm-manufacturing"
+    }
+  ]
+}

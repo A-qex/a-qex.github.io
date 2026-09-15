@@ -1,0 +1,13 @@
+{
+  "id": 10017,
+  "name": "SCREEN-LED",
+  "slug": "screen-led",
+  "logo": "logos/screen-led.svg",
+  "models": [
+    {
+      "id": 25880,
+      "name": "Screen-Led",
+      "slug": "screen-led"
+    }
+  ]
+}

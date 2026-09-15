@@ -1,0 +1,13 @@
+{
+  "id": 12718,
+  "name": "RETRORIDE",
+  "slug": "retroride",
+  "logo": "logos/retroride.svg",
+  "models": [
+    {
+      "id": 33470,
+      "name": "RetroRide",
+      "slug": "retroride"
+    }
+  ]
+}

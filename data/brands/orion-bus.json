@@ -1,0 +1,48 @@
+{
+  "id": 6005,
+  "name": "ORION BUS",
+  "slug": "orion-bus",
+  "logo": "logos/orion-bus.svg",
+  "models": [
+    {
+      "id": 4731,
+      "name": "Orion II",
+      "slug": "orion-ii"
+    },
+    {
+      "id": 4732,
+      "name": "Orion V",
+      "slug": "orion-v"
+    },
+    {
+      "id": 4733,
+      "name": "Orion VI",
+      "slug": "orion-vi"
+    },
+    {
+      "id": 4734,
+      "name": "Orion VII",
+      "slug": "orion-vii"
+    },
+    {
+      "id": 4735,
+      "name": "Hybrid Electric",
+      "slug": "hybrid-electric"
+    },
+    {
+      "id": 15756,
+      "name": "Orion I",
+      "slug": "orion-i"
+    },
+    {
+      "id": 15758,
+      "name": "Orion III (Ikarus)",
+      "slug": "orion-iii-ikarus"
+    },
+    {
+      "id": 18478,
+      "name": "PeopleMover",
+      "slug": "peoplemover"
+    }
+  ]
+}

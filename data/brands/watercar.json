@@ -1,0 +1,13 @@
+{
+  "id": 12341,
+  "name": "WATERCAR",
+  "slug": "watercar",
+  "logo": "logos/watercar.svg",
+  "models": [
+    {
+      "id": 32209,
+      "name": "Watercar",
+      "slug": "watercar"
+    }
+  ]
+}

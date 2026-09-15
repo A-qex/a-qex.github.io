@@ -1,0 +1,13 @@
+{
+  "id": 10120,
+  "name": "STRONGARM",
+  "slug": "strongarm",
+  "logo": "logos/strongarm.svg",
+  "models": [
+    {
+      "id": 26155,
+      "name": "STRONGARM",
+      "slug": "strongarm"
+    }
+  ]
+}

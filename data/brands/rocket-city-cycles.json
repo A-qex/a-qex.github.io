@@ -1,0 +1,13 @@
+{
+  "id": 8809,
+  "name": "ROCKET CITY CYCLES",
+  "slug": "rocket-city-cycles",
+  "logo": "logos/rocket-city-cycles.svg",
+  "models": [
+    {
+      "id": 22907,
+      "name": "Rocket City Cycles",
+      "slug": "rocket-city-cycles"
+    }
+  ]
+}

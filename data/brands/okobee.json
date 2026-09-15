@@ -1,0 +1,13 @@
+{
+  "id": 14100,
+  "name": "OKOBEE",
+  "slug": "okobee",
+  "logo": "logos/okobee.svg",
+  "models": [
+    {
+      "id": 37973,
+      "name": "Kayak Trailer",
+      "slug": "kayak-trailer"
+    }
+  ]
+}

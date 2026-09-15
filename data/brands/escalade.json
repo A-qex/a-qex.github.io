@@ -1,0 +1,13 @@
+{
+  "id": 13209,
+  "name": "ESCALADE",
+  "slug": "escalade",
+  "logo": "logos/escalade.svg",
+  "models": [
+    {
+      "id": 35094,
+      "name": "Escalade",
+      "slug": "escalade"
+    }
+  ]
+}

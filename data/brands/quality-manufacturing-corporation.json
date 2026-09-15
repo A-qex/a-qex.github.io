@@ -1,0 +1,13 @@
+{
+  "id": 2717,
+  "name": "QUALITY MANUFACTURING CORPORATION",
+  "slug": "quality-manufacturing-corporation",
+  "logo": "logos/quality-manufacturing-corporation.svg",
+  "models": [
+    {
+      "id": 6635,
+      "name": "Quality Manufacturing Corporation",
+      "slug": "quality-manufacturing-corporation"
+    }
+  ]
+}

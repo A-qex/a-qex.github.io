@@ -1,0 +1,188 @@
+{
+  "id": 10128,
+  "name": "REED",
+  "slug": "reed",
+  "logo": "logos/reed.svg",
+  "models": [
+    {
+      "id": 4537,
+      "name": "Freedom Fabrication",
+      "slug": "freedom-fabrication"
+    },
+    {
+      "id": 4539,
+      "name": "Freedom Motorcycle Company",
+      "slug": "freedom-motorcycle-company"
+    },
+    {
+      "id": 4540,
+      "name": "Freedom Trailers, Inc.",
+      "slug": "freedom-trailers-inc"
+    },
+    {
+      "id": 4541,
+      "name": "Freedom Trailers, LLC",
+      "slug": "freedom-trailers-llc"
+    },
+    {
+      "id": 4542,
+      "name": "Freedom Trailers LLC",
+      "slug": "freedom-trailers-llc"
+    },
+    {
+      "id": 6518,
+      "name": "E-Car",
+      "slug": "e-car"
+    },
+    {
+      "id": 6519,
+      "name": "Single Cab E-Truck",
+      "slug": "single-cab-e-truck"
+    },
+    {
+      "id": 6520,
+      "name": "E-Mini Bus",
+      "slug": "e-mini-bus"
+    },
+    {
+      "id": 6521,
+      "name": "Single Cab CNG-Truck",
+      "slug": "single-cab-cng-truck"
+    },
+    {
+      "id": 6523,
+      "name": "Single Cab LPG-Truck",
+      "slug": "single-cab-lpg-truck"
+    },
+    {
+      "id": 6524,
+      "name": "LPG-Mini Bus",
+      "slug": "lpg-mini-bus"
+    },
+    {
+      "id": 7725,
+      "name": "Breedlove Motor Works Inc",
+      "slug": "breedlove-motor-works-inc"
+    },
+    {
+      "id": 8849,
+      "name": "Freedom Trailers, LLC",
+      "slug": "freedom-trailers-llc"
+    },
+    {
+      "id": 12670,
+      "name": "Freedom Outdoor Products",
+      "slug": "freedom-outdoor-products"
+    },
+    {
+      "id": 18153,
+      "name": "REED'S WELDING INC",
+      "slug": "reed-s-welding-inc"
+    },
+    {
+      "id": 26172,
+      "name": "Reed",
+      "slug": "reed"
+    },
+    {
+      "id": 28406,
+      "name": "Freedom Trailer Inc",
+      "slug": "freedom-trailer-inc"
+    },
+    {
+      "id": 29093,
+      "name": "Fighter 200",
+      "slug": "fighter-200"
+    },
+    {
+      "id": 29095,
+      "name": "Cherokee 200",
+      "slug": "cherokee-200"
+    },
+    {
+      "id": 29097,
+      "name": "Back Roads 200",
+      "slug": "back-roads-200"
+    },
+    {
+      "id": 29099,
+      "name": "Justice 200",
+      "slug": "justice-200"
+    },
+    {
+      "id": 29101,
+      "name": "Eagle 200",
+      "slug": "eagle-200"
+    },
+    {
+      "id": 29103,
+      "name": "Patriot 200",
+      "slug": "patriot-200"
+    },
+    {
+      "id": 29105,
+      "name": "Allegiance 200",
+      "slug": "allegiance-200"
+    },
+    {
+      "id": 29107,
+      "name": "General 200",
+      "slug": "general-200"
+    },
+    {
+      "id": 29327,
+      "name": "Winner",
+      "slug": "winner"
+    },
+    {
+      "id": 29882,
+      "name": "E-90 Car",
+      "slug": "e-90-car"
+    },
+    {
+      "id": 29883,
+      "name": "E-100 Car",
+      "slug": "e-100-car"
+    },
+    {
+      "id": 29884,
+      "name": "Double Cab E-Truck",
+      "slug": "double-cab-e-truck"
+    },
+    {
+      "id": 29885,
+      "name": "Double Cab CNG-Truck",
+      "slug": "double-cab-cng-truck"
+    },
+    {
+      "id": 29886,
+      "name": "CNG-Mini Bus",
+      "slug": "cng-mini-bus"
+    },
+    {
+      "id": 29887,
+      "name": "Double Cab LPG-Truck",
+      "slug": "double-cab-lpg-truck"
+    },
+    {
+      "id": 29888,
+      "name": "E-85 Car",
+      "slug": "e-85-car"
+    },
+    {
+      "id": 29889,
+      "name": "E-95 Car",
+      "slug": "e-95-car"
+    },
+    {
+      "id": 31114,
+      "name": "Freedom Builders",
+      "slug": "freedom-builders"
+    },
+    {
+      "id": 33248,
+      "name": "Freedom Fighter 200",
+      "slug": "freedom-fighter-200"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3013,
+  "name": "REHME MANUFACTURING",
+  "slug": "rehme-manufacturing",
+  "logo": "logos/rehme-manufacturing.svg",
+  "models": [
+    {
+      "id": 7025,
+      "name": "Rehme Manufacturing",
+      "slug": "rehme-manufacturing"
+    }
+  ]
+}

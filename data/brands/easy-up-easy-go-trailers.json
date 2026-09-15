@@ -1,0 +1,13 @@
+{
+  "id": 9478,
+  "name": "EASY UP, EASY GO TRAILERS",
+  "slug": "easy-up-easy-go-trailers",
+  "logo": "logos/easy-up-easy-go-trailers.svg",
+  "models": [
+    {
+      "id": 23742,
+      "name": "Easy UP, Easy GO Trailers",
+      "slug": "easy-up-easy-go-trailers"
+    }
+  ]
+}

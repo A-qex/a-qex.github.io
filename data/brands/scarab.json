@@ -1,0 +1,58 @@
+{
+  "id": 2956,
+  "name": "SCARAB",
+  "slug": "scarab",
+  "logo": "logos/scarab.svg",
+  "models": [
+    {
+      "id": 6944,
+      "name": "DOS165S",
+      "slug": "dos165s"
+    },
+    {
+      "id": 6945,
+      "name": "DOS195S",
+      "slug": "dos195s"
+    },
+    {
+      "id": 6946,
+      "name": "DOS215S",
+      "slug": "dos215s"
+    },
+    {
+      "id": 6947,
+      "name": "DOS215T",
+      "slug": "dos215t"
+    },
+    {
+      "id": 6948,
+      "name": "DOS245T",
+      "slug": "dos245t"
+    },
+    {
+      "id": 23706,
+      "name": "Scarab Manufacturing and Leasing, Inc.",
+      "slug": "scarab-manufacturing-and-leasing-inc"
+    },
+    {
+      "id": 26187,
+      "name": "DOS165SWB",
+      "slug": "dos165swb"
+    },
+    {
+      "id": 26188,
+      "name": "DOS255T",
+      "slug": "dos255t"
+    },
+    {
+      "id": 27758,
+      "name": "DOS165SNB",
+      "slug": "dos165snb"
+    },
+    {
+      "id": 27759,
+      "name": "DOS285T",
+      "slug": "dos285t"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2400,
+  "name": "OLSON OWSLEY",
+  "slug": "olson-owsley",
+  "logo": "logos/olson-owsley.svg",
+  "models": [
+    {
+      "id": 6199,
+      "name": "Olson Owlsey Model",
+      "slug": "olson-owlsey-model"
+    }
+  ]
+}

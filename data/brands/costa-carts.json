@@ -1,0 +1,13 @@
+{
+  "id": 12750,
+  "name": "COSTA CARTS",
+  "slug": "costa-carts",
+  "logo": "logos/costa-carts.svg",
+  "models": [
+    {
+      "id": 33563,
+      "name": "Costa Carts",
+      "slug": "costa-carts"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 2026,
+  "name": "DIAMOND HEAVY VEHICLE SOLUTIONS",
+  "slug": "diamond-heavy-vehicle-solutions",
+  "logo": "logos/diamond-heavy-vehicle-solutions.svg",
+  "models": [
+    {
+      "id": 5762,
+      "name": "2300 Series",
+      "slug": "2300-series"
+    },
+    {
+      "id": 26996,
+      "name": "5300 Series",
+      "slug": "5300-series"
+    },
+    {
+      "id": 26997,
+      "name": "9300 Series",
+      "slug": "9300-series"
+    }
+  ]
+}

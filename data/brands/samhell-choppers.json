@@ -1,0 +1,13 @@
+{
+  "id": 2757,
+  "name": "SAMHELL CHOPPERS",
+  "slug": "samhell-choppers",
+  "logo": "logos/samhell-choppers.svg",
+  "models": [
+    {
+      "id": 6683,
+      "name": "Samhell Choppers",
+      "slug": "samhell-choppers"
+    }
+  ]
+}

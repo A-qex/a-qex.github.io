@@ -1,0 +1,13 @@
+{
+  "id": 10810,
+  "name": "TTS OFFROAD",
+  "slug": "tts-offroad",
+  "logo": "logos/tts-offroad.svg",
+  "models": [
+    {
+      "id": 28345,
+      "name": "TTS Offroad",
+      "slug": "tts-offroad"
+    }
+  ]
+}

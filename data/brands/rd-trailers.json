@@ -1,0 +1,28 @@
+{
+  "id": 12086,
+  "name": "RD TRAILERS",
+  "slug": "rd-trailers",
+  "logo": "logos/rd-trailers.svg",
+  "models": [
+    {
+      "id": 20836,
+      "name": "BACKYARD TRAILERS, LLC",
+      "slug": "backyard-trailers-llc"
+    },
+    {
+      "id": 29618,
+      "name": "MONARD TRAILERS, LLC",
+      "slug": "monard-trailers-llc"
+    },
+    {
+      "id": 31434,
+      "name": "RD TRAILERS",
+      "slug": "rd-trailers"
+    },
+    {
+      "id": 35553,
+      "name": "Solguard Trailers",
+      "slug": "solguard-trailers"
+    }
+  ]
+}

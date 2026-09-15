@@ -1,0 +1,13 @@
+{
+  "id": 8982,
+  "name": "BLACKWOOD'S WELDING & TRAILER SALES",
+  "slug": "blackwood-s-welding-trailer-sales",
+  "logo": "logos/blackwood-s-welding-trailer-sales.svg",
+  "models": [
+    {
+      "id": 23109,
+      "name": "Blackwood's Welding & Trailer Sales",
+      "slug": "blackwood-s-welding-trailer-sales"
+    }
+  ]
+}

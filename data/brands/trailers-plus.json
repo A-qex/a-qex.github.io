@@ -1,0 +1,18 @@
+{
+  "id": 6850,
+  "name": "TRAILERS PLUS",
+  "slug": "trailers-plus",
+  "logo": "logos/trailers-plus.svg",
+  "models": [
+    {
+      "id": 17981,
+      "name": "BRUNSWICK TRAILERS PLUS AND MARINE INC.",
+      "slug": "brunswick-trailers-plus-and-marine-inc"
+    },
+    {
+      "id": 18347,
+      "name": "TRAILERS PLUS",
+      "slug": "trailers-plus"
+    }
+  ]
+}

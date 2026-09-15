@@ -1,0 +1,13 @@
+{
+  "id": 11213,
+  "name": "DOLEGA TRAILERS",
+  "slug": "dolega-trailers",
+  "logo": "logos/dolega-trailers.svg",
+  "models": [
+    {
+      "id": 29214,
+      "name": "DOLEGA TRAILERS",
+      "slug": "dolega-trailers"
+    }
+  ]
+}

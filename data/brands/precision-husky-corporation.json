@@ -1,0 +1,33 @@
+{
+  "id": 8392,
+  "name": "PRECISION HUSKY CORPORATION",
+  "slug": "precision-husky-corporation",
+  "logo": "logos/precision-husky-corporation.svg",
+  "models": [
+    {
+      "id": 22267,
+      "name": "Chipper",
+      "slug": "chipper"
+    },
+    {
+      "id": 22268,
+      "name": "Debarker",
+      "slug": "debarker"
+    },
+    {
+      "id": 22269,
+      "name": "Tub Grinder",
+      "slug": "tub-grinder"
+    },
+    {
+      "id": 22271,
+      "name": "Horizontal Grinder",
+      "slug": "horizontal-grinder"
+    },
+    {
+      "id": 22272,
+      "name": "Logging Trailer",
+      "slug": "logging-trailer"
+    }
+  ]
+}

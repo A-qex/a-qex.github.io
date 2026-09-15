@@ -1,0 +1,13 @@
+{
+  "id": 11248,
+  "name": "BAKU TRAILERS",
+  "slug": "baku-trailers",
+  "logo": "logos/baku-trailers.svg",
+  "models": [
+    {
+      "id": 29271,
+      "name": "BAKU TRAILERS",
+      "slug": "baku-trailers"
+    }
+  ]
+}

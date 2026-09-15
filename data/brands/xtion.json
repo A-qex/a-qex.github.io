@@ -1,0 +1,58 @@
+{
+  "id": 14171,
+  "name": "XTION",
+  "slug": "xtion",
+  "logo": "logos/xtion.svg",
+  "models": [
+    {
+      "id": 38307,
+      "name": "EDB001",
+      "slug": "edb001"
+    },
+    {
+      "id": 38308,
+      "name": "EDB002",
+      "slug": "edb002"
+    },
+    {
+      "id": 38309,
+      "name": "EDB003",
+      "slug": "edb003"
+    },
+    {
+      "id": 38310,
+      "name": "EDB004",
+      "slug": "edb004"
+    },
+    {
+      "id": 38311,
+      "name": "EDB005",
+      "slug": "edb005"
+    },
+    {
+      "id": 38312,
+      "name": "EDB006",
+      "slug": "edb006"
+    },
+    {
+      "id": 38313,
+      "name": "EDB007",
+      "slug": "edb007"
+    },
+    {
+      "id": 38314,
+      "name": "EDB008",
+      "slug": "edb008"
+    },
+    {
+      "id": 38315,
+      "name": "EDB009",
+      "slug": "edb009"
+    },
+    {
+      "id": 38316,
+      "name": "EDB010",
+      "slug": "edb010"
+    }
+  ]
+}

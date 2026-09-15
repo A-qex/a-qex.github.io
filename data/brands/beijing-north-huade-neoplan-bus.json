@@ -1,0 +1,13 @@
+{
+  "id": 793,
+  "name": "BEIJING NORTH HUADE NEOPLAN BUS",
+  "slug": "beijing-north-huade-neoplan-bus",
+  "logo": "logos/beijing-north-huade-neoplan-bus.svg",
+  "models": [
+    {
+      "id": 5600,
+      "name": "Beijing North Huade Neoplan Bus",
+      "slug": "beijing-north-huade-neoplan-bus"
+    }
+  ]
+}

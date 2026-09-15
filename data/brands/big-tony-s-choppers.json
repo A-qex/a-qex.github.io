@@ -1,0 +1,28 @@
+{
+  "id": 1166,
+  "name": "BIG TONY'S CHOPPERS",
+  "slug": "big-tony-s-choppers",
+  "logo": "logos/big-tony-s-choppers.svg",
+  "models": [
+    {
+      "id": 13829,
+      "name": "Pro Street",
+      "slug": "pro-street"
+    },
+    {
+      "id": 13830,
+      "name": "Pro Chop",
+      "slug": "pro-chop"
+    },
+    {
+      "id": 13831,
+      "name": "Rubber Mount",
+      "slug": "rubber-mount"
+    },
+    {
+      "id": 13832,
+      "name": "Street Fighter",
+      "slug": "street-fighter"
+    }
+  ]
+}

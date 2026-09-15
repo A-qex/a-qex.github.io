@@ -1,0 +1,13 @@
+{
+  "id": 4463,
+  "name": "TRAIL MAKER TRAILERS",
+  "slug": "trail-maker-trailers",
+  "logo": "logos/trail-maker-trailers.svg",
+  "models": [
+    {
+      "id": 9323,
+      "name": "Trail Maker Trailers, Inc.",
+      "slug": "trail-maker-trailers-inc"
+    }
+  ]
+}

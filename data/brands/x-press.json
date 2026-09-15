@@ -1,0 +1,13 @@
+{
+  "id": 7284,
+  "name": "X-PRESS",
+  "slug": "x-press",
+  "logo": "logos/x-press.svg",
+  "models": [
+    {
+      "id": 19612,
+      "name": "X-PRESS TRAILER",
+      "slug": "x-press-trailer"
+    }
+  ]
+}

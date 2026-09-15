@@ -1,0 +1,23 @@
+{
+  "id": 13095,
+  "name": "ROBERTS",
+  "slug": "roberts",
+  "logo": "logos/roberts.svg",
+  "models": [
+    {
+      "id": 22700,
+      "name": "Roberts Auto Sales",
+      "slug": "roberts-auto-sales"
+    },
+    {
+      "id": 23046,
+      "name": "Roberts Metal Manufacturing COmpany",
+      "slug": "roberts-metal-manufacturing-company"
+    },
+    {
+      "id": 34733,
+      "name": "Roberts",
+      "slug": "roberts"
+    }
+  ]
+}

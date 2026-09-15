@@ -1,0 +1,13 @@
+{
+  "id": 11773,
+  "name": "DUN-RITE",
+  "slug": "dun-rite",
+  "logo": "logos/dun-rite.svg",
+  "models": [
+    {
+      "id": 30416,
+      "name": "Dun-Rite",
+      "slug": "dun-rite"
+    }
+  ]
+}

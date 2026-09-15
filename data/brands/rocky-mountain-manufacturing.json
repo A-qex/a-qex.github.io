@@ -1,0 +1,13 @@
+{
+  "id": 3179,
+  "name": "ROCKY MOUNTAIN MANUFACTURING",
+  "slug": "rocky-mountain-manufacturing",
+  "logo": "logos/rocky-mountain-manufacturing.svg",
+  "models": [
+    {
+      "id": 7280,
+      "name": "Rocky Mountain Manufacturing",
+      "slug": "rocky-mountain-manufacturing"
+    }
+  ]
+}

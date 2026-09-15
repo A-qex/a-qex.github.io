@@ -1,0 +1,13 @@
+{
+  "id": 3712,
+  "name": "UPSTATE CONCESSIONS",
+  "slug": "upstate-concessions",
+  "logo": "logos/upstate-concessions.svg",
+  "models": [
+    {
+      "id": 8152,
+      "name": "Upstate Concessions",
+      "slug": "upstate-concessions"
+    }
+  ]
+}

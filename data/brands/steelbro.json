@@ -1,0 +1,13 @@
+{
+  "id": 5753,
+  "name": "STEELBRO",
+  "slug": "steelbro",
+  "logo": "logos/steelbro.svg",
+  "models": [
+    {
+      "id": 15001,
+      "name": "Steelbro Trailers",
+      "slug": "steelbro-trailers"
+    }
+  ]
+}

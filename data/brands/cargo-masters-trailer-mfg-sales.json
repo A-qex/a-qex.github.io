@@ -1,0 +1,13 @@
+{
+  "id": 10002,
+  "name": "CARGO MASTERS TRAILER MFG & SALES",
+  "slug": "cargo-masters-trailer-mfg-sales",
+  "logo": "logos/cargo-masters-trailer-mfg-sales.svg",
+  "models": [
+    {
+      "id": 25854,
+      "name": "Cargo Masters Trailer Mfg & Sales",
+      "slug": "cargo-masters-trailer-mfg-sales"
+    }
+  ]
+}

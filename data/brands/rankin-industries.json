@@ -1,0 +1,13 @@
+{
+  "id": 2849,
+  "name": "RANKIN INDUSTRIES",
+  "slug": "rankin-industries",
+  "logo": "logos/rankin-industries.svg",
+  "models": [
+    {
+      "id": 6792,
+      "name": "Rankin Industries",
+      "slug": "rankin-industries"
+    }
+  ]
+}

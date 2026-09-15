@@ -1,0 +1,13 @@
+{
+  "id": 14034,
+  "name": "SUNWIZE",
+  "slug": "sunwize",
+  "logo": "logos/sunwize.svg",
+  "models": [
+    {
+      "id": 37650,
+      "name": "SunWize",
+      "slug": "sunwize"
+    }
+  ]
+}

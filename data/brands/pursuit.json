@@ -1,0 +1,13 @@
+{
+  "id": 8462,
+  "name": "PURSUIT",
+  "slug": "pursuit",
+  "logo": "logos/pursuit.svg",
+  "models": [
+    {
+      "id": 22395,
+      "name": "Pursuit",
+      "slug": "pursuit"
+    }
+  ]
+}

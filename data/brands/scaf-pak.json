@@ -1,0 +1,13 @@
+{
+  "id": 12062,
+  "name": "SCAF PAK",
+  "slug": "scaf-pak",
+  "logo": "logos/scaf-pak.svg",
+  "models": [
+    {
+      "id": 31362,
+      "name": "Scaf Pak",
+      "slug": "scaf-pak"
+    }
+  ]
+}

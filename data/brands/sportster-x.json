@@ -1,0 +1,13 @@
+{
+  "id": 13741,
+  "name": "SPORTSTER X",
+  "slug": "sportster-x",
+  "logo": "logos/sportster-x.svg",
+  "models": [
+    {
+      "id": 36718,
+      "name": "Sportster X",
+      "slug": "sportster-x"
+    }
+  ]
+}

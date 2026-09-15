@@ -1,0 +1,18 @@
+{
+  "id": 7516,
+  "name": "RICH'S VACATION COTTAGES",
+  "slug": "rich-s-vacation-cottages",
+  "logo": "logos/rich-s-vacation-cottages.svg",
+  "models": [
+    {
+      "id": 20382,
+      "name": "Gable Roof",
+      "slug": "gable-roof"
+    },
+    {
+      "id": 20383,
+      "name": "Shed Roof/Cabana",
+      "slug": "shed-roof-cabana"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7982,
+  "name": "SAVANNAH MACHINE SHOP & LOADER CO",
+  "slug": "savannah-machine-shop-loader-co",
+  "logo": "logos/savannah-machine-shop-loader-co.svg",
+  "models": [
+    {
+      "id": 21364,
+      "name": "Savannah Machine Shop & Loader Co",
+      "slug": "savannah-machine-shop-loader-co"
+    }
+  ]
+}

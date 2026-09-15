@@ -1,0 +1,18 @@
+{
+  "id": 9183,
+  "name": "NORTHERN TRAILER",
+  "slug": "northern-trailer",
+  "logo": "logos/northern-trailer.svg",
+  "models": [
+    {
+      "id": 4757,
+      "name": "GREAT NORTHERN TRAILER WORKS",
+      "slug": "great-northern-trailer-works"
+    },
+    {
+      "id": 23419,
+      "name": "Northern Trailer & Fabrication Company",
+      "slug": "northern-trailer-fabrication-company"
+    }
+  ]
+}

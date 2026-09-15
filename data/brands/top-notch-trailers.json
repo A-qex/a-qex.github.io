@@ -1,0 +1,18 @@
+{
+  "id": 7241,
+  "name": "TOP NOTCH TRAILERS",
+  "slug": "top-notch-trailers",
+  "logo": "logos/top-notch-trailers.svg",
+  "models": [
+    {
+      "id": 8117,
+      "name": "Top Notch Trailers Manufacturing Inc",
+      "slug": "top-notch-trailers-manufacturing-inc"
+    },
+    {
+      "id": 19561,
+      "name": "Top Notch Trailers",
+      "slug": "top-notch-trailers"
+    }
+  ]
+}

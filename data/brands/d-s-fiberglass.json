@@ -1,0 +1,13 @@
+{
+  "id": 4078,
+  "name": "D'S FIBERGLASS",
+  "slug": "d-s-fiberglass",
+  "logo": "logos/d-s-fiberglass.svg",
+  "models": [
+    {
+      "id": 8772,
+      "name": "D's Fiberglass",
+      "slug": "d-s-fiberglass"
+    }
+  ]
+}

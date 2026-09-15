@@ -1,0 +1,23 @@
+{
+  "id": 10103,
+  "name": "SCAMP",
+  "slug": "scamp",
+  "logo": "logos/scamp.svg",
+  "models": [
+    {
+      "id": 19648,
+      "name": "Biscamp's Trailer Sales",
+      "slug": "biscamp-s-trailer-sales"
+    },
+    {
+      "id": 23943,
+      "name": "Scamper Canada Ltd.",
+      "slug": "scamper-canada-ltd"
+    },
+    {
+      "id": 26084,
+      "name": "Scamp",
+      "slug": "scamp"
+    }
+  ]
+}

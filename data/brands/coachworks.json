@@ -1,0 +1,58 @@
+{
+  "id": 489,
+  "name": "COACHWORKS",
+  "slug": "coachworks",
+  "logo": "logos/coachworks.svg",
+  "models": [
+    {
+      "id": 2025,
+      "name": "Bus",
+      "slug": "bus"
+    },
+    {
+      "id": 2026,
+      "name": "MPV",
+      "slug": "mpv"
+    },
+    {
+      "id": 2027,
+      "name": "Incomplete",
+      "slug": "incomplete"
+    },
+    {
+      "id": 3714,
+      "name": "Creative Coachworks",
+      "slug": "creative-coachworks"
+    },
+    {
+      "id": 5640,
+      "name": "CT Coachworks",
+      "slug": "ct-coachworks"
+    },
+    {
+      "id": 6408,
+      "name": "Pacific Coachworks Trailer",
+      "slug": "pacific-coachworks-trailer"
+    },
+    {
+      "id": 9849,
+      "name": "Pacific Coachworks LLC",
+      "slug": "pacific-coachworks-llc"
+    },
+    {
+      "id": 23623,
+      "name": "Baron Automobile Line",
+      "slug": "baron-automobile-line"
+    },
+    {
+      "id": 33768,
+      "name": "COACHWORKS1260 LLC",
+      "slug": "coachworks1260-llc"
+    },
+    {
+      "id": 34311,
+      "name": "Asher Series",
+      "slug": "asher-series"
+    }
+  ]
+}

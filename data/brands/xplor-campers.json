@@ -1,0 +1,13 @@
+{
+  "id": 5672,
+  "name": "XPLOR CAMPERS",
+  "slug": "xplor-campers",
+  "logo": "logos/xplor-campers.svg",
+  "models": [
+    {
+      "id": 14780,
+      "name": "Xplor Campers",
+      "slug": "xplor-campers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12351,
+  "name": "CLEGG INDUSTRIES",
+  "slug": "clegg-industries",
+  "logo": "logos/clegg-industries.svg",
+  "models": [
+    {
+      "id": 32235,
+      "name": "Clegg Industries",
+      "slug": "clegg-industries"
+    }
+  ]
+}

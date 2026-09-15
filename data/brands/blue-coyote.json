@@ -1,0 +1,18 @@
+{
+  "id": 1397,
+  "name": "BLUE COYOTE",
+  "slug": "blue-coyote",
+  "logo": "logos/blue-coyote.svg",
+  "models": [
+    {
+      "id": 8919,
+      "name": "Blue Coyote Trailers",
+      "slug": "blue-coyote-trailers"
+    },
+    {
+      "id": 25812,
+      "name": "Blue Coyote Convertible",
+      "slug": "blue-coyote-convertible"
+    }
+  ]
+}

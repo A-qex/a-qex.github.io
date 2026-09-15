@@ -1,0 +1,18 @@
+{
+  "id": 4943,
+  "name": "CRARY",
+  "slug": "crary",
+  "logo": "logos/crary.svg",
+  "models": [
+    {
+      "id": 3780,
+      "name": "Crary Agricultural Solutions",
+      "slug": "crary-agricultural-solutions"
+    },
+    {
+      "id": 12064,
+      "name": "Crary",
+      "slug": "crary"
+    }
+  ]
+}

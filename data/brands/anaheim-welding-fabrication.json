@@ -1,0 +1,38 @@
+{
+  "id": 5699,
+  "name": "ANAHEIM WELDING & FABRICATION",
+  "slug": "anaheim-welding-fabrication",
+  "logo": "logos/anaheim-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 15402,
+      "name": "Model 1",
+      "slug": "model-1"
+    },
+    {
+      "id": 15403,
+      "name": "Model 2",
+      "slug": "model-2"
+    },
+    {
+      "id": 15404,
+      "name": "Model 3",
+      "slug": "model-3"
+    },
+    {
+      "id": 15405,
+      "name": "Model 4",
+      "slug": "model-4"
+    },
+    {
+      "id": 15406,
+      "name": "Model 5",
+      "slug": "model-5"
+    },
+    {
+      "id": 15407,
+      "name": "Model 6",
+      "slug": "model-6"
+    }
+  ]
+}

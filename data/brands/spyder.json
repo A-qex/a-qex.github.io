@@ -1,0 +1,53 @@
+{
+  "id": 5759,
+  "name": "SPYDER",
+  "slug": "spyder",
+  "logo": "logos/spyder.svg",
+  "models": [
+    {
+      "id": 15034,
+      "name": "RS",
+      "slug": "rs"
+    },
+    {
+      "id": 15035,
+      "name": "RT",
+      "slug": "rt"
+    },
+    {
+      "id": 15036,
+      "name": "ST",
+      "slug": "st"
+    },
+    {
+      "id": 15037,
+      "name": "F3-S",
+      "slug": "f3-s"
+    },
+    {
+      "id": 15038,
+      "name": "F3-T",
+      "slug": "f3-t"
+    },
+    {
+      "id": 21637,
+      "name": "RT, RT S, RT Ltd",
+      "slug": "rt-rt-s-rt-ltd"
+    },
+    {
+      "id": 21638,
+      "name": "F3, F3 S",
+      "slug": "f3-f3-s"
+    },
+    {
+      "id": 21639,
+      "name": "F3-T, F3 Ltd",
+      "slug": "f3-t-f3-ltd"
+    },
+    {
+      "id": 25668,
+      "name": "Spyder Extras",
+      "slug": "spyder-extras"
+    }
+  ]
+}

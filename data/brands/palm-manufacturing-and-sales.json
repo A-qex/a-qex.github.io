@@ -1,0 +1,13 @@
+{
+  "id": 9371,
+  "name": "PALM MANUFACTURING AND SALES",
+  "slug": "palm-manufacturing-and-sales",
+  "logo": "logos/palm-manufacturing-and-sales.svg",
+  "models": [
+    {
+      "id": 23633,
+      "name": "Palm Manufacturing and Sales",
+      "slug": "palm-manufacturing-and-sales"
+    }
+  ]
+}

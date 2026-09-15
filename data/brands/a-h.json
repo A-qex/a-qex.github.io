@@ -1,0 +1,13 @@
+{
+  "id": 5983,
+  "name": "A & H",
+  "slug": "a-h",
+  "logo": "logos/a-h.svg",
+  "models": [
+    {
+      "id": 15710,
+      "name": "A & H Trailer",
+      "slug": "a-h-trailer"
+    }
+  ]
+}

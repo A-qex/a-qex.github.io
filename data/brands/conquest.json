@@ -1,0 +1,28 @@
+{
+  "id": 13512,
+  "name": "CONQUEST",
+  "slug": "conquest",
+  "logo": "logos/conquest.svg",
+  "models": [
+    {
+      "id": 9028,
+      "name": "Conquest",
+      "slug": "conquest"
+    },
+    {
+      "id": 12046,
+      "name": "Conquest Trikes",
+      "slug": "conquest-trikes"
+    },
+    {
+      "id": 12453,
+      "name": "Bean & Conquest, Inc.",
+      "slug": "bean-conquest-inc"
+    },
+    {
+      "id": 36020,
+      "name": "Conquest",
+      "slug": "conquest"
+    }
+  ]
+}

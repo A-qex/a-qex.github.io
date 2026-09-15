@@ -1,0 +1,13 @@
+{
+  "id": 11911,
+  "name": "CRATEBOX",
+  "slug": "cratebox",
+  "logo": "logos/cratebox.svg",
+  "models": [
+    {
+      "id": 30752,
+      "name": "CRATEBOX",
+      "slug": "cratebox"
+    }
+  ]
+}

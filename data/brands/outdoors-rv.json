@@ -1,0 +1,58 @@
+{
+  "id": 2412,
+  "name": "OUTDOORS RV",
+  "slug": "outdoors-rv",
+  "logo": "logos/outdoors-rv.svg",
+  "models": [
+    {
+      "id": 6195,
+      "name": "CreekSide",
+      "slug": "creekside"
+    },
+    {
+      "id": 6196,
+      "name": "TimberRidge",
+      "slug": "timberridge"
+    },
+    {
+      "id": 6197,
+      "name": "SummitTrail",
+      "slug": "summittrail"
+    },
+    {
+      "id": 6198,
+      "name": "WindRiver",
+      "slug": "windriver"
+    },
+    {
+      "id": 19697,
+      "name": "CreekSide/BackCountry",
+      "slug": "creekside-backcountry"
+    },
+    {
+      "id": 19698,
+      "name": "Tamarack Trail",
+      "slug": "tamarack-trail"
+    },
+    {
+      "id": 19699,
+      "name": "BlackStone",
+      "slug": "blackstone"
+    },
+    {
+      "id": 19700,
+      "name": "BlackRock",
+      "slug": "blackrock"
+    },
+    {
+      "id": 19701,
+      "name": "Glacier Peak",
+      "slug": "glacier-peak"
+    },
+    {
+      "id": 19702,
+      "name": "MTN TRX (Toyhauler)",
+      "slug": "mtn-trx-toyhauler"
+    }
+  ]
+}

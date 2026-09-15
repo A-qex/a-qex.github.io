@@ -1,0 +1,13 @@
+{
+  "id": 4428,
+  "name": "VCS CUSTOM CYCLES",
+  "slug": "vcs-custom-cycles",
+  "logo": "logos/vcs-custom-cycles.svg",
+  "models": [
+    {
+      "id": 9255,
+      "name": "VCS Custom Cycles",
+      "slug": "vcs-custom-cycles"
+    }
+  ]
+}

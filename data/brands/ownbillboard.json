@@ -1,0 +1,13 @@
+{
+  "id": 10520,
+  "name": "OWNBILLBOARD",
+  "slug": "ownbillboard",
+  "logo": "logos/ownbillboard.svg",
+  "models": [
+    {
+      "id": 27673,
+      "name": "OwnBillboard",
+      "slug": "ownbillboard"
+    }
+  ]
+}

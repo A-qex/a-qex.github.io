@@ -1,0 +1,663 @@
+{
+  "id": 13237,
+  "name": "SPECIAL",
+  "slug": "special",
+  "logo": "logos/special.svg",
+  "models": [
+    {
+      "id": 3691,
+      "name": "Matrixx Specialized Trailers",
+      "slug": "matrixx-specialized-trailers"
+    },
+    {
+      "id": 4187,
+      "name": "Fujian Changchun (Special Vehicle Mfg)",
+      "slug": "fujian-changchun-special-vehicle-mfg"
+    },
+    {
+      "id": 4425,
+      "name": "Foremost Truck & Trailer Specialists",
+      "slug": "foremost-truck-trailer-specialists"
+    },
+    {
+      "id": 4449,
+      "name": "Arizona Trailer Specialists",
+      "slug": "arizona-trailer-specialists"
+    },
+    {
+      "id": 4689,
+      "name": "Doonan Specialized Trailer",
+      "slug": "doonan-specialized-trailer"
+    },
+    {
+      "id": 5001,
+      "name": "DNA Specialty",
+      "slug": "dna-specialty"
+    },
+    {
+      "id": 5154,
+      "name": "Centech Specialty Vehicles, LTD., Co.",
+      "slug": "centech-specialty-vehicles-ltd-co"
+    },
+    {
+      "id": 5357,
+      "name": "CONSTRUCTION TRAILER SPECIALISTS",
+      "slug": "construction-trailer-specialists"
+    },
+    {
+      "id": 5464,
+      "name": "LIANYUNGANG UNIVERSAL SPECIAL PURPOSE",
+      "slug": "lianyungang-universal-special-purpose"
+    },
+    {
+      "id": 5677,
+      "name": "Hoppel Fabrication Specialties",
+      "slug": "hoppel-fabrication-specialties"
+    },
+    {
+      "id": 6017,
+      "name": "Mattman Global Specialty Vehicles",
+      "slug": "mattman-global-specialty-vehicles"
+    },
+    {
+      "id": 6139,
+      "name": "Hebei Changhua Special Vehicle Co., Ltd.",
+      "slug": "hebei-changhua-special-vehicle-co-ltd"
+    },
+    {
+      "id": 6147,
+      "name": "Specialty Vehicles & Equipment",
+      "slug": "specialty-vehicles-equipment"
+    },
+    {
+      "id": 6276,
+      "name": "OPM Specialties Model",
+      "slug": "opm-specialties-model"
+    },
+    {
+      "id": 6331,
+      "name": "Mobile Specialties Inc.",
+      "slug": "mobile-specialties-inc"
+    },
+    {
+      "id": 6452,
+      "name": "M&R Speciality Trailers and Trucks",
+      "slug": "m-r-speciality-trailers-and-trucks"
+    },
+    {
+      "id": 6499,
+      "name": "R & H Specialties",
+      "slug": "r-h-specialties"
+    },
+    {
+      "id": 6707,
+      "name": "SANTIAGO CHOPPER SPECIALTIES, LLC",
+      "slug": "santiago-chopper-specialties-llc"
+    },
+    {
+      "id": 6747,
+      "name": "RHC Specialni Privesy",
+      "slug": "rhc-specialni-privesy"
+    },
+    {
+      "id": 7019,
+      "name": "Special Equipment Manufacturing",
+      "slug": "special-equipment-manufacturing"
+    },
+    {
+      "id": 7022,
+      "name": "Specialized Hauling Concepts LLC",
+      "slug": "specialized-hauling-concepts-llc"
+    },
+    {
+      "id": 7096,
+      "name": "Specialized Truck Equipment Manufacturing, LLC.",
+      "slug": "specialized-truck-equipment-manufacturing-llc"
+    },
+    {
+      "id": 7101,
+      "name": "Specialized Truck Equipment",
+      "slug": "specialized-truck-equipment"
+    },
+    {
+      "id": 7105,
+      "name": "Specialty Bus Manufacturing, LLC.",
+      "slug": "specialty-bus-manufacturing-llc"
+    },
+    {
+      "id": 7131,
+      "name": "Specialty Fabrication, LTD.",
+      "slug": "specialty-fabrication-ltd"
+    },
+    {
+      "id": 7132,
+      "name": "Specialty Fabrication, Inc.",
+      "slug": "specialty-fabrication-inc"
+    },
+    {
+      "id": 7474,
+      "name": "TRAILER SPECIALTIES, INC.",
+      "slug": "trailer-specialties-inc"
+    },
+    {
+      "id": 7481,
+      "name": "Sabers Specialties",
+      "slug": "sabers-specialties"
+    },
+    {
+      "id": 8042,
+      "name": "United Specialized Trailers",
+      "slug": "united-specialized-trailers"
+    },
+    {
+      "id": 8046,
+      "name": "United Specialties",
+      "slug": "united-specialties"
+    },
+    {
+      "id": 8120,
+      "name": "TMS Trailers",
+      "slug": "tms-trailers"
+    },
+    {
+      "id": 8737,
+      "name": "Excel Truck Equipment Specialties",
+      "slug": "excel-truck-equipment-specialties"
+    },
+    {
+      "id": 9206,
+      "name": "Specialty Aluminum Works - Trailers",
+      "slug": "specialty-aluminum-works-trailers"
+    },
+    {
+      "id": 9207,
+      "name": "Specialty Metal Fab.",
+      "slug": "specialty-metal-fab"
+    },
+    {
+      "id": 9321,
+      "name": "Towmaxx Speciality Trailer Co.",
+      "slug": "towmaxx-speciality-trailer-co"
+    },
+    {
+      "id": 9466,
+      "name": "Yantai Haide Special Auto Works",
+      "slug": "yantai-haide-special-auto-works"
+    },
+    {
+      "id": 12266,
+      "name": "Specialty Performance LLC",
+      "slug": "specialty-performance-llc"
+    },
+    {
+      "id": 13332,
+      "name": "Universal Specialty Vehicles, Inc.",
+      "slug": "universal-specialty-vehicles-inc"
+    },
+    {
+      "id": 15386,
+      "name": "Specialty Vehicle - Trailer",
+      "slug": "specialty-vehicle-trailer"
+    },
+    {
+      "id": 17529,
+      "name": "QUALITY SPECIALTY PRODUCTS",
+      "slug": "quality-specialty-products"
+    },
+    {
+      "id": 17784,
+      "name": "Quality Specialty Trailers",
+      "slug": "quality-specialty-trailers"
+    },
+    {
+      "id": 17899,
+      "name": "SPECIAL CONSTRUCTION MOTORCYCLES",
+      "slug": "special-construction-motorcycles"
+    },
+    {
+      "id": 18149,
+      "name": "Idaho Truck Specialties",
+      "slug": "idaho-truck-specialties"
+    },
+    {
+      "id": 18189,
+      "name": "CONTRACTORS SPECIALTIES COMPANY/WATER WORKS",
+      "slug": "contractors-specialties-company-water-works"
+    },
+    {
+      "id": 18367,
+      "name": "X-L SPECIALIZED TRAILERS INC",
+      "slug": "x-l-specialized-trailers-inc"
+    },
+    {
+      "id": 18454,
+      "name": "CR SPECIALTY MANUFACTURING",
+      "slug": "cr-specialty-manufacturing"
+    },
+    {
+      "id": 18814,
+      "name": "AFTER-MARKET SPECIALTIES",
+      "slug": "after-market-specialties"
+    },
+    {
+      "id": 18975,
+      "name": "TANKER",
+      "slug": "tanker"
+    },
+    {
+      "id": 19304,
+      "name": "SOUTHERN SPECIALTY WELDING",
+      "slug": "southern-specialty-welding"
+    },
+    {
+      "id": 19522,
+      "name": "LISLE SPECIALTIES INC",
+      "slug": "lisle-specialties-inc"
+    },
+    {
+      "id": 19660,
+      "name": "Specialty Auto Transport",
+      "slug": "specialty-auto-transport"
+    },
+    {
+      "id": 19891,
+      "name": "Fontaine Specialized Inc",
+      "slug": "fontaine-specialized-inc"
+    },
+    {
+      "id": 20442,
+      "name": "Sprayer Specialities Inc Trailer",
+      "slug": "sprayer-specialities-inc-trailer"
+    },
+    {
+      "id": 20621,
+      "name": "Specialized Trailers",
+      "slug": "specialized-trailers"
+    },
+    {
+      "id": 20907,
+      "name": "Line Up",
+      "slug": "line-up"
+    },
+    {
+      "id": 20908,
+      "name": "Cargo",
+      "slug": "cargo"
+    },
+    {
+      "id": 20909,
+      "name": "Center",
+      "slug": "center"
+    },
+    {
+      "id": 20910,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 20911,
+      "name": "Racecar",
+      "slug": "racecar"
+    },
+    {
+      "id": 20912,
+      "name": "Horse",
+      "slug": "horse"
+    },
+    {
+      "id": 20913,
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "id": 20966,
+      "name": "Booth Specialty Manufacturing Trailer",
+      "slug": "booth-specialty-manufacturing-trailer"
+    },
+    {
+      "id": 21015,
+      "name": "Zhumadian Dali Tianjun Special Vehicle Manufacturing Co.,Ltd",
+      "slug": "zhumadian-dali-tianjun-special-vehicle-manufacturing-co-ltd"
+    },
+    {
+      "id": 21266,
+      "name": "Southwest Specialty Trailers",
+      "slug": "southwest-specialty-trailers"
+    },
+    {
+      "id": 21317,
+      "name": "Grain Hopper \"B\" Train Lead",
+      "slug": "grain-hopper-b-train-lead"
+    },
+    {
+      "id": 21318,
+      "name": "Grain Hopper Full Trailer",
+      "slug": "grain-hopper-full-trailer"
+    },
+    {
+      "id": 21319,
+      "name": "Grain Hopper",
+      "slug": "grain-hopper"
+    },
+    {
+      "id": 21320,
+      "name": "Grain Hopper Convertible",
+      "slug": "grain-hopper-convertible"
+    },
+    {
+      "id": 21321,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 21322,
+      "name": "Flatbed Extendable",
+      "slug": "flatbed-extendable"
+    },
+    {
+      "id": 21323,
+      "name": "Drop Deck",
+      "slug": "drop-deck"
+    },
+    {
+      "id": 21324,
+      "name": "Drop Deck  Extendable",
+      "slug": "drop-deck-extendable"
+    },
+    {
+      "id": 21325,
+      "name": "Double Drop Extendable",
+      "slug": "double-drop-extendable"
+    },
+    {
+      "id": 21326,
+      "name": "Hotshot Flatbed",
+      "slug": "hotshot-flatbed"
+    },
+    {
+      "id": 21327,
+      "name": "Hotshot Dropdeck",
+      "slug": "hotshot-dropdeck"
+    },
+    {
+      "id": 21328,
+      "name": "Hotshot Double Drop",
+      "slug": "hotshot-double-drop"
+    },
+    {
+      "id": 21329,
+      "name": "Flatbed \"B\" Train Lead",
+      "slug": "flatbed-b-train-lead"
+    },
+    {
+      "id": 21330,
+      "name": "Drop",
+      "slug": "drop"
+    },
+    {
+      "id": 21331,
+      "name": "Extendable",
+      "slug": "extendable"
+    },
+    {
+      "id": 21333,
+      "name": "Specialty",
+      "slug": "specialty"
+    },
+    {
+      "id": 21334,
+      "name": "Tow-Behind",
+      "slug": "tow-behind"
+    },
+    {
+      "id": 21335,
+      "name": "Flat",
+      "slug": "flat"
+    },
+    {
+      "id": 21336,
+      "name": "Double Drop",
+      "slug": "double-drop"
+    },
+    {
+      "id": 21513,
+      "name": "SPECIALTY WELDING TRAILER",
+      "slug": "specialty-welding-trailer"
+    },
+    {
+      "id": 21939,
+      "name": "Atlas Specialty Products",
+      "slug": "atlas-specialty-products"
+    },
+    {
+      "id": 22345,
+      "name": "Specialty Steel Incorporated",
+      "slug": "specialty-steel-incorporated"
+    },
+    {
+      "id": 22450,
+      "name": "Special T Trailer Manufacturing LLP Trailer",
+      "slug": "special-t-trailer-manufacturing-llp-trailer"
+    },
+    {
+      "id": 22541,
+      "name": "Elite Specialty Trailers, LLC",
+      "slug": "elite-specialty-trailers-llc"
+    },
+    {
+      "id": 22734,
+      "name": "MONETTA Farrier Specailties, Inc.",
+      "slug": "monetta-farrier-specailties-inc"
+    },
+    {
+      "id": 22776,
+      "name": "Pacific Specialty",
+      "slug": "pacific-specialty"
+    },
+    {
+      "id": 23067,
+      "name": "Claypoole Specialties",
+      "slug": "claypoole-specialties"
+    },
+    {
+      "id": 23101,
+      "name": "Specialty Machine & Manufacturing, Inc.",
+      "slug": "specialty-machine-manufacturing-inc"
+    },
+    {
+      "id": 23121,
+      "name": "Tri-Co Specialties",
+      "slug": "tri-co-specialties"
+    },
+    {
+      "id": 23144,
+      "name": "K.T. Specialties, Inc.",
+      "slug": "k-t-specialties-inc"
+    },
+    {
+      "id": 23218,
+      "name": "UPS",
+      "slug": "ups"
+    },
+    {
+      "id": 23219,
+      "name": "UPSSD",
+      "slug": "upssd"
+    },
+    {
+      "id": 23220,
+      "name": "UPSWV",
+      "slug": "upswv"
+    },
+    {
+      "id": 23221,
+      "name": "UPST",
+      "slug": "upst"
+    },
+    {
+      "id": 23222,
+      "name": "EZLIV",
+      "slug": "ezliv"
+    },
+    {
+      "id": 23223,
+      "name": "TEZSP",
+      "slug": "tezsp"
+    },
+    {
+      "id": 23224,
+      "name": "EZDB",
+      "slug": "ezdb"
+    },
+    {
+      "id": 23268,
+      "name": "TIEZD",
+      "slug": "tiezd"
+    },
+    {
+      "id": 23302,
+      "name": "Specialized Equipment Company, LLC",
+      "slug": "specialized-equipment-company-llc"
+    },
+    {
+      "id": 23413,
+      "name": "Specialized Products Inc.",
+      "slug": "specialized-products-inc"
+    },
+    {
+      "id": 23447,
+      "name": "Lang Specialty Trailers",
+      "slug": "lang-specialty-trailers"
+    },
+    {
+      "id": 23704,
+      "name": "1120S",
+      "slug": "1120s"
+    },
+    {
+      "id": 23748,
+      "name": "Stella Specialty",
+      "slug": "stella-specialty"
+    },
+    {
+      "id": 25066,
+      "name": "Silver Special Trailers LLC",
+      "slug": "silver-special-trailers-llc"
+    },
+    {
+      "id": 25100,
+      "name": "XT",
+      "slug": "xt"
+    },
+    {
+      "id": 25101,
+      "name": "GX",
+      "slug": "gx"
+    },
+    {
+      "id": 25102,
+      "name": "GP",
+      "slug": "gp"
+    },
+    {
+      "id": 26545,
+      "name": "Specialty Vehicle - Bus",
+      "slug": "specialty-vehicle-bus"
+    },
+    {
+      "id": 26546,
+      "name": "Specialty Vehicle - Multipurpose",
+      "slug": "specialty-vehicle-multipurpose"
+    },
+    {
+      "id": 26547,
+      "name": "Specialty Vehicle - Paratransit",
+      "slug": "specialty-vehicle-paratransit"
+    },
+    {
+      "id": 27850,
+      "name": "Trailer Specialists Of Knoxville LLC",
+      "slug": "trailer-specialists-of-knoxville-llc"
+    },
+    {
+      "id": 29035,
+      "name": "INNOVATIVE SPECIALTIES LLC",
+      "slug": "innovative-specialties-llc"
+    },
+    {
+      "id": 29174,
+      "name": "Specialty Trailer",
+      "slug": "specialty-trailer"
+    },
+    {
+      "id": 30918,
+      "name": "SPECIALIZED TRAILERS",
+      "slug": "specialized-trailers"
+    },
+    {
+      "id": 32355,
+      "name": "S12",
+      "slug": "s12"
+    },
+    {
+      "id": 32361,
+      "name": "S22",
+      "slug": "s22"
+    },
+    {
+      "id": 32452,
+      "name": "TX12",
+      "slug": "tx12"
+    },
+    {
+      "id": 32453,
+      "name": "TX22",
+      "slug": "tx22"
+    },
+    {
+      "id": 33330,
+      "name": "ROI Specialties LLC",
+      "slug": "roi-specialties-llc"
+    },
+    {
+      "id": 33947,
+      "name": "Country View",
+      "slug": "country-view"
+    },
+    {
+      "id": 33948,
+      "name": "Wrangler",
+      "slug": "wrangler"
+    },
+    {
+      "id": 35136,
+      "name": "SPECIAL",
+      "slug": "special"
+    },
+    {
+      "id": 35481,
+      "name": "Liftco",
+      "slug": "liftco"
+    },
+    {
+      "id": 35660,
+      "name": "PSRV",
+      "slug": "psrv"
+    },
+    {
+      "id": 36460,
+      "name": "Specialty Trailers",
+      "slug": "specialty-trailers"
+    },
+    {
+      "id": 36663,
+      "name": "HUBEI JINGHENG SPECIAL PURPOSE VEHICLE CO.,LTD",
+      "slug": "hubei-jingheng-special-purpose-vehicle-co-ltd"
+    },
+    {
+      "id": 37351,
+      "name": "SHANDONG ANTE SPECIAL VEHICLES MANUFACTURING CO.,LTD",
+      "slug": "shandong-ante-special-vehicles-manufacturing-co-ltd"
+    }
+  ]
+}

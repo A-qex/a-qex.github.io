@@ -1,0 +1,13 @@
+{
+  "id": 11286,
+  "name": "AIR EASY LLC DBA AVENTURA-X",
+  "slug": "air-easy-llc-dba-aventura-x",
+  "logo": "logos/air-easy-llc-dba-aventura-x.svg",
+  "models": [
+    {
+      "id": 29333,
+      "name": "EV2000",
+      "slug": "ev2000"
+    }
+  ]
+}

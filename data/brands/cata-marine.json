@@ -1,0 +1,13 @@
+{
+  "id": 1711,
+  "name": "CATA - MARINE",
+  "slug": "cata-marine",
+  "logo": "logos/cata-marine.svg",
+  "models": [
+    {
+      "id": 5127,
+      "name": "Cata - Marine",
+      "slug": "cata-marine"
+    }
+  ]
+}

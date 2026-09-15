@@ -1,0 +1,13 @@
+{
+  "id": 1732,
+  "name": "BARE KNUCKLE CHOPPERS",
+  "slug": "bare-knuckle-choppers",
+  "logo": "logos/bare-knuckle-choppers.svg",
+  "models": [
+    {
+      "id": 5140,
+      "name": "Bare Knuckle Choppers",
+      "slug": "bare-knuckle-choppers"
+    }
+  ]
+}

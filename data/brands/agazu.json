@@ -1,0 +1,13 @@
+{
+  "id": 11226,
+  "name": "AGAZU",
+  "slug": "agazu",
+  "logo": "logos/agazu.svg",
+  "models": [
+    {
+      "id": 29241,
+      "name": "AGAZU",
+      "slug": "agazu"
+    }
+  ]
+}

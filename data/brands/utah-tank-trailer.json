@@ -1,0 +1,13 @@
+{
+  "id": 8756,
+  "name": "UTAH TANK & TRAILER",
+  "slug": "utah-tank-trailer",
+  "logo": "logos/utah-tank-trailer.svg",
+  "models": [
+    {
+      "id": 22849,
+      "name": "Utah Tank & Trailer",
+      "slug": "utah-tank-trailer"
+    }
+  ]
+}

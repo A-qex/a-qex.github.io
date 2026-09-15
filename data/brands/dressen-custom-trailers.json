@@ -1,0 +1,13 @@
+{
+  "id": 965,
+  "name": "DRESSEN CUSTOM TRAILERS",
+  "slug": "dressen-custom-trailers",
+  "logo": "logos/dressen-custom-trailers.svg",
+  "models": [
+    {
+      "id": 5623,
+      "name": "Dressen Custom Trailers",
+      "slug": "dressen-custom-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4366,
+  "name": "SUPERLITE",
+  "slug": "superlite",
+  "logo": "logos/superlite.svg",
+  "models": [
+    {
+      "id": 9170,
+      "name": "Superlite",
+      "slug": "superlite"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 987,
+  "name": "WARLOCK TRAILERS",
+  "slug": "warlock-trailers",
+  "logo": "logos/warlock-trailers.svg",
+  "models": [
+    {
+      "id": 35172,
+      "name": "Warlock Trailers",
+      "slug": "warlock-trailers"
+    }
+  ]
+}

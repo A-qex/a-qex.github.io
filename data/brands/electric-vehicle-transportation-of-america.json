@@ -1,0 +1,13 @@
+{
+  "id": 1413,
+  "name": "ELECTRIC VEHICLE TRANSPORTATION OF AMERICA",
+  "slug": "electric-vehicle-transportation-of-america",
+  "logo": "logos/electric-vehicle-transportation-of-america.svg",
+  "models": [
+    {
+      "id": 4761,
+      "name": "EVT America",
+      "slug": "evt-america"
+    }
+  ]
+}

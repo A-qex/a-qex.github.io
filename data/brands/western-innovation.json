@@ -1,0 +1,13 @@
+{
+  "id": 3750,
+  "name": "WESTERN INNOVATION",
+  "slug": "western-innovation",
+  "logo": "logos/western-innovation.svg",
+  "models": [
+    {
+      "id": 8218,
+      "name": "Western Innovation",
+      "slug": "western-innovation"
+    }
+  ]
+}

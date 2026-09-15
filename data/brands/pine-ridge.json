@@ -1,0 +1,13 @@
+{
+  "id": 6368,
+  "name": "PINE RIDGE",
+  "slug": "pine-ridge",
+  "logo": "logos/pine-ridge.svg",
+  "models": [
+    {
+      "id": 17605,
+      "name": "Pine Ridge",
+      "slug": "pine-ridge"
+    }
+  ]
+}

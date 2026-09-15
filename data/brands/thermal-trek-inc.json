@@ -1,0 +1,13 @@
+{
+  "id": 6213,
+  "name": "THERMAL TREK INC",
+  "slug": "thermal-trek-inc",
+  "logo": "logos/thermal-trek-inc.svg",
+  "models": [
+    {
+      "id": 17226,
+      "name": "Thermal Trek Inc",
+      "slug": "thermal-trek-inc"
+    }
+  ]
+}

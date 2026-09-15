@@ -1,0 +1,13 @@
+{
+  "id": 5216,
+  "name": "PAUGHCO MC, LLC",
+  "slug": "paughco-mc-llc",
+  "logo": "logos/paughco-mc-llc.svg",
+  "models": [
+    {
+      "id": 13202,
+      "name": "Rigid",
+      "slug": "rigid"
+    }
+  ]
+}

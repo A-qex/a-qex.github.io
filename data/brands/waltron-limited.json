@@ -1,0 +1,13 @@
+{
+  "id": 8557,
+  "name": "WALTRON LIMITED",
+  "slug": "waltron-limited",
+  "logo": "logos/waltron-limited.svg",
+  "models": [
+    {
+      "id": 22524,
+      "name": "Waltron Limited",
+      "slug": "waltron-limited"
+    }
+  ]
+}

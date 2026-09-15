@@ -1,0 +1,13 @@
+{
+  "id": 1107,
+  "name": "BYE-RITE TRAILER SALES",
+  "slug": "bye-rite-trailer-sales",
+  "logo": "logos/bye-rite-trailer-sales.svg",
+  "models": [
+    {
+      "id": 4396,
+      "name": "Bye-Rite Trailer Sales",
+      "slug": "bye-rite-trailer-sales"
+    }
+  ]
+}

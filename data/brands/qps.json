@@ -1,0 +1,13 @@
+{
+  "id": 2722,
+  "name": "QPS",
+  "slug": "qps",
+  "logo": "logos/qps.svg",
+  "models": [
+    {
+      "id": 6639,
+      "name": "QPS",
+      "slug": "qps"
+    }
+  ]
+}

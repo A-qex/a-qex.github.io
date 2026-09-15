@@ -1,0 +1,13 @@
+{
+  "id": 796,
+  "name": "ADVANCE PUMP & EQUIPMENT",
+  "slug": "advance-pump-equipment",
+  "logo": "logos/advance-pump-equipment.svg",
+  "models": [
+    {
+      "id": 3957,
+      "name": "Advance Pump & Equipment",
+      "slug": "advance-pump-equipment"
+    }
+  ]
+}

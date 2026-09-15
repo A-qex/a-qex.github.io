@@ -1,0 +1,13 @@
+{
+  "id": 6166,
+  "name": "STOCKTON TRUCK AND WELDING",
+  "slug": "stockton-truck-and-welding",
+  "logo": "logos/stockton-truck-and-welding.svg",
+  "models": [
+    {
+      "id": 16304,
+      "name": "STOCKTON TRUCK AND WELDING",
+      "slug": "stockton-truck-and-welding"
+    }
+  ]
+}

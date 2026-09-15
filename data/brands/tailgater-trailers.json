@@ -1,0 +1,13 @@
+{
+  "id": 10127,
+  "name": "TAILGATER TRAILERS",
+  "slug": "tailgater-trailers",
+  "logo": "logos/tailgater-trailers.svg",
+  "models": [
+    {
+      "id": 26171,
+      "name": "Tailgater Trailers",
+      "slug": "tailgater-trailers"
+    }
+  ]
+}

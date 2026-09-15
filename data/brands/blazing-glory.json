@@ -1,0 +1,13 @@
+{
+  "id": 8509,
+  "name": "BLAZING GLORY",
+  "slug": "blazing-glory",
+  "logo": "logos/blazing-glory.svg",
+  "models": [
+    {
+      "id": 22452,
+      "name": "Blazing Glory",
+      "slug": "blazing-glory"
+    }
+  ]
+}

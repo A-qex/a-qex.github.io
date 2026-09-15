@@ -1,0 +1,23 @@
+{
+  "id": 9582,
+  "name": "BULL CYCLES",
+  "slug": "bull-cycles",
+  "logo": "logos/bull-cycles.svg",
+  "models": [
+    {
+      "id": 23901,
+      "name": "BTR",
+      "slug": "btr"
+    },
+    {
+      "id": 23902,
+      "name": "OKB",
+      "slug": "okb"
+    },
+    {
+      "id": 23903,
+      "name": "STREET",
+      "slug": "street"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13555,
+  "name": "ROCKBUILT TRAILERS",
+  "slug": "rockbuilt-trailers",
+  "logo": "logos/rockbuilt-trailers.svg",
+  "models": [
+    {
+      "id": 36087,
+      "name": "RockBuilt Trailers",
+      "slug": "rockbuilt-trailers"
+    }
+  ]
+}

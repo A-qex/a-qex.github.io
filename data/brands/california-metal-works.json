@@ -1,0 +1,13 @@
+{
+  "id": 6348,
+  "name": "CALIFORNIA METAL WORKS",
+  "slug": "california-metal-works",
+  "logo": "logos/california-metal-works.svg",
+  "models": [
+    {
+      "id": 17577,
+      "name": "CALIFORNIA METAL WORKS",
+      "slug": "california-metal-works"
+    }
+  ]
+}

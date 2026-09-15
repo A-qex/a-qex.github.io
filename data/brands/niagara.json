@@ -1,0 +1,18 @@
+{
+  "id": 2269,
+  "name": "NIAGARA",
+  "slug": "niagara",
+  "logo": "logos/niagara.svg",
+  "models": [
+    {
+      "id": 6067,
+      "name": "Niagara",
+      "slug": "niagara"
+    },
+    {
+      "id": 35319,
+      "name": "Trailers Niagara Mfg.",
+      "slug": "trailers-niagara-mfg"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3820,
+  "name": "STREATOR DEPENDABLE",
+  "slug": "streator-dependable",
+  "logo": "logos/streator-dependable.svg",
+  "models": [
+    {
+      "id": 8344,
+      "name": "Streator Dependable",
+      "slug": "streator-dependable"
+    }
+  ]
+}

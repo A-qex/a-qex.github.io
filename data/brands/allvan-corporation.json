@@ -1,0 +1,13 @@
+{
+  "id": 9104,
+  "name": "ALLVAN CORPORATION",
+  "slug": "allvan-corporation",
+  "logo": "logos/allvan-corporation.svg",
+  "models": [
+    {
+      "id": 23337,
+      "name": "Allvan Corporation",
+      "slug": "allvan-corporation"
+    }
+  ]
+}

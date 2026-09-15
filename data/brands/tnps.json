@@ -1,0 +1,13 @@
+{
+  "id": 11006,
+  "name": "TNPS",
+  "slug": "tnps",
+  "logo": "logos/tnps.svg",
+  "models": [
+    {
+      "id": 28777,
+      "name": "TNPS",
+      "slug": "tnps"
+    }
+  ]
+}

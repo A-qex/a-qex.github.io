@@ -1,0 +1,258 @@
+{
+  "id": 1853,
+  "name": "SUNRA",
+  "slug": "sunra",
+  "logo": "logos/sunra.svg",
+  "models": [
+    {
+      "id": 5397,
+      "name": "EB02",
+      "slug": "eb02"
+    },
+    {
+      "id": 10796,
+      "name": "EM37",
+      "slug": "em37"
+    },
+    {
+      "id": 10797,
+      "name": "EM48",
+      "slug": "em48"
+    },
+    {
+      "id": 10798,
+      "name": "EM39",
+      "slug": "em39"
+    },
+    {
+      "id": 10799,
+      "name": "EM44",
+      "slug": "em44"
+    },
+    {
+      "id": 10800,
+      "name": "EM36",
+      "slug": "em36"
+    },
+    {
+      "id": 10801,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 10802,
+      "name": "EM51",
+      "slug": "em51"
+    },
+    {
+      "id": 10803,
+      "name": "EM55",
+      "slug": "em55"
+    },
+    {
+      "id": 10804,
+      "name": "EM56",
+      "slug": "em56"
+    },
+    {
+      "id": 10805,
+      "name": "EM54",
+      "slug": "em54"
+    },
+    {
+      "id": 10806,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 10807,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 10808,
+      "name": "EM50",
+      "slug": "em50"
+    },
+    {
+      "id": 10809,
+      "name": "EM53",
+      "slug": "em53"
+    },
+    {
+      "id": 10810,
+      "name": "EM59",
+      "slug": "em59"
+    },
+    {
+      "id": 10811,
+      "name": "EM45",
+      "slug": "em45"
+    },
+    {
+      "id": 10812,
+      "name": "NGY-1",
+      "slug": "ngy-1"
+    },
+    {
+      "id": 10813,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 10814,
+      "name": "NC12",
+      "slug": "nc12"
+    },
+    {
+      "id": 10815,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 10816,
+      "name": "FB",
+      "slug": "fb"
+    },
+    {
+      "id": 10817,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 10818,
+      "name": "LS",
+      "slug": "ls"
+    },
+    {
+      "id": 10819,
+      "name": "EM31",
+      "slug": "em31"
+    },
+    {
+      "id": 10820,
+      "name": "SMZY",
+      "slug": "smzy"
+    },
+    {
+      "id": 10821,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 10822,
+      "name": "DLY",
+      "slug": "dly"
+    },
+    {
+      "id": 10823,
+      "name": "SD",
+      "slug": "sd"
+    },
+    {
+      "id": 10824,
+      "name": "XDGW",
+      "slug": "xdgw"
+    },
+    {
+      "id": 10886,
+      "name": "BQ",
+      "slug": "bq"
+    },
+    {
+      "id": 10890,
+      "name": "GS3000",
+      "slug": "gs3000"
+    },
+    {
+      "id": 19373,
+      "name": "HAWK A",
+      "slug": "hawk-a"
+    },
+    {
+      "id": 19375,
+      "name": "HAWK B",
+      "slug": "hawk-b"
+    },
+    {
+      "id": 19376,
+      "name": "GRACE",
+      "slug": "grace"
+    },
+    {
+      "id": 19377,
+      "name": "XJZS",
+      "slug": "xjzs"
+    },
+    {
+      "id": 19378,
+      "name": "LION",
+      "slug": "lion"
+    },
+    {
+      "id": 19379,
+      "name": "D01",
+      "slug": "d01"
+    },
+    {
+      "id": 19380,
+      "name": "C6",
+      "slug": "c6"
+    },
+    {
+      "id": 19381,
+      "name": "V5",
+      "slug": "v5"
+    },
+    {
+      "id": 19382,
+      "name": "DPX",
+      "slug": "dpx"
+    },
+    {
+      "id": 19383,
+      "name": "CRYSTAL",
+      "slug": "crystal"
+    },
+    {
+      "id": 19384,
+      "name": "JAN11",
+      "slug": "jan11"
+    },
+    {
+      "id": 19386,
+      "name": "LMJR",
+      "slug": "lmjr"
+    },
+    {
+      "id": 19387,
+      "name": "T9",
+      "slug": "t9"
+    },
+    {
+      "id": 19389,
+      "name": "HB",
+      "slug": "hb"
+    },
+    {
+      "id": 19390,
+      "name": "GRACE-G",
+      "slug": "grace-g"
+    },
+    {
+      "id": 25644,
+      "name": "HAWK",
+      "slug": "hawk"
+    },
+    {
+      "id": 25645,
+      "name": "CAGOO",
+      "slug": "cagoo"
+    },
+    {
+      "id": 36257,
+      "name": "Sunray",
+      "slug": "sunray"
+    }
+  ]
+}

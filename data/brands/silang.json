@@ -1,0 +1,13 @@
+{
+  "id": 11446,
+  "name": "SILANG",
+  "slug": "silang",
+  "logo": "logos/silang.svg",
+  "models": [
+    {
+      "id": 29596,
+      "name": "Silang",
+      "slug": "silang"
+    }
+  ]
+}

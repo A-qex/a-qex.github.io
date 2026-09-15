@@ -1,0 +1,38 @@
+{
+  "id": 851,
+  "name": "ARCIMOTO",
+  "slug": "arcimoto",
+  "logo": "logos/arcimoto.svg",
+  "models": [
+    {
+      "id": 4035,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 33816,
+      "name": "Deliverator",
+      "slug": "deliverator"
+    },
+    {
+      "id": 33817,
+      "name": "Camera Car",
+      "slug": "camera-car"
+    },
+    {
+      "id": 33818,
+      "name": "Rapid Responder",
+      "slug": "rapid-responder"
+    },
+    {
+      "id": 33819,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 33820,
+      "name": "FUV",
+      "slug": "fuv"
+    }
+  ]
+}

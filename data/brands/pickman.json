@@ -1,0 +1,13 @@
+{
+  "id": 11239,
+  "name": "PICKMAN",
+  "slug": "pickman",
+  "logo": "logos/pickman.svg",
+  "models": [
+    {
+      "id": 29257,
+      "name": "Pickman",
+      "slug": "pickman"
+    }
+  ]
+}

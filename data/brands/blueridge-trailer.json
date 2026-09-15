@@ -1,0 +1,18 @@
+{
+  "id": 7533,
+  "name": "BLUERIDGE TRAILER",
+  "slug": "blueridge-trailer",
+  "logo": "logos/blueridge-trailer.svg",
+  "models": [
+    {
+      "id": 5665,
+      "name": "Blueridge Trailers",
+      "slug": "blueridge-trailers"
+    },
+    {
+      "id": 20425,
+      "name": "Blueridge Trailer",
+      "slug": "blueridge-trailer"
+    }
+  ]
+}

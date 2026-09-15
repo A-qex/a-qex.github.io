@@ -1,0 +1,68 @@
+{
+  "id": 4113,
+  "name": "ELECTRO-TECHNOLOGIES",
+  "slug": "electro-technologies",
+  "logo": "logos/electro-technologies.svg",
+  "models": [
+    {
+      "id": 8821,
+      "name": "Breeze",
+      "slug": "breeze"
+    },
+    {
+      "id": 8822,
+      "name": "Breeze Truck",
+      "slug": "breeze-truck"
+    },
+    {
+      "id": 8823,
+      "name": "Jolt",
+      "slug": "jolt"
+    },
+    {
+      "id": 8824,
+      "name": "Megawatt",
+      "slug": "megawatt"
+    },
+    {
+      "id": 8825,
+      "name": "Ventoura",
+      "slug": "ventoura"
+    },
+    {
+      "id": 8826,
+      "name": "Scenic",
+      "slug": "scenic"
+    },
+    {
+      "id": 8827,
+      "name": "Outlet",
+      "slug": "outlet"
+    },
+    {
+      "id": 8828,
+      "name": "Nuke",
+      "slug": "nuke"
+    },
+    {
+      "id": 8829,
+      "name": "Subpanel",
+      "slug": "subpanel"
+    },
+    {
+      "id": 8830,
+      "name": "Amp",
+      "slug": "amp"
+    },
+    {
+      "id": 8831,
+      "name": "Atom",
+      "slug": "atom"
+    },
+    {
+      "id": 8832,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

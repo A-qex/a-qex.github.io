@@ -1,0 +1,13 @@
+{
+  "id": 7527,
+  "name": "BIGFOOT TRAILERS LLC",
+  "slug": "bigfoot-trailers-llc",
+  "logo": "logos/bigfoot-trailers-llc.svg",
+  "models": [
+    {
+      "id": 20419,
+      "name": "Bigfoot Trailers LLC",
+      "slug": "bigfoot-trailers-llc"
+    }
+  ]
+}

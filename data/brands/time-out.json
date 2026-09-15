@@ -1,0 +1,18 @@
+{
+  "id": 10229,
+  "name": "TIME OUT",
+  "slug": "time-out",
+  "logo": "logos/time-out.svg",
+  "models": [
+    {
+      "id": 17717,
+      "name": "GOOD TIME OUTDOORS, INC.",
+      "slug": "good-time-outdoors-inc"
+    },
+    {
+      "id": 26875,
+      "name": "Time Out",
+      "slug": "time-out"
+    }
+  ]
+}

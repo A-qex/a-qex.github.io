@@ -1,0 +1,13 @@
+{
+  "id": 11278,
+  "name": "T3",
+  "slug": "t3",
+  "logo": "logos/t3.svg",
+  "models": [
+    {
+      "id": 29322,
+      "name": "T3",
+      "slug": "t3"
+    }
+  ]
+}

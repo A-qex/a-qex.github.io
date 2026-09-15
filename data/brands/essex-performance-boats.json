@@ -1,0 +1,13 @@
+{
+  "id": 932,
+  "name": "ESSEX PERFORMANCE BOATS",
+  "slug": "essex-performance-boats",
+  "logo": "logos/essex-performance-boats.svg",
+  "models": [
+    {
+      "id": 4129,
+      "name": "Essex Performance Boats",
+      "slug": "essex-performance-boats"
+    }
+  ]
+}

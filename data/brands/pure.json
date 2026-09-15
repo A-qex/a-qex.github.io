@@ -1,0 +1,28 @@
+{
+  "id": 12952,
+  "name": "PURE",
+  "slug": "pure",
+  "logo": "logos/pure.svg",
+  "models": [
+    {
+      "id": 6407,
+      "name": "Pure Hell",
+      "slug": "pure-hell"
+    },
+    {
+      "id": 33757,
+      "name": "P20",
+      "slug": "p20"
+    },
+    {
+      "id": 33758,
+      "name": "P40",
+      "slug": "p40"
+    },
+    {
+      "id": 33759,
+      "name": "P60",
+      "slug": "p60"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9211,
+  "name": "AMERICAN MOBILE VENDING",
+  "slug": "american-mobile-vending",
+  "logo": "logos/american-mobile-vending.svg",
+  "models": [
+    {
+      "id": 23446,
+      "name": "American Mobile Vending",
+      "slug": "american-mobile-vending"
+    }
+  ]
+}

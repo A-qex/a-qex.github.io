@@ -1,0 +1,318 @@
+{
+  "id": 8328,
+  "name": "WESTERN",
+  "slug": "western",
+  "logo": "logos/western.svg",
+  "models": [
+    {
+      "id": 8218,
+      "name": "Western Innovation",
+      "slug": "western-innovation"
+    },
+    {
+      "id": 8219,
+      "name": "Western Int'l Inc.",
+      "slug": "western-int-l-inc"
+    },
+    {
+      "id": 8295,
+      "name": "Western Trailer Company",
+      "slug": "western-trailer-company"
+    },
+    {
+      "id": 9571,
+      "name": "4900",
+      "slug": "4900"
+    },
+    {
+      "id": 9572,
+      "name": "5900",
+      "slug": "5900"
+    },
+    {
+      "id": 9573,
+      "name": "6900",
+      "slug": "6900"
+    },
+    {
+      "id": 9574,
+      "name": "4700",
+      "slug": "4700"
+    },
+    {
+      "id": 9575,
+      "name": "4800",
+      "slug": "4800"
+    },
+    {
+      "id": 9576,
+      "name": "5700",
+      "slug": "5700"
+    },
+    {
+      "id": 11151,
+      "name": "3700",
+      "slug": "3700"
+    },
+    {
+      "id": 11152,
+      "name": "4900E",
+      "slug": "4900e"
+    },
+    {
+      "id": 11153,
+      "name": "3800",
+      "slug": "3800"
+    },
+    {
+      "id": 11154,
+      "name": "5800",
+      "slug": "5800"
+    },
+    {
+      "id": 11155,
+      "name": "LSVW",
+      "slug": "lsvw"
+    },
+    {
+      "id": 11156,
+      "name": "Warrior",
+      "slug": "warrior"
+    },
+    {
+      "id": 15683,
+      "name": "Western Metals Company Inc",
+      "slug": "western-metals-company-inc"
+    },
+    {
+      "id": 15684,
+      "name": "Western RV",
+      "slug": "western-rv"
+    },
+    {
+      "id": 17678,
+      "name": "WESTERN WISCONSIN FABRICATING, LLC",
+      "slug": "western-wisconsin-fabricating-llc"
+    },
+    {
+      "id": 18423,
+      "name": "R/R Line Motorhome",
+      "slug": "r-r-line-motorhome"
+    },
+    {
+      "id": 18424,
+      "name": "L/F Line Motorhome",
+      "slug": "l-f-line-motorhome"
+    },
+    {
+      "id": 18425,
+      "name": "S/R Line Motorhome",
+      "slug": "s-r-line-motorhome"
+    },
+    {
+      "id": 18426,
+      "name": "Option",
+      "slug": "option"
+    },
+    {
+      "id": 18652,
+      "name": "HAWKINS WESTERN WORLD",
+      "slug": "hawkins-western-world"
+    },
+    {
+      "id": 20584,
+      "name": "Western Construction Components",
+      "slug": "western-construction-components"
+    },
+    {
+      "id": 20765,
+      "name": "Wells Western Trailer",
+      "slug": "wells-western-trailer"
+    },
+    {
+      "id": 22122,
+      "name": "Elegante I",
+      "slug": "elegante-i"
+    },
+    {
+      "id": 22123,
+      "name": "Elegante II",
+      "slug": "elegante-ii"
+    },
+    {
+      "id": 22124,
+      "name": "Elegante Limo",
+      "slug": "elegante-limo"
+    },
+    {
+      "id": 22125,
+      "name": "100 LST",
+      "slug": "100-lst"
+    },
+    {
+      "id": 22126,
+      "name": "300 LST",
+      "slug": "300-lst"
+    },
+    {
+      "id": 22127,
+      "name": "200GUAM",
+      "slug": "200guam"
+    },
+    {
+      "id": 22128,
+      "name": "100 SEBRING",
+      "slug": "100-sebring"
+    },
+    {
+      "id": 22129,
+      "name": "200 SEBRING",
+      "slug": "200-sebring"
+    },
+    {
+      "id": 22130,
+      "name": "400 MODEL",
+      "slug": "400-model"
+    },
+    {
+      "id": 22131,
+      "name": "400-4 MODEL",
+      "slug": "400-4-model"
+    },
+    {
+      "id": 22132,
+      "name": "400 FLAT",
+      "slug": "400-flat"
+    },
+    {
+      "id": 22144,
+      "name": "Elegante I",
+      "slug": "elegante-i"
+    },
+    {
+      "id": 22145,
+      "name": "Elegante II",
+      "slug": "elegante-ii"
+    },
+    {
+      "id": 22146,
+      "name": "Elegante Limo",
+      "slug": "elegante-limo"
+    },
+    {
+      "id": 22147,
+      "name": "100 LST",
+      "slug": "100-lst"
+    },
+    {
+      "id": 22148,
+      "name": "300 LST",
+      "slug": "300-lst"
+    },
+    {
+      "id": 22149,
+      "name": "200GUAM",
+      "slug": "200guam"
+    },
+    {
+      "id": 22150,
+      "name": "100 SEBRING",
+      "slug": "100-sebring"
+    },
+    {
+      "id": 22151,
+      "name": "200 SEBRING",
+      "slug": "200-sebring"
+    },
+    {
+      "id": 22152,
+      "name": "400 MODEL",
+      "slug": "400-model"
+    },
+    {
+      "id": 22153,
+      "name": "400-4 MODEL",
+      "slug": "400-4-model"
+    },
+    {
+      "id": 22154,
+      "name": "400 FLAT",
+      "slug": "400-flat"
+    },
+    {
+      "id": 23042,
+      "name": "Dempster Systems Western Div.",
+      "slug": "dempster-systems-western-div"
+    },
+    {
+      "id": 23045,
+      "name": "Western World, Inc.",
+      "slug": "western-world-inc"
+    },
+    {
+      "id": 25261,
+      "name": "New 4700 Chassis",
+      "slug": "new-4700-chassis"
+    },
+    {
+      "id": 25262,
+      "name": "New 4800 Chassis",
+      "slug": "new-4800-chassis"
+    },
+    {
+      "id": 25263,
+      "name": "New 4900 Chassis",
+      "slug": "new-4900-chassis"
+    },
+    {
+      "id": 28197,
+      "name": "Western Shotcrete Equipment, Inc.",
+      "slug": "western-shotcrete-equipment-inc"
+    },
+    {
+      "id": 30717,
+      "name": "47X Chassis",
+      "slug": "47x-chassis"
+    },
+    {
+      "id": 30718,
+      "name": "49X Chassis",
+      "slug": "49x-chassis"
+    },
+    {
+      "id": 30719,
+      "name": "57X Chassis",
+      "slug": "57x-chassis"
+    },
+    {
+      "id": 30720,
+      "name": "47X RHD Chassis",
+      "slug": "47x-rhd-chassis"
+    },
+    {
+      "id": 30721,
+      "name": "49X RHD Chassis",
+      "slug": "49x-rhd-chassis"
+    },
+    {
+      "id": 30722,
+      "name": "48X RHD Chassis",
+      "slug": "48x-rhd-chassis"
+    },
+    {
+      "id": 33529,
+      "name": "Western Elite",
+      "slug": "western-elite"
+    },
+    {
+      "id": 33557,
+      "name": "MIDWESTERN",
+      "slug": "midwestern"
+    },
+    {
+      "id": 33636,
+      "name": "Western Hwys",
+      "slug": "western-hwys"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10746,
+  "name": "CEDAR RIDGE",
+  "slug": "cedar-ridge",
+  "logo": "logos/cedar-ridge.svg",
+  "models": [
+    {
+      "id": 28191,
+      "name": "Cedar Ridge",
+      "slug": "cedar-ridge"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9565,
+  "name": "CREIGHTON'S TRAILERS",
+  "slug": "creighton-s-trailers",
+  "logo": "logos/creighton-s-trailers.svg",
+  "models": [
+    {
+      "id": 23874,
+      "name": "Creighton's Trailers",
+      "slug": "creighton-s-trailers"
+    }
+  ]
+}

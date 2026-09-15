@@ -1,0 +1,18 @@
+{
+  "id": 4775,
+  "name": "NIX EVIL TWINS",
+  "slug": "nix-evil-twins",
+  "logo": "logos/nix-evil-twins.svg",
+  "models": [
+    {
+      "id": 10474,
+      "name": "Big Twin",
+      "slug": "big-twin"
+    },
+    {
+      "id": 10475,
+      "name": "Sporty",
+      "slug": "sporty"
+    }
+  ]
+}

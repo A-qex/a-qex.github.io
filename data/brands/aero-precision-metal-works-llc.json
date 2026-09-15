@@ -1,0 +1,23 @@
+{
+  "id": 12773,
+  "name": "AERO PRECISION METAL WORKS LLC",
+  "slug": "aero-precision-metal-works-llc",
+  "logo": "logos/aero-precision-metal-works-llc.svg",
+  "models": [
+    {
+      "id": 33629,
+      "name": "BOBBER",
+      "slug": "bobber"
+    },
+    {
+      "id": 33630,
+      "name": "CHOPPER",
+      "slug": "chopper"
+    },
+    {
+      "id": 33631,
+      "name": "BOARD AND TRACK",
+      "slug": "board-and-track"
+    }
+  ]
+}

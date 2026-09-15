@@ -1,0 +1,13 @@
+{
+  "id": 745,
+  "name": "DEFIANCE",
+  "slug": "defiance",
+  "logo": "logos/defiance.svg",
+  "models": [
+    {
+      "id": 3892,
+      "name": "Defiance Boats",
+      "slug": "defiance-boats"
+    }
+  ]
+}

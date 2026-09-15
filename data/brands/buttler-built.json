@@ -1,0 +1,13 @@
+{
+  "id": 7354,
+  "name": "BUTTLER BUILT",
+  "slug": "buttler-built",
+  "logo": "logos/buttler-built.svg",
+  "models": [
+    {
+      "id": 35360,
+      "name": "Buttler Built",
+      "slug": "buttler-built"
+    }
+  ]
+}

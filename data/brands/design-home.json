@@ -1,0 +1,18 @@
+{
+  "id": 6019,
+  "name": "DESIGN HOME",
+  "slug": "design-home",
+  "logo": "logos/design-home.svg",
+  "models": [
+    {
+      "id": 15787,
+      "name": "Park Model",
+      "slug": "park-model"
+    },
+    {
+      "id": 15788,
+      "name": "Standard Model",
+      "slug": "standard-model"
+    }
+  ]
+}

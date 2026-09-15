@@ -1,0 +1,23 @@
+{
+  "id": 6792,
+  "name": "STANFORD CUSTOMS",
+  "slug": "stanford-customs",
+  "logo": "logos/stanford-customs.svg",
+  "models": [
+    {
+      "id": 18235,
+      "name": "Malibu Sedan",
+      "slug": "malibu-sedan"
+    },
+    {
+      "id": 18236,
+      "name": "Cordova Sedan",
+      "slug": "cordova-sedan"
+    },
+    {
+      "id": 18237,
+      "name": "Classic Sedan",
+      "slug": "classic-sedan"
+    }
+  ]
+}

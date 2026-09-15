@@ -1,0 +1,13 @@
+{
+  "id": 2970,
+  "name": "ROSEBURG TRAILER WORKS",
+  "slug": "roseburg-trailer-works",
+  "logo": "logos/roseburg-trailer-works.svg",
+  "models": [
+    {
+      "id": 6977,
+      "name": "Roseburg Trailer Works",
+      "slug": "roseburg-trailer-works"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13371,
+  "name": "NEW ENGLAND LOW SPEED VEHICLE",
+  "slug": "new-england-low-speed-vehicle",
+  "logo": "logos/new-england-low-speed-vehicle.svg",
+  "models": [
+    {
+      "id": 35435,
+      "name": "New England Low Speed Vehicle",
+      "slug": "new-england-low-speed-vehicle"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8679,
+  "name": "BIKER BARN",
+  "slug": "biker-barn",
+  "logo": "logos/biker-barn.svg",
+  "models": [
+    {
+      "id": 22738,
+      "name": "Biker Barn",
+      "slug": "biker-barn"
+    }
+  ]
+}

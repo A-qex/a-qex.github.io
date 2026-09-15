@@ -1,0 +1,13 @@
+{
+  "id": 9724,
+  "name": "PONTI-LOAD",
+  "slug": "ponti-load",
+  "logo": "logos/ponti-load.svg",
+  "models": [
+    {
+      "id": 24896,
+      "name": "PONTI-LOAD",
+      "slug": "ponti-load"
+    }
+  ]
+}

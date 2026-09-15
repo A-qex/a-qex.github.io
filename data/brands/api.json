@@ -1,0 +1,63 @@
+{
+  "id": 837,
+  "name": "API",
+  "slug": "api",
+  "logo": "logos/api.svg",
+  "models": [
+    {
+      "id": 3927,
+      "name": "Dell Rapids Custom Trailers",
+      "slug": "dell-rapids-custom-trailers"
+    },
+    {
+      "id": 4127,
+      "name": "Capital Automotive",
+      "slug": "capital-automotive"
+    },
+    {
+      "id": 4128,
+      "name": "Capital Pump & Equipment",
+      "slug": "capital-pump-equipment"
+    },
+    {
+      "id": 4583,
+      "name": "Capital Trailer",
+      "slug": "capital-trailer"
+    },
+    {
+      "id": 6806,
+      "name": "Rapid Power",
+      "slug": "rapid-power"
+    },
+    {
+      "id": 8653,
+      "name": "Capital Industrial, Inc.",
+      "slug": "capital-industrial-inc"
+    },
+    {
+      "id": 19692,
+      "name": "Capitol Packaging",
+      "slug": "capitol-packaging"
+    },
+    {
+      "id": 20370,
+      "name": "Rapid Tool & Equipment",
+      "slug": "rapid-tool-equipment"
+    },
+    {
+      "id": 20741,
+      "name": "Rock Rapids Repair Trailer",
+      "slug": "rock-rapids-repair-trailer"
+    },
+    {
+      "id": 22744,
+      "name": "Rapid Hook Transportation Systems Inc.",
+      "slug": "rapid-hook-transportation-systems-inc"
+    },
+    {
+      "id": 32446,
+      "name": "TERRAPIN TRAILERS",
+      "slug": "terrapin-trailers"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 4020,
+  "name": "CUSTOM BUILT TRAILERS",
+  "slug": "custom-built-trailers",
+  "logo": "logos/custom-built-trailers.svg",
+  "models": [
+    {
+      "id": 5162,
+      "name": "Central MS Custom Built Trailers",
+      "slug": "central-ms-custom-built-trailers"
+    },
+    {
+      "id": 5725,
+      "name": "Jimmy's Custom Built Trailers & Fabrication",
+      "slug": "jimmy-s-custom-built-trailers-fabrication"
+    },
+    {
+      "id": 8647,
+      "name": "C.F.'s Welding Service & Custom Built Trailers Inc.",
+      "slug": "c-f-s-welding-service-custom-built-trailers-inc"
+    },
+    {
+      "id": 8691,
+      "name": "Custom Built Trailers",
+      "slug": "custom-built-trailers"
+    },
+    {
+      "id": 17408,
+      "name": "L&F CUSTOM BUILT TRAILERS",
+      "slug": "l-f-custom-built-trailers"
+    },
+    {
+      "id": 23648,
+      "name": "Valley Trailer Mfg. Custom Built Trailers",
+      "slug": "valley-trailer-mfg-custom-built-trailers"
+    }
+  ]
+}

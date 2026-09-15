@@ -1,0 +1,13 @@
+{
+  "id": 5873,
+  "name": "PETROFAB INC",
+  "slug": "petrofab-inc",
+  "logo": "logos/petrofab-inc.svg",
+  "models": [
+    {
+      "id": 15316,
+      "name": "Petrofab Trailer",
+      "slug": "petrofab-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3301,
+  "name": "TETON BUILDINGS",
+  "slug": "teton-buildings",
+  "logo": "logos/teton-buildings.svg",
+  "models": [
+    {
+      "id": 7451,
+      "name": "Teton Buildings",
+      "slug": "teton-buildings"
+    }
+  ]
+}

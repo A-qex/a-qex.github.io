@@ -1,0 +1,48 @@
+{
+  "id": 9045,
+  "name": "SPECIALTY MODELS (EZL)",
+  "slug": "specialty-models-ezl",
+  "logo": "logos/specialty-models-ezl.svg",
+  "models": [
+    {
+      "id": 23218,
+      "name": "UPS",
+      "slug": "ups"
+    },
+    {
+      "id": 23219,
+      "name": "UPSSD",
+      "slug": "upssd"
+    },
+    {
+      "id": 23220,
+      "name": "UPSWV",
+      "slug": "upswv"
+    },
+    {
+      "id": 23221,
+      "name": "UPST",
+      "slug": "upst"
+    },
+    {
+      "id": 23222,
+      "name": "EZLIV",
+      "slug": "ezliv"
+    },
+    {
+      "id": 23223,
+      "name": "TEZSP",
+      "slug": "tezsp"
+    },
+    {
+      "id": 23224,
+      "name": "EZDB",
+      "slug": "ezdb"
+    },
+    {
+      "id": 23268,
+      "name": "TIEZD",
+      "slug": "tiezd"
+    }
+  ]
+}

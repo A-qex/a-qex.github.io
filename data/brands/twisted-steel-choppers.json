@@ -1,0 +1,13 @@
+{
+  "id": 3497,
+  "name": "TWISTED STEEL CHOPPERS",
+  "slug": "twisted-steel-choppers",
+  "logo": "logos/twisted-steel-choppers.svg",
+  "models": [
+    {
+      "id": 7805,
+      "name": "Twisted Steel Choppers",
+      "slug": "twisted-steel-choppers"
+    }
+  ]
+}

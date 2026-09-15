@@ -1,0 +1,173 @@
+{
+  "id": 9271,
+  "name": "STERLING TRUCK",
+  "slug": "sterling-truck",
+  "logo": "logos/sterling-truck.svg",
+  "models": [
+    {
+      "id": 9594,
+      "name": "L7501",
+      "slug": "l7501"
+    },
+    {
+      "id": 9595,
+      "name": "L8501",
+      "slug": "l8501"
+    },
+    {
+      "id": 9596,
+      "name": "L8511",
+      "slug": "l8511"
+    },
+    {
+      "id": 9597,
+      "name": "L8513",
+      "slug": "l8513"
+    },
+    {
+      "id": 9598,
+      "name": "L9501",
+      "slug": "l9501"
+    },
+    {
+      "id": 9599,
+      "name": "L9511",
+      "slug": "l9511"
+    },
+    {
+      "id": 9600,
+      "name": "A9513",
+      "slug": "a9513"
+    },
+    {
+      "id": 9601,
+      "name": "L9513",
+      "slug": "l9513"
+    },
+    {
+      "id": 9602,
+      "name": "A9522",
+      "slug": "a9522"
+    },
+    {
+      "id": 9603,
+      "name": "L9522",
+      "slug": "l9522"
+    },
+    {
+      "id": 9604,
+      "name": "SC6000",
+      "slug": "sc6000"
+    },
+    {
+      "id": 9605,
+      "name": "SC7000",
+      "slug": "sc7000"
+    },
+    {
+      "id": 9606,
+      "name": "SC8000",
+      "slug": "sc8000"
+    },
+    {
+      "id": 9607,
+      "name": "L7500 series",
+      "slug": "l7500-series"
+    },
+    {
+      "id": 9608,
+      "name": "L8500 series",
+      "slug": "l8500-series"
+    },
+    {
+      "id": 9609,
+      "name": "L9500 series",
+      "slug": "l9500-series"
+    },
+    {
+      "id": 9610,
+      "name": "A9500 series",
+      "slug": "a9500-series"
+    },
+    {
+      "id": 9611,
+      "name": "ST9500 series",
+      "slug": "st9500-series"
+    },
+    {
+      "id": 9612,
+      "name": "MB80",
+      "slug": "mb80"
+    },
+    {
+      "id": 9613,
+      "name": "T-2 Low cab Forward",
+      "slug": "t-2-low-cab-forward"
+    },
+    {
+      "id": 10163,
+      "name": "4500 Job Rated",
+      "slug": "4500-job-rated"
+    },
+    {
+      "id": 10164,
+      "name": "5500 Job Rated",
+      "slug": "5500-job-rated"
+    },
+    {
+      "id": 10165,
+      "name": "M5500 Acterra",
+      "slug": "m5500-acterra"
+    },
+    {
+      "id": 10166,
+      "name": "M6500 Acterra",
+      "slug": "m6500-acterra"
+    },
+    {
+      "id": 10167,
+      "name": "M7500 Acterra",
+      "slug": "m7500-acterra"
+    },
+    {
+      "id": 10168,
+      "name": "M8500 Acterra",
+      "slug": "m8500-acterra"
+    },
+    {
+      "id": 10169,
+      "name": "Condor",
+      "slug": "condor"
+    },
+    {
+      "id": 10170,
+      "name": "6500 Sportchassis",
+      "slug": "6500-sportchassis"
+    },
+    {
+      "id": 10171,
+      "name": "Atego 6500",
+      "slug": "atego-6500"
+    },
+    {
+      "id": 10172,
+      "name": "Atego 7500",
+      "slug": "atego-7500"
+    },
+    {
+      "id": 10173,
+      "name": "Atego 8500",
+      "slug": "atego-8500"
+    },
+    {
+      "id": 10174,
+      "name": "Acterra",
+      "slug": "acterra"
+    },
+    {
+      "id": 10175,
+      "name": "LC Series Car Hauler",
+      "slug": "lc-series-car-hauler"
+    }
+  ]
+}

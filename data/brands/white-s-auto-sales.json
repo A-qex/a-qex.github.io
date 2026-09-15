@@ -1,0 +1,13 @@
+{
+  "id": 9086,
+  "name": "WHITE'S AUTO SALES",
+  "slug": "white-s-auto-sales",
+  "logo": "logos/white-s-auto-sales.svg",
+  "models": [
+    {
+      "id": 23319,
+      "name": "White's Auto Sales",
+      "slug": "white-s-auto-sales"
+    }
+  ]
+}

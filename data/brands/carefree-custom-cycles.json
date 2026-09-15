@@ -1,0 +1,53 @@
+{
+  "id": 3992,
+  "name": "CAREFREE CUSTOM CYCLES",
+  "slug": "carefree-custom-cycles",
+  "logo": "logos/carefree-custom-cycles.svg",
+  "models": [
+    {
+      "id": 11272,
+      "name": "Mohave",
+      "slug": "mohave"
+    },
+    {
+      "id": 11273,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 11274,
+      "name": "Fat So",
+      "slug": "fat-so"
+    },
+    {
+      "id": 11275,
+      "name": "Beast",
+      "slug": "beast"
+    },
+    {
+      "id": 11276,
+      "name": "Chieftain",
+      "slug": "chieftain"
+    },
+    {
+      "id": 22730,
+      "name": "Colorado",
+      "slug": "colorado"
+    },
+    {
+      "id": 22731,
+      "name": "Sonoran",
+      "slug": "sonoran"
+    },
+    {
+      "id": 22732,
+      "name": "Sierra",
+      "slug": "sierra"
+    },
+    {
+      "id": 22733,
+      "name": "SoLow",
+      "slug": "solow"
+    }
+  ]
+}

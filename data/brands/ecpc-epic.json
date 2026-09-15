@@ -1,0 +1,13 @@
+{
+  "id": 10665,
+  "name": "ECPC EPIC",
+  "slug": "ecpc-epic",
+  "logo": "logos/ecpc-epic.svg",
+  "models": [
+    {
+      "id": 28046,
+      "name": "Epic",
+      "slug": "epic"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12544,
+  "name": "BAGGETS RETAIL TRAILER SALES",
+  "slug": "baggets-retail-trailer-sales",
+  "logo": "logos/baggets-retail-trailer-sales.svg",
+  "models": [
+    {
+      "id": 32835,
+      "name": "Baggets Retail Trailer Sales",
+      "slug": "baggets-retail-trailer-sales"
+    }
+  ]
+}

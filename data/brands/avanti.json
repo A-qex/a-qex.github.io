@@ -1,0 +1,48 @@
+{
+  "id": 5552,
+  "name": "AVANTI",
+  "slug": "avanti",
+  "logo": "logos/avanti.svg",
+  "models": [
+    {
+      "id": 4857,
+      "name": "Beta",
+      "slug": "beta"
+    },
+    {
+      "id": 8977,
+      "name": "Lambda",
+      "slug": "lambda"
+    },
+    {
+      "id": 8978,
+      "name": "Upsilon",
+      "slug": "upsilon"
+    },
+    {
+      "id": 8980,
+      "name": "Epsilon",
+      "slug": "epsilon"
+    },
+    {
+      "id": 8981,
+      "name": "Delta",
+      "slug": "delta"
+    },
+    {
+      "id": 8982,
+      "name": "Diablo",
+      "slug": "diablo"
+    },
+    {
+      "id": 14331,
+      "name": "Avanti",
+      "slug": "avanti"
+    },
+    {
+      "id": 22533,
+      "name": "Avanti Marine USA Inc.",
+      "slug": "avanti-marine-usa-inc"
+    }
+  ]
+}

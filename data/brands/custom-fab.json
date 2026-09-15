@@ -1,0 +1,13 @@
+{
+  "id": 8025,
+  "name": "CUSTOM-FAB",
+  "slug": "custom-fab",
+  "logo": "logos/custom-fab.svg",
+  "models": [
+    {
+      "id": 35190,
+      "name": "Custom-Fab",
+      "slug": "custom-fab"
+    }
+  ]
+}

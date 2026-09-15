@@ -1,0 +1,683 @@
+{
+  "id": 2342,
+  "name": "DONGFANG",
+  "slug": "dongfang",
+  "logo": "logos/dongfang.svg",
+  "models": [
+    {
+      "id": 6113,
+      "name": "DF50TKA/DF50TKB/DF50TKC/DF50STD/DF50STE",
+      "slug": "df50tka-df50tkb-df50tkc-df50std-df50ste"
+    },
+    {
+      "id": 6114,
+      "name": "DF150TKA/DF150TKB/DF150TKC/DF150STD/DF150STE",
+      "slug": "df150tka-df150tkb-df150tkc-df150std-df150ste"
+    },
+    {
+      "id": 6115,
+      "name": "DF125TKA/DF125TKB/DF125TKC/DF125STD/DF125STE",
+      "slug": "df125tka-df125tkb-df125tkc-df125std-df125ste"
+    },
+    {
+      "id": 6117,
+      "name": "DF250RTA/DF250RTB/ DF250RTC/DF250RTD/DF250HLE/DF250CHA/DF250CHB/DF250CHC/DF250CHD/DF250CHE/DF250TKA/DF250TKB/DF250STC/DF250STD/DF250STE/",
+      "slug": "df250rta-df250rtb-df250rtc-df250rtd-df250hle-df250cha-df250chb-df250chc-df250chd-df250che-df250tka-df250tkb-df250stc-df250std-df250ste"
+    },
+    {
+      "id": 6118,
+      "name": "DF300TKA/DF300TKB/DF300STC/DF300STD/DF300STE",
+      "slug": "df300tka-df300tkb-df300stc-df300std-df300ste"
+    },
+    {
+      "id": 10092,
+      "name": "DF250RTA",
+      "slug": "df250rta"
+    },
+    {
+      "id": 10093,
+      "name": "DF250RTB",
+      "slug": "df250rtb"
+    },
+    {
+      "id": 10094,
+      "name": "DF250RTC",
+      "slug": "df250rtc"
+    },
+    {
+      "id": 10095,
+      "name": "DF250RTD",
+      "slug": "df250rtd"
+    },
+    {
+      "id": 10096,
+      "name": "DF250RTE",
+      "slug": "df250rte"
+    },
+    {
+      "id": 10097,
+      "name": "DF250RTF",
+      "slug": "df250rtf"
+    },
+    {
+      "id": 10098,
+      "name": "DF250RTR",
+      "slug": "df250rtr"
+    },
+    {
+      "id": 10099,
+      "name": "DF250RTS",
+      "slug": "df250rts"
+    },
+    {
+      "id": 10100,
+      "name": "DF250RTT",
+      "slug": "df250rtt"
+    },
+    {
+      "id": 10101,
+      "name": "DF300TKA",
+      "slug": "df300tka"
+    },
+    {
+      "id": 10102,
+      "name": "DF300TKB",
+      "slug": "df300tkb"
+    },
+    {
+      "id": 10103,
+      "name": "DF300TKC",
+      "slug": "df300tkc"
+    },
+    {
+      "id": 10104,
+      "name": "DF300STE",
+      "slug": "df300ste"
+    },
+    {
+      "id": 10105,
+      "name": "DF300STF",
+      "slug": "df300stf"
+    },
+    {
+      "id": 10106,
+      "name": "DF200STX",
+      "slug": "df200stx"
+    },
+    {
+      "id": 10107,
+      "name": "DF200SST",
+      "slug": "df200sst"
+    },
+    {
+      "id": 10108,
+      "name": "DF200STS",
+      "slug": "df200sts"
+    },
+    {
+      "id": 10109,
+      "name": "DF150STS",
+      "slug": "df150sts"
+    },
+    {
+      "id": 10110,
+      "name": "DF250STF",
+      "slug": "df250stf"
+    },
+    {
+      "id": 10111,
+      "name": "DF150TKA",
+      "slug": "df150tka"
+    },
+    {
+      "id": 10112,
+      "name": "DF150TKB",
+      "slug": "df150tkb"
+    },
+    {
+      "id": 10113,
+      "name": "DF150TKC",
+      "slug": "df150tkc"
+    },
+    {
+      "id": 10114,
+      "name": "DF150STG",
+      "slug": "df150stg"
+    },
+    {
+      "id": 10115,
+      "name": "DF50TKA",
+      "slug": "df50tka"
+    },
+    {
+      "id": 10116,
+      "name": "DF50TKB",
+      "slug": "df50tkb"
+    },
+    {
+      "id": 10117,
+      "name": "DF50TKC",
+      "slug": "df50tkc"
+    },
+    {
+      "id": 10118,
+      "name": "DF50STE",
+      "slug": "df50ste"
+    },
+    {
+      "id": 10119,
+      "name": "DF50STF",
+      "slug": "df50stf"
+    },
+    {
+      "id": 10120,
+      "name": "DF50STG",
+      "slug": "df50stg"
+    },
+    {
+      "id": 10121,
+      "name": "DF300STG",
+      "slug": "df300stg"
+    },
+    {
+      "id": 10122,
+      "name": "DF250STG",
+      "slug": "df250stg"
+    },
+    {
+      "id": 10123,
+      "name": "DF200TKA",
+      "slug": "df200tka"
+    },
+    {
+      "id": 10124,
+      "name": "DF200TKB",
+      "slug": "df200tkb"
+    },
+    {
+      "id": 10125,
+      "name": "DF200TKC",
+      "slug": "df200tkc"
+    },
+    {
+      "id": 10126,
+      "name": "DF200TKD",
+      "slug": "df200tkd"
+    },
+    {
+      "id": 10127,
+      "name": "DF200STE",
+      "slug": "df200ste"
+    },
+    {
+      "id": 10128,
+      "name": "DF200STF",
+      "slug": "df200stf"
+    },
+    {
+      "id": 10129,
+      "name": "DF200STG",
+      "slug": "df200stg"
+    },
+    {
+      "id": 10130,
+      "name": "DF150STV",
+      "slug": "df150stv"
+    },
+    {
+      "id": 10131,
+      "name": "DF50STA",
+      "slug": "df50sta"
+    },
+    {
+      "id": 10132,
+      "name": "DF50STB",
+      "slug": "df50stb"
+    },
+    {
+      "id": 10133,
+      "name": "DF50STC",
+      "slug": "df50stc"
+    },
+    {
+      "id": 10134,
+      "name": "DF50STS",
+      "slug": "df50sts"
+    },
+    {
+      "id": 10135,
+      "name": "DF50STT",
+      "slug": "df50stt"
+    },
+    {
+      "id": 10136,
+      "name": "DF50STX",
+      "slug": "df50stx"
+    },
+    {
+      "id": 10137,
+      "name": "DF50SST",
+      "slug": "df50sst"
+    },
+    {
+      "id": 10138,
+      "name": "DF200GKA",
+      "slug": "df200gka"
+    },
+    {
+      "id": 10139,
+      "name": "DF200GKB",
+      "slug": "df200gkb"
+    },
+    {
+      "id": 10140,
+      "name": "DF200GKD",
+      "slug": "df200gkd"
+    },
+    {
+      "id": 10141,
+      "name": "DF200GKG",
+      "slug": "df200gkg"
+    },
+    {
+      "id": 10142,
+      "name": "DF200GKF",
+      "slug": "df200gkf"
+    },
+    {
+      "id": 10143,
+      "name": "DF200GKV",
+      "slug": "df200gkv"
+    },
+    {
+      "id": 10144,
+      "name": "DF150GKA",
+      "slug": "df150gka"
+    },
+    {
+      "id": 10145,
+      "name": "DF150GKB",
+      "slug": "df150gkb"
+    },
+    {
+      "id": 10146,
+      "name": "DF150GKD",
+      "slug": "df150gkd"
+    },
+    {
+      "id": 10147,
+      "name": "DF150GKG",
+      "slug": "df150gkg"
+    },
+    {
+      "id": 10148,
+      "name": "DF150GKF",
+      "slug": "df150gkf"
+    },
+    {
+      "id": 10149,
+      "name": "DF150GKV",
+      "slug": "df150gkv"
+    },
+    {
+      "id": 10150,
+      "name": "DF125GKA",
+      "slug": "df125gka"
+    },
+    {
+      "id": 10151,
+      "name": "DF125GKB",
+      "slug": "df125gkb"
+    },
+    {
+      "id": 10152,
+      "name": "DF110GKA",
+      "slug": "df110gka"
+    },
+    {
+      "id": 10153,
+      "name": "DF110GKB",
+      "slug": "df110gkb"
+    },
+    {
+      "id": 10154,
+      "name": "DF200AVA",
+      "slug": "df200ava"
+    },
+    {
+      "id": 10155,
+      "name": "DF200AVB",
+      "slug": "df200avb"
+    },
+    {
+      "id": 10156,
+      "name": "DF125AVA",
+      "slug": "df125ava"
+    },
+    {
+      "id": 10157,
+      "name": "DF125AVB",
+      "slug": "df125avb"
+    },
+    {
+      "id": 10158,
+      "name": "DF125AVC",
+      "slug": "df125avc"
+    },
+    {
+      "id": 10159,
+      "name": "DF125GKC",
+      "slug": "df125gkc"
+    },
+    {
+      "id": 10160,
+      "name": "DF110AVA",
+      "slug": "df110ava"
+    },
+    {
+      "id": 10161,
+      "name": "DF150STE",
+      "slug": "df150ste"
+    },
+    {
+      "id": 10162,
+      "name": "DF150STF",
+      "slug": "df150stf"
+    },
+    {
+      "id": 17925,
+      "name": "DF50TKD",
+      "slug": "df50tkd"
+    },
+    {
+      "id": 17926,
+      "name": "DF300TKS",
+      "slug": "df300tks"
+    },
+    {
+      "id": 17927,
+      "name": "DF300TKR",
+      "slug": "df300tkr"
+    },
+    {
+      "id": 17928,
+      "name": "DF125STF",
+      "slug": "df125stf"
+    },
+    {
+      "id": 17929,
+      "name": "DF125STG",
+      "slug": "df125stg"
+    },
+    {
+      "id": 17930,
+      "name": "DF125STA",
+      "slug": "df125sta"
+    },
+    {
+      "id": 17933,
+      "name": "DF200STA",
+      "slug": "df200sta"
+    },
+    {
+      "id": 17934,
+      "name": "DF200STB",
+      "slug": "df200stb"
+    },
+    {
+      "id": 17935,
+      "name": "X18/DF200STC",
+      "slug": "x18-df200stc"
+    },
+    {
+      "id": 17936,
+      "name": "DF300STX",
+      "slug": "df300stx"
+    },
+    {
+      "id": 17937,
+      "name": "DF50SVT",
+      "slug": "df50svt"
+    },
+    {
+      "id": 17938,
+      "name": "DF50SRT",
+      "slug": "df50srt"
+    },
+    {
+      "id": 17939,
+      "name": "DF125SST",
+      "slug": "df125sst"
+    },
+    {
+      "id": 17940,
+      "name": "DF125STT",
+      "slug": "df125stt"
+    },
+    {
+      "id": 17941,
+      "name": "DF125SVT",
+      "slug": "df125svt"
+    },
+    {
+      "id": 17942,
+      "name": "DF125SRT",
+      "slug": "df125srt"
+    },
+    {
+      "id": 17943,
+      "name": "DF200STT",
+      "slug": "df200stt"
+    },
+    {
+      "id": 17944,
+      "name": "DF200SRT",
+      "slug": "df200srt"
+    },
+    {
+      "id": 17945,
+      "name": "DF300SST",
+      "slug": "df300sst"
+    },
+    {
+      "id": 17946,
+      "name": "DF300STT",
+      "slug": "df300stt"
+    },
+    {
+      "id": 17947,
+      "name": "DF300SRT",
+      "slug": "df300srt"
+    },
+    {
+      "id": 17948,
+      "name": "DF300SVT",
+      "slug": "df300svt"
+    },
+    {
+      "id": 17949,
+      "name": "DF300RTA",
+      "slug": "df300rta"
+    },
+    {
+      "id": 17950,
+      "name": "DF300RTB",
+      "slug": "df300rtb"
+    },
+    {
+      "id": 17951,
+      "name": "DF300RTC",
+      "slug": "df300rtc"
+    },
+    {
+      "id": 17952,
+      "name": "DF300RTD",
+      "slug": "df300rtd"
+    },
+    {
+      "id": 17953,
+      "name": "DF300RTE",
+      "slug": "df300rte"
+    },
+    {
+      "id": 17954,
+      "name": "DF300RTF",
+      "slug": "df300rtf"
+    },
+    {
+      "id": 17955,
+      "name": "DF300RTR",
+      "slug": "df300rtr"
+    },
+    {
+      "id": 17956,
+      "name": "DF300RTS",
+      "slug": "df300rts"
+    },
+    {
+      "id": 17957,
+      "name": "DF300RTT",
+      "slug": "df300rtt"
+    },
+    {
+      "id": 17958,
+      "name": "DF200SVT",
+      "slug": "df200svt"
+    },
+    {
+      "id": 30902,
+      "name": "DF125TKS",
+      "slug": "df125tks"
+    },
+    {
+      "id": 30903,
+      "name": "DF150STT",
+      "slug": "df150stt"
+    },
+    {
+      "id": 30904,
+      "name": "DF150STA",
+      "slug": "df150sta"
+    },
+    {
+      "id": 30905,
+      "name": "DF150STB",
+      "slug": "df150stb"
+    },
+    {
+      "id": 30906,
+      "name": "DF150STC",
+      "slug": "df150stc"
+    },
+    {
+      "id": 30907,
+      "name": "DF125RTT",
+      "slug": "df125rtt"
+    },
+    {
+      "id": 30908,
+      "name": "DF125RTS",
+      "slug": "df125rts"
+    },
+    {
+      "id": 30909,
+      "name": "DF125RTF",
+      "slug": "df125rtf"
+    },
+    {
+      "id": 30910,
+      "name": "DF125RTR",
+      "slug": "df125rtr"
+    },
+    {
+      "id": 30911,
+      "name": "DF125RTV",
+      "slug": "df125rtv"
+    },
+    {
+      "id": 30912,
+      "name": "DF125RTX",
+      "slug": "df125rtx"
+    },
+    {
+      "id": 30913,
+      "name": "CRS110",
+      "slug": "crs110"
+    },
+    {
+      "id": 30914,
+      "name": "CRS125",
+      "slug": "crs125"
+    },
+    {
+      "id": 30915,
+      "name": "DF250RTG",
+      "slug": "df250rtg"
+    },
+    {
+      "id": 33689,
+      "name": "CRS130",
+      "slug": "crs130"
+    },
+    {
+      "id": 33690,
+      "name": "DF50SRS",
+      "slug": "df50srs"
+    },
+    {
+      "id": 33691,
+      "name": "DF200SRS",
+      "slug": "df200srs"
+    },
+    {
+      "id": 33693,
+      "name": "DF50SRV",
+      "slug": "df50srv"
+    },
+    {
+      "id": 33694,
+      "name": "DF50STV",
+      "slug": "df50stv"
+    },
+    {
+      "id": 33695,
+      "name": "DF150SVR",
+      "slug": "df150svr"
+    },
+    {
+      "id": 33696,
+      "name": "DF200SRX",
+      "slug": "df200srx"
+    },
+    {
+      "id": 33697,
+      "name": "DF200SVR",
+      "slug": "df200svr"
+    },
+    {
+      "id": 33698,
+      "name": "DF50STR",
+      "slug": "df50str"
+    },
+    {
+      "id": 33699,
+      "name": "DF50SVR",
+      "slug": "df50svr"
+    },
+    {
+      "id": 33700,
+      "name": "DF200SRV",
+      "slug": "df200srv"
+    },
+    {
+      "id": 33701,
+      "name": "DF200STR",
+      "slug": "df200str"
+    },
+    {
+      "id": 33702,
+      "name": "DF200SVX",
+      "slug": "df200svx"
+    }
+  ]
+}

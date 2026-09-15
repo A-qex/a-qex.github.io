@@ -1,0 +1,13 @@
+{
+  "id": 1605,
+  "name": "BACK 40 SUPPLY",
+  "slug": "back-40-supply",
+  "logo": "logos/back-40-supply.svg",
+  "models": [
+    {
+      "id": 5009,
+      "name": "Back 40 Supply",
+      "slug": "back-40-supply"
+    }
+  ]
+}

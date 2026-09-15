@@ -1,0 +1,23 @@
+{
+  "id": 4749,
+  "name": "VALLEY TRAILERS",
+  "slug": "valley-trailers",
+  "logo": "logos/valley-trailers.svg",
+  "models": [
+    {
+      "id": 10038,
+      "name": "Valley",
+      "slug": "valley"
+    },
+    {
+      "id": 19781,
+      "name": "Victor Valley Trailers",
+      "slug": "victor-valley-trailers"
+    },
+    {
+      "id": 19831,
+      "name": "Pleasant Valley Trailers, Inc.",
+      "slug": "pleasant-valley-trailers-inc"
+    }
+  ]
+}

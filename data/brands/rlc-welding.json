@@ -1,0 +1,13 @@
+{
+  "id": 11020,
+  "name": "RLC WELDING",
+  "slug": "rlc-welding",
+  "logo": "logos/rlc-welding.svg",
+  "models": [
+    {
+      "id": 28791,
+      "name": "RLC WELDING",
+      "slug": "rlc-welding"
+    }
+  ]
+}

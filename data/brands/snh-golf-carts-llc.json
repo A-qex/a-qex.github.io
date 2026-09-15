@@ -1,0 +1,13 @@
+{
+  "id": 12130,
+  "name": "SNH GOLF CARTS LLC",
+  "slug": "snh-golf-carts-llc",
+  "logo": "logos/snh-golf-carts-llc.svg",
+  "models": [
+    {
+      "id": 31540,
+      "name": "Ridge Runner",
+      "slug": "ridge-runner"
+    }
+  ]
+}

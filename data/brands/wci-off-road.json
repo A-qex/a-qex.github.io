@@ -1,0 +1,13 @@
+{
+  "id": 13912,
+  "name": "WCI OFF-ROAD",
+  "slug": "wci-off-road",
+  "logo": "logos/wci-off-road.svg",
+  "models": [
+    {
+      "id": 37309,
+      "name": "WCI Off-Road",
+      "slug": "wci-off-road"
+    }
+  ]
+}

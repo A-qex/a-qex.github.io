@@ -1,0 +1,13 @@
+{
+  "id": 2491,
+  "name": "OLD SCHOOL MOTORCYCLE",
+  "slug": "old-school-motorcycle",
+  "logo": "logos/old-school-motorcycle.svg",
+  "models": [
+    {
+      "id": 6312,
+      "name": "Old School Motorcycle",
+      "slug": "old-school-motorcycle"
+    }
+  ]
+}

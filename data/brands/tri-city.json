@@ -1,0 +1,13 @@
+{
+  "id": 5582,
+  "name": "TRI CITY",
+  "slug": "tri-city",
+  "logo": "logos/tri-city.svg",
+  "models": [
+    {
+      "id": 14430,
+      "name": "Tri City Trailers",
+      "slug": "tri-city-trailers"
+    }
+  ]
+}

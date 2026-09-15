@@ -1,0 +1,13 @@
+{
+  "id": 3503,
+  "name": "TIMBERWOLF MANUFACTURING CORPORATION",
+  "slug": "timberwolf-manufacturing-corporation",
+  "logo": "logos/timberwolf-manufacturing-corporation.svg",
+  "models": [
+    {
+      "id": 7833,
+      "name": "Timberwolf Manufacturing Corporation",
+      "slug": "timberwolf-manufacturing-corporation"
+    }
+  ]
+}

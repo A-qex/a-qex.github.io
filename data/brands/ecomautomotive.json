@@ -1,0 +1,13 @@
+{
+  "id": 9924,
+  "name": "ECOMAUTOMOTIVE",
+  "slug": "ecomautomotive",
+  "logo": "logos/ecomautomotive.svg",
+  "models": [
+    {
+      "id": 25561,
+      "name": "EcomAutomotive",
+      "slug": "ecomautomotive"
+    }
+  ]
+}

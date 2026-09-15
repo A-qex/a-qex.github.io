@@ -1,0 +1,13 @@
+{
+  "id": 7751,
+  "name": "A-1 TRUCK REPAIR",
+  "slug": "a-1-truck-repair",
+  "logo": "logos/a-1-truck-repair.svg",
+  "models": [
+    {
+      "id": 20801,
+      "name": "A-1 Truck Repair Trailer",
+      "slug": "a-1-truck-repair-trailer"
+    }
+  ]
+}

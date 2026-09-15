@@ -1,0 +1,13 @@
+{
+  "id": 11657,
+  "name": "4 BOSS",
+  "slug": "4-boss",
+  "logo": "logos/4-boss.svg",
+  "models": [
+    {
+      "id": 30188,
+      "name": "4 Boss",
+      "slug": "4-boss"
+    }
+  ]
+}

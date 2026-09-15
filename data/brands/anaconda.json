@@ -1,0 +1,13 @@
+{
+  "id": 10241,
+  "name": "ANACONDA",
+  "slug": "anaconda",
+  "logo": "logos/anaconda.svg",
+  "models": [
+    {
+      "id": 26911,
+      "name": "Anaconda",
+      "slug": "anaconda"
+    }
+  ]
+}

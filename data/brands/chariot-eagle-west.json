@@ -1,0 +1,13 @@
+{
+  "id": 5149,
+  "name": "CHARIOT EAGLE WEST",
+  "slug": "chariot-eagle-west",
+  "logo": "logos/chariot-eagle-west.svg",
+  "models": [
+    {
+      "id": 12896,
+      "name": "Chariot Eagle West",
+      "slug": "chariot-eagle-west"
+    }
+  ]
+}

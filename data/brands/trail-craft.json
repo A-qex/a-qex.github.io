@@ -1,0 +1,13 @@
+{
+  "id": 6154,
+  "name": "TRAIL CRAFT",
+  "slug": "trail-craft",
+  "logo": "logos/trail-craft.svg",
+  "models": [
+    {
+      "id": 16287,
+      "name": "Trail Craft",
+      "slug": "trail-craft"
+    }
+  ]
+}

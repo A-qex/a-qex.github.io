@@ -1,0 +1,13 @@
+{
+  "id": 3338,
+  "name": "SAIL TRAILERS",
+  "slug": "sail-trailers",
+  "logo": "logos/sail-trailers.svg",
+  "models": [
+    {
+      "id": 7530,
+      "name": "Sail Trailers",
+      "slug": "sail-trailers"
+    }
+  ]
+}

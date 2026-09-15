@@ -1,0 +1,13 @@
+{
+  "id": 9751,
+  "name": "NOMAD TRAILERS",
+  "slug": "nomad-trailers",
+  "logo": "logos/nomad-trailers.svg",
+  "models": [
+    {
+      "id": 24959,
+      "name": "Nomad Trailers",
+      "slug": "nomad-trailers"
+    }
+  ]
+}

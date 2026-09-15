@@ -1,0 +1,13 @@
+{
+  "id": 3789,
+  "name": "WILCO MANUFACTURING",
+  "slug": "wilco-manufacturing",
+  "logo": "logos/wilco-manufacturing.svg",
+  "models": [
+    {
+      "id": 8316,
+      "name": "Wilco Manufacturing",
+      "slug": "wilco-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1616,
+  "name": "DONNERITE INCORPORATED",
+  "slug": "donnerite-incorporated",
+  "logo": "logos/donnerite-incorporated.svg",
+  "models": [
+    {
+      "id": 5033,
+      "name": "Donnerite",
+      "slug": "donnerite"
+    }
+  ]
+}

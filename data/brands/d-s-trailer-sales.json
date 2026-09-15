@@ -1,0 +1,13 @@
+{
+  "id": 7380,
+  "name": "D & S TRAILER SALES",
+  "slug": "d-s-trailer-sales",
+  "logo": "logos/d-s-trailer-sales.svg",
+  "models": [
+    {
+      "id": 19743,
+      "name": "D & S Trailer Sales",
+      "slug": "d-s-trailer-sales"
+    }
+  ]
+}

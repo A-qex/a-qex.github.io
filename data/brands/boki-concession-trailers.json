@@ -1,0 +1,13 @@
+{
+  "id": 12230,
+  "name": "BOKI CONCESSION TRAILERS",
+  "slug": "boki-concession-trailers",
+  "logo": "logos/boki-concession-trailers.svg",
+  "models": [
+    {
+      "id": 31873,
+      "name": "BOKI CONCESSION TRAILERS",
+      "slug": "boki-concession-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3139,
+  "name": "SWEAT'S PORTABLE BUILDINGS",
+  "slug": "sweat-s-portable-buildings",
+  "logo": "logos/sweat-s-portable-buildings.svg",
+  "models": [
+    {
+      "id": 7237,
+      "name": "Sweat's Portable Buildings",
+      "slug": "sweat-s-portable-buildings"
+    }
+  ]
+}

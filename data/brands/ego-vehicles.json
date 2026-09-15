@@ -1,0 +1,18 @@
+{
+  "id": 8117,
+  "name": "EGO VEHICLES",
+  "slug": "ego-vehicles",
+  "logo": "logos/ego-vehicles.svg",
+  "models": [
+    {
+      "id": 21652,
+      "name": "Electric Low-Speed Vehicle",
+      "slug": "electric-low-speed-vehicle"
+    },
+    {
+      "id": 21653,
+      "name": "Electric Motor-Driven Cycle",
+      "slug": "electric-motor-driven-cycle"
+    }
+  ]
+}

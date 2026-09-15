@@ -1,0 +1,13 @@
+{
+  "id": 12210,
+  "name": "TJS WELDING",
+  "slug": "tjs-welding",
+  "logo": "logos/tjs-welding.svg",
+  "models": [
+    {
+      "id": 31840,
+      "name": "TJS Welding",
+      "slug": "tjs-welding"
+    }
+  ]
+}

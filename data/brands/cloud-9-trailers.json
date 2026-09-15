@@ -1,0 +1,13 @@
+{
+  "id": 9886,
+  "name": "CLOUD 9 TRAILERS",
+  "slug": "cloud-9-trailers",
+  "logo": "logos/cloud-9-trailers.svg",
+  "models": [
+    {
+      "id": 25415,
+      "name": "Cloud 9 Trailers",
+      "slug": "cloud-9-trailers"
+    }
+  ]
+}

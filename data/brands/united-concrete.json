@@ -1,0 +1,13 @@
+{
+  "id": 10342,
+  "name": "UNITED CONCRETE",
+  "slug": "united-concrete",
+  "logo": "logos/united-concrete.svg",
+  "models": [
+    {
+      "id": 27334,
+      "name": "UNITED CONCRETE",
+      "slug": "united-concrete"
+    }
+  ]
+}

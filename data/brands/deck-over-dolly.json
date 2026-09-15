@@ -1,0 +1,13 @@
+{
+  "id": 5297,
+  "name": "DECK OVER DOLLY",
+  "slug": "deck-over-dolly",
+  "logo": "logos/deck-over-dolly.svg",
+  "models": [
+    {
+      "id": 13491,
+      "name": "DECK OVER DOLLY",
+      "slug": "deck-over-dolly"
+    }
+  ]
+}

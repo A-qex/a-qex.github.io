@@ -1,0 +1,18 @@
+{
+  "id": 1719,
+  "name": "CENTEX",
+  "slug": "centex",
+  "logo": "logos/centex.svg",
+  "models": [
+    {
+      "id": 5155,
+      "name": "CenTex",
+      "slug": "centex"
+    },
+    {
+      "id": 29180,
+      "name": "CenTex",
+      "slug": "centex"
+    }
+  ]
+}

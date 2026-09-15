@@ -1,0 +1,58 @@
+{
+  "id": 10603,
+  "name": "BULLDOG",
+  "slug": "bulldog",
+  "logo": "logos/bulldog.svg",
+  "models": [
+    {
+      "id": 9633,
+      "name": "Luxury Edition",
+      "slug": "luxury-edition"
+    },
+    {
+      "id": 14484,
+      "name": "Bulldog Steel Fabrication LLC",
+      "slug": "bulldog-steel-fabrication-llc"
+    },
+    {
+      "id": 17837,
+      "name": "BULLDOG TRAILERWORKS",
+      "slug": "bulldog-trailerworks"
+    },
+    {
+      "id": 22545,
+      "name": "Bulldog Trailers Inc.",
+      "slug": "bulldog-trailers-inc"
+    },
+    {
+      "id": 26747,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 26748,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 26749,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 27888,
+      "name": "Bulldog",
+      "slug": "bulldog"
+    },
+    {
+      "id": 28707,
+      "name": "BULLDOG TRAILERS",
+      "slug": "bulldog-trailers"
+    },
+    {
+      "id": 37865,
+      "name": "Bulldog Carts",
+      "slug": "bulldog-carts"
+    }
+  ]
+}

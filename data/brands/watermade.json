@@ -1,0 +1,13 @@
+{
+  "id": 12447,
+  "name": "WATERMADE",
+  "slug": "watermade",
+  "logo": "logos/watermade.svg",
+  "models": [
+    {
+      "id": 32415,
+      "name": "WaterMade",
+      "slug": "watermade"
+    }
+  ]
+}

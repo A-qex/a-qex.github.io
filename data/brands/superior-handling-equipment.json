@@ -1,0 +1,13 @@
+{
+  "id": 6014,
+  "name": "SUPERIOR HANDLING EQUIPMENT",
+  "slug": "superior-handling-equipment",
+  "logo": "logos/superior-handling-equipment.svg",
+  "models": [
+    {
+      "id": 15780,
+      "name": "Mobile Speed Lift",
+      "slug": "mobile-speed-lift"
+    }
+  ]
+}

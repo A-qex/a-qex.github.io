@@ -1,0 +1,13 @@
+{
+  "id": 9798,
+  "name": "BLACK BEAR FISH HOUSE",
+  "slug": "black-bear-fish-house",
+  "logo": "logos/black-bear-fish-house.svg",
+  "models": [
+    {
+      "id": 25172,
+      "name": "Black Bear Fish House",
+      "slug": "black-bear-fish-house"
+    }
+  ]
+}

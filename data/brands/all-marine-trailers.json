@@ -1,0 +1,13 @@
+{
+  "id": 3893,
+  "name": "ALL MARINE TRAILERS",
+  "slug": "all-marine-trailers",
+  "logo": "logos/all-marine-trailers.svg",
+  "models": [
+    {
+      "id": 8484,
+      "name": "All Marine Trailers",
+      "slug": "all-marine-trailers"
+    }
+  ]
+}

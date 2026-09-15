@@ -1,0 +1,13 @@
+{
+  "id": 7318,
+  "name": "THOMAS FABRICATING INC",
+  "slug": "thomas-fabricating-inc",
+  "logo": "logos/thomas-fabricating-inc.svg",
+  "models": [
+    {
+      "id": 19654,
+      "name": "Thomas Fabricating Inc Trailer",
+      "slug": "thomas-fabricating-inc-trailer"
+    }
+  ]
+}

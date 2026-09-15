@@ -1,0 +1,13 @@
+{
+  "id": 1994,
+  "name": "SCOOTERBILT MANUFACTURING",
+  "slug": "scooterbilt-manufacturing",
+  "logo": "logos/scooterbilt-manufacturing.svg",
+  "models": [
+    {
+      "id": 5583,
+      "name": "Scooterbilt Manufacturing",
+      "slug": "scooterbilt-manufacturing"
+    }
+  ]
+}

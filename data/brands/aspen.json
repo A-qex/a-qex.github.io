@@ -1,0 +1,38 @@
+{
+  "id": 12652,
+  "name": "ASPEN",
+  "slug": "aspen",
+  "logo": "logos/aspen.svg",
+  "models": [
+    {
+      "id": 18245,
+      "name": "ASPEN TRAILER INC.",
+      "slug": "aspen-trailer-inc"
+    },
+    {
+      "id": 23831,
+      "name": "Aspen Trailer Company Ltd.",
+      "slug": "aspen-trailer-company-ltd"
+    },
+    {
+      "id": 28918,
+      "name": "Aspen Trail",
+      "slug": "aspen-trail"
+    },
+    {
+      "id": 30544,
+      "name": "ASPEN CUSTOM TRAILERS",
+      "slug": "aspen-custom-trailers"
+    },
+    {
+      "id": 33189,
+      "name": "ASPEN",
+      "slug": "aspen"
+    },
+    {
+      "id": 33872,
+      "name": "Aspen",
+      "slug": "aspen"
+    }
+  ]
+}

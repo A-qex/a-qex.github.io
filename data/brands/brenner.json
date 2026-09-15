@@ -1,0 +1,128 @@
+{
+  "id": 8089,
+  "name": "BRENNER",
+  "slug": "brenner",
+  "logo": "logos/brenner.svg",
+  "models": [
+    {
+      "id": 5687,
+      "name": "Brenner Tank",
+      "slug": "brenner-tank"
+    },
+    {
+      "id": 21578,
+      "name": "NON-CODE",
+      "slug": "non-code"
+    },
+    {
+      "id": 21579,
+      "name": "DRY BULK",
+      "slug": "dry-bulk"
+    },
+    {
+      "id": 21580,
+      "name": "DOT 406",
+      "slug": "dot-406"
+    },
+    {
+      "id": 21581,
+      "name": "DOT 407",
+      "slug": "dot-407"
+    },
+    {
+      "id": 21582,
+      "name": "DOT 412",
+      "slug": "dot-412"
+    },
+    {
+      "id": 21583,
+      "name": "CONTAINER CHASSIS",
+      "slug": "container-chassis"
+    },
+    {
+      "id": 21584,
+      "name": "RESERVED",
+      "slug": "reserved"
+    },
+    {
+      "id": 21585,
+      "name": "NON-CODE ETM",
+      "slug": "non-code-etm"
+    },
+    {
+      "id": 21587,
+      "name": "DOT/TC-406",
+      "slug": "dot-tc-406"
+    },
+    {
+      "id": 21588,
+      "name": "DOT/TC-407",
+      "slug": "dot-tc-407"
+    },
+    {
+      "id": 21589,
+      "name": "DOT/TC-412",
+      "slug": "dot-tc-412"
+    },
+    {
+      "id": 21590,
+      "name": "DOT/TC-407/412",
+      "slug": "dot-tc-407-412"
+    },
+    {
+      "id": 21591,
+      "name": "NON-CODE",
+      "slug": "non-code"
+    },
+    {
+      "id": 21592,
+      "name": "3A",
+      "slug": "3a"
+    },
+    {
+      "id": 21593,
+      "name": "FOOD GRADE",
+      "slug": "food-grade"
+    },
+    {
+      "id": 21594,
+      "name": "PNEUMATIC",
+      "slug": "pneumatic"
+    },
+    {
+      "id": 21595,
+      "name": "DOLLY",
+      "slug": "dolly"
+    },
+    {
+      "id": 21596,
+      "name": "MC-331",
+      "slug": "mc-331"
+    },
+    {
+      "id": 21597,
+      "name": "MC-338",
+      "slug": "mc-338"
+    },
+    {
+      "id": 21598,
+      "name": "OTHER",
+      "slug": "other"
+    },
+    {
+      "id": 21599,
+      "name": "ETM",
+      "slug": "etm"
+    },
+    {
+      "id": 32631,
+      "name": "DOT/TC Specification",
+      "slug": "dot-tc-specification"
+    },
+    {
+      "id": 32632,
+      "name": "NON-DOT/TC Spec",
+      "slug": "non-dot-tc-spec"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1552,
+  "name": "DIW ENGINEERING & FABRICATION",
+  "slug": "diw-engineering-fabrication",
+  "logo": "logos/diw-engineering-fabrication.svg",
+  "models": [
+    {
+      "id": 4967,
+      "name": "DIW engineering & Fabrication",
+      "slug": "diw-engineering-fabrication"
+    }
+  ]
+}

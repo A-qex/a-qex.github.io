@@ -1,0 +1,13 @@
+{
+  "id": 13217,
+  "name": "SPREE",
+  "slug": "spree",
+  "logo": "logos/spree.svg",
+  "models": [
+    {
+      "id": 35101,
+      "name": "Spree",
+      "slug": "spree"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 13802,
+  "name": "NUCAMP",
+  "slug": "nucamp",
+  "logo": "logos/nucamp.svg",
+  "models": [
+    {
+      "id": 36980,
+      "name": "Haven",
+      "slug": "haven"
+    },
+    {
+      "id": 37118,
+      "name": "TAB",
+      "slug": "tab"
+    },
+    {
+      "id": 37119,
+      "name": "TAG",
+      "slug": "tag"
+    },
+    {
+      "id": 37120,
+      "name": "Barefoot",
+      "slug": "barefoot"
+    },
+    {
+      "id": 37121,
+      "name": "AVIA",
+      "slug": "avia"
+    },
+    {
+      "id": 37122,
+      "name": "TADA",
+      "slug": "tada"
+    },
+    {
+      "id": 37123,
+      "name": "Ultimate Camper",
+      "slug": "ultimate-camper"
+    }
+  ]
+}

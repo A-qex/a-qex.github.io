@@ -1,0 +1,13 @@
+{
+  "id": 11247,
+  "name": "SENTINEL TRAILERS",
+  "slug": "sentinel-trailers",
+  "logo": "logos/sentinel-trailers.svg",
+  "models": [
+    {
+      "id": 29270,
+      "name": "SENTINEL TRAILERS",
+      "slug": "sentinel-trailers"
+    }
+  ]
+}

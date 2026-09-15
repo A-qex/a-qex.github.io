@@ -1,0 +1,13 @@
+{
+  "id": 1073,
+  "name": "BRUMBY IRON HORSE CYCLES",
+  "slug": "brumby-iron-horse-cycles",
+  "logo": "logos/brumby-iron-horse-cycles.svg",
+  "models": [
+    {
+      "id": 4353,
+      "name": "Brumby Iron Horse Cycles",
+      "slug": "brumby-iron-horse-cycles"
+    }
+  ]
+}

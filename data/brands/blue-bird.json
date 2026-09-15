@@ -1,0 +1,108 @@
+{
+  "id": 505,
+  "name": "BLUE BIRD",
+  "slug": "blue-bird",
+  "logo": "logos/blue-bird.svg",
+  "models": [
+    {
+      "id": 2088,
+      "name": "All American / All Canada",
+      "slug": "all-american-all-canada"
+    },
+    {
+      "id": 2089,
+      "name": "Shell All American",
+      "slug": "shell-all-american"
+    },
+    {
+      "id": 2090,
+      "name": "Shell Commercial Series",
+      "slug": "shell-commercial-series"
+    },
+    {
+      "id": 2091,
+      "name": "BB Conventional",
+      "slug": "bb-conventional"
+    },
+    {
+      "id": 2092,
+      "name": "Shell BB Conventional",
+      "slug": "shell-bb-conventional"
+    },
+    {
+      "id": 2093,
+      "name": "Chassis Only",
+      "slug": "chassis-only"
+    },
+    {
+      "id": 10785,
+      "name": "Wanderlodge",
+      "slug": "wanderlodge"
+    },
+    {
+      "id": 19290,
+      "name": "Commercial Type C",
+      "slug": "commercial-type-c"
+    },
+    {
+      "id": 19291,
+      "name": "Commercial Type D",
+      "slug": "commercial-type-d"
+    },
+    {
+      "id": 19292,
+      "name": "B3 Conventional",
+      "slug": "b3-conventional"
+    },
+    {
+      "id": 26949,
+      "name": "TC2000",
+      "slug": "tc2000"
+    },
+    {
+      "id": 26950,
+      "name": "Shell Wanderlodge",
+      "slug": "shell-wanderlodge"
+    },
+    {
+      "id": 26951,
+      "name": "Shell TC2000",
+      "slug": "shell-tc2000"
+    },
+    {
+      "id": 26952,
+      "name": "Commercial Bus",
+      "slug": "commercial-bus"
+    },
+    {
+      "id": 26953,
+      "name": "TC1000",
+      "slug": "tc1000"
+    },
+    {
+      "id": 27155,
+      "name": "BB",
+      "slug": "bb"
+    },
+    {
+      "id": 28211,
+      "name": "30L4RE",
+      "slug": "30l4re"
+    },
+    {
+      "id": 28216,
+      "name": "35L4RE",
+      "slug": "35l4re"
+    },
+    {
+      "id": 38355,
+      "name": "All American/TX4 (Canada)",
+      "slug": "all-american-tx4-canada"
+    },
+    {
+      "id": 38490,
+      "name": "All American",
+      "slug": "all-american"
+    }
+  ]
+}

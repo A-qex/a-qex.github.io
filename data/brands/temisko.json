@@ -1,0 +1,13 @@
+{
+  "id": 5246,
+  "name": "TEMISKO",
+  "slug": "temisko",
+  "logo": "logos/temisko.svg",
+  "models": [
+    {
+      "id": 35023,
+      "name": "Temisko",
+      "slug": "temisko"
+    }
+  ]
+}

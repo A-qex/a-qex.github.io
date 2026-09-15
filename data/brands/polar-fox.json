@@ -1,0 +1,13 @@
+{
+  "id": 12166,
+  "name": "POLAR FOX",
+  "slug": "polar-fox",
+  "logo": "logos/polar-fox.svg",
+  "models": [
+    {
+      "id": 31658,
+      "name": "POLAR FOX",
+      "slug": "polar-fox"
+    }
+  ]
+}

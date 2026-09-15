@@ -1,0 +1,13 @@
+{
+  "id": 10674,
+  "name": "ART'S WAY",
+  "slug": "art-s-way",
+  "logo": "logos/art-s-way.svg",
+  "models": [
+    {
+      "id": 28079,
+      "name": "Art's Way",
+      "slug": "art-s-way"
+    }
+  ]
+}

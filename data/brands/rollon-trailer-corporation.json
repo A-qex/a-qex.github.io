@@ -1,0 +1,13 @@
+{
+  "id": 3195,
+  "name": "ROLLON TRAILER CORPORATION",
+  "slug": "rollon-trailer-corporation",
+  "logo": "logos/rollon-trailer-corporation.svg",
+  "models": [
+    {
+      "id": 7296,
+      "name": "Rollon Trailer Corporation",
+      "slug": "rollon-trailer-corporation"
+    }
+  ]
+}

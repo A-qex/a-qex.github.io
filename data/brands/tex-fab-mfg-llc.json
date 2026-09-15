@@ -1,0 +1,13 @@
+{
+  "id": 10456,
+  "name": "TEX FAB MFG, LLC",
+  "slug": "tex-fab-mfg-llc",
+  "logo": "logos/tex-fab-mfg-llc.svg",
+  "models": [
+    {
+      "id": 27565,
+      "name": "TEX FAB MFG, LLC",
+      "slug": "tex-fab-mfg-llc"
+    }
+  ]
+}

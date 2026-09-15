@@ -1,0 +1,28 @@
+{
+  "id": 933,
+  "name": "E-TON I",
+  "slug": "e-ton-i",
+  "logo": "logos/e-ton-i.svg",
+  "models": [
+    {
+      "id": 4131,
+      "name": "PN2 / Beamer Scooter",
+      "slug": "pn2-beamer-scooter"
+    },
+    {
+      "id": 4132,
+      "name": "SF1 / Matrix Scooter",
+      "slug": "sf1-matrix-scooter"
+    },
+    {
+      "id": 4160,
+      "name": "Beamer",
+      "slug": "beamer"
+    },
+    {
+      "id": 4161,
+      "name": "UAD",
+      "slug": "uad"
+    }
+  ]
+}

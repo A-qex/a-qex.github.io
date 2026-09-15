@@ -1,0 +1,13 @@
+{
+  "id": 8353,
+  "name": "SIGNALISATION VER-MAC INC",
+  "slug": "signalisation-ver-mac-inc",
+  "logo": "logos/signalisation-ver-mac-inc.svg",
+  "models": [
+    {
+      "id": 22195,
+      "name": "Signalisation Ver-Mac Inc Trailer",
+      "slug": "signalisation-ver-mac-inc-trailer"
+    }
+  ]
+}

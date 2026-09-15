@@ -1,0 +1,13 @@
+{
+  "id": 5436,
+  "name": "NU-GEN PRODUCTS",
+  "slug": "nu-gen-products",
+  "logo": "logos/nu-gen-products.svg",
+  "models": [
+    {
+      "id": 14143,
+      "name": "Nu-Gen",
+      "slug": "nu-gen"
+    }
+  ]
+}

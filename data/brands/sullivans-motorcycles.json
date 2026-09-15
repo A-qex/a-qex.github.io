@@ -1,0 +1,13 @@
+{
+  "id": 3156,
+  "name": "SULLIVANS MOTORCYCLES",
+  "slug": "sullivans-motorcycles",
+  "logo": "logos/sullivans-motorcycles.svg",
+  "models": [
+    {
+      "id": 7258,
+      "name": "Sullivans Motorcycles",
+      "slug": "sullivans-motorcycles"
+    }
+  ]
+}

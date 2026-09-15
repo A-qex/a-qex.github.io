@@ -1,0 +1,13 @@
+{
+  "id": 12965,
+  "name": "EAST COAST TREE SERVICE",
+  "slug": "east-coast-tree-service",
+  "logo": "logos/east-coast-tree-service.svg",
+  "models": [
+    {
+      "id": 34057,
+      "name": "EAST COAST",
+      "slug": "east-coast"
+    }
+  ]
+}

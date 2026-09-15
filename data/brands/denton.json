@@ -1,0 +1,23 @@
+{
+  "id": 13714,
+  "name": "DENTON",
+  "slug": "denton",
+  "logo": "logos/denton.svg",
+  "models": [
+    {
+      "id": 4133,
+      "name": "Dentoni's Welding Works",
+      "slug": "dentoni-s-welding-works"
+    },
+    {
+      "id": 18970,
+      "name": "DENTON TRAILER CO.",
+      "slug": "denton-trailer-co"
+    },
+    {
+      "id": 36622,
+      "name": "Denton",
+      "slug": "denton"
+    }
+  ]
+}

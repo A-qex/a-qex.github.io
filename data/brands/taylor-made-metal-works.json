@@ -1,0 +1,13 @@
+{
+  "id": 13363,
+  "name": "TAYLOR MADE METAL WORKS",
+  "slug": "taylor-made-metal-works",
+  "logo": "logos/taylor-made-metal-works.svg",
+  "models": [
+    {
+      "id": 35418,
+      "name": "Taylor Made Metal Works",
+      "slug": "taylor-made-metal-works"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12671,
+  "name": "BLUE BARN",
+  "slug": "blue-barn",
+  "logo": "logos/blue-barn.svg",
+  "models": [
+    {
+      "id": 33219,
+      "name": "Blue Barn",
+      "slug": "blue-barn"
+    }
+  ]
+}

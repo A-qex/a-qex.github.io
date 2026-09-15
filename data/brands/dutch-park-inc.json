@@ -1,0 +1,13 @@
+{
+  "id": 6145,
+  "name": "DUTCH PARK INC",
+  "slug": "dutch-park-inc",
+  "logo": "logos/dutch-park-inc.svg",
+  "models": [
+    {
+      "id": 35235,
+      "name": "Dutch Park",
+      "slug": "dutch-park"
+    }
+  ]
+}

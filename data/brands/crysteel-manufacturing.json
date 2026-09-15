@@ -1,0 +1,13 @@
+{
+  "id": 1214,
+  "name": "CRYSTEEL MANUFACTURING",
+  "slug": "crysteel-manufacturing",
+  "logo": "logos/crysteel-manufacturing.svg",
+  "models": [
+    {
+      "id": 5635,
+      "name": "Crysteel Manufacturing",
+      "slug": "crysteel-manufacturing"
+    }
+  ]
+}

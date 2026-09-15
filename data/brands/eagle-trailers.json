@@ -1,0 +1,53 @@
+{
+  "id": 4976,
+  "name": "EAGLE TRAILERS",
+  "slug": "eagle-trailers",
+  "logo": "logos/eagle-trailers.svg",
+  "models": [
+    {
+      "id": 5058,
+      "name": "American Eagle Trailers, Inc.",
+      "slug": "american-eagle-trailers-inc"
+    },
+    {
+      "id": 8942,
+      "name": "Iron Eagle Trailers, Inc.",
+      "slug": "iron-eagle-trailers-inc"
+    },
+    {
+      "id": 12173,
+      "name": "Eagle Trailers",
+      "slug": "eagle-trailers"
+    },
+    {
+      "id": 13013,
+      "name": "Eagle Trailers LLC",
+      "slug": "eagle-trailers-llc"
+    },
+    {
+      "id": 17125,
+      "name": "Eagle Trailers Inc",
+      "slug": "eagle-trailers-inc"
+    },
+    {
+      "id": 21444,
+      "name": "American Eagle",
+      "slug": "american-eagle"
+    },
+    {
+      "id": 22101,
+      "name": "Eagle Trailers Mfg",
+      "slug": "eagle-trailers-mfg"
+    },
+    {
+      "id": 29477,
+      "name": "Fearless Eagle Trailers",
+      "slug": "fearless-eagle-trailers"
+    },
+    {
+      "id": 37553,
+      "name": "Twin Eagle Trailers",
+      "slug": "twin-eagle-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7584,
+  "name": "DMC FIVE STAR TRAILERS",
+  "slug": "dmc-five-star-trailers",
+  "logo": "logos/dmc-five-star-trailers.svg",
+  "models": [
+    {
+      "id": 20525,
+      "name": "DMC Five Star Trailers",
+      "slug": "dmc-five-star-trailers"
+    }
+  ]
+}

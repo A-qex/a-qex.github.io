@@ -1,0 +1,13 @@
+{
+  "id": 1642,
+  "name": "OAK CREEK HOMES",
+  "slug": "oak-creek-homes",
+  "logo": "logos/oak-creek-homes.svg",
+  "models": [
+    {
+      "id": 5064,
+      "name": "Oak Creek Homes",
+      "slug": "oak-creek-homes"
+    }
+  ]
+}

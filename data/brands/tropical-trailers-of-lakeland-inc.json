@@ -1,0 +1,13 @@
+{
+  "id": 8059,
+  "name": "TROPICAL TRAILERS OF LAKELAND, INC",
+  "slug": "tropical-trailers-of-lakeland-inc",
+  "logo": "logos/tropical-trailers-of-lakeland-inc.svg",
+  "models": [
+    {
+      "id": 21520,
+      "name": "Tropical Trailers",
+      "slug": "tropical-trailers"
+    }
+  ]
+}

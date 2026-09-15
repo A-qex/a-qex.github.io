@@ -1,0 +1,13 @@
+{
+  "id": 7770,
+  "name": "A & B INDUSTRIES",
+  "slug": "a-b-industries",
+  "logo": "logos/a-b-industries.svg",
+  "models": [
+    {
+      "id": 20830,
+      "name": "A & B INDUSTRIES TRAILER",
+      "slug": "a-b-industries-trailer"
+    }
+  ]
+}

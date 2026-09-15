@@ -1,0 +1,173 @@
+{
+  "id": 3814,
+  "name": "ZERO MOTORCYCLES",
+  "slug": "zero-motorcycles",
+  "logo": "logos/zero-motorcycles.svg",
+  "models": [
+    {
+      "id": 13378,
+      "name": "S",
+      "slug": "s"
+    },
+    {
+      "id": 13379,
+      "name": "S/SP",
+      "slug": "s-sp"
+    },
+    {
+      "id": 13381,
+      "name": "DS/DSP",
+      "slug": "ds-dsp"
+    },
+    {
+      "id": 13384,
+      "name": "FXP/FXRP",
+      "slug": "fxp-fxrp"
+    },
+    {
+      "id": 13385,
+      "name": "MX/MMX",
+      "slug": "mx-mmx"
+    },
+    {
+      "id": 13386,
+      "name": "FX/FXR",
+      "slug": "fx-fxr"
+    },
+    {
+      "id": 13388,
+      "name": "DS & DS Police",
+      "slug": "ds-ds-police"
+    },
+    {
+      "id": 13391,
+      "name": "XU",
+      "slug": "xu"
+    },
+    {
+      "id": 13393,
+      "name": "FXP",
+      "slug": "fxp"
+    },
+    {
+      "id": 13394,
+      "name": "DS",
+      "slug": "ds"
+    },
+    {
+      "id": 13395,
+      "name": "FX",
+      "slug": "fx"
+    },
+    {
+      "id": 13396,
+      "name": "XU-M",
+      "slug": "xu-m"
+    },
+    {
+      "id": 13397,
+      "name": "XD",
+      "slug": "xd"
+    },
+    {
+      "id": 13398,
+      "name": "MXD",
+      "slug": "mxd"
+    },
+    {
+      "id": 13399,
+      "name": "XU-LSM",
+      "slug": "xu-lsm"
+    },
+    {
+      "id": 13401,
+      "name": "X",
+      "slug": "x"
+    },
+    {
+      "id": 14714,
+      "name": "SR",
+      "slug": "sr"
+    },
+    {
+      "id": 25860,
+      "name": "SR/F",
+      "slug": "sr-f"
+    },
+    {
+      "id": 26455,
+      "name": "DSR Black Forest",
+      "slug": "dsr-black-forest"
+    },
+    {
+      "id": 28968,
+      "name": "S, SR",
+      "slug": "s-sr"
+    },
+    {
+      "id": 28969,
+      "name": "DS, DSP, DSR, DSRP",
+      "slug": "ds-dsp-dsr-dsrp"
+    },
+    {
+      "id": 28970,
+      "name": "FX, FXS, FXP",
+      "slug": "fx-fxs-fxp"
+    },
+    {
+      "id": 28971,
+      "name": "FXE",
+      "slug": "fxe"
+    },
+    {
+      "id": 30119,
+      "name": "SR/S",
+      "slug": "sr-s"
+    },
+    {
+      "id": 30582,
+      "name": "S, SR, SP, SRP",
+      "slug": "s-sr-sp-srp"
+    },
+    {
+      "id": 30583,
+      "name": "FX, FXR, FXS, FXSR",
+      "slug": "fx-fxr-fxs-fxsr"
+    },
+    {
+      "id": 30898,
+      "name": "DSR/X",
+      "slug": "dsr-x"
+    },
+    {
+      "id": 31232,
+      "name": "S, SR, SRP",
+      "slug": "s-sr-srp"
+    },
+    {
+      "id": 31234,
+      "name": "S, SR, SP",
+      "slug": "s-sr-sp"
+    },
+    {
+      "id": 32530,
+      "name": "DSR",
+      "slug": "dsr"
+    },
+    {
+      "id": 32531,
+      "name": "FX, FXS",
+      "slug": "fx-fxs"
+    },
+    {
+      "id": 36481,
+      "name": "XE",
+      "slug": "xe"
+    },
+    {
+      "id": 36482,
+      "name": "XB",
+      "slug": "xb"
+    }
+  ]
+}

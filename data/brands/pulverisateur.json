@@ -1,0 +1,13 @@
+{
+  "id": 2572,
+  "name": "PULVERISATEUR",
+  "slug": "pulverisateur",
+  "logo": "logos/pulverisateur.svg",
+  "models": [
+    {
+      "id": 6401,
+      "name": "Pulverisateur",
+      "slug": "pulverisateur"
+    }
+  ]
+}

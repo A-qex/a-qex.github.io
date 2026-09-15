@@ -1,0 +1,13 @@
+{
+  "id": 2597,
+  "name": "PAUL YAFFE ORIGINALS",
+  "slug": "paul-yaffe-originals",
+  "logo": "logos/paul-yaffe-originals.svg",
+  "models": [
+    {
+      "id": 6434,
+      "name": "Paul Yaffe Original",
+      "slug": "paul-yaffe-original"
+    }
+  ]
+}

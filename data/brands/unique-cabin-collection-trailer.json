@@ -1,0 +1,13 @@
+{
+  "id": 12096,
+  "name": "UNIQUE CABIN COLLECTION TRAILER",
+  "slug": "unique-cabin-collection-trailer",
+  "logo": "logos/unique-cabin-collection-trailer.svg",
+  "models": [
+    {
+      "id": 31448,
+      "name": "Unique Cabin Collection Trailer",
+      "slug": "unique-cabin-collection-trailer"
+    }
+  ]
+}

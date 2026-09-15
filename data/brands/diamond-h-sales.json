@@ -1,0 +1,13 @@
+{
+  "id": 7000,
+  "name": "DIAMOND H SALES",
+  "slug": "diamond-h-sales",
+  "logo": "logos/diamond-h-sales.svg",
+  "models": [
+    {
+      "id": 18622,
+      "name": "DIAMOND H SALES",
+      "slug": "diamond-h-sales"
+    }
+  ]
+}

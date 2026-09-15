@@ -1,0 +1,13 @@
+{
+  "id": 8010,
+  "name": "WESTINGHOUSE CORPORATION",
+  "slug": "westinghouse-corporation",
+  "logo": "logos/westinghouse-corporation.svg",
+  "models": [
+    {
+      "id": 21442,
+      "name": "E-Wheel",
+      "slug": "e-wheel"
+    }
+  ]
+}

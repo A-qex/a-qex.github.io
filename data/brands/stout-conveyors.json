@@ -1,0 +1,13 @@
+{
+  "id": 10483,
+  "name": "STOUT CONVEYORS",
+  "slug": "stout-conveyors",
+  "logo": "logos/stout-conveyors.svg",
+  "models": [
+    {
+      "id": 27600,
+      "name": "TC-50",
+      "slug": "tc-50"
+    }
+  ]
+}

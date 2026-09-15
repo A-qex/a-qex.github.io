@@ -1,0 +1,23 @@
+{
+  "id": 10359,
+  "name": "PILOT VIEW GOLF CARTS",
+  "slug": "pilot-view-golf-carts",
+  "logo": "logos/pilot-view-golf-carts.svg",
+  "models": [
+    {
+      "id": 27365,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 27366,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 27367,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

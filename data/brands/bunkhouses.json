@@ -1,0 +1,13 @@
+{
+  "id": 9562,
+  "name": "BUNKHOUSES",
+  "slug": "bunkhouses",
+  "logo": "logos/bunkhouses.svg",
+  "models": [
+    {
+      "id": 23869,
+      "name": "Bunkhouses",
+      "slug": "bunkhouses"
+    }
+  ]
+}

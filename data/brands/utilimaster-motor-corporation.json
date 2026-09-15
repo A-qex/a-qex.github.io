@@ -1,0 +1,18 @@
+{
+  "id": 5780,
+  "name": "UTILIMASTER MOTOR CORPORATION",
+  "slug": "utilimaster-motor-corporation",
+  "logo": "logos/utilimaster-motor-corporation.svg",
+  "models": [
+    {
+      "id": 15136,
+      "name": "Aeromate",
+      "slug": "aeromate"
+    },
+    {
+      "id": 28954,
+      "name": "Chassis Only",
+      "slug": "chassis-only"
+    }
+  ]
+}

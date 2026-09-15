@@ -1,0 +1,13 @@
+{
+  "id": 13849,
+  "name": "ESSENTIAL HOMES",
+  "slug": "essential-homes",
+  "logo": "logos/essential-homes.svg",
+  "models": [
+    {
+      "id": 37192,
+      "name": "Essential Homes",
+      "slug": "essential-homes"
+    }
+  ]
+}

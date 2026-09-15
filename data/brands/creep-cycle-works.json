@@ -1,0 +1,13 @@
+{
+  "id": 633,
+  "name": "CREEP CYCLE WORKS",
+  "slug": "creep-cycle-works",
+  "logo": "logos/creep-cycle-works.svg",
+  "models": [
+    {
+      "id": 27038,
+      "name": "Creep Cycle Works",
+      "slug": "creep-cycle-works"
+    }
+  ]
+}

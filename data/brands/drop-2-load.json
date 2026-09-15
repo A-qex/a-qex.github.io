@@ -1,0 +1,13 @@
+{
+  "id": 12446,
+  "name": "DROP 2 LOAD",
+  "slug": "drop-2-load",
+  "logo": "logos/drop-2-load.svg",
+  "models": [
+    {
+      "id": 32412,
+      "name": "DROP 2 LOAD",
+      "slug": "drop-2-load"
+    }
+  ]
+}

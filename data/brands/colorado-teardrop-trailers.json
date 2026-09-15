@@ -1,0 +1,13 @@
+{
+  "id": 4659,
+  "name": "COLORADO TEARDROP TRAILERS",
+  "slug": "colorado-teardrop-trailers",
+  "logo": "logos/colorado-teardrop-trailers.svg",
+  "models": [
+    {
+      "id": 9916,
+      "name": "Colorado Teardrop Trailers, LLC",
+      "slug": "colorado-teardrop-trailers-llc"
+    }
+  ]
+}

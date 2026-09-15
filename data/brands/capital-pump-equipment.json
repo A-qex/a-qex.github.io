@@ -1,0 +1,13 @@
+{
+  "id": 931,
+  "name": "CAPITAL PUMP & EQUIPMENT",
+  "slug": "capital-pump-equipment",
+  "logo": "logos/capital-pump-equipment.svg",
+  "models": [
+    {
+      "id": 4128,
+      "name": "Capital Pump & Equipment",
+      "slug": "capital-pump-equipment"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 687,
+  "name": "AMERICAN METAL FABRICATION",
+  "slug": "american-metal-fabrication",
+  "logo": "logos/american-metal-fabrication.svg",
+  "models": [
+    {
+      "id": 3810,
+      "name": "American Metal Fabrication",
+      "slug": "american-metal-fabrication"
+    }
+  ]
+}

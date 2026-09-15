@@ -1,0 +1,13 @@
+{
+  "id": 12009,
+  "name": "RCM MANUFACTURING",
+  "slug": "rcm-manufacturing",
+  "logo": "logos/rcm-manufacturing.svg",
+  "models": [
+    {
+      "id": 31122,
+      "name": "RCM MANUFACTURING",
+      "slug": "rcm-manufacturing"
+    }
+  ]
+}

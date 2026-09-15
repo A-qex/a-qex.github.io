@@ -1,0 +1,18 @@
+{
+  "id": 10494,
+  "name": "DECATUR ELECTRONICS",
+  "slug": "decatur-electronics",
+  "logo": "logos/decatur-electronics.svg",
+  "models": [
+    {
+      "id": 27617,
+      "name": "Decatur Electronics",
+      "slug": "decatur-electronics"
+    },
+    {
+      "id": 32589,
+      "name": "DECATUR ELECTRONICS, LLC",
+      "slug": "decatur-electronics-llc"
+    }
+  ]
+}

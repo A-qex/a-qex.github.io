@@ -1,0 +1,63 @@
+{
+  "id": 8330,
+  "name": "WESTERN LIDO",
+  "slug": "western-lido",
+  "logo": "logos/western-lido.svg",
+  "models": [
+    {
+      "id": 22144,
+      "name": "Elegante I",
+      "slug": "elegante-i"
+    },
+    {
+      "id": 22145,
+      "name": "Elegante II",
+      "slug": "elegante-ii"
+    },
+    {
+      "id": 22146,
+      "name": "Elegante Limo",
+      "slug": "elegante-limo"
+    },
+    {
+      "id": 22147,
+      "name": "100 LST",
+      "slug": "100-lst"
+    },
+    {
+      "id": 22148,
+      "name": "300 LST",
+      "slug": "300-lst"
+    },
+    {
+      "id": 22149,
+      "name": "200GUAM",
+      "slug": "200guam"
+    },
+    {
+      "id": 22150,
+      "name": "100 SEBRING",
+      "slug": "100-sebring"
+    },
+    {
+      "id": 22151,
+      "name": "200 SEBRING",
+      "slug": "200-sebring"
+    },
+    {
+      "id": 22152,
+      "name": "400 MODEL",
+      "slug": "400-model"
+    },
+    {
+      "id": 22153,
+      "name": "400-4 MODEL",
+      "slug": "400-4-model"
+    },
+    {
+      "id": 22154,
+      "name": "400 FLAT",
+      "slug": "400-flat"
+    }
+  ]
+}

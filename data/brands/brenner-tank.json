@@ -1,0 +1,13 @@
+{
+  "id": 1590,
+  "name": "BRENNER TANK",
+  "slug": "brenner-tank",
+  "logo": "logos/brenner-tank.svg",
+  "models": [
+    {
+      "id": 5687,
+      "name": "Brenner Tank",
+      "slug": "brenner-tank"
+    }
+  ]
+}

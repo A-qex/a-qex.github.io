@@ -1,0 +1,13 @@
+{
+  "id": 3414,
+  "name": "STOUGHTON TRAILERS",
+  "slug": "stoughton-trailers",
+  "logo": "logos/stoughton-trailers.svg",
+  "models": [
+    {
+      "id": 7701,
+      "name": "Stoughton Trailers",
+      "slug": "stoughton-trailers"
+    }
+  ]
+}

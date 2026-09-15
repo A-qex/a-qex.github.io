@@ -1,0 +1,13 @@
+{
+  "id": 11470,
+  "name": "ENDLESS HIGHWAYS",
+  "slug": "endless-highways",
+  "logo": "logos/endless-highways.svg",
+  "models": [
+    {
+      "id": 29680,
+      "name": "Endless Highways",
+      "slug": "endless-highways"
+    }
+  ]
+}

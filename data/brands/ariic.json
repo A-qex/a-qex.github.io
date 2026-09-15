@@ -1,0 +1,113 @@
+{
+  "id": 13335,
+  "name": "ARIIC",
+  "slug": "ariic",
+  "logo": "logos/ariic.svg",
+  "models": [
+    {
+      "id": 35353,
+      "name": "Gemma50",
+      "slug": "gemma50"
+    },
+    {
+      "id": 35354,
+      "name": "GW 50",
+      "slug": "gw-50"
+    },
+    {
+      "id": 35355,
+      "name": "MIMI 50",
+      "slug": "mimi-50"
+    },
+    {
+      "id": 35356,
+      "name": "TANK-150",
+      "slug": "tank-150"
+    },
+    {
+      "id": 35357,
+      "name": "ADV150",
+      "slug": "adv150"
+    },
+    {
+      "id": 35358,
+      "name": "TANK-170",
+      "slug": "tank-170"
+    },
+    {
+      "id": 35359,
+      "name": "ADV170",
+      "slug": "adv170"
+    },
+    {
+      "id": 35361,
+      "name": "JAX170",
+      "slug": "jax170"
+    },
+    {
+      "id": 38043,
+      "name": "Julio 50",
+      "slug": "julio-50"
+    },
+    {
+      "id": 38044,
+      "name": "R2",
+      "slug": "r2"
+    },
+    {
+      "id": 38045,
+      "name": "Eon 50",
+      "slug": "eon-50"
+    },
+    {
+      "id": 38046,
+      "name": "Warrior200",
+      "slug": "warrior200"
+    },
+    {
+      "id": 38047,
+      "name": "Draka",
+      "slug": "draka"
+    },
+    {
+      "id": 38048,
+      "name": "Shdw200",
+      "slug": "shdw200"
+    },
+    {
+      "id": 38049,
+      "name": "Touch",
+      "slug": "touch"
+    },
+    {
+      "id": 38050,
+      "name": "CTride",
+      "slug": "ctride"
+    },
+    {
+      "id": 38051,
+      "name": "Actor",
+      "slug": "actor"
+    },
+    {
+      "id": 38052,
+      "name": "New Jax",
+      "slug": "new-jax"
+    },
+    {
+      "id": 38053,
+      "name": "Clash",
+      "slug": "clash"
+    },
+    {
+      "id": 38554,
+      "name": "Fiora50",
+      "slug": "fiora50"
+    },
+    {
+      "id": 38555,
+      "name": "Lemonia",
+      "slug": "lemonia"
+    }
+  ]
+}

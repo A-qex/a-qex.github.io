@@ -1,0 +1,13 @@
+{
+  "id": 4323,
+  "name": "NOVAK CUSTOM MOTORCYCLE",
+  "slug": "novak-custom-motorcycle",
+  "logo": "logos/novak-custom-motorcycle.svg",
+  "models": [
+    {
+      "id": 9124,
+      "name": "Novak Custom Motorcycle",
+      "slug": "novak-custom-motorcycle"
+    }
+  ]
+}

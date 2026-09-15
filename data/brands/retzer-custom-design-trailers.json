@@ -1,0 +1,13 @@
+{
+  "id": 6314,
+  "name": "RETZER CUSTOM DESIGN TRAILERS",
+  "slug": "retzer-custom-design-trailers",
+  "logo": "logos/retzer-custom-design-trailers.svg",
+  "models": [
+    {
+      "id": 17533,
+      "name": "Retzer Custom Design Trailers",
+      "slug": "retzer-custom-design-trailers"
+    }
+  ]
+}

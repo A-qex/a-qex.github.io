@@ -1,0 +1,13 @@
+{
+  "id": 1083,
+  "name": "BATTLE WAGON TRAILERS",
+  "slug": "battle-wagon-trailers",
+  "logo": "logos/battle-wagon-trailers.svg",
+  "models": [
+    {
+      "id": 4363,
+      "name": "Battle Wagon Trailers",
+      "slug": "battle-wagon-trailers"
+    }
+  ]
+}

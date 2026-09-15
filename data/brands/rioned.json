@@ -1,0 +1,18 @@
+{
+  "id": 7143,
+  "name": "RIONED",
+  "slug": "rioned",
+  "logo": "logos/rioned.svg",
+  "models": [
+    {
+      "id": 19001,
+      "name": "HP50 ( Spartan 737 )",
+      "slug": "hp50-spartan-737"
+    },
+    {
+      "id": 19002,
+      "name": "HP55 ( Spartan 787)",
+      "slug": "hp55-spartan-787"
+    }
+  ]
+}

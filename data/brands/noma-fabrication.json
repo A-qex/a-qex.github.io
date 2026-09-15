@@ -1,0 +1,13 @@
+{
+  "id": 12381,
+  "name": "NOMA FABRICATION",
+  "slug": "noma-fabrication",
+  "logo": "logos/noma-fabrication.svg",
+  "models": [
+    {
+      "id": 6180,
+      "name": "Noma Fabrication",
+      "slug": "noma-fabrication"
+    }
+  ]
+}

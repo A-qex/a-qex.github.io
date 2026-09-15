@@ -1,0 +1,43 @@
+{
+  "id": 8014,
+  "name": "BOHNERT WELDING",
+  "slug": "bohnert-welding",
+  "logo": "logos/bohnert-welding.svg",
+  "models": [
+    {
+      "id": 21452,
+      "name": "Car Trailers",
+      "slug": "car-trailers"
+    },
+    {
+      "id": 21453,
+      "name": "Enclosed Cargo",
+      "slug": "enclosed-cargo"
+    },
+    {
+      "id": 21454,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 21455,
+      "name": "Gooseneck",
+      "slug": "gooseneck"
+    },
+    {
+      "id": 21456,
+      "name": "Machinery",
+      "slug": "machinery"
+    },
+    {
+      "id": 21457,
+      "name": "Stock Trailer",
+      "slug": "stock-trailer"
+    },
+    {
+      "id": 21458,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10530,
+  "name": "POWER LINE CARGO LLC",
+  "slug": "power-line-cargo-llc",
+  "logo": "logos/power-line-cargo-llc.svg",
+  "models": [
+    {
+      "id": 27683,
+      "name": "POWER LINE CARGO LLC",
+      "slug": "power-line-cargo-llc"
+    }
+  ]
+}

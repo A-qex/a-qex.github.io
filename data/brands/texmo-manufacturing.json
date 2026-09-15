@@ -1,0 +1,13 @@
+{
+  "id": 3304,
+  "name": "TEXMO MANUFACTURING",
+  "slug": "texmo-manufacturing",
+  "logo": "logos/texmo-manufacturing.svg",
+  "models": [
+    {
+      "id": 7454,
+      "name": "Texmo Manufacturing",
+      "slug": "texmo-manufacturing"
+    }
+  ]
+}

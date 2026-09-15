@@ -1,0 +1,13 @@
+{
+  "id": 8846,
+  "name": "T&A DOUBLE TILT TRAILERS",
+  "slug": "t-a-double-tilt-trailers",
+  "logo": "logos/t-a-double-tilt-trailers.svg",
+  "models": [
+    {
+      "id": 22950,
+      "name": "T&A Double Tilt Trailers",
+      "slug": "t-a-double-tilt-trailers"
+    }
+  ]
+}

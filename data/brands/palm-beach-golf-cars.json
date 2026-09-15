@@ -1,0 +1,18 @@
+{
+  "id": 2599,
+  "name": "PALM BEACH GOLF CARS",
+  "slug": "palm-beach-golf-cars",
+  "logo": "logos/palm-beach-golf-cars.svg",
+  "models": [
+    {
+      "id": 6439,
+      "name": "Drive",
+      "slug": "drive"
+    },
+    {
+      "id": 6440,
+      "name": "Ultima",
+      "slug": "ultima"
+    }
+  ]
+}

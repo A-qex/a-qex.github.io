@@ -1,0 +1,43 @@
+{
+  "id": 13286,
+  "name": "PARKER",
+  "slug": "parker",
+  "logo": "logos/parker.svg",
+  "models": [
+    {
+      "id": 6390,
+      "name": "Parker Brothers Chopper",
+      "slug": "parker-brothers-chopper"
+    },
+    {
+      "id": 6394,
+      "name": "Parker Trailers",
+      "slug": "parker-trailers"
+    },
+    {
+      "id": 6397,
+      "name": "Parker Utility Trailer",
+      "slug": "parker-utility-trailer"
+    },
+    {
+      "id": 21049,
+      "name": "Duca",
+      "slug": "duca"
+    },
+    {
+      "id": 21620,
+      "name": "Grimes-Parker IND Inc.",
+      "slug": "grimes-parker-ind-inc"
+    },
+    {
+      "id": 32013,
+      "name": "Parker County Trailer Co.",
+      "slug": "parker-county-trailer-co"
+    },
+    {
+      "id": 35249,
+      "name": "PARKER",
+      "slug": "parker"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4668,
+  "name": "COMMODORE TRAILERS",
+  "slug": "commodore-trailers",
+  "logo": "logos/commodore-trailers.svg",
+  "models": [
+    {
+      "id": 9924,
+      "name": "Commodore Trailers LLC",
+      "slug": "commodore-trailers-llc"
+    }
+  ]
+}

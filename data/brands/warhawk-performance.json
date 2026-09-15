@@ -1,0 +1,18 @@
+{
+  "id": 3540,
+  "name": "WARHAWK PERFORMANCE",
+  "slug": "warhawk-performance",
+  "logo": "logos/warhawk-performance.svg",
+  "models": [
+    {
+      "id": 7878,
+      "name": "Willys Pickup",
+      "slug": "willys-pickup"
+    },
+    {
+      "id": 27142,
+      "name": "Willys Coupe",
+      "slug": "willys-coupe"
+    }
+  ]
+}

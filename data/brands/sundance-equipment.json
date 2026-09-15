@@ -1,0 +1,13 @@
+{
+  "id": 3091,
+  "name": "SUNDANCE EQUIPMENT",
+  "slug": "sundance-equipment",
+  "logo": "logos/sundance-equipment.svg",
+  "models": [
+    {
+      "id": 7116,
+      "name": "Sundance Equipment",
+      "slug": "sundance-equipment"
+    }
+  ]
+}

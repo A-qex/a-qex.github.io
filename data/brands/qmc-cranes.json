@@ -1,0 +1,13 @@
+{
+  "id": 10111,
+  "name": "QMC CRANES",
+  "slug": "qmc-cranes",
+  "logo": "logos/qmc-cranes.svg",
+  "models": [
+    {
+      "id": 26149,
+      "name": "QMC Cranes",
+      "slug": "qmc-cranes"
+    }
+  ]
+}

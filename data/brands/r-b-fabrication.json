@@ -1,0 +1,13 @@
+{
+  "id": 8662,
+  "name": "R&B FABRICATION",
+  "slug": "r-b-fabrication",
+  "logo": "logos/r-b-fabrication.svg",
+  "models": [
+    {
+      "id": 22713,
+      "name": "R&B Fabrication",
+      "slug": "r-b-fabrication"
+    }
+  ]
+}

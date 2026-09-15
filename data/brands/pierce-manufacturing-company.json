@@ -1,0 +1,13 @@
+{
+  "id": 4260,
+  "name": "PIERCE MANUFACTURING COMPANY",
+  "slug": "pierce-manufacturing-company",
+  "logo": "logos/pierce-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 9041,
+      "name": "Pierce Manufacturing",
+      "slug": "pierce-manufacturing"
+    }
+  ]
+}

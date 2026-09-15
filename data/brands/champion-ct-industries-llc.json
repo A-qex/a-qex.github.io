@@ -1,0 +1,13 @@
+{
+  "id": 11868,
+  "name": "CHAMPION (CT INDUSTRIES LLC)",
+  "slug": "champion-ct-industries-llc",
+  "logo": "logos/champion-ct-industries-llc.svg",
+  "models": [
+    {
+      "id": 30626,
+      "name": "Champion",
+      "slug": "champion"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1457,
+  "name": "BOBBY'S RULE",
+  "slug": "bobby-s-rule",
+  "logo": "logos/bobby-s-rule.svg",
+  "models": [
+    {
+      "id": 5668,
+      "name": "Bobby's Rule",
+      "slug": "bobby-s-rule"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7991,
+  "name": "QUALITY TRAILER & RV'S",
+  "slug": "quality-trailer-rv-s",
+  "logo": "logos/quality-trailer-rv-s.svg",
+  "models": [
+    {
+      "id": 21386,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    }
+  ]
+}

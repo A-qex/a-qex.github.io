@@ -1,0 +1,13 @@
+{
+  "id": 12489,
+  "name": "USMC",
+  "slug": "usmc",
+  "logo": "logos/usmc.svg",
+  "models": [
+    {
+      "id": 32585,
+      "name": "USMC",
+      "slug": "usmc"
+    }
+  ]
+}

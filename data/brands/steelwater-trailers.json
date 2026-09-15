@@ -1,0 +1,13 @@
+{
+  "id": 11042,
+  "name": "STEELWATER TRAILERS",
+  "slug": "steelwater-trailers",
+  "logo": "logos/steelwater-trailers.svg",
+  "models": [
+    {
+      "id": 28825,
+      "name": "STEELWATER TRAILERS",
+      "slug": "steelwater-trailers"
+    }
+  ]
+}

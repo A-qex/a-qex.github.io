@@ -1,0 +1,23 @@
+{
+  "id": 13550,
+  "name": "ROAM",
+  "slug": "roam",
+  "logo": "logos/roam.svg",
+  "models": [
+    {
+      "id": 2832,
+      "name": "Land Roamer",
+      "slug": "land-roamer"
+    },
+    {
+      "id": 23455,
+      "name": "Roamer Corporation",
+      "slug": "roamer-corporation"
+    },
+    {
+      "id": 36082,
+      "name": "Roam",
+      "slug": "roam"
+    }
+  ]
+}

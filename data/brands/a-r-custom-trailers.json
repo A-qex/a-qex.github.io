@@ -1,0 +1,13 @@
+{
+  "id": 9158,
+  "name": "A & R CUSTOM TRAILERS",
+  "slug": "a-r-custom-trailers",
+  "logo": "logos/a-r-custom-trailers.svg",
+  "models": [
+    {
+      "id": 23392,
+      "name": "A & R Custom Trailers",
+      "slug": "a-r-custom-trailers"
+    }
+  ]
+}

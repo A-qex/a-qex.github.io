@@ -1,0 +1,13 @@
+{
+  "id": 13946,
+  "name": "RITE-WAY",
+  "slug": "rite-way",
+  "logo": "logos/rite-way.svg",
+  "models": [
+    {
+      "id": 37348,
+      "name": "Rite-Way",
+      "slug": "rite-way"
+    }
+  ]
+}

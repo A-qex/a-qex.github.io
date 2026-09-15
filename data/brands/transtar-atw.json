@@ -1,0 +1,13 @@
+{
+  "id": 5449,
+  "name": "TRANSTAR ATW",
+  "slug": "transtar-atw",
+  "logo": "logos/transtar-atw.svg",
+  "models": [
+    {
+      "id": 14172,
+      "name": "Transtar Trailers",
+      "slug": "transtar-trailers"
+    }
+  ]
+}

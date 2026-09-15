@@ -1,0 +1,13 @@
+{
+  "id": 1141,
+  "name": "EM TRANSFER",
+  "slug": "em-transfer",
+  "logo": "logos/em-transfer.svg",
+  "models": [
+    {
+      "id": 4447,
+      "name": "EM Transfer",
+      "slug": "em-transfer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2045,
+  "name": "C-HAWK TRAILERS",
+  "slug": "c-hawk-trailers",
+  "logo": "logos/c-hawk-trailers.svg",
+  "models": [
+    {
+      "id": 5796,
+      "name": "C-Hawk Trailers",
+      "slug": "c-hawk-trailers"
+    }
+  ]
+}

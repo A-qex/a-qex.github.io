@@ -1,0 +1,13 @@
+{
+  "id": 7829,
+  "name": "ZOOK'S WELDING",
+  "slug": "zook-s-welding",
+  "logo": "logos/zook-s-welding.svg",
+  "models": [
+    {
+      "id": 21005,
+      "name": "Zook's Welding Trailer",
+      "slug": "zook-s-welding-trailer"
+    }
+  ]
+}

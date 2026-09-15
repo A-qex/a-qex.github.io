@@ -1,0 +1,13 @@
+{
+  "id": 3228,
+  "name": "RW WELDING",
+  "slug": "rw-welding",
+  "logo": "logos/rw-welding.svg",
+  "models": [
+    {
+      "id": 7362,
+      "name": "RW Welding",
+      "slug": "rw-welding"
+    }
+  ]
+}

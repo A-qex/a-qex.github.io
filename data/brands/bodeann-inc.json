@@ -1,0 +1,13 @@
+{
+  "id": 8125,
+  "name": "BODEANN INC",
+  "slug": "bodeann-inc",
+  "logo": "logos/bodeann-inc.svg",
+  "models": [
+    {
+      "id": 21666,
+      "name": "Bodeann Inc Trailer",
+      "slug": "bodeann-inc-trailer"
+    }
+  ]
+}

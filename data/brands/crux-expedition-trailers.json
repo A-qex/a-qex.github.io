@@ -1,0 +1,13 @@
+{
+  "id": 6415,
+  "name": "CRUX EXPEDITION TRAILERS",
+  "slug": "crux-expedition-trailers",
+  "logo": "logos/crux-expedition-trailers.svg",
+  "models": [
+    {
+      "id": 17671,
+      "name": "CRUX EXPEDITION TRAILERS",
+      "slug": "crux-expedition-trailers"
+    }
+  ]
+}

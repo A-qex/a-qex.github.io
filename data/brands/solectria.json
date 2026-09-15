@@ -1,0 +1,28 @@
+{
+  "id": 4410,
+  "name": "SOLECTRIA",
+  "slug": "solectria",
+  "logo": "logos/solectria.svg",
+  "models": [
+    {
+      "id": 11403,
+      "name": "Sunrise",
+      "slug": "sunrise"
+    },
+    {
+      "id": 11404,
+      "name": "Force",
+      "slug": "force"
+    },
+    {
+      "id": 18415,
+      "name": "Flash",
+      "slug": "flash"
+    },
+    {
+      "id": 18416,
+      "name": "Citivan",
+      "slug": "citivan"
+    }
+  ]
+}

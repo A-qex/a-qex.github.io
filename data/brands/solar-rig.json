@@ -1,0 +1,13 @@
+{
+  "id": 13718,
+  "name": "SOLAR RIG",
+  "slug": "solar-rig",
+  "logo": "logos/solar-rig.svg",
+  "models": [
+    {
+      "id": 36627,
+      "name": "Solar Rig",
+      "slug": "solar-rig"
+    }
+  ]
+}

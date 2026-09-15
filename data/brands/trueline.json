@@ -1,0 +1,13 @@
+{
+  "id": 13120,
+  "name": "TRUELINE",
+  "slug": "trueline",
+  "logo": "logos/trueline.svg",
+  "models": [
+    {
+      "id": 34770,
+      "name": "TRUELINE",
+      "slug": "trueline"
+    }
+  ]
+}

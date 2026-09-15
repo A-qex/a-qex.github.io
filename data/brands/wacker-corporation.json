@@ -1,0 +1,13 @@
+{
+  "id": 6959,
+  "name": "WACKER CORPORATION",
+  "slug": "wacker-corporation",
+  "logo": "logos/wacker-corporation.svg",
+  "models": [
+    {
+      "id": 18529,
+      "name": "WACKER CORPORATION",
+      "slug": "wacker-corporation"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2831,
+  "name": "PITTS TRAILERS",
+  "slug": "pitts-trailers",
+  "logo": "logos/pitts-trailers.svg",
+  "models": [
+    {
+      "id": 6775,
+      "name": "Pitts Trailers",
+      "slug": "pitts-trailers"
+    }
+  ]
+}

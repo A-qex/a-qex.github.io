@@ -1,0 +1,18 @@
+{
+  "id": 11306,
+  "name": "SILVERLIGHT",
+  "slug": "silverlight",
+  "logo": "logos/silverlight.svg",
+  "models": [
+    {
+      "id": 29357,
+      "name": "FSV - Fun Sports Vehicle",
+      "slug": "fsv-fun-sports-vehicle"
+    },
+    {
+      "id": 29358,
+      "name": "FRV - Fun Recreational Vehicle",
+      "slug": "frv-fun-recreational-vehicle"
+    }
+  ]
+}

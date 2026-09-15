@@ -1,0 +1,18 @@
+{
+  "id": 3702,
+  "name": "WOODLAND PARK INC",
+  "slug": "woodland-park-inc",
+  "logo": "logos/woodland-park-inc.svg",
+  "models": [
+    {
+      "id": 8140,
+      "name": "Woodland Park Inc Trailer",
+      "slug": "woodland-park-inc-trailer"
+    },
+    {
+      "id": 20451,
+      "name": "Recreational Vehicle",
+      "slug": "recreational-vehicle"
+    }
+  ]
+}

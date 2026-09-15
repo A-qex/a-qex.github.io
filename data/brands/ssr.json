@@ -1,0 +1,103 @@
+{
+  "id": 3285,
+  "name": "SSR",
+  "slug": "ssr",
+  "logo": "logos/ssr.svg",
+  "models": [
+    {
+      "id": 5617,
+      "name": "Crossroads",
+      "slug": "crossroads"
+    },
+    {
+      "id": 7426,
+      "name": "XF 200",
+      "slug": "xf-200"
+    },
+    {
+      "id": 7427,
+      "name": "XF 250",
+      "slug": "xf-250"
+    },
+    {
+      "id": 11899,
+      "name": "Buccaneer-CL",
+      "slug": "buccaneer-cl"
+    },
+    {
+      "id": 11900,
+      "name": "Buccaneer-CA",
+      "slug": "buccaneer-ca"
+    },
+    {
+      "id": 13541,
+      "name": "Leopard 125",
+      "slug": "leopard-125"
+    },
+    {
+      "id": 13543,
+      "name": "Razkull 125",
+      "slug": "razkull-125"
+    },
+    {
+      "id": 13545,
+      "name": "Cafe Racer 125",
+      "slug": "cafe-racer-125"
+    },
+    {
+      "id": 13547,
+      "name": "Cafe Racer 200",
+      "slug": "cafe-racer-200"
+    },
+    {
+      "id": 13550,
+      "name": "Cafe Racer 250",
+      "slug": "cafe-racer-250"
+    },
+    {
+      "id": 13552,
+      "name": "Patroler 150",
+      "slug": "patroler-150"
+    },
+    {
+      "id": 17836,
+      "name": "Crossroads Manufacturing",
+      "slug": "crossroads-manufacturing"
+    },
+    {
+      "id": 19259,
+      "name": "CLASSIC (Buccaneer from SSR Motorsports)",
+      "slug": "classic-buccaneer-from-ssr-motorsports"
+    },
+    {
+      "id": 19260,
+      "name": "CAFE (Buccaneer from SSR Motorsports)",
+      "slug": "cafe-buccaneer-from-ssr-motorsports"
+    },
+    {
+      "id": 19261,
+      "name": "Buccaneer (Longjia)",
+      "slug": "buccaneer-longjia"
+    },
+    {
+      "id": 23860,
+      "name": "Crossroads Industries",
+      "slug": "crossroads-industries"
+    },
+    {
+      "id": 30651,
+      "name": "Crossroads Quality Distribution",
+      "slug": "crossroads-quality-distribution"
+    },
+    {
+      "id": 33472,
+      "name": "LAZER 6",
+      "slug": "lazer-6"
+    },
+    {
+      "id": 35223,
+      "name": "Al-Assri",
+      "slug": "al-assri"
+    }
+  ]
+}

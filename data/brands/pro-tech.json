@@ -1,0 +1,13 @@
+{
+  "id": 2551,
+  "name": "PRO-TECH",
+  "slug": "pro-tech",
+  "logo": "logos/pro-tech.svg",
+  "models": [
+    {
+      "id": 6383,
+      "name": "Pro-Tech",
+      "slug": "pro-tech"
+    }
+  ]
+}

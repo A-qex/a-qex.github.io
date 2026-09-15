@@ -1,0 +1,73 @@
+{
+  "id": 462,
+  "name": "COUNTRY COACH",
+  "slug": "country-coach",
+  "logo": "logos/country-coach.svg",
+  "models": [
+    {
+      "id": 1783,
+      "name": "Allure",
+      "slug": "allure"
+    },
+    {
+      "id": 1784,
+      "name": "Intrigue",
+      "slug": "intrigue"
+    },
+    {
+      "id": 1785,
+      "name": "Magna",
+      "slug": "magna"
+    },
+    {
+      "id": 1786,
+      "name": "Affinity",
+      "slug": "affinity"
+    },
+    {
+      "id": 1787,
+      "name": "Inspire",
+      "slug": "inspire"
+    },
+    {
+      "id": 3847,
+      "name": "Concept",
+      "slug": "concept"
+    },
+    {
+      "id": 3848,
+      "name": "Islander",
+      "slug": "islander"
+    },
+    {
+      "id": 3849,
+      "name": "Lexa",
+      "slug": "lexa"
+    },
+    {
+      "id": 3850,
+      "name": "LTC Chassis",
+      "slug": "ltc-chassis"
+    },
+    {
+      "id": 3851,
+      "name": "LE Chassis",
+      "slug": "le-chassis"
+    },
+    {
+      "id": 3852,
+      "name": "Tribute",
+      "slug": "tribute"
+    },
+    {
+      "id": 3853,
+      "name": "Rhapsody",
+      "slug": "rhapsody"
+    },
+    {
+      "id": 21116,
+      "name": "Veranda",
+      "slug": "veranda"
+    }
+  ]
+}

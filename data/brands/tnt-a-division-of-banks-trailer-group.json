@@ -1,0 +1,13 @@
+{
+  "id": 8223,
+  "name": "TNT, A DIVISION OF BANKS TRAILER GROUP",
+  "slug": "tnt-a-division-of-banks-trailer-group",
+  "logo": "logos/tnt-a-division-of-banks-trailer-group.svg",
+  "models": [
+    {
+      "id": 21902,
+      "name": "TNT, A Division of Banks Trailer Group",
+      "slug": "tnt-a-division-of-banks-trailer-group"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3375,
+  "name": "VERTICAL REALITY",
+  "slug": "vertical-reality",
+  "logo": "logos/vertical-reality.svg",
+  "models": [
+    {
+      "id": 7634,
+      "name": "Vertical Reality",
+      "slug": "vertical-reality"
+    }
+  ]
+}

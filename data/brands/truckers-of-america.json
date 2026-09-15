@@ -1,0 +1,13 @@
+{
+  "id": 12403,
+  "name": "TRUCKERS OF AMERICA",
+  "slug": "truckers-of-america",
+  "logo": "logos/truckers-of-america.svg",
+  "models": [
+    {
+      "id": 32345,
+      "name": "TRUCKERS OF AMERICA",
+      "slug": "truckers-of-america"
+    }
+  ]
+}

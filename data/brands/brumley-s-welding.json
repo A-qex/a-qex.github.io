@@ -1,0 +1,13 @@
+{
+  "id": 4741,
+  "name": "BRUMLEY'S WELDING",
+  "slug": "brumley-s-welding",
+  "logo": "logos/brumley-s-welding.svg",
+  "models": [
+    {
+      "id": 10005,
+      "name": "Brumley's Welding LLC",
+      "slug": "brumley-s-welding-llc"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 6687,
+  "name": "ARROWHEAD",
+  "slug": "arrowhead",
+  "logo": "logos/arrowhead.svg",
+  "models": [
+    {
+      "id": 18092,
+      "name": "ARROWHEAD",
+      "slug": "arrowhead"
+    },
+    {
+      "id": 22746,
+      "name": "Arrowhead Trailer Mfg., Inc.",
+      "slug": "arrowhead-trailer-mfg-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1306,
+  "name": "ALFRED INDUSTRIES",
+  "slug": "alfred-industries",
+  "logo": "logos/alfred-industries.svg",
+  "models": [
+    {
+      "id": 4654,
+      "name": "Alfred Industries",
+      "slug": "alfred-industries"
+    }
+  ]
+}

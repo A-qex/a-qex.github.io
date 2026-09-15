@@ -1,0 +1,13 @@
+{
+  "id": 6048,
+  "name": "BAJA STEEL INC",
+  "slug": "baja-steel-inc",
+  "logo": "logos/baja-steel-inc.svg",
+  "models": [
+    {
+      "id": 15826,
+      "name": "Baja Steel Inc",
+      "slug": "baja-steel-inc"
+    }
+  ]
+}

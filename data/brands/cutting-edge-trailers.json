@@ -1,0 +1,13 @@
+{
+  "id": 12039,
+  "name": "CUTTING EDGE TRAILERS",
+  "slug": "cutting-edge-trailers",
+  "logo": "logos/cutting-edge-trailers.svg",
+  "models": [
+    {
+      "id": 31183,
+      "name": "Cutting Edge Trailers",
+      "slug": "cutting-edge-trailers"
+    }
+  ]
+}

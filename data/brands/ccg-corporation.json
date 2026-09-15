@@ -1,0 +1,13 @@
+{
+  "id": 7821,
+  "name": "CCG CORPORATION",
+  "slug": "ccg-corporation",
+  "logo": "logos/ccg-corporation.svg",
+  "models": [
+    {
+      "id": 20994,
+      "name": "CCG Corporation Trailer",
+      "slug": "ccg-corporation-trailer"
+    }
+  ]
+}

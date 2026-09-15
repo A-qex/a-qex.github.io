@@ -1,0 +1,73 @@
+{
+  "id": 770,
+  "name": "AC CUSTOMS",
+  "slug": "ac-customs",
+  "logo": "logos/ac-customs.svg",
+  "models": [
+    {
+      "id": 3991,
+      "name": "Redwing",
+      "slug": "redwing"
+    },
+    {
+      "id": 18441,
+      "name": "Model A",
+      "slug": "model-a"
+    },
+    {
+      "id": 18442,
+      "name": "Model B",
+      "slug": "model-b"
+    },
+    {
+      "id": 18443,
+      "name": "Model C",
+      "slug": "model-c"
+    },
+    {
+      "id": 18444,
+      "name": "Model D",
+      "slug": "model-d"
+    },
+    {
+      "id": 18445,
+      "name": "Model E",
+      "slug": "model-e"
+    },
+    {
+      "id": 18446,
+      "name": "Model F",
+      "slug": "model-f"
+    },
+    {
+      "id": 18447,
+      "name": "Model G",
+      "slug": "model-g"
+    },
+    {
+      "id": 18448,
+      "name": "Model H",
+      "slug": "model-h"
+    },
+    {
+      "id": 18449,
+      "name": "Model I",
+      "slug": "model-i"
+    },
+    {
+      "id": 18450,
+      "name": "Model J",
+      "slug": "model-j"
+    },
+    {
+      "id": 18451,
+      "name": "Model K",
+      "slug": "model-k"
+    },
+    {
+      "id": 18452,
+      "name": "Model L",
+      "slug": "model-l"
+    }
+  ]
+}

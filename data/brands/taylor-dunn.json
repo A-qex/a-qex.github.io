@@ -1,0 +1,13 @@
+{
+  "id": 3263,
+  "name": "TAYLOR-DUNN",
+  "slug": "taylor-dunn",
+  "logo": "logos/taylor-dunn.svg",
+  "models": [
+    {
+      "id": 7401,
+      "name": "Taylor-Dunn",
+      "slug": "taylor-dunn"
+    }
+  ]
+}

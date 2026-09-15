@@ -1,0 +1,13 @@
+{
+  "id": 11229,
+  "name": "ROSTAM",
+  "slug": "rostam",
+  "logo": "logos/rostam.svg",
+  "models": [
+    {
+      "id": 29244,
+      "name": "Rostam",
+      "slug": "rostam"
+    }
+  ]
+}

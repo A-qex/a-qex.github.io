@@ -1,0 +1,13 @@
+{
+  "id": 13310,
+  "name": "CARMEX",
+  "slug": "carmex",
+  "logo": "logos/carmex.svg",
+  "models": [
+    {
+      "id": 35282,
+      "name": "Carmex",
+      "slug": "carmex"
+    }
+  ]
+}

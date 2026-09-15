@@ -1,0 +1,13 @@
+{
+  "id": 9845,
+  "name": "BTR",
+  "slug": "btr",
+  "logo": "logos/btr.svg",
+  "models": [
+    {
+      "id": 25264,
+      "name": "BTR",
+      "slug": "btr"
+    }
+  ]
+}

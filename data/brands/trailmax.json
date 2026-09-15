@@ -1,0 +1,38 @@
+{
+  "id": 1736,
+  "name": "TRAILMAX",
+  "slug": "trailmax",
+  "logo": "logos/trailmax.svg",
+  "models": [
+    {
+      "id": 5148,
+      "name": "Ramp Trailer",
+      "slug": "ramp-trailer"
+    },
+    {
+      "id": 5149,
+      "name": "Tiltbed Trailer",
+      "slug": "tiltbed-trailer"
+    },
+    {
+      "id": 5150,
+      "name": "Dump Trailer",
+      "slug": "dump-trailer"
+    },
+    {
+      "id": 5151,
+      "name": "Flatbed Trailer",
+      "slug": "flatbed-trailer"
+    },
+    {
+      "id": 28218,
+      "name": "TrailMax",
+      "slug": "trailmax"
+    },
+    {
+      "id": 34278,
+      "name": "TrailMax Trailers",
+      "slug": "trailmax-trailers"
+    }
+  ]
+}

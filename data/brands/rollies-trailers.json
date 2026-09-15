@@ -1,0 +1,13 @@
+{
+  "id": 10139,
+  "name": "ROLLIES TRAILERS",
+  "slug": "rollies-trailers",
+  "logo": "logos/rollies-trailers.svg",
+  "models": [
+    {
+      "id": 26223,
+      "name": "ROLLIES TRAILERS",
+      "slug": "rollies-trailers"
+    }
+  ]
+}

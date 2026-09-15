@@ -1,0 +1,13 @@
+{
+  "id": 7826,
+  "name": "TUFF-E-NUFF MFG",
+  "slug": "tuff-e-nuff-mfg",
+  "logo": "logos/tuff-e-nuff-mfg.svg",
+  "models": [
+    {
+      "id": 20998,
+      "name": "Tuff-E-Nuff Mfg Trailer",
+      "slug": "tuff-e-nuff-mfg-trailer"
+    }
+  ]
+}

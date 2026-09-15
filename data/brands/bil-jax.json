@@ -1,0 +1,13 @@
+{
+  "id": 1170,
+  "name": "BIL-JAX",
+  "slug": "bil-jax",
+  "logo": "logos/bil-jax.svg",
+  "models": [
+    {
+      "id": 5630,
+      "name": "Bil-Jax",
+      "slug": "bil-jax"
+    }
+  ]
+}

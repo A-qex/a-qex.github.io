@@ -1,0 +1,13 @@
+{
+  "id": 800,
+  "name": "BELMONT MACHINE",
+  "slug": "belmont-machine",
+  "logo": "logos/belmont-machine.svg",
+  "models": [
+    {
+      "id": 5602,
+      "name": "Belmont Machine",
+      "slug": "belmont-machine"
+    }
+  ]
+}

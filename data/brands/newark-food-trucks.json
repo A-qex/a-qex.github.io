@@ -1,0 +1,13 @@
+{
+  "id": 10581,
+  "name": "NEWARK FOOD TRUCKS",
+  "slug": "newark-food-trucks",
+  "logo": "logos/newark-food-trucks.svg",
+  "models": [
+    {
+      "id": 27805,
+      "name": "Newark Food Trucks",
+      "slug": "newark-food-trucks"
+    }
+  ]
+}

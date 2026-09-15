@@ -1,0 +1,13 @@
+{
+  "id": 1537,
+  "name": "CHUCKS WAGONS",
+  "slug": "chucks-wagons",
+  "logo": "logos/chucks-wagons.svg",
+  "models": [
+    {
+      "id": 4945,
+      "name": "Chucks Wagons",
+      "slug": "chucks-wagons"
+    }
+  ]
+}

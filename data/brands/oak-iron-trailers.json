@@ -1,0 +1,13 @@
+{
+  "id": 2427,
+  "name": "OAK & IRON TRAILERS",
+  "slug": "oak-iron-trailers",
+  "logo": "logos/oak-iron-trailers.svg",
+  "models": [
+    {
+      "id": 6228,
+      "name": "Oak & Iron Trailerq",
+      "slug": "oak-iron-trailerq"
+    }
+  ]
+}

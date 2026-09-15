@@ -1,0 +1,13 @@
+{
+  "id": 6429,
+  "name": "PROGRESS TANK",
+  "slug": "progress-tank",
+  "logo": "logos/progress-tank.svg",
+  "models": [
+    {
+      "id": 17688,
+      "name": "Progress Tank",
+      "slug": "progress-tank"
+    }
+  ]
+}

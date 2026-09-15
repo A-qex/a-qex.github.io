@@ -1,0 +1,13 @@
+{
+  "id": 5881,
+  "name": "PYRAMID",
+  "slug": "pyramid",
+  "logo": "logos/pyramid.svg",
+  "models": [
+    {
+      "id": 15327,
+      "name": "Pyramid Manufacturing Co. Trailer",
+      "slug": "pyramid-manufacturing-co-trailer"
+    }
+  ]
+}

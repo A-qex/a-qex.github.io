@@ -1,0 +1,13 @@
+{
+  "id": 6577,
+  "name": "VIPER CARGO LLC",
+  "slug": "viper-cargo-llc",
+  "logo": "logos/viper-cargo-llc.svg",
+  "models": [
+    {
+      "id": 17906,
+      "name": "Viper Cargo LLC",
+      "slug": "viper-cargo-llc"
+    }
+  ]
+}

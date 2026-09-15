@@ -1,0 +1,13 @@
+{
+  "id": 3917,
+  "name": "AMERICAN AIRPORT SUPPORT & RESCUE SYSTEMS",
+  "slug": "american-airport-support-rescue-systems",
+  "logo": "logos/american-airport-support-rescue-systems.svg",
+  "models": [
+    {
+      "id": 8547,
+      "name": "American Airport Support & Rescue Systems",
+      "slug": "american-airport-support-rescue-systems"
+    }
+  ]
+}

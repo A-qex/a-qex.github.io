@@ -1,0 +1,13 @@
+{
+  "id": 7520,
+  "name": "TROXELL COMPANY",
+  "slug": "troxell-company",
+  "logo": "logos/troxell-company.svg",
+  "models": [
+    {
+      "id": 20388,
+      "name": "Troxell Company",
+      "slug": "troxell-company"
+    }
+  ]
+}

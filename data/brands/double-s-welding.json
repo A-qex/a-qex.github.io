@@ -1,0 +1,13 @@
+{
+  "id": 6100,
+  "name": "DOUBLE S WELDING",
+  "slug": "double-s-welding",
+  "logo": "logos/double-s-welding.svg",
+  "models": [
+    {
+      "id": 16196,
+      "name": "Double S Welding",
+      "slug": "double-s-welding"
+    }
+  ]
+}

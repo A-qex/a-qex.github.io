@@ -1,0 +1,13 @@
+{
+  "id": 4021,
+  "name": "CUSTOM CYCLE CARRIER",
+  "slug": "custom-cycle-carrier",
+  "logo": "logos/custom-cycle-carrier.svg",
+  "models": [
+    {
+      "id": 8692,
+      "name": "Custom Cycle Carrier",
+      "slug": "custom-cycle-carrier"
+    }
+  ]
+}

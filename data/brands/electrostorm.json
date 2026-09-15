@@ -1,0 +1,28 @@
+{
+  "id": 8377,
+  "name": "ELECTROSTORM",
+  "slug": "electrostorm",
+  "logo": "logos/electrostorm.svg",
+  "models": [
+    {
+      "id": 22250,
+      "name": "Solar Baby",
+      "slug": "solar-baby"
+    },
+    {
+      "id": 22251,
+      "name": "Sense",
+      "slug": "sense"
+    },
+    {
+      "id": 22252,
+      "name": "Sensible",
+      "slug": "sensible"
+    },
+    {
+      "id": 22253,
+      "name": "Road Runner",
+      "slug": "road-runner"
+    }
+  ]
+}

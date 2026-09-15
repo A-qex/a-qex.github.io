@@ -1,0 +1,13 @@
+{
+  "id": 3398,
+  "name": "THERM DYNAMICS MFG",
+  "slug": "therm-dynamics-mfg",
+  "logo": "logos/therm-dynamics-mfg.svg",
+  "models": [
+    {
+      "id": 7689,
+      "name": "Therm Dynamics MFG",
+      "slug": "therm-dynamics-mfg"
+    }
+  ]
+}

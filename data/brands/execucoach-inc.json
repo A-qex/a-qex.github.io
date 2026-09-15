@@ -1,0 +1,13 @@
+{
+  "id": 5545,
+  "name": "EXECUCOACH INC",
+  "slug": "execucoach-inc",
+  "logo": "logos/execucoach-inc.svg",
+  "models": [
+    {
+      "id": 14314,
+      "name": "Execucoach",
+      "slug": "execucoach"
+    }
+  ]
+}

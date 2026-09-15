@@ -1,0 +1,58 @@
+{
+  "id": 8498,
+  "name": "AMERICAN HAWG CHOPPERS INC",
+  "slug": "american-hawg-choppers-inc",
+  "logo": "logos/american-hawg-choppers-inc.svg",
+  "models": [
+    {
+      "id": 22435,
+      "name": "Big Boar",
+      "slug": "big-boar"
+    },
+    {
+      "id": 22436,
+      "name": "Hawg Pounder",
+      "slug": "hawg-pounder"
+    },
+    {
+      "id": 22437,
+      "name": "Razor Back",
+      "slug": "razor-back"
+    },
+    {
+      "id": 22438,
+      "name": "Saddleback Spider",
+      "slug": "saddleback-spider"
+    },
+    {
+      "id": 22439,
+      "name": "Wild Bore",
+      "slug": "wild-bore"
+    },
+    {
+      "id": 22440,
+      "name": "Signature Series",
+      "slug": "signature-series"
+    },
+    {
+      "id": 22528,
+      "name": "Cobra",
+      "slug": "cobra"
+    },
+    {
+      "id": 22529,
+      "name": "Knightmare",
+      "slug": "knightmare"
+    },
+    {
+      "id": 22530,
+      "name": "Recluse",
+      "slug": "recluse"
+    },
+    {
+      "id": 22532,
+      "name": "Boss Hawg",
+      "slug": "boss-hawg"
+    }
+  ]
+}

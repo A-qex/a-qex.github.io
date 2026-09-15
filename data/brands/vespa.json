@@ -1,0 +1,223 @@
+{
+  "id": 12806,
+  "name": "VESPA",
+  "slug": "vespa",
+  "logo": "logos/vespa.svg",
+  "models": [
+    {
+      "id": 6564,
+      "name": "LT 50",
+      "slug": "lt-50"
+    },
+    {
+      "id": 6565,
+      "name": "PX",
+      "slug": "px"
+    },
+    {
+      "id": 6566,
+      "name": "ET 2",
+      "slug": "et-2"
+    },
+    {
+      "id": 6567,
+      "name": "ET 4",
+      "slug": "et-4"
+    },
+    {
+      "id": 6568,
+      "name": "LT 150",
+      "slug": "lt-150"
+    },
+    {
+      "id": 6569,
+      "name": "X-9",
+      "slug": "x-9"
+    },
+    {
+      "id": 6574,
+      "name": "GT 200",
+      "slug": "gt-200"
+    },
+    {
+      "id": 6576,
+      "name": "LX 50",
+      "slug": "lx-50"
+    },
+    {
+      "id": 6577,
+      "name": "FLY 150",
+      "slug": "fly-150"
+    },
+    {
+      "id": 6578,
+      "name": "LX 150",
+      "slug": "lx-150"
+    },
+    {
+      "id": 6579,
+      "name": "GTS 250",
+      "slug": "gts-250"
+    },
+    {
+      "id": 6580,
+      "name": "FLY  50",
+      "slug": "fly-50"
+    },
+    {
+      "id": 27856,
+      "name": "FLY 150 new",
+      "slug": "fly-150-new"
+    },
+    {
+      "id": 27857,
+      "name": "LX / LXV / S 150 ie",
+      "slug": "lx-lxv-s-150-ie"
+    },
+    {
+      "id": 27871,
+      "name": "Primavera / Sprint 50 i-get",
+      "slug": "primavera-sprint-50-i-get"
+    },
+    {
+      "id": 27877,
+      "name": "Primavera / Sprint 50 30 mph i-get",
+      "slug": "primavera-sprint-50-30-mph-i-get"
+    },
+    {
+      "id": 27878,
+      "name": "GTS RST / SEI GIORNI",
+      "slug": "gts-rst-sei-giorni"
+    },
+    {
+      "id": 27881,
+      "name": "Elettrica 30mph",
+      "slug": "elettrica-30mph"
+    },
+    {
+      "id": 27882,
+      "name": "Elettrica X",
+      "slug": "elettrica-x"
+    },
+    {
+      "id": 27883,
+      "name": "Elettrica 45mph",
+      "slug": "elettrica-45mph"
+    },
+    {
+      "id": 28067,
+      "name": "PIAGGIO FLY",
+      "slug": "piaggio-fly"
+    },
+    {
+      "id": 28120,
+      "name": "946",
+      "slug": "946"
+    },
+    {
+      "id": 28156,
+      "name": "Primavera / Sprint 150",
+      "slug": "primavera-sprint-150"
+    },
+    {
+      "id": 28385,
+      "name": "Primavera / Sprint 50",
+      "slug": "primavera-sprint-50"
+    },
+    {
+      "id": 28496,
+      "name": "LT",
+      "slug": "lt"
+    },
+    {
+      "id": 28497,
+      "name": "ET",
+      "slug": "et"
+    },
+    {
+      "id": 28500,
+      "name": "GT",
+      "slug": "gt"
+    },
+    {
+      "id": 28501,
+      "name": "LX",
+      "slug": "lx"
+    },
+    {
+      "id": 28502,
+      "name": "FLY",
+      "slug": "fly"
+    },
+    {
+      "id": 28503,
+      "name": "GTS",
+      "slug": "gts"
+    },
+    {
+      "id": 28507,
+      "name": "LX/LXV",
+      "slug": "lx-lxv"
+    },
+    {
+      "id": 28508,
+      "name": "LX/LXV/S",
+      "slug": "lx-lxv-s"
+    },
+    {
+      "id": 28509,
+      "name": "LX / S",
+      "slug": "lx-s"
+    },
+    {
+      "id": 28510,
+      "name": "GTS/GTV",
+      "slug": "gts-gtv"
+    },
+    {
+      "id": 28511,
+      "name": "Elettrica",
+      "slug": "elettrica"
+    },
+    {
+      "id": 30294,
+      "name": "LX / FLY",
+      "slug": "lx-fly"
+    },
+    {
+      "id": 30298,
+      "name": "LX / LXV / S / FLY",
+      "slug": "lx-lxv-s-fly"
+    },
+    {
+      "id": 30299,
+      "name": "GTS / GTV, VESPA GTS / GTV",
+      "slug": "gts-gtv-vespa-gts-gtv"
+    },
+    {
+      "id": 30300,
+      "name": "VESPA LX / LXV / S",
+      "slug": "vespa-lx-lxv-s"
+    },
+    {
+      "id": 33679,
+      "name": "GTS / GTV",
+      "slug": "gts-gtv"
+    },
+    {
+      "id": 37482,
+      "name": "Primavera Elettrica",
+      "slug": "primavera-elettrica"
+    },
+    {
+      "id": 37483,
+      "name": "Primavera/Sprint Elettrica",
+      "slug": "primavera-sprint-elettrica"
+    },
+    {
+      "id": 37485,
+      "name": "GTS",
+      "slug": "gts"
+    }
+  ]
+}

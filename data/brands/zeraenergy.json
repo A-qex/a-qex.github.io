@@ -1,0 +1,23 @@
+{
+  "id": 13230,
+  "name": "ZERAENERGY",
+  "slug": "zeraenergy",
+  "logo": "logos/zeraenergy.svg",
+  "models": [
+    {
+      "id": 35119,
+      "name": "XY",
+      "slug": "xy"
+    },
+    {
+      "id": 35124,
+      "name": "XYGL",
+      "slug": "xygl"
+    },
+    {
+      "id": 35129,
+      "name": "4M",
+      "slug": "4m"
+    }
+  ]
+}

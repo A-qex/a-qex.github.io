@@ -1,0 +1,13 @@
+{
+  "id": 11045,
+  "name": "ADMW",
+  "slug": "admw",
+  "logo": "logos/admw.svg",
+  "models": [
+    {
+      "id": 28832,
+      "name": "ADMW",
+      "slug": "admw"
+    }
+  ]
+}

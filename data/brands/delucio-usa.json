@@ -1,0 +1,13 @@
+{
+  "id": 10239,
+  "name": "DELUCIO USA",
+  "slug": "delucio-usa",
+  "logo": "logos/delucio-usa.svg",
+  "models": [
+    {
+      "id": 26909,
+      "name": "DeLucio USA",
+      "slug": "delucio-usa"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4702,
+  "name": "505 FABRICATION",
+  "slug": "505-fabrication",
+  "logo": "logos/505-fabrication.svg",
+  "models": [
+    {
+      "id": 9971,
+      "name": "505 Fabrication LLC",
+      "slug": "505-fabrication-llc"
+    }
+  ]
+}

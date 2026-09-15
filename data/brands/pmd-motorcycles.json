@@ -1,0 +1,13 @@
+{
+  "id": 4453,
+  "name": "PMD MOTORCYCLES",
+  "slug": "pmd-motorcycles",
+  "logo": "logos/pmd-motorcycles.svg",
+  "models": [
+    {
+      "id": 9318,
+      "name": "PMD Motorcycles",
+      "slug": "pmd-motorcycles"
+    }
+  ]
+}

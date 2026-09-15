@@ -1,0 +1,18 @@
+{
+  "id": 12982,
+  "name": "DENNIS EAGLE",
+  "slug": "dennis-eagle",
+  "logo": "logos/dennis-eagle.svg",
+  "models": [
+    {
+      "id": 34085,
+      "name": "Elite",
+      "slug": "elite"
+    },
+    {
+      "id": 34086,
+      "name": "Proview",
+      "slug": "proview"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 8108,
+  "name": "BLOCKBUSTER, INC",
+  "slug": "blockbuster-inc",
+  "logo": "logos/blockbuster-inc.svg",
+  "models": [
+    {
+      "id": 21642,
+      "name": "Processor Frame",
+      "slug": "processor-frame"
+    },
+    {
+      "id": 21643,
+      "name": "Conveyor Frame",
+      "slug": "conveyor-frame"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1296,
+  "name": "ALCOM LLC",
+  "slug": "alcom-llc",
+  "logo": "logos/alcom-llc.svg",
+  "models": [
+    {
+      "id": 4626,
+      "name": "Alcom LLC",
+      "slug": "alcom-llc"
+    }
+  ]
+}

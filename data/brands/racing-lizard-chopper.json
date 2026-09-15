@@ -1,0 +1,13 @@
+{
+  "id": 2786,
+  "name": "RACING LIZARD CHOPPER",
+  "slug": "racing-lizard-chopper",
+  "logo": "logos/racing-lizard-chopper.svg",
+  "models": [
+    {
+      "id": 6713,
+      "name": "Racing Lizard Chopper",
+      "slug": "racing-lizard-chopper"
+    }
+  ]
+}

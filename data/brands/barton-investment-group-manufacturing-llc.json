@@ -1,0 +1,28 @@
+{
+  "id": 8802,
+  "name": "BARTON INVESTMENT GROUP MANUFACTURING, LLC",
+  "slug": "barton-investment-group-manufacturing-llc",
+  "logo": "logos/barton-investment-group-manufacturing-llc.svg",
+  "models": [
+    {
+      "id": 22897,
+      "name": "B100",
+      "slug": "b100"
+    },
+    {
+      "id": 22898,
+      "name": "B200",
+      "slug": "b200"
+    },
+    {
+      "id": 22899,
+      "name": "B300",
+      "slug": "b300"
+    },
+    {
+      "id": 22900,
+      "name": "B400",
+      "slug": "b400"
+    }
+  ]
+}

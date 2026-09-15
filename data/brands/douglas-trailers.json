@@ -1,0 +1,18 @@
+{
+  "id": 10855,
+  "name": "DOUGLAS TRAILERS",
+  "slug": "douglas-trailers",
+  "logo": "logos/douglas-trailers.svg",
+  "models": [
+    {
+      "id": 20697,
+      "name": "Douglas Trailers",
+      "slug": "douglas-trailers"
+    },
+    {
+      "id": 27295,
+      "name": "Douglas Trailers Inc",
+      "slug": "douglas-trailers-inc"
+    }
+  ]
+}

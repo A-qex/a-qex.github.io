@@ -1,0 +1,1363 @@
+{
+  "id": 564,
+  "name": "YAMAHA",
+  "slug": "yamaha",
+  "logo": "logos/yamaha.svg",
+  "models": [
+    {
+      "id": 2889,
+      "name": "TMAX 500",
+      "slug": "tmax-500"
+    },
+    {
+      "id": 2890,
+      "name": "Majesty 400",
+      "slug": "majesty-400"
+    },
+    {
+      "id": 2891,
+      "name": "Vino Classic",
+      "slug": "vino-classic"
+    },
+    {
+      "id": 2892,
+      "name": "Zuma 50",
+      "slug": "zuma-50"
+    },
+    {
+      "id": 2893,
+      "name": "Zuma 125",
+      "slug": "zuma-125"
+    },
+    {
+      "id": 3200,
+      "name": "C3",
+      "slug": "c3"
+    },
+    {
+      "id": 3201,
+      "name": "Vino 125",
+      "slug": "vino-125"
+    },
+    {
+      "id": 3211,
+      "name": "YZF-R6",
+      "slug": "yzf-r6"
+    },
+    {
+      "id": 3212,
+      "name": "FZ6R",
+      "slug": "fz6r"
+    },
+    {
+      "id": 3214,
+      "name": "YZF-R1",
+      "slug": "yzf-r1"
+    },
+    {
+      "id": 3222,
+      "name": "V Star 1300",
+      "slug": "v-star-1300"
+    },
+    {
+      "id": 3284,
+      "name": "FZ6",
+      "slug": "fz6"
+    },
+    {
+      "id": 3305,
+      "name": "V Star 650",
+      "slug": "v-star-650"
+    },
+    {
+      "id": 3307,
+      "name": "Royal Star Venture",
+      "slug": "royal-star-venture"
+    },
+    {
+      "id": 3315,
+      "name": "XT250",
+      "slug": "xt250"
+    },
+    {
+      "id": 3321,
+      "name": "FZ8-N",
+      "slug": "fz8-n"
+    },
+    {
+      "id": 3322,
+      "name": "FZ8-NC",
+      "slug": "fz8-nc"
+    },
+    {
+      "id": 3331,
+      "name": "WR250R",
+      "slug": "wr250r"
+    },
+    {
+      "id": 3335,
+      "name": "Super Tenere",
+      "slug": "super-tenere"
+    },
+    {
+      "id": 3337,
+      "name": "Zuma 50F",
+      "slug": "zuma-50f"
+    },
+    {
+      "id": 3338,
+      "name": "FZ8-S",
+      "slug": "fz8-s"
+    },
+    {
+      "id": 3372,
+      "name": "FZ-09",
+      "slug": "fz-09"
+    },
+    {
+      "id": 3376,
+      "name": "WR450F",
+      "slug": "wr450f"
+    },
+    {
+      "id": 3381,
+      "name": "TT-R110",
+      "slug": "tt-r110"
+    },
+    {
+      "id": 3383,
+      "name": "PW50",
+      "slug": "pw50"
+    },
+    {
+      "id": 10795,
+      "name": "Yamaha",
+      "slug": "yamaha"
+    },
+    {
+      "id": 11609,
+      "name": "Vmax 1700",
+      "slug": "vmax-1700"
+    },
+    {
+      "id": 11616,
+      "name": "XV250 V Star 250",
+      "slug": "xv250-v-star-250"
+    },
+    {
+      "id": 11619,
+      "name": "V Star 1100",
+      "slug": "v-star-1100"
+    },
+    {
+      "id": 11624,
+      "name": "Road Star 1700",
+      "slug": "road-star-1700"
+    },
+    {
+      "id": 11625,
+      "name": "Road Warrior",
+      "slug": "road-warrior"
+    },
+    {
+      "id": 11626,
+      "name": "Roadliner",
+      "slug": "roadliner"
+    },
+    {
+      "id": 11627,
+      "name": "Stratoliner",
+      "slug": "stratoliner"
+    },
+    {
+      "id": 11628,
+      "name": "Raider",
+      "slug": "raider"
+    },
+    {
+      "id": 11629,
+      "name": "TT-R50",
+      "slug": "tt-r50"
+    },
+    {
+      "id": 11631,
+      "name": "TT-R125",
+      "slug": "tt-r125"
+    },
+    {
+      "id": 11635,
+      "name": "TT-R230",
+      "slug": "tt-r230"
+    },
+    {
+      "id": 11636,
+      "name": "WR250F",
+      "slug": "wr250f"
+    },
+    {
+      "id": 11638,
+      "name": "WR250X",
+      "slug": "wr250x"
+    },
+    {
+      "id": 11640,
+      "name": "WF450F",
+      "slug": "wf450f"
+    },
+    {
+      "id": 11641,
+      "name": "YZ85",
+      "slug": "yz85"
+    },
+    {
+      "id": 11642,
+      "name": "YZ125",
+      "slug": "yz125"
+    },
+    {
+      "id": 11643,
+      "name": "YZ250",
+      "slug": "yz250"
+    },
+    {
+      "id": 11647,
+      "name": "Morphous",
+      "slug": "morphous"
+    },
+    {
+      "id": 11679,
+      "name": "Raptor 50",
+      "slug": "raptor-50"
+    },
+    {
+      "id": 11680,
+      "name": "Grizzly 80",
+      "slug": "grizzly-80"
+    },
+    {
+      "id": 11681,
+      "name": "Raptor 80",
+      "slug": "raptor-80"
+    },
+    {
+      "id": 11682,
+      "name": "Raptor 90",
+      "slug": "raptor-90"
+    },
+    {
+      "id": 11685,
+      "name": "Grizzly 125",
+      "slug": "grizzly-125"
+    },
+    {
+      "id": 11692,
+      "name": "Raptor 250",
+      "slug": "raptor-250"
+    },
+    {
+      "id": 11693,
+      "name": "YFM250 (Big Bear 250)",
+      "slug": "yfm250-big-bear-250"
+    },
+    {
+      "id": 11694,
+      "name": "Grizzly 350",
+      "slug": "grizzly-350"
+    },
+    {
+      "id": 11696,
+      "name": "Wolverine 350",
+      "slug": "wolverine-350"
+    },
+    {
+      "id": 11711,
+      "name": "Wolverine 450",
+      "slug": "wolverine-450"
+    },
+    {
+      "id": 11716,
+      "name": "YFZ450",
+      "slug": "yfz450"
+    },
+    {
+      "id": 11717,
+      "name": "YFZ450R",
+      "slug": "yfz450r"
+    },
+    {
+      "id": 11719,
+      "name": "YFZ450X",
+      "slug": "yfz450x"
+    },
+    {
+      "id": 11722,
+      "name": "Grizzly 660",
+      "slug": "grizzly-660"
+    },
+    {
+      "id": 11725,
+      "name": "Raptor 700",
+      "slug": "raptor-700"
+    },
+    {
+      "id": 11731,
+      "name": "Rhino 450",
+      "slug": "rhino-450"
+    },
+    {
+      "id": 11734,
+      "name": "Rhino 700",
+      "slug": "rhino-700"
+    },
+    {
+      "id": 11821,
+      "name": "TT-R90",
+      "slug": "tt-r90"
+    },
+    {
+      "id": 11860,
+      "name": "Rhino 660",
+      "slug": "rhino-660"
+    },
+    {
+      "id": 11878,
+      "name": "TT-R250",
+      "slug": "tt-r250"
+    },
+    {
+      "id": 11888,
+      "name": "YFS200 Blaster",
+      "slug": "yfs200-blaster"
+    },
+    {
+      "id": 11889,
+      "name": "YFM350 (Bruin 350)",
+      "slug": "yfm350-bruin-350"
+    },
+    {
+      "id": 11909,
+      "name": "Fazer",
+      "slug": "fazer"
+    },
+    {
+      "id": 11925,
+      "name": "XT225/XT225C",
+      "slug": "xt225-xt225c"
+    },
+    {
+      "id": 11926,
+      "name": "PW80",
+      "slug": "pw80"
+    },
+    {
+      "id": 11934,
+      "name": "YFZ350 Banshee",
+      "slug": "yfz350-banshee"
+    },
+    {
+      "id": 11935,
+      "name": "YFM400 (Big Bear 400)",
+      "slug": "yfm400-big-bear-400"
+    },
+    {
+      "id": 11939,
+      "name": "Raptor 660",
+      "slug": "raptor-660"
+    },
+    {
+      "id": 11969,
+      "name": "TT-R225",
+      "slug": "tt-r225"
+    },
+    {
+      "id": 11982,
+      "name": "YFM350 (Warrior 350)",
+      "slug": "yfm350-warrior-350"
+    },
+    {
+      "id": 12005,
+      "name": "Road Star 1600",
+      "slug": "road-star-1600"
+    },
+    {
+      "id": 12008,
+      "name": "Kodiak 400",
+      "slug": "kodiak-400"
+    },
+    {
+      "id": 12015,
+      "name": "WR426F",
+      "slug": "wr426f"
+    },
+    {
+      "id": 12016,
+      "name": "YZ426F",
+      "slug": "yz426f"
+    },
+    {
+      "id": 12017,
+      "name": "TZ250",
+      "slug": "tz250"
+    },
+    {
+      "id": 12018,
+      "name": "Zuma II",
+      "slug": "zuma-ii"
+    },
+    {
+      "id": 12019,
+      "name": "BWS 50",
+      "slug": "bws-50"
+    },
+    {
+      "id": 12041,
+      "name": "Virago 535",
+      "slug": "virago-535"
+    },
+    {
+      "id": 12042,
+      "name": "Vmax 1200",
+      "slug": "vmax-1200"
+    },
+    {
+      "id": 12047,
+      "name": "YZ80",
+      "slug": "yz80"
+    },
+    {
+      "id": 12048,
+      "name": "TZ125",
+      "slug": "tz125"
+    },
+    {
+      "id": 12049,
+      "name": "Riva Jog",
+      "slug": "riva-jog"
+    },
+    {
+      "id": 12050,
+      "name": "Riva Razz",
+      "slug": "riva-razz"
+    },
+    {
+      "id": 12052,
+      "name": "Riva 125",
+      "slug": "riva-125"
+    },
+    {
+      "id": 12060,
+      "name": "YFB250FW Timberwolf 4x4",
+      "slug": "yfb250fw-timberwolf-4x4"
+    },
+    {
+      "id": 12067,
+      "name": "Grizzly 600",
+      "slug": "grizzly-600"
+    },
+    {
+      "id": 12093,
+      "name": "FZR600",
+      "slug": "fzr600"
+    },
+    {
+      "id": 12109,
+      "name": "XT350",
+      "slug": "xt350"
+    },
+    {
+      "id": 12116,
+      "name": "RT100",
+      "slug": "rt100"
+    },
+    {
+      "id": 12129,
+      "name": "WR400F",
+      "slug": "wr400f"
+    },
+    {
+      "id": 12133,
+      "name": "YZ400F",
+      "slug": "yz400f"
+    },
+    {
+      "id": 12143,
+      "name": "YFM80 (Badger 80)",
+      "slug": "yfm80-badger-80"
+    },
+    {
+      "id": 12147,
+      "name": "RT180",
+      "slug": "rt180"
+    },
+    {
+      "id": 12152,
+      "name": "YM350UB Big Bear",
+      "slug": "ym350ub-big-bear"
+    },
+    {
+      "id": 12155,
+      "name": "YFM350 (Big Bear 350)",
+      "slug": "yfm350-big-bear-350"
+    },
+    {
+      "id": 12159,
+      "name": "YFH250U Timberwolf",
+      "slug": "yfh250u-timberwolf"
+    },
+    {
+      "id": 12219,
+      "name": "YFM350 (Moto4 350)",
+      "slug": "yfm350-moto4-350"
+    },
+    {
+      "id": 12251,
+      "name": "Seca II",
+      "slug": "seca-ii"
+    },
+    {
+      "id": 12258,
+      "name": "Virago 750",
+      "slug": "virago-750"
+    },
+    {
+      "id": 12260,
+      "name": "YZF750R",
+      "slug": "yzf750r"
+    },
+    {
+      "id": 12265,
+      "name": "WR250Z",
+      "slug": "wr250z"
+    },
+    {
+      "id": 12718,
+      "name": "Star Stryker",
+      "slug": "star-stryker"
+    },
+    {
+      "id": 12732,
+      "name": "FJ09",
+      "slug": "fj09"
+    },
+    {
+      "id": 12734,
+      "name": "FZ-07",
+      "slug": "fz-07"
+    },
+    {
+      "id": 12737,
+      "name": "SR400",
+      "slug": "sr400"
+    },
+    {
+      "id": 12740,
+      "name": "TW200",
+      "slug": "tw200"
+    },
+    {
+      "id": 12743,
+      "name": "SMAX",
+      "slug": "smax"
+    },
+    {
+      "id": 12909,
+      "name": "Raptor 125",
+      "slug": "raptor-125"
+    },
+    {
+      "id": 12965,
+      "name": "Grizzly 450",
+      "slug": "grizzly-450"
+    },
+    {
+      "id": 12968,
+      "name": "Grizzly 550",
+      "slug": "grizzly-550"
+    },
+    {
+      "id": 12971,
+      "name": "Viking 700",
+      "slug": "viking-700"
+    },
+    {
+      "id": 13105,
+      "name": "YFX700F",
+      "slug": "yfx700f"
+    },
+    {
+      "id": 13506,
+      "name": "Viking VI",
+      "slug": "viking-vi"
+    },
+    {
+      "id": 13516,
+      "name": "Wolverine 700",
+      "slug": "wolverine-700"
+    },
+    {
+      "id": 14638,
+      "name": "CG50B",
+      "slug": "cg50b"
+    },
+    {
+      "id": 14645,
+      "name": "FZR1000",
+      "slug": "fzr1000"
+    },
+    {
+      "id": 14654,
+      "name": "DT50A",
+      "slug": "dt50a"
+    },
+    {
+      "id": 14655,
+      "name": "FZR400",
+      "slug": "fzr400"
+    },
+    {
+      "id": 14669,
+      "name": "YSR50",
+      "slug": "ysr50"
+    },
+    {
+      "id": 14672,
+      "name": "Riva 200",
+      "slug": "riva-200"
+    },
+    {
+      "id": 14675,
+      "name": "SRX250",
+      "slug": "srx250"
+    },
+    {
+      "id": 14676,
+      "name": "XT600",
+      "slug": "xt600"
+    },
+    {
+      "id": 14677,
+      "name": "FZ600",
+      "slug": "fz600"
+    },
+    {
+      "id": 14691,
+      "name": "Radian",
+      "slug": "radian"
+    },
+    {
+      "id": 14692,
+      "name": "FZR750",
+      "slug": "fzr750"
+    },
+    {
+      "id": 14695,
+      "name": "QT50",
+      "slug": "qt50"
+    },
+    {
+      "id": 14696,
+      "name": "CE50",
+      "slug": "ce50"
+    },
+    {
+      "id": 14697,
+      "name": "CV80",
+      "slug": "cv80"
+    },
+    {
+      "id": 14698,
+      "name": "ZX700",
+      "slug": "zx700"
+    },
+    {
+      "id": 14721,
+      "name": "FZX700",
+      "slug": "fzx700"
+    },
+    {
+      "id": 14722,
+      "name": "Virago 700",
+      "slug": "virago-700"
+    },
+    {
+      "id": 14723,
+      "name": "FJ1200",
+      "slug": "fj1200"
+    },
+    {
+      "id": 14725,
+      "name": "FZ700",
+      "slug": "fz700"
+    },
+    {
+      "id": 14727,
+      "name": "Maxim 700",
+      "slug": "maxim-700"
+    },
+    {
+      "id": 14728,
+      "name": "FZ750",
+      "slug": "fz750"
+    },
+    {
+      "id": 14729,
+      "name": "SRX600",
+      "slug": "srx600"
+    },
+    {
+      "id": 14743,
+      "name": "Riva 180",
+      "slug": "riva-180"
+    },
+    {
+      "id": 14744,
+      "name": "RZ350N",
+      "slug": "rz350n"
+    },
+    {
+      "id": 14746,
+      "name": "FJ600",
+      "slug": "fj600"
+    },
+    {
+      "id": 14752,
+      "name": "Virago 1000",
+      "slug": "virago-1000"
+    },
+    {
+      "id": 14753,
+      "name": "FJ1100",
+      "slug": "fj1100"
+    },
+    {
+      "id": 14770,
+      "name": "RX50",
+      "slug": "rx50"
+    },
+    {
+      "id": 14771,
+      "name": "CV50",
+      "slug": "cv50"
+    },
+    {
+      "id": 15868,
+      "name": "XS400",
+      "slug": "xs400"
+    },
+    {
+      "id": 15869,
+      "name": "XS650SK",
+      "slug": "xs650sk"
+    },
+    {
+      "id": 15870,
+      "name": "Seca",
+      "slug": "seca"
+    },
+    {
+      "id": 15876,
+      "name": "XZ550RK",
+      "slug": "xz550rk"
+    },
+    {
+      "id": 15878,
+      "name": "DT80K",
+      "slug": "dt80k"
+    },
+    {
+      "id": 15879,
+      "name": "DT100K",
+      "slug": "dt100k"
+    },
+    {
+      "id": 15880,
+      "name": "XT125",
+      "slug": "xt125"
+    },
+    {
+      "id": 15883,
+      "name": "XT550K",
+      "slug": "xt550k"
+    },
+    {
+      "id": 15885,
+      "name": "Virago 500",
+      "slug": "virago-500"
+    },
+    {
+      "id": 15894,
+      "name": "Venture Royale",
+      "slug": "venture-royale"
+    },
+    {
+      "id": 18973,
+      "name": "GTS1000",
+      "slug": "gts1000"
+    },
+    {
+      "id": 20596,
+      "name": "Two Passenger",
+      "slug": "two-passenger"
+    },
+    {
+      "id": 20599,
+      "name": "Four Passenger",
+      "slug": "four-passenger"
+    },
+    {
+      "id": 20602,
+      "name": "Six Passenger",
+      "slug": "six-passenger"
+    },
+    {
+      "id": 20605,
+      "name": "Eight Passenger",
+      "slug": "eight-passenger"
+    },
+    {
+      "id": 21929,
+      "name": "Passenger",
+      "slug": "passenger"
+    },
+    {
+      "id": 21930,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 24511,
+      "name": "FZ-10",
+      "slug": "fz-10"
+    },
+    {
+      "id": 24519,
+      "name": "SCR950",
+      "slug": "scr950"
+    },
+    {
+      "id": 24532,
+      "name": "YZF600R",
+      "slug": "yzf600r"
+    },
+    {
+      "id": 24546,
+      "name": "Star Venture",
+      "slug": "star-venture"
+    },
+    {
+      "id": 24553,
+      "name": "XMAX 300",
+      "slug": "xmax-300"
+    },
+    {
+      "id": 25281,
+      "name": "YFZ50",
+      "slug": "yfz50"
+    },
+    {
+      "id": 26832,
+      "name": "Thunderace",
+      "slug": "thunderace"
+    },
+    {
+      "id": 26853,
+      "name": "TDM850",
+      "slug": "tdm850"
+    },
+    {
+      "id": 27250,
+      "name": "YXZ1000R",
+      "slug": "yxz1000r"
+    },
+    {
+      "id": 28327,
+      "name": "V Star 950",
+      "slug": "v-star-950"
+    },
+    {
+      "id": 28329,
+      "name": "XSR900",
+      "slug": "xsr900"
+    },
+    {
+      "id": 28330,
+      "name": "MT-09",
+      "slug": "mt-09"
+    },
+    {
+      "id": 28331,
+      "name": "XSR700",
+      "slug": "xsr700"
+    },
+    {
+      "id": 28332,
+      "name": "MT-07",
+      "slug": "mt-07"
+    },
+    {
+      "id": 28334,
+      "name": "FJR1300",
+      "slug": "fjr1300"
+    },
+    {
+      "id": 28976,
+      "name": "YZ450",
+      "slug": "yz450"
+    },
+    {
+      "id": 28991,
+      "name": "MT-03",
+      "slug": "mt-03"
+    },
+    {
+      "id": 29255,
+      "name": "YZ65",
+      "slug": "yz65"
+    },
+    {
+      "id": 29665,
+      "name": "GQX125 / Zuma 125",
+      "slug": "gqx125-zuma-125"
+    },
+    {
+      "id": 29667,
+      "name": "Tracer 9",
+      "slug": "tracer-9"
+    },
+    {
+      "id": 29668,
+      "name": "MTM890 (XSR900)",
+      "slug": "mtm890-xsr900"
+    },
+    {
+      "id": 29670,
+      "name": "R7",
+      "slug": "r7"
+    },
+    {
+      "id": 29671,
+      "name": "Tenere 700",
+      "slug": "tenere-700"
+    },
+    {
+      "id": 30324,
+      "name": "Kodiak 450",
+      "slug": "kodiak-450"
+    },
+    {
+      "id": 30325,
+      "name": "Grizzly 700",
+      "slug": "grizzly-700"
+    },
+    {
+      "id": 30326,
+      "name": "Kodiak 700",
+      "slug": "kodiak-700"
+    },
+    {
+      "id": 30327,
+      "name": "Grizzly 90",
+      "slug": "grizzly-90"
+    },
+    {
+      "id": 30328,
+      "name": "YZF-R3",
+      "slug": "yzf-r3"
+    },
+    {
+      "id": 30330,
+      "name": "MT-10",
+      "slug": "mt-10"
+    },
+    {
+      "id": 30333,
+      "name": "Niken",
+      "slug": "niken"
+    },
+    {
+      "id": 30334,
+      "name": "Tracer 900",
+      "slug": "tracer-900"
+    },
+    {
+      "id": 30365,
+      "name": "Wolverine X4 850",
+      "slug": "wolverine-x4-850"
+    },
+    {
+      "id": 30366,
+      "name": "Wolverine X2 850",
+      "slug": "wolverine-x2-850"
+    },
+    {
+      "id": 30367,
+      "name": "Wolverine RMAX4",
+      "slug": "wolverine-rmax4"
+    },
+    {
+      "id": 30368,
+      "name": "Wolverine X2 1000",
+      "slug": "wolverine-x2-1000"
+    },
+    {
+      "id": 30394,
+      "name": "RZ500",
+      "slug": "rz500"
+    },
+    {
+      "id": 30424,
+      "name": "Grizzly 300",
+      "slug": "grizzly-300"
+    },
+    {
+      "id": 30452,
+      "name": "FX Nytro",
+      "slug": "fx-nytro"
+    },
+    {
+      "id": 30453,
+      "name": "RS Vector",
+      "slug": "rs-vector"
+    },
+    {
+      "id": 30454,
+      "name": "Apex",
+      "slug": "apex"
+    },
+    {
+      "id": 30455,
+      "name": "Phazer",
+      "slug": "phazer"
+    },
+    {
+      "id": 30456,
+      "name": "Venture",
+      "slug": "venture"
+    },
+    {
+      "id": 30457,
+      "name": "RS Venture",
+      "slug": "rs-venture"
+    },
+    {
+      "id": 30458,
+      "name": "RS Viking",
+      "slug": "rs-viking"
+    },
+    {
+      "id": 30459,
+      "name": "SRX120",
+      "slug": "srx120"
+    },
+    {
+      "id": 30859,
+      "name": "SR250",
+      "slug": "sr250"
+    },
+    {
+      "id": 30900,
+      "name": "Bolt",
+      "slug": "bolt"
+    },
+    {
+      "id": 31089,
+      "name": "Virago 250 (V-Star)",
+      "slug": "virago-250-v-star"
+    },
+    {
+      "id": 31090,
+      "name": "XVS950",
+      "slug": "xvs950"
+    },
+    {
+      "id": 31128,
+      "name": "YZ450FX",
+      "slug": "yz450fx"
+    },
+    {
+      "id": 31129,
+      "name": "YZ450F",
+      "slug": "yz450f"
+    },
+    {
+      "id": 31472,
+      "name": "VK540",
+      "slug": "vk540"
+    },
+    {
+      "id": 31473,
+      "name": "Viking",
+      "slug": "viking"
+    },
+    {
+      "id": 31474,
+      "name": "Mountain Max/SXVenom/Transporter",
+      "slug": "mountain-max-sxvenom-transporter"
+    },
+    {
+      "id": 31475,
+      "name": "Sidewinder/Snoscoot/SRViper/SRX",
+      "slug": "sidewinder-snoscoot-srviper-srx"
+    },
+    {
+      "id": 31552,
+      "name": "YFP350 (Terrapro)",
+      "slug": "yfp350-terrapro"
+    },
+    {
+      "id": 31772,
+      "name": "YZ250F",
+      "slug": "yz250f"
+    },
+    {
+      "id": 31773,
+      "name": "YZ250X",
+      "slug": "yz250x"
+    },
+    {
+      "id": 31774,
+      "name": "YZ250FX",
+      "slug": "yz250fx"
+    },
+    {
+      "id": 32005,
+      "name": "RX-1",
+      "slug": "rx-1"
+    },
+    {
+      "id": 32127,
+      "name": "SRViper",
+      "slug": "srviper"
+    },
+    {
+      "id": 32129,
+      "name": "Bravo",
+      "slug": "bravo"
+    },
+    {
+      "id": 32212,
+      "name": "VK Professional",
+      "slug": "vk-professional"
+    },
+    {
+      "id": 32213,
+      "name": "Sidewinder",
+      "slug": "sidewinder"
+    },
+    {
+      "id": 32214,
+      "name": "Snoscoot",
+      "slug": "snoscoot"
+    },
+    {
+      "id": 32215,
+      "name": "SRVenture",
+      "slug": "srventure"
+    },
+    {
+      "id": 32216,
+      "name": "Transporter",
+      "slug": "transporter"
+    },
+    {
+      "id": 32217,
+      "name": "Venom",
+      "slug": "venom"
+    },
+    {
+      "id": 32218,
+      "name": "Viper",
+      "slug": "viper"
+    },
+    {
+      "id": 32219,
+      "name": "RS Rage",
+      "slug": "rs-rage"
+    },
+    {
+      "id": 32220,
+      "name": "RXWarrior",
+      "slug": "rxwarrior"
+    },
+    {
+      "id": 32221,
+      "name": "EX-1",
+      "slug": "ex-1"
+    },
+    {
+      "id": 32222,
+      "name": "Nytro",
+      "slug": "nytro"
+    },
+    {
+      "id": 32223,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 32224,
+      "name": "Attak",
+      "slug": "attak"
+    },
+    {
+      "id": 32225,
+      "name": "Venture Lite",
+      "slug": "venture-lite"
+    },
+    {
+      "id": 32236,
+      "name": "VX600",
+      "slug": "vx600"
+    },
+    {
+      "id": 32237,
+      "name": "VT600",
+      "slug": "vt600"
+    },
+    {
+      "id": 32238,
+      "name": "SX600",
+      "slug": "sx600"
+    },
+    {
+      "id": 32239,
+      "name": "MM700",
+      "slug": "mm700"
+    },
+    {
+      "id": 32240,
+      "name": "VT700",
+      "slug": "vt700"
+    },
+    {
+      "id": 32241,
+      "name": "SXV70",
+      "slug": "sxv70"
+    },
+    {
+      "id": 32242,
+      "name": "RX10",
+      "slug": "rx10"
+    },
+    {
+      "id": 32243,
+      "name": "MM600",
+      "slug": "mm600"
+    },
+    {
+      "id": 32244,
+      "name": "VX700",
+      "slug": "vx700"
+    },
+    {
+      "id": 32245,
+      "name": "SRX700",
+      "slug": "srx700"
+    },
+    {
+      "id": 33241,
+      "name": "Royal Star Tour Deluxe",
+      "slug": "royal-star-tour-deluxe"
+    },
+    {
+      "id": 33242,
+      "name": "Royal Star",
+      "slug": "royal-star"
+    },
+    {
+      "id": 33243,
+      "name": "Royal Star Tour Classic",
+      "slug": "royal-star-tour-classic"
+    },
+    {
+      "id": 33683,
+      "name": "Virago 1100",
+      "slug": "virago-1100"
+    },
+    {
+      "id": 33704,
+      "name": "XT200",
+      "slug": "xt200"
+    },
+    {
+      "id": 33707,
+      "name": "Virago 920",
+      "slug": "virago-920"
+    },
+    {
+      "id": 35191,
+      "name": "Raptor 110",
+      "slug": "raptor-110"
+    },
+    {
+      "id": 35384,
+      "name": "SRS SRX",
+      "slug": "srs-srx"
+    },
+    {
+      "id": 35682,
+      "name": "Maxim 1100",
+      "slug": "maxim-1100"
+    },
+    {
+      "id": 36348,
+      "name": "XMAX",
+      "slug": "xmax"
+    },
+    {
+      "id": 36355,
+      "name": "YZF-R9",
+      "slug": "yzf-r9"
+    },
+    {
+      "id": 36357,
+      "name": "YZF-R7",
+      "slug": "yzf-r7"
+    },
+    {
+      "id": 36359,
+      "name": "YZF-R1M",
+      "slug": "yzf-r1m"
+    },
+    {
+      "id": 36403,
+      "name": "Grizzly 110",
+      "slug": "grizzly-110"
+    },
+    {
+      "id": 37541,
+      "name": "Breeze 125",
+      "slug": "breeze-125"
+    },
+    {
+      "id": 37991,
+      "name": "TMAX 530",
+      "slug": "tmax-530"
+    },
+    {
+      "id": 38008,
+      "name": "Wolverine RMAX2",
+      "slug": "wolverine-rmax2"
+    },
+    {
+      "id": 38036,
+      "name": "YZF600W",
+      "slug": "yzf600w"
+    },
+    {
+      "id": 38404,
+      "name": "WR125",
+      "slug": "wr125"
+    },
+    {
+      "id": 38405,
+      "name": "XTZ690",
+      "slug": "xtz690"
+    },
+    {
+      "id": 38406,
+      "name": "XSR155",
+      "slug": "xsr155"
+    }
+  ]
+}

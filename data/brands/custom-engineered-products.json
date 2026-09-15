@@ -1,0 +1,13 @@
+{
+  "id": 644,
+  "name": "CUSTOM ENGINEERED PRODUCTS",
+  "slug": "custom-engineered-products",
+  "logo": "logos/custom-engineered-products.svg",
+  "models": [
+    {
+      "id": 3717,
+      "name": "Custom Engineered Products",
+      "slug": "custom-engineered-products"
+    }
+  ]
+}

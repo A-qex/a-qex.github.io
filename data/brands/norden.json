@@ -1,0 +1,13 @@
+{
+  "id": 12723,
+  "name": "NORDEN",
+  "slug": "norden",
+  "logo": "logos/norden.svg",
+  "models": [
+    {
+      "id": 33494,
+      "name": "Norden",
+      "slug": "norden"
+    }
+  ]
+}

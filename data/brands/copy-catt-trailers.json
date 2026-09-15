@@ -1,0 +1,13 @@
+{
+  "id": 6798,
+  "name": "COPY CATT TRAILERS",
+  "slug": "copy-catt-trailers",
+  "logo": "logos/copy-catt-trailers.svg",
+  "models": [
+    {
+      "id": 18242,
+      "name": "COPY CATT TRAILERS",
+      "slug": "copy-catt-trailers"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 7605,
+  "name": "BERING TRUCK CORPORATION",
+  "slug": "bering-truck-corporation",
+  "logo": "logos/bering-truck-corporation.svg",
+  "models": [
+    {
+      "id": 20546,
+      "name": "Truck Single Axle",
+      "slug": "truck-single-axle"
+    },
+    {
+      "id": 26702,
+      "name": "Truck Tandem Axle",
+      "slug": "truck-tandem-axle"
+    },
+    {
+      "id": 26703,
+      "name": "Tractor Single Axle",
+      "slug": "tractor-single-axle"
+    },
+    {
+      "id": 26704,
+      "name": "Tractor Tandem Axle",
+      "slug": "tractor-tandem-axle"
+    },
+    {
+      "id": 26705,
+      "name": "Bus Single Axle",
+      "slug": "bus-single-axle"
+    },
+    {
+      "id": 26706,
+      "name": "Bus Tandem Axle",
+      "slug": "bus-tandem-axle"
+    },
+    {
+      "id": 26707,
+      "name": "Truck Single Axle W/body",
+      "slug": "truck-single-axle-w-body"
+    },
+    {
+      "id": 26708,
+      "name": "Truck Tandem Axle W/body",
+      "slug": "truck-tandem-axle-w-body"
+    }
+  ]
+}

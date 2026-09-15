@@ -1,0 +1,18 @@
+{
+  "id": 11509,
+  "name": "EVOBUS",
+  "slug": "evobus",
+  "logo": "logos/evobus.svg",
+  "models": [
+    {
+      "id": 29737,
+      "name": "Tourrider Business",
+      "slug": "tourrider-business"
+    },
+    {
+      "id": 29738,
+      "name": "Tourrider Premium",
+      "slug": "tourrider-premium"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5474,
+  "name": "BCI TRAILERS",
+  "slug": "bci-trailers",
+  "logo": "logos/bci-trailers.svg",
+  "models": [
+    {
+      "id": 14214,
+      "name": "BCI Trailers",
+      "slug": "bci-trailers"
+    }
+  ]
+}

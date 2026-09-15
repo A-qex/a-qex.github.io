@@ -1,0 +1,13 @@
+{
+  "id": 4518,
+  "name": "EDMONDSON CUSTOM BUILT",
+  "slug": "edmondson-custom-built",
+  "logo": "logos/edmondson-custom-built.svg",
+  "models": [
+    {
+      "id": 9585,
+      "name": "Edmondson Custom Built",
+      "slug": "edmondson-custom-built"
+    }
+  ]
+}

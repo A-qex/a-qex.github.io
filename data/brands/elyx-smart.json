@@ -1,0 +1,13 @@
+{
+  "id": 10571,
+  "name": "ELYX SMART",
+  "slug": "elyx-smart",
+  "logo": "logos/elyx-smart.svg",
+  "models": [
+    {
+      "id": 27781,
+      "name": "Elyx Smart",
+      "slug": "elyx-smart"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4393,
+  "name": "TMC DESIGN",
+  "slug": "tmc-design",
+  "logo": "logos/tmc-design.svg",
+  "models": [
+    {
+      "id": 9197,
+      "name": "TMC Design",
+      "slug": "tmc-design"
+    }
+  ]
+}

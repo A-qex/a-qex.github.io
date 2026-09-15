@@ -1,0 +1,13 @@
+{
+  "id": 4621,
+  "name": "BIG RED ENGINEERING",
+  "slug": "big-red-engineering",
+  "logo": "logos/big-red-engineering.svg",
+  "models": [
+    {
+      "id": 9820,
+      "name": "Big Red Engineering, LLC",
+      "slug": "big-red-engineering-llc"
+    }
+  ]
+}

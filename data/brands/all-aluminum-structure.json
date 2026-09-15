@@ -1,0 +1,13 @@
+{
+  "id": 12415,
+  "name": "ALL ALUMINUM STRUCTURE",
+  "slug": "all-aluminum-structure",
+  "logo": "logos/all-aluminum-structure.svg",
+  "models": [
+    {
+      "id": 10786,
+      "name": "All Aluminum Structure",
+      "slug": "all-aluminum-structure"
+    }
+  ]
+}

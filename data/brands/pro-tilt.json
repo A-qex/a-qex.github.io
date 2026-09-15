@@ -1,0 +1,13 @@
+{
+  "id": 4316,
+  "name": "PRO TILT",
+  "slug": "pro-tilt",
+  "logo": "logos/pro-tilt.svg",
+  "models": [
+    {
+      "id": 9109,
+      "name": "PRO TILT",
+      "slug": "pro-tilt"
+    }
+  ]
+}

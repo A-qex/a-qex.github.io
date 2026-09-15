@@ -1,0 +1,13 @@
+{
+  "id": 3267,
+  "name": "T-BUILT TRAILER COMPANY",
+  "slug": "t-built-trailer-company",
+  "logo": "logos/t-built-trailer-company.svg",
+  "models": [
+    {
+      "id": 7405,
+      "name": "T-Built Trailer Company",
+      "slug": "t-built-trailer-company"
+    }
+  ]
+}

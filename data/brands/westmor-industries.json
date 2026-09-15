@@ -1,0 +1,13 @@
+{
+  "id": 3806,
+  "name": "WESTMOR INDUSTRIES",
+  "slug": "westmor-industries",
+  "logo": "logos/westmor-industries.svg",
+  "models": [
+    {
+      "id": 8296,
+      "name": "Westmor Industries",
+      "slug": "westmor-industries"
+    }
+  ]
+}

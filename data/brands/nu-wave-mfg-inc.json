@@ -1,0 +1,13 @@
+{
+  "id": 6269,
+  "name": "NU-WAVE MFG INC",
+  "slug": "nu-wave-mfg-inc",
+  "logo": "logos/nu-wave-mfg-inc.svg",
+  "models": [
+    {
+      "id": 17382,
+      "name": "Nu-Wave Mfg Inc",
+      "slug": "nu-wave-mfg-inc"
+    }
+  ]
+}

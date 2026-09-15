@@ -1,0 +1,13 @@
+{
+  "id": 3717,
+  "name": "TOTER INDUSTRIES",
+  "slug": "toter-industries",
+  "logo": "logos/toter-industries.svg",
+  "models": [
+    {
+      "id": 8157,
+      "name": "Toter Industries",
+      "slug": "toter-industries"
+    }
+  ]
+}

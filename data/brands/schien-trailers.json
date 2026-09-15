@@ -1,0 +1,13 @@
+{
+  "id": 6259,
+  "name": "SCHIEN TRAILERS",
+  "slug": "schien-trailers",
+  "logo": "logos/schien-trailers.svg",
+  "models": [
+    {
+      "id": 17337,
+      "name": "SCHIEN TRAILERS",
+      "slug": "schien-trailers"
+    }
+  ]
+}

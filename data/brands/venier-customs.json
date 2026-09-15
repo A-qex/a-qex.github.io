@@ -1,0 +1,18 @@
+{
+  "id": 1761,
+  "name": "VENIER CUSTOMS",
+  "slug": "venier-customs",
+  "logo": "logos/venier-customs.svg",
+  "models": [
+    {
+      "id": 5196,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 5197,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

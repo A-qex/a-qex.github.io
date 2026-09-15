@@ -1,0 +1,148 @@
+{
+  "id": 10689,
+  "name": "SOLAR",
+  "slug": "solar",
+  "logo": "logos/solar.svg",
+  "models": [
+    {
+      "id": 6782,
+      "name": "Solares Trailers",
+      "slug": "solares-trailers"
+    },
+    {
+      "id": 7224,
+      "name": "Progress Solar Solutions",
+      "slug": "progress-solar-solutions"
+    },
+    {
+      "id": 7238,
+      "name": "Precision Solar Controls",
+      "slug": "precision-solar-controls"
+    },
+    {
+      "id": 12028,
+      "name": "SunDrop Solar Trailers",
+      "slug": "sundrop-solar-trailers"
+    },
+    {
+      "id": 19800,
+      "name": "Sunray",
+      "slug": "sunray"
+    },
+    {
+      "id": 19801,
+      "name": "Utility  Service Vehicle (USV)",
+      "slug": "utility-service-vehicle-usv"
+    },
+    {
+      "id": 21887,
+      "name": "Model 100/200",
+      "slug": "model-100-200"
+    },
+    {
+      "id": 27327,
+      "name": "Kinich Solar Industries",
+      "slug": "kinich-solar-industries"
+    },
+    {
+      "id": 28111,
+      "name": "Solar",
+      "slug": "solar"
+    },
+    {
+      "id": 28703,
+      "name": "Mobile Solar Pro",
+      "slug": "mobile-solar-pro"
+    },
+    {
+      "id": 32509,
+      "name": "E100",
+      "slug": "e100"
+    },
+    {
+      "id": 32510,
+      "name": "E200",
+      "slug": "e200"
+    },
+    {
+      "id": 32511,
+      "name": "E300",
+      "slug": "e300"
+    },
+    {
+      "id": 32512,
+      "name": "E400",
+      "slug": "e400"
+    },
+    {
+      "id": 32513,
+      "name": "E500",
+      "slug": "e500"
+    },
+    {
+      "id": 32514,
+      "name": "E600",
+      "slug": "e600"
+    },
+    {
+      "id": 32515,
+      "name": "E700",
+      "slug": "e700"
+    },
+    {
+      "id": 32516,
+      "name": "E800",
+      "slug": "e800"
+    },
+    {
+      "id": 32517,
+      "name": "E900",
+      "slug": "e900"
+    },
+    {
+      "id": 32518,
+      "name": "H100",
+      "slug": "h100"
+    },
+    {
+      "id": 32519,
+      "name": "H200",
+      "slug": "h200"
+    },
+    {
+      "id": 32520,
+      "name": "H300",
+      "slug": "h300"
+    },
+    {
+      "id": 32521,
+      "name": "H400",
+      "slug": "h400"
+    },
+    {
+      "id": 32522,
+      "name": "H600",
+      "slug": "h600"
+    },
+    {
+      "id": 32523,
+      "name": "H500",
+      "slug": "h500"
+    },
+    {
+      "id": 34737,
+      "name": "E-CLIPSE",
+      "slug": "e-clipse"
+    },
+    {
+      "id": 35681,
+      "name": "Powerbase Solar",
+      "slug": "powerbase-solar"
+    },
+    {
+      "id": 36627,
+      "name": "Solar Rig",
+      "slug": "solar-rig"
+    }
+  ]
+}

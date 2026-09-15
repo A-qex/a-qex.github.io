@@ -1,0 +1,13 @@
+{
+  "id": 13219,
+  "name": "STONERIDGE",
+  "slug": "stoneridge",
+  "logo": "logos/stoneridge.svg",
+  "models": [
+    {
+      "id": 35103,
+      "name": "Stoneridge",
+      "slug": "stoneridge"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 7475,
+  "name": "STECO, INC",
+  "slug": "steco-inc",
+  "logo": "logos/steco-inc.svg",
+  "models": [
+    {
+      "id": 20302,
+      "name": "Dump Trailer",
+      "slug": "dump-trailer"
+    },
+    {
+      "id": 20303,
+      "name": "Walking Floor Trailer",
+      "slug": "walking-floor-trailer"
+    },
+    {
+      "id": 20304,
+      "name": "Ejector Trailer",
+      "slug": "ejector-trailer"
+    },
+    {
+      "id": 20305,
+      "name": "Chassis Trailer",
+      "slug": "chassis-trailer"
+    },
+    {
+      "id": 20306,
+      "name": "Roll-Off Trailer",
+      "slug": "roll-off-trailer"
+    }
+  ]
+}

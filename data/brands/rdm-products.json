@@ -1,0 +1,13 @@
+{
+  "id": 8841,
+  "name": "RDM PRODUCTS",
+  "slug": "rdm-products",
+  "logo": "logos/rdm-products.svg",
+  "models": [
+    {
+      "id": 22943,
+      "name": "RDM Products",
+      "slug": "rdm-products"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1387,
+  "name": "WASTEQUIP CUSCO",
+  "slug": "wastequip-cusco",
+  "logo": "logos/wastequip-cusco.svg",
+  "models": [
+    {
+      "id": 5661,
+      "name": "Wastequip Cusco",
+      "slug": "wastequip-cusco"
+    }
+  ]
+}

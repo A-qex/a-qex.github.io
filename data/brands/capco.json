@@ -1,0 +1,13 @@
+{
+  "id": 5534,
+  "name": "CAPCO",
+  "slug": "capco",
+  "logo": "logos/capco.svg",
+  "models": [
+    {
+      "id": 14305,
+      "name": "Custom Amusement Products Co",
+      "slug": "custom-amusement-products-co"
+    }
+  ]
+}

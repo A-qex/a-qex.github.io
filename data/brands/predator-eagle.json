@@ -1,0 +1,18 @@
+{
+  "id": 6276,
+  "name": "PREDATOR EAGLE",
+  "slug": "predator-eagle",
+  "logo": "logos/predator-eagle.svg",
+  "models": [
+    {
+      "id": 17389,
+      "name": "Predator Eagle",
+      "slug": "predator-eagle"
+    },
+    {
+      "id": 17390,
+      "name": "Predator",
+      "slug": "predator"
+    }
+  ]
+}

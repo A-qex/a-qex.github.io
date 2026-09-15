@@ -1,0 +1,13 @@
+{
+  "id": 4425,
+  "name": "USTANKCO",
+  "slug": "ustankco",
+  "logo": "logos/ustankco.svg",
+  "models": [
+    {
+      "id": 9244,
+      "name": "Ustankco LLC",
+      "slug": "ustankco-llc"
+    }
+  ]
+}

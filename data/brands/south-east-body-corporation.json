@@ -1,0 +1,13 @@
+{
+  "id": 7900,
+  "name": "SOUTH EAST BODY CORPORATION",
+  "slug": "south-east-body-corporation",
+  "logo": "logos/south-east-body-corporation.svg",
+  "models": [
+    {
+      "id": 21159,
+      "name": "South East Body Corporation Trailer",
+      "slug": "south-east-body-corporation-trailer"
+    }
+  ]
+}

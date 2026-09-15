@@ -1,0 +1,13 @@
+{
+  "id": 11885,
+  "name": "WESTGEN POWER SOLUTIONS",
+  "slug": "westgen-power-solutions",
+  "logo": "logos/westgen-power-solutions.svg",
+  "models": [
+    {
+      "id": 30655,
+      "name": "WestGen Power Solutions",
+      "slug": "westgen-power-solutions"
+    }
+  ]
+}

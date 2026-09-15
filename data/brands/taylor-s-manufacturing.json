@@ -1,0 +1,13 @@
+{
+  "id": 4373,
+  "name": "TAYLOR'S MANUFACTURING",
+  "slug": "taylor-s-manufacturing",
+  "logo": "logos/taylor-s-manufacturing.svg",
+  "models": [
+    {
+      "id": 9178,
+      "name": "Taylor's Manufacturing",
+      "slug": "taylor-s-manufacturing"
+    }
+  ]
+}

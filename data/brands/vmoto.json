@@ -1,0 +1,23 @@
+{
+  "id": 2620,
+  "name": "VMOTO",
+  "slug": "vmoto",
+  "logo": "logos/vmoto.svg",
+  "models": [
+    {
+      "id": 6460,
+      "name": "Vmoto e-max",
+      "slug": "vmoto-e-max"
+    },
+    {
+      "id": 6461,
+      "name": "Vectrix",
+      "slug": "vectrix"
+    },
+    {
+      "id": 24866,
+      "name": "Super SOCO",
+      "slug": "super-soco"
+    }
+  ]
+}

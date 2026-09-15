@@ -1,0 +1,13 @@
+{
+  "id": 12779,
+  "name": "SUPERIOR STORAGE TANKS & TRAILERS",
+  "slug": "superior-storage-tanks-trailers",
+  "logo": "logos/superior-storage-tanks-trailers.svg",
+  "models": [
+    {
+      "id": 33650,
+      "name": "SUPERIOR STORAGE TANKS & TRAILERS",
+      "slug": "superior-storage-tanks-trailers"
+    }
+  ]
+}

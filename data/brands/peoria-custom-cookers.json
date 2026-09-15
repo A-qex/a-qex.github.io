@@ -1,0 +1,13 @@
+{
+  "id": 2702,
+  "name": "PEORIA CUSTOM COOKERS",
+  "slug": "peoria-custom-cookers",
+  "logo": "logos/peoria-custom-cookers.svg",
+  "models": [
+    {
+      "id": 6620,
+      "name": "Peoria Custom Cookers",
+      "slug": "peoria-custom-cookers"
+    }
+  ]
+}

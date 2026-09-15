@@ -1,0 +1,13 @@
+{
+  "id": 8993,
+  "name": "B & S CONCESSION",
+  "slug": "b-s-concession",
+  "logo": "logos/b-s-concession.svg",
+  "models": [
+    {
+      "id": 23120,
+      "name": "B & S Concession",
+      "slug": "b-s-concession"
+    }
+  ]
+}

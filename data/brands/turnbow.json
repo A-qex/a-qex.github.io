@@ -1,0 +1,13 @@
+{
+  "id": 5957,
+  "name": "TURNBOW",
+  "slug": "turnbow",
+  "logo": "logos/turnbow.svg",
+  "models": [
+    {
+      "id": 15658,
+      "name": "Turnbow Trailer",
+      "slug": "turnbow-trailer"
+    }
+  ]
+}

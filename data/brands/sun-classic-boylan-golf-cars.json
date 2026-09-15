@@ -1,0 +1,13 @@
+{
+  "id": 8641,
+  "name": "SUN CLASSIC (BOYLAN GOLF CARS)",
+  "slug": "sun-classic-boylan-golf-cars",
+  "logo": "logos/sun-classic-boylan-golf-cars.svg",
+  "models": [
+    {
+      "id": 22672,
+      "name": "Sun Classic",
+      "slug": "sun-classic"
+    }
+  ]
+}

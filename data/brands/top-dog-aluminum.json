@@ -1,0 +1,13 @@
+{
+  "id": 3693,
+  "name": "TOP DOG ALUMINUM",
+  "slug": "top-dog-aluminum",
+  "logo": "logos/top-dog-aluminum.svg",
+  "models": [
+    {
+      "id": 8116,
+      "name": "Top Dog Aluminum",
+      "slug": "top-dog-aluminum"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5752,
+  "name": "WURST",
+  "slug": "wurst",
+  "logo": "logos/wurst.svg",
+  "models": [
+    {
+      "id": 15000,
+      "name": "WURST MACHINE AND WELDING",
+      "slug": "wurst-machine-and-welding"
+    }
+  ]
+}

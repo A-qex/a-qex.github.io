@@ -1,0 +1,48 @@
+{
+  "id": 4451,
+  "name": "YESTER YEAR AUTO",
+  "slug": "yester-year-auto",
+  "logo": "logos/yester-year-auto.svg",
+  "models": [
+    {
+      "id": 9309,
+      "name": "Vicky",
+      "slug": "vicky"
+    },
+    {
+      "id": 27125,
+      "name": "Cobra",
+      "slug": "cobra"
+    },
+    {
+      "id": 27126,
+      "name": "Willys",
+      "slug": "willys"
+    },
+    {
+      "id": 27127,
+      "name": "Cabriolet",
+      "slug": "cabriolet"
+    },
+    {
+      "id": 27128,
+      "name": "Coupe",
+      "slug": "coupe"
+    },
+    {
+      "id": 27129,
+      "name": "Delivery",
+      "slug": "delivery"
+    },
+    {
+      "id": 27130,
+      "name": "Club Pickup",
+      "slug": "club-pickup"
+    },
+    {
+      "id": 27131,
+      "name": "Bucket",
+      "slug": "bucket"
+    }
+  ]
+}

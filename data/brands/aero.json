@@ -1,0 +1,168 @@
+{
+  "id": 8591,
+  "name": "AERO",
+  "slug": "aero",
+  "logo": "logos/aero.svg",
+  "models": [
+    {
+      "id": 3961,
+      "name": "Aerobilt Manufacturing",
+      "slug": "aerobilt-manufacturing"
+    },
+    {
+      "id": 4556,
+      "name": "Aerovault",
+      "slug": "aerovault"
+    },
+    {
+      "id": 5403,
+      "name": "LET'S GO AERO",
+      "slug": "let-s-go-aero"
+    },
+    {
+      "id": 10594,
+      "name": "Luxury Edition",
+      "slug": "luxury-edition"
+    },
+    {
+      "id": 13353,
+      "name": "Aero Teardrops, LLC",
+      "slug": "aero-teardrops-llc"
+    },
+    {
+      "id": 15409,
+      "name": "RAINBOW",
+      "slug": "rainbow"
+    },
+    {
+      "id": 17901,
+      "name": "Aero Flite",
+      "slug": "aero-flite"
+    },
+    {
+      "id": 19736,
+      "name": "Aeroglas Trailer",
+      "slug": "aeroglas-trailer"
+    },
+    {
+      "id": 20941,
+      "name": "Luggage",
+      "slug": "luggage"
+    },
+    {
+      "id": 20942,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 20943,
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "id": 21117,
+      "name": "AEROPUP Trailers LLC",
+      "slug": "aeropup-trailers-llc"
+    },
+    {
+      "id": 22581,
+      "name": "50/100",
+      "slug": "50-100"
+    },
+    {
+      "id": 23006,
+      "name": "Aeroswint Trailers",
+      "slug": "aeroswint-trailers"
+    },
+    {
+      "id": 23012,
+      "name": "DIO",
+      "slug": "dio"
+    },
+    {
+      "id": 23013,
+      "name": "ZX5",
+      "slug": "zx5"
+    },
+    {
+      "id": 23486,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 25256,
+      "name": "RPM Aerovault",
+      "slug": "rpm-aerovault"
+    },
+    {
+      "id": 26553,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 26554,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 27210,
+      "name": "Aero Build LLC",
+      "slug": "aero-build-llc"
+    },
+    {
+      "id": 27784,
+      "name": "FM Aerovault",
+      "slug": "fm-aerovault"
+    },
+    {
+      "id": 28174,
+      "name": "AEROTECH COATINGS LLC",
+      "slug": "aerotech-coatings-llc"
+    },
+    {
+      "id": 29568,
+      "name": "1100",
+      "slug": "1100"
+    },
+    {
+      "id": 29569,
+      "name": "1100i",
+      "slug": "1100i"
+    },
+    {
+      "id": 29570,
+      "name": "950",
+      "slug": "950"
+    },
+    {
+      "id": 29571,
+      "name": "850",
+      "slug": "850"
+    },
+    {
+      "id": 30732,
+      "name": "Aero Trailers",
+      "slug": "aero-trailers"
+    },
+    {
+      "id": 33629,
+      "name": "BOBBER",
+      "slug": "bobber"
+    },
+    {
+      "id": 33630,
+      "name": "CHOPPER",
+      "slug": "chopper"
+    },
+    {
+      "id": 33631,
+      "name": "BOARD AND TRACK",
+      "slug": "board-and-track"
+    },
+    {
+      "id": 37858,
+      "name": "Aero Motors",
+      "slug": "aero-motors"
+    }
+  ]
+}

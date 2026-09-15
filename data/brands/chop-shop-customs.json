@@ -1,0 +1,13 @@
+{
+  "id": 7877,
+  "name": "CHOP SHOP CUSTOMS",
+  "slug": "chop-shop-customs",
+  "logo": "logos/chop-shop-customs.svg",
+  "models": [
+    {
+      "id": 21104,
+      "name": "Chop Shop Customs  Motorcycle",
+      "slug": "chop-shop-customs-motorcycle"
+    }
+  ]
+}

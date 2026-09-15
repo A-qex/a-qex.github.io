@@ -1,0 +1,73 @@
+{
+  "id": 1811,
+  "name": "DAIX",
+  "slug": "daix",
+  "logo": "logos/daix.svg",
+  "models": [
+    {
+      "id": 5293,
+      "name": "1st Generation",
+      "slug": "1st-generation"
+    },
+    {
+      "id": 5294,
+      "name": "2nd Generation",
+      "slug": "2nd-generation"
+    },
+    {
+      "id": 5295,
+      "name": "3rd Generation",
+      "slug": "3rd-generation"
+    },
+    {
+      "id": 27041,
+      "name": "1st Generation",
+      "slug": "1st-generation"
+    },
+    {
+      "id": 27042,
+      "name": "2nd Generation",
+      "slug": "2nd-generation"
+    },
+    {
+      "id": 27043,
+      "name": "3rd Generation",
+      "slug": "3rd-generation"
+    },
+    {
+      "id": 29232,
+      "name": "PBZ110-1;PBZ110-11S;PBZ110-1P;PBZ110-5;PBZ125-2;PBZ125-2S;PBZ125- 3;PMZ125-1;PMZ125-1S;PMZ125-2;PMZ125-3;PMZ125-4",
+      "slug": "pbz110-1-pbz110-11s-pbz110-1p-pbz110-5-pbz125-2-pbz125-2s-pbz125-3-pmz125-1-pmz125-1s-pmz125-2-pmz125-3-pmz125-4"
+    },
+    {
+      "id": 29233,
+      "name": "PMZ50-16;PMZ50-17;PMZ50-4J;PMZ50-M1;PMZ50-M3;PMZ150-10;PMZ150- 11;PMZ150-15;PMZ150-17;PMZ150-3C",
+      "slug": "pmz50-16-pmz50-17-pmz50-4j-pmz50-m1-pmz50-m3-pmz150-10-pmz150-11-pmz150-15-pmz150-17-pmz150-3c"
+    },
+    {
+      "id": 29234,
+      "name": "PST50-1;PST50-16;PST50-17;PST50-19N;PST50-1Z;PST50-2;PST150-10;PST150- 17;PST150-19N;PST150-2;PST150-8;PST150-9Z",
+      "slug": "pst50-1-pst50-16-pst50-17-pst50-19n-pst50-1z-pst50-2-pst150-10-pst150-17-pst150-19n-pst150-2-pst150-8-pst150-9z"
+    },
+    {
+      "id": 29235,
+      "name": "PMZ50-19;PMZ50-21;PMZ50-22;PMZ150-19;PMZ150-21;PMZ150-22 W=PAZ125-1;PAZ125-2;PAZ125-3;PAZ200-1;PAZ200-2",
+      "slug": "pmz50-19-pmz50-21-pmz50-22-pmz150-19-pmz150-21-pmz150-22-w-paz125-1-paz125-2-paz125-3-paz200-1-paz200-2"
+    },
+    {
+      "id": 29236,
+      "name": "PAH110-2;PAH110-2R;PAH110-8S;PAH125-11;PAH125-12;PAH125-8E;PAH125-8S",
+      "slug": "pah110-2-pah110-2r-pah110-8s-pah125-11-pah125-12-pah125-8e-pah125-8s"
+    },
+    {
+      "id": 29237,
+      "name": "PST300-20;PST300-21;PST300C;PST300T;PMZ300T",
+      "slug": "pst300-20-pst300-21-pst300c-pst300t-pmz300t"
+    },
+    {
+      "id": 29238,
+      "name": "PAZ125-1;PAZ125-2;PAZ125-3;PAZ200-1;PAZ200-2",
+      "slug": "paz125-1-paz125-2-paz125-3-paz200-1-paz200-2"
+    }
+  ]
+}

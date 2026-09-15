@@ -1,0 +1,13 @@
+{
+  "id": 7761,
+  "name": "SCULPTURE CYCLES",
+  "slug": "sculpture-cycles",
+  "logo": "logos/sculpture-cycles.svg",
+  "models": [
+    {
+      "id": 20817,
+      "name": "Sculpture Cycles",
+      "slug": "sculpture-cycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7514,
+  "name": "AAR WELDING",
+  "slug": "aar-welding",
+  "logo": "logos/aar-welding.svg",
+  "models": [
+    {
+      "id": 20379,
+      "name": "AAR Welding",
+      "slug": "aar-welding"
+    }
+  ]
+}

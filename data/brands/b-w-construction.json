@@ -1,0 +1,13 @@
+{
+  "id": 7925,
+  "name": "B & W CONSTRUCTION",
+  "slug": "b-w-construction",
+  "logo": "logos/b-w-construction.svg",
+  "models": [
+    {
+      "id": 21194,
+      "name": "B & W CONSTRUCTION TRAILER",
+      "slug": "b-w-construction-trailer"
+    }
+  ]
+}

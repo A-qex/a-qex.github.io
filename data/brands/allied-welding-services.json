@@ -1,0 +1,13 @@
+{
+  "id": 7694,
+  "name": "ALLIED WELDING SERVICES",
+  "slug": "allied-welding-services",
+  "logo": "logos/allied-welding-services.svg",
+  "models": [
+    {
+      "id": 20691,
+      "name": "Allied Welding Services Trailer",
+      "slug": "allied-welding-services-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9983,
+  "name": "AUTOMATED BIOMASS SYSTEMS",
+  "slug": "automated-biomass-systems",
+  "logo": "logos/automated-biomass-systems.svg",
+  "models": [
+    {
+      "id": 25835,
+      "name": "Automated Biomass Systems",
+      "slug": "automated-biomass-systems"
+    }
+  ]
+}

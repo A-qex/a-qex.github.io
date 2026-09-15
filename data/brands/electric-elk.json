@@ -1,0 +1,13 @@
+{
+  "id": 11780,
+  "name": "ELECTRIC ELK",
+  "slug": "electric-elk",
+  "logo": "logos/electric-elk.svg",
+  "models": [
+    {
+      "id": 30421,
+      "name": "Electric Elk",
+      "slug": "electric-elk"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": 13499,
+  "name": "EVENTURE (XIYAO)",
+  "slug": "eventure-xiyao",
+  "logo": "logos/eventure-xiyao.svg",
+  "models": [
+    {
+      "id": 35868,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 35875,
+      "name": "EM02",
+      "slug": "em02"
+    },
+    {
+      "id": 35882,
+      "name": "EM03",
+      "slug": "em03"
+    },
+    {
+      "id": 35889,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 35896,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 35903,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 35910,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 35917,
+      "name": "EM08",
+      "slug": "em08"
+    },
+    {
+      "id": 35924,
+      "name": "EM09",
+      "slug": "em09"
+    },
+    {
+      "id": 35931,
+      "name": "EM10",
+      "slug": "em10"
+    },
+    {
+      "id": 35938,
+      "name": "EM11",
+      "slug": "em11"
+    },
+    {
+      "id": 35945,
+      "name": "EM12",
+      "slug": "em12"
+    },
+    {
+      "id": 35952,
+      "name": "EM13",
+      "slug": "em13"
+    },
+    {
+      "id": 35959,
+      "name": "EM14",
+      "slug": "em14"
+    },
+    {
+      "id": 35966,
+      "name": "EM15",
+      "slug": "em15"
+    },
+    {
+      "id": 35973,
+      "name": "EM16",
+      "slug": "em16"
+    },
+    {
+      "id": 35980,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 35987,
+      "name": "EM18",
+      "slug": "em18"
+    },
+    {
+      "id": 35994,
+      "name": "EM19",
+      "slug": "em19"
+    },
+    {
+      "id": 36001,
+      "name": "EM20",
+      "slug": "em20"
+    }
+  ]
+}

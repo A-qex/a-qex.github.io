@@ -1,0 +1,13 @@
+{
+  "id": 3572,
+  "name": "TYCO FIRE PROTECTION PRODUCTS",
+  "slug": "tyco-fire-protection-products",
+  "logo": "logos/tyco-fire-protection-products.svg",
+  "models": [
+    {
+      "id": 7925,
+      "name": "Tyco Fire Protection Products",
+      "slug": "tyco-fire-protection-products"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 11723,
+  "name": "EBC",
+  "slug": "ebc",
+  "logo": "logos/ebc.svg",
+  "models": [
+    {
+      "id": 7540,
+      "name": "TEBCO of KY, Inc",
+      "slug": "tebco-of-ky-inc"
+    },
+    {
+      "id": 15681,
+      "name": "Webco Pacific Trailer",
+      "slug": "webco-pacific-trailer"
+    },
+    {
+      "id": 30319,
+      "name": "E-bicycle",
+      "slug": "e-bicycle"
+    }
+  ]
+}

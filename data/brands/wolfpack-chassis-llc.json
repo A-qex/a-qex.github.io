@@ -1,0 +1,13 @@
+{
+  "id": 4899,
+  "name": "WOLFPACK CHASSIS, LLC",
+  "slug": "wolfpack-chassis-llc",
+  "logo": "logos/wolfpack-chassis-llc.svg",
+  "models": [
+    {
+      "id": 11931,
+      "name": "Wolfpack Chassis, LLC",
+      "slug": "wolfpack-chassis-llc"
+    }
+  ]
+}

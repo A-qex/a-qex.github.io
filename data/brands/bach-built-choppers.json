@@ -1,0 +1,13 @@
+{
+  "id": 1604,
+  "name": "BACH BUILT CHOPPERS",
+  "slug": "bach-built-choppers",
+  "logo": "logos/bach-built-choppers.svg",
+  "models": [
+    {
+      "id": 5007,
+      "name": "Bach Built Choppers",
+      "slug": "bach-built-choppers"
+    }
+  ]
+}

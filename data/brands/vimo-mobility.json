@@ -1,0 +1,18 @@
+{
+  "id": 14214,
+  "name": "VIMO MOBILITY",
+  "slug": "vimo-mobility",
+  "logo": "logos/vimo-mobility.svg",
+  "models": [
+    {
+      "id": 38500,
+      "name": "C1",
+      "slug": "c1"
+    },
+    {
+      "id": 38501,
+      "name": "P1",
+      "slug": "p1"
+    }
+  ]
+}

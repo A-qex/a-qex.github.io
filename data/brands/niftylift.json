@@ -1,0 +1,13 @@
+{
+  "id": 2283,
+  "name": "NIFTYLIFT",
+  "slug": "niftylift",
+  "logo": "logos/niftylift.svg",
+  "models": [
+    {
+      "id": 6112,
+      "name": "Niftylift",
+      "slug": "niftylift"
+    }
+  ]
+}

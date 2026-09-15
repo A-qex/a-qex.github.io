@@ -1,0 +1,68 @@
+{
+  "id": 6480,
+  "name": "CONFEDERATE",
+  "slug": "confederate",
+  "logo": "logos/confederate.svg",
+  "models": [
+    {
+      "id": 17788,
+      "name": "Hellcat",
+      "slug": "hellcat"
+    },
+    {
+      "id": 17789,
+      "name": "Wraith",
+      "slug": "wraith"
+    },
+    {
+      "id": 17790,
+      "name": "America GT",
+      "slug": "america-gt"
+    },
+    {
+      "id": 17791,
+      "name": "Confederado",
+      "slug": "confederado"
+    },
+    {
+      "id": 17792,
+      "name": "WIldcat",
+      "slug": "wildcat"
+    },
+    {
+      "id": 17793,
+      "name": "Crazy Horse",
+      "slug": "crazy-horse"
+    },
+    {
+      "id": 25130,
+      "name": "Combat Fighter",
+      "slug": "combat-fighter"
+    },
+    {
+      "id": 25131,
+      "name": "FA13 Bomber",
+      "slug": "fa13-bomber"
+    },
+    {
+      "id": 28719,
+      "name": "51Fighter",
+      "slug": "51fighter"
+    },
+    {
+      "id": 28723,
+      "name": "117Fighter",
+      "slug": "117fighter"
+    },
+    {
+      "id": 28725,
+      "name": "Bomber",
+      "slug": "bomber"
+    },
+    {
+      "id": 33180,
+      "name": "Fighter",
+      "slug": "fighter"
+    }
+  ]
+}

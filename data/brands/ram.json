@@ -1,0 +1,568 @@
+{
+  "id": 496,
+  "name": "RAM",
+  "slug": "ram",
+  "logo": "logos/ram.svg",
+  "models": [
+    {
+      "id": 2050,
+      "name": "Promaster City",
+      "slug": "promaster-city"
+    },
+    {
+      "id": 4494,
+      "name": "EnduraMax",
+      "slug": "enduramax"
+    },
+    {
+      "id": 4704,
+      "name": "Easton Custom L.L.C",
+      "slug": "easton-custom-l-l-c"
+    },
+    {
+      "id": 5613,
+      "name": "Best Lane Enterprises dba Ramp Free",
+      "slug": "best-lane-enterprises-dba-ramp-free"
+    },
+    {
+      "id": 6056,
+      "name": "NEXGEN FRAMING SYSTEM, LLC",
+      "slug": "nexgen-framing-system-llc"
+    },
+    {
+      "id": 6265,
+      "name": "Holiday Rambler",
+      "slug": "holiday-rambler"
+    },
+    {
+      "id": 6375,
+      "name": "Paramount Custom Cycles",
+      "slug": "paramount-custom-cycles"
+    },
+    {
+      "id": 6777,
+      "name": "Ram Transcorp",
+      "slug": "ram-transcorp"
+    },
+    {
+      "id": 6781,
+      "name": "Ramsey Fabrication",
+      "slug": "ramsey-fabrication"
+    },
+    {
+      "id": 6927,
+      "name": "PortAFrame",
+      "slug": "portaframe"
+    },
+    {
+      "id": 6980,
+      "name": "SCHRAMM, INC.",
+      "slug": "schramm-inc"
+    },
+    {
+      "id": 7678,
+      "name": "Ramp Champ",
+      "slug": "ramp-champ"
+    },
+    {
+      "id": 7965,
+      "name": "Replica",
+      "slug": "replica"
+    },
+    {
+      "id": 7966,
+      "name": "Faith",
+      "slug": "faith"
+    },
+    {
+      "id": 7967,
+      "name": "Protorype",
+      "slug": "protorype"
+    },
+    {
+      "id": 7968,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 7969,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 9326,
+      "name": "Tramont Corporation",
+      "slug": "tramont-corporation"
+    },
+    {
+      "id": 9844,
+      "name": "Tramont Manufacturing LLC",
+      "slug": "tramont-manufacturing-llc"
+    },
+    {
+      "id": 9846,
+      "name": "Robert Allen Mowery Ramco LLC",
+      "slug": "robert-allen-mowery-ramco-llc"
+    },
+    {
+      "id": 10714,
+      "name": "Rampless",
+      "slug": "rampless"
+    },
+    {
+      "id": 12086,
+      "name": "Rampless Motorcycle Trailers",
+      "slug": "rampless-motorcycle-trailers"
+    },
+    {
+      "id": 13209,
+      "name": "Ram Enterprises, LLC",
+      "slug": "ram-enterprises-llc"
+    },
+    {
+      "id": 13620,
+      "name": "1500",
+      "slug": "1500"
+    },
+    {
+      "id": 13621,
+      "name": "2500",
+      "slug": "2500"
+    },
+    {
+      "id": 13622,
+      "name": "3500",
+      "slug": "3500"
+    },
+    {
+      "id": 13623,
+      "name": "4000",
+      "slug": "4000"
+    },
+    {
+      "id": 13624,
+      "name": "4500",
+      "slug": "4500"
+    },
+    {
+      "id": 13625,
+      "name": "5500",
+      "slug": "5500"
+    },
+    {
+      "id": 13627,
+      "name": "ProMaster 1500",
+      "slug": "promaster-1500"
+    },
+    {
+      "id": 13628,
+      "name": "ProMaster 2500",
+      "slug": "promaster-2500"
+    },
+    {
+      "id": 13629,
+      "name": "ProMaster 3500",
+      "slug": "promaster-3500"
+    },
+    {
+      "id": 13907,
+      "name": "Cargo Van",
+      "slug": "cargo-van"
+    },
+    {
+      "id": 14231,
+      "name": "1000",
+      "slug": "1000"
+    },
+    {
+      "id": 14232,
+      "name": "2000",
+      "slug": "2000"
+    },
+    {
+      "id": 14233,
+      "name": "2600",
+      "slug": "2600"
+    },
+    {
+      "id": 14234,
+      "name": "3000",
+      "slug": "3000"
+    },
+    {
+      "id": 14235,
+      "name": "3600",
+      "slug": "3600"
+    },
+    {
+      "id": 14236,
+      "name": "HX-1000",
+      "slug": "hx-1000"
+    },
+    {
+      "id": 14237,
+      "name": "HX-2000",
+      "slug": "hx-2000"
+    },
+    {
+      "id": 14238,
+      "name": "HX-3000",
+      "slug": "hx-3000"
+    },
+    {
+      "id": 14361,
+      "name": "Ramptek Trailers",
+      "slug": "ramptek-trailers"
+    },
+    {
+      "id": 14901,
+      "name": "Burkett's Autorama",
+      "slug": "burkett-s-autorama"
+    },
+    {
+      "id": 15327,
+      "name": "Pyramid Manufacturing Co. Trailer",
+      "slug": "pyramid-manufacturing-co-trailer"
+    },
+    {
+      "id": 15330,
+      "name": "Ramika Industries Trailer",
+      "slug": "ramika-industries-trailer"
+    },
+    {
+      "id": 16311,
+      "name": "RAMP AGE TRAILER CO.",
+      "slug": "ramp-age-trailer-co"
+    },
+    {
+      "id": 16427,
+      "name": "512",
+      "slug": "512"
+    },
+    {
+      "id": 16428,
+      "name": "52",
+      "slug": "52"
+    },
+    {
+      "id": 16429,
+      "name": "725",
+      "slug": "725"
+    },
+    {
+      "id": 16430,
+      "name": "203",
+      "slug": "203"
+    },
+    {
+      "id": 16432,
+      "name": "234",
+      "slug": "234"
+    },
+    {
+      "id": 16433,
+      "name": "83",
+      "slug": "83"
+    },
+    {
+      "id": 16434,
+      "name": "288",
+      "slug": "288"
+    },
+    {
+      "id": 16435,
+      "name": "307",
+      "slug": "307"
+    },
+    {
+      "id": 16436,
+      "name": "62U",
+      "slug": "62u"
+    },
+    {
+      "id": 16437,
+      "name": "825U",
+      "slug": "825u"
+    },
+    {
+      "id": 16438,
+      "name": "166U",
+      "slug": "166u"
+    },
+    {
+      "id": 16439,
+      "name": "83U",
+      "slug": "83u"
+    },
+    {
+      "id": 16440,
+      "name": "925",
+      "slug": "925"
+    },
+    {
+      "id": 16441,
+      "name": "214",
+      "slug": "214"
+    },
+    {
+      "id": 16442,
+      "name": "266",
+      "slug": "266"
+    },
+    {
+      "id": 16443,
+      "name": "835",
+      "slug": "835"
+    },
+    {
+      "id": 16444,
+      "name": "2235",
+      "slug": "2235"
+    },
+    {
+      "id": 16445,
+      "name": "3510",
+      "slug": "3510"
+    },
+    {
+      "id": 16446,
+      "name": "625U",
+      "slug": "625u"
+    },
+    {
+      "id": 16447,
+      "name": "1225U",
+      "slug": "1225u"
+    },
+    {
+      "id": 16448,
+      "name": "206U",
+      "slug": "206u"
+    },
+    {
+      "id": 16449,
+      "name": "612U",
+      "slug": "612u"
+    },
+    {
+      "id": 17536,
+      "name": "KTM Aluminum Frame",
+      "slug": "ktm-aluminum-frame"
+    },
+    {
+      "id": 17537,
+      "name": "KTM Steel Frame",
+      "slug": "ktm-steel-frame"
+    },
+    {
+      "id": 17690,
+      "name": "RAMSHORN WELDING",
+      "slug": "ramshorn-welding"
+    },
+    {
+      "id": 17997,
+      "name": "FATT HOGG FRAMES",
+      "slug": "fatt-hogg-frames"
+    },
+    {
+      "id": 18958,
+      "name": "FRAMTRAC MANUFACTURING CO. LTD",
+      "slug": "framtrac-manufacturing-co-ltd"
+    },
+    {
+      "id": 19779,
+      "name": "Ramirez Trailer",
+      "slug": "ramirez-trailer"
+    },
+    {
+      "id": 21544,
+      "name": "Ram Fabrication",
+      "slug": "ram-fabrication"
+    },
+    {
+      "id": 21556,
+      "name": "LXR",
+      "slug": "lxr"
+    },
+    {
+      "id": 21557,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 21558,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 22848,
+      "name": "John Ingram, Inc.",
+      "slug": "john-ingram-inc"
+    },
+    {
+      "id": 22924,
+      "name": "TerraMarc Industries",
+      "slug": "terramarc-industries"
+    },
+    {
+      "id": 23033,
+      "name": "Tram Power Car",
+      "slug": "tram-power-car"
+    },
+    {
+      "id": 23034,
+      "name": "Tram Trailer",
+      "slug": "tram-trailer"
+    },
+    {
+      "id": 23261,
+      "name": "CP90B",
+      "slug": "cp90b"
+    },
+    {
+      "id": 23262,
+      "name": "CP102B",
+      "slug": "cp102b"
+    },
+    {
+      "id": 23263,
+      "name": "CP80B",
+      "slug": "cp80b"
+    },
+    {
+      "id": 23270,
+      "name": "EZTRJ",
+      "slug": "eztrj"
+    },
+    {
+      "id": 23271,
+      "name": "YWR",
+      "slug": "ywr"
+    },
+    {
+      "id": 23272,
+      "name": "YWVR",
+      "slug": "ywvr"
+    },
+    {
+      "id": 23273,
+      "name": "WVR",
+      "slug": "wvr"
+    },
+    {
+      "id": 23274,
+      "name": "JSR",
+      "slug": "jsr"
+    },
+    {
+      "id": 23275,
+      "name": "EZR",
+      "slug": "ezr"
+    },
+    {
+      "id": 23276,
+      "name": "EZWR",
+      "slug": "ezwr"
+    },
+    {
+      "id": 24955,
+      "name": "JR RAMIRO",
+      "slug": "jr-ramiro"
+    },
+    {
+      "id": 25532,
+      "name": "Kramo Trailers",
+      "slug": "kramo-trailers"
+    },
+    {
+      "id": 25792,
+      "name": "Urban",
+      "slug": "urban"
+    },
+    {
+      "id": 25793,
+      "name": "Dual Sport",
+      "slug": "dual-sport"
+    },
+    {
+      "id": 25794,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 25795,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 26737,
+      "name": "Brammo Street Bikes",
+      "slug": "brammo-street-bikes"
+    },
+    {
+      "id": 27649,
+      "name": "Rambler",
+      "slug": "rambler"
+    },
+    {
+      "id": 28780,
+      "name": "Metro Tram",
+      "slug": "metro-tram"
+    },
+    {
+      "id": 29469,
+      "name": "P47 Thunderbird",
+      "slug": "p47-thunderbird"
+    },
+    {
+      "id": 29470,
+      "name": "P63 King Cobra",
+      "slug": "p63-king-cobra"
+    },
+    {
+      "id": 29471,
+      "name": "P51 Mustang",
+      "slug": "p51-mustang"
+    },
+    {
+      "id": 29472,
+      "name": "B17 Bomber",
+      "slug": "b17-bomber"
+    },
+    {
+      "id": 29473,
+      "name": "B29 Super Fortress",
+      "slug": "b29-super-fortress"
+    },
+    {
+      "id": 29474,
+      "name": "P38 Lightning",
+      "slug": "p38-lightning"
+    },
+    {
+      "id": 29475,
+      "name": "P40 Warhawk",
+      "slug": "p40-warhawk"
+    },
+    {
+      "id": 30654,
+      "name": "ROAD TRAMPS MC",
+      "slug": "road-tramps-mc"
+    },
+    {
+      "id": 30892,
+      "name": "Framar",
+      "slug": "framar"
+    },
+    {
+      "id": 32583,
+      "name": "RAMSA",
+      "slug": "ramsa"
+    },
+    {
+      "id": 38472,
+      "name": "Duramex",
+      "slug": "duramex"
+    }
+  ]
+}

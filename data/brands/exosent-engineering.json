@@ -1,0 +1,13 @@
+{
+  "id": 885,
+  "name": "EXOSENT ENGINEERING",
+  "slug": "exosent-engineering",
+  "logo": "logos/exosent-engineering.svg",
+  "models": [
+    {
+      "id": 4060,
+      "name": "Exosent Engineering",
+      "slug": "exosent-engineering"
+    }
+  ]
+}

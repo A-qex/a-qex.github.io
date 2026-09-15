@@ -1,0 +1,178 @@
+{
+  "id": 3863,
+  "name": "ZHEJIANG JMSTAR SHENKE MOTORCYCLE CO",
+  "slug": "zhejiang-jmstar-shenke-motorcycle-co",
+  "logo": "logos/zhejiang-jmstar-shenke-motorcycle-co.svg",
+  "models": [
+    {
+      "id": 8432,
+      "name": "ZHEJIANG JMSTAR SHENKE MOTORCYCLE CO",
+      "slug": "zhejiang-jmstar-shenke-motorcycle-co"
+    },
+    {
+      "id": 8433,
+      "name": "YY150T/YY250T/YY150/YY250",
+      "slug": "yy150t-yy250t-yy150-yy250"
+    },
+    {
+      "id": 8434,
+      "name": "YY150T-2/YY250T-2/YY150-2/YY250-2",
+      "slug": "yy150t-2-yy250t-2-yy150-2-yy250-2"
+    },
+    {
+      "id": 8435,
+      "name": "YY50QT-3/YY150T-3/YY250T-3",
+      "slug": "yy50qt-3-yy150t-3-yy250t-3"
+    },
+    {
+      "id": 8436,
+      "name": "YY150T-4",
+      "slug": "yy150t-4"
+    },
+    {
+      "id": 8437,
+      "name": "YY50QT-5/YY150T-5",
+      "slug": "yy50qt-5-yy150t-5"
+    },
+    {
+      "id": 8438,
+      "name": "YY50QT-6",
+      "slug": "yy50qt-6"
+    },
+    {
+      "id": 8439,
+      "name": "YY50QT-7",
+      "slug": "yy50qt-7"
+    },
+    {
+      "id": 8440,
+      "name": "YY50QT-8/YY150T-8/YY250T-8",
+      "slug": "yy50qt-8-yy150t-8-yy250t-8"
+    },
+    {
+      "id": 8441,
+      "name": "YY50QT-10/YY150T-10",
+      "slug": "yy50qt-10-yy150t-10"
+    },
+    {
+      "id": 8442,
+      "name": "YY50QT-12/YY150T-12/YY250T-12",
+      "slug": "yy50qt-12-yy150t-12-yy250t-12"
+    },
+    {
+      "id": 8443,
+      "name": "YY50QT-16",
+      "slug": "yy50qt-16"
+    },
+    {
+      "id": 8444,
+      "name": "YY50QT-21/YY150T-21",
+      "slug": "yy50qt-21-yy150t-21"
+    },
+    {
+      "id": 8445,
+      "name": "YY50QT-28/YY150T-28",
+      "slug": "yy50qt-28-yy150t-28"
+    },
+    {
+      "id": 8446,
+      "name": "YY50QT-29/YY150T-29",
+      "slug": "yy50qt-29-yy150t-29"
+    },
+    {
+      "id": 8447,
+      "name": "YY50QT-30/YY150T-30",
+      "slug": "yy50qt-30-yy150t-30"
+    },
+    {
+      "id": 8448,
+      "name": "YY150T-19/YY250T-19",
+      "slug": "yy150t-19-yy250t-19"
+    },
+    {
+      "id": 8449,
+      "name": "YY250T-2A",
+      "slug": "yy250t-2a"
+    },
+    {
+      "id": 10504,
+      "name": "YY350S or YY350L To YY800S or YY800L",
+      "slug": "yy350s-or-yy350l-to-yy800s-or-yy800l"
+    },
+    {
+      "id": 10505,
+      "name": "YY350S-2 or YY350L-2 To YY8000S-2 or YY8000L-2",
+      "slug": "yy350s-2-or-yy350l-2-to-yy8000s-2-or-yy8000l-2"
+    },
+    {
+      "id": 10506,
+      "name": "YY305S-3 or YY350L-3 To YY8000S-3 or YY8000L-3",
+      "slug": "yy305s-3-or-yy350l-3-to-yy8000s-3-or-yy8000l-3"
+    },
+    {
+      "id": 10508,
+      "name": "YY350S-4 or YY350L-4 To YY8000S-4 or YY8000L-4",
+      "slug": "yy350s-4-or-yy350l-4-to-yy8000s-4-or-yy8000l-4"
+    },
+    {
+      "id": 10509,
+      "name": "YY350S-5 or YY350L-5 To YY8000S-5 or YY8000L-5",
+      "slug": "yy350s-5-or-yy350l-5-to-yy8000s-5-or-yy8000l-5"
+    },
+    {
+      "id": 10510,
+      "name": "YY350S-6 or YY350L-6 To YY8000S-6 or YY8000L-6",
+      "slug": "yy350s-6-or-yy350l-6-to-yy8000s-6-or-yy8000l-6"
+    },
+    {
+      "id": 10511,
+      "name": "YY350S-7 or YY350L-7 To YY8000S-7 or YY8000L-7",
+      "slug": "yy350s-7-or-yy350l-7-to-yy8000s-7-or-yy8000l-7"
+    },
+    {
+      "id": 10512,
+      "name": "YY350S-8 or YY350L-8 To YY8000S-8 or YY8000L-8",
+      "slug": "yy350s-8-or-yy350l-8-to-yy8000s-8-or-yy8000l-8"
+    },
+    {
+      "id": 10513,
+      "name": "YY350S-10 or YY350L-10 To YY8000S-10 or YY8000L-10",
+      "slug": "yy350s-10-or-yy350l-10-to-yy8000s-10-or-yy8000l-10"
+    },
+    {
+      "id": 10514,
+      "name": "YY350S-12 or YY350L-12 To YY8000S-10 or YY8000L-12",
+      "slug": "yy350s-12-or-yy350l-12-to-yy8000s-10-or-yy8000l-12"
+    },
+    {
+      "id": 10515,
+      "name": "YY350S-16 or YY350L-16 To YY8000S-16 or YY8000L-16",
+      "slug": "yy350s-16-or-yy350l-16-to-yy8000s-16-or-yy8000l-16"
+    },
+    {
+      "id": 10516,
+      "name": "YY350S-19 or YY350L-19 To YY8000S-19 or YY8000L-19",
+      "slug": "yy350s-19-or-yy350l-19-to-yy8000s-19-or-yy8000l-19"
+    },
+    {
+      "id": 10517,
+      "name": "YY350S-21 or YY350L-21 To YY8000S-21 or YY8000L-21",
+      "slug": "yy350s-21-or-yy350l-21-to-yy8000s-21-or-yy8000l-21"
+    },
+    {
+      "id": 10518,
+      "name": "YY350S-28 or YY350L-28 To YY8000S-28 or YY8000L-28",
+      "slug": "yy350s-28-or-yy350l-28-to-yy8000s-28-or-yy8000l-28"
+    },
+    {
+      "id": 10519,
+      "name": "YY350S-29 or YY350L-29 To YY8000S-29 or YY8000L-29",
+      "slug": "yy350s-29-or-yy350l-29-to-yy8000s-29-or-yy8000l-29"
+    },
+    {
+      "id": 10520,
+      "name": "YY350S-30 or YY350L-30 To YY8000S-30 or YY8000L-30",
+      "slug": "yy350s-30-or-yy350l-30-to-yy8000s-30-or-yy8000l-30"
+    }
+  ]
+}

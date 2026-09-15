@@ -1,0 +1,13 @@
+{
+  "id": 3998,
+  "name": "CAZZANI CUSTOM CYCLES",
+  "slug": "cazzani-custom-cycles",
+  "logo": "logos/cazzani-custom-cycles.svg",
+  "models": [
+    {
+      "id": 8642,
+      "name": "Cazzani Custom Cycles Inc.",
+      "slug": "cazzani-custom-cycles-inc"
+    }
+  ]
+}

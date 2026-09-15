@@ -1,0 +1,518 @@
+{
+  "id": 485,
+  "name": "VOLVO",
+  "slug": "volvo",
+  "logo": "logos/volvo.svg",
+  "models": [
+    {
+      "id": 1959,
+      "name": "S60",
+      "slug": "s60"
+    },
+    {
+      "id": 1960,
+      "name": "S80",
+      "slug": "s80"
+    },
+    {
+      "id": 1961,
+      "name": "V60",
+      "slug": "v60"
+    },
+    {
+      "id": 1962,
+      "name": "XC60",
+      "slug": "xc60"
+    },
+    {
+      "id": 1963,
+      "name": "XC70",
+      "slug": "xc70"
+    },
+    {
+      "id": 1965,
+      "name": "VHD",
+      "slug": "vhd"
+    },
+    {
+      "id": 1966,
+      "name": "VNM",
+      "slug": "vnm"
+    },
+    {
+      "id": 1967,
+      "name": "VNL",
+      "slug": "vnl"
+    },
+    {
+      "id": 1968,
+      "name": "VAH",
+      "slug": "vah"
+    },
+    {
+      "id": 1969,
+      "name": "VNX",
+      "slug": "vnx"
+    },
+    {
+      "id": 3108,
+      "name": "VT",
+      "slug": "vt"
+    },
+    {
+      "id": 3110,
+      "name": "FM10",
+      "slug": "fm10"
+    },
+    {
+      "id": 3127,
+      "name": "S40",
+      "slug": "s40"
+    },
+    {
+      "id": 3128,
+      "name": "V50",
+      "slug": "v50"
+    },
+    {
+      "id": 3129,
+      "name": "C70",
+      "slug": "c70"
+    },
+    {
+      "id": 3130,
+      "name": "V70",
+      "slug": "v70"
+    },
+    {
+      "id": 3132,
+      "name": "XC90",
+      "slug": "xc90"
+    },
+    {
+      "id": 3144,
+      "name": "C30",
+      "slug": "c30"
+    },
+    {
+      "id": 3511,
+      "name": "9700",
+      "slug": "9700"
+    },
+    {
+      "id": 9341,
+      "name": "940 Series",
+      "slug": "940-series"
+    },
+    {
+      "id": 9342,
+      "name": "960 Series",
+      "slug": "960-series"
+    },
+    {
+      "id": 9343,
+      "name": "850 Series",
+      "slug": "850-series"
+    },
+    {
+      "id": 9353,
+      "name": "WX",
+      "slug": "wx"
+    },
+    {
+      "id": 9354,
+      "name": "WHL",
+      "slug": "whl"
+    },
+    {
+      "id": 9355,
+      "name": "WXLL",
+      "slug": "wxll"
+    },
+    {
+      "id": 9356,
+      "name": "WG",
+      "slug": "wg"
+    },
+    {
+      "id": 9357,
+      "name": "WHR",
+      "slug": "whr"
+    },
+    {
+      "id": 9358,
+      "name": "WHLB",
+      "slug": "whlb"
+    },
+    {
+      "id": 9359,
+      "name": "WHEB",
+      "slug": "wheb"
+    },
+    {
+      "id": 9360,
+      "name": "WAH",
+      "slug": "wah"
+    },
+    {
+      "id": 9361,
+      "name": "ACL",
+      "slug": "acl"
+    },
+    {
+      "id": 9362,
+      "name": "WXLM",
+      "slug": "wxlm"
+    },
+    {
+      "id": 9363,
+      "name": "WCA",
+      "slug": "wca"
+    },
+    {
+      "id": 9364,
+      "name": "WIA",
+      "slug": "wia"
+    },
+    {
+      "id": 9365,
+      "name": "CACL",
+      "slug": "cacl"
+    },
+    {
+      "id": 9366,
+      "name": "FE",
+      "slug": "fe"
+    },
+    {
+      "id": 9367,
+      "name": "CWG",
+      "slug": "cwg"
+    },
+    {
+      "id": 9368,
+      "name": "NE64",
+      "slug": "ne64"
+    },
+    {
+      "id": 9369,
+      "name": "NR64",
+      "slug": "nr64"
+    },
+    {
+      "id": 9370,
+      "name": "VN",
+      "slug": "vn"
+    },
+    {
+      "id": 9371,
+      "name": "NE42",
+      "slug": "ne42"
+    },
+    {
+      "id": 9375,
+      "name": "VNC",
+      "slug": "vnc"
+    },
+    {
+      "id": 9376,
+      "name": "FML",
+      "slug": "fml"
+    },
+    {
+      "id": 9377,
+      "name": "WXR",
+      "slug": "wxr"
+    },
+    {
+      "id": 10206,
+      "name": "V60CC",
+      "slug": "v60cc"
+    },
+    {
+      "id": 10208,
+      "name": "S60 Cross Country",
+      "slug": "s60-cross-country"
+    },
+    {
+      "id": 13798,
+      "name": "S90",
+      "slug": "s90"
+    },
+    {
+      "id": 13799,
+      "name": "V90",
+      "slug": "v90"
+    },
+    {
+      "id": 13800,
+      "name": "V90CC",
+      "slug": "v90cc"
+    },
+    {
+      "id": 14104,
+      "name": "CNE",
+      "slug": "cne"
+    },
+    {
+      "id": 14105,
+      "name": "NE",
+      "slug": "ne"
+    },
+    {
+      "id": 14106,
+      "name": "NR",
+      "slug": "nr"
+    },
+    {
+      "id": 14107,
+      "name": "CNR",
+      "slug": "cnr"
+    },
+    {
+      "id": 14118,
+      "name": "240 Series",
+      "slug": "240-series"
+    },
+    {
+      "id": 14119,
+      "name": "740 Series",
+      "slug": "740-series"
+    },
+    {
+      "id": 14120,
+      "name": "780 Series",
+      "slug": "780-series"
+    },
+    {
+      "id": 14121,
+      "name": "760 Series",
+      "slug": "760-series"
+    },
+    {
+      "id": 14122,
+      "name": "B10M",
+      "slug": "b10m"
+    },
+    {
+      "id": 14124,
+      "name": "V40",
+      "slug": "v40"
+    },
+    {
+      "id": 14125,
+      "name": "S70",
+      "slug": "s70"
+    },
+    {
+      "id": 14126,
+      "name": "Cab Over Engine HT",
+      "slug": "cab-over-engine-ht"
+    },
+    {
+      "id": 14127,
+      "name": "Cab Over Engine LT",
+      "slug": "cab-over-engine-lt"
+    },
+    {
+      "id": 14130,
+      "name": "F12 w/F7 Cab",
+      "slug": "f12-w-f7-cab"
+    },
+    {
+      "id": 14131,
+      "name": "F6 w/F7 Cab",
+      "slug": "f6-w-f7-cab"
+    },
+    {
+      "id": 14135,
+      "name": "Cab Behind Engine",
+      "slug": "cab-behind-engine"
+    },
+    {
+      "id": 14140,
+      "name": "Volvo Trailers",
+      "slug": "volvo-trailers"
+    },
+    {
+      "id": 14659,
+      "name": "260 Series",
+      "slug": "260-series"
+    },
+    {
+      "id": 15808,
+      "name": "VNR",
+      "slug": "vnr"
+    },
+    {
+      "id": 23714,
+      "name": "XC40",
+      "slug": "xc40"
+    },
+    {
+      "id": 27151,
+      "name": "VT",
+      "slug": "vt"
+    },
+    {
+      "id": 27152,
+      "name": "VS",
+      "slug": "vs"
+    },
+    {
+      "id": 28490,
+      "name": "C70 / C30",
+      "slug": "c70-c30"
+    },
+    {
+      "id": 28818,
+      "name": "C40",
+      "slug": "c40"
+    },
+    {
+      "id": 31451,
+      "name": "B12R",
+      "slug": "b12r"
+    },
+    {
+      "id": 31452,
+      "name": "B7R",
+      "slug": "b7r"
+    },
+    {
+      "id": 31453,
+      "name": "B12B",
+      "slug": "b12b"
+    },
+    {
+      "id": 31454,
+      "name": "B12M",
+      "slug": "b12m"
+    },
+    {
+      "id": 31455,
+      "name": "B9TL",
+      "slug": "b9tl"
+    },
+    {
+      "id": 31456,
+      "name": "B9R",
+      "slug": "b9r"
+    },
+    {
+      "id": 31457,
+      "name": "B9S",
+      "slug": "b9s"
+    },
+    {
+      "id": 31458,
+      "name": "B9L",
+      "slug": "b9l"
+    },
+    {
+      "id": 31459,
+      "name": "BXR",
+      "slug": "bxr"
+    },
+    {
+      "id": 31460,
+      "name": "B5R",
+      "slug": "b5r"
+    },
+    {
+      "id": 31461,
+      "name": "BRLH",
+      "slug": "brlh"
+    },
+    {
+      "id": 31462,
+      "name": "BXXR",
+      "slug": "bxxr"
+    },
+    {
+      "id": 31463,
+      "name": "BFE",
+      "slug": "bfe"
+    },
+    {
+      "id": 31464,
+      "name": "BXRB",
+      "slug": "bxrb"
+    },
+    {
+      "id": 31465,
+      "name": "B8R",
+      "slug": "b8r"
+    },
+    {
+      "id": 31466,
+      "name": "BRH",
+      "slug": "brh"
+    },
+    {
+      "id": 31467,
+      "name": "B5TL",
+      "slug": "b5tl"
+    },
+    {
+      "id": 31468,
+      "name": "BE",
+      "slug": "be"
+    },
+    {
+      "id": 31469,
+      "name": "B8L",
+      "slug": "b8l"
+    },
+    {
+      "id": 31470,
+      "name": "B13R",
+      "slug": "b13r"
+    },
+    {
+      "id": 33584,
+      "name": "VNL (4)",
+      "slug": "vnl-4"
+    },
+    {
+      "id": 34308,
+      "name": "EX30",
+      "slug": "ex30"
+    },
+    {
+      "id": 34309,
+      "name": "EX90",
+      "slug": "ex90"
+    },
+    {
+      "id": 34313,
+      "name": "EC40",
+      "slug": "ec40"
+    },
+    {
+      "id": 34314,
+      "name": "EX40",
+      "slug": "ex40"
+    },
+    {
+      "id": 35479,
+      "name": "VNR (4)",
+      "slug": "vnr-4"
+    },
+    {
+      "id": 36146,
+      "name": "EX30 CC",
+      "slug": "ex30-cc"
+    },
+    {
+      "id": 37967,
+      "name": "EX60",
+      "slug": "ex60"
+    },
+    {
+      "id": 38413,
+      "name": "VNX (4)",
+      "slug": "vnx-4"
+    }
+  ]
+}

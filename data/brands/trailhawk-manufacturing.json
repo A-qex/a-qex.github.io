@@ -1,0 +1,13 @@
+{
+  "id": 13376,
+  "name": "TRAILHAWK MANUFACTURING",
+  "slug": "trailhawk-manufacturing",
+  "logo": "logos/trailhawk-manufacturing.svg",
+  "models": [
+    {
+      "id": 35440,
+      "name": "Trailhawk Manufacturing",
+      "slug": "trailhawk-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 8005,
+  "name": "DAVES AUTO SALES",
+  "slug": "daves-auto-sales",
+  "logo": "logos/daves-auto-sales.svg",
+  "models": [
+    {
+      "id": 21410,
+      "name": "Single Axle",
+      "slug": "single-axle"
+    },
+    {
+      "id": 21411,
+      "name": "Light Duty",
+      "slug": "light-duty"
+    },
+    {
+      "id": 21412,
+      "name": "Car Hauler",
+      "slug": "car-hauler"
+    },
+    {
+      "id": 21413,
+      "name": "Gooseneck",
+      "slug": "gooseneck"
+    }
+  ]
+}

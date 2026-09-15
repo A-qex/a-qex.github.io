@@ -1,0 +1,18 @@
+{
+  "id": 5372,
+  "name": "SAGE OIL VAC, INC",
+  "slug": "sage-oil-vac-inc",
+  "logo": "logos/sage-oil-vac-inc.svg",
+  "models": [
+    {
+      "id": 13796,
+      "name": "Sage Trailer",
+      "slug": "sage-trailer"
+    },
+    {
+      "id": 19824,
+      "name": "Oil-Vac",
+      "slug": "oil-vac"
+    }
+  ]
+}

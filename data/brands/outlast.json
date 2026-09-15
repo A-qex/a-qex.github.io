@@ -1,0 +1,18 @@
+{
+  "id": 13241,
+  "name": "OUTLAST",
+  "slug": "outlast",
+  "logo": "logos/outlast.svg",
+  "models": [
+    {
+      "id": 35141,
+      "name": "Mobile Oasis",
+      "slug": "mobile-oasis"
+    },
+    {
+      "id": 35142,
+      "name": "Rural Wanderer",
+      "slug": "rural-wanderer"
+    }
+  ]
+}

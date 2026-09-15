@@ -1,0 +1,13 @@
+{
+  "id": 12692,
+  "name": "ACP TRAILERS",
+  "slug": "acp-trailers",
+  "logo": "logos/acp-trailers.svg",
+  "models": [
+    {
+      "id": 33263,
+      "name": "ACP TRAILERS",
+      "slug": "acp-trailers"
+    }
+  ]
+}

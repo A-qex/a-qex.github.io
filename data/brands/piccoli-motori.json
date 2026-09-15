@@ -1,0 +1,13 @@
+{
+  "id": 9469,
+  "name": "PICCOLI MOTORI",
+  "slug": "piccoli-motori",
+  "logo": "logos/piccoli-motori.svg",
+  "models": [
+    {
+      "id": 23732,
+      "name": "New Dribbling",
+      "slug": "new-dribbling"
+    }
+  ]
+}

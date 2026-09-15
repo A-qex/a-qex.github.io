@@ -1,0 +1,13 @@
+{
+  "id": 8308,
+  "name": "SEXTON CUSTOMS",
+  "slug": "sexton-customs",
+  "logo": "logos/sexton-customs.svg",
+  "models": [
+    {
+      "id": 22095,
+      "name": "Sexton Custom Motorcycle",
+      "slug": "sexton-custom-motorcycle"
+    }
+  ]
+}

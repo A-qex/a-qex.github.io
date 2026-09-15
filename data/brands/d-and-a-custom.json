@@ -1,0 +1,13 @@
+{
+  "id": 8398,
+  "name": "D AND A CUSTOM",
+  "slug": "d-and-a-custom",
+  "logo": "logos/d-and-a-custom.svg",
+  "models": [
+    {
+      "id": 22282,
+      "name": "D and A Custom",
+      "slug": "d-and-a-custom"
+    }
+  ]
+}

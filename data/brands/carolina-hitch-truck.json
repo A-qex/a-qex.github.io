@@ -1,0 +1,13 @@
+{
+  "id": 921,
+  "name": "CAROLINA HITCH & TRUCK",
+  "slug": "carolina-hitch-truck",
+  "logo": "logos/carolina-hitch-truck.svg",
+  "models": [
+    {
+      "id": 4083,
+      "name": "Carolina Hitch & Truck",
+      "slug": "carolina-hitch-truck"
+    }
+  ]
+}

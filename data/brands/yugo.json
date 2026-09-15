@@ -1,0 +1,33 @@
+{
+  "id": 5553,
+  "name": "YUGO",
+  "slug": "yugo",
+  "logo": "logos/yugo.svg",
+  "models": [
+    {
+      "id": 14333,
+      "name": "Yugo 45",
+      "slug": "yugo-45"
+    },
+    {
+      "id": 14334,
+      "name": "Yugo 65",
+      "slug": "yugo-65"
+    },
+    {
+      "id": 15158,
+      "name": "Yugo 55",
+      "slug": "yugo-55"
+    },
+    {
+      "id": 24189,
+      "name": "102, GV",
+      "slug": "102-gv"
+    },
+    {
+      "id": 37939,
+      "name": "YJ-Series",
+      "slug": "yj-series"
+    }
+  ]
+}

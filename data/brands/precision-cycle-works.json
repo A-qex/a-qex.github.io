@@ -1,0 +1,63 @@
+{
+  "id": 3041,
+  "name": "PRECISION CYCLE WORKS",
+  "slug": "precision-cycle-works",
+  "logo": "logos/precision-cycle-works.svg",
+  "models": [
+    {
+      "id": 7064,
+      "name": "Precision Cycle Works",
+      "slug": "precision-cycle-works"
+    },
+    {
+      "id": 11333,
+      "name": "Aggressor 300",
+      "slug": "aggressor-300"
+    },
+    {
+      "id": 11334,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 11335,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 11336,
+      "name": "Detroit Chopper",
+      "slug": "detroit-chopper"
+    },
+    {
+      "id": 11337,
+      "name": "300 Bobber",
+      "slug": "300-bobber"
+    },
+    {
+      "id": 11338,
+      "name": "Bagger",
+      "slug": "bagger"
+    },
+    {
+      "id": 11339,
+      "name": "Kendall Johnson",
+      "slug": "kendall-johnson"
+    },
+    {
+      "id": 11340,
+      "name": "Nightmare",
+      "slug": "nightmare"
+    },
+    {
+      "id": 11341,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 11342,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

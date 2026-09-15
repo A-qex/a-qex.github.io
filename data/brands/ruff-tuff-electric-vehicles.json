@@ -1,0 +1,13 @@
+{
+  "id": 3137,
+  "name": "RUFF & TUFF ELECTRIC VEHICLES",
+  "slug": "ruff-tuff-electric-vehicles",
+  "logo": "logos/ruff-tuff-electric-vehicles.svg",
+  "models": [
+    {
+      "id": 7225,
+      "name": "Ruff & Tuff Electric Vehicles",
+      "slug": "ruff-tuff-electric-vehicles"
+    }
+  ]
+}

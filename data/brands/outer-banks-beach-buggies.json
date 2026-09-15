@@ -1,0 +1,33 @@
+{
+  "id": 4987,
+  "name": "OUTER BANKS BEACH BUGGIES",
+  "slug": "outer-banks-beach-buggies",
+  "logo": "logos/outer-banks-beach-buggies.svg",
+  "models": [
+    {
+      "id": 12241,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 12242,
+      "name": "Luxury Edition",
+      "slug": "luxury-edition"
+    },
+    {
+      "id": 12243,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 12244,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 37855,
+      "name": "Outer Banks Beach Buggies",
+      "slug": "outer-banks-beach-buggies"
+    }
+  ]
+}

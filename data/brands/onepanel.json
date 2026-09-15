@@ -1,0 +1,13 @@
+{
+  "id": 13882,
+  "name": "ONEPANEL",
+  "slug": "onepanel",
+  "logo": "logos/onepanel.svg",
+  "models": [
+    {
+      "id": 37262,
+      "name": "OnePanel",
+      "slug": "onepanel"
+    }
+  ]
+}

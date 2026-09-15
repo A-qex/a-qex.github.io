@@ -1,0 +1,13 @@
+{
+  "id": 8757,
+  "name": "EXILE CYCLES",
+  "slug": "exile-cycles",
+  "logo": "logos/exile-cycles.svg",
+  "models": [
+    {
+      "id": 22850,
+      "name": "Exile Cycles",
+      "slug": "exile-cycles"
+    }
+  ]
+}

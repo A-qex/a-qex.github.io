@@ -1,0 +1,13 @@
+{
+  "id": 3699,
+  "name": "WIZARD SPEED AND DESIGN",
+  "slug": "wizard-speed-and-design",
+  "logo": "logos/wizard-speed-and-design.svg",
+  "models": [
+    {
+      "id": 8123,
+      "name": "Wizard speed and design",
+      "slug": "wizard-speed-and-design"
+    }
+  ]
+}

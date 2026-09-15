@@ -1,0 +1,288 @@
+{
+  "id": 11671,
+  "name": "EAGLE RV",
+  "slug": "eagle-rv",
+  "logo": "logos/eagle-rv.svg",
+  "models": [
+    {
+      "id": 30986,
+      "name": "284BHOK",
+      "slug": "284bhok"
+    },
+    {
+      "id": 30987,
+      "name": "280RSOK",
+      "slug": "280rsok"
+    },
+    {
+      "id": 30988,
+      "name": "312BHOK",
+      "slug": "312bhok"
+    },
+    {
+      "id": 30989,
+      "name": "294CKBS",
+      "slug": "294ckbs"
+    },
+    {
+      "id": 30990,
+      "name": "320FBOK",
+      "slug": "320fbok"
+    },
+    {
+      "id": 30991,
+      "name": "330RSTS",
+      "slug": "330rsts"
+    },
+    {
+      "id": 30992,
+      "name": "332CBOK",
+      "slug": "332cbok"
+    },
+    {
+      "id": 30993,
+      "name": "30.5CKTS",
+      "slug": "30-5ckts"
+    },
+    {
+      "id": 30994,
+      "name": "24RE",
+      "slug": "24re"
+    },
+    {
+      "id": 30995,
+      "name": "27RS",
+      "slug": "27rs"
+    },
+    {
+      "id": 30996,
+      "name": "27RL",
+      "slug": "27rl"
+    },
+    {
+      "id": 30997,
+      "name": "31MB",
+      "slug": "31mb"
+    },
+    {
+      "id": 30998,
+      "name": "30.5RSOK",
+      "slug": "30-5rsok"
+    },
+    {
+      "id": 30999,
+      "name": "26RU",
+      "slug": "26ru"
+    },
+    {
+      "id": 31000,
+      "name": "29.5BHDS",
+      "slug": "29-5bhds"
+    },
+    {
+      "id": 31001,
+      "name": "28.5RSTS",
+      "slug": "28-5rsts"
+    },
+    {
+      "id": 31002,
+      "name": "29.5BHOK",
+      "slug": "29-5bhok"
+    },
+    {
+      "id": 31003,
+      "name": "355MBQS",
+      "slug": "355mbqs"
+    },
+    {
+      "id": 31004,
+      "name": "370FB",
+      "slug": "370fb"
+    },
+    {
+      "id": 31005,
+      "name": "321RSTS",
+      "slug": "321rsts"
+    },
+    {
+      "id": 31006,
+      "name": "317RLOK",
+      "slug": "317rlok"
+    },
+    {
+      "id": 31007,
+      "name": "319MLOK",
+      "slug": "319mlok"
+    },
+    {
+      "id": 31008,
+      "name": "335RDOK",
+      "slug": "335rdok"
+    },
+    {
+      "id": 32087,
+      "name": "26REC",
+      "slug": "26rec"
+    },
+    {
+      "id": 32088,
+      "name": "29 RLC",
+      "slug": "29-rlc"
+    },
+    {
+      "id": 32089,
+      "name": "25RUC",
+      "slug": "25ruc"
+    },
+    {
+      "id": 32090,
+      "name": "29 DDB",
+      "slug": "29-ddb"
+    },
+    {
+      "id": 32091,
+      "name": "370FBTS",
+      "slug": "370fbts"
+    },
+    {
+      "id": 32092,
+      "name": "360DBOK",
+      "slug": "360dbok"
+    },
+    {
+      "id": 34181,
+      "name": "230 MLCS",
+      "slug": "230-mlcs"
+    },
+    {
+      "id": 34182,
+      "name": "275 RBCS",
+      "slug": "275-rbcs"
+    },
+    {
+      "id": 34183,
+      "name": "295 RUCD",
+      "slug": "295-rucd"
+    },
+    {
+      "id": 34184,
+      "name": "274 FKDS",
+      "slug": "274-fkds"
+    },
+    {
+      "id": 34185,
+      "name": "27 MLC",
+      "slug": "27-mlc"
+    },
+    {
+      "id": 34186,
+      "name": "31 MBT",
+      "slug": "31-mbt"
+    },
+    {
+      "id": 34187,
+      "name": "29 CBD",
+      "slug": "29-cbd"
+    },
+    {
+      "id": 34188,
+      "name": "28 CRT",
+      "slug": "28-crt"
+    },
+    {
+      "id": 34189,
+      "name": "30 CRT",
+      "slug": "30-crt"
+    },
+    {
+      "id": 34190,
+      "name": "31 QCD",
+      "slug": "31-qcd"
+    },
+    {
+      "id": 36218,
+      "name": "320 MKTS",
+      "slug": "320-mkts"
+    },
+    {
+      "id": 36219,
+      "name": "265 FKDS",
+      "slug": "265-fkds"
+    },
+    {
+      "id": 36259,
+      "name": "364 UKTS",
+      "slug": "364-ukts"
+    },
+    {
+      "id": 36260,
+      "name": "335 STS",
+      "slug": "335-sts"
+    },
+    {
+      "id": 36261,
+      "name": "325 MKTS",
+      "slug": "325-mkts"
+    },
+    {
+      "id": 36262,
+      "name": "24 MLE",
+      "slug": "24-mle"
+    },
+    {
+      "id": 36263,
+      "name": "28 BHU",
+      "slug": "28-bhu"
+    },
+    {
+      "id": 36920,
+      "name": "365 TBTS",
+      "slug": "365-tbts"
+    },
+    {
+      "id": 36921,
+      "name": "28 RKS",
+      "slug": "28-rks"
+    },
+    {
+      "id": 36922,
+      "name": "30 RLT",
+      "slug": "30-rlt"
+    },
+    {
+      "id": 37501,
+      "name": "250RLCS",
+      "slug": "250rlcs"
+    },
+    {
+      "id": 37502,
+      "name": "325 BROK",
+      "slug": "325-brok"
+    },
+    {
+      "id": 37503,
+      "name": "270 DBR",
+      "slug": "270-dbr"
+    },
+    {
+      "id": 37504,
+      "name": "28 RLT",
+      "slug": "28-rlt"
+    },
+    {
+      "id": 37505,
+      "name": "31 RLT",
+      "slug": "31-rlt"
+    },
+    {
+      "id": 37506,
+      "name": "31 QBH",
+      "slug": "31-qbh"
+    },
+    {
+      "id": 37508,
+      "name": "25 RRKC",
+      "slug": "25-rrkc"
+    }
+  ]
+}

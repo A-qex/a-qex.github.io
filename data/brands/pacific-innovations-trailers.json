@@ -1,0 +1,13 @@
+{
+  "id": 13242,
+  "name": "PACIFIC INNOVATIONS TRAILERS",
+  "slug": "pacific-innovations-trailers",
+  "logo": "logos/pacific-innovations-trailers.svg",
+  "models": [
+    {
+      "id": 35144,
+      "name": "Pacific Innovations Trailers",
+      "slug": "pacific-innovations-trailers"
+    }
+  ]
+}

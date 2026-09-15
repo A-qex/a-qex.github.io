@@ -1,0 +1,13 @@
+{
+  "id": 14233,
+  "name": "PRIME CUSTOM FABRICATION",
+  "slug": "prime-custom-fabrication",
+  "logo": "logos/prime-custom-fabrication.svg",
+  "models": [
+    {
+      "id": 38549,
+      "name": "Prime Custom Fabrication",
+      "slug": "prime-custom-fabrication"
+    }
+  ]
+}

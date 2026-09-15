@@ -1,0 +1,33 @@
+{
+  "id": 7477,
+  "name": "EXCALIBUR AUTOMOBILE CORPORATION",
+  "slug": "excalibur-automobile-corporation",
+  "logo": "logos/excalibur-automobile-corporation.svg",
+  "models": [
+    {
+      "id": 20308,
+      "name": "Excalibur Automobile Corporation Trailer",
+      "slug": "excalibur-automobile-corporation-trailer"
+    },
+    {
+      "id": 23907,
+      "name": "Sedan",
+      "slug": "sedan"
+    },
+    {
+      "id": 23908,
+      "name": "Phaeton",
+      "slug": "phaeton"
+    },
+    {
+      "id": 23909,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 23946,
+      "name": "Limousine",
+      "slug": "limousine"
+    }
+  ]
+}

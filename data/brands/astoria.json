@@ -1,0 +1,18 @@
+{
+  "id": 11084,
+  "name": "ASTORIA",
+  "slug": "astoria",
+  "logo": "logos/astoria.svg",
+  "models": [
+    {
+      "id": 18191,
+      "name": "ASTORIA INDUSTRIES, INC.",
+      "slug": "astoria-industries-inc"
+    },
+    {
+      "id": 28919,
+      "name": "Astoria",
+      "slug": "astoria"
+    }
+  ]
+}

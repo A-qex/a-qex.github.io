@@ -1,0 +1,23 @@
+{
+  "id": 8280,
+  "name": "EXCEL TRAILERS INC",
+  "slug": "excel-trailers-inc",
+  "logo": "logos/excel-trailers-inc.svg",
+  "models": [
+    {
+      "id": 22025,
+      "name": "Car Hauler",
+      "slug": "car-hauler"
+    },
+    {
+      "id": 22026,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 22027,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    }
+  ]
+}

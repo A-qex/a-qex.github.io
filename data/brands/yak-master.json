@@ -1,0 +1,13 @@
+{
+  "id": 12925,
+  "name": "YAK MASTER",
+  "slug": "yak-master",
+  "logo": "logos/yak-master.svg",
+  "models": [
+    {
+      "id": 33972,
+      "name": "Yak Master",
+      "slug": "yak-master"
+    }
+  ]
+}

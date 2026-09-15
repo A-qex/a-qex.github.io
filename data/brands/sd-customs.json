@@ -1,0 +1,13 @@
+{
+  "id": 10943,
+  "name": "SD CUSTOMS",
+  "slug": "sd-customs",
+  "logo": "logos/sd-customs.svg",
+  "models": [
+    {
+      "id": 28648,
+      "name": "SD CUSTOMS",
+      "slug": "sd-customs"
+    }
+  ]
+}

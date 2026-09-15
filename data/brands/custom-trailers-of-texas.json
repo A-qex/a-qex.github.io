@@ -1,0 +1,13 @@
+{
+  "id": 7409,
+  "name": "CUSTOM TRAILERS OF TEXAS",
+  "slug": "custom-trailers-of-texas",
+  "logo": "logos/custom-trailers-of-texas.svg",
+  "models": [
+    {
+      "id": 35304,
+      "name": "Custom Trailers of Texas",
+      "slug": "custom-trailers-of-texas"
+    }
+  ]
+}

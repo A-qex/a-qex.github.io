@@ -1,0 +1,13 @@
+{
+  "id": 10822,
+  "name": "RGS",
+  "slug": "rgs",
+  "logo": "logos/rgs.svg",
+  "models": [
+    {
+      "id": 28358,
+      "name": "RGS",
+      "slug": "rgs"
+    }
+  ]
+}

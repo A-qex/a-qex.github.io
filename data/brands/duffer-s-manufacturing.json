@@ -1,0 +1,13 @@
+{
+  "id": 1325,
+  "name": "DUFFER'S MANUFACTURING",
+  "slug": "duffer-s-manufacturing",
+  "logo": "logos/duffer-s-manufacturing.svg",
+  "models": [
+    {
+      "id": 5651,
+      "name": "Duffer's Manufacturing",
+      "slug": "duffer-s-manufacturing"
+    }
+  ]
+}

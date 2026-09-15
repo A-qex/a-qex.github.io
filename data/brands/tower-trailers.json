@@ -1,0 +1,13 @@
+{
+  "id": 3735,
+  "name": "TOWER TRAILERS",
+  "slug": "tower-trailers",
+  "logo": "logos/tower-trailers.svg",
+  "models": [
+    {
+      "id": 8177,
+      "name": "Tower Trailers",
+      "slug": "tower-trailers"
+    }
+  ]
+}

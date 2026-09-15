@@ -1,0 +1,13 @@
+{
+  "id": 13904,
+  "name": "RIVERS EDGE BOATWORKS",
+  "slug": "rivers-edge-boatworks",
+  "logo": "logos/rivers-edge-boatworks.svg",
+  "models": [
+    {
+      "id": 37301,
+      "name": "Rivers Edge Boatworks",
+      "slug": "rivers-edge-boatworks"
+    }
+  ]
+}

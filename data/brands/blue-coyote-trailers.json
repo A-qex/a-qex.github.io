@@ -1,0 +1,13 @@
+{
+  "id": 4161,
+  "name": "BLUE COYOTE TRAILERS",
+  "slug": "blue-coyote-trailers",
+  "logo": "logos/blue-coyote-trailers.svg",
+  "models": [
+    {
+      "id": 8919,
+      "name": "Blue Coyote Trailers",
+      "slug": "blue-coyote-trailers"
+    }
+  ]
+}

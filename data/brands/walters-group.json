@@ -1,0 +1,18 @@
+{
+  "id": 3535,
+  "name": "WALTERS GROUP",
+  "slug": "walters-group",
+  "logo": "logos/walters-group.svg",
+  "models": [
+    {
+      "id": 7884,
+      "name": "Walters Group Inc.",
+      "slug": "walters-group-inc"
+    },
+    {
+      "id": 11179,
+      "name": "Hot Box",
+      "slug": "hot-box"
+    }
+  ]
+}

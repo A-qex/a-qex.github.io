@@ -1,0 +1,18 @@
+{
+  "id": 8913,
+  "name": "SR TRAILERS",
+  "slug": "sr-trailers",
+  "logo": "logos/sr-trailers.svg",
+  "models": [
+    {
+      "id": 23022,
+      "name": "SR Trailers",
+      "slug": "sr-trailers"
+    },
+    {
+      "id": 35390,
+      "name": "JSR Trailers",
+      "slug": "jsr-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6883,
+  "name": "EXPLORER VAN COMPANY",
+  "slug": "explorer-van-company",
+  "logo": "logos/explorer-van-company.svg",
+  "models": [
+    {
+      "id": 18392,
+      "name": "EXPLORER VAN COMPANY",
+      "slug": "explorer-van-company"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 642,
+  "name": "CDM",
+  "slug": "cdm",
+  "logo": "logos/cdm.svg",
+  "models": [
+    {
+      "id": 3719,
+      "name": "CDM",
+      "slug": "cdm"
+    }
+  ]
+}

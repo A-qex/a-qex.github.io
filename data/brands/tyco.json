@@ -1,0 +1,23 @@
+{
+  "id": 5958,
+  "name": "TYCO",
+  "slug": "tyco",
+  "logo": "logos/tyco.svg",
+  "models": [
+    {
+      "id": 7925,
+      "name": "Tyco Fire Protection Products",
+      "slug": "tyco-fire-protection-products"
+    },
+    {
+      "id": 15659,
+      "name": "TYCO TRAILER",
+      "slug": "tyco-trailer"
+    },
+    {
+      "id": 34867,
+      "name": "HattyCo",
+      "slug": "hattyco"
+    }
+  ]
+}

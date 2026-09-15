@@ -1,0 +1,13 @@
+{
+  "id": 10988,
+  "name": "SWITCH",
+  "slug": "switch",
+  "logo": "logos/switch.svg",
+  "models": [
+    {
+      "id": 28747,
+      "name": "Standard",
+      "slug": "standard"
+    }
+  ]
+}

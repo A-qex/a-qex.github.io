@@ -1,0 +1,18 @@
+{
+  "id": 10030,
+  "name": "VINTAGE MICROBUS",
+  "slug": "vintage-microbus",
+  "logo": "logos/vintage-microbus.svg",
+  "models": [
+    {
+      "id": 25902,
+      "name": "KOMBI TRANSPORTER T2-R",
+      "slug": "kombi-transporter-t2-r"
+    },
+    {
+      "id": 25903,
+      "name": "KOMBI CAMPER T2-R",
+      "slug": "kombi-camper-t2-r"
+    }
+  ]
+}

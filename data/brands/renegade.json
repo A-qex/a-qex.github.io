@@ -1,0 +1,23 @@
+{
+  "id": 9878,
+  "name": "RENEGADE",
+  "slug": "renegade",
+  "logo": "logos/renegade.svg",
+  "models": [
+    {
+      "id": 6741,
+      "name": "Renegade Motorcycles, Inc.",
+      "slug": "renegade-motorcycles-inc"
+    },
+    {
+      "id": 25403,
+      "name": "Renegade",
+      "slug": "renegade"
+    },
+    {
+      "id": 28173,
+      "name": "RENEGADE TRAILERS LLC",
+      "slug": "renegade-trailers-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9493,
+  "name": "CARTER TRAILERS",
+  "slug": "carter-trailers",
+  "logo": "logos/carter-trailers.svg",
+  "models": [
+    {
+      "id": 23757,
+      "name": "Carter Trailers",
+      "slug": "carter-trailers"
+    }
+  ]
+}

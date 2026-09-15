@@ -1,0 +1,13 @@
+{
+  "id": 7946,
+  "name": "BODHOLT BROTHERS MANUFACTURING",
+  "slug": "bodholt-brothers-manufacturing",
+  "logo": "logos/bodholt-brothers-manufacturing.svg",
+  "models": [
+    {
+      "id": 21241,
+      "name": "Bodholt Brothers Manufacturing Trailer",
+      "slug": "bodholt-brothers-manufacturing-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5652,
+  "name": "PREMIER COACHBUILDERS INC",
+  "slug": "premier-coachbuilders-inc",
+  "logo": "logos/premier-coachbuilders-inc.svg",
+  "models": [
+    {
+      "id": 14542,
+      "name": "Premier Coachbuilders Inc",
+      "slug": "premier-coachbuilders-inc"
+    }
+  ]
+}

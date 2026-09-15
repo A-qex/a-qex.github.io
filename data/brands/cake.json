@@ -1,0 +1,53 @@
+{
+  "id": 10077,
+  "name": "CAKE",
+  "slug": "cake",
+  "logo": "logos/cake.svg",
+  "models": [
+    {
+      "id": 26030,
+      "name": "Kalk",
+      "slug": "kalk"
+    },
+    {
+      "id": 26031,
+      "name": "Osa",
+      "slug": "osa"
+    },
+    {
+      "id": 26032,
+      "name": "Kula",
+      "slug": "kula"
+    },
+    {
+      "id": 28051,
+      "name": "Osa+",
+      "slug": "osa"
+    },
+    {
+      "id": 28052,
+      "name": "Osa Lite",
+      "slug": "osa-lite"
+    },
+    {
+      "id": 28053,
+      "name": "Mosquito",
+      "slug": "mosquito"
+    },
+    {
+      "id": 29467,
+      "name": "Osa Flex",
+      "slug": "osa-flex"
+    },
+    {
+      "id": 29645,
+      "name": "Makka",
+      "slug": "makka"
+    },
+    {
+      "id": 31429,
+      "name": "Bukk",
+      "slug": "bukk"
+    }
+  ]
+}

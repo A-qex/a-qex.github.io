@@ -1,0 +1,13 @@
+{
+  "id": 1113,
+  "name": "ACCELERATED TANKS AND TRAILERS",
+  "slug": "accelerated-tanks-and-trailers",
+  "logo": "logos/accelerated-tanks-and-trailers.svg",
+  "models": [
+    {
+      "id": 4402,
+      "name": "Accelerated Tanks and Trailers",
+      "slug": "accelerated-tanks-and-trailers"
+    }
+  ]
+}

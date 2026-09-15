@@ -1,0 +1,28 @@
+{
+  "id": 10684,
+  "name": "BARSTOW KUSTOM",
+  "slug": "barstow-kustom",
+  "logo": "logos/barstow-kustom.svg",
+  "models": [
+    {
+      "id": 28104,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 32413,
+      "name": "Bagger",
+      "slug": "bagger"
+    },
+    {
+      "id": 32414,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 37869,
+      "name": "Barstow Kustom",
+      "slug": "barstow-kustom"
+    }
+  ]
+}

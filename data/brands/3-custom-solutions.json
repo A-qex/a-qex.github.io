@@ -1,0 +1,13 @@
+{
+  "id": 10123,
+  "name": "3 CUSTOM SOLUTIONS",
+  "slug": "3-custom-solutions",
+  "logo": "logos/3-custom-solutions.svg",
+  "models": [
+    {
+      "id": 26161,
+      "name": "3 Custom Solutions",
+      "slug": "3-custom-solutions"
+    }
+  ]
+}

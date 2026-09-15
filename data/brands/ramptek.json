@@ -1,0 +1,13 @@
+{
+  "id": 5559,
+  "name": "RAMPTEK",
+  "slug": "ramptek",
+  "logo": "logos/ramptek.svg",
+  "models": [
+    {
+      "id": 14361,
+      "name": "Ramptek Trailers",
+      "slug": "ramptek-trailers"
+    }
+  ]
+}

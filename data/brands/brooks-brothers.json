@@ -1,0 +1,13 @@
+{
+  "id": 3966,
+  "name": "BROOKS BROTHERS",
+  "slug": "brooks-brothers",
+  "logo": "logos/brooks-brothers.svg",
+  "models": [
+    {
+      "id": 8624,
+      "name": "Brooks Brothers",
+      "slug": "brooks-brothers"
+    }
+  ]
+}

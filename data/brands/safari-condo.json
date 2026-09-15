@@ -1,0 +1,13 @@
+{
+  "id": 2606,
+  "name": "SAFARI CONDO",
+  "slug": "safari-condo",
+  "logo": "logos/safari-condo.svg",
+  "models": [
+    {
+      "id": 6447,
+      "name": "Safari Condo",
+      "slug": "safari-condo"
+    }
+  ]
+}

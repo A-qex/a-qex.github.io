@@ -1,0 +1,18 @@
+{
+  "id": 12500,
+  "name": "ERIDE",
+  "slug": "eride",
+  "logo": "logos/eride.svg",
+  "models": [
+    {
+      "id": 8683,
+      "name": "Sureride Trailer Manufacturing",
+      "slug": "sureride-trailer-manufacturing"
+    },
+    {
+      "id": 32600,
+      "name": "BN Series",
+      "slug": "bn-series"
+    }
+  ]
+}

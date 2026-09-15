@@ -1,0 +1,13 @@
+{
+  "id": 1490,
+  "name": "DIXIE HITCH",
+  "slug": "dixie-hitch",
+  "logo": "logos/dixie-hitch.svg",
+  "models": [
+    {
+      "id": 4859,
+      "name": "Dixie Hitch",
+      "slug": "dixie-hitch"
+    }
+  ]
+}

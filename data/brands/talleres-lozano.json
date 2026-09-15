@@ -1,0 +1,13 @@
+{
+  "id": 3227,
+  "name": "TALLERES LOZANO",
+  "slug": "talleres-lozano",
+  "logo": "logos/talleres-lozano.svg",
+  "models": [
+    {
+      "id": 7361,
+      "name": "Talleres Lozano",
+      "slug": "talleres-lozano"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 5580,
+  "name": "PANTHER MOTORS INC",
+  "slug": "panther-motors-inc",
+  "logo": "logos/panther-motors-inc.svg",
+  "models": [
+    {
+      "id": 14425,
+      "name": "P50",
+      "slug": "p50"
+    },
+    {
+      "id": 14426,
+      "name": "P150",
+      "slug": "p150"
+    },
+    {
+      "id": 17889,
+      "name": "PANTHER",
+      "slug": "panther"
+    }
+  ]
+}

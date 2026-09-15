@@ -1,0 +1,13 @@
+{
+  "id": 3991,
+  "name": "CAPITAL INDUSTRIAL",
+  "slug": "capital-industrial",
+  "logo": "logos/capital-industrial.svg",
+  "models": [
+    {
+      "id": 8653,
+      "name": "Capital Industrial, Inc.",
+      "slug": "capital-industrial-inc"
+    }
+  ]
+}

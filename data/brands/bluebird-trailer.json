@@ -1,0 +1,13 @@
+{
+  "id": 9485,
+  "name": "BLUEBIRD TRAILER",
+  "slug": "bluebird-trailer",
+  "logo": "logos/bluebird-trailer.svg",
+  "models": [
+    {
+      "id": 23750,
+      "name": "Bluebird Turf Products",
+      "slug": "bluebird-turf-products"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 4170,
+  "name": "WOOD-TEX CORPORATE LLC",
+  "slug": "wood-tex-corporate-llc",
+  "logo": "logos/wood-tex-corporate-llc.svg",
+  "models": [
+    {
+      "id": 8929,
+      "name": "Wood-Tex Trailer",
+      "slug": "wood-tex-trailer"
+    },
+    {
+      "id": 8930,
+      "name": "Wood-Tex RV",
+      "slug": "wood-tex-rv"
+    }
+  ]
+}

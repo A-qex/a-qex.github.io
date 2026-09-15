@@ -1,0 +1,13 @@
+{
+  "id": 10323,
+  "name": "BVF TRAILER",
+  "slug": "bvf-trailer",
+  "logo": "logos/bvf-trailer.svg",
+  "models": [
+    {
+      "id": 27320,
+      "name": "BVF Trailer",
+      "slug": "bvf-trailer"
+    }
+  ]
+}

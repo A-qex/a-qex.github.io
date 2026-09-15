@@ -1,0 +1,13 @@
+{
+  "id": 7623,
+  "name": "PITT STEEL",
+  "slug": "pitt-steel",
+  "logo": "logos/pitt-steel.svg",
+  "models": [
+    {
+      "id": 20563,
+      "name": "Pitt Steel",
+      "slug": "pitt-steel"
+    }
+  ]
+}

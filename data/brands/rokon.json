@@ -1,0 +1,33 @@
+{
+  "id": 4763,
+  "name": "ROKON",
+  "slug": "rokon",
+  "logo": "logos/rokon.svg",
+  "models": [
+    {
+      "id": 10205,
+      "name": "Ranger",
+      "slug": "ranger"
+    },
+    {
+      "id": 13432,
+      "name": "AQUA-TRAC",
+      "slug": "aqua-trac"
+    },
+    {
+      "id": 13433,
+      "name": "SCOUT",
+      "slug": "scout"
+    },
+    {
+      "id": 13434,
+      "name": "TRAIL-BREAKER",
+      "slug": "trail-breaker"
+    },
+    {
+      "id": 13435,
+      "name": "DIESEL",
+      "slug": "diesel"
+    }
+  ]
+}

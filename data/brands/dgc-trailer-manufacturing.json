@@ -1,0 +1,13 @@
+{
+  "id": 8668,
+  "name": "DGC TRAILER MANUFACTURING",
+  "slug": "dgc-trailer-manufacturing",
+  "logo": "logos/dgc-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 22720,
+      "name": "DGC Trailer Manufacturing",
+      "slug": "dgc-trailer-manufacturing"
+    }
+  ]
+}

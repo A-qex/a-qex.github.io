@@ -1,0 +1,13 @@
+{
+  "id": 6245,
+  "name": "ROCKET FIBERGLASS",
+  "slug": "rocket-fiberglass",
+  "logo": "logos/rocket-fiberglass.svg",
+  "models": [
+    {
+      "id": 17321,
+      "name": "ROCKET FIBERGLASS",
+      "slug": "rocket-fiberglass"
+    }
+  ]
+}

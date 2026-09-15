@@ -1,0 +1,13 @@
+{
+  "id": 3060,
+  "name": "ROADRUNNER TRAILERS, LLC",
+  "slug": "roadrunner-trailers-llc",
+  "logo": "logos/roadrunner-trailers-llc.svg",
+  "models": [
+    {
+      "id": 29549,
+      "name": "Roadrunner Trailers, LLC",
+      "slug": "roadrunner-trailers-llc"
+    }
+  ]
+}

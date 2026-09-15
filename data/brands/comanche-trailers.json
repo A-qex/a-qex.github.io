@@ -1,0 +1,13 @@
+{
+  "id": 9319,
+  "name": "COMANCHE TRAILERS",
+  "slug": "comanche-trailers",
+  "logo": "logos/comanche-trailers.svg",
+  "models": [
+    {
+      "id": 23555,
+      "name": "Comanche Trailers",
+      "slug": "comanche-trailers"
+    }
+  ]
+}

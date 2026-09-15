@@ -1,0 +1,13 @@
+{
+  "id": 3846,
+  "name": "WILD WEST TRAILERS",
+  "slug": "wild-west-trailers",
+  "logo": "logos/wild-west-trailers.svg",
+  "models": [
+    {
+      "id": 8399,
+      "name": "Wild West Trailers",
+      "slug": "wild-west-trailers"
+    }
+  ]
+}

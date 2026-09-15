@@ -1,0 +1,13 @@
+{
+  "id": 13078,
+  "name": "RRR (TRIPLE R)",
+  "slug": "rrr-triple-r",
+  "logo": "logos/rrr-triple-r.svg",
+  "models": [
+    {
+      "id": 34706,
+      "name": "RRR",
+      "slug": "rrr"
+    }
+  ]
+}

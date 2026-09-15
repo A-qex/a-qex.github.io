@@ -1,0 +1,13 @@
+{
+  "id": 10060,
+  "name": "RIDGEFIELD CUSTOM TRAILERS",
+  "slug": "ridgefield-custom-trailers",
+  "logo": "logos/ridgefield-custom-trailers.svg",
+  "models": [
+    {
+      "id": 26007,
+      "name": "Ridgefield Custom Trailers",
+      "slug": "ridgefield-custom-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3605,
+  "name": "WATCO TRUCK RIGGING",
+  "slug": "watco-truck-rigging",
+  "logo": "logos/watco-truck-rigging.svg",
+  "models": [
+    {
+      "id": 7989,
+      "name": "Watco Truck Rigging, Inc.",
+      "slug": "watco-truck-rigging-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1877,
+  "name": "TWAMCO TRAILER",
+  "slug": "twamco-trailer",
+  "logo": "logos/twamco-trailer.svg",
+  "models": [
+    {
+      "id": 5367,
+      "name": "Twamco Trailer",
+      "slug": "twamco-trailer"
+    }
+  ]
+}

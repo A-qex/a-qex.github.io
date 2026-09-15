@@ -1,0 +1,13 @@
+{
+  "id": 10408,
+  "name": "TRAILERS OF KNOXVILLE",
+  "slug": "trailers-of-knoxville",
+  "logo": "logos/trailers-of-knoxville.svg",
+  "models": [
+    {
+      "id": 27469,
+      "name": "Trailers of Knoxville",
+      "slug": "trailers-of-knoxville"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1134,
+  "name": "EL-MAR",
+  "slug": "el-mar",
+  "logo": "logos/el-mar.svg",
+  "models": [
+    {
+      "id": 4423,
+      "name": "EL-MAR",
+      "slug": "el-mar"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12216,
+  "name": "UNCHARTED",
+  "slug": "uncharted",
+  "logo": "logos/uncharted.svg",
+  "models": [
+    {
+      "id": 31848,
+      "name": "Mansion",
+      "slug": "mansion"
+    }
+  ]
+}

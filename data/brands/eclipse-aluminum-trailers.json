@@ -1,0 +1,13 @@
+{
+  "id": 1423,
+  "name": "ECLIPSE ALUMINUM TRAILERS",
+  "slug": "eclipse-aluminum-trailers",
+  "logo": "logos/eclipse-aluminum-trailers.svg",
+  "models": [
+    {
+      "id": 4771,
+      "name": "Eclipse Aluminum Trailers",
+      "slug": "eclipse-aluminum-trailers"
+    }
+  ]
+}

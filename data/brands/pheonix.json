@@ -1,0 +1,23 @@
+{
+  "id": 4915,
+  "name": "PHEONIX",
+  "slug": "pheonix",
+  "logo": "logos/pheonix.svg",
+  "models": [
+    {
+      "id": 11991,
+      "name": "AY540",
+      "slug": "ay540"
+    },
+    {
+      "id": 21959,
+      "name": "PK6800BEV",
+      "slug": "pk6800bev"
+    },
+    {
+      "id": 21960,
+      "name": "PK6601BEV",
+      "slug": "pk6601bev"
+    }
+  ]
+}

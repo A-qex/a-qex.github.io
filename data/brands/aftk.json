@@ -1,0 +1,23 @@
+{
+  "id": 11314,
+  "name": "AFTK",
+  "slug": "aftk",
+  "logo": "logos/aftk.svg",
+  "models": [
+    {
+      "id": 29374,
+      "name": "A1 FOOD TRUCK DEPOT LLC",
+      "slug": "a1-food-truck-depot-llc"
+    },
+    {
+      "id": 29492,
+      "name": "Chuck Wagon",
+      "slug": "chuck-wagon"
+    },
+    {
+      "id": 30165,
+      "name": "The HandCart",
+      "slug": "the-handcart"
+    }
+  ]
+}

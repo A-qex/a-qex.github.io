@@ -1,0 +1,13 @@
+{
+  "id": 10783,
+  "name": "TETON TRAILERS",
+  "slug": "teton-trailers",
+  "logo": "logos/teton-trailers.svg",
+  "models": [
+    {
+      "id": 28274,
+      "name": "Teton Trailers",
+      "slug": "teton-trailers"
+    }
+  ]
+}

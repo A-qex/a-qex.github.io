@@ -1,0 +1,13 @@
+{
+  "id": 2463,
+  "name": "OPM SPECIALTIES",
+  "slug": "opm-specialties",
+  "logo": "logos/opm-specialties.svg",
+  "models": [
+    {
+      "id": 6276,
+      "name": "OPM Specialties Model",
+      "slug": "opm-specialties-model"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": 6225,
+  "name": "TAYLOR",
+  "slug": "taylor",
+  "logo": "logos/taylor.svg",
+  "models": [
+    {
+      "id": 5682,
+      "name": "Boz Designs / Taylormade Trailers",
+      "slug": "boz-designs-taylormade-trailers"
+    },
+    {
+      "id": 7401,
+      "name": "Taylor-Dunn",
+      "slug": "taylor-dunn"
+    },
+    {
+      "id": 9178,
+      "name": "Taylor's Manufacturing",
+      "slug": "taylor-s-manufacturing"
+    },
+    {
+      "id": 9179,
+      "name": "Taylor Trailers",
+      "slug": "taylor-trailers"
+    },
+    {
+      "id": 9180,
+      "name": "Taylor Tide-Land Trailers",
+      "slug": "taylor-tide-land-trailers"
+    },
+    {
+      "id": 9181,
+      "name": "Taylor Made Equipment",
+      "slug": "taylor-made-equipment"
+    },
+    {
+      "id": 13301,
+      "name": "Taylor Power Systems",
+      "slug": "taylor-power-systems"
+    },
+    {
+      "id": 13309,
+      "name": "Taylor's Fab & Mechanical SVC's",
+      "slug": "taylor-s-fab-mechanical-svc-s"
+    },
+    {
+      "id": 18528,
+      "name": "TAYLOR MADE CHOPPERS INC.",
+      "slug": "taylor-made-choppers-inc"
+    },
+    {
+      "id": 20713,
+      "name": "Mark Taylor Enterprises Motorcycle",
+      "slug": "mark-taylor-enterprises-motorcycle"
+    },
+    {
+      "id": 23381,
+      "name": "M.J. Taylor Mfg. Co.",
+      "slug": "m-j-taylor-mfg-co"
+    },
+    {
+      "id": 25414,
+      "name": "Taylor-Wharton",
+      "slug": "taylor-wharton"
+    },
+    {
+      "id": 34761,
+      "name": "Taylor",
+      "slug": "taylor"
+    },
+    {
+      "id": 35329,
+      "name": "YT193",
+      "slug": "yt193"
+    },
+    {
+      "id": 35330,
+      "name": "YT223",
+      "slug": "yt223"
+    },
+    {
+      "id": 35418,
+      "name": "Taylor Made Metal Works",
+      "slug": "taylor-made-metal-works"
+    },
+    {
+      "id": 36144,
+      "name": "TAYLOR RIG AND EQUIPMENT, LLC",
+      "slug": "taylor-rig-and-equipment-llc"
+    },
+    {
+      "id": 36947,
+      "name": "Taylor and Ard Equipment",
+      "slug": "taylor-and-ard-equipment"
+    }
+  ]
+}

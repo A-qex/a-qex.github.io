@@ -1,0 +1,13 @@
+{
+  "id": 2800,
+  "name": "RENEGADE MOTORCYCLES",
+  "slug": "renegade-motorcycles",
+  "logo": "logos/renegade-motorcycles.svg",
+  "models": [
+    {
+      "id": 6741,
+      "name": "Renegade Motorcycles, Inc.",
+      "slug": "renegade-motorcycles-inc"
+    }
+  ]
+}

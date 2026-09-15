@@ -1,0 +1,28 @@
+{
+  "id": 3508,
+  "name": "TIMELESS TRAVEL TRAILERS",
+  "slug": "timeless-travel-trailers",
+  "logo": "logos/timeless-travel-trailers.svg",
+  "models": [
+    {
+      "id": 7841,
+      "name": "Timeless Airstream",
+      "slug": "timeless-airstream"
+    },
+    {
+      "id": 7842,
+      "name": "Timeless Spartan",
+      "slug": "timeless-spartan"
+    },
+    {
+      "id": 7843,
+      "name": "Timeless Westcraft",
+      "slug": "timeless-westcraft"
+    },
+    {
+      "id": 7844,
+      "name": "Timeless Custom",
+      "slug": "timeless-custom"
+    }
+  ]
+}

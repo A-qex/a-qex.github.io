@@ -1,0 +1,13 @@
+{
+  "id": 4866,
+  "name": "BUBBLE BUDDY",
+  "slug": "bubble-buddy",
+  "logo": "logos/bubble-buddy.svg",
+  "models": [
+    {
+      "id": 11396,
+      "name": "Bubble Buddy",
+      "slug": "bubble-buddy"
+    }
+  ]
+}

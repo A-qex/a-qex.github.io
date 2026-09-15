@@ -1,0 +1,13 @@
+{
+  "id": 12504,
+  "name": "TROTTY",
+  "slug": "trotty",
+  "logo": "logos/trotty.svg",
+  "models": [
+    {
+      "id": 32604,
+      "name": "BN Series",
+      "slug": "bn-series"
+    }
+  ]
+}

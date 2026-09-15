@@ -1,0 +1,13 @@
+{
+  "id": 10848,
+  "name": "BEP",
+  "slug": "bep",
+  "logo": "logos/bep.svg",
+  "models": [
+    {
+      "id": 28396,
+      "name": "BEP",
+      "slug": "bep"
+    }
+  ]
+}

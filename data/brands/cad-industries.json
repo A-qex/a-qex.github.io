@@ -1,0 +1,13 @@
+{
+  "id": 9838,
+  "name": "CAD INDUSTRIES",
+  "slug": "cad-industries",
+  "logo": "logos/cad-industries.svg",
+  "models": [
+    {
+      "id": 25253,
+      "name": "CAD Industries",
+      "slug": "cad-industries"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4312,
+  "name": "ROLLIN-S TRAILERS",
+  "slug": "rollin-s-trailers",
+  "logo": "logos/rollin-s-trailers.svg",
+  "models": [
+    {
+      "id": 9107,
+      "name": "Rollin-S Trailers Inc.",
+      "slug": "rollin-s-trailers-inc"
+    }
+  ]
+}

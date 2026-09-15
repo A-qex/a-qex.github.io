@@ -1,0 +1,83 @@
+{
+  "id": 11557,
+  "name": "SUNDANCE",
+  "slug": "sundance",
+  "logo": "logos/sundance.svg",
+  "models": [
+    {
+      "id": 6072,
+      "name": "Sundance TT",
+      "slug": "sundance-tt"
+    },
+    {
+      "id": 7116,
+      "name": "Sundance Equipment",
+      "slug": "sundance-equipment"
+    },
+    {
+      "id": 15865,
+      "name": "Sundance",
+      "slug": "sundance"
+    },
+    {
+      "id": 26667,
+      "name": "Utility Cart",
+      "slug": "utility-cart"
+    },
+    {
+      "id": 26668,
+      "name": "Golf Cart",
+      "slug": "golf-cart"
+    },
+    {
+      "id": 36236,
+      "name": "31 BROK",
+      "slug": "31-brok"
+    },
+    {
+      "id": 36237,
+      "name": "29 RLBS",
+      "slug": "29-rlbs"
+    },
+    {
+      "id": 36238,
+      "name": "32 RLBS",
+      "slug": "32-rlbs"
+    },
+    {
+      "id": 36274,
+      "name": "29 RLCS",
+      "slug": "29-rlcs"
+    },
+    {
+      "id": 36275,
+      "name": "27 MLOK",
+      "slug": "27-mlok"
+    },
+    {
+      "id": 36276,
+      "name": "35 MRBS",
+      "slug": "35-mrbs"
+    },
+    {
+      "id": 36277,
+      "name": "24 ML",
+      "slug": "24-ml"
+    },
+    {
+      "id": 36278,
+      "name": "28 DB",
+      "slug": "28-db"
+    },
+    {
+      "id": 37521,
+      "name": "33 BHOK",
+      "slug": "33-bhok"
+    },
+    {
+      "id": 37522,
+      "name": "27 RK",
+      "slug": "27-rk"
+    }
+  ]
+}

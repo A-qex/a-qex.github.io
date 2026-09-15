@@ -1,0 +1,13 @@
+{
+  "id": 8132,
+  "name": "RYAN TRAILERS",
+  "slug": "ryan-trailers",
+  "logo": "logos/ryan-trailers.svg",
+  "models": [
+    {
+      "id": 21679,
+      "name": "Ryan Trailers",
+      "slug": "ryan-trailers"
+    }
+  ]
+}

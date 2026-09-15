@@ -1,0 +1,13 @@
+{
+  "id": 1420,
+  "name": "ECHO TRAILER",
+  "slug": "echo-trailer",
+  "logo": "logos/echo-trailer.svg",
+  "models": [
+    {
+      "id": 4768,
+      "name": "Echo Trailer",
+      "slug": "echo-trailer"
+    }
+  ]
+}

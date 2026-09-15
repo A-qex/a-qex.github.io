@@ -1,0 +1,13 @@
+{
+  "id": 6635,
+  "name": "WINDROCK",
+  "slug": "windrock",
+  "logo": "logos/windrock.svg",
+  "models": [
+    {
+      "id": 17998,
+      "name": "WINDROCK",
+      "slug": "windrock"
+    }
+  ]
+}

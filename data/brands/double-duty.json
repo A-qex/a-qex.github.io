@@ -1,0 +1,13 @@
+{
+  "id": 6023,
+  "name": "DOUBLE DUTY",
+  "slug": "double-duty",
+  "logo": "logos/double-duty.svg",
+  "models": [
+    {
+      "id": 15794,
+      "name": "Double Duty",
+      "slug": "double-duty"
+    }
+  ]
+}

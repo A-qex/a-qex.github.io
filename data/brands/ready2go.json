@@ -1,0 +1,13 @@
+{
+  "id": 11475,
+  "name": "READY2GO",
+  "slug": "ready2go",
+  "logo": "logos/ready2go.svg",
+  "models": [
+    {
+      "id": 29686,
+      "name": "Ready2Go",
+      "slug": "ready2go"
+    }
+  ]
+}

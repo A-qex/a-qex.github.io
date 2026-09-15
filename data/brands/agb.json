@@ -1,0 +1,13 @@
+{
+  "id": 1240,
+  "name": "AGB",
+  "slug": "agb",
+  "logo": "logos/agb.svg",
+  "models": [
+    {
+      "id": 4566,
+      "name": "AGB",
+      "slug": "agb"
+    }
+  ]
+}

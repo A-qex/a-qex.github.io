@@ -1,0 +1,13 @@
+{
+  "id": 10756,
+  "name": "BL SOLUTIONS",
+  "slug": "bl-solutions",
+  "logo": "logos/bl-solutions.svg",
+  "models": [
+    {
+      "id": 28208,
+      "name": "BL Solutions",
+      "slug": "bl-solutions"
+    }
+  ]
+}

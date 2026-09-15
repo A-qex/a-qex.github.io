@@ -1,0 +1,28 @@
+{
+  "id": 5913,
+  "name": "STANDARD",
+  "slug": "standard",
+  "logo": "logos/standard.svg",
+  "models": [
+    {
+      "id": 7749,
+      "name": "Standard Motor Corporation",
+      "slug": "standard-motor-corporation"
+    },
+    {
+      "id": 15389,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 19268,
+      "name": "Hi-Standard Mfg.",
+      "slug": "hi-standard-mfg"
+    },
+    {
+      "id": 35277,
+      "name": "Standard Iron",
+      "slug": "standard-iron"
+    }
+  ]
+}

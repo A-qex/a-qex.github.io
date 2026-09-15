@@ -1,0 +1,13 @@
+{
+  "id": 13862,
+  "name": "TODAY SUNSHINE",
+  "slug": "today-sunshine",
+  "logo": "logos/today-sunshine.svg",
+  "models": [
+    {
+      "id": 37231,
+      "name": "L9",
+      "slug": "l9"
+    }
+  ]
+}

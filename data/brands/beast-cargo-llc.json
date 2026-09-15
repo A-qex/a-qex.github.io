@@ -1,0 +1,13 @@
+{
+  "id": 13999,
+  "name": "BEAST CARGO LLC",
+  "slug": "beast-cargo-llc",
+  "logo": "logos/beast-cargo-llc.svg",
+  "models": [
+    {
+      "id": 37543,
+      "name": "Beast Cargo LLC",
+      "slug": "beast-cargo-llc"
+    }
+  ]
+}

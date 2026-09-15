@@ -1,0 +1,13 @@
+{
+  "id": 5548,
+  "name": "BRITTON",
+  "slug": "britton",
+  "logo": "logos/britton.svg",
+  "models": [
+    {
+      "id": 14317,
+      "name": "Britton Trailers",
+      "slug": "britton-trailers"
+    }
+  ]
+}

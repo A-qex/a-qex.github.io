@@ -1,0 +1,13 @@
+{
+  "id": 7800,
+  "name": "PELTZ MFG INC",
+  "slug": "peltz-mfg-inc",
+  "logo": "logos/peltz-mfg-inc.svg",
+  "models": [
+    {
+      "id": 20956,
+      "name": "Peltz Manfacturing, Inc Trailer",
+      "slug": "peltz-manfacturing-inc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13344,
+  "name": "ALL AMERICAN CUSTOM",
+  "slug": "all-american-custom",
+  "logo": "logos/all-american-custom.svg",
+  "models": [
+    {
+      "id": 35383,
+      "name": "ALL AMERICAN CUSTOM",
+      "slug": "all-american-custom"
+    }
+  ]
+}

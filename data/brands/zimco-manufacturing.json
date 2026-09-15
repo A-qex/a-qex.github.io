@@ -1,0 +1,13 @@
+{
+  "id": 3885,
+  "name": "ZIMCO MANUFACTURING",
+  "slug": "zimco-manufacturing",
+  "logo": "logos/zimco-manufacturing.svg",
+  "models": [
+    {
+      "id": 8472,
+      "name": "ZIMCO MANUFACTURING",
+      "slug": "zimco-manufacturing"
+    }
+  ]
+}

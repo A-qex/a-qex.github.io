@@ -1,0 +1,13 @@
+{
+  "id": 7591,
+  "name": "BLUE STREAK MANUFACTURING LLC",
+  "slug": "blue-streak-manufacturing-llc",
+  "logo": "logos/blue-streak-manufacturing-llc.svg",
+  "models": [
+    {
+      "id": 20532,
+      "name": "Blue Streak Manufacturing LLC Trailer",
+      "slug": "blue-streak-manufacturing-llc-trailer"
+    }
+  ]
+}

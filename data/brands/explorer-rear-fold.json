@@ -1,0 +1,13 @@
+{
+  "id": 10349,
+  "name": "EXPLORER REAR FOLD",
+  "slug": "explorer-rear-fold",
+  "logo": "logos/explorer-rear-fold.svg",
+  "models": [
+    {
+      "id": 27340,
+      "name": "Explorer Rear Fold",
+      "slug": "explorer-rear-fold"
+    }
+  ]
+}

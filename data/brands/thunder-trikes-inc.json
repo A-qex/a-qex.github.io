@@ -1,0 +1,18 @@
+{
+  "id": 6256,
+  "name": "THUNDER TRIKES INC",
+  "slug": "thunder-trikes-inc",
+  "logo": "logos/thunder-trikes-inc.svg",
+  "models": [
+    {
+      "id": 17333,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 17334,
+      "name": "Coupe",
+      "slug": "coupe"
+    }
+  ]
+}

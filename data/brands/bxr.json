@@ -1,0 +1,13 @@
+{
+  "id": 4596,
+  "name": "BXR",
+  "slug": "bxr",
+  "logo": "logos/bxr.svg",
+  "models": [
+    {
+      "id": 9759,
+      "name": "Blade",
+      "slug": "blade"
+    }
+  ]
+}

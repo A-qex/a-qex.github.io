@@ -1,0 +1,13 @@
+{
+  "id": 3059,
+  "name": "ROADWAY UTILITY TRAILERS",
+  "slug": "roadway-utility-trailers",
+  "logo": "logos/roadway-utility-trailers.svg",
+  "models": [
+    {
+      "id": 7086,
+      "name": "Roadway Utility Trailers",
+      "slug": "roadway-utility-trailers"
+    }
+  ]
+}

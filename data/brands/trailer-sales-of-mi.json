@@ -1,0 +1,13 @@
+{
+  "id": 3312,
+  "name": "TRAILER SALES OF MI",
+  "slug": "trailer-sales-of-mi",
+  "logo": "logos/trailer-sales-of-mi.svg",
+  "models": [
+    {
+      "id": 7472,
+      "name": "Trailer Sales of MI",
+      "slug": "trailer-sales-of-mi"
+    }
+  ]
+}

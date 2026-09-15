@@ -1,0 +1,13 @@
+{
+  "id": 6082,
+  "name": "ANDERSON REPAIR",
+  "slug": "anderson-repair",
+  "logo": "logos/anderson-repair.svg",
+  "models": [
+    {
+      "id": 16123,
+      "name": "ANDERSON REPAIR",
+      "slug": "anderson-repair"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 832,
+  "name": "ANVIL TRAILER",
+  "slug": "anvil-trailer",
+  "logo": "logos/anvil-trailer.svg",
+  "models": [
+    {
+      "id": 4004,
+      "name": "Anvil Trailer",
+      "slug": "anvil-trailer"
+    }
+  ]
+}

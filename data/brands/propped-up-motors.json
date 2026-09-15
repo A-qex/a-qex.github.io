@@ -1,0 +1,23 @@
+{
+  "id": 12637,
+  "name": "PROPPED UP MOTORS",
+  "slug": "propped-up-motors",
+  "logo": "logos/propped-up-motors.svg",
+  "models": [
+    {
+      "id": 33159,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 33160,
+      "name": "Sprint",
+      "slug": "sprint"
+    },
+    {
+      "id": 33161,
+      "name": "Beach",
+      "slug": "beach"
+    }
+  ]
+}

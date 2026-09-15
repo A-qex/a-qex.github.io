@@ -1,0 +1,13 @@
+{
+  "id": 8748,
+  "name": "STANTON DYNAMICS",
+  "slug": "stanton-dynamics",
+  "logo": "logos/stanton-dynamics.svg",
+  "models": [
+    {
+      "id": 22841,
+      "name": "Stanton Dynamics",
+      "slug": "stanton-dynamics"
+    }
+  ]
+}

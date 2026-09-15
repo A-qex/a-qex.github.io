@@ -1,0 +1,13 @@
+{
+  "id": 3595,
+  "name": "SILOS Y TANQUES GONZALEZ",
+  "slug": "silos-y-tanques-gonzalez",
+  "logo": "logos/silos-y-tanques-gonzalez.svg",
+  "models": [
+    {
+      "id": 7977,
+      "name": "SILOS Y TANQUES GONZALEZ",
+      "slug": "silos-y-tanques-gonzalez"
+    }
+  ]
+}

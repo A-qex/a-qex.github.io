@@ -1,0 +1,13 @@
+{
+  "id": 4638,
+  "name": "WB ENTERPRISES",
+  "slug": "wb-enterprises",
+  "logo": "logos/wb-enterprises.svg",
+  "models": [
+    {
+      "id": 9847,
+      "name": "WB Enterprises",
+      "slug": "wb-enterprises"
+    }
+  ]
+}

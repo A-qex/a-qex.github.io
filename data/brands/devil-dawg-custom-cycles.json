@@ -1,0 +1,13 @@
+{
+  "id": 817,
+  "name": "DEVIL DAWG CUSTOM CYCLES",
+  "slug": "devil-dawg-custom-cycles",
+  "logo": "logos/devil-dawg-custom-cycles.svg",
+  "models": [
+    {
+      "id": 3984,
+      "name": "Devil Dawg",
+      "slug": "devil-dawg"
+    }
+  ]
+}

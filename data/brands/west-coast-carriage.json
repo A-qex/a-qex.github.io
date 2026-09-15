@@ -1,0 +1,13 @@
+{
+  "id": 8275,
+  "name": "WEST COAST CARRIAGE",
+  "slug": "west-coast-carriage",
+  "logo": "logos/west-coast-carriage.svg",
+  "models": [
+    {
+      "id": 22020,
+      "name": "West Coast Carriage Trailer",
+      "slug": "west-coast-carriage-trailer"
+    }
+  ]
+}

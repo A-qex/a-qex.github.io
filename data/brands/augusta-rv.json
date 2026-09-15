@@ -1,0 +1,13 @@
+{
+  "id": 1252,
+  "name": "AUGUSTA RV",
+  "slug": "augusta-rv",
+  "logo": "logos/augusta-rv.svg",
+  "models": [
+    {
+      "id": 4575,
+      "name": "Augusta RV",
+      "slug": "augusta-rv"
+    }
+  ]
+}

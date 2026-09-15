@@ -1,0 +1,28 @@
+{
+  "id": 3653,
+  "name": "UNITED SITE NATIONAL SERVICES COMPANY",
+  "slug": "united-site-national-services-company",
+  "logo": "logos/united-site-national-services-company.svg",
+  "models": [
+    {
+      "id": 8037,
+      "name": "Optimum",
+      "slug": "optimum"
+    },
+    {
+      "id": 8038,
+      "name": "Eltia",
+      "slug": "eltia"
+    },
+    {
+      "id": 8039,
+      "name": "Prelu",
+      "slug": "prelu"
+    },
+    {
+      "id": 8040,
+      "name": "Optia",
+      "slug": "optia"
+    }
+  ]
+}

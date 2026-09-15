@@ -1,0 +1,13 @@
+{
+  "id": 12832,
+  "name": "POWER TRAILERS",
+  "slug": "power-trailers",
+  "logo": "logos/power-trailers.svg",
+  "models": [
+    {
+      "id": 33761,
+      "name": "POWER TRAILERS",
+      "slug": "power-trailers"
+    }
+  ]
+}

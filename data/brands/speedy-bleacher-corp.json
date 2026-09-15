@@ -1,0 +1,13 @@
+{
+  "id": 5235,
+  "name": "SPEEDY BLEACHER CORP",
+  "slug": "speedy-bleacher-corp",
+  "logo": "logos/speedy-bleacher-corp.svg",
+  "models": [
+    {
+      "id": 13283,
+      "name": "Speedy Bleacher Corp",
+      "slug": "speedy-bleacher-corp"
+    }
+  ]
+}

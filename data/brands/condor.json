@@ -1,0 +1,13 @@
+{
+  "id": 3268,
+  "name": "CONDOR",
+  "slug": "condor",
+  "logo": "logos/condor.svg",
+  "models": [
+    {
+      "id": 7406,
+      "name": "Condor",
+      "slug": "condor"
+    }
+  ]
+}

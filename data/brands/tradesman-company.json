@@ -1,0 +1,13 @@
+{
+  "id": 4921,
+  "name": "TRADESMAN COMPANY",
+  "slug": "tradesman-company",
+  "logo": "logos/tradesman-company.svg",
+  "models": [
+    {
+      "id": 12027,
+      "name": "Tradesman Company",
+      "slug": "tradesman-company"
+    }
+  ]
+}

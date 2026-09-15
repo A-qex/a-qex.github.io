@@ -1,0 +1,13 @@
+{
+  "id": 11039,
+  "name": "CONDESSA",
+  "slug": "condessa",
+  "logo": "logos/condessa.svg",
+  "models": [
+    {
+      "id": 28820,
+      "name": "CONDESSA",
+      "slug": "condessa"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12108,
+  "name": "DRAPERBILT",
+  "slug": "draperbilt",
+  "logo": "logos/draperbilt.svg",
+  "models": [
+    {
+      "id": 31486,
+      "name": "DRAPERBILT",
+      "slug": "draperbilt"
+    }
+  ]
+}

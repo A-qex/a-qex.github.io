@@ -1,0 +1,13 @@
+{
+  "id": 6309,
+  "name": "NORTH SOUTH AUTO CONNECTION",
+  "slug": "north-south-auto-connection",
+  "logo": "logos/north-south-auto-connection.svg",
+  "models": [
+    {
+      "id": 17527,
+      "name": "NORTH SOUTH AUTO CONNECTION",
+      "slug": "north-south-auto-connection"
+    }
+  ]
+}

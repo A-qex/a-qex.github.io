@@ -1,0 +1,13 @@
+{
+  "id": 10055,
+  "name": "ALLIED TRAILER WORKS (ATW)",
+  "slug": "allied-trailer-works-atw",
+  "logo": "logos/allied-trailer-works-atw.svg",
+  "models": [
+    {
+      "id": 25993,
+      "name": "Allied Trailer Works (ATW)",
+      "slug": "allied-trailer-works-atw"
+    }
+  ]
+}

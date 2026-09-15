@@ -1,0 +1,13 @@
+{
+  "id": 12252,
+  "name": "ADVENTURE COAST, LLC",
+  "slug": "adventure-coast-llc",
+  "logo": "logos/adventure-coast-llc.svg",
+  "models": [
+    {
+      "id": 31942,
+      "name": "ADVENTURE",
+      "slug": "adventure"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8084,
+  "name": "ROLLRITE TRAILER MANUFACTURING",
+  "slug": "rollrite-trailer-manufacturing",
+  "logo": "logos/rollrite-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 21561,
+      "name": "Rollrite Trailer Manufacturing",
+      "slug": "rollrite-trailer-manufacturing"
+    }
+  ]
+}

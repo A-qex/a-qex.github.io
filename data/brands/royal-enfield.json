@@ -1,0 +1,108 @@
+{
+  "id": 3128,
+  "name": "ROYAL ENFIELD",
+  "slug": "royal-enfield",
+  "logo": "logos/royal-enfield.svg",
+  "models": [
+    {
+      "id": 25568,
+      "name": "Bullet",
+      "slug": "bullet"
+    },
+    {
+      "id": 25569,
+      "name": "Continental GT",
+      "slug": "continental-gt"
+    },
+    {
+      "id": 25881,
+      "name": "Himalayan 411",
+      "slug": "himalayan-411"
+    },
+    {
+      "id": 25882,
+      "name": "INT 650",
+      "slug": "int-650"
+    },
+    {
+      "id": 28035,
+      "name": "Classic 350",
+      "slug": "classic-350"
+    },
+    {
+      "id": 28037,
+      "name": "Meteor 350",
+      "slug": "meteor-350"
+    },
+    {
+      "id": 36597,
+      "name": "Super Meteor 650",
+      "slug": "super-meteor-650"
+    },
+    {
+      "id": 36598,
+      "name": "Shotgun 650",
+      "slug": "shotgun-650"
+    },
+    {
+      "id": 36599,
+      "name": "INT Bear 650",
+      "slug": "int-bear-650"
+    },
+    {
+      "id": 36600,
+      "name": "Scram 411",
+      "slug": "scram-411"
+    },
+    {
+      "id": 36601,
+      "name": "Hunter 350",
+      "slug": "hunter-350"
+    },
+    {
+      "id": 36602,
+      "name": "Goan Classic 350",
+      "slug": "goan-classic-350"
+    },
+    {
+      "id": 36604,
+      "name": "Scram 440",
+      "slug": "scram-440"
+    },
+    {
+      "id": 38432,
+      "name": "Guerrilla 450",
+      "slug": "guerrilla-450"
+    },
+    {
+      "id": 38433,
+      "name": "Himalayan 450",
+      "slug": "himalayan-450"
+    },
+    {
+      "id": 38434,
+      "name": "Bullet 350",
+      "slug": "bullet-350"
+    },
+    {
+      "id": 38435,
+      "name": "Bullet 650",
+      "slug": "bullet-650"
+    },
+    {
+      "id": 38436,
+      "name": "Classic 650",
+      "slug": "classic-650"
+    },
+    {
+      "id": 38437,
+      "name": "Continental GT 650/INT 650",
+      "slug": "continental-gt-650-int-650"
+    },
+    {
+      "id": 38439,
+      "name": "Continental GT 650",
+      "slug": "continental-gt-650"
+    }
+  ]
+}

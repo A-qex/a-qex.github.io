@@ -1,0 +1,13 @@
+{
+  "id": 7639,
+  "name": "ELITE COTTAGES",
+  "slug": "elite-cottages",
+  "logo": "logos/elite-cottages.svg",
+  "models": [
+    {
+      "id": 20578,
+      "name": "Elite Cottages",
+      "slug": "elite-cottages"
+    }
+  ]
+}

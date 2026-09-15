@@ -1,0 +1,13 @@
+{
+  "id": 9265,
+  "name": "R-WAY CORPORATION",
+  "slug": "r-way-corporation",
+  "logo": "logos/r-way-corporation.svg",
+  "models": [
+    {
+      "id": 23500,
+      "name": "R-Way Corporation",
+      "slug": "r-way-corporation"
+    }
+  ]
+}

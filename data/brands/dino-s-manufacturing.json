@@ -1,0 +1,13 @@
+{
+  "id": 8707,
+  "name": "DINO'S MANUFACTURING",
+  "slug": "dino-s-manufacturing",
+  "logo": "logos/dino-s-manufacturing.svg",
+  "models": [
+    {
+      "id": 22771,
+      "name": "Dino's Manufacturing",
+      "slug": "dino-s-manufacturing"
+    }
+  ]
+}

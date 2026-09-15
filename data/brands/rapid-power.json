@@ -1,0 +1,13 @@
+{
+  "id": 2862,
+  "name": "RAPID POWER",
+  "slug": "rapid-power",
+  "logo": "logos/rapid-power.svg",
+  "models": [
+    {
+      "id": 6806,
+      "name": "Rapid Power",
+      "slug": "rapid-power"
+    }
+  ]
+}

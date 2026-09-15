@@ -1,0 +1,13 @@
+{
+  "id": 10005,
+  "name": "357 GOLF CARTS",
+  "slug": "357-golf-carts",
+  "logo": "logos/357-golf-carts.svg",
+  "models": [
+    {
+      "id": 25858,
+      "name": "357 Golf Carts",
+      "slug": "357-golf-carts"
+    }
+  ]
+}

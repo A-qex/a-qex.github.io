@@ -1,0 +1,13 @@
+{
+  "id": 13255,
+  "name": "CHEVAL LIBERTE",
+  "slug": "cheval-liberte",
+  "logo": "logos/cheval-liberte.svg",
+  "models": [
+    {
+      "id": 35193,
+      "name": "Cheval Liberte",
+      "slug": "cheval-liberte"
+    }
+  ]
+}

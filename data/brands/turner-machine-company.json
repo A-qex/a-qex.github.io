@@ -1,0 +1,13 @@
+{
+  "id": 12866,
+  "name": "TURNER MACHINE COMPANY",
+  "slug": "turner-machine-company",
+  "logo": "logos/turner-machine-company.svg",
+  "models": [
+    {
+      "id": 33824,
+      "name": "Turner Machine Company",
+      "slug": "turner-machine-company"
+    }
+  ]
+}

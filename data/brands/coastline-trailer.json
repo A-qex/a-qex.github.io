@@ -1,0 +1,38 @@
+{
+  "id": 1775,
+  "name": "COASTLINE TRAILER",
+  "slug": "coastline-trailer",
+  "logo": "logos/coastline-trailer.svg",
+  "models": [
+    {
+      "id": 5203,
+      "name": "COASTLINE TRAILER",
+      "slug": "coastline-trailer"
+    },
+    {
+      "id": 5210,
+      "name": "COASTLINE TRAILER MFG",
+      "slug": "coastline-trailer-mfg"
+    },
+    {
+      "id": 21438,
+      "name": "Powerboat",
+      "slug": "powerboat"
+    },
+    {
+      "id": 21439,
+      "name": "Sailboat",
+      "slug": "sailboat"
+    },
+    {
+      "id": 21440,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 21441,
+      "name": "Kit",
+      "slug": "kit"
+    }
+  ]
+}

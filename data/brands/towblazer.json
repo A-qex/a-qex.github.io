@@ -1,0 +1,13 @@
+{
+  "id": 3732,
+  "name": "TOWBLAZER",
+  "slug": "towblazer",
+  "logo": "logos/towblazer.svg",
+  "models": [
+    {
+      "id": 8174,
+      "name": "Towblazer",
+      "slug": "towblazer"
+    }
+  ]
+}

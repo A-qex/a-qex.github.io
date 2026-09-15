@@ -1,0 +1,13 @@
+{
+  "id": 9055,
+  "name": "CALIFORNIA'S CUSTOM CONCESSION TRAILERS",
+  "slug": "california-s-custom-concession-trailers",
+  "logo": "logos/california-s-custom-concession-trailers.svg",
+  "models": [
+    {
+      "id": 23281,
+      "name": "California's Custom Concession Trailers",
+      "slug": "california-s-custom-concession-trailers"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 12629,
+  "name": "ESOMOTO",
+  "slug": "esomoto",
+  "logo": "logos/esomoto.svg",
+  "models": [
+    {
+      "id": 33138,
+      "name": "HL",
+      "slug": "hl"
+    },
+    {
+      "id": 33140,
+      "name": "LUQI",
+      "slug": "luqi"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 13184,
+  "name": "TELLURIDE",
+  "slug": "telluride",
+  "logo": "logos/telluride.svg",
+  "models": [
+    {
+      "id": 34915,
+      "name": "275RLS",
+      "slug": "275rls"
+    },
+    {
+      "id": 34916,
+      "name": "290RLS",
+      "slug": "290rls"
+    },
+    {
+      "id": 34917,
+      "name": "312BHS",
+      "slug": "312bhs"
+    },
+    {
+      "id": 34918,
+      "name": "313RLS",
+      "slug": "313rls"
+    }
+  ]
+}

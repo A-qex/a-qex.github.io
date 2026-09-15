@@ -1,0 +1,13 @@
+{
+  "id": 685,
+  "name": "AMERICAN MANUFACTURING SUPPORT",
+  "slug": "american-manufacturing-support",
+  "logo": "logos/american-manufacturing-support.svg",
+  "models": [
+    {
+      "id": 3808,
+      "name": "AMERICAN MANUFACTURING SUPPORT",
+      "slug": "american-manufacturing-support"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2942,
+  "name": "PORKYS CHOPPER",
+  "slug": "porkys-chopper",
+  "logo": "logos/porkys-chopper.svg",
+  "models": [
+    {
+      "id": 6896,
+      "name": "Porkys Chopper",
+      "slug": "porkys-chopper"
+    }
+  ]
+}

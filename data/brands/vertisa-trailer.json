@@ -1,0 +1,13 @@
+{
+  "id": 12214,
+  "name": "VERTISA TRAILER",
+  "slug": "vertisa-trailer",
+  "logo": "logos/vertisa-trailer.svg",
+  "models": [
+    {
+      "id": 31846,
+      "name": "Vertisa Trailer",
+      "slug": "vertisa-trailer"
+    }
+  ]
+}

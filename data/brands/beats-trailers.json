@@ -1,0 +1,13 @@
+{
+  "id": 12527,
+  "name": "BEATS TRAILERS",
+  "slug": "beats-trailers",
+  "logo": "logos/beats-trailers.svg",
+  "models": [
+    {
+      "id": 32650,
+      "name": "BEATS TRAILERS",
+      "slug": "beats-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 608,
+  "name": "280 TRAILERS",
+  "slug": "280-trailers",
+  "logo": "logos/280-trailers.svg",
+  "models": [
+    {
+      "id": 3707,
+      "name": "280 Trailers",
+      "slug": "280-trailers"
+    }
+  ]
+}

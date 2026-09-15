@@ -1,0 +1,13 @@
+{
+  "id": 10611,
+  "name": "WHODAT TRAILERS",
+  "slug": "whodat-trailers",
+  "logo": "logos/whodat-trailers.svg",
+  "models": [
+    {
+      "id": 27938,
+      "name": "WhoDat Trailers",
+      "slug": "whodat-trailers"
+    }
+  ]
+}

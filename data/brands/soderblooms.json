@@ -1,0 +1,13 @@
+{
+  "id": 12131,
+  "name": "SODERBLOOMS",
+  "slug": "soderblooms",
+  "logo": "logos/soderblooms.svg",
+  "models": [
+    {
+      "id": 31541,
+      "name": "Soderblooms",
+      "slug": "soderblooms"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13151,
+  "name": "WINDROSE TECHNOLOGY",
+  "slug": "windrose-technology",
+  "logo": "logos/windrose-technology.svg",
+  "models": [
+    {
+      "id": 34862,
+      "name": "Tractor",
+      "slug": "tractor"
+    }
+  ]
+}

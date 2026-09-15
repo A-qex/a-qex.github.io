@@ -1,0 +1,13 @@
+{
+  "id": 13548,
+  "name": "BOXHOUSE",
+  "slug": "boxhouse",
+  "logo": "logos/boxhouse.svg",
+  "models": [
+    {
+      "id": 36074,
+      "name": "BoxHouse",
+      "slug": "boxhouse"
+    }
+  ]
+}

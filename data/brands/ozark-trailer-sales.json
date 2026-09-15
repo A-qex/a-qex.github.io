@@ -1,0 +1,13 @@
+{
+  "id": 9856,
+  "name": "OZARK TRAILER SALES",
+  "slug": "ozark-trailer-sales",
+  "logo": "logos/ozark-trailer-sales.svg",
+  "models": [
+    {
+      "id": 25370,
+      "name": "Ozark",
+      "slug": "ozark"
+    }
+  ]
+}

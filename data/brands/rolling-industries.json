@@ -1,0 +1,13 @@
+{
+  "id": 3190,
+  "name": "ROLLING INDUSTRIES",
+  "slug": "rolling-industries",
+  "logo": "logos/rolling-industries.svg",
+  "models": [
+    {
+      "id": 7291,
+      "name": "Rolling Industries, Inc.",
+      "slug": "rolling-industries-inc"
+    }
+  ]
+}

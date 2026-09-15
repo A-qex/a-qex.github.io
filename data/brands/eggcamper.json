@@ -1,0 +1,13 @@
+{
+  "id": 11368,
+  "name": "EGGCAMPER",
+  "slug": "eggcamper",
+  "logo": "logos/eggcamper.svg",
+  "models": [
+    {
+      "id": 29465,
+      "name": "EggCamper",
+      "slug": "eggcamper"
+    }
+  ]
+}

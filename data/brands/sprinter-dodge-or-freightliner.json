@@ -1,0 +1,13 @@
+{
+  "id": 580,
+  "name": "SPRINTER (DODGE OR FREIGHTLINER)",
+  "slug": "sprinter-dodge-or-freightliner",
+  "logo": "logos/sprinter-dodge-or-freightliner.svg",
+  "models": [
+    {
+      "id": 3120,
+      "name": "Sprinter",
+      "slug": "sprinter"
+    }
+  ]
+}

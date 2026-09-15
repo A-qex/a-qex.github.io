@@ -1,0 +1,13 @@
+{
+  "id": 2526,
+  "name": "OX INDUSTRIAL",
+  "slug": "ox-industrial",
+  "logo": "logos/ox-industrial.svg",
+  "models": [
+    {
+      "id": 6350,
+      "name": "OX Industrial",
+      "slug": "ox-industrial"
+    }
+  ]
+}

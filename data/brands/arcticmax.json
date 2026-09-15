@@ -1,0 +1,13 @@
+{
+  "id": 11518,
+  "name": "ARCTICMAX",
+  "slug": "arcticmax",
+  "logo": "logos/arcticmax.svg",
+  "models": [
+    {
+      "id": 29763,
+      "name": "ArcticMax",
+      "slug": "arcticmax"
+    }
+  ]
+}

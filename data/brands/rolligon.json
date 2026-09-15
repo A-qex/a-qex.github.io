@@ -1,0 +1,13 @@
+{
+  "id": 14156,
+  "name": "ROLLIGON",
+  "slug": "rolligon",
+  "logo": "logos/rolligon.svg",
+  "models": [
+    {
+      "id": 38214,
+      "name": "Rolligon",
+      "slug": "rolligon"
+    }
+  ]
+}

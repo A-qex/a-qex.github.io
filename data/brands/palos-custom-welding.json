@@ -1,0 +1,13 @@
+{
+  "id": 13794,
+  "name": "PALOS CUSTOM WELDING",
+  "slug": "palos-custom-welding",
+  "logo": "logos/palos-custom-welding.svg",
+  "models": [
+    {
+      "id": 36959,
+      "name": "Palos Custom Welding",
+      "slug": "palos-custom-welding"
+    }
+  ]
+}

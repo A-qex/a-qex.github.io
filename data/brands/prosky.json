@@ -1,0 +1,48 @@
+{
+  "id": 14202,
+  "name": "PROSKY",
+  "slug": "prosky",
+  "logo": "logos/prosky.svg",
+  "models": [
+    {
+      "id": 38424,
+      "name": "HT-X",
+      "slug": "ht-x"
+    },
+    {
+      "id": 38425,
+      "name": "HT-S",
+      "slug": "ht-s"
+    },
+    {
+      "id": 38426,
+      "name": "HT-C",
+      "slug": "ht-c"
+    },
+    {
+      "id": 38427,
+      "name": "HT-A",
+      "slug": "ht-a"
+    },
+    {
+      "id": 38428,
+      "name": "HT-F",
+      "slug": "ht-f"
+    },
+    {
+      "id": 38429,
+      "name": "HT-R",
+      "slug": "ht-r"
+    },
+    {
+      "id": 38430,
+      "name": "HT-U",
+      "slug": "ht-u"
+    },
+    {
+      "id": 38431,
+      "name": "HT-9",
+      "slug": "ht-9"
+    }
+  ]
+}

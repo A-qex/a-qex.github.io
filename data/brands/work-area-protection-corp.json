@@ -1,0 +1,18 @@
+{
+  "id": 7394,
+  "name": "WORK AREA PROTECTION CORP",
+  "slug": "work-area-protection-corp",
+  "logo": "logos/work-area-protection-corp.svg",
+  "models": [
+    {
+      "id": 19764,
+      "name": "Poster Advance Warner",
+      "slug": "poster-advance-warner"
+    },
+    {
+      "id": 19765,
+      "name": "Solar Sign Stands",
+      "slug": "solar-sign-stands"
+    }
+  ]
+}

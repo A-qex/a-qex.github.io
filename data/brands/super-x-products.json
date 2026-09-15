@@ -1,0 +1,13 @@
+{
+  "id": 5072,
+  "name": "SUPER X PRODUCTS",
+  "slug": "super-x-products",
+  "logo": "logos/super-x-products.svg",
+  "models": [
+    {
+      "id": 12518,
+      "name": "Super X Products",
+      "slug": "super-x-products"
+    }
+  ]
+}

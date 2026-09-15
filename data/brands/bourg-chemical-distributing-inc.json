@@ -1,0 +1,13 @@
+{
+  "id": 7294,
+  "name": "BOURG CHEMICAL DISTRIBUTING, INC",
+  "slug": "bourg-chemical-distributing-inc",
+  "logo": "logos/bourg-chemical-distributing-inc.svg",
+  "models": [
+    {
+      "id": 19626,
+      "name": "FLATBED TRAILER",
+      "slug": "flatbed-trailer"
+    }
+  ]
+}

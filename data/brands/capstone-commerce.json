@@ -1,0 +1,13 @@
+{
+  "id": 945,
+  "name": "CAPSTONE COMMERCE",
+  "slug": "capstone-commerce",
+  "logo": "logos/capstone-commerce.svg",
+  "models": [
+    {
+      "id": 4148,
+      "name": "Capstone Commerce",
+      "slug": "capstone-commerce"
+    }
+  ]
+}

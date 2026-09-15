@@ -1,0 +1,13 @@
+{
+  "id": 10051,
+  "name": "UFT MOBILE SOLUTIONS",
+  "slug": "uft-mobile-solutions",
+  "logo": "logos/uft-mobile-solutions.svg",
+  "models": [
+    {
+      "id": 25941,
+      "name": "UFT Mobile Solutions",
+      "slug": "uft-mobile-solutions"
+    }
+  ]
+}

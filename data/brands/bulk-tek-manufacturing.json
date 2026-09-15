@@ -1,0 +1,13 @@
+{
+  "id": 1093,
+  "name": "BULK TEK MANUFACTURING",
+  "slug": "bulk-tek-manufacturing",
+  "logo": "logos/bulk-tek-manufacturing.svg",
+  "models": [
+    {
+      "id": 4383,
+      "name": "Bulk Tek Manufacturing",
+      "slug": "bulk-tek-manufacturing"
+    }
+  ]
+}

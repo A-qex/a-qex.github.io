@@ -1,0 +1,13 @@
+{
+  "id": 2929,
+  "name": "POLYJOHN TRAILER",
+  "slug": "polyjohn-trailer",
+  "logo": "logos/polyjohn-trailer.svg",
+  "models": [
+    {
+      "id": 6882,
+      "name": "Polyjohn Trailer",
+      "slug": "polyjohn-trailer"
+    }
+  ]
+}

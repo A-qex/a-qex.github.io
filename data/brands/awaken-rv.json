@@ -1,0 +1,13 @@
+{
+  "id": 13695,
+  "name": "AWAKEN RV",
+  "slug": "awaken-rv",
+  "logo": "logos/awaken-rv.svg",
+  "models": [
+    {
+      "id": 36574,
+      "name": "Awaken RV",
+      "slug": "awaken-rv"
+    }
+  ]
+}

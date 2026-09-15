@@ -1,0 +1,13 @@
+{
+  "id": 6042,
+  "name": "DAUGHTRY",
+  "slug": "daughtry",
+  "logo": "logos/daughtry.svg",
+  "models": [
+    {
+      "id": 15820,
+      "name": "Daughtry Trailer",
+      "slug": "daughtry-trailer"
+    }
+  ]
+}

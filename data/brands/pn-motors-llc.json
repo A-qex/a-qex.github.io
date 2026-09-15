@@ -1,0 +1,13 @@
+{
+  "id": 10540,
+  "name": "PN MOTORS LLC",
+  "slug": "pn-motors-llc",
+  "logo": "logos/pn-motors-llc.svg",
+  "models": [
+    {
+      "id": 27720,
+      "name": "PN Motors LLC",
+      "slug": "pn-motors-llc"
+    }
+  ]
+}

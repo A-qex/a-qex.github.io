@@ -1,0 +1,13 @@
+{
+  "id": 12306,
+  "name": "WHWT",
+  "slug": "whwt",
+  "logo": "logos/whwt.svg",
+  "models": [
+    {
+      "id": 32053,
+      "name": "Retro",
+      "slug": "retro"
+    }
+  ]
+}

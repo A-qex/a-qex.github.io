@@ -1,0 +1,13 @@
+{
+  "id": 11405,
+  "name": "BEAST MODE",
+  "slug": "beast-mode",
+  "logo": "logos/beast-mode.svg",
+  "models": [
+    {
+      "id": 29531,
+      "name": "Beast Mode",
+      "slug": "beast-mode"
+    }
+  ]
+}

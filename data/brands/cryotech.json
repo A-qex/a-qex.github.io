@@ -1,0 +1,13 @@
+{
+  "id": 1248,
+  "name": "CRYOTECH",
+  "slug": "cryotech",
+  "logo": "logos/cryotech.svg",
+  "models": [
+    {
+      "id": 5638,
+      "name": "Cryotech",
+      "slug": "cryotech"
+    }
+  ]
+}

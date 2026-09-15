@@ -1,0 +1,48 @@
+{
+  "id": 3669,
+  "name": "TOMOS",
+  "slug": "tomos",
+  "logo": "logos/tomos.svg",
+  "models": [
+    {
+      "id": 8068,
+      "name": "Tomos",
+      "slug": "tomos"
+    },
+    {
+      "id": 18257,
+      "name": "Racing TT",
+      "slug": "racing-tt"
+    },
+    {
+      "id": 18259,
+      "name": "Sprint",
+      "slug": "sprint"
+    },
+    {
+      "id": 18260,
+      "name": "Sprint ST",
+      "slug": "sprint-st"
+    },
+    {
+      "id": 18261,
+      "name": "Roadie",
+      "slug": "roadie"
+    },
+    {
+      "id": 18262,
+      "name": "Flexer",
+      "slug": "flexer"
+    },
+    {
+      "id": 18263,
+      "name": "LX",
+      "slug": "lx"
+    },
+    {
+      "id": 18264,
+      "name": "Cafe Racer",
+      "slug": "cafe-racer"
+    }
+  ]
+}

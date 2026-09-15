@@ -1,0 +1,53 @@
+{
+  "id": 5366,
+  "name": "SUPERIOR COACHES",
+  "slug": "superior-coaches",
+  "logo": "logos/superior-coaches.svg",
+  "models": [
+    {
+      "id": 13761,
+      "name": "Cadillac Funeral Car",
+      "slug": "cadillac-funeral-car"
+    },
+    {
+      "id": 13762,
+      "name": "Cadillac First Call",
+      "slug": "cadillac-first-call"
+    },
+    {
+      "id": 13763,
+      "name": "Cadillac Limousine",
+      "slug": "cadillac-limousine"
+    },
+    {
+      "id": 13764,
+      "name": "Cadillac Ski Cruiser",
+      "slug": "cadillac-ski-cruiser"
+    },
+    {
+      "id": 13773,
+      "name": "Mercedes Funeral Car",
+      "slug": "mercedes-funeral-car"
+    },
+    {
+      "id": 13774,
+      "name": "Mercedes First Call",
+      "slug": "mercedes-first-call"
+    },
+    {
+      "id": 13776,
+      "name": "Mercedes Limousine",
+      "slug": "mercedes-limousine"
+    },
+    {
+      "id": 13777,
+      "name": "Mercedes Ski Cruiser",
+      "slug": "mercedes-ski-cruiser"
+    },
+    {
+      "id": 24094,
+      "name": "Superior Coaches",
+      "slug": "superior-coaches"
+    }
+  ]
+}

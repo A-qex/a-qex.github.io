@@ -1,0 +1,13 @@
+{
+  "id": 11947,
+  "name": "PERCH & NEST",
+  "slug": "perch-nest",
+  "logo": "logos/perch-nest.svg",
+  "models": [
+    {
+      "id": 30886,
+      "name": "Perch & Nest",
+      "slug": "perch-nest"
+    }
+  ]
+}

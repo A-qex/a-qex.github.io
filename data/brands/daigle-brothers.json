@@ -1,0 +1,13 @@
+{
+  "id": 699,
+  "name": "DAIGLE BROTHERS",
+  "slug": "daigle-brothers",
+  "logo": "logos/daigle-brothers.svg",
+  "models": [
+    {
+      "id": 3828,
+      "name": "Daigle Brothers",
+      "slug": "daigle-brothers"
+    }
+  ]
+}

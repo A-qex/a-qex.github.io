@@ -1,0 +1,13 @@
+{
+  "id": 3952,
+  "name": "BOULDER ELECTRIC VEHICLE",
+  "slug": "boulder-electric-vehicle",
+  "logo": "logos/boulder-electric-vehicle.svg",
+  "models": [
+    {
+      "id": 8582,
+      "name": "Cargo Truck",
+      "slug": "cargo-truck"
+    }
+  ]
+}

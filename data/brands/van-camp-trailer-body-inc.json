@@ -1,0 +1,13 @@
+{
+  "id": 7404,
+  "name": "VAN CAMP TRAILER & BODY, INC",
+  "slug": "van-camp-trailer-body-inc",
+  "logo": "logos/van-camp-trailer-body-inc.svg",
+  "models": [
+    {
+      "id": 35334,
+      "name": "Van Camp Trailer & Body",
+      "slug": "van-camp-trailer-body"
+    }
+  ]
+}

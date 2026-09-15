@@ -1,0 +1,13 @@
+{
+  "id": 6011,
+  "name": "CROPP WELDING & FABRICATION",
+  "slug": "cropp-welding-fabrication",
+  "logo": "logos/cropp-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 15777,
+      "name": "Cropp Welding & Fabrication",
+      "slug": "cropp-welding-fabrication"
+    }
+  ]
+}

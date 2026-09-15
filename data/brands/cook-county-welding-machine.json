@@ -1,0 +1,13 @@
+{
+  "id": 10299,
+  "name": "COOK COUNTY WELDING & MACHINE",
+  "slug": "cook-county-welding-machine",
+  "logo": "logos/cook-county-welding-machine.svg",
+  "models": [
+    {
+      "id": 27228,
+      "name": "COOK COUNTY WELDING & MACHINE",
+      "slug": "cook-county-welding-machine"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 7392,
+  "name": "TRAIL-RITE",
+  "slug": "trail-rite",
+  "logo": "logos/trail-rite.svg",
+  "models": [
+    {
+      "id": 17894,
+      "name": "Trail-Rite LLC",
+      "slug": "trail-rite-llc"
+    },
+    {
+      "id": 18290,
+      "name": "TRAIL-RITE TRAILERS",
+      "slug": "trail-rite-trailers"
+    },
+    {
+      "id": 29521,
+      "name": "Trail-Rite",
+      "slug": "trail-rite"
+    }
+  ]
+}

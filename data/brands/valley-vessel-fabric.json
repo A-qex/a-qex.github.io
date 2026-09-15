@@ -1,0 +1,13 @@
+{
+  "id": 3786,
+  "name": "VALLEY VESSEL FABRIC",
+  "slug": "valley-vessel-fabric",
+  "logo": "logos/valley-vessel-fabric.svg",
+  "models": [
+    {
+      "id": 8292,
+      "name": "Valley Vessel Fabric",
+      "slug": "valley-vessel-fabric"
+    }
+  ]
+}

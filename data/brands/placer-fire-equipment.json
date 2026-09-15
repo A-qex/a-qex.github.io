@@ -1,0 +1,13 @@
+{
+  "id": 2836,
+  "name": "PLACER FIRE EQUIPMENT",
+  "slug": "placer-fire-equipment",
+  "logo": "logos/placer-fire-equipment.svg",
+  "models": [
+    {
+      "id": 6780,
+      "name": "Placer Fire Equipment",
+      "slug": "placer-fire-equipment"
+    }
+  ]
+}

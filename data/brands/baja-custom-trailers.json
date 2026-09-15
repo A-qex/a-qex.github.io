@@ -1,0 +1,13 @@
+{
+  "id": 1674,
+  "name": "BAJA CUSTOM TRAILERS",
+  "slug": "baja-custom-trailers",
+  "logo": "logos/baja-custom-trailers.svg",
+  "models": [
+    {
+      "id": 5085,
+      "name": "Baja Custom Trailers",
+      "slug": "baja-custom-trailers"
+    }
+  ]
+}

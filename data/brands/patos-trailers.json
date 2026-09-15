@@ -1,0 +1,13 @@
+{
+  "id": 12656,
+  "name": "PATOS TRAILERS",
+  "slug": "patos-trailers",
+  "logo": "logos/patos-trailers.svg",
+  "models": [
+    {
+      "id": 33203,
+      "name": "Patos Trailers",
+      "slug": "patos-trailers"
+    }
+  ]
+}

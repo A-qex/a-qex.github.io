@@ -1,0 +1,13 @@
+{
+  "id": 5518,
+  "name": "DRAKE TRUCK & TRAILER EQUIPMENT",
+  "slug": "drake-truck-trailer-equipment",
+  "logo": "logos/drake-truck-trailer-equipment.svg",
+  "models": [
+    {
+      "id": 14286,
+      "name": "Drake Truck & Trailer Equipment",
+      "slug": "drake-truck-trailer-equipment"
+    }
+  ]
+}

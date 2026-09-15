@@ -1,0 +1,18 @@
+{
+  "id": 4553,
+  "name": "DAMON",
+  "slug": "damon",
+  "logo": "logos/damon.svg",
+  "models": [
+    {
+      "id": 9656,
+      "name": "Damon Industries Trailer",
+      "slug": "damon-industries-trailer"
+    },
+    {
+      "id": 32482,
+      "name": "HyperSport",
+      "slug": "hypersport"
+    }
+  ]
+}

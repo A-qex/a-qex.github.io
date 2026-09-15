@@ -1,0 +1,98 @@
+{
+  "id": 6060,
+  "name": "PJ",
+  "slug": "pj",
+  "logo": "logos/pj.svg",
+  "models": [
+    {
+      "id": 8771,
+      "name": "DPJ",
+      "slug": "dpj"
+    },
+    {
+      "id": 22633,
+      "name": "PJ Woodwork LLC",
+      "slug": "pj-woodwork-llc"
+    },
+    {
+      "id": 25738,
+      "name": "PJ's",
+      "slug": "pj-s"
+    },
+    {
+      "id": 28324,
+      "name": "PJ",
+      "slug": "pj"
+    },
+    {
+      "id": 29057,
+      "name": "PJ TRAILERS COMPANY, S.A. DE C.V.",
+      "slug": "pj-trailers-company-s-a-de-c-v"
+    },
+    {
+      "id": 29058,
+      "name": "60\" All Steel Utility",
+      "slug": "60-all-steel-utility"
+    },
+    {
+      "id": 29059,
+      "name": "5\" Channel Buggy Hauler",
+      "slug": "5-channel-buggy-hauler"
+    },
+    {
+      "id": 29060,
+      "name": "I Beam",
+      "slug": "i-beam"
+    },
+    {
+      "id": 29061,
+      "name": "6\" Channel Superwide",
+      "slug": "6-channel-superwide"
+    },
+    {
+      "id": 29062,
+      "name": "Channel Carhauler",
+      "slug": "channel-carhauler"
+    },
+    {
+      "id": 29063,
+      "name": "Channel Equipment",
+      "slug": "channel-equipment"
+    },
+    {
+      "id": 29065,
+      "name": "Single Axle HD Tilt",
+      "slug": "single-axle-hd-tilt"
+    },
+    {
+      "id": 29066,
+      "name": "Deckover Tilt",
+      "slug": "deckover-tilt"
+    },
+    {
+      "id": 29067,
+      "name": "83\" Hydraulic Quick Tilt",
+      "slug": "83-hydraulic-quick-tilt"
+    },
+    {
+      "id": 29068,
+      "name": "HD Equipment Tilt",
+      "slug": "hd-equipment-tilt"
+    },
+    {
+      "id": 29069,
+      "name": "83\" Manual Tilt",
+      "slug": "83-manual-tilt"
+    },
+    {
+      "id": 29070,
+      "name": "Channel Utility",
+      "slug": "channel-utility"
+    },
+    {
+      "id": 34869,
+      "name": "Hunt & Play",
+      "slug": "hunt-play"
+    }
+  ]
+}

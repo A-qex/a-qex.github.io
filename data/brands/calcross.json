@@ -1,0 +1,13 @@
+{
+  "id": 1018,
+  "name": "CALCROSS",
+  "slug": "calcross",
+  "logo": "logos/calcross.svg",
+  "models": [
+    {
+      "id": 4247,
+      "name": "Calcross",
+      "slug": "calcross"
+    }
+  ]
+}

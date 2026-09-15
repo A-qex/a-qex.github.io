@@ -1,0 +1,63 @@
+{
+  "id": 8939,
+  "name": "X-TEN",
+  "slug": "x-ten",
+  "logo": "logos/x-ten.svg",
+  "models": [
+    {
+      "id": 23055,
+      "name": "Maxi VersaChassis w/Bolster \"American\"",
+      "slug": "maxi-versachassis-w-bolster-american"
+    },
+    {
+      "id": 23056,
+      "name": "Maxi VersaChassis w/out VersaBolster",
+      "slug": "maxi-versachassis-w-out-versabolster"
+    },
+    {
+      "id": 23057,
+      "name": "Maxi VersaChassis \"American Modified\"",
+      "slug": "maxi-versachassis-american-modified"
+    },
+    {
+      "id": 23058,
+      "name": "Maxi VersaChassis \"Overseas\"",
+      "slug": "maxi-versachassis-overseas"
+    },
+    {
+      "id": 23059,
+      "name": "Versachassis w/Bolster \"American\"",
+      "slug": "versachassis-w-bolster-american"
+    },
+    {
+      "id": 23060,
+      "name": "Versachassis \"American Modified\"",
+      "slug": "versachassis-american-modified"
+    },
+    {
+      "id": 23061,
+      "name": "Versachassis \"Overseas\"",
+      "slug": "versachassis-overseas"
+    },
+    {
+      "id": 23062,
+      "name": "RO/RO \"American Modified\"",
+      "slug": "ro-ro-american-modified"
+    },
+    {
+      "id": 23063,
+      "name": "RO/RO \"Overseas\"",
+      "slug": "ro-ro-overseas"
+    },
+    {
+      "id": 23064,
+      "name": "RO/RO \"American\"",
+      "slug": "ro-ro-american"
+    },
+    {
+      "id": 23065,
+      "name": "Versachassis w/out VersaBolster",
+      "slug": "versachassis-w-out-versabolster"
+    }
+  ]
+}

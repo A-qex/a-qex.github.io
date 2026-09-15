@@ -1,0 +1,13 @@
+{
+  "id": 3913,
+  "name": "BELL CUSTOM PRODUCTS",
+  "slug": "bell-custom-products",
+  "logo": "logos/bell-custom-products.svg",
+  "models": [
+    {
+      "id": 8543,
+      "name": "Bell Custom Products",
+      "slug": "bell-custom-products"
+    }
+  ]
+}

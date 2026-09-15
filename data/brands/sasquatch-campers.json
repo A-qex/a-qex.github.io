@@ -1,0 +1,13 @@
+{
+  "id": 11432,
+  "name": "SASQUATCH CAMPERS",
+  "slug": "sasquatch-campers",
+  "logo": "logos/sasquatch-campers.svg",
+  "models": [
+    {
+      "id": 29573,
+      "name": "Sasquatch Campers",
+      "slug": "sasquatch-campers"
+    }
+  ]
+}

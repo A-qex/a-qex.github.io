@@ -1,0 +1,23 @@
+{
+  "id": 5871,
+  "name": "PERRY",
+  "slug": "perry",
+  "logo": "logos/perry.svg",
+  "models": [
+    {
+      "id": 15314,
+      "name": "Perry Competition, Inc Trailer",
+      "slug": "perry-competition-inc-trailer"
+    },
+    {
+      "id": 15315,
+      "name": "Perry Ent Trailer",
+      "slug": "perry-ent-trailer"
+    },
+    {
+      "id": 23048,
+      "name": "Perry's Manufacturing Company",
+      "slug": "perry-s-manufacturing-company"
+    }
+  ]
+}

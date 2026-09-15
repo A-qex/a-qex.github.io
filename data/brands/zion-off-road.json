@@ -1,0 +1,13 @@
+{
+  "id": 11510,
+  "name": "ZION OFF-ROAD",
+  "slug": "zion-off-road",
+  "logo": "logos/zion-off-road.svg",
+  "models": [
+    {
+      "id": 29739,
+      "name": "ZION OFF-ROAD",
+      "slug": "zion-off-road"
+    }
+  ]
+}

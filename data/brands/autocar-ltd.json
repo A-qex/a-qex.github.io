@@ -1,0 +1,13 @@
+{
+  "id": 8395,
+  "name": "AUTOCAR LTD",
+  "slug": "autocar-ltd",
+  "logo": "logos/autocar-ltd.svg",
+  "models": [
+    {
+      "id": 22279,
+      "name": "Autocar Ltd",
+      "slug": "autocar-ltd"
+    }
+  ]
+}

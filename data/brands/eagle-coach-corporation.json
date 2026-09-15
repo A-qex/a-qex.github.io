@@ -1,0 +1,43 @@
+{
+  "id": 7371,
+  "name": "EAGLE COACH CORPORATION",
+  "slug": "eagle-coach-corporation",
+  "logo": "logos/eagle-coach-corporation.svg",
+  "models": [
+    {
+      "id": 19733,
+      "name": "Model 15",
+      "slug": "model-15"
+    },
+    {
+      "id": 19734,
+      "name": "Model 20",
+      "slug": "model-20"
+    },
+    {
+      "id": 21056,
+      "name": "Model 10",
+      "slug": "model-10"
+    },
+    {
+      "id": 21057,
+      "name": "Model 15S",
+      "slug": "model-15s"
+    },
+    {
+      "id": 21058,
+      "name": "Model 20S",
+      "slug": "model-20s"
+    },
+    {
+      "id": 21059,
+      "name": "Model 35",
+      "slug": "model-35"
+    },
+    {
+      "id": 21060,
+      "name": "Model 45",
+      "slug": "model-45"
+    }
+  ]
+}

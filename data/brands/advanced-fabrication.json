@@ -1,0 +1,13 @@
+{
+  "id": 8589,
+  "name": "ADVANCED FABRICATION",
+  "slug": "advanced-fabrication",
+  "logo": "logos/advanced-fabrication.svg",
+  "models": [
+    {
+      "id": 22579,
+      "name": "Advanced Fabrication",
+      "slug": "advanced-fabrication"
+    }
+  ]
+}

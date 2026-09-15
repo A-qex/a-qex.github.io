@@ -1,0 +1,13 @@
+{
+  "id": 3205,
+  "name": "T&R TRAILER MFG",
+  "slug": "t-r-trailer-mfg",
+  "logo": "logos/t-r-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 7307,
+      "name": "T&R Trailer Mfg",
+      "slug": "t-r-trailer-mfg"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 7862,
+  "name": "TRANSPORT EQUIPMENT MANUFACTURING & SALES CORP",
+  "slug": "transport-equipment-manufacturing-sales-corp",
+  "logo": "logos/transport-equipment-manufacturing-sales-corp.svg",
+  "models": [
+    {
+      "id": 21063,
+      "name": "Conventional",
+      "slug": "conventional"
+    },
+    {
+      "id": 21064,
+      "name": "Stinger",
+      "slug": "stinger"
+    },
+    {
+      "id": 34849,
+      "name": "Special",
+      "slug": "special"
+    }
+  ]
+}

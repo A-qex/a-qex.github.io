@@ -1,0 +1,13 @@
+{
+  "id": 9642,
+  "name": "VIMAR TRAILERS",
+  "slug": "vimar-trailers",
+  "logo": "logos/vimar-trailers.svg",
+  "models": [
+    {
+      "id": 24314,
+      "name": "VIMAR Trailers",
+      "slug": "vimar-trailers"
+    }
+  ]
+}

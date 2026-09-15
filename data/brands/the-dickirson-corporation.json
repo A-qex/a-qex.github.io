@@ -1,0 +1,13 @@
+{
+  "id": 3332,
+  "name": "THE DICKIRSON CORPORATION",
+  "slug": "the-dickirson-corporation",
+  "logo": "logos/the-dickirson-corporation.svg",
+  "models": [
+    {
+      "id": 7524,
+      "name": "Dickirson Corporation",
+      "slug": "dickirson-corporation"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5687,
+  "name": "BAR-BEL FABRICATING",
+  "slug": "bar-bel-fabricating",
+  "logo": "logos/bar-bel-fabricating.svg",
+  "models": [
+    {
+      "id": 14906,
+      "name": "Bar-Bel Fabricating",
+      "slug": "bar-bel-fabricating"
+    }
+  ]
+}

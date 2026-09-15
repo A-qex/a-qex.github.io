@@ -1,0 +1,13 @@
+{
+  "id": 6384,
+  "name": "TRIPLE G SMOKERS",
+  "slug": "triple-g-smokers",
+  "logo": "logos/triple-g-smokers.svg",
+  "models": [
+    {
+      "id": 17631,
+      "name": "Triple G Smokers",
+      "slug": "triple-g-smokers"
+    }
+  ]
+}

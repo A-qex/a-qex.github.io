@@ -1,0 +1,13 @@
+{
+  "id": 4326,
+  "name": "OCEAN CHOPPERS",
+  "slug": "ocean-choppers",
+  "logo": "logos/ocean-choppers.svg",
+  "models": [
+    {
+      "id": 9127,
+      "name": "Ocean Choppers",
+      "slug": "ocean-choppers"
+    }
+  ]
+}

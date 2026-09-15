@@ -1,0 +1,23 @@
+{
+  "id": 6030,
+  "name": "EASLEY",
+  "slug": "easley",
+  "logo": "logos/easley.svg",
+  "models": [
+    {
+      "id": 15804,
+      "name": "Easley Trailer",
+      "slug": "easley-trailer"
+    },
+    {
+      "id": 15902,
+      "name": "Easley Trailer",
+      "slug": "easley-trailer"
+    },
+    {
+      "id": 31086,
+      "name": "Easley",
+      "slug": "easley"
+    }
+  ]
+}

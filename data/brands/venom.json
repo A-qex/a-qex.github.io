@@ -1,0 +1,38 @@
+{
+  "id": 12161,
+  "name": "VENOM",
+  "slug": "venom",
+  "logo": "logos/venom.svg",
+  "models": [
+    {
+      "id": 7628,
+      "name": "Venom Trailers, LLC",
+      "slug": "venom-trailers-llc"
+    },
+    {
+      "id": 28016,
+      "name": "Black Venom",
+      "slug": "black-venom"
+    },
+    {
+      "id": 31654,
+      "name": "Venom",
+      "slug": "venom"
+    },
+    {
+      "id": 33126,
+      "name": "Venom",
+      "slug": "venom"
+    },
+    {
+      "id": 35097,
+      "name": "Venom (Inferno)",
+      "slug": "venom-inferno"
+    },
+    {
+      "id": 37920,
+      "name": "Volcon",
+      "slug": "volcon"
+    }
+  ]
+}

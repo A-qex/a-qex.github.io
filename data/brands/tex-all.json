@@ -1,0 +1,13 @@
+{
+  "id": 3303,
+  "name": "TEX-ALL",
+  "slug": "tex-all",
+  "logo": "logos/tex-all.svg",
+  "models": [
+    {
+      "id": 7453,
+      "name": "Tex-All",
+      "slug": "tex-all"
+    }
+  ]
+}

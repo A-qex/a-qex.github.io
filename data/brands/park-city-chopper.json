@@ -1,0 +1,13 @@
+{
+  "id": 2548,
+  "name": "PARK CITY CHOPPER",
+  "slug": "park-city-chopper",
+  "logo": "logos/park-city-chopper.svg",
+  "models": [
+    {
+      "id": 6380,
+      "name": "Park City Chopper",
+      "slug": "park-city-chopper"
+    }
+  ]
+}

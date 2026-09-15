@@ -1,0 +1,13 @@
+{
+  "id": 3270,
+  "name": "TCB CHOPPERS",
+  "slug": "tcb-choppers",
+  "logo": "logos/tcb-choppers.svg",
+  "models": [
+    {
+      "id": 7408,
+      "name": "TCB Choppers",
+      "slug": "tcb-choppers"
+    }
+  ]
+}

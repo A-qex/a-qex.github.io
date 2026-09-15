@@ -1,0 +1,13 @@
+{
+  "id": 1069,
+  "name": "BIG LOW BOY",
+  "slug": "big-low-boy",
+  "logo": "logos/big-low-boy.svg",
+  "models": [
+    {
+      "id": 5624,
+      "name": "BIG LOW BOY",
+      "slug": "big-low-boy"
+    }
+  ]
+}

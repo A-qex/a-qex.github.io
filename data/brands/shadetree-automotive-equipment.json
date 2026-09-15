@@ -1,0 +1,13 @@
+{
+  "id": 8185,
+  "name": "SHADETREE AUTOMOTIVE EQUIPMENT",
+  "slug": "shadetree-automotive-equipment",
+  "logo": "logos/shadetree-automotive-equipment.svg",
+  "models": [
+    {
+      "id": 21836,
+      "name": "ShadeTree Automotive Equipment",
+      "slug": "shadetree-automotive-equipment"
+    }
+  ]
+}

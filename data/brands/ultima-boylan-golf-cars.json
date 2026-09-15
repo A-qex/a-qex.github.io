@@ -1,0 +1,13 @@
+{
+  "id": 8640,
+  "name": "ULTIMA (BOYLAN GOLF CARS)",
+  "slug": "ultima-boylan-golf-cars",
+  "logo": "logos/ultima-boylan-golf-cars.svg",
+  "models": [
+    {
+      "id": 22670,
+      "name": "Ultima",
+      "slug": "ultima"
+    }
+  ]
+}

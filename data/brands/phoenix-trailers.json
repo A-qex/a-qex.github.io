@@ -1,0 +1,23 @@
+{
+  "id": 7142,
+  "name": "PHOENIX TRAILERS",
+  "slug": "phoenix-trailers",
+  "logo": "logos/phoenix-trailers.svg",
+  "models": [
+    {
+      "id": 6669,
+      "name": "Phoenix Trailers INC.",
+      "slug": "phoenix-trailers-inc"
+    },
+    {
+      "id": 6674,
+      "name": "Phoenix Trailers LLC",
+      "slug": "phoenix-trailers-llc"
+    },
+    {
+      "id": 19000,
+      "name": "PHOENIX TRAILERS",
+      "slug": "phoenix-trailers"
+    }
+  ]
+}

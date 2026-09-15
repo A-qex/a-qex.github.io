@@ -1,0 +1,13 @@
+{
+  "id": 12759,
+  "name": "CONCHO EQUIPMENT & SERVICES",
+  "slug": "concho-equipment-services",
+  "logo": "logos/concho-equipment-services.svg",
+  "models": [
+    {
+      "id": 33597,
+      "name": "CONCHO",
+      "slug": "concho"
+    }
+  ]
+}

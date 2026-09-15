@@ -1,0 +1,13 @@
+{
+  "id": 459,
+  "name": "COOPER CYCLES",
+  "slug": "cooper-cycles",
+  "logo": "logos/cooper-cycles.svg",
+  "models": [
+    {
+      "id": 1776,
+      "name": "Mono",
+      "slug": "mono"
+    }
+  ]
+}

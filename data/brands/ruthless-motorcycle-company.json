@@ -1,0 +1,23 @@
+{
+  "id": 3148,
+  "name": "RUTHLESS MOTORCYCLE COMPANY",
+  "slug": "ruthless-motorcycle-company",
+  "logo": "logos/ruthless-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 7248,
+      "name": "Bobsta'",
+      "slug": "bobsta"
+    },
+    {
+      "id": 7249,
+      "name": "Chopsta'",
+      "slug": "chopsta"
+    },
+    {
+      "id": 7250,
+      "name": "Thugsta'",
+      "slug": "thugsta"
+    }
+  ]
+}

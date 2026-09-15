@@ -1,0 +1,18 @@
+{
+  "id": 8164,
+  "name": "QUALITY MANUFACTURING CO",
+  "slug": "quality-manufacturing-co",
+  "logo": "logos/quality-manufacturing-co.svg",
+  "models": [
+    {
+      "id": 6635,
+      "name": "Quality Manufacturing Corporation",
+      "slug": "quality-manufacturing-corporation"
+    },
+    {
+      "id": 21807,
+      "name": "Quality Manufacturing Co Trailer",
+      "slug": "quality-manufacturing-co-trailer"
+    }
+  ]
+}

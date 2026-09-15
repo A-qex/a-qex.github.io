@@ -1,0 +1,428 @@
+{
+  "id": 10434,
+  "name": "ETR",
+  "slug": "etr",
+  "logo": "logos/etr.svg",
+  "models": [
+    {
+      "id": 3980,
+      "name": "Detroit Bros.",
+      "slug": "detroit-bros"
+    },
+    {
+      "id": 3981,
+      "name": "Z Frame",
+      "slug": "z-frame"
+    },
+    {
+      "id": 4559,
+      "name": "AFAB Petroleum Equipment & Steel Fabrication",
+      "slug": "afab-petroleum-equipment-steel-fabrication"
+    },
+    {
+      "id": 5303,
+      "name": "Retriever Trailers",
+      "slug": "retriever-trailers"
+    },
+    {
+      "id": 6339,
+      "name": "MMDI, Inc. dba Metro Metal & Design, Inc. & Metro Dominator",
+      "slug": "mmdi-inc-dba-metro-metal-design-inc-metro-dominator"
+    },
+    {
+      "id": 6641,
+      "name": "Petro2Go",
+      "slug": "petro2go"
+    },
+    {
+      "id": 6644,
+      "name": "Petrobull",
+      "slug": "petrobull"
+    },
+    {
+      "id": 7458,
+      "name": "GL1800",
+      "slug": "gl1800"
+    },
+    {
+      "id": 7901,
+      "name": "SHETRON CUSTOM TRAILERS",
+      "slug": "shetron-custom-trailers"
+    },
+    {
+      "id": 7902,
+      "name": "SHETRON MANUFACTURING",
+      "slug": "shetron-manufacturing"
+    },
+    {
+      "id": 10951,
+      "name": "S 215 HDH, S217 HDH",
+      "slug": "s-215-hdh-s217-hdh"
+    },
+    {
+      "id": 10952,
+      "name": "S 417",
+      "slug": "s-417"
+    },
+    {
+      "id": 10953,
+      "name": "S 407 CC",
+      "slug": "s-407-cc"
+    },
+    {
+      "id": 10954,
+      "name": "S 417 TC",
+      "slug": "s-417-tc"
+    },
+    {
+      "id": 10968,
+      "name": "LT-29",
+      "slug": "lt-29"
+    },
+    {
+      "id": 10969,
+      "name": "LT-29 HO",
+      "slug": "lt-29-ho"
+    },
+    {
+      "id": 11867,
+      "name": "Nimbus, Phenix, ih",
+      "slug": "nimbus-phenix-ih"
+    },
+    {
+      "id": 12088,
+      "name": "Franklin Retreats",
+      "slug": "franklin-retreats"
+    },
+    {
+      "id": 14321,
+      "name": "Coupe",
+      "slug": "coupe"
+    },
+    {
+      "id": 14322,
+      "name": "Sedan",
+      "slug": "sedan"
+    },
+    {
+      "id": 14323,
+      "name": "Phaeton",
+      "slug": "phaeton"
+    },
+    {
+      "id": 14324,
+      "name": "Beverage",
+      "slug": "beverage"
+    },
+    {
+      "id": 14325,
+      "name": "Limo",
+      "slug": "limo"
+    },
+    {
+      "id": 15316,
+      "name": "Petrofab Trailer",
+      "slug": "petrofab-trailer"
+    },
+    {
+      "id": 17801,
+      "name": "ACME",
+      "slug": "acme"
+    },
+    {
+      "id": 18018,
+      "name": "DETROIT TOOL INC.",
+      "slug": "detroit-tool-inc"
+    },
+    {
+      "id": 18333,
+      "name": "Vetro, Inc.",
+      "slug": "vetro-inc"
+    },
+    {
+      "id": 18414,
+      "name": "PETROSSI WELDING",
+      "slug": "petrossi-welding"
+    },
+    {
+      "id": 19676,
+      "name": "Biltmore",
+      "slug": "biltmore"
+    },
+    {
+      "id": 21029,
+      "name": "Metro Tank & Steel, Inc",
+      "slug": "metro-tank-steel-inc"
+    },
+    {
+      "id": 21141,
+      "name": "1934 Ford",
+      "slug": "1934-ford"
+    },
+    {
+      "id": 21142,
+      "name": "Model A",
+      "slug": "model-a"
+    },
+    {
+      "id": 21143,
+      "name": "1935 Chevrolet",
+      "slug": "1935-chevrolet"
+    },
+    {
+      "id": 21150,
+      "name": "Conventional",
+      "slug": "conventional"
+    },
+    {
+      "id": 21151,
+      "name": "Conventional Dolly",
+      "slug": "conventional-dolly"
+    },
+    {
+      "id": 21152,
+      "name": "Stinger 60 Foot",
+      "slug": "stinger-60-foot"
+    },
+    {
+      "id": 21153,
+      "name": "Stinger 65 Foot",
+      "slug": "stinger-65-foot"
+    },
+    {
+      "id": 21154,
+      "name": "Stinger 75 Foot",
+      "slug": "stinger-75-foot"
+    },
+    {
+      "id": 21836,
+      "name": "ShadeTree Automotive Equipment",
+      "slug": "shadetree-automotive-equipment"
+    },
+    {
+      "id": 22100,
+      "name": "Metry Custom Cycles",
+      "slug": "metry-custom-cycles"
+    },
+    {
+      "id": 22634,
+      "name": "HL50 series",
+      "slug": "hl50-series"
+    },
+    {
+      "id": 22635,
+      "name": "HL100 series",
+      "slug": "hl100-series"
+    },
+    {
+      "id": 22636,
+      "name": "HL125 series",
+      "slug": "hl125-series"
+    },
+    {
+      "id": 22637,
+      "name": "HL150 series",
+      "slug": "hl150-series"
+    },
+    {
+      "id": 22638,
+      "name": "HL250 series",
+      "slug": "hl250-series"
+    },
+    {
+      "id": 22639,
+      "name": "HL80 series",
+      "slug": "hl80-series"
+    },
+    {
+      "id": 22640,
+      "name": "HL90 series",
+      "slug": "hl90-series"
+    },
+    {
+      "id": 22641,
+      "name": "HL110 series",
+      "slug": "hl110-series"
+    },
+    {
+      "id": 22642,
+      "name": "HL200 series",
+      "slug": "hl200-series"
+    },
+    {
+      "id": 23554,
+      "name": "Foretravel, Inc.",
+      "slug": "foretravel-inc"
+    },
+    {
+      "id": 23900,
+      "name": "Retract-O-Craft, Inc.",
+      "slug": "retract-o-craft-inc"
+    },
+    {
+      "id": 24779,
+      "name": "PD6000 EV Medium-Duty",
+      "slug": "pd6000-ev-medium-duty"
+    },
+    {
+      "id": 24780,
+      "name": "PD6000 PHEV Medium-Duty",
+      "slug": "pd6000-phev-medium-duty"
+    },
+    {
+      "id": 24781,
+      "name": "PD6000 EV Heavy-Duty",
+      "slug": "pd6000-ev-heavy-duty"
+    },
+    {
+      "id": 24782,
+      "name": "PD6000 PHEV Heavy-Duty",
+      "slug": "pd6000-phev-heavy-duty"
+    },
+    {
+      "id": 25814,
+      "name": "ECOCoach",
+      "slug": "ecocoach"
+    },
+    {
+      "id": 25815,
+      "name": "ECOSaver",
+      "slug": "ecosaver"
+    },
+    {
+      "id": 25818,
+      "name": "ECOSmart",
+      "slug": "ecosmart"
+    },
+    {
+      "id": 27416,
+      "name": "Symmetry Trailers",
+      "slug": "symmetry-trailers"
+    },
+    {
+      "id": 27537,
+      "name": "Street",
+      "slug": "street"
+    },
+    {
+      "id": 27538,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 27539,
+      "name": "Small/Minibike",
+      "slug": "small-minibike"
+    },
+    {
+      "id": 27540,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 27541,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 27542,
+      "name": "Dirt Bike",
+      "slug": "dirt-bike"
+    },
+    {
+      "id": 27545,
+      "name": "LSV",
+      "slug": "lsv"
+    },
+    {
+      "id": 27990,
+      "name": "Retro Ride Teardrop",
+      "slug": "retro-ride-teardrop"
+    },
+    {
+      "id": 28779,
+      "name": "Metro Trailer",
+      "slug": "metro-trailer"
+    },
+    {
+      "id": 28780,
+      "name": "Metro Tram",
+      "slug": "metro-tram"
+    },
+    {
+      "id": 28941,
+      "name": "Retreat",
+      "slug": "retreat"
+    },
+    {
+      "id": 30386,
+      "name": "Retro",
+      "slug": "retro"
+    },
+    {
+      "id": 30723,
+      "name": "Elite Retreat Homes",
+      "slug": "elite-retreat-homes"
+    },
+    {
+      "id": 31711,
+      "name": "J1",
+      "slug": "j1"
+    },
+    {
+      "id": 31712,
+      "name": "J1-C",
+      "slug": "j1-c"
+    },
+    {
+      "id": 31713,
+      "name": "J1-D",
+      "slug": "j1-d"
+    },
+    {
+      "id": 31731,
+      "name": "J2",
+      "slug": "j2"
+    },
+    {
+      "id": 31732,
+      "name": "J2-C",
+      "slug": "j2-c"
+    },
+    {
+      "id": 31733,
+      "name": "J2-D",
+      "slug": "j2-d"
+    },
+    {
+      "id": 31734,
+      "name": "J2-P",
+      "slug": "j2-p"
+    },
+    {
+      "id": 32992,
+      "name": "HY-VL886",
+      "slug": "hy-vl886"
+    },
+    {
+      "id": 33470,
+      "name": "RetroRide",
+      "slug": "retroride"
+    },
+    {
+      "id": 33581,
+      "name": "ROCKETRUCK, INC.",
+      "slug": "rocketruck-inc"
+    },
+    {
+      "id": 34794,
+      "name": "METRO FAB INC",
+      "slug": "metro-fab-inc"
+    },
+    {
+      "id": 37934,
+      "name": "Setri Barrel Saunas",
+      "slug": "setri-barrel-saunas"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 648,
+  "name": "CUSTOM FABRICATION AND EQUIPMENT",
+  "slug": "custom-fabrication-and-equipment",
+  "logo": "logos/custom-fabrication-and-equipment.svg",
+  "models": [
+    {
+      "id": 3722,
+      "name": "Custom Fabrication and Equipment",
+      "slug": "custom-fabrication-and-equipment"
+    }
+  ]
+}

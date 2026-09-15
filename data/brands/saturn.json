@@ -1,0 +1,143 @@
+{
+  "id": 1056,
+  "name": "SATURN",
+  "slug": "saturn",
+  "logo": "logos/saturn.svg",
+  "models": [
+    {
+      "id": 4323,
+      "name": "Astra",
+      "slug": "astra"
+    },
+    {
+      "id": 4335,
+      "name": "Sky",
+      "slug": "sky"
+    },
+    {
+      "id": 4336,
+      "name": "Aura",
+      "slug": "aura"
+    },
+    {
+      "id": 4595,
+      "name": "Vue",
+      "slug": "vue"
+    },
+    {
+      "id": 4596,
+      "name": "Outlook",
+      "slug": "outlook"
+    },
+    {
+      "id": 4781,
+      "name": "Ion",
+      "slug": "ion"
+    },
+    {
+      "id": 4964,
+      "name": "Relay",
+      "slug": "relay"
+    },
+    {
+      "id": 8852,
+      "name": "L300",
+      "slug": "l300"
+    },
+    {
+      "id": 8958,
+      "name": "L200",
+      "slug": "l200"
+    },
+    {
+      "id": 8990,
+      "name": "SL",
+      "slug": "sl"
+    },
+    {
+      "id": 8991,
+      "name": "SL1",
+      "slug": "sl1"
+    },
+    {
+      "id": 8992,
+      "name": "SL2",
+      "slug": "sl2"
+    },
+    {
+      "id": 8993,
+      "name": "SC1",
+      "slug": "sc1"
+    },
+    {
+      "id": 8994,
+      "name": "SC2",
+      "slug": "sc2"
+    },
+    {
+      "id": 8995,
+      "name": "LS",
+      "slug": "ls"
+    },
+    {
+      "id": 9024,
+      "name": "SW1",
+      "slug": "sw1"
+    },
+    {
+      "id": 9070,
+      "name": "SW2",
+      "slug": "sw2"
+    },
+    {
+      "id": 10997,
+      "name": "LS1",
+      "slug": "ls1"
+    },
+    {
+      "id": 10998,
+      "name": "LS2",
+      "slug": "ls2"
+    },
+    {
+      "id": 10999,
+      "name": "LW2",
+      "slug": "lw2"
+    },
+    {
+      "id": 11000,
+      "name": "LW1",
+      "slug": "lw1"
+    },
+    {
+      "id": 13757,
+      "name": "LW200",
+      "slug": "lw200"
+    },
+    {
+      "id": 13758,
+      "name": "LW300",
+      "slug": "lw300"
+    },
+    {
+      "id": 14186,
+      "name": "SL3",
+      "slug": "sl3"
+    },
+    {
+      "id": 26452,
+      "name": "SATURN2016",
+      "slug": "saturn2016"
+    },
+    {
+      "id": 26453,
+      "name": "SATURN2019",
+      "slug": "saturn2019"
+    },
+    {
+      "id": 33001,
+      "name": "Saturn Industries",
+      "slug": "saturn-industries"
+    }
+  ]
+}

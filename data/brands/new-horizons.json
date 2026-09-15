@@ -1,0 +1,13 @@
+{
+  "id": 7201,
+  "name": "NEW HORIZONS",
+  "slug": "new-horizons",
+  "logo": "logos/new-horizons.svg",
+  "models": [
+    {
+      "id": 19305,
+      "name": "NEW HORIZONS OUTDOOR POST",
+      "slug": "new-horizons-outdoor-post"
+    }
+  ]
+}

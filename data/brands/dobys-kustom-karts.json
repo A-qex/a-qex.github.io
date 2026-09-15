@@ -1,0 +1,13 @@
+{
+  "id": 11745,
+  "name": "DOBYS KUSTOM KARTS",
+  "slug": "dobys-kustom-karts",
+  "logo": "logos/dobys-kustom-karts.svg",
+  "models": [
+    {
+      "id": 30379,
+      "name": "Dobys Kustom Karts",
+      "slug": "dobys-kustom-karts"
+    }
+  ]
+}

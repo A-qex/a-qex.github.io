@@ -1,0 +1,18 @@
+{
+  "id": 10230,
+  "name": "CIRCLE M",
+  "slug": "circle-m",
+  "logo": "logos/circle-m.svg",
+  "models": [
+    {
+      "id": 21222,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    },
+    {
+      "id": 26876,
+      "name": "Circle M",
+      "slug": "circle-m"
+    }
+  ]
+}

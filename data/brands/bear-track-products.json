@@ -1,0 +1,13 @@
+{
+  "id": 3912,
+  "name": "BEAR TRACK PRODUCTS",
+  "slug": "bear-track-products",
+  "logo": "logos/bear-track-products.svg",
+  "models": [
+    {
+      "id": 8542,
+      "name": "Bear Track Products, Inc.",
+      "slug": "bear-track-products-inc"
+    }
+  ]
+}

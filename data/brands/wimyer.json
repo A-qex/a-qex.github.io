@@ -1,0 +1,13 @@
+{
+  "id": 5977,
+  "name": "WIMYER",
+  "slug": "wimyer",
+  "logo": "logos/wimyer.svg",
+  "models": [
+    {
+      "id": 15685,
+      "name": "Wimyer Trailer",
+      "slug": "wimyer-trailer"
+    }
+  ]
+}

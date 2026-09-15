@@ -1,0 +1,13 @@
+{
+  "id": 3780,
+  "name": "VA ENTERPRISES",
+  "slug": "va-enterprises",
+  "logo": "logos/va-enterprises.svg",
+  "models": [
+    {
+      "id": 8285,
+      "name": "VA Enterprises",
+      "slug": "va-enterprises"
+    }
+  ]
+}

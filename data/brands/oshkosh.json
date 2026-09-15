@@ -1,0 +1,338 @@
+{
+  "id": 517,
+  "name": "OSHKOSH",
+  "slug": "oshkosh",
+  "logo": "logos/oshkosh.svg",
+  "models": [
+    {
+      "id": 2186,
+      "name": "S Series",
+      "slug": "s-series"
+    },
+    {
+      "id": 2187,
+      "name": "J Series",
+      "slug": "j-series"
+    },
+    {
+      "id": 2188,
+      "name": "FF Series",
+      "slug": "ff-series"
+    },
+    {
+      "id": 2189,
+      "name": "F / M911 Series",
+      "slug": "f-m911-series"
+    },
+    {
+      "id": 2190,
+      "name": "P Series",
+      "slug": "p-series"
+    },
+    {
+      "id": 2191,
+      "name": "H Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 2192,
+      "name": "NL Series",
+      "slug": "nl-series"
+    },
+    {
+      "id": 2193,
+      "name": "NK Series",
+      "slug": "nk-series"
+    },
+    {
+      "id": 2194,
+      "name": "Military (HEMTT, HET, PLS, LVS, FMTV) Series",
+      "slug": "military-hemtt-het-pls-lvs-fmtv-series"
+    },
+    {
+      "id": 2195,
+      "name": "T / P-19 / Striker Series",
+      "slug": "t-p-19-striker-series"
+    },
+    {
+      "id": 2196,
+      "name": "Commercial (HEMTT, HET, PLS, LVS) Series",
+      "slug": "commercial-hemtt-het-pls-lvs-series"
+    },
+    {
+      "id": 2197,
+      "name": "Medium (Class 7) (New and Reman, MTVR, 5TTR, MTT, FMTV) Series",
+      "slug": "medium-class-7-new-and-reman-mtvr-5ttr-mtt-fmtv-series"
+    },
+    {
+      "id": 2198,
+      "name": "Commercial Phoenix Series",
+      "slug": "commercial-phoenix-series"
+    },
+    {
+      "id": 2199,
+      "name": "Front Concrete Mack (FCM)",
+      "slug": "front-concrete-mack-fcm"
+    },
+    {
+      "id": 2200,
+      "name": "Municipal Patrol Truck (MPT Truck)",
+      "slug": "municipal-patrol-truck-mpt-truck"
+    },
+    {
+      "id": 2201,
+      "name": "D.E. - Refuse (Deisel-electric)",
+      "slug": "d-e-refuse-deisel-electric"
+    },
+    {
+      "id": 2202,
+      "name": "New & Reman MTT, 5TTR, M-ATV",
+      "slug": "new-reman-mtt-5ttr-m-atv"
+    },
+    {
+      "id": 2203,
+      "name": "Hulled (Apha, Bushmaster) Series",
+      "slug": "hulled-apha-bushmaster-series"
+    },
+    {
+      "id": 2204,
+      "name": "Light (Class 6) Series",
+      "slug": "light-class-6-series"
+    },
+    {
+      "id": 2205,
+      "name": "Light (Class 5) Sandcat Series",
+      "slug": "light-class-5-sandcat-series"
+    },
+    {
+      "id": 6157,
+      "name": "Oshkosh Specialty",
+      "slug": "oshkosh-specialty"
+    },
+    {
+      "id": 6164,
+      "name": "Oshkosh Trailer",
+      "slug": "oshkosh-trailer"
+    },
+    {
+      "id": 6178,
+      "name": "Oshkosh Chassis - Entry",
+      "slug": "oshkosh-chassis-entry"
+    },
+    {
+      "id": 6295,
+      "name": "Oshkosh Trailer",
+      "slug": "oshkosh-trailer"
+    },
+    {
+      "id": 6297,
+      "name": "Oshkosh",
+      "slug": "oshkosh"
+    },
+    {
+      "id": 8260,
+      "name": "Airport",
+      "slug": "airport"
+    },
+    {
+      "id": 8261,
+      "name": "Concrete",
+      "slug": "concrete"
+    },
+    {
+      "id": 8263,
+      "name": "Tractor",
+      "slug": "tractor"
+    },
+    {
+      "id": 8264,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 8265,
+      "name": "Defense - Light",
+      "slug": "defense-light"
+    },
+    {
+      "id": 8266,
+      "name": "Defense - Medium",
+      "slug": "defense-medium"
+    },
+    {
+      "id": 8267,
+      "name": "Defense - Heavy",
+      "slug": "defense-heavy"
+    },
+    {
+      "id": 15716,
+      "name": "LC/RV",
+      "slug": "lc-rv"
+    },
+    {
+      "id": 15718,
+      "name": "LB/BUS",
+      "slug": "lb-bus"
+    },
+    {
+      "id": 15719,
+      "name": "LT/COMMERCIAL",
+      "slug": "lt-commercial"
+    },
+    {
+      "id": 15720,
+      "name": "MC/RV",
+      "slug": "mc-rv"
+    },
+    {
+      "id": 15721,
+      "name": "MB/BUS",
+      "slug": "mb-bus"
+    },
+    {
+      "id": 15722,
+      "name": "MT/COMMERCIAL FORWARD",
+      "slug": "mt-commercial-forward"
+    },
+    {
+      "id": 15723,
+      "name": "MT/COMMERCIAL AFT",
+      "slug": "mt-commercial-aft"
+    },
+    {
+      "id": 15724,
+      "name": "XC/RV",
+      "slug": "xc-rv"
+    },
+    {
+      "id": 15725,
+      "name": "SB/BUS STYLE C",
+      "slug": "sb-bus-style-c"
+    },
+    {
+      "id": 15726,
+      "name": "ST/ COMMERCIAL",
+      "slug": "st-commercial"
+    },
+    {
+      "id": 15728,
+      "name": "VB/BUS",
+      "slug": "vb-bus"
+    },
+    {
+      "id": 15731,
+      "name": "SB/BUS STYLE D",
+      "slug": "sb-bus-style-d"
+    },
+    {
+      "id": 15732,
+      "name": "UB/BUS",
+      "slug": "ub-bus"
+    },
+    {
+      "id": 15733,
+      "name": "Oshkosh Chassis - M",
+      "slug": "oshkosh-chassis-m"
+    },
+    {
+      "id": 15734,
+      "name": "Oshkosh Chassis - L",
+      "slug": "oshkosh-chassis-l"
+    },
+    {
+      "id": 15735,
+      "name": "Oshkosh Chassis - V",
+      "slug": "oshkosh-chassis-v"
+    },
+    {
+      "id": 15741,
+      "name": "Rear Mounted Engine",
+      "slug": "rear-mounted-engine"
+    },
+    {
+      "id": 15742,
+      "name": "Articulated",
+      "slug": "articulated"
+    },
+    {
+      "id": 15749,
+      "name": "VC/RV",
+      "slug": "vc-rv"
+    },
+    {
+      "id": 15750,
+      "name": "MD/BUS",
+      "slug": "md-bus"
+    },
+    {
+      "id": 15751,
+      "name": "TC/RV",
+      "slug": "tc-rv"
+    },
+    {
+      "id": 15753,
+      "name": "SB/BUS RD",
+      "slug": "sb-bus-rd"
+    },
+    {
+      "id": 20739,
+      "name": "Speciality Vehicle",
+      "slug": "speciality-vehicle"
+    },
+    {
+      "id": 21690,
+      "name": "Military",
+      "slug": "military"
+    },
+    {
+      "id": 21691,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 21692,
+      "name": "Rescue",
+      "slug": "rescue"
+    },
+    {
+      "id": 21693,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 21694,
+      "name": "Ambulance",
+      "slug": "ambulance"
+    },
+    {
+      "id": 21695,
+      "name": "Refuse",
+      "slug": "refuse"
+    },
+    {
+      "id": 21696,
+      "name": "H-Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 21697,
+      "name": "Recovery",
+      "slug": "recovery"
+    },
+    {
+      "id": 26072,
+      "name": "Oshkosh Chassis - Mid",
+      "slug": "oshkosh-chassis-mid"
+    },
+    {
+      "id": 26073,
+      "name": "Oshkosh Chassis - High",
+      "slug": "oshkosh-chassis-high"
+    },
+    {
+      "id": 33964,
+      "name": "NGDV",
+      "slug": "ngdv"
+    }
+  ]
+}

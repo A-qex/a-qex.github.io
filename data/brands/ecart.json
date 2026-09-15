@@ -1,0 +1,13 @@
+{
+  "id": 7665,
+  "name": "ECART",
+  "slug": "ecart",
+  "logo": "logos/ecart.svg",
+  "models": [
+    {
+      "id": 20650,
+      "name": "eCart",
+      "slug": "ecart"
+    }
+  ]
+}

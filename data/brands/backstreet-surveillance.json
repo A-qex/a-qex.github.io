@@ -1,0 +1,13 @@
+{
+  "id": 12915,
+  "name": "BACKSTREET SURVEILLANCE",
+  "slug": "backstreet-surveillance",
+  "logo": "logos/backstreet-surveillance.svg",
+  "models": [
+    {
+      "id": 33958,
+      "name": "Backstreet Surveillance",
+      "slug": "backstreet-surveillance"
+    }
+  ]
+}

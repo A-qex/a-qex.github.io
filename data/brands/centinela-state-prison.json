@@ -1,0 +1,13 @@
+{
+  "id": 6765,
+  "name": "CENTINELA STATE PRISON",
+  "slug": "centinela-state-prison",
+  "logo": "logos/centinela-state-prison.svg",
+  "models": [
+    {
+      "id": 18186,
+      "name": "CENTINELA STATE PRISON",
+      "slug": "centinela-state-prison"
+    }
+  ]
+}

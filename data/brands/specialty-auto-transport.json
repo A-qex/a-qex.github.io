@@ -1,0 +1,13 @@
+{
+  "id": 7324,
+  "name": "SPECIALTY AUTO TRANSPORT",
+  "slug": "specialty-auto-transport",
+  "logo": "logos/specialty-auto-transport.svg",
+  "models": [
+    {
+      "id": 19660,
+      "name": "Specialty Auto Transport",
+      "slug": "specialty-auto-transport"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": 10565,
+  "name": "SPARTAN FIRE",
+  "slug": "spartan-fire",
+  "logo": "logos/spartan-fire.svg",
+  "models": [
+    {
+      "id": 27762,
+      "name": "Gladiator",
+      "slug": "gladiator"
+    },
+    {
+      "id": 27763,
+      "name": "Metro Star",
+      "slug": "metro-star"
+    },
+    {
+      "id": 27764,
+      "name": "Specialty Vehicle",
+      "slug": "specialty-vehicle"
+    },
+    {
+      "id": 27765,
+      "name": "Furion-RT",
+      "slug": "furion-rt"
+    },
+    {
+      "id": 27766,
+      "name": "Metro Star-RT",
+      "slug": "metro-star-rt"
+    },
+    {
+      "id": 27767,
+      "name": "Furion",
+      "slug": "furion"
+    },
+    {
+      "id": 27768,
+      "name": "Metro Star X",
+      "slug": "metro-star-x"
+    },
+    {
+      "id": 27769,
+      "name": "METROSTAR",
+      "slug": "metrostar"
+    },
+    {
+      "id": 28735,
+      "name": "FC-94",
+      "slug": "fc-94"
+    },
+    {
+      "id": 28736,
+      "name": "Panther",
+      "slug": "panther"
+    },
+    {
+      "id": 28737,
+      "name": "Predator",
+      "slug": "predator"
+    },
+    {
+      "id": 34874,
+      "name": "Metro Star PL",
+      "slug": "metro-star-pl"
+    }
+  ]
+}

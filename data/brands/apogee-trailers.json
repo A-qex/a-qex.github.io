@@ -1,0 +1,23 @@
+{
+  "id": 10592,
+  "name": "APOGEE TRAILERS",
+  "slug": "apogee-trailers",
+  "logo": "logos/apogee-trailers.svg",
+  "models": [
+    {
+      "id": 22386,
+      "name": "Apogee Trailers LLC",
+      "slug": "apogee-trailers-llc"
+    },
+    {
+      "id": 27837,
+      "name": "Apogee Trailers",
+      "slug": "apogee-trailers"
+    },
+    {
+      "id": 37227,
+      "name": "Apogee Trailers 2.0",
+      "slug": "apogee-trailers-2-0"
+    }
+  ]
+}

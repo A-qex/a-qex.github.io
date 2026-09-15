@@ -1,0 +1,13 @@
+{
+  "id": 2147,
+  "name": "PACKRAT TRAILERS",
+  "slug": "packrat-trailers",
+  "logo": "logos/packrat-trailers.svg",
+  "models": [
+    {
+      "id": 5921,
+      "name": "Packrat Trailers",
+      "slug": "packrat-trailers"
+    }
+  ]
+}

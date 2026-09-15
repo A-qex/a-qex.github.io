@@ -1,0 +1,13 @@
+{
+  "id": 8542,
+  "name": "BUMPER BAR PRODUCTS",
+  "slug": "bumper-bar-products",
+  "logo": "logos/bumper-bar-products.svg",
+  "models": [
+    {
+      "id": 22503,
+      "name": "Bumper Bar Products",
+      "slug": "bumper-bar-products"
+    }
+  ]
+}

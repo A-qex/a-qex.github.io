@@ -1,0 +1,18 @@
+{
+  "id": 3464,
+  "name": "TRAILMANOR",
+  "slug": "trailmanor",
+  "logo": "logos/trailmanor.svg",
+  "models": [
+    {
+      "id": 7758,
+      "name": "TRAILMANOR",
+      "slug": "trailmanor"
+    },
+    {
+      "id": 7762,
+      "name": "TRAILMANOR , LLC",
+      "slug": "trailmanor-llc"
+    }
+  ]
+}

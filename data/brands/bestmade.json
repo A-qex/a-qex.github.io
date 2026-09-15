@@ -1,0 +1,13 @@
+{
+  "id": 5966,
+  "name": "BESTMADE",
+  "slug": "bestmade",
+  "logo": "logos/bestmade.svg",
+  "models": [
+    {
+      "id": 15675,
+      "name": "Bestmade Trailer",
+      "slug": "bestmade-trailer"
+    }
+  ]
+}

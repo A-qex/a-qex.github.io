@@ -1,0 +1,53 @@
+{
+  "id": 753,
+  "name": "DARWIN MOTORCYCLE",
+  "slug": "darwin-motorcycle",
+  "logo": "logos/darwin-motorcycle.svg",
+  "models": [
+    {
+      "id": 3921,
+      "name": "Darwin Motorcycle",
+      "slug": "darwin-motorcycle"
+    },
+    {
+      "id": 11297,
+      "name": "Digger",
+      "slug": "digger"
+    },
+    {
+      "id": 11298,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 11299,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 11300,
+      "name": "69 Chopper",
+      "slug": "69-chopper"
+    },
+    {
+      "id": 11301,
+      "name": "Brawler",
+      "slug": "brawler"
+    },
+    {
+      "id": 11302,
+      "name": "Rockateer",
+      "slug": "rockateer"
+    },
+    {
+      "id": 11303,
+      "name": "V2",
+      "slug": "v2"
+    },
+    {
+      "id": 13795,
+      "name": "Vintage American",
+      "slug": "vintage-american"
+    }
+  ]
+}

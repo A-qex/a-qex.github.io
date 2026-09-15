@@ -1,0 +1,13 @@
+{
+  "id": 6892,
+  "name": "TRI-STAR TRAILERS",
+  "slug": "tri-star-trailers",
+  "logo": "logos/tri-star-trailers.svg",
+  "models": [
+    {
+      "id": 18401,
+      "name": "TRI-STAR TRAILERS",
+      "slug": "tri-star-trailers"
+    }
+  ]
+}

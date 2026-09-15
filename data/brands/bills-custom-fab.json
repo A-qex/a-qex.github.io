@@ -1,0 +1,13 @@
+{
+  "id": 13985,
+  "name": "BILLS CUSTOM FAB",
+  "slug": "bills-custom-fab",
+  "logo": "logos/bills-custom-fab.svg",
+  "models": [
+    {
+      "id": 37461,
+      "name": "BILLS CUSTOM FAB",
+      "slug": "bills-custom-fab"
+    }
+  ]
+}

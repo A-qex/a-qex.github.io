@@ -1,0 +1,13 @@
+{
+  "id": 7488,
+  "name": "CARGO PRO, INC",
+  "slug": "cargo-pro-inc",
+  "logo": "logos/cargo-pro-inc.svg",
+  "models": [
+    {
+      "id": 20329,
+      "name": "Cargo Pro, Inc Trailer",
+      "slug": "cargo-pro-inc-trailer"
+    }
+  ]
+}

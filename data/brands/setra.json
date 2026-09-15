@@ -1,0 +1,28 @@
+{
+  "id": 4849,
+  "name": "SETRA",
+  "slug": "setra",
+  "logo": "logos/setra.svg",
+  "models": [
+    {
+      "id": 10951,
+      "name": "S 215 HDH, S217 HDH",
+      "slug": "s-215-hdh-s217-hdh"
+    },
+    {
+      "id": 10952,
+      "name": "S 417",
+      "slug": "s-417"
+    },
+    {
+      "id": 10953,
+      "name": "S 407 CC",
+      "slug": "s-407-cc"
+    },
+    {
+      "id": 10954,
+      "name": "S 417 TC",
+      "slug": "s-417-tc"
+    }
+  ]
+}

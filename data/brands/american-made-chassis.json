@@ -1,0 +1,13 @@
+{
+  "id": 11392,
+  "name": "AMERICAN MADE CHASSIS",
+  "slug": "american-made-chassis",
+  "logo": "logos/american-made-chassis.svg",
+  "models": [
+    {
+      "id": 29510,
+      "name": "American Made Chassis",
+      "slug": "american-made-chassis"
+    }
+  ]
+}

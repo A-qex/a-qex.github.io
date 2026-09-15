@@ -1,0 +1,13 @@
+{
+  "id": 6334,
+  "name": "PUTZMEISTER",
+  "slug": "putzmeister",
+  "logo": "logos/putzmeister.svg",
+  "models": [
+    {
+      "id": 17563,
+      "name": "Putzmeister",
+      "slug": "putzmeister"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5950,
+  "name": "TRAVEL LINE",
+  "slug": "travel-line",
+  "logo": "logos/travel-line.svg",
+  "models": [
+    {
+      "id": 15650,
+      "name": "Travel Line Trailer",
+      "slug": "travel-line-trailer"
+    }
+  ]
+}

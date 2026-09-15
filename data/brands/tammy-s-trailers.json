@@ -1,0 +1,13 @@
+{
+  "id": 3236,
+  "name": "TAMMY'S TRAILERS",
+  "slug": "tammy-s-trailers",
+  "logo": "logos/tammy-s-trailers.svg",
+  "models": [
+    {
+      "id": 7371,
+      "name": "Tammy's Trailers",
+      "slug": "tammy-s-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 729,
+  "name": "TRICKER TRAILERS",
+  "slug": "tricker-trailers",
+  "logo": "logos/tricker-trailers.svg",
+  "models": [
+    {
+      "id": 3867,
+      "name": "Tricker Trailers",
+      "slug": "tricker-trailers"
+    }
+  ]
+}

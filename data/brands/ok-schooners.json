@@ -1,0 +1,13 @@
+{
+  "id": 4585,
+  "name": "OK SCHOONERS",
+  "slug": "ok-schooners",
+  "logo": "logos/ok-schooners.svg",
+  "models": [
+    {
+      "id": 9740,
+      "name": "Ok Schooners LLC",
+      "slug": "ok-schooners-llc"
+    }
+  ]
+}

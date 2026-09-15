@@ -1,0 +1,13 @@
+{
+  "id": 7955,
+  "name": "PARKLANE ENTERPRISES INC",
+  "slug": "parklane-enterprises-inc",
+  "logo": "logos/parklane-enterprises-inc.svg",
+  "models": [
+    {
+      "id": 21256,
+      "name": "Parklane Enterprises Inc Trailer",
+      "slug": "parklane-enterprises-inc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1287,
+  "name": "ALAMEDA TRAILER SALES",
+  "slug": "alameda-trailer-sales",
+  "logo": "logos/alameda-trailer-sales.svg",
+  "models": [
+    {
+      "id": 4612,
+      "name": "Alameda Trailer Sales",
+      "slug": "alameda-trailer-sales"
+    }
+  ]
+}

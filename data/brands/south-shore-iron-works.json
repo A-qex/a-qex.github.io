@@ -1,0 +1,13 @@
+{
+  "id": 4399,
+  "name": "SOUTH SHORE IRON WORKS",
+  "slug": "south-shore-iron-works",
+  "logo": "logos/south-shore-iron-works.svg",
+  "models": [
+    {
+      "id": 9202,
+      "name": "South Shore Iron Works Inc.",
+      "slug": "south-shore-iron-works-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3685,
+  "name": "SKULLBONE WELDING",
+  "slug": "skullbone-welding",
+  "logo": "logos/skullbone-welding.svg",
+  "models": [
+    {
+      "id": 8094,
+      "name": "SKULLBONE WELDING",
+      "slug": "skullbone-welding"
+    }
+  ]
+}

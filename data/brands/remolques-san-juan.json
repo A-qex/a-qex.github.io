@@ -1,0 +1,13 @@
+{
+  "id": 11839,
+  "name": "REMOLQUES SAN JUAN",
+  "slug": "remolques-san-juan",
+  "logo": "logos/remolques-san-juan.svg",
+  "models": [
+    {
+      "id": 30579,
+      "name": "REMOLQUES SAN JUAN",
+      "slug": "remolques-san-juan"
+    }
+  ]
+}

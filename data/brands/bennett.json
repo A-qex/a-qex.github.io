@@ -1,0 +1,18 @@
+{
+  "id": 804,
+  "name": "BENNETT",
+  "slug": "bennett",
+  "logo": "logos/bennett.svg",
+  "models": [
+    {
+      "id": 5606,
+      "name": "Bennett",
+      "slug": "bennett"
+    },
+    {
+      "id": 22866,
+      "name": "Bennett Enterprises",
+      "slug": "bennett-enterprises"
+    }
+  ]
+}

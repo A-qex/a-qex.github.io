@@ -1,0 +1,13 @@
+{
+  "id": 11894,
+  "name": "OMCO",
+  "slug": "omco",
+  "logo": "logos/omco.svg",
+  "models": [
+    {
+      "id": 30709,
+      "name": "OMCO",
+      "slug": "omco"
+    }
+  ]
+}

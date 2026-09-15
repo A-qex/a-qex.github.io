@@ -1,0 +1,13 @@
+{
+  "id": 634,
+  "name": "COUNTRY WAGON TRAILERS",
+  "slug": "country-wagon-trailers",
+  "logo": "logos/country-wagon-trailers.svg",
+  "models": [
+    {
+      "id": 3690,
+      "name": "Country Wagon Trailers",
+      "slug": "country-wagon-trailers"
+    }
+  ]
+}

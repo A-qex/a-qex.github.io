@@ -1,0 +1,23 @@
+{
+  "id": 2404,
+  "name": "OUTBACK",
+  "slug": "outback",
+  "logo": "logos/outback.svg",
+  "models": [
+    {
+      "id": 6185,
+      "name": "Outback",
+      "slug": "outback"
+    },
+    {
+      "id": 28936,
+      "name": "Keystone / Outback",
+      "slug": "keystone-outback"
+    },
+    {
+      "id": 35285,
+      "name": "Outback Trailers",
+      "slug": "outback-trailers"
+    }
+  ]
+}

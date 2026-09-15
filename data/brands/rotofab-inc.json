@@ -1,0 +1,13 @@
+{
+  "id": 12545,
+  "name": "ROTOFAB INC",
+  "slug": "rotofab-inc",
+  "logo": "logos/rotofab-inc.svg",
+  "models": [
+    {
+      "id": 32837,
+      "name": "Rotofab Inc",
+      "slug": "rotofab-inc"
+    }
+  ]
+}

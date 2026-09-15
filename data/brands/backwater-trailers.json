@@ -1,0 +1,23 @@
+{
+  "id": 7159,
+  "name": "BACKWATER TRAILERS",
+  "slug": "backwater-trailers",
+  "logo": "logos/backwater-trailers.svg",
+  "models": [
+    {
+      "id": 19165,
+      "name": "MARINE",
+      "slug": "marine"
+    },
+    {
+      "id": 19166,
+      "name": "AUTOMOBILE",
+      "slug": "automobile"
+    },
+    {
+      "id": 19167,
+      "name": "UTILITY",
+      "slug": "utility"
+    }
+  ]
+}

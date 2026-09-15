@@ -1,0 +1,13 @@
+{
+  "id": 6017,
+  "name": "DAMERON",
+  "slug": "dameron",
+  "logo": "logos/dameron.svg",
+  "models": [
+    {
+      "id": 15783,
+      "name": "Dameron Power Shovels",
+      "slug": "dameron-power-shovels"
+    }
+  ]
+}

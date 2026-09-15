@@ -1,0 +1,13 @@
+{
+  "id": 10906,
+  "name": "UNRUH WELDING AND REPAIR LLC",
+  "slug": "unruh-welding-and-repair-llc",
+  "logo": "logos/unruh-welding-and-repair-llc.svg",
+  "models": [
+    {
+      "id": 28518,
+      "name": "Unruh",
+      "slug": "unruh"
+    }
+  ]
+}

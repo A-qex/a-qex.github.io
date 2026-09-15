@@ -1,0 +1,13 @@
+{
+  "id": 802,
+  "name": "BENCHMARK MOTORCYCLES AND UTILITY TRAILERS",
+  "slug": "benchmark-motorcycles-and-utility-trailers",
+  "logo": "logos/benchmark-motorcycles-and-utility-trailers.svg",
+  "models": [
+    {
+      "id": 5604,
+      "name": "Benchmark Motorcycles and Utility Trailers",
+      "slug": "benchmark-motorcycles-and-utility-trailers"
+    }
+  ]
+}

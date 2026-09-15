@@ -1,0 +1,98 @@
+{
+  "id": 9920,
+  "name": "TRIDENT",
+  "slug": "trident",
+  "logo": "logos/trident.svg",
+  "models": [
+    {
+      "id": 15654,
+      "name": "M-25",
+      "slug": "m-25"
+    },
+    {
+      "id": 22623,
+      "name": "Trident Trailers",
+      "slug": "trident-trailers"
+    },
+    {
+      "id": 25543,
+      "name": "E100",
+      "slug": "e100"
+    },
+    {
+      "id": 25544,
+      "name": "E200",
+      "slug": "e200"
+    },
+    {
+      "id": 25545,
+      "name": "E300",
+      "slug": "e300"
+    },
+    {
+      "id": 25546,
+      "name": "E400",
+      "slug": "e400"
+    },
+    {
+      "id": 25547,
+      "name": "E500",
+      "slug": "e500"
+    },
+    {
+      "id": 25548,
+      "name": "E600",
+      "slug": "e600"
+    },
+    {
+      "id": 25549,
+      "name": "E700",
+      "slug": "e700"
+    },
+    {
+      "id": 25550,
+      "name": "E800",
+      "slug": "e800"
+    },
+    {
+      "id": 25551,
+      "name": "E900",
+      "slug": "e900"
+    },
+    {
+      "id": 25552,
+      "name": "H100",
+      "slug": "h100"
+    },
+    {
+      "id": 25553,
+      "name": "H200",
+      "slug": "h200"
+    },
+    {
+      "id": 25554,
+      "name": "H300",
+      "slug": "h300"
+    },
+    {
+      "id": 25555,
+      "name": "H400",
+      "slug": "h400"
+    },
+    {
+      "id": 25556,
+      "name": "H500",
+      "slug": "h500"
+    },
+    {
+      "id": 25557,
+      "name": "H600",
+      "slug": "h600"
+    },
+    {
+      "id": 29191,
+      "name": "TRIDENT PEDAL",
+      "slug": "trident-pedal"
+    }
+  ]
+}

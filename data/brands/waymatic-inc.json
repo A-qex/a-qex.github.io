@@ -1,0 +1,13 @@
+{
+  "id": 5971,
+  "name": "WAYMATIC INC",
+  "slug": "waymatic-inc",
+  "logo": "logos/waymatic-inc.svg",
+  "models": [
+    {
+      "id": 15680,
+      "name": "Waymatic Trailer",
+      "slug": "waymatic-trailer"
+    }
+  ]
+}

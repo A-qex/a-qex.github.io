@@ -1,0 +1,13 @@
+{
+  "id": 10291,
+  "name": "PALM BEACH TRAILERS",
+  "slug": "palm-beach-trailers",
+  "logo": "logos/palm-beach-trailers.svg",
+  "models": [
+    {
+      "id": 27217,
+      "name": "Palm Beach Trailers",
+      "slug": "palm-beach-trailers"
+    }
+  ]
+}

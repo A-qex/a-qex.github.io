@@ -1,0 +1,38 @@
+{
+  "id": 6920,
+  "name": "VECTRIX",
+  "slug": "vectrix",
+  "logo": "logos/vectrix.svg",
+  "models": [
+    {
+      "id": 7627,
+      "name": "Vectrix",
+      "slug": "vectrix"
+    },
+    {
+      "id": 15858,
+      "name": "Vectrix 2",
+      "slug": "vectrix-2"
+    },
+    {
+      "id": 15859,
+      "name": "Vectrix 3",
+      "slug": "vectrix-3"
+    },
+    {
+      "id": 15861,
+      "name": "Vectrix Racing Bike",
+      "slug": "vectrix-racing-bike"
+    },
+    {
+      "id": 15862,
+      "name": "Next Model",
+      "slug": "next-model"
+    },
+    {
+      "id": 18471,
+      "name": "Cast",
+      "slug": "cast"
+    }
+  ]
+}

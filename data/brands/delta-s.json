@@ -1,0 +1,18 @@
+{
+  "id": 14199,
+  "name": "DELTA S",
+  "slug": "delta-s",
+  "logo": "logos/delta-s.svg",
+  "models": [
+    {
+      "id": 7890,
+      "name": "TRIDELTA SYSTEMS, L.L.C.",
+      "slug": "tridelta-systems-l-l-c"
+    },
+    {
+      "id": 8720,
+      "name": "Delta Scientific Corporation",
+      "slug": "delta-scientific-corporation"
+    }
+  ]
+}

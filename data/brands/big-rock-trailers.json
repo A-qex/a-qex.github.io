@@ -1,0 +1,13 @@
+{
+  "id": 12698,
+  "name": "BIG ROCK TRAILERS",
+  "slug": "big-rock-trailers",
+  "logo": "logos/big-rock-trailers.svg",
+  "models": [
+    {
+      "id": 33269,
+      "name": "BIG ROCK TRAILERS",
+      "slug": "big-rock-trailers"
+    }
+  ]
+}

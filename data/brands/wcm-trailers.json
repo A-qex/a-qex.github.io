@@ -1,0 +1,13 @@
+{
+  "id": 13803,
+  "name": "WCM TRAILERS",
+  "slug": "wcm-trailers",
+  "logo": "logos/wcm-trailers.svg",
+  "models": [
+    {
+      "id": 36981,
+      "name": "WCM Trailers",
+      "slug": "wcm-trailers"
+    }
+  ]
+}

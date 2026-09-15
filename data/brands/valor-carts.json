@@ -1,0 +1,13 @@
+{
+  "id": 13712,
+  "name": "VALOR CARTS",
+  "slug": "valor-carts",
+  "logo": "logos/valor-carts.svg",
+  "models": [
+    {
+      "id": 36616,
+      "name": "LSV",
+      "slug": "lsv"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": 7153,
+  "name": "WANQIANG",
+  "slug": "wanqiang",
+  "logo": "logos/wanqiang.svg",
+  "models": [
+    {
+      "id": 19056,
+      "name": "ZW50QT/ZW125T/ZW150T",
+      "slug": "zw50qt-zw125t-zw150t"
+    },
+    {
+      "id": 19057,
+      "name": "ZW50QT-2/ZW125T-2/ZW150T-2",
+      "slug": "zw50qt-2-zw125t-2-zw150t-2"
+    },
+    {
+      "id": 19058,
+      "name": "ZW50QT-3/ZW125T-3/ZWT150-3",
+      "slug": "zw50qt-3-zw125t-3-zwt150-3"
+    },
+    {
+      "id": 19060,
+      "name": "ZW50QT-5/ZW125T-5/ZWT150T-5",
+      "slug": "zw50qt-5-zw125t-5-zwt150t-5"
+    },
+    {
+      "id": 19061,
+      "name": "ZW50QT-4/ZW125T-4/ZW150T-4",
+      "slug": "zw50qt-4-zw125t-4-zw150t-4"
+    },
+    {
+      "id": 19062,
+      "name": "ZW50QT-6/ZW125-T-6/ZWT150T-6",
+      "slug": "zw50qt-6-zw125-t-6-zwt150t-6"
+    },
+    {
+      "id": 19063,
+      "name": "ZW50QT-7/ZW125T-7/ZW150T-7",
+      "slug": "zw50qt-7-zw125t-7-zw150t-7"
+    },
+    {
+      "id": 19064,
+      "name": "ZW50QT-8/ZW125T-8/ZW150T-8",
+      "slug": "zw50qt-8-zw125t-8-zw150t-8"
+    },
+    {
+      "id": 19065,
+      "name": "ZW50QT-9/ZW125T-9/ZW150T-9",
+      "slug": "zw50qt-9-zw125t-9-zw150t-9"
+    },
+    {
+      "id": 19066,
+      "name": "ZW50QT-10/ZW125T-10/ZW150T-10",
+      "slug": "zw50qt-10-zw125t-10-zw150t-10"
+    },
+    {
+      "id": 19067,
+      "name": "ZW50QT-11/ZW125T-11/ZW150T-11",
+      "slug": "zw50qt-11-zw125t-11-zw150t-11"
+    },
+    {
+      "id": 19114,
+      "name": "1 Series",
+      "slug": "1-series"
+    },
+    {
+      "id": 19115,
+      "name": "2 Series",
+      "slug": "2-series"
+    },
+    {
+      "id": 19116,
+      "name": "3 Series",
+      "slug": "3-series"
+    },
+    {
+      "id": 19117,
+      "name": "4 Series",
+      "slug": "4-series"
+    },
+    {
+      "id": 19118,
+      "name": "5 Series",
+      "slug": "5-series"
+    },
+    {
+      "id": 19119,
+      "name": "6 Series",
+      "slug": "6-series"
+    },
+    {
+      "id": 19120,
+      "name": "7 Series",
+      "slug": "7-series"
+    },
+    {
+      "id": 19121,
+      "name": "8 Series",
+      "slug": "8-series"
+    },
+    {
+      "id": 19122,
+      "name": "9 Series",
+      "slug": "9-series"
+    },
+    {
+      "id": 19123,
+      "name": "10 Series",
+      "slug": "10-series"
+    },
+    {
+      "id": 19124,
+      "name": "11 Series",
+      "slug": "11-series"
+    }
+  ]
+}

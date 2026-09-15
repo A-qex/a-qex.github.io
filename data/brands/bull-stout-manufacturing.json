@@ -1,0 +1,13 @@
+{
+  "id": 1094,
+  "name": "BULL STOUT MANUFACTURING",
+  "slug": "bull-stout-manufacturing",
+  "logo": "logos/bull-stout-manufacturing.svg",
+  "models": [
+    {
+      "id": 4384,
+      "name": "Bull Stout Manufacturing",
+      "slug": "bull-stout-manufacturing"
+    }
+  ]
+}

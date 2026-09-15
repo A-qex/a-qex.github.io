@@ -1,0 +1,18 @@
+{
+  "id": 6216,
+  "name": "NORDIC",
+  "slug": "nordic",
+  "logo": "logos/nordic.svg",
+  "models": [
+    {
+      "id": 17229,
+      "name": "Nordic Trailer",
+      "slug": "nordic-trailer"
+    },
+    {
+      "id": 30196,
+      "name": "Nordic Lodge Inc.",
+      "slug": "nordic-lodge-inc"
+    }
+  ]
+}

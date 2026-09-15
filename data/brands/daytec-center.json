@@ -1,0 +1,13 @@
+{
+  "id": 9094,
+  "name": "DAYTEC CENTER",
+  "slug": "daytec-center",
+  "logo": "logos/daytec-center.svg",
+  "models": [
+    {
+      "id": 23327,
+      "name": "Daytec Center",
+      "slug": "daytec-center"
+    }
+  ]
+}

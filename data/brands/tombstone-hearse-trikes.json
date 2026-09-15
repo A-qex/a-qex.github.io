@@ -1,0 +1,13 @@
+{
+  "id": 3656,
+  "name": "TOMBSTONE HEARSE & TRIKES",
+  "slug": "tombstone-hearse-trikes",
+  "logo": "logos/tombstone-hearse-trikes.svg",
+  "models": [
+    {
+      "id": 8045,
+      "name": "Tombstone Hearse & Trikes",
+      "slug": "tombstone-hearse-trikes"
+    }
+  ]
+}

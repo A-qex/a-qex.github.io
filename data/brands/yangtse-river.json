@@ -1,0 +1,13 @@
+{
+  "id": 1603,
+  "name": "YANGTSE RIVER",
+  "slug": "yangtse-river",
+  "logo": "logos/yangtse-river.svg",
+  "models": [
+    {
+      "id": 5006,
+      "name": "Bus",
+      "slug": "bus"
+    }
+  ]
+}

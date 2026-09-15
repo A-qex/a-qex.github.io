@@ -1,0 +1,13 @@
+{
+  "id": 3132,
+  "name": "RSSI BARRIERS",
+  "slug": "rssi-barriers",
+  "logo": "logos/rssi-barriers.svg",
+  "models": [
+    {
+      "id": 7220,
+      "name": "RSSI Barriers",
+      "slug": "rssi-barriers"
+    }
+  ]
+}

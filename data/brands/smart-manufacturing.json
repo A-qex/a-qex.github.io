@@ -1,0 +1,13 @@
+{
+  "id": 3692,
+  "name": "SMART MANUFACTURING",
+  "slug": "smart-manufacturing",
+  "logo": "logos/smart-manufacturing.svg",
+  "models": [
+    {
+      "id": 8101,
+      "name": "SMART MANUFACTURING",
+      "slug": "smart-manufacturing"
+    }
+  ]
+}

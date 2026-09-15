@@ -1,0 +1,13 @@
+{
+  "id": 8948,
+  "name": "STAFFORD'S TRAILERS",
+  "slug": "stafford-s-trailers",
+  "logo": "logos/stafford-s-trailers.svg",
+  "models": [
+    {
+      "id": 23075,
+      "name": "Stafford's Trailers",
+      "slug": "stafford-s-trailers"
+    }
+  ]
+}

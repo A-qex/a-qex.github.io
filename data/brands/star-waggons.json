@@ -1,0 +1,13 @@
+{
+  "id": 6987,
+  "name": "STAR WAGGONS",
+  "slug": "star-waggons",
+  "logo": "logos/star-waggons.svg",
+  "models": [
+    {
+      "id": 18579,
+      "name": "STUDIO TRAILER",
+      "slug": "studio-trailer"
+    }
+  ]
+}

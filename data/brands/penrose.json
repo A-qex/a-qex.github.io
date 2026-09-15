@@ -1,0 +1,13 @@
+{
+  "id": 10987,
+  "name": "PENROSE",
+  "slug": "penrose",
+  "logo": "logos/penrose.svg",
+  "models": [
+    {
+      "id": 28746,
+      "name": "PENROSE",
+      "slug": "penrose"
+    }
+  ]
+}

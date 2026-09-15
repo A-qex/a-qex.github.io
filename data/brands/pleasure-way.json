@@ -1,0 +1,13 @@
+{
+  "id": 14211,
+  "name": "PLEASURE-WAY",
+  "slug": "pleasure-way",
+  "logo": "logos/pleasure-way.svg",
+  "models": [
+    {
+      "id": 38491,
+      "name": "Pleasure-Way",
+      "slug": "pleasure-way"
+    }
+  ]
+}

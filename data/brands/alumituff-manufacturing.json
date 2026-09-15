@@ -1,0 +1,13 @@
+{
+  "id": 4787,
+  "name": "ALUMITUFF MANUFACTURING",
+  "slug": "alumituff-manufacturing",
+  "logo": "logos/alumituff-manufacturing.svg",
+  "models": [
+    {
+      "id": 10566,
+      "name": "Alumituff Manufacturing",
+      "slug": "alumituff-manufacturing"
+    }
+  ]
+}

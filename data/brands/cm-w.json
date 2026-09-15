@@ -1,0 +1,13 @@
+{
+  "id": 1746,
+  "name": "CM&W",
+  "slug": "cm-w",
+  "logo": "logos/cm-w.svg",
+  "models": [
+    {
+      "id": 5166,
+      "name": "CM&W",
+      "slug": "cm-w"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10185,
+  "name": "QUALITY CARGO",
+  "slug": "quality-cargo",
+  "logo": "logos/quality-cargo.svg",
+  "models": [
+    {
+      "id": 26504,
+      "name": "Quality Cargo, LLC",
+      "slug": "quality-cargo-llc"
+    }
+  ]
+}

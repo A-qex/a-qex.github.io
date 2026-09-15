@@ -1,0 +1,13 @@
+{
+  "id": 7345,
+  "name": "CAPITOL PACKAGING",
+  "slug": "capitol-packaging",
+  "logo": "logos/capitol-packaging.svg",
+  "models": [
+    {
+      "id": 19692,
+      "name": "Capitol Packaging",
+      "slug": "capitol-packaging"
+    }
+  ]
+}

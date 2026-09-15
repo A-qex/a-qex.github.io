@@ -1,0 +1,13 @@
+{
+  "id": 2974,
+  "name": "RED BARON CHOPPERS",
+  "slug": "red-baron-choppers",
+  "logo": "logos/red-baron-choppers.svg",
+  "models": [
+    {
+      "id": 6979,
+      "name": "Red Baron Choppers",
+      "slug": "red-baron-choppers"
+    }
+  ]
+}

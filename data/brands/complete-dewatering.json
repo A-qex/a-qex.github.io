@@ -1,0 +1,13 @@
+{
+  "id": 10375,
+  "name": "COMPLETE DEWATERING",
+  "slug": "complete-dewatering",
+  "logo": "logos/complete-dewatering.svg",
+  "models": [
+    {
+      "id": 27390,
+      "name": "Complete Dewatering",
+      "slug": "complete-dewatering"
+    }
+  ]
+}

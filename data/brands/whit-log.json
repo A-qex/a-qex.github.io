@@ -1,0 +1,13 @@
+{
+  "id": 3798,
+  "name": "WHIT-LOG",
+  "slug": "whit-log",
+  "logo": "logos/whit-log.svg",
+  "models": [
+    {
+      "id": 8305,
+      "name": "Whit-Log, Inc.",
+      "slug": "whit-log-inc"
+    }
+  ]
+}

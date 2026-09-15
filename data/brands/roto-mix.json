@@ -1,0 +1,13 @@
+{
+  "id": 12930,
+  "name": "ROTO-MIX",
+  "slug": "roto-mix",
+  "logo": "logos/roto-mix.svg",
+  "models": [
+    {
+      "id": 33998,
+      "name": "ROTO-MIX",
+      "slug": "roto-mix"
+    }
+  ]
+}

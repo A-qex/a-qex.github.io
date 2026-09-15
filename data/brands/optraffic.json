@@ -1,0 +1,13 @@
+{
+  "id": 12606,
+  "name": "OPTRAFFIC",
+  "slug": "optraffic",
+  "logo": "logos/optraffic.svg",
+  "models": [
+    {
+      "id": 33113,
+      "name": "OPTRAFFIC",
+      "slug": "optraffic"
+    }
+  ]
+}

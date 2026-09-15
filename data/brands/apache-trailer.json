@@ -1,0 +1,13 @@
+{
+  "id": 8454,
+  "name": "APACHE TRAILER",
+  "slug": "apache-trailer",
+  "logo": "logos/apache-trailer.svg",
+  "models": [
+    {
+      "id": 22387,
+      "name": "Apache Trailer",
+      "slug": "apache-trailer"
+    }
+  ]
+}

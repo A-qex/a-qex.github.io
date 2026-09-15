@@ -1,0 +1,13 @@
+{
+  "id": 4100,
+  "name": "CIRCLE CITY CHOPPERS",
+  "slug": "circle-city-choppers",
+  "logo": "logos/circle-city-choppers.svg",
+  "models": [
+    {
+      "id": 8810,
+      "name": "CIRCLE CITY CHOPPERS",
+      "slug": "circle-city-choppers"
+    }
+  ]
+}

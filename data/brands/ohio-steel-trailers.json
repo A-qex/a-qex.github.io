@@ -1,0 +1,13 @@
+{
+  "id": 2461,
+  "name": "OHIO STEEL TRAILERS",
+  "slug": "ohio-steel-trailers",
+  "logo": "logos/ohio-steel-trailers.svg",
+  "models": [
+    {
+      "id": 6274,
+      "name": "Ohio Steel Industries, Inc.",
+      "slug": "ohio-steel-industries-inc"
+    }
+  ]
+}

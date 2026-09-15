@@ -1,0 +1,13 @@
+{
+  "id": 10431,
+  "name": "ROBSON XTT",
+  "slug": "robson-xtt",
+  "logo": "logos/robson-xtt.svg",
+  "models": [
+    {
+      "id": 27534,
+      "name": "Robson XTT",
+      "slug": "robson-xtt"
+    }
+  ]
+}

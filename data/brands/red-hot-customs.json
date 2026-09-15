@@ -1,0 +1,13 @@
+{
+  "id": 8426,
+  "name": "RED HOT CUSTOMS",
+  "slug": "red-hot-customs",
+  "logo": "logos/red-hot-customs.svg",
+  "models": [
+    {
+      "id": 22347,
+      "name": "Red Hot Customs",
+      "slug": "red-hot-customs"
+    }
+  ]
+}

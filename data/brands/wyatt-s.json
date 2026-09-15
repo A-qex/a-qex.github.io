@@ -1,0 +1,13 @@
+{
+  "id": 7672,
+  "name": "WYATT'S",
+  "slug": "wyatt-s",
+  "logo": "logos/wyatt-s.svg",
+  "models": [
+    {
+      "id": 20667,
+      "name": "Wyatt's Trailer",
+      "slug": "wyatt-s-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5475,
+  "name": "PEACH CARGO",
+  "slug": "peach-cargo",
+  "logo": "logos/peach-cargo.svg",
+  "models": [
+    {
+      "id": 14215,
+      "name": "Peach Cargo",
+      "slug": "peach-cargo"
+    }
+  ]
+}

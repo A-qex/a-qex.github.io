@@ -1,0 +1,13 @@
+{
+  "id": 4571,
+  "name": "PALMER'S WELDING & FABRICATION",
+  "slug": "palmer-s-welding-fabrication",
+  "logo": "logos/palmer-s-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 9733,
+      "name": "Palmer's Welding & Fabrication",
+      "slug": "palmer-s-welding-fabrication"
+    }
+  ]
+}

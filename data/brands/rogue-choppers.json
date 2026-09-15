@@ -1,0 +1,13 @@
+{
+  "id": 7578,
+  "name": "ROGUE CHOPPERS",
+  "slug": "rogue-choppers",
+  "logo": "logos/rogue-choppers.svg",
+  "models": [
+    {
+      "id": 20513,
+      "name": "ROGUE CHOPPERS",
+      "slug": "rogue-choppers"
+    }
+  ]
+}

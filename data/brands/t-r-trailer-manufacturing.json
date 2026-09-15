@@ -1,0 +1,13 @@
+{
+  "id": 9097,
+  "name": "T&R TRAILER MANUFACTURING",
+  "slug": "t-r-trailer-manufacturing",
+  "logo": "logos/t-r-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 23330,
+      "name": "T&R Trailer Manufacturing",
+      "slug": "t-r-trailer-manufacturing"
+    }
+  ]
+}

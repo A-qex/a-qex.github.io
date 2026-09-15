@@ -1,0 +1,13 @@
+{
+  "id": 3088,
+  "name": "SUNBELT EQUIPMENT MARKETING",
+  "slug": "sunbelt-equipment-marketing",
+  "logo": "logos/sunbelt-equipment-marketing.svg",
+  "models": [
+    {
+      "id": 7113,
+      "name": "Sunbelt Equipment Marketing",
+      "slug": "sunbelt-equipment-marketing"
+    }
+  ]
+}

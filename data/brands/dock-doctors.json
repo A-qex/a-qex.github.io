@@ -1,0 +1,13 @@
+{
+  "id": 3342,
+  "name": "DOCK DOCTORS",
+  "slug": "dock-doctors",
+  "logo": "logos/dock-doctors.svg",
+  "models": [
+    {
+      "id": 7534,
+      "name": "Dock Doctors",
+      "slug": "dock-doctors"
+    }
+  ]
+}

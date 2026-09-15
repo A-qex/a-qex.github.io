@@ -1,0 +1,23 @@
+{
+  "id": 3766,
+  "name": "SPYKER",
+  "slug": "spyker",
+  "logo": "logos/spyker.svg",
+  "models": [
+    {
+      "id": 8252,
+      "name": "C8",
+      "slug": "c8"
+    },
+    {
+      "id": 8254,
+      "name": "C12",
+      "slug": "c12"
+    },
+    {
+      "id": 8255,
+      "name": "D8/D12",
+      "slug": "d8-d12"
+    }
+  ]
+}

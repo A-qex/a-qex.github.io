@@ -1,0 +1,13 @@
+{
+  "id": 11528,
+  "name": "QWF",
+  "slug": "qwf",
+  "logo": "logos/qwf.svg",
+  "models": [
+    {
+      "id": 29785,
+      "name": "QWF",
+      "slug": "qwf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 4911,
+  "name": "TRITON",
+  "slug": "triton",
+  "logo": "logos/triton.svg",
+  "models": [
+    {
+      "id": 7924,
+      "name": "TRITON TRIKES, LLC",
+      "slug": "triton-trikes-llc"
+    },
+    {
+      "id": 11981,
+      "name": "Triton",
+      "slug": "triton"
+    },
+    {
+      "id": 26326,
+      "name": "Triton Defense",
+      "slug": "triton-defense"
+    },
+    {
+      "id": 32384,
+      "name": "Triton Power",
+      "slug": "triton-power"
+    }
+  ]
+}

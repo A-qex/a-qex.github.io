@@ -1,0 +1,13 @@
+{
+  "id": 10767,
+  "name": "EXPONENT V2",
+  "slug": "exponent-v2",
+  "logo": "logos/exponent-v2.svg",
+  "models": [
+    {
+      "id": 28257,
+      "name": "Exponent V2",
+      "slug": "exponent-v2"
+    }
+  ]
+}

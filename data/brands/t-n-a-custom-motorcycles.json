@@ -1,0 +1,13 @@
+{
+  "id": 3637,
+  "name": "T-N-A CUSTOM MOTORCYCLES",
+  "slug": "t-n-a-custom-motorcycles",
+  "logo": "logos/t-n-a-custom-motorcycles.svg",
+  "models": [
+    {
+      "id": 8020,
+      "name": "T-N-A Custom Motorcycles",
+      "slug": "t-n-a-custom-motorcycles"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 13392,
+  "name": "ZM TRUCKS",
+  "slug": "zm-trucks",
+  "logo": "logos/zm-trucks.svg",
+  "models": [
+    {
+      "id": 35464,
+      "name": "ZM40",
+      "slug": "zm40"
+    },
+    {
+      "id": 35465,
+      "name": "ZM22",
+      "slug": "zm22"
+    },
+    {
+      "id": 35466,
+      "name": "ZM4",
+      "slug": "zm4"
+    },
+    {
+      "id": 35467,
+      "name": "ZM8",
+      "slug": "zm8"
+    },
+    {
+      "id": 35747,
+      "name": "ZM7",
+      "slug": "zm7"
+    },
+    {
+      "id": 35748,
+      "name": "ZM37",
+      "slug": "zm37"
+    },
+    {
+      "id": 36525,
+      "name": "ZM15",
+      "slug": "zm15"
+    }
+  ]
+}

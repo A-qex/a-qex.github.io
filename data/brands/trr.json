@@ -1,0 +1,13 @@
+{
+  "id": 12958,
+  "name": "TRR",
+  "slug": "trr",
+  "logo": "logos/trr.svg",
+  "models": [
+    {
+      "id": 34052,
+      "name": "TRR",
+      "slug": "trr"
+    }
+  ]
+}

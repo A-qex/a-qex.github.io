@@ -1,0 +1,18 @@
+{
+  "id": 7296,
+  "name": "TRAILER INDUSTRIES, INC",
+  "slug": "trailer-industries-inc",
+  "logo": "logos/trailer-industries-inc.svg",
+  "models": [
+    {
+      "id": 19627,
+      "name": "TRAILER INDUSTRIES, INC",
+      "slug": "trailer-industries-inc"
+    },
+    {
+      "id": 19845,
+      "name": "DiamondStar Trailer Industries, Inc.",
+      "slug": "diamondstar-trailer-industries-inc"
+    }
+  ]
+}

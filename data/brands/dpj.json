@@ -1,0 +1,13 @@
+{
+  "id": 4077,
+  "name": "DPJ",
+  "slug": "dpj",
+  "logo": "logos/dpj.svg",
+  "models": [
+    {
+      "id": 8771,
+      "name": "DPJ",
+      "slug": "dpj"
+    }
+  ]
+}

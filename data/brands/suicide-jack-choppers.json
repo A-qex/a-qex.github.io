@@ -1,0 +1,13 @@
+{
+  "id": 3073,
+  "name": "SUICIDE JACK CHOPPERS",
+  "slug": "suicide-jack-choppers",
+  "logo": "logos/suicide-jack-choppers.svg",
+  "models": [
+    {
+      "id": 7095,
+      "name": "Suicide Jack Choppers",
+      "slug": "suicide-jack-choppers"
+    }
+  ]
+}

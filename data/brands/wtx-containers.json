@@ -1,0 +1,13 @@
+{
+  "id": 12281,
+  "name": "WTX CONTAINERS",
+  "slug": "wtx-containers",
+  "logo": "logos/wtx-containers.svg",
+  "models": [
+    {
+      "id": 32012,
+      "name": "WTX Containers",
+      "slug": "wtx-containers"
+    }
+  ]
+}

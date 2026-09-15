@@ -1,0 +1,13 @@
+{
+  "id": 9949,
+  "name": "SPYDER EXTRAS",
+  "slug": "spyder-extras",
+  "logo": "logos/spyder-extras.svg",
+  "models": [
+    {
+      "id": 25668,
+      "name": "Spyder Extras",
+      "slug": "spyder-extras"
+    }
+  ]
+}

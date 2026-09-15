@@ -1,0 +1,13 @@
+{
+  "id": 744,
+  "name": "DEEP SOUTH CHOPPERS",
+  "slug": "deep-south-choppers",
+  "logo": "logos/deep-south-choppers.svg",
+  "models": [
+    {
+      "id": 3891,
+      "name": "Deep South Choppers",
+      "slug": "deep-south-choppers"
+    }
+  ]
+}

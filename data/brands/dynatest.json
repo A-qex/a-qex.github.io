@@ -1,0 +1,13 @@
+{
+  "id": 5017,
+  "name": "DYNATEST",
+  "slug": "dynatest",
+  "logo": "logos/dynatest.svg",
+  "models": [
+    {
+      "id": 12293,
+      "name": "Dynatest",
+      "slug": "dynatest"
+    }
+  ]
+}

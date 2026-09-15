@@ -1,0 +1,13 @@
+{
+  "id": 9324,
+  "name": "PUTNAM MANUFACTURING",
+  "slug": "putnam-manufacturing",
+  "logo": "logos/putnam-manufacturing.svg",
+  "models": [
+    {
+      "id": 23560,
+      "name": "Putnam Manufacturing",
+      "slug": "putnam-manufacturing"
+    }
+  ]
+}

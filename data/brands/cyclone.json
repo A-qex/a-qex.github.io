@@ -1,0 +1,68 @@
+{
+  "id": 657,
+  "name": "CYCLONE",
+  "slug": "cyclone",
+  "logo": "logos/cyclone.svg",
+  "models": [
+    {
+      "id": 3730,
+      "name": "LP4506",
+      "slug": "lp4506"
+    },
+    {
+      "id": 3731,
+      "name": "UHP4006",
+      "slug": "uhp4006"
+    },
+    {
+      "id": 3732,
+      "name": "UHP4008",
+      "slug": "uhp4008"
+    },
+    {
+      "id": 3733,
+      "name": "HP8010",
+      "slug": "hp8010"
+    },
+    {
+      "id": 3734,
+      "name": "HP8520",
+      "slug": "hp8520"
+    },
+    {
+      "id": 30738,
+      "name": "Cyclone, Fuel, Gravity, Road Warrior, Torque, & Torque TT, Lithium",
+      "slug": "cyclone-fuel-gravity-road-warrior-torque-torque-tt-lithium"
+    },
+    {
+      "id": 36279,
+      "name": "C3511",
+      "slug": "c3511"
+    },
+    {
+      "id": 36280,
+      "name": "C3914",
+      "slug": "c3914"
+    },
+    {
+      "id": 36281,
+      "name": "C3913",
+      "slug": "c3913"
+    },
+    {
+      "id": 36928,
+      "name": "2214",
+      "slug": "2214"
+    },
+    {
+      "id": 36929,
+      "name": "2614",
+      "slug": "2614"
+    },
+    {
+      "id": 36930,
+      "name": "2816",
+      "slug": "2816"
+    }
+  ]
+}

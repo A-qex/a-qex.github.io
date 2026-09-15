@@ -1,0 +1,13 @@
+{
+  "id": 10876,
+  "name": "DIVERSIFIED STORAGE SYSTEMS",
+  "slug": "diversified-storage-systems",
+  "logo": "logos/diversified-storage-systems.svg",
+  "models": [
+    {
+      "id": 28447,
+      "name": "Diversified Storage Systems",
+      "slug": "diversified-storage-systems"
+    }
+  ]
+}

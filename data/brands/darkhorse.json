@@ -1,0 +1,13 @@
+{
+  "id": 10186,
+  "name": "DARKHORSE",
+  "slug": "darkhorse",
+  "logo": "logos/darkhorse.svg",
+  "models": [
+    {
+      "id": 26505,
+      "name": "Darkhorse",
+      "slug": "darkhorse"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1399,
+  "name": "BLUE LINE INDUSTRIES",
+  "slug": "blue-line-industries",
+  "logo": "logos/blue-line-industries.svg",
+  "models": [
+    {
+      "id": 26726,
+      "name": "Blue Line Industries",
+      "slug": "blue-line-industries"
+    }
+  ]
+}

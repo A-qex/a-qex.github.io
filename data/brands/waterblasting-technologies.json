@@ -1,0 +1,13 @@
+{
+  "id": 3608,
+  "name": "WATERBLASTING TECHNOLOGIES",
+  "slug": "waterblasting-technologies",
+  "logo": "logos/waterblasting-technologies.svg",
+  "models": [
+    {
+      "id": 7986,
+      "name": "Waterblasting Technologies Inc.",
+      "slug": "waterblasting-technologies-inc"
+    }
+  ]
+}

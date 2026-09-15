@@ -1,0 +1,13 @@
+{
+  "id": 7823,
+  "name": "BICKNELL RACING PRODUCTS",
+  "slug": "bicknell-racing-products",
+  "logo": "logos/bicknell-racing-products.svg",
+  "models": [
+    {
+      "id": 20995,
+      "name": "Rowing Trailer",
+      "slug": "rowing-trailer"
+    }
+  ]
+}

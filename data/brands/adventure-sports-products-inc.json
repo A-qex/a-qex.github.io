@@ -1,0 +1,13 @@
+{
+  "id": 7546,
+  "name": "ADVENTURE SPORTS PRODUCTS, INC",
+  "slug": "adventure-sports-products-inc",
+  "logo": "logos/adventure-sports-products-inc.svg",
+  "models": [
+    {
+      "id": 20444,
+      "name": "Adventure Sports Products, Inc Trailer",
+      "slug": "adventure-sports-products-inc-trailer"
+    }
+  ]
+}

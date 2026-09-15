@@ -1,0 +1,58 @@
+{
+  "id": 5901,
+  "name": "SEBRING",
+  "slug": "sebring",
+  "logo": "logos/sebring.svg",
+  "models": [
+    {
+      "id": 12655,
+      "name": "Quatorze",
+      "slug": "quatorze"
+    },
+    {
+      "id": 12656,
+      "name": "Neuf",
+      "slug": "neuf"
+    },
+    {
+      "id": 12657,
+      "name": "Executant",
+      "slug": "executant"
+    },
+    {
+      "id": 15376,
+      "name": "Park",
+      "slug": "park"
+    },
+    {
+      "id": 38091,
+      "name": "Speedster",
+      "slug": "speedster"
+    },
+    {
+      "id": 38092,
+      "name": "Coupe",
+      "slug": "coupe"
+    },
+    {
+      "id": 38093,
+      "name": "3000e",
+      "slug": "3000e"
+    },
+    {
+      "id": 38094,
+      "name": "3000e-S",
+      "slug": "3000e-s"
+    },
+    {
+      "id": 38095,
+      "name": "Speedster-S",
+      "slug": "speedster-s"
+    },
+    {
+      "id": 38096,
+      "name": "Performance Platform",
+      "slug": "performance-platform"
+    }
+  ]
+}

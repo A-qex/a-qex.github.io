@@ -1,0 +1,18 @@
+{
+  "id": 5385,
+  "name": "WHITEWATER",
+  "slug": "whitewater",
+  "logo": "logos/whitewater.svg",
+  "models": [
+    {
+      "id": 5670,
+      "name": "Bohnenkamp's Whitewater Customs",
+      "slug": "bohnenkamp-s-whitewater-customs"
+    },
+    {
+      "id": 13900,
+      "name": "Whitewater Worthy Equipment",
+      "slug": "whitewater-worthy-equipment"
+    }
+  ]
+}

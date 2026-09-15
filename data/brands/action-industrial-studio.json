@@ -1,0 +1,13 @@
+{
+  "id": 8729,
+  "name": "ACTION INDUSTRIAL STUDIO",
+  "slug": "action-industrial-studio",
+  "logo": "logos/action-industrial-studio.svg",
+  "models": [
+    {
+      "id": 22821,
+      "name": "Action Industrial Studio",
+      "slug": "action-industrial-studio"
+    }
+  ]
+}

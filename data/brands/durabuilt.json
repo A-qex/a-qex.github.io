@@ -1,0 +1,13 @@
+{
+  "id": 8713,
+  "name": "DURABUILT",
+  "slug": "durabuilt",
+  "logo": "logos/durabuilt.svg",
+  "models": [
+    {
+      "id": 22777,
+      "name": "Durabuilt",
+      "slug": "durabuilt"
+    }
+  ]
+}

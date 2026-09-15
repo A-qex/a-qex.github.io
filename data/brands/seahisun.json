@@ -1,0 +1,58 @@
+{
+  "id": 11809,
+  "name": "SEAHISUN",
+  "slug": "seahisun",
+  "logo": "logos/seahisun.svg",
+  "models": [
+    {
+      "id": 30518,
+      "name": "Angel Wings",
+      "slug": "angel-wings"
+    },
+    {
+      "id": 30519,
+      "name": "XTL",
+      "slug": "xtl"
+    },
+    {
+      "id": 30520,
+      "name": "Transformer",
+      "slug": "transformer"
+    },
+    {
+      "id": 30521,
+      "name": "LY T1",
+      "slug": "ly-t1"
+    },
+    {
+      "id": 30522,
+      "name": "Airstream",
+      "slug": "airstream"
+    },
+    {
+      "id": 30523,
+      "name": "Big Box",
+      "slug": "big-box"
+    },
+    {
+      "id": 30524,
+      "name": "Step Van",
+      "slug": "step-van"
+    },
+    {
+      "id": 30525,
+      "name": "Roman",
+      "slug": "roman"
+    },
+    {
+      "id": 30526,
+      "name": "Jazz",
+      "slug": "jazz"
+    },
+    {
+      "id": 30527,
+      "name": "Rolls-Royce",
+      "slug": "rolls-royce"
+    }
+  ]
+}

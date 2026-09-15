@@ -1,0 +1,153 @@
+{
+  "id": 14052,
+  "name": "VINTOMOTO",
+  "slug": "vintomoto",
+  "logo": "logos/vintomoto.svg",
+  "models": [
+    {
+      "id": 37823,
+      "name": "VT6000D",
+      "slug": "vt6000d"
+    },
+    {
+      "id": 37824,
+      "name": "VT5000D",
+      "slug": "vt5000d"
+    },
+    {
+      "id": 37825,
+      "name": "VT3000D",
+      "slug": "vt3000d"
+    },
+    {
+      "id": 37826,
+      "name": "VT2000D",
+      "slug": "vt2000d"
+    },
+    {
+      "id": 37827,
+      "name": "VT1500D",
+      "slug": "vt1500d"
+    },
+    {
+      "id": 37828,
+      "name": "VT1200D",
+      "slug": "vt1200d"
+    },
+    {
+      "id": 37829,
+      "name": "VT1000D",
+      "slug": "vt1000d"
+    },
+    {
+      "id": 37830,
+      "name": "VT800D",
+      "slug": "vt800d"
+    },
+    {
+      "id": 37831,
+      "name": "VT500D",
+      "slug": "vt500d"
+    },
+    {
+      "id": 37832,
+      "name": "VT350D",
+      "slug": "vt350d"
+    },
+    {
+      "id": 37833,
+      "name": "VT800YS",
+      "slug": "vt800ys"
+    },
+    {
+      "id": 37834,
+      "name": "VT700YS",
+      "slug": "vt700ys"
+    },
+    {
+      "id": 37835,
+      "name": "VT600YS",
+      "slug": "vt600ys"
+    },
+    {
+      "id": 37836,
+      "name": "VT500YS",
+      "slug": "vt500ys"
+    },
+    {
+      "id": 37837,
+      "name": "VT350YS",
+      "slug": "vt350ys"
+    },
+    {
+      "id": 37838,
+      "name": "VT300YS",
+      "slug": "vt300ys"
+    },
+    {
+      "id": 37839,
+      "name": "VT250YS",
+      "slug": "vt250ys"
+    },
+    {
+      "id": 37840,
+      "name": "VT200YS",
+      "slug": "vt200ys"
+    },
+    {
+      "id": 37841,
+      "name": "VT150YS",
+      "slug": "vt150ys"
+    },
+    {
+      "id": 37842,
+      "name": "VT125YS",
+      "slug": "vt125ys"
+    },
+    {
+      "id": 37843,
+      "name": "VT800GY",
+      "slug": "vt800gy"
+    },
+    {
+      "id": 37844,
+      "name": "VT700GY",
+      "slug": "vt700gy"
+    },
+    {
+      "id": 37845,
+      "name": "VT500GY",
+      "slug": "vt500gy"
+    },
+    {
+      "id": 37846,
+      "name": "VT350GY",
+      "slug": "vt350gy"
+    },
+    {
+      "id": 37847,
+      "name": "VT300GY",
+      "slug": "vt300gy"
+    },
+    {
+      "id": 37848,
+      "name": "VT250GY",
+      "slug": "vt250gy"
+    },
+    {
+      "id": 37849,
+      "name": "VT200GY",
+      "slug": "vt200gy"
+    },
+    {
+      "id": 37850,
+      "name": "VT150GY",
+      "slug": "vt150gy"
+    },
+    {
+      "id": 37851,
+      "name": "VT125GY",
+      "slug": "vt125gy"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5377,
+  "name": "UM MOTORCYCLES",
+  "slug": "um-motorcycles",
+  "logo": "logos/um-motorcycles.svg",
+  "models": [
+    {
+      "id": 13840,
+      "name": "XSPEED 50",
+      "slug": "xspeed-50"
+    }
+  ]
+}

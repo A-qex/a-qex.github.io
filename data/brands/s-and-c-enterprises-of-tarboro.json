@@ -1,0 +1,23 @@
+{
+  "id": 3252,
+  "name": "S AND C ENTERPRISES OF TARBORO",
+  "slug": "s-and-c-enterprises-of-tarboro",
+  "logo": "logos/s-and-c-enterprises-of-tarboro.svg",
+  "models": [
+    {
+      "id": 7387,
+      "name": "600 WCSG",
+      "slug": "600-wcsg"
+    },
+    {
+      "id": 7388,
+      "name": "700 WCSG",
+      "slug": "700-wcsg"
+    },
+    {
+      "id": 7389,
+      "name": "1200 WCSG",
+      "slug": "1200-wcsg"
+    }
+  ]
+}

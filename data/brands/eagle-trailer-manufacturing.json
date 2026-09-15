@@ -1,0 +1,18 @@
+{
+  "id": 1314,
+  "name": "EAGLE TRAILER MANUFACTURING",
+  "slug": "eagle-trailer-manufacturing",
+  "logo": "logos/eagle-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 4663,
+      "name": "Eagle Trailer Manufacturing",
+      "slug": "eagle-trailer-manufacturing"
+    },
+    {
+      "id": 23502,
+      "name": "Golden Eagle Trailer Manufacturing & Welding Works",
+      "slug": "golden-eagle-trailer-manufacturing-welding-works"
+    }
+  ]
+}

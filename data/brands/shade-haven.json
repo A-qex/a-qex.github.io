@@ -1,0 +1,13 @@
+{
+  "id": 12394,
+  "name": "SHADE HAVEN",
+  "slug": "shade-haven",
+  "logo": "logos/shade-haven.svg",
+  "models": [
+    {
+      "id": 32331,
+      "name": "Shade Haven",
+      "slug": "shade-haven"
+    }
+  ]
+}

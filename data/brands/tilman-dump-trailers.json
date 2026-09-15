@@ -1,0 +1,13 @@
+{
+  "id": 3498,
+  "name": "TILMAN DUMP TRAILERS",
+  "slug": "tilman-dump-trailers",
+  "logo": "logos/tilman-dump-trailers.svg",
+  "models": [
+    {
+      "id": 7806,
+      "name": "Tilman Dump Trailers",
+      "slug": "tilman-dump-trailers"
+    }
+  ]
+}

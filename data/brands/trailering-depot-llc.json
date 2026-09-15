@@ -1,0 +1,13 @@
+{
+  "id": 8610,
+  "name": "TRAILERING DEPOT, LLC",
+  "slug": "trailering-depot-llc",
+  "logo": "logos/trailering-depot-llc.svg",
+  "models": [
+    {
+      "id": 22616,
+      "name": "Trailering Depot, LLC",
+      "slug": "trailering-depot-llc"
+    }
+  ]
+}

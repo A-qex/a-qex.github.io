@@ -1,0 +1,13 @@
+{
+  "id": 3967,
+  "name": "BROTHERHOOD CYCLES",
+  "slug": "brotherhood-cycles",
+  "logo": "logos/brotherhood-cycles.svg",
+  "models": [
+    {
+      "id": 8625,
+      "name": "Brotherhood Cycles",
+      "slug": "brotherhood-cycles"
+    }
+  ]
+}

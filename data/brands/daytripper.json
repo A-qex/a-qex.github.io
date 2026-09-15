@@ -1,0 +1,13 @@
+{
+  "id": 12938,
+  "name": "DAYTRIPPER",
+  "slug": "daytripper",
+  "logo": "logos/daytripper.svg",
+  "models": [
+    {
+      "id": 34010,
+      "name": "DayTripper",
+      "slug": "daytripper"
+    }
+  ]
+}

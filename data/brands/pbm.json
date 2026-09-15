@@ -1,0 +1,13 @@
+{
+  "id": 6459,
+  "name": "PBM",
+  "slug": "pbm",
+  "logo": "logos/pbm.svg",
+  "models": [
+    {
+      "id": 17760,
+      "name": "PBM",
+      "slug": "pbm"
+    }
+  ]
+}

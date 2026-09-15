@@ -1,0 +1,13 @@
+{
+  "id": 13412,
+  "name": "VERSE EV",
+  "slug": "verse-ev",
+  "logo": "logos/verse-ev.svg",
+  "models": [
+    {
+      "id": 35529,
+      "name": "Verse EV",
+      "slug": "verse-ev"
+    }
+  ]
+}

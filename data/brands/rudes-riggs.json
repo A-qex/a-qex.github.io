@@ -1,0 +1,13 @@
+{
+  "id": 4347,
+  "name": "RUDES RIGGS",
+  "slug": "rudes-riggs",
+  "logo": "logos/rudes-riggs.svg",
+  "models": [
+    {
+      "id": 9164,
+      "name": "Rudes Riggs, LLC",
+      "slug": "rudes-riggs-llc"
+    }
+  ]
+}

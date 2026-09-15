@@ -1,0 +1,13 @@
+{
+  "id": 756,
+  "name": "DAVIS INDUSTRIES",
+  "slug": "davis-industries",
+  "logo": "logos/davis-industries.svg",
+  "models": [
+    {
+      "id": 3934,
+      "name": "DI Trailer",
+      "slug": "di-trailer"
+    }
+  ]
+}

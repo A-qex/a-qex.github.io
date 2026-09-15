@@ -1,0 +1,13 @@
+{
+  "id": 6312,
+  "name": "STEEL-TECH",
+  "slug": "steel-tech",
+  "logo": "logos/steel-tech.svg",
+  "models": [
+    {
+      "id": 17531,
+      "name": "Steel-Tech",
+      "slug": "steel-tech"
+    }
+  ]
+}

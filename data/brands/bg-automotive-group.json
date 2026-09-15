@@ -1,0 +1,23 @@
+{
+  "id": 920,
+  "name": "BG AUTOMOTIVE GROUP",
+  "slug": "bg-automotive-group",
+  "logo": "logos/bg-automotive-group.svg",
+  "models": [
+    {
+      "id": 26709,
+      "name": "C100",
+      "slug": "c100"
+    },
+    {
+      "id": 26710,
+      "name": "C200",
+      "slug": "c200"
+    },
+    {
+      "id": 26711,
+      "name": "C600",
+      "slug": "c600"
+    }
+  ]
+}

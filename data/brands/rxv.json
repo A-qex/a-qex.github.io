@@ -1,0 +1,13 @@
+{
+  "id": 11783,
+  "name": "RXV",
+  "slug": "rxv",
+  "logo": "logos/rxv.svg",
+  "models": [
+    {
+      "id": 30427,
+      "name": "RXV",
+      "slug": "rxv"
+    }
+  ]
+}

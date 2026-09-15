@@ -1,0 +1,13 @@
+{
+  "id": 5927,
+  "name": "VERMEER- DELTA",
+  "slug": "vermeer-delta",
+  "logo": "logos/vermeer-delta.svg",
+  "models": [
+    {
+      "id": 15488,
+      "name": "Vermeer - Delta",
+      "slug": "vermeer-delta"
+    }
+  ]
+}

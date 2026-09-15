@@ -1,0 +1,13 @@
+{
+  "id": 755,
+  "name": "DAST TANKS",
+  "slug": "dast-tanks",
+  "logo": "logos/dast-tanks.svg",
+  "models": [
+    {
+      "id": 3923,
+      "name": "Dast Tanks",
+      "slug": "dast-tanks"
+    }
+  ]
+}

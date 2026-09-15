@@ -1,0 +1,13 @@
+{
+  "id": 5483,
+  "name": "DOWN TO EARTH",
+  "slug": "down-to-earth",
+  "logo": "logos/down-to-earth.svg",
+  "models": [
+    {
+      "id": 14218,
+      "name": "Down to Earth Trailers",
+      "slug": "down-to-earth-trailers"
+    }
+  ]
+}

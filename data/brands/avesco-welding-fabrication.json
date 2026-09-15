@@ -1,0 +1,13 @@
+{
+  "id": 8168,
+  "name": "AVESCO WELDING & FABRICATION",
+  "slug": "avesco-welding-fabrication",
+  "logo": "logos/avesco-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 21811,
+      "name": "Avesco Welding & Fabrication Trailer",
+      "slug": "avesco-welding-fabrication-trailer"
+    }
+  ]
+}

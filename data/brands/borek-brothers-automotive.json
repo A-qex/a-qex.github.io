@@ -1,0 +1,13 @@
+{
+  "id": 9123,
+  "name": "BOREK BROTHERS AUTOMOTIVE",
+  "slug": "borek-brothers-automotive",
+  "logo": "logos/borek-brothers-automotive.svg",
+  "models": [
+    {
+      "id": 23356,
+      "name": "Borek Brothers Automotive",
+      "slug": "borek-brothers-automotive"
+    }
+  ]
+}

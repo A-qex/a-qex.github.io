@@ -1,0 +1,33 @@
+{
+  "id": 2808,
+  "name": "RHINO TRAILERS",
+  "slug": "rhino-trailers",
+  "logo": "logos/rhino-trailers.svg",
+  "models": [
+    {
+      "id": 6749,
+      "name": "Rhino Trailers LLC",
+      "slug": "rhino-trailers-llc"
+    },
+    {
+      "id": 25750,
+      "name": "Rhino Trailers LLC",
+      "slug": "rhino-trailers-llc"
+    },
+    {
+      "id": 27486,
+      "name": "Rhino",
+      "slug": "rhino"
+    },
+    {
+      "id": 27675,
+      "name": "Black Rhino Trailers",
+      "slug": "black-rhino-trailers"
+    },
+    {
+      "id": 31671,
+      "name": "PRS Holdings, LLC. DBA Rhino Trailers",
+      "slug": "prs-holdings-llc-dba-rhino-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6109,
+  "name": "D & D SPEED",
+  "slug": "d-d-speed",
+  "logo": "logos/d-d-speed.svg",
+  "models": [
+    {
+      "id": 16217,
+      "name": "D & D Speed",
+      "slug": "d-d-speed"
+    }
+  ]
+}

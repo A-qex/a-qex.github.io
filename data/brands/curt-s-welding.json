@@ -1,0 +1,13 @@
+{
+  "id": 7496,
+  "name": "CURT'S WELDING",
+  "slug": "curt-s-welding",
+  "logo": "logos/curt-s-welding.svg",
+  "models": [
+    {
+      "id": 20350,
+      "name": "Curt's Welding Trailer",
+      "slug": "curt-s-welding-trailer"
+    }
+  ]
+}

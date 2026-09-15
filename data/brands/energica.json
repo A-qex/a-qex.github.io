@@ -1,0 +1,38 @@
+{
+  "id": 4549,
+  "name": "ENERGICA",
+  "slug": "energica",
+  "logo": "logos/energica.svg",
+  "models": [
+    {
+      "id": 9650,
+      "name": "EGO",
+      "slug": "ego"
+    },
+    {
+      "id": 17668,
+      "name": "EVA",
+      "slug": "eva"
+    },
+    {
+      "id": 23745,
+      "name": "EVA SS9",
+      "slug": "eva-ss9"
+    },
+    {
+      "id": 27384,
+      "name": "SS9",
+      "slug": "ss9"
+    },
+    {
+      "id": 30860,
+      "name": "EXPERIA",
+      "slug": "experia"
+    },
+    {
+      "id": 31574,
+      "name": "EVA RIBELLE",
+      "slug": "eva-ribelle"
+    }
+  ]
+}

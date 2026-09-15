@@ -1,0 +1,13 @@
+{
+  "id": 10931,
+  "name": "CAROLINA CARRIAGE",
+  "slug": "carolina-carriage",
+  "logo": "logos/carolina-carriage.svg",
+  "models": [
+    {
+      "id": 28624,
+      "name": "CAROLINA CARRIAGE",
+      "slug": "carolina-carriage"
+    }
+  ]
+}

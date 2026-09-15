@@ -1,0 +1,13 @@
+{
+  "id": 3563,
+  "name": "SIC METALS & FABRICATION",
+  "slug": "sic-metals-fabrication",
+  "logo": "logos/sic-metals-fabrication.svg",
+  "models": [
+    {
+      "id": 7916,
+      "name": "SIC METALS & FABRICATION",
+      "slug": "sic-metals-fabrication"
+    }
+  ]
+}

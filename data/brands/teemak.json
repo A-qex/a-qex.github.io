@@ -1,0 +1,13 @@
+{
+  "id": 12231,
+  "name": "TEEMAK",
+  "slug": "teemak",
+  "logo": "logos/teemak.svg",
+  "models": [
+    {
+      "id": 32085,
+      "name": "NEIBOR",
+      "slug": "neibor"
+    }
+  ]
+}

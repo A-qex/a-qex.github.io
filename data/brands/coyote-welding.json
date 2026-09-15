@@ -1,0 +1,13 @@
+{
+  "id": 5389,
+  "name": "COYOTE WELDING",
+  "slug": "coyote-welding",
+  "logo": "logos/coyote-welding.svg",
+  "models": [
+    {
+      "id": 13906,
+      "name": "Yote Pup",
+      "slug": "yote-pup"
+    }
+  ]
+}

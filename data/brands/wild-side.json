@@ -1,0 +1,18 @@
+{
+  "id": 7848,
+  "name": "WILD SIDE",
+  "slug": "wild-side",
+  "logo": "logos/wild-side.svg",
+  "models": [
+    {
+      "id": 8402,
+      "name": "Wild Side Customs",
+      "slug": "wild-side-customs"
+    },
+    {
+      "id": 21032,
+      "name": "WILD SIDE CUSTOM TRAILERS & TRUCK CONVERSIONS",
+      "slug": "wild-side-custom-trailers-truck-conversions"
+    }
+  ]
+}

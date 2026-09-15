@@ -1,0 +1,43 @@
+{
+  "id": 5895,
+  "name": "SANDEN",
+  "slug": "sanden",
+  "logo": "logos/sanden.svg",
+  "models": [
+    {
+      "id": 15348,
+      "name": "City",
+      "slug": "city"
+    },
+    {
+      "id": 15349,
+      "name": "Easy Rider",
+      "slug": "easy-rider"
+    },
+    {
+      "id": 15350,
+      "name": "4U",
+      "slug": "4u"
+    },
+    {
+      "id": 15351,
+      "name": "Rough Rider",
+      "slug": "rough-rider"
+    },
+    {
+      "id": 15352,
+      "name": "Street Rider",
+      "slug": "street-rider"
+    },
+    {
+      "id": 15353,
+      "name": "4UEV",
+      "slug": "4uev"
+    },
+    {
+      "id": 15354,
+      "name": "Wild West",
+      "slug": "wild-west"
+    }
+  ]
+}

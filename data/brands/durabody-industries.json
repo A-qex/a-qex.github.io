@@ -1,0 +1,13 @@
+{
+  "id": 1327,
+  "name": "DURABODY INDUSTRIES",
+  "slug": "durabody-industries",
+  "logo": "logos/durabody-industries.svg",
+  "models": [
+    {
+      "id": 5653,
+      "name": "Durabody Industries",
+      "slug": "durabody-industries"
+    }
+  ]
+}

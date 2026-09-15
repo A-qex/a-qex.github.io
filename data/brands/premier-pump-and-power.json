@@ -1,0 +1,13 @@
+{
+  "id": 3090,
+  "name": "PREMIER PUMP AND POWER",
+  "slug": "premier-pump-and-power",
+  "logo": "logos/premier-pump-and-power.svg",
+  "models": [
+    {
+      "id": 7115,
+      "name": "Premier Pump and Power",
+      "slug": "premier-pump-and-power"
+    }
+  ]
+}

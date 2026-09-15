@@ -1,0 +1,13 @@
+{
+  "id": 11407,
+  "name": "QUICKLOADZ",
+  "slug": "quickloadz",
+  "logo": "logos/quickloadz.svg",
+  "models": [
+    {
+      "id": 29533,
+      "name": "QuickLoadz",
+      "slug": "quickloadz"
+    }
+  ]
+}

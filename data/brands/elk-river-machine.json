@@ -1,0 +1,13 @@
+{
+  "id": 1099,
+  "name": "ELK RIVER MACHINE",
+  "slug": "elk-river-machine",
+  "logo": "logos/elk-river-machine.svg",
+  "models": [
+    {
+      "id": 4389,
+      "name": "Elk River Machine",
+      "slug": "elk-river-machine"
+    }
+  ]
+}

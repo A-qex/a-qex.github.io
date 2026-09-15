@@ -1,0 +1,13 @@
+{
+  "id": 1245,
+  "name": "CRUSTBUSTER",
+  "slug": "crustbuster",
+  "logo": "logos/crustbuster.svg",
+  "models": [
+    {
+      "id": 5637,
+      "name": "CrustBuster",
+      "slug": "crustbuster"
+    }
+  ]
+}

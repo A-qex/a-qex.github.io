@@ -1,0 +1,133 @@
+{
+  "id": 1297,
+  "name": "AUTOCAR",
+  "slug": "autocar",
+  "logo": "logos/autocar.svg",
+  "models": [
+    {
+      "id": 4632,
+      "name": "WX",
+      "slug": "wx"
+    },
+    {
+      "id": 4633,
+      "name": "WXR",
+      "slug": "wxr"
+    },
+    {
+      "id": 4634,
+      "name": "WXLL",
+      "slug": "wxll"
+    },
+    {
+      "id": 4669,
+      "name": "Xpeditor",
+      "slug": "xpeditor"
+    },
+    {
+      "id": 4670,
+      "name": "Conventional",
+      "slug": "conventional"
+    },
+    {
+      "id": 4680,
+      "name": "Terminal Tractor (XSPOTTER) Off-Highway",
+      "slug": "terminal-tractor-xspotter-off-highway"
+    },
+    {
+      "id": 4681,
+      "name": "Terminal Tractor (XSPOTTER) On-Highway",
+      "slug": "terminal-tractor-xspotter-on-highway"
+    },
+    {
+      "id": 4682,
+      "name": "Conventional",
+      "slug": "conventional"
+    },
+    {
+      "id": 4683,
+      "name": "Medium Duty On-Highway (XPERT)",
+      "slug": "medium-duty-on-highway-xpert"
+    },
+    {
+      "id": 13938,
+      "name": "K Short",
+      "slug": "k-short"
+    },
+    {
+      "id": 13939,
+      "name": "K Medium",
+      "slug": "k-medium"
+    },
+    {
+      "id": 13940,
+      "name": "K Long",
+      "slug": "k-long"
+    },
+    {
+      "id": 13941,
+      "name": "C & DC",
+      "slug": "c-dc"
+    },
+    {
+      "id": 13942,
+      "name": "S",
+      "slug": "s"
+    },
+    {
+      "id": 13943,
+      "name": "AT",
+      "slug": "at"
+    },
+    {
+      "id": 13944,
+      "name": "DK",
+      "slug": "dk"
+    },
+    {
+      "id": 22279,
+      "name": "Autocar Ltd",
+      "slug": "autocar-ltd"
+    },
+    {
+      "id": 26796,
+      "name": "Xpert Medium Duty",
+      "slug": "xpert-medium-duty"
+    },
+    {
+      "id": 26797,
+      "name": "Legend Conventional",
+      "slug": "legend-conventional"
+    },
+    {
+      "id": 26798,
+      "name": "Xspotter Off-Hwy",
+      "slug": "xspotter-off-hwy"
+    },
+    {
+      "id": 26799,
+      "name": "Xspotter On-Hwy",
+      "slug": "xspotter-on-hwy"
+    },
+    {
+      "id": 32468,
+      "name": "DC Legend Conventional",
+      "slug": "dc-legend-conventional"
+    },
+    {
+      "id": 32469,
+      "name": "ACTT Xspotter",
+      "slug": "actt-xspotter"
+    },
+    {
+      "id": 32470,
+      "name": "ACMD Xpert",
+      "slug": "acmd-xpert"
+    },
+    {
+      "id": 32471,
+      "name": "ACX Xpeditor",
+      "slug": "acx-xpeditor"
+    }
+  ]
+}

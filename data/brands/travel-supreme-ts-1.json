@@ -1,0 +1,78 @@
+{
+  "id": 12926,
+  "name": "TRAVEL SUPREME (TS-1)",
+  "slug": "travel-supreme-ts-1",
+  "logo": "logos/travel-supreme-ts-1.svg",
+  "models": [
+    {
+      "id": 33973,
+      "name": "20FBS",
+      "slug": "20fbs"
+    },
+    {
+      "id": 33974,
+      "name": "26BH",
+      "slug": "26bh"
+    },
+    {
+      "id": 33975,
+      "name": "26BHS",
+      "slug": "26bhs"
+    },
+    {
+      "id": 33976,
+      "name": "20MB",
+      "slug": "20mb"
+    },
+    {
+      "id": 33977,
+      "name": "26RLS",
+      "slug": "26rls"
+    },
+    {
+      "id": 33978,
+      "name": "28BHS",
+      "slug": "28bhs"
+    },
+    {
+      "id": 33979,
+      "name": "233TH",
+      "slug": "233th"
+    },
+    {
+      "id": 33980,
+      "name": "25TH",
+      "slug": "25th"
+    },
+    {
+      "id": 33981,
+      "name": "263TH",
+      "slug": "263th"
+    },
+    {
+      "id": 33982,
+      "name": "182RB",
+      "slug": "182rb"
+    },
+    {
+      "id": 33983,
+      "name": "19BH",
+      "slug": "19bh"
+    },
+    {
+      "id": 33984,
+      "name": "180BHS",
+      "slug": "180bhs"
+    },
+    {
+      "id": 33985,
+      "name": "188BHS",
+      "slug": "188bhs"
+    },
+    {
+      "id": 33986,
+      "name": "27BHP",
+      "slug": "27bhp"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5331,
+  "name": "TIMPTE, INC",
+  "slug": "timpte-inc",
+  "logo": "logos/timpte-inc.svg",
+  "models": [
+    {
+      "id": 13636,
+      "name": "Timpte",
+      "slug": "timpte"
+    }
+  ]
+}

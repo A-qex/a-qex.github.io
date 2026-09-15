@@ -1,0 +1,18 @@
+{
+  "id": 6848,
+  "name": "SPOUTVAC USA INC",
+  "slug": "spoutvac-usa-inc",
+  "logo": "logos/spoutvac-usa-inc.svg",
+  "models": [
+    {
+      "id": 18344,
+      "name": "SV500",
+      "slug": "sv500"
+    },
+    {
+      "id": 18345,
+      "name": "SV200",
+      "slug": "sv200"
+    }
+  ]
+}

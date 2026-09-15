@@ -1,0 +1,13 @@
+{
+  "id": 12874,
+  "name": "41 SERIES",
+  "slug": "41-series",
+  "logo": "logos/41-series.svg",
+  "models": [
+    {
+      "id": 33848,
+      "name": "41 Series",
+      "slug": "41-series"
+    }
+  ]
+}

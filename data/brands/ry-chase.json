@@ -1,0 +1,13 @@
+{
+  "id": 4350,
+  "name": "RY-CHASE",
+  "slug": "ry-chase",
+  "logo": "logos/ry-chase.svg",
+  "models": [
+    {
+      "id": 9154,
+      "name": "Ry-Chase, Inc.",
+      "slug": "ry-chase-inc"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 4992,
+  "name": "CHALLENGER MOTORCYCLES",
+  "slug": "challenger-motorcycles",
+  "logo": "logos/challenger-motorcycles.svg",
+  "models": [
+    {
+      "id": 27833,
+      "name": "Spirit V8",
+      "slug": "spirit-v8"
+    },
+    {
+      "id": 35554,
+      "name": "Bullet V8",
+      "slug": "bullet-v8"
+    },
+    {
+      "id": 35555,
+      "name": "Touring Motorcycle",
+      "slug": "touring-motorcycle"
+    }
+  ]
+}

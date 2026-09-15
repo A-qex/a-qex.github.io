@@ -1,0 +1,13 @@
+{
+  "id": 11063,
+  "name": "SARO CAMPER",
+  "slug": "saro-camper",
+  "logo": "logos/saro-camper.svg",
+  "models": [
+    {
+      "id": 28952,
+      "name": "SARO CAMPER",
+      "slug": "saro-camper"
+    }
+  ]
+}

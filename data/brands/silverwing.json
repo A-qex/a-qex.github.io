@@ -1,0 +1,13 @@
+{
+  "id": 6063,
+  "name": "SILVERWING",
+  "slug": "silverwing",
+  "logo": "logos/silverwing.svg",
+  "models": [
+    {
+      "id": 15860,
+      "name": "Silverwing Trailer",
+      "slug": "silverwing-trailer"
+    }
+  ]
+}

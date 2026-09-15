@@ -1,0 +1,13 @@
+{
+  "id": 1615,
+  "name": "BAD BOY TRAILERS",
+  "slug": "bad-boy-trailers",
+  "logo": "logos/bad-boy-trailers.svg",
+  "models": [
+    {
+      "id": 5031,
+      "name": "Bad Boy Trailers",
+      "slug": "bad-boy-trailers"
+    }
+  ]
+}

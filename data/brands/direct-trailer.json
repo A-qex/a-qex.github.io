@@ -1,0 +1,18 @@
+{
+  "id": 1419,
+  "name": "DIRECT TRAILER",
+  "slug": "direct-trailer",
+  "logo": "logos/direct-trailer.svg",
+  "models": [
+    {
+      "id": 4767,
+      "name": "Direct Trailer",
+      "slug": "direct-trailer"
+    },
+    {
+      "id": 13044,
+      "name": "Factory Direct Trailer Sales & Manufacturing",
+      "slug": "factory-direct-trailer-sales-manufacturing"
+    }
+  ]
+}

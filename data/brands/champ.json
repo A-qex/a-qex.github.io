@@ -1,0 +1,173 @@
+{
+  "id": 13704,
+  "name": "CHAMP",
+  "slug": "champ",
+  "logo": "logos/champ.svg",
+  "models": [
+    {
+      "id": 2868,
+      "name": "Champion Trike",
+      "slug": "champion-trike"
+    },
+    {
+      "id": 2869,
+      "name": "Champion Telecom",
+      "slug": "champion-telecom"
+    },
+    {
+      "id": 2870,
+      "name": "Champion Bridge Company",
+      "slug": "champion-bridge-company"
+    },
+    {
+      "id": 3837,
+      "name": "Champion Trailer Works",
+      "slug": "champion-trailer-works"
+    },
+    {
+      "id": 7678,
+      "name": "Ramp Champ",
+      "slug": "ramp-champ"
+    },
+    {
+      "id": 15601,
+      "name": "T & M Equipment",
+      "slug": "t-m-equipment"
+    },
+    {
+      "id": 15827,
+      "name": "Champagne Trailer Mfg.",
+      "slug": "champagne-trailer-mfg"
+    },
+    {
+      "id": 15828,
+      "name": "Champion Manufacturing Inc",
+      "slug": "champion-manufacturing-inc"
+    },
+    {
+      "id": 20944,
+      "name": "Parkridge",
+      "slug": "parkridge"
+    },
+    {
+      "id": 20945,
+      "name": "Sunview",
+      "slug": "sunview"
+    },
+    {
+      "id": 20946,
+      "name": "Park River",
+      "slug": "park-river"
+    },
+    {
+      "id": 20947,
+      "name": "Manatee",
+      "slug": "manatee"
+    },
+    {
+      "id": 21684,
+      "name": "Champion Trailer Company",
+      "slug": "champion-trailer-company"
+    },
+    {
+      "id": 22829,
+      "name": "Champion Trailer",
+      "slug": "champion-trailer"
+    },
+    {
+      "id": 27622,
+      "name": "Athens Park",
+      "slug": "athens-park"
+    },
+    {
+      "id": 27623,
+      "name": "Shore Park",
+      "slug": "shore-park"
+    },
+    {
+      "id": 27624,
+      "name": "Highland Park Models",
+      "slug": "highland-park-models"
+    },
+    {
+      "id": 27625,
+      "name": "Foundation",
+      "slug": "foundation"
+    },
+    {
+      "id": 27626,
+      "name": "Athens Park Limited",
+      "slug": "athens-park-limited"
+    },
+    {
+      "id": 27627,
+      "name": "Royal",
+      "slug": "royal"
+    },
+    {
+      "id": 27628,
+      "name": "Sierra Limited",
+      "slug": "sierra-limited"
+    },
+    {
+      "id": 27629,
+      "name": "Palm Bay",
+      "slug": "palm-bay"
+    },
+    {
+      "id": 27630,
+      "name": "Grand Park",
+      "slug": "grand-park"
+    },
+    {
+      "id": 27631,
+      "name": "Desert Vista",
+      "slug": "desert-vista"
+    },
+    {
+      "id": 27632,
+      "name": "Trinity",
+      "slug": "trinity"
+    },
+    {
+      "id": 27633,
+      "name": "Sonoran",
+      "slug": "sonoran"
+    },
+    {
+      "id": 27634,
+      "name": "Sizzler",
+      "slug": "sizzler"
+    },
+    {
+      "id": 29786,
+      "name": "Super Champion",
+      "slug": "super-champion"
+    },
+    {
+      "id": 30626,
+      "name": "Champion",
+      "slug": "champion"
+    },
+    {
+      "id": 36584,
+      "name": "CP3000DGY-5A",
+      "slug": "cp3000dgy-5a"
+    },
+    {
+      "id": 36585,
+      "name": "CP4000DGY-5A",
+      "slug": "cp4000dgy-5a"
+    },
+    {
+      "id": 36586,
+      "name": "CP3000DGY-8B",
+      "slug": "cp3000dgy-8b"
+    },
+    {
+      "id": 36587,
+      "name": "CP4000DGY-8B",
+      "slug": "cp4000dgy-8b"
+    }
+  ]
+}

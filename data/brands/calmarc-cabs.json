@@ -1,0 +1,13 @@
+{
+  "id": 4595,
+  "name": "CALMARC CABS",
+  "slug": "calmarc-cabs",
+  "logo": "logos/calmarc-cabs.svg",
+  "models": [
+    {
+      "id": 9760,
+      "name": "Calmarc Cabs",
+      "slug": "calmarc-cabs"
+    }
+  ]
+}

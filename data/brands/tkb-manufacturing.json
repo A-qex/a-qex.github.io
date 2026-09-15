@@ -1,0 +1,13 @@
+{
+  "id": 10947,
+  "name": "TKB MANUFACTURING",
+  "slug": "tkb-manufacturing",
+  "logo": "logos/tkb-manufacturing.svg",
+  "models": [
+    {
+      "id": 28653,
+      "name": "TKB MANUFACTURING",
+      "slug": "tkb-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 11366,
+  "name": "VINFAST",
+  "slug": "vinfast",
+  "logo": "logos/vinfast.svg",
+  "models": [
+    {
+      "id": 30336,
+      "name": "VF 8",
+      "slug": "vf-8"
+    },
+    {
+      "id": 30337,
+      "name": "VF 9",
+      "slug": "vf-9"
+    },
+    {
+      "id": 31507,
+      "name": "VF 7",
+      "slug": "vf-7"
+    },
+    {
+      "id": 31508,
+      "name": "VF 6",
+      "slug": "vf-6"
+    }
+  ]
+}

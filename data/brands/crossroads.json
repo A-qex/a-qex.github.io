@@ -1,0 +1,28 @@
+{
+  "id": 897,
+  "name": "CROSSROADS",
+  "slug": "crossroads",
+  "logo": "logos/crossroads.svg",
+  "models": [
+    {
+      "id": 5617,
+      "name": "Crossroads",
+      "slug": "crossroads"
+    },
+    {
+      "id": 17836,
+      "name": "Crossroads Manufacturing",
+      "slug": "crossroads-manufacturing"
+    },
+    {
+      "id": 23860,
+      "name": "Crossroads Industries",
+      "slug": "crossroads-industries"
+    },
+    {
+      "id": 30651,
+      "name": "Crossroads Quality Distribution",
+      "slug": "crossroads-quality-distribution"
+    }
+  ]
+}

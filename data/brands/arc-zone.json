@@ -1,0 +1,13 @@
+{
+  "id": 9947,
+  "name": "ARC ZONE",
+  "slug": "arc-zone",
+  "logo": "logos/arc-zone.svg",
+  "models": [
+    {
+      "id": 25666,
+      "name": "Arc Zone",
+      "slug": "arc-zone"
+    }
+  ]
+}

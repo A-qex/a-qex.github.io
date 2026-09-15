@@ -1,0 +1,278 @@
+{
+  "id": 845,
+  "name": "APRILIA",
+  "slug": "aprilia",
+  "logo": "logos/aprilia.svg",
+  "models": [
+    {
+      "id": 4020,
+      "name": "Mojito 50",
+      "slug": "mojito-50"
+    },
+    {
+      "id": 4021,
+      "name": "SR 50",
+      "slug": "sr-50"
+    },
+    {
+      "id": 4022,
+      "name": "Scarabeo 50",
+      "slug": "scarabeo-50"
+    },
+    {
+      "id": 4023,
+      "name": "Rally 50",
+      "slug": "rally-50"
+    },
+    {
+      "id": 4024,
+      "name": "Mojito 150",
+      "slug": "mojito-150"
+    },
+    {
+      "id": 4025,
+      "name": "Scarabeo 150",
+      "slug": "scarabeo-150"
+    },
+    {
+      "id": 4026,
+      "name": "Atlantic 200",
+      "slug": "atlantic-200"
+    },
+    {
+      "id": 4027,
+      "name": "Scarabeo 250",
+      "slug": "scarabeo-250"
+    },
+    {
+      "id": 4028,
+      "name": "Atlantic 500",
+      "slug": "atlantic-500"
+    },
+    {
+      "id": 4029,
+      "name": "Scarabeo 500",
+      "slug": "scarabeo-500"
+    },
+    {
+      "id": 4030,
+      "name": "ETV 1000 Caponord",
+      "slug": "etv-1000-caponord"
+    },
+    {
+      "id": 4031,
+      "name": "RSV 1000",
+      "slug": "rsv-1000"
+    },
+    {
+      "id": 4373,
+      "name": "Shiver 750",
+      "slug": "shiver-750"
+    },
+    {
+      "id": 4374,
+      "name": "Scarabeo 200",
+      "slug": "scarabeo-200"
+    },
+    {
+      "id": 4375,
+      "name": "MANA 850",
+      "slug": "mana-850"
+    },
+    {
+      "id": 4376,
+      "name": "Tuono 1000",
+      "slug": "tuono-1000"
+    },
+    {
+      "id": 4377,
+      "name": "Scarabeo 100",
+      "slug": "scarabeo-100"
+    },
+    {
+      "id": 4378,
+      "name": "Sport City 250",
+      "slug": "sport-city-250"
+    },
+    {
+      "id": 4379,
+      "name": "RXV 450",
+      "slug": "rxv-450"
+    },
+    {
+      "id": 4380,
+      "name": "RXV 550",
+      "slug": "rxv-550"
+    },
+    {
+      "id": 4381,
+      "name": "SXV 450",
+      "slug": "sxv-450"
+    },
+    {
+      "id": 4382,
+      "name": "SXV 550",
+      "slug": "sxv-550"
+    },
+    {
+      "id": 4407,
+      "name": "Sportcity One 50",
+      "slug": "sportcity-one-50"
+    },
+    {
+      "id": 4408,
+      "name": "Dorsoduro 750",
+      "slug": "dorsoduro-750"
+    },
+    {
+      "id": 10088,
+      "name": "Sportcity One 125",
+      "slug": "sportcity-one-125"
+    },
+    {
+      "id": 10391,
+      "name": "RSV4",
+      "slug": "rsv4"
+    },
+    {
+      "id": 10392,
+      "name": "Dorsoduro",
+      "slug": "dorsoduro"
+    },
+    {
+      "id": 10393,
+      "name": "Sportcity",
+      "slug": "sportcity"
+    },
+    {
+      "id": 10394,
+      "name": "Tuono",
+      "slug": "tuono"
+    },
+    {
+      "id": 10395,
+      "name": "Caponord",
+      "slug": "caponord"
+    },
+    {
+      "id": 13016,
+      "name": "RSV4 R",
+      "slug": "rsv4-r"
+    },
+    {
+      "id": 13087,
+      "name": "Tuono V4 1100 Factory",
+      "slug": "tuono-v4-1100-factory"
+    },
+    {
+      "id": 13088,
+      "name": "Tuono V4 1100 RR",
+      "slug": "tuono-v4-1100-rr"
+    },
+    {
+      "id": 13089,
+      "name": "Caponord 1200 RALLY",
+      "slug": "caponord-1200-rally"
+    },
+    {
+      "id": 13090,
+      "name": "Tuono V4 R",
+      "slug": "tuono-v4-r"
+    },
+    {
+      "id": 13091,
+      "name": "Caponord 1200 ADD",
+      "slug": "caponord-1200-add"
+    },
+    {
+      "id": 13402,
+      "name": "RS50",
+      "slug": "rs50"
+    },
+    {
+      "id": 13403,
+      "name": "RS250",
+      "slug": "rs250"
+    },
+    {
+      "id": 13404,
+      "name": "RST Futura",
+      "slug": "rst-futura"
+    },
+    {
+      "id": 13405,
+      "name": "RSV 1000 R",
+      "slug": "rsv-1000-r"
+    },
+    {
+      "id": 13406,
+      "name": "SL 1000",
+      "slug": "sl-1000"
+    },
+    {
+      "id": 13407,
+      "name": "RSV Mille",
+      "slug": "rsv-mille"
+    },
+    {
+      "id": 13408,
+      "name": "RSV Mille R",
+      "slug": "rsv-mille-r"
+    },
+    {
+      "id": 13409,
+      "name": "Pegaso 650",
+      "slug": "pegaso-650"
+    },
+    {
+      "id": 13410,
+      "name": "Mille SP",
+      "slug": "mille-sp"
+    },
+    {
+      "id": 28404,
+      "name": "Shiver",
+      "slug": "shiver"
+    },
+    {
+      "id": 30425,
+      "name": "RS",
+      "slug": "rs"
+    },
+    {
+      "id": 30426,
+      "name": "Tuareg",
+      "slug": "tuareg"
+    },
+    {
+      "id": 35158,
+      "name": "RS 457",
+      "slug": "rs-457"
+    },
+    {
+      "id": 35159,
+      "name": "RS 660",
+      "slug": "rs-660"
+    },
+    {
+      "id": 37476,
+      "name": "Tuono 457",
+      "slug": "tuono-457"
+    },
+    {
+      "id": 37477,
+      "name": "Tuono 660",
+      "slug": "tuono-660"
+    },
+    {
+      "id": 37478,
+      "name": "Tuono V4",
+      "slug": "tuono-v4"
+    },
+    {
+      "id": 37479,
+      "name": "Tuareg 660",
+      "slug": "tuareg-660"
+    }
+  ]
+}

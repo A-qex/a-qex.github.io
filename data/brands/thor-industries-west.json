@@ -1,0 +1,13 @@
+{
+  "id": 10282,
+  "name": "THOR INDUSTRIES WEST",
+  "slug": "thor-industries-west",
+  "logo": "logos/thor-industries-west.svg",
+  "models": [
+    {
+      "id": 9654,
+      "name": "THOR INDUSTRIES WEST",
+      "slug": "thor-industries-west"
+    }
+  ]
+}

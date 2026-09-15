@@ -1,0 +1,13 @@
+{
+  "id": 4917,
+  "name": "WILLIS EXTENDABLE",
+  "slug": "willis-extendable",
+  "logo": "logos/willis-extendable.svg",
+  "models": [
+    {
+      "id": 11994,
+      "name": "Willis Extendable",
+      "slug": "willis-extendable"
+    }
+  ]
+}

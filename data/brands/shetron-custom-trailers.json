@@ -1,0 +1,13 @@
+{
+  "id": 3550,
+  "name": "SHETRON CUSTOM TRAILERS",
+  "slug": "shetron-custom-trailers",
+  "logo": "logos/shetron-custom-trailers.svg",
+  "models": [
+    {
+      "id": 7901,
+      "name": "SHETRON CUSTOM TRAILERS",
+      "slug": "shetron-custom-trailers"
+    }
+  ]
+}

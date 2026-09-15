@@ -1,0 +1,18 @@
+{
+  "id": 13156,
+  "name": "VOLTZ",
+  "slug": "voltz",
+  "logo": "logos/voltz.svg",
+  "models": [
+    {
+      "id": 9783,
+      "name": "Envoltz, LLC",
+      "slug": "envoltz-llc"
+    },
+    {
+      "id": 34871,
+      "name": "Macizo",
+      "slug": "macizo"
+    }
+  ]
+}

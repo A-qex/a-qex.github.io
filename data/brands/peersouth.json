@@ -1,0 +1,13 @@
+{
+  "id": 2694,
+  "name": "PEERSOUTH",
+  "slug": "peersouth",
+  "logo": "logos/peersouth.svg",
+  "models": [
+    {
+      "id": 6600,
+      "name": "Peersouth",
+      "slug": "peersouth"
+    }
+  ]
+}

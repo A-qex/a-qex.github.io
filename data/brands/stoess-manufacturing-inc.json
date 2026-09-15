@@ -1,0 +1,13 @@
+{
+  "id": 7562,
+  "name": "STOESS MANUFACTURING INC",
+  "slug": "stoess-manufacturing-inc",
+  "logo": "logos/stoess-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 20473,
+      "name": "Stoess Manufacturing Inc Trailer",
+      "slug": "stoess-manufacturing-inc-trailer"
+    }
+  ]
+}

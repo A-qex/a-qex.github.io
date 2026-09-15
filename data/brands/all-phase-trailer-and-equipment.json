@@ -1,0 +1,13 @@
+{
+  "id": 1441,
+  "name": "ALL PHASE TRAILER AND EQUIPMENT",
+  "slug": "all-phase-trailer-and-equipment",
+  "logo": "logos/all-phase-trailer-and-equipment.svg",
+  "models": [
+    {
+      "id": 4790,
+      "name": "All Phase Trailer and Equipment",
+      "slug": "all-phase-trailer-and-equipment"
+    }
+  ]
+}

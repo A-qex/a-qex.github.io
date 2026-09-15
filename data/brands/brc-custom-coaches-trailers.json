@@ -1,0 +1,13 @@
+{
+  "id": 4630,
+  "name": "BRC CUSTOM COACHES & TRAILERS",
+  "slug": "brc-custom-coaches-trailers",
+  "logo": "logos/brc-custom-coaches-trailers.svg",
+  "models": [
+    {
+      "id": 9834,
+      "name": "BRC Custom Coaches & Trailers",
+      "slug": "brc-custom-coaches-trailers"
+    }
+  ]
+}

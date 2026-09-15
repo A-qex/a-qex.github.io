@@ -1,0 +1,13 @@
+{
+  "id": 8773,
+  "name": "CHRONIC CHOPPERS",
+  "slug": "chronic-choppers",
+  "logo": "logos/chronic-choppers.svg",
+  "models": [
+    {
+      "id": 22867,
+      "name": "Chronic Choppers",
+      "slug": "chronic-choppers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3852,
+  "name": "WIL-RO INC",
+  "slug": "wil-ro-inc",
+  "logo": "logos/wil-ro-inc.svg",
+  "models": [
+    {
+      "id": 8393,
+      "name": "Wil-Ro Inc",
+      "slug": "wil-ro-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 688,
+  "name": "CORNERSTONE MANUFACTURING",
+  "slug": "cornerstone-manufacturing",
+  "logo": "logos/cornerstone-manufacturing.svg",
+  "models": [
+    {
+      "id": 3811,
+      "name": "Cornerstone Manufacturing",
+      "slug": "cornerstone-manufacturing"
+    }
+  ]
+}

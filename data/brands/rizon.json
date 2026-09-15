@@ -1,0 +1,103 @@
+{
+  "id": 12667,
+  "name": "RIZON",
+  "slug": "rizon",
+  "logo": "logos/rizon.svg",
+  "models": [
+    {
+      "id": 1953,
+      "name": "Fairplay Car",
+      "slug": "fairplay-car"
+    },
+    {
+      "id": 4427,
+      "name": "Arizona Trailer Manufacturing",
+      "slug": "arizona-trailer-manufacturing"
+    },
+    {
+      "id": 4449,
+      "name": "Arizona Trailer Specialists",
+      "slug": "arizona-trailer-specialists"
+    },
+    {
+      "id": 4804,
+      "name": "Kustom",
+      "slug": "kustom"
+    },
+    {
+      "id": 5693,
+      "name": "Horizon Manufacturing",
+      "slug": "horizon-manufacturing"
+    },
+    {
+      "id": 5697,
+      "name": "Horizon Products",
+      "slug": "horizon-products"
+    },
+    {
+      "id": 17872,
+      "name": "ARIZONA WOODRIVER OUTFITTERS, LLC",
+      "slug": "arizona-woodriver-outfitters-llc"
+    },
+    {
+      "id": 19305,
+      "name": "NEW HORIZONS OUTDOOR POST",
+      "slug": "new-horizons-outdoor-post"
+    },
+    {
+      "id": 20351,
+      "name": "Club Car",
+      "slug": "club-car"
+    },
+    {
+      "id": 20632,
+      "name": "Sicilian",
+      "slug": "sicilian"
+    },
+    {
+      "id": 22837,
+      "name": "Arizona Machine & Fabrication",
+      "slug": "arizona-machine-fabrication"
+    },
+    {
+      "id": 22865,
+      "name": "Horizon Animal Health",
+      "slug": "horizon-animal-health"
+    },
+    {
+      "id": 27935,
+      "name": "FLUX HORIZON",
+      "slug": "flux-horizon"
+    },
+    {
+      "id": 29044,
+      "name": "Horizon Trailers",
+      "slug": "horizon-trailers"
+    },
+    {
+      "id": 29316,
+      "name": "REMOLQUES NARIZON",
+      "slug": "remolques-narizon"
+    },
+    {
+      "id": 32472,
+      "name": "FEC7KS",
+      "slug": "fec7ks"
+    },
+    {
+      "id": 32473,
+      "name": "FEC9KS",
+      "slug": "fec9ks"
+    },
+    {
+      "id": 33260,
+      "name": "FECXKS",
+      "slug": "fecxks"
+    },
+    {
+      "id": 34076,
+      "name": "Vimana",
+      "slug": "vimana"
+    }
+  ]
+}

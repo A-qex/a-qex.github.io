@@ -1,0 +1,13 @@
+{
+  "id": 7980,
+  "name": "BO MANUFACTURING",
+  "slug": "bo-manufacturing",
+  "logo": "logos/bo-manufacturing.svg",
+  "models": [
+    {
+      "id": 21360,
+      "name": "Sleeper",
+      "slug": "sleeper"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9421,
+  "name": "DOUBLE \"P\" TRAILERS",
+  "slug": "double-p-trailers",
+  "logo": "logos/double-p-trailers.svg",
+  "models": [
+    {
+      "id": 23682,
+      "name": "Double \"P\" Trailers",
+      "slug": "double-p-trailers"
+    }
+  ]
+}

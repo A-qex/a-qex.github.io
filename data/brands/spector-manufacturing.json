@@ -1,0 +1,13 @@
+{
+  "id": 4409,
+  "name": "SPECTOR MANUFACTURING",
+  "slug": "spector-manufacturing",
+  "logo": "logos/spector-manufacturing.svg",
+  "models": [
+    {
+      "id": 9233,
+      "name": "Spector Manufacturing Inc.",
+      "slug": "spector-manufacturing-inc"
+    }
+  ]
+}

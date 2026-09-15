@@ -1,0 +1,13 @@
+{
+  "id": 5955,
+  "name": "TRIKING",
+  "slug": "triking",
+  "logo": "logos/triking.svg",
+  "models": [
+    {
+      "id": 15656,
+      "name": "Triking Motorcycle",
+      "slug": "triking-motorcycle"
+    }
+  ]
+}

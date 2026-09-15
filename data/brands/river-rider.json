@@ -1,0 +1,13 @@
+{
+  "id": 12665,
+  "name": "RIVER RIDER",
+  "slug": "river-rider",
+  "logo": "logos/river-rider.svg",
+  "models": [
+    {
+      "id": 33210,
+      "name": "River Rider",
+      "slug": "river-rider"
+    }
+  ]
+}

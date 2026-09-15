@@ -1,0 +1,13 @@
+{
+  "id": 8724,
+  "name": "WATER WARS COMPANY",
+  "slug": "water-wars-company",
+  "logo": "logos/water-wars-company.svg",
+  "models": [
+    {
+      "id": 22789,
+      "name": "Water Wars Company",
+      "slug": "water-wars-company"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 677,
+  "name": "COUNTY LINE CHOPPERS",
+  "slug": "county-line-choppers",
+  "logo": "logos/county-line-choppers.svg",
+  "models": [
+    {
+      "id": 3791,
+      "name": "County Line Choppers",
+      "slug": "county-line-choppers"
+    }
+  ]
+}

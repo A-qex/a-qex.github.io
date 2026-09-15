@@ -1,0 +1,13 @@
+{
+  "id": 8495,
+  "name": "WILDERMAVEN",
+  "slug": "wildermaven",
+  "logo": "logos/wildermaven.svg",
+  "models": [
+    {
+      "id": 22429,
+      "name": "WilderMaven",
+      "slug": "wildermaven"
+    }
+  ]
+}

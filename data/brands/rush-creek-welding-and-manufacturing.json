@@ -1,0 +1,13 @@
+{
+  "id": 3144,
+  "name": "RUSH CREEK WELDING AND MANUFACTURING",
+  "slug": "rush-creek-welding-and-manufacturing",
+  "logo": "logos/rush-creek-welding-and-manufacturing.svg",
+  "models": [
+    {
+      "id": 7242,
+      "name": "Rush Creek Welding and Manufacturing",
+      "slug": "rush-creek-welding-and-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1119,
+  "name": "C B REPAIR & TRAILER MAINTENANCE",
+  "slug": "c-b-repair-trailer-maintenance",
+  "logo": "logos/c-b-repair-trailer-maintenance.svg",
+  "models": [
+    {
+      "id": 4410,
+      "name": "C B Repair & Trailer Maintenance",
+      "slug": "c-b-repair-trailer-maintenance"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1270,
+  "name": "E-PAK MANUFACTURING",
+  "slug": "e-pak-manufacturing",
+  "logo": "logos/e-pak-manufacturing.svg",
+  "models": [
+    {
+      "id": 4605,
+      "name": "E-PAK MANUFACTURING",
+      "slug": "e-pak-manufacturing"
+    }
+  ]
+}

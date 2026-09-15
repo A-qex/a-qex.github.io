@@ -1,0 +1,28 @@
+{
+  "id": 13761,
+  "name": "ZOONDY",
+  "slug": "zoondy",
+  "logo": "logos/zoondy.svg",
+  "models": [
+    {
+      "id": 36843,
+      "name": "XH150T",
+      "slug": "xh150t"
+    },
+    {
+      "id": 36845,
+      "name": "XH125T",
+      "slug": "xh125t"
+    },
+    {
+      "id": 36847,
+      "name": "XH200T",
+      "slug": "xh200t"
+    },
+    {
+      "id": 36849,
+      "name": "XH150QT",
+      "slug": "xh150qt"
+    }
+  ]
+}

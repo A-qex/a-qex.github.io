@@ -1,0 +1,13 @@
+{
+  "id": 4906,
+  "name": "TRUE TEXAN MANUFACTURING",
+  "slug": "true-texan-manufacturing",
+  "logo": "logos/true-texan-manufacturing.svg",
+  "models": [
+    {
+      "id": 11956,
+      "name": "True Texan Manufacturing",
+      "slug": "true-texan-manufacturing"
+    }
+  ]
+}

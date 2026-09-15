@@ -1,0 +1,13 @@
+{
+  "id": 9643,
+  "name": "DRAGSTER SUPPLY",
+  "slug": "dragster-supply",
+  "logo": "logos/dragster-supply.svg",
+  "models": [
+    {
+      "id": 24315,
+      "name": "Dragster Supply",
+      "slug": "dragster-supply"
+    }
+  ]
+}

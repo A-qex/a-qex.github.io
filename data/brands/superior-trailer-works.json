@@ -1,0 +1,13 @@
+{
+  "id": 9258,
+  "name": "SUPERIOR TRAILER WORKS",
+  "slug": "superior-trailer-works",
+  "logo": "logos/superior-trailer-works.svg",
+  "models": [
+    {
+      "id": 23494,
+      "name": "Superior Trailer Works",
+      "slug": "superior-trailer-works"
+    }
+  ]
+}

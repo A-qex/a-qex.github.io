@@ -1,0 +1,28 @@
+{
+  "id": 8224,
+  "name": "SIDEWINDERS",
+  "slug": "sidewinders",
+  "logo": "logos/sidewinders.svg",
+  "models": [
+    {
+      "id": 21903,
+      "name": "Prowler STF",
+      "slug": "prowler-stf"
+    },
+    {
+      "id": 21904,
+      "name": "Night Prowler ST",
+      "slug": "night-prowler-st"
+    },
+    {
+      "id": 21905,
+      "name": "Recoil",
+      "slug": "recoil"
+    },
+    {
+      "id": 21906,
+      "name": "Prowler GT",
+      "slug": "prowler-gt"
+    }
+  ]
+}

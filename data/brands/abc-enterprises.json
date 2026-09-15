@@ -1,0 +1,13 @@
+{
+  "id": 3837,
+  "name": "ABC ENTERPRISES",
+  "slug": "abc-enterprises",
+  "logo": "logos/abc-enterprises.svg",
+  "models": [
+    {
+      "id": 8380,
+      "name": "ABC Enterprises",
+      "slug": "abc-enterprises"
+    }
+  ]
+}

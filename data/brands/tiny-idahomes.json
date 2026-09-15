@@ -1,0 +1,13 @@
+{
+  "id": 4580,
+  "name": "TINY IDAHOMES",
+  "slug": "tiny-idahomes",
+  "logo": "logos/tiny-idahomes.svg",
+  "models": [
+    {
+      "id": 9744,
+      "name": "Tiny Idahomes",
+      "slug": "tiny-idahomes"
+    }
+  ]
+}

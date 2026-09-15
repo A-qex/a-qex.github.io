@@ -1,0 +1,23 @@
+{
+  "id": 11986,
+  "name": "VALTIR",
+  "slug": "valtir",
+  "logo": "logos/valtir.svg",
+  "models": [
+    {
+      "id": 31082,
+      "name": "SST",
+      "slug": "sst"
+    },
+    {
+      "id": 31083,
+      "name": "SMT",
+      "slug": "smt"
+    },
+    {
+      "id": 31084,
+      "name": "VORTEQ",
+      "slug": "vorteq"
+    }
+  ]
+}

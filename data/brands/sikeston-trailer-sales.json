@@ -1,0 +1,13 @@
+{
+  "id": 9255,
+  "name": "SIKESTON TRAILER SALES",
+  "slug": "sikeston-trailer-sales",
+  "logo": "logos/sikeston-trailer-sales.svg",
+  "models": [
+    {
+      "id": 23491,
+      "name": "Sikeston Trailer Sales",
+      "slug": "sikeston-trailer-sales"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1290,
+  "name": "ERICKSON TANK & PUMP",
+  "slug": "erickson-tank-pump",
+  "logo": "logos/erickson-tank-pump.svg",
+  "models": [
+    {
+      "id": 4621,
+      "name": "ERICKSON TANK & PUMP",
+      "slug": "erickson-tank-pump"
+    }
+  ]
+}

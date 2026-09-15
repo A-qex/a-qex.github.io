@@ -1,0 +1,13 @@
+{
+  "id": 10423,
+  "name": "ALLROAD ORV",
+  "slug": "allroad-orv",
+  "logo": "logos/allroad-orv.svg",
+  "models": [
+    {
+      "id": 27511,
+      "name": "Allroad ORV",
+      "slug": "allroad-orv"
+    }
+  ]
+}

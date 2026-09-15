@@ -1,0 +1,13 @@
+{
+  "id": 11779,
+  "name": "TRAILER MANIA",
+  "slug": "trailer-mania",
+  "logo": "logos/trailer-mania.svg",
+  "models": [
+    {
+      "id": 30420,
+      "name": "TRAILER MANIA",
+      "slug": "trailer-mania"
+    }
+  ]
+}

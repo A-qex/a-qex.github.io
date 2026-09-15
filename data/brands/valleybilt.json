@@ -1,0 +1,13 @@
+{
+  "id": 12795,
+  "name": "VALLEYBILT",
+  "slug": "valleybilt",
+  "logo": "logos/valleybilt.svg",
+  "models": [
+    {
+      "id": 33670,
+      "name": "ValleyBilt",
+      "slug": "valleybilt"
+    }
+  ]
+}

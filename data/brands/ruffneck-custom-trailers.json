@@ -1,0 +1,13 @@
+{
+  "id": 3138,
+  "name": "RUFFNECK CUSTOM TRAILERS",
+  "slug": "ruffneck-custom-trailers",
+  "logo": "logos/ruffneck-custom-trailers.svg",
+  "models": [
+    {
+      "id": 7236,
+      "name": "Ruffneck Custom Trailers",
+      "slug": "ruffneck-custom-trailers"
+    }
+  ]
+}

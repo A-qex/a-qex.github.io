@@ -1,0 +1,13 @@
+{
+  "id": 2995,
+  "name": "POWERS AUTO & CUSTOM BIKES",
+  "slug": "powers-auto-custom-bikes",
+  "logo": "logos/powers-auto-custom-bikes.svg",
+  "models": [
+    {
+      "id": 7000,
+      "name": "Powers Auto & Custom Bikes",
+      "slug": "powers-auto-custom-bikes"
+    }
+  ]
+}

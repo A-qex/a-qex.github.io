@@ -1,0 +1,28 @@
+{
+  "id": 13757,
+  "name": "PLUM",
+  "slug": "plum",
+  "logo": "logos/plum.svg",
+  "models": [
+    {
+      "id": 32540,
+      "name": "CAPSTAN WINCH",
+      "slug": "capstan-winch"
+    },
+    {
+      "id": 32541,
+      "name": "LINEAR WINCH",
+      "slug": "linear-winch"
+    },
+    {
+      "id": 32542,
+      "name": "REEL CARRIER",
+      "slug": "reel-carrier"
+    },
+    {
+      "id": 36839,
+      "name": "Plum",
+      "slug": "plum"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 12783,
+  "name": "BALLISTIC",
+  "slug": "ballistic",
+  "logo": "logos/ballistic.svg",
+  "models": [
+    {
+      "id": 23762,
+      "name": "Ballistic Trailers",
+      "slug": "ballistic-trailers"
+    },
+    {
+      "id": 33659,
+      "name": "FR1",
+      "slug": "fr1"
+    },
+    {
+      "id": 33660,
+      "name": "FR2",
+      "slug": "fr2"
+    }
+  ]
+}

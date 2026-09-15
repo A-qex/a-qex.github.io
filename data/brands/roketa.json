@@ -1,0 +1,53 @@
+{
+  "id": 3187,
+  "name": "ROKETA",
+  "slug": "roketa",
+  "logo": "logos/roketa.svg",
+  "models": [
+    {
+      "id": 11373,
+      "name": "Aruba",
+      "slug": "aruba"
+    },
+    {
+      "id": 11374,
+      "name": "Tahiti",
+      "slug": "tahiti"
+    },
+    {
+      "id": 11375,
+      "name": "Fiji",
+      "slug": "fiji"
+    },
+    {
+      "id": 11376,
+      "name": "Bahama",
+      "slug": "bahama"
+    },
+    {
+      "id": 11377,
+      "name": "Bali",
+      "slug": "bali"
+    },
+    {
+      "id": 11378,
+      "name": "Maui",
+      "slug": "maui"
+    },
+    {
+      "id": 11379,
+      "name": "Bermuda",
+      "slug": "bermuda"
+    },
+    {
+      "id": 11380,
+      "name": "Sicily",
+      "slug": "sicily"
+    },
+    {
+      "id": 11381,
+      "name": "Cayman",
+      "slug": "cayman"
+    }
+  ]
+}

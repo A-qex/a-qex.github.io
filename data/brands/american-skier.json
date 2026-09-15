@@ -1,0 +1,23 @@
+{
+  "id": 6194,
+  "name": "AMERICAN SKIER",
+  "slug": "american-skier",
+  "logo": "logos/american-skier.svg",
+  "models": [
+    {
+      "id": 17122,
+      "name": "19' Advance",
+      "slug": "19-advance"
+    },
+    {
+      "id": 17123,
+      "name": "18AMSKIER",
+      "slug": "18amskier"
+    },
+    {
+      "id": 17124,
+      "name": "20' VOL",
+      "slug": "20-vol"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 12308,
+  "name": "TH TRAILERS",
+  "slug": "th-trailers",
+  "logo": "logos/th-trailers.svg",
+  "models": [
+    {
+      "id": 5429,
+      "name": "Blacksmith Trailers",
+      "slug": "blacksmith-trailers"
+    },
+    {
+      "id": 7759,
+      "name": "Stealth Trailers",
+      "slug": "stealth-trailers"
+    },
+    {
+      "id": 8451,
+      "name": "MAMMOTH TRAILERS",
+      "slug": "mammoth-trailers"
+    },
+    {
+      "id": 18334,
+      "name": "MID-SOUTH TRAILERS, INC.",
+      "slug": "mid-south-trailers-inc"
+    },
+    {
+      "id": 18395,
+      "name": "SMITH TRAILERS",
+      "slug": "smith-trailers"
+    },
+    {
+      "id": 22294,
+      "name": "Jamco South Trailers Inc",
+      "slug": "jamco-south-trailers-inc"
+    },
+    {
+      "id": 27646,
+      "name": "Newsmith Trailers",
+      "slug": "newsmith-trailers"
+    },
+    {
+      "id": 29839,
+      "name": "McElrath Trailers",
+      "slug": "mcelrath-trailers"
+    },
+    {
+      "id": 32055,
+      "name": "TH TRAILERS",
+      "slug": "th-trailers"
+    },
+    {
+      "id": 33949,
+      "name": "TruePath Trailers",
+      "slug": "truepath-trailers"
+    }
+  ]
+}

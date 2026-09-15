@@ -1,0 +1,13 @@
+{
+  "id": 9844,
+  "name": "COREY MACHINE COMPANY",
+  "slug": "corey-machine-company",
+  "logo": "logos/corey-machine-company.svg",
+  "models": [
+    {
+      "id": 25260,
+      "name": "Corey Machine Company",
+      "slug": "corey-machine-company"
+    }
+  ]
+}

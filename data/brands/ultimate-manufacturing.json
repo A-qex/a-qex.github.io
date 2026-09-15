@@ -1,0 +1,13 @@
+{
+  "id": 4519,
+  "name": "ULTIMATE MANUFACTURING",
+  "slug": "ultimate-manufacturing",
+  "logo": "logos/ultimate-manufacturing.svg",
+  "models": [
+    {
+      "id": 9584,
+      "name": "Ultimate Manufacturing LLC",
+      "slug": "ultimate-manufacturing-llc"
+    }
+  ]
+}

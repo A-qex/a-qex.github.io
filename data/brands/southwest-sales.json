@@ -1,0 +1,13 @@
+{
+  "id": 9218,
+  "name": "SOUTHWEST SALES",
+  "slug": "southwest-sales",
+  "logo": "logos/southwest-sales.svg",
+  "models": [
+    {
+      "id": 23453,
+      "name": "Southwest Sales",
+      "slug": "southwest-sales"
+    }
+  ]
+}

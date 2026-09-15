@@ -1,0 +1,38 @@
+{
+  "id": 13754,
+  "name": "RUSH",
+  "slug": "rush",
+  "logo": "logos/rush.svg",
+  "models": [
+    {
+      "id": 5443,
+      "name": "Johnson Crushers International, Inc.",
+      "slug": "johnson-crushers-international-inc"
+    },
+    {
+      "id": 6282,
+      "name": "ODB Trailer",
+      "slug": "odb-trailer"
+    },
+    {
+      "id": 7242,
+      "name": "Rush Creek Welding and Manufacturing",
+      "slug": "rush-creek-welding-and-manufacturing"
+    },
+    {
+      "id": 7459,
+      "name": "TRAILER RUSH, INC.",
+      "slug": "trailer-rush-inc"
+    },
+    {
+      "id": 17220,
+      "name": "Rush & Son Inc",
+      "slug": "rush-son-inc"
+    },
+    {
+      "id": 28412,
+      "name": "Rush",
+      "slug": "rush"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 11826,
+  "name": "SMARDA SOVERSKY",
+  "slug": "smarda-soversky",
+  "logo": "logos/smarda-soversky.svg",
+  "models": [
+    {
+      "id": 30557,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30558,
+      "name": "SMD",
+      "slug": "smd"
+    },
+    {
+      "id": 30564,
+      "name": "H1",
+      "slug": "h1"
+    }
+  ]
+}

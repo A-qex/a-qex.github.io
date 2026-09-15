@@ -1,0 +1,13 @@
+{
+  "id": 13462,
+  "name": "SOUTHFORK",
+  "slug": "southfork",
+  "logo": "logos/southfork.svg",
+  "models": [
+    {
+      "id": 35742,
+      "name": "Southfork",
+      "slug": "southfork"
+    }
+  ]
+}

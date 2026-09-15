@@ -1,0 +1,13 @@
+{
+  "id": 3541,
+  "name": "STEIN METAL FAB",
+  "slug": "stein-metal-fab",
+  "logo": "logos/stein-metal-fab.svg",
+  "models": [
+    {
+      "id": 7880,
+      "name": "Stein Metal Fab",
+      "slug": "stein-metal-fab"
+    }
+  ]
+}

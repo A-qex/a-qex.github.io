@@ -1,0 +1,13 @@
+{
+  "id": 2839,
+  "name": "RANGER BOAT",
+  "slug": "ranger-boat",
+  "logo": "logos/ranger-boat.svg",
+  "models": [
+    {
+      "id": 6783,
+      "name": "Ranger Boat",
+      "slug": "ranger-boat"
+    }
+  ]
+}

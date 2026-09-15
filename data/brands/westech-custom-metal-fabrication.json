@@ -1,0 +1,13 @@
+{
+  "id": 7172,
+  "name": "WESTECH CUSTOM METAL FABRICATION",
+  "slug": "westech-custom-metal-fabrication",
+  "logo": "logos/westech-custom-metal-fabrication.svg",
+  "models": [
+    {
+      "id": 19262,
+      "name": "WESTECH CUSTOM METAL FABRICATION TRAILER",
+      "slug": "westech-custom-metal-fabrication-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13446,
+  "name": "REFLEX",
+  "slug": "reflex",
+  "logo": "logos/reflex.svg",
+  "models": [
+    {
+      "id": 35678,
+      "name": "Reflex",
+      "slug": "reflex"
+    }
+  ]
+}

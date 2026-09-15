@@ -1,0 +1,13 @@
+{
+  "id": 8357,
+  "name": "TJW WELDING TRAILER SUPPLY & STEEL",
+  "slug": "tjw-welding-trailer-supply-steel",
+  "logo": "logos/tjw-welding-trailer-supply-steel.svg",
+  "models": [
+    {
+      "id": 22200,
+      "name": "TJW Welding Trailer Supply & Steel",
+      "slug": "tjw-welding-trailer-supply-steel"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11304,
+  "name": "TTOCS TRAILER",
+  "slug": "ttocs-trailer",
+  "logo": "logos/ttocs-trailer.svg",
+  "models": [
+    {
+      "id": 29354,
+      "name": "TTOCS TRAILER",
+      "slug": "ttocs-trailer"
+    }
+  ]
+}

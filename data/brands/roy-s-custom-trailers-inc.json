@@ -1,0 +1,13 @@
+{
+  "id": 7803,
+  "name": "ROY'S CUSTOM TRAILERS INC",
+  "slug": "roy-s-custom-trailers-inc",
+  "logo": "logos/roy-s-custom-trailers-inc.svg",
+  "models": [
+    {
+      "id": 20961,
+      "name": "Roy's Custom Trailers Inc",
+      "slug": "roy-s-custom-trailers-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4486,
+  "name": "WYATT ENGINEERING & FABRICATION",
+  "slug": "wyatt-engineering-fabrication",
+  "logo": "logos/wyatt-engineering-fabrication.svg",
+  "models": [
+    {
+      "id": 9439,
+      "name": "Wyatt Engineering & Fabrication LLC",
+      "slug": "wyatt-engineering-fabrication-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9283,
+  "name": "WALDOCK EQUIPMENT SALES & SERVICE",
+  "slug": "waldock-equipment-sales-service",
+  "logo": "logos/waldock-equipment-sales-service.svg",
+  "models": [
+    {
+      "id": 23516,
+      "name": "Waldock Equipment Sales & Service",
+      "slug": "waldock-equipment-sales-service"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 3315,
+  "name": "SVI, INC",
+  "slug": "svi-inc",
+  "logo": "logos/svi-inc.svg",
+  "models": [
+    {
+      "id": 7476,
+      "name": "Metro",
+      "slug": "metro"
+    },
+    {
+      "id": 7477,
+      "name": "SVI, Inc",
+      "slug": "svi-inc"
+    }
+  ]
+}

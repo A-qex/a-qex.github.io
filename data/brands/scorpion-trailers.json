@@ -1,0 +1,18 @@
+{
+  "id": 12299,
+  "name": "SCORPION TRAILERS",
+  "slug": "scorpion-trailers",
+  "logo": "logos/scorpion-trailers.svg",
+  "models": [
+    {
+      "id": 32039,
+      "name": "Scorpion Trailers",
+      "slug": "scorpion-trailers"
+    },
+    {
+      "id": 37319,
+      "name": "Scorpion Trailers USA",
+      "slug": "scorpion-trailers-usa"
+    }
+  ]
+}

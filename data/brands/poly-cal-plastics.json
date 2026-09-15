@@ -1,0 +1,13 @@
+{
+  "id": 5075,
+  "name": "POLY CAL PLASTICS",
+  "slug": "poly-cal-plastics",
+  "logo": "logos/poly-cal-plastics.svg",
+  "models": [
+    {
+      "id": 12524,
+      "name": "Poly Cal Plastics",
+      "slug": "poly-cal-plastics"
+    }
+  ]
+}

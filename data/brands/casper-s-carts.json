@@ -1,0 +1,13 @@
+{
+  "id": 7484,
+  "name": "CASPER'S CARTS",
+  "slug": "casper-s-carts",
+  "logo": "logos/casper-s-carts.svg",
+  "models": [
+    {
+      "id": 20314,
+      "name": "Casper's Carts",
+      "slug": "casper-s-carts"
+    }
+  ]
+}

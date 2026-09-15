@@ -1,0 +1,13 @@
+{
+  "id": 6302,
+  "name": "TAMCO",
+  "slug": "tamco",
+  "logo": "logos/tamco.svg",
+  "models": [
+    {
+      "id": 17423,
+      "name": "TAMCO TRAILER CO",
+      "slug": "tamco-trailer-co"
+    }
+  ]
+}

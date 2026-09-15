@@ -1,0 +1,13 @@
+{
+  "id": 1722,
+  "name": "CENTRAL OHIO FABRICATION",
+  "slug": "central-ohio-fabrication",
+  "logo": "logos/central-ohio-fabrication.svg",
+  "models": [
+    {
+      "id": 5163,
+      "name": "Central Ohio Fabrication LLC",
+      "slug": "central-ohio-fabrication-llc"
+    }
+  ]
+}

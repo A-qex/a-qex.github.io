@@ -1,0 +1,13 @@
+{
+  "id": 4083,
+  "name": "ZENN",
+  "slug": "zenn",
+  "logo": "logos/zenn.svg",
+  "models": [
+    {
+      "id": 8785,
+      "name": "MC2",
+      "slug": "mc2"
+    }
+  ]
+}

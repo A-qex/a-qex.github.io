@@ -1,0 +1,13 @@
+{
+  "id": 7347,
+  "name": "TECHNOLOGY SYSTEMS",
+  "slug": "technology-systems",
+  "logo": "logos/technology-systems.svg",
+  "models": [
+    {
+      "id": 19694,
+      "name": "Technology Systems",
+      "slug": "technology-systems"
+    }
+  ]
+}

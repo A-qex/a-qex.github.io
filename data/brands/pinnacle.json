@@ -1,0 +1,88 @@
+{
+  "id": 11673,
+  "name": "PINNACLE",
+  "slug": "pinnacle",
+  "logo": "logos/pinnacle.svg",
+  "models": [
+    {
+      "id": 6716,
+      "name": "Pinnacle Manufacturing",
+      "slug": "pinnacle-manufacturing"
+    },
+    {
+      "id": 9043,
+      "name": "PINNACLE INDUSTRIAL SERVICES",
+      "slug": "pinnacle-industrial-services"
+    },
+    {
+      "id": 11987,
+      "name": "Pinnacle Power Services Inc.",
+      "slug": "pinnacle-power-services-inc"
+    },
+    {
+      "id": 31016,
+      "name": "36KPTS",
+      "slug": "36kpts"
+    },
+    {
+      "id": 31017,
+      "name": "36 FBTS",
+      "slug": "36-fbts"
+    },
+    {
+      "id": 31018,
+      "name": "37MDQS",
+      "slug": "37mdqs"
+    },
+    {
+      "id": 31019,
+      "name": "36SSWS",
+      "slug": "36ssws"
+    },
+    {
+      "id": 31020,
+      "name": "32 RLTS",
+      "slug": "32-rlts"
+    },
+    {
+      "id": 31021,
+      "name": "38FLGS",
+      "slug": "38flgs"
+    },
+    {
+      "id": 34191,
+      "name": "38 FBRK",
+      "slug": "38-fbrk"
+    },
+    {
+      "id": 34192,
+      "name": "38 SSWS",
+      "slug": "38-ssws"
+    },
+    {
+      "id": 36266,
+      "name": "38 KPTS",
+      "slug": "38-kpts"
+    },
+    {
+      "id": 36932,
+      "name": "39 FLOK",
+      "slug": "39-flok"
+    },
+    {
+      "id": 37528,
+      "name": "39 FBRL",
+      "slug": "39-fbrl"
+    },
+    {
+      "id": 37529,
+      "name": "38 RLMD",
+      "slug": "38-rlmd"
+    },
+    {
+      "id": 37531,
+      "name": "39 DSDB",
+      "slug": "39-dsdb"
+    }
+  ]
+}

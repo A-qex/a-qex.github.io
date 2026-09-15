@@ -1,0 +1,13 @@
+{
+  "id": 5318,
+  "name": "BIG O'S MANUFACTURING,INC",
+  "slug": "big-o-s-manufacturing-inc",
+  "logo": "logos/big-o-s-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 13601,
+      "name": "Big O's Manufacturing,Inc",
+      "slug": "big-o-s-manufacturing-inc"
+    }
+  ]
+}

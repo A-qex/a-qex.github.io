@@ -1,0 +1,13 @@
+{
+  "id": 1235,
+  "name": "AFC COMPANY",
+  "slug": "afc-company",
+  "logo": "logos/afc-company.svg",
+  "models": [
+    {
+      "id": 4561,
+      "name": "AFC Company",
+      "slug": "afc-company"
+    }
+  ]
+}

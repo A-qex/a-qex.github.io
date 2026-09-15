@@ -1,0 +1,13 @@
+{
+  "id": 2828,
+  "name": "PITT'S & SPITT'S",
+  "slug": "pitt-s-spitt-s",
+  "logo": "logos/pitt-s-spitt-s.svg",
+  "models": [
+    {
+      "id": 6769,
+      "name": "Pitt's & Spitt's",
+      "slug": "pitt-s-spitt-s"
+    }
+  ]
+}

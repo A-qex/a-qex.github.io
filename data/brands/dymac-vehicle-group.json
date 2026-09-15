@@ -1,0 +1,13 @@
+{
+  "id": 863,
+  "name": "DYMAC VEHICLE GROUP",
+  "slug": "dymac-vehicle-group",
+  "logo": "logos/dymac-vehicle-group.svg",
+  "models": [
+    {
+      "id": 4045,
+      "name": "Heavy Duty Type",
+      "slug": "heavy-duty-type"
+    }
+  ]
+}

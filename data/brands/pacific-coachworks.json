@@ -1,0 +1,18 @@
+{
+  "id": 2579,
+  "name": "PACIFIC COACHWORKS",
+  "slug": "pacific-coachworks",
+  "logo": "logos/pacific-coachworks.svg",
+  "models": [
+    {
+      "id": 6408,
+      "name": "Pacific Coachworks Trailer",
+      "slug": "pacific-coachworks-trailer"
+    },
+    {
+      "id": 9849,
+      "name": "Pacific Coachworks LLC",
+      "slug": "pacific-coachworks-llc"
+    }
+  ]
+}

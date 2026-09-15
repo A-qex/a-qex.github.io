@@ -1,0 +1,13 @@
+{
+  "id": 3857,
+  "name": "WINCO",
+  "slug": "winco",
+  "logo": "logos/winco.svg",
+  "models": [
+    {
+      "id": 8388,
+      "name": "Winco",
+      "slug": "winco"
+    }
+  ]
+}

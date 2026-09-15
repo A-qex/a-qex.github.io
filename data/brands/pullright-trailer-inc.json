@@ -1,0 +1,13 @@
+{
+  "id": 5221,
+  "name": "PULLRIGHT TRAILER INC",
+  "slug": "pullright-trailer-inc",
+  "logo": "logos/pullright-trailer-inc.svg",
+  "models": [
+    {
+      "id": 13207,
+      "name": "Pullright Trailer Inc",
+      "slug": "pullright-trailer-inc"
+    }
+  ]
+}

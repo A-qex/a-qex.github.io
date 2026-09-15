@@ -1,0 +1,18 @@
+{
+  "id": 3201,
+  "name": "CARDEL",
+  "slug": "cardel",
+  "logo": "logos/cardel.svg",
+  "models": [
+    {
+      "id": 7302,
+      "name": "Cardel t&r s.a de c.v.",
+      "slug": "cardel-t-r-s-a-de-c-v"
+    },
+    {
+      "id": 7303,
+      "name": "T&r talleres s.a de c.v.",
+      "slug": "t-r-talleres-s-a-de-c-v"
+    }
+  ]
+}

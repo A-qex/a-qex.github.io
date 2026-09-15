@@ -1,0 +1,13 @@
+{
+  "id": 1561,
+  "name": "CIMC REEFER TRAILER,INC",
+  "slug": "cimc-reefer-trailer-inc",
+  "logo": "logos/cimc-reefer-trailer-inc.svg",
+  "models": [
+    {
+      "id": 4978,
+      "name": "CIMC REEFER TRAILER,INC.",
+      "slug": "cimc-reefer-trailer-inc"
+    }
+  ]
+}

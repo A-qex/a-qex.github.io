@@ -1,0 +1,13 @@
+{
+  "id": 14004,
+  "name": "REDEEMED TRAILERS",
+  "slug": "redeemed-trailers",
+  "logo": "logos/redeemed-trailers.svg",
+  "models": [
+    {
+      "id": 37596,
+      "name": "Redeemed Trailers",
+      "slug": "redeemed-trailers"
+    }
+  ]
+}

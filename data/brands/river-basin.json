@@ -1,0 +1,13 @@
+{
+  "id": 12887,
+  "name": "RIVER BASIN",
+  "slug": "river-basin",
+  "logo": "logos/river-basin.svg",
+  "models": [
+    {
+      "id": 33862,
+      "name": "RIVER BASIN",
+      "slug": "river-basin"
+    }
+  ]
+}

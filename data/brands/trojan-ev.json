@@ -1,0 +1,13 @@
+{
+  "id": 11289,
+  "name": "TROJAN EV",
+  "slug": "trojan-ev",
+  "logo": "logos/trojan-ev.svg",
+  "models": [
+    {
+      "id": 29336,
+      "name": "TROJAN EV",
+      "slug": "trojan-ev"
+    }
+  ]
+}

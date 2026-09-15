@@ -1,0 +1,73 @@
+{
+  "id": 10792,
+  "name": "VERMEER MV SOLUTIONS",
+  "slug": "vermeer-mv-solutions",
+  "logo": "logos/vermeer-mv-solutions.svg",
+  "models": [
+    {
+      "id": 28299,
+      "name": "AIRSDT",
+      "slug": "airsdt"
+    },
+    {
+      "id": 28300,
+      "name": "CS418B",
+      "slug": "cs418b"
+    },
+    {
+      "id": 28301,
+      "name": "CSGT",
+      "slug": "csgt"
+    },
+    {
+      "id": 28302,
+      "name": "CVGT",
+      "slug": "cvgt"
+    },
+    {
+      "id": 28303,
+      "name": "CVSGT",
+      "slug": "cvsgt"
+    },
+    {
+      "id": 28304,
+      "name": "EVGT",
+      "slug": "evgt"
+    },
+    {
+      "id": 28305,
+      "name": "LPMINI",
+      "slug": "lpmini"
+    },
+    {
+      "id": 28306,
+      "name": "LPMINIXDT",
+      "slug": "lpminixdt"
+    },
+    {
+      "id": 28307,
+      "name": "LPSDT",
+      "slug": "lpsdt"
+    },
+    {
+      "id": 28308,
+      "name": "LPSGT",
+      "slug": "lpsgt"
+    },
+    {
+      "id": 28309,
+      "name": "LPXDT",
+      "slug": "lpxdt"
+    },
+    {
+      "id": 28310,
+      "name": "MINICOMBO",
+      "slug": "minicombo"
+    },
+    {
+      "id": 29564,
+      "name": "Vermeer",
+      "slug": "vermeer"
+    }
+  ]
+}

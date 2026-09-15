@@ -1,0 +1,13 @@
+{
+  "id": 7196,
+  "name": "CITY-EL",
+  "slug": "city-el",
+  "logo": "logos/city-el.svg",
+  "models": [
+    {
+      "id": 19300,
+      "name": "Intern Kode",
+      "slug": "intern-kode"
+    }
+  ]
+}

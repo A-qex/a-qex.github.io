@@ -1,0 +1,13 @@
+{
+  "id": 8363,
+  "name": "AMACSA",
+  "slug": "amacsa",
+  "logo": "logos/amacsa.svg",
+  "models": [
+    {
+      "id": 22205,
+      "name": "Amacsa",
+      "slug": "amacsa"
+    }
+  ]
+}

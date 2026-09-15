@@ -1,0 +1,13 @@
+{
+  "id": 1381,
+  "name": "CURRY CUSTOMS",
+  "slug": "curry-customs",
+  "logo": "logos/curry-customs.svg",
+  "models": [
+    {
+      "id": 5963,
+      "name": "Curry Customs",
+      "slug": "curry-customs"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12460,
+  "name": "ATHENS OVERLAND",
+  "slug": "athens-overland",
+  "logo": "logos/athens-overland.svg",
+  "models": [
+    {
+      "id": 32454,
+      "name": "Athens Overland",
+      "slug": "athens-overland"
+    }
+  ]
+}

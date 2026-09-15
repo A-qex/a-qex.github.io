@@ -1,0 +1,23 @@
+{
+  "id": 6327,
+  "name": "STROHL CORPORATION",
+  "slug": "strohl-corporation",
+  "logo": "logos/strohl-corporation.svg",
+  "models": [
+    {
+      "id": 17545,
+      "name": "STROHL CORPORATION",
+      "slug": "strohl-corporation"
+    },
+    {
+      "id": 21911,
+      "name": "Round Top",
+      "slug": "round-top"
+    },
+    {
+      "id": 21912,
+      "name": "Road Raider",
+      "slug": "road-raider"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 712,
+  "name": "CRIMINAL CHOPPERS OF AZ",
+  "slug": "criminal-choppers-of-az",
+  "logo": "logos/criminal-choppers-of-az.svg",
+  "models": [
+    {
+      "id": 3840,
+      "name": "Criminal Choppers of AZ",
+      "slug": "criminal-choppers-of-az"
+    }
+  ]
+}

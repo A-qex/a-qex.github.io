@@ -1,0 +1,13 @@
+{
+  "id": 1022,
+  "name": "CALIFORNIA PERFORMANCE IRON",
+  "slug": "california-performance-iron",
+  "logo": "logos/california-performance-iron.svg",
+  "models": [
+    {
+      "id": 4254,
+      "name": "California Performance Iron",
+      "slug": "california-performance-iron"
+    }
+  ]
+}

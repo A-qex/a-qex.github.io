@@ -1,0 +1,13 @@
+{
+  "id": 5031,
+  "name": "TARASPORT TRAILERS",
+  "slug": "tarasport-trailers",
+  "logo": "logos/tarasport-trailers.svg",
+  "models": [
+    {
+      "id": 12341,
+      "name": "TarasPort Trailers",
+      "slug": "tarasport-trailers"
+    }
+  ]
+}

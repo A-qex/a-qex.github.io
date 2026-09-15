@@ -1,0 +1,13 @@
+{
+  "id": 13573,
+  "name": "AACI",
+  "slug": "aaci",
+  "logo": "logos/aaci.svg",
+  "models": [
+    {
+      "id": 36118,
+      "name": "AACI",
+      "slug": "aaci"
+    }
+  ]
+}

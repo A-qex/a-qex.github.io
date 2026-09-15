@@ -1,0 +1,13 @@
+{
+  "id": 3100,
+  "name": "PRIMUS STEEL SOLUTIONS",
+  "slug": "primus-steel-solutions",
+  "logo": "logos/primus-steel-solutions.svg",
+  "models": [
+    {
+      "id": 7125,
+      "name": "Primus Steel Solutions",
+      "slug": "primus-steel-solutions"
+    }
+  ]
+}

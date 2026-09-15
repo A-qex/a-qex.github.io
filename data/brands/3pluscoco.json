@@ -1,0 +1,123 @@
+{
+  "id": 12538,
+  "name": "3PLUSCOCO",
+  "slug": "3pluscoco",
+  "logo": "logos/3pluscoco.svg",
+  "models": [
+    {
+      "id": 32677,
+      "name": "HB1",
+      "slug": "hb1"
+    },
+    {
+      "id": 32684,
+      "name": "B01",
+      "slug": "b01"
+    },
+    {
+      "id": 32690,
+      "name": "C06",
+      "slug": "c06"
+    },
+    {
+      "id": 32697,
+      "name": "NC05",
+      "slug": "nc05"
+    },
+    {
+      "id": 32704,
+      "name": "NC09",
+      "slug": "nc09"
+    },
+    {
+      "id": 32711,
+      "name": "HR7",
+      "slug": "hr7"
+    },
+    {
+      "id": 32718,
+      "name": "HS1",
+      "slug": "hs1"
+    },
+    {
+      "id": 32725,
+      "name": "Q01",
+      "slug": "q01"
+    },
+    {
+      "id": 32732,
+      "name": "Q05",
+      "slug": "q05"
+    },
+    {
+      "id": 32739,
+      "name": "KH01",
+      "slug": "kh01"
+    },
+    {
+      "id": 32746,
+      "name": "HS6",
+      "slug": "hs6"
+    },
+    {
+      "id": 32753,
+      "name": "MH3",
+      "slug": "mh3"
+    },
+    {
+      "id": 32760,
+      "name": "HR4",
+      "slug": "hr4"
+    },
+    {
+      "id": 32767,
+      "name": "HR2",
+      "slug": "hr2"
+    },
+    {
+      "id": 32774,
+      "name": "HR9",
+      "slug": "hr9"
+    },
+    {
+      "id": 32781,
+      "name": "HS2",
+      "slug": "hs2"
+    },
+    {
+      "id": 32788,
+      "name": "HT5",
+      "slug": "ht5"
+    },
+    {
+      "id": 32795,
+      "name": "HR8",
+      "slug": "hr8"
+    },
+    {
+      "id": 32802,
+      "name": "HR10",
+      "slug": "hr10"
+    },
+    {
+      "id": 32809,
+      "name": "MH6",
+      "slug": "mh6"
+    },
+    {
+      "id": 32816,
+      "name": "MX06",
+      "slug": "mx06"
+    },
+    {
+      "id": 32823,
+      "name": "MX09",
+      "slug": "mx09"
+    },
+    {
+      "id": 32830,
+      "name": "MX10",
+      "slug": "mx10"
+    }
+  ]
+}

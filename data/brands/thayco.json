@@ -1,0 +1,13 @@
+{
+  "id": 5937,
+  "name": "THAYCO",
+  "slug": "thayco",
+  "logo": "logos/thayco.svg",
+  "models": [
+    {
+      "id": 15608,
+      "name": "THAYCO TRAILER",
+      "slug": "thayco-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7396,
+  "name": "ULTRA ACQUISITION CORPORATION",
+  "slug": "ultra-acquisition-corporation",
+  "logo": "logos/ultra-acquisition-corporation.svg",
+  "models": [
+    {
+      "id": 19769,
+      "name": "Ultra Acquisition Corporation Motorcycle",
+      "slug": "ultra-acquisition-corporation-motorcycle"
+    }
+  ]
+}

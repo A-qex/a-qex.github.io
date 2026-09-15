@@ -1,0 +1,88 @@
+{
+  "id": 11672,
+  "name": "NORTH POINT",
+  "slug": "north-point",
+  "logo": "logos/north-point.svg",
+  "models": [
+    {
+      "id": 31009,
+      "name": "310 RLTS",
+      "slug": "310-rlts"
+    },
+    {
+      "id": 31010,
+      "name": "382FLRB",
+      "slug": "382flrb"
+    },
+    {
+      "id": 31011,
+      "name": "373BHOK",
+      "slug": "373bhok"
+    },
+    {
+      "id": 31012,
+      "name": "380RKGS",
+      "slug": "380rkgs"
+    },
+    {
+      "id": 31013,
+      "name": "340CKTS",
+      "slug": "340ckts"
+    },
+    {
+      "id": 31014,
+      "name": "377RLBH",
+      "slug": "377rlbh"
+    },
+    {
+      "id": 31015,
+      "name": "390CKDS",
+      "slug": "390ckds"
+    },
+    {
+      "id": 32108,
+      "name": "387FBTS",
+      "slug": "387fbts"
+    },
+    {
+      "id": 36264,
+      "name": "364 LKTS",
+      "slug": "364-lkts"
+    },
+    {
+      "id": 36265,
+      "name": "365 RKTS",
+      "slug": "365-rkts"
+    },
+    {
+      "id": 36931,
+      "name": "395 DSB",
+      "slug": "395-dsb"
+    },
+    {
+      "id": 37523,
+      "name": "375 TBDB",
+      "slug": "375-tbdb"
+    },
+    {
+      "id": 37524,
+      "name": "391 TBBH",
+      "slug": "391-tbbh"
+    },
+    {
+      "id": 37525,
+      "name": "381 CKRE",
+      "slug": "381-ckre"
+    },
+    {
+      "id": 37526,
+      "name": "395 DSDB",
+      "slug": "395-dsdb"
+    },
+    {
+      "id": 37527,
+      "name": "361 RLBH",
+      "slug": "361-rlbh"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 11246,
+  "name": "DK",
+  "slug": "dk",
+  "logo": "logos/dk.svg",
+  "models": [
+    {
+      "id": 5141,
+      "name": "CDK Mobile Systems, Inc.",
+      "slug": "cdk-mobile-systems-inc"
+    },
+    {
+      "id": 6066,
+      "name": "HDK Plastic LTD USA",
+      "slug": "hdk-plastic-ltd-usa"
+    },
+    {
+      "id": 7430,
+      "name": "HK 50",
+      "slug": "hk-50"
+    },
+    {
+      "id": 10788,
+      "name": "Hardkore Karts",
+      "slug": "hardkore-karts"
+    },
+    {
+      "id": 18303,
+      "name": "DKOI INC",
+      "slug": "dkoi-inc"
+    },
+    {
+      "id": 28054,
+      "name": "Light Duty",
+      "slug": "light-duty"
+    },
+    {
+      "id": 29269,
+      "name": "DK",
+      "slug": "dk"
+    },
+    {
+      "id": 32015,
+      "name": "HDK EV",
+      "slug": "hdk-ev"
+    },
+    {
+      "id": 37540,
+      "name": "Gridko",
+      "slug": "gridko"
+    }
+  ]
+}

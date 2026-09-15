@@ -1,0 +1,13 @@
+{
+  "id": 13457,
+  "name": "ESSENCE",
+  "slug": "essence",
+  "logo": "logos/essence.svg",
+  "models": [
+    {
+      "id": 35737,
+      "name": "Essence",
+      "slug": "essence"
+    }
+  ]
+}

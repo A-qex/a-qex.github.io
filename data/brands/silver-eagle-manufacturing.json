@@ -1,0 +1,18 @@
+{
+  "id": 3597,
+  "name": "SILVER EAGLE MANUFACTURING",
+  "slug": "silver-eagle-manufacturing",
+  "logo": "logos/silver-eagle-manufacturing.svg",
+  "models": [
+    {
+      "id": 7979,
+      "name": "SILVER EAGLE MANUFACTURING",
+      "slug": "silver-eagle-manufacturing"
+    },
+    {
+      "id": 7980,
+      "name": "SILVER EAGLE MANUFACTURING COMPANY",
+      "slug": "silver-eagle-manufacturing-company"
+    }
+  ]
+}

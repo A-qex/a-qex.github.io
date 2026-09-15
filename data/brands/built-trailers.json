@@ -1,0 +1,158 @@
+{
+  "id": 12684,
+  "name": "BUILT TRAILERS",
+  "slug": "built-trailers",
+  "logo": "logos/built-trailers.svg",
+  "models": [
+    {
+      "id": 4420,
+      "name": "Weld Built Trailers",
+      "slug": "weld-built-trailers"
+    },
+    {
+      "id": 5162,
+      "name": "Central MS Custom Built Trailers",
+      "slug": "central-ms-custom-built-trailers"
+    },
+    {
+      "id": 5725,
+      "name": "Jimmy's Custom Built Trailers & Fabrication",
+      "slug": "jimmy-s-custom-built-trailers-fabrication"
+    },
+    {
+      "id": 5807,
+      "name": "Chester Built Trailers",
+      "slug": "chester-built-trailers"
+    },
+    {
+      "id": 7765,
+      "name": "Tuff-Built Trailers",
+      "slug": "tuff-built-trailers"
+    },
+    {
+      "id": 8158,
+      "name": "US Built Trailers",
+      "slug": "us-built-trailers"
+    },
+    {
+      "id": 8647,
+      "name": "C.F.'s Welding Service & Custom Built Trailers Inc.",
+      "slug": "c-f-s-welding-service-custom-built-trailers-inc"
+    },
+    {
+      "id": 8691,
+      "name": "Custom Built Trailers",
+      "slug": "custom-built-trailers"
+    },
+    {
+      "id": 9010,
+      "name": "Kathy Spell dba Southern Built Trailers",
+      "slug": "kathy-spell-dba-southern-built-trailers"
+    },
+    {
+      "id": 9236,
+      "name": "Tuff Built Trailers of Oklahoma",
+      "slug": "tuff-built-trailers-of-oklahoma"
+    },
+    {
+      "id": 11787,
+      "name": "Okie Built Trailers",
+      "slug": "okie-built-trailers"
+    },
+    {
+      "id": 12039,
+      "name": "Strong Built Trailers LLC",
+      "slug": "strong-built-trailers-llc"
+    },
+    {
+      "id": 12252,
+      "name": "Ferguson Built Trailers",
+      "slug": "ferguson-built-trailers"
+    },
+    {
+      "id": 12857,
+      "name": "Betterbuilt Trailers",
+      "slug": "betterbuilt-trailers"
+    },
+    {
+      "id": 13480,
+      "name": "SNIDERBUILT TRAILERS",
+      "slug": "sniderbuilt-trailers"
+    },
+    {
+      "id": 14938,
+      "name": "HallBuilt Trailers",
+      "slug": "hallbuilt-trailers"
+    },
+    {
+      "id": 17408,
+      "name": "L&F CUSTOM BUILT TRAILERS",
+      "slug": "l-f-custom-built-trailers"
+    },
+    {
+      "id": 18439,
+      "name": "BETTER BUILT TRAILERS",
+      "slug": "better-built-trailers"
+    },
+    {
+      "id": 18656,
+      "name": "FOX BETTER BUILT TRAILERS",
+      "slug": "fox-better-built-trailers"
+    },
+    {
+      "id": 20368,
+      "name": "Smitty-Built Trailers",
+      "slug": "smitty-built-trailers"
+    },
+    {
+      "id": 22747,
+      "name": "Miller Built Trailers",
+      "slug": "miller-built-trailers"
+    },
+    {
+      "id": 23648,
+      "name": "Valley Trailer Mfg. Custom Built Trailers",
+      "slug": "valley-trailer-mfg-custom-built-trailers"
+    },
+    {
+      "id": 23871,
+      "name": "Weber Built Trailer",
+      "slug": "weber-built-trailer"
+    },
+    {
+      "id": 28803,
+      "name": "SLOANEBUILT TRAILERS",
+      "slug": "sloanebuilt-trailers"
+    },
+    {
+      "id": 29457,
+      "name": "U.S. BUILT TRAILERS",
+      "slug": "u-s-built-trailers"
+    },
+    {
+      "id": 31121,
+      "name": "COWELL BUILT TRAILERS",
+      "slug": "cowell-built-trailers"
+    },
+    {
+      "id": 31670,
+      "name": "Best Built Trailers",
+      "slug": "best-built-trailers"
+    },
+    {
+      "id": 33247,
+      "name": "Built Trailers",
+      "slug": "built-trailers"
+    },
+    {
+      "id": 35210,
+      "name": "Bama Built Trailers",
+      "slug": "bama-built-trailers"
+    },
+    {
+      "id": 36087,
+      "name": "RockBuilt Trailers",
+      "slug": "rockbuilt-trailers"
+    }
+  ]
+}

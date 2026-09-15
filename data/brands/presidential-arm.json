@@ -1,0 +1,13 @@
+{
+  "id": 5880,
+  "name": "PRESIDENTIAL ARM",
+  "slug": "presidential-arm",
+  "logo": "logos/presidential-arm.svg",
+  "models": [
+    {
+      "id": 15326,
+      "name": "Silvercrest Industries",
+      "slug": "silvercrest-industries"
+    }
+  ]
+}

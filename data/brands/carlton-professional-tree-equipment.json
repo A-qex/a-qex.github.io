@@ -1,0 +1,133 @@
+{
+  "id": 1295,
+  "name": "CARLTON PROFESSIONAL TREE EQUIPMENT",
+  "slug": "carlton-professional-tree-equipment",
+  "logo": "logos/carlton-professional-tree-equipment.svg",
+  "models": [
+    {
+      "id": 4627,
+      "name": "2300",
+      "slug": "2300"
+    },
+    {
+      "id": 4628,
+      "name": "SP4012",
+      "slug": "sp4012"
+    },
+    {
+      "id": 4629,
+      "name": "3500",
+      "slug": "3500"
+    },
+    {
+      "id": 4630,
+      "name": "4400",
+      "slug": "4400"
+    },
+    {
+      "id": 4631,
+      "name": "5500",
+      "slug": "5500"
+    },
+    {
+      "id": 4635,
+      "name": "7500",
+      "slug": "7500"
+    },
+    {
+      "id": 4636,
+      "name": "Hurricane",
+      "slug": "hurricane"
+    },
+    {
+      "id": 4637,
+      "name": "3500-4",
+      "slug": "3500-4"
+    },
+    {
+      "id": 4638,
+      "name": "SP7015",
+      "slug": "sp7015"
+    },
+    {
+      "id": 4639,
+      "name": "2700",
+      "slug": "2700"
+    },
+    {
+      "id": 4640,
+      "name": "SP2000",
+      "slug": "sp2000"
+    },
+    {
+      "id": 4641,
+      "name": "900-H",
+      "slug": "900-h"
+    },
+    {
+      "id": 4642,
+      "name": "Shear",
+      "slug": "shear"
+    },
+    {
+      "id": 4643,
+      "name": "6'' Chipper",
+      "slug": "6-chipper"
+    },
+    {
+      "id": 4644,
+      "name": "12'' Chipper",
+      "slug": "12-chipper"
+    },
+    {
+      "id": 4647,
+      "name": "9'' Chipper",
+      "slug": "9-chipper"
+    },
+    {
+      "id": 4648,
+      "name": "18'' Chipper",
+      "slug": "18-chipper"
+    },
+    {
+      "id": 4649,
+      "name": "SP7015TRX",
+      "slug": "sp7015trx"
+    },
+    {
+      "id": 4650,
+      "name": "SP8018TRX",
+      "slug": "sp8018trx"
+    },
+    {
+      "id": 4651,
+      "name": "HydroTRX",
+      "slug": "hydrotrx"
+    },
+    {
+      "id": 4659,
+      "name": "3700",
+      "slug": "3700"
+    },
+    {
+      "id": 16197,
+      "name": "2400-4",
+      "slug": "2400-4"
+    },
+    {
+      "id": 16198,
+      "name": "2500-4",
+      "slug": "2500-4"
+    },
+    {
+      "id": 16199,
+      "name": "6500",
+      "slug": "6500"
+    },
+    {
+      "id": 16200,
+      "name": "4400-4",
+      "slug": "4400-4"
+    }
+  ]
+}

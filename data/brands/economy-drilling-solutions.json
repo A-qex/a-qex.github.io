@@ -1,0 +1,13 @@
+{
+  "id": 4788,
+  "name": "ECONOMY DRILLING SOLUTIONS",
+  "slug": "economy-drilling-solutions",
+  "logo": "logos/economy-drilling-solutions.svg",
+  "models": [
+    {
+      "id": 10562,
+      "name": "Economy Drilling Solutions",
+      "slug": "economy-drilling-solutions"
+    }
+  ]
+}

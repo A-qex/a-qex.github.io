@@ -1,0 +1,13 @@
+{
+  "id": 10011,
+  "name": "BRAD'S WELDING SHOP, LLC",
+  "slug": "brad-s-welding-shop-llc",
+  "logo": "logos/brad-s-welding-shop-llc.svg",
+  "models": [
+    {
+      "id": 25865,
+      "name": "Brad's Welding Shop, LLC",
+      "slug": "brad-s-welding-shop-llc"
+    }
+  ]
+}

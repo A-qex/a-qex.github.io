@@ -1,0 +1,13 @@
+{
+  "id": 10218,
+  "name": "SJT TRAILERS",
+  "slug": "sjt-trailers",
+  "logo": "logos/sjt-trailers.svg",
+  "models": [
+    {
+      "id": 26754,
+      "name": "SJT Trailers",
+      "slug": "sjt-trailers"
+    }
+  ]
+}

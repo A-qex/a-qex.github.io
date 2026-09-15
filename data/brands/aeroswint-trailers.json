@@ -1,0 +1,13 @@
+{
+  "id": 8899,
+  "name": "AEROSWINT TRAILERS",
+  "slug": "aeroswint-trailers",
+  "logo": "logos/aeroswint-trailers.svg",
+  "models": [
+    {
+      "id": 23006,
+      "name": "Aeroswint Trailers",
+      "slug": "aeroswint-trailers"
+    }
+  ]
+}

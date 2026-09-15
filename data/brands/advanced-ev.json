@@ -1,0 +1,43 @@
+{
+  "id": 10155,
+  "name": "ADVANCED EV",
+  "slug": "advanced-ev",
+  "logo": "logos/advanced-ev.svg",
+  "models": [
+    {
+      "id": 26255,
+      "name": "Low Speed Cargo",
+      "slug": "low-speed-cargo"
+    },
+    {
+      "id": 26645,
+      "name": "Low Speed Car",
+      "slug": "low-speed-car"
+    },
+    {
+      "id": 26646,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 26647,
+      "name": "Golf Cargo",
+      "slug": "golf-cargo"
+    },
+    {
+      "id": 26648,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 33852,
+      "name": "Advent",
+      "slug": "advent"
+    },
+    {
+      "id": 33853,
+      "name": "Advent HD",
+      "slug": "advent-hd"
+    }
+  ]
+}

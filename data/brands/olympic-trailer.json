@@ -1,0 +1,23 @@
+{
+  "id": 2402,
+  "name": "OLYMPIC TRAILER",
+  "slug": "olympic-trailer",
+  "logo": "logos/olympic-trailer.svg",
+  "models": [
+    {
+      "id": 6184,
+      "name": "Olympic Trailers",
+      "slug": "olympic-trailers"
+    },
+    {
+      "id": 20373,
+      "name": "Olympic Trailers Inc",
+      "slug": "olympic-trailers-inc"
+    },
+    {
+      "id": 27055,
+      "name": "Olympic Trailer MFG",
+      "slug": "olympic-trailer-mfg"
+    }
+  ]
+}

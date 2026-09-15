@@ -1,0 +1,13 @@
+{
+  "id": 9892,
+  "name": "ROSENBAUER NEBRASKA",
+  "slug": "rosenbauer-nebraska",
+  "logo": "logos/rosenbauer-nebraska.svg",
+  "models": [
+    {
+      "id": 25421,
+      "name": "Rosenbauer Nebraska",
+      "slug": "rosenbauer-nebraska"
+    }
+  ]
+}

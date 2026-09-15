@@ -1,0 +1,13 @@
+{
+  "id": 13525,
+  "name": "TIPSY TRASH TRAILERS",
+  "slug": "tipsy-trash-trailers",
+  "logo": "logos/tipsy-trash-trailers.svg",
+  "models": [
+    {
+      "id": 36041,
+      "name": "TIPSY TRASH TRAILERS",
+      "slug": "tipsy-trash-trailers"
+    }
+  ]
+}

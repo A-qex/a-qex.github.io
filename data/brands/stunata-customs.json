@@ -1,0 +1,13 @@
+{
+  "id": 3040,
+  "name": "STUNATA CUSTOMS",
+  "slug": "stunata-customs",
+  "logo": "logos/stunata-customs.svg",
+  "models": [
+    {
+      "id": 7062,
+      "name": "Stunata Customs",
+      "slug": "stunata-customs"
+    }
+  ]
+}

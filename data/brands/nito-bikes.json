@@ -1,0 +1,13 @@
+{
+  "id": 11644,
+  "name": "NITO BIKES",
+  "slug": "nito-bikes",
+  "logo": "logos/nito-bikes.svg",
+  "models": [
+    {
+      "id": 30159,
+      "name": "NES",
+      "slug": "nes"
+    }
+  ]
+}

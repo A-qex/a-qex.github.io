@@ -1,0 +1,13 @@
+{
+  "id": 12458,
+  "name": "TRIPLE C MANUFACTURING",
+  "slug": "triple-c-manufacturing",
+  "logo": "logos/triple-c-manufacturing.svg",
+  "models": [
+    {
+      "id": 32447,
+      "name": "Triple C Manufacturing",
+      "slug": "triple-c-manufacturing"
+    }
+  ]
+}

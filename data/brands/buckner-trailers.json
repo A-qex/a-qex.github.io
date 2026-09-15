@@ -1,0 +1,13 @@
+{
+  "id": 1088,
+  "name": "BUCKNER TRAILERS",
+  "slug": "buckner-trailers",
+  "logo": "logos/buckner-trailers.svg",
+  "models": [
+    {
+      "id": 4478,
+      "name": "Buckner Trailers",
+      "slug": "buckner-trailers"
+    }
+  ]
+}

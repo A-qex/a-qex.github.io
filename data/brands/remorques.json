@@ -1,0 +1,33 @@
+{
+  "id": 8112,
+  "name": "REMORQUES",
+  "slug": "remorques",
+  "logo": "logos/remorques.svg",
+  "models": [
+    {
+      "id": 21647,
+      "name": "Remorques JMS Inc Trailer",
+      "slug": "remorques-jms-inc-trailer"
+    },
+    {
+      "id": 22346,
+      "name": "Les Remorques Laroche",
+      "slug": "les-remorques-laroche"
+    },
+    {
+      "id": 22420,
+      "name": "Remorques Action Air Trailers International Inc.",
+      "slug": "remorques-action-air-trailers-international-inc"
+    },
+    {
+      "id": 29527,
+      "name": "Remorques Savage",
+      "slug": "remorques-savage"
+    },
+    {
+      "id": 36461,
+      "name": "Remorques Packet Inc.",
+      "slug": "remorques-packet-inc"
+    }
+  ]
+}

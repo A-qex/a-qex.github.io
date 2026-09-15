@@ -1,0 +1,13 @@
+{
+  "id": 7505,
+  "name": "RAPID TOOL & EQUIPMENT",
+  "slug": "rapid-tool-equipment",
+  "logo": "logos/rapid-tool-equipment.svg",
+  "models": [
+    {
+      "id": 20370,
+      "name": "Rapid Tool & Equipment",
+      "slug": "rapid-tool-equipment"
+    }
+  ]
+}

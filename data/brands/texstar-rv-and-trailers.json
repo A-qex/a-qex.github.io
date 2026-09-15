@@ -1,0 +1,13 @@
+{
+  "id": 3306,
+  "name": "TEXSTAR RV AND TRAILERS",
+  "slug": "texstar-rv-and-trailers",
+  "logo": "logos/texstar-rv-and-trailers.svg",
+  "models": [
+    {
+      "id": 7456,
+      "name": "Texstar RV and Trailers",
+      "slug": "texstar-rv-and-trailers"
+    }
+  ]
+}

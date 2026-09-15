@@ -1,0 +1,18 @@
+{
+  "id": 5466,
+  "name": "SOUTHERN CARTZ",
+  "slug": "southern-cartz",
+  "logo": "logos/southern-cartz.svg",
+  "models": [
+    {
+      "id": 14197,
+      "name": "Top Speed Over 25",
+      "slug": "top-speed-over-25"
+    },
+    {
+      "id": 14198,
+      "name": "Southern Cartz",
+      "slug": "southern-cartz"
+    }
+  ]
+}

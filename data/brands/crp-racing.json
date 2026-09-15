@@ -1,0 +1,13 @@
+{
+  "id": 902,
+  "name": "CRP RACING",
+  "slug": "crp-racing",
+  "logo": "logos/crp-racing.svg",
+  "models": [
+    {
+      "id": 5927,
+      "name": "CRP RACING",
+      "slug": "crp-racing"
+    }
+  ]
+}

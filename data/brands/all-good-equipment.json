@@ -1,0 +1,13 @@
+{
+  "id": 12147,
+  "name": "ALL GOOD EQUIPMENT",
+  "slug": "all-good-equipment",
+  "logo": "logos/all-good-equipment.svg",
+  "models": [
+    {
+      "id": 31562,
+      "name": "ALL GOOD EQUIPMENT",
+      "slug": "all-good-equipment"
+    }
+  ]
+}

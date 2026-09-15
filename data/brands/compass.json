@@ -1,0 +1,28 @@
+{
+  "id": 13288,
+  "name": "COMPASS",
+  "slug": "compass",
+  "logo": "logos/compass.svg",
+  "models": [
+    {
+      "id": 5326,
+      "name": "COMPASS NORTH",
+      "slug": "compass-north"
+    },
+    {
+      "id": 30033,
+      "name": "Compass Trailers",
+      "slug": "compass-trailers"
+    },
+    {
+      "id": 30232,
+      "name": "Compass Point Trailers",
+      "slug": "compass-point-trailers"
+    },
+    {
+      "id": 35251,
+      "name": "Compass",
+      "slug": "compass"
+    }
+  ]
+}

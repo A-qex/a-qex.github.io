@@ -1,0 +1,13 @@
+{
+  "id": 8333,
+  "name": "BAR T Z UNLIMITED",
+  "slug": "bar-t-z-unlimited",
+  "logo": "logos/bar-t-z-unlimited.svg",
+  "models": [
+    {
+      "id": 22157,
+      "name": "Bar T Z Unlimited",
+      "slug": "bar-t-z-unlimited"
+    }
+  ]
+}

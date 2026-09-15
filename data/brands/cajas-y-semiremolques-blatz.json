@@ -1,0 +1,13 @@
+{
+  "id": 1906,
+  "name": "CAJAS Y SEMIREMOLQUES BLATZ",
+  "slug": "cajas-y-semiremolques-blatz",
+  "logo": "logos/cajas-y-semiremolques-blatz.svg",
+  "models": [
+    {
+      "id": 5437,
+      "name": "Cajas y Semiremolques Blatz",
+      "slug": "cajas-y-semiremolques-blatz"
+    }
+  ]
+}

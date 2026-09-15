@@ -1,0 +1,13 @@
+{
+  "id": 7405,
+  "name": "RAMIREZ",
+  "slug": "ramirez",
+  "logo": "logos/ramirez.svg",
+  "models": [
+    {
+      "id": 19779,
+      "name": "Ramirez Trailer",
+      "slug": "ramirez-trailer"
+    }
+  ]
+}

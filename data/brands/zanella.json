@@ -1,0 +1,13 @@
+{
+  "id": 9391,
+  "name": "ZANELLA",
+  "slug": "zanella",
+  "logo": "logos/zanella.svg",
+  "models": [
+    {
+      "id": 23654,
+      "name": "Due",
+      "slug": "due"
+    }
+  ]
+}

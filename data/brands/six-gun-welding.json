@@ -1,0 +1,13 @@
+{
+  "id": 3681,
+  "name": "SIX GUN WELDING",
+  "slug": "six-gun-welding",
+  "logo": "logos/six-gun-welding.svg",
+  "models": [
+    {
+      "id": 8090,
+      "name": "SIX GUN WELDING",
+      "slug": "six-gun-welding"
+    }
+  ]
+}

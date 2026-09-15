@@ -1,0 +1,73 @@
+{
+  "id": 457,
+  "name": "ACG",
+  "slug": "acg",
+  "logo": "logos/acg.svg",
+  "models": [
+    {
+      "id": 1770,
+      "name": "Golf Cart",
+      "slug": "golf-cart"
+    },
+    {
+      "id": 1771,
+      "name": "Low Speed Vehicle (LSV)",
+      "slug": "low-speed-vehicle-lsv"
+    },
+    {
+      "id": 5055,
+      "name": "Passenger Car",
+      "slug": "passenger-car"
+    },
+    {
+      "id": 5056,
+      "name": "Bremach",
+      "slug": "bremach"
+    },
+    {
+      "id": 10384,
+      "name": "MOKE",
+      "slug": "moke"
+    },
+    {
+      "id": 10385,
+      "name": "39 Roadster",
+      "slug": "39-roadster"
+    },
+    {
+      "id": 10386,
+      "name": "California Roadster",
+      "slug": "california-roadster"
+    },
+    {
+      "id": 10387,
+      "name": "T-Sport",
+      "slug": "t-sport"
+    },
+    {
+      "id": 10388,
+      "name": "Hummer H3",
+      "slug": "hummer-h3"
+    },
+    {
+      "id": 10389,
+      "name": "Escalade",
+      "slug": "escalade"
+    },
+    {
+      "id": 10390,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 26538,
+      "name": "Full Function Vehicle (FFV)",
+      "slug": "full-function-vehicle-ffv"
+    },
+    {
+      "id": 26539,
+      "name": "Medium Speed Vehicle (MSV)",
+      "slug": "medium-speed-vehicle-msv"
+    }
+  ]
+}

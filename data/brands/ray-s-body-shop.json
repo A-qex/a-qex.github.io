@@ -1,0 +1,13 @@
+{
+  "id": 2901,
+  "name": "RAY'S BODY SHOP",
+  "slug": "ray-s-body-shop",
+  "logo": "logos/ray-s-body-shop.svg",
+  "models": [
+    {
+      "id": 6854,
+      "name": "Ray's Body Shop",
+      "slug": "ray-s-body-shop"
+    }
+  ]
+}

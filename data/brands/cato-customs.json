@@ -1,0 +1,13 @@
+{
+  "id": 8543,
+  "name": "CATO CUSTOMS",
+  "slug": "cato-customs",
+  "logo": "logos/cato-customs.svg",
+  "models": [
+    {
+      "id": 22504,
+      "name": "Cato Customs",
+      "slug": "cato-customs"
+    }
+  ]
+}

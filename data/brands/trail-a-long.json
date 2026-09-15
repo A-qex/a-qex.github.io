@@ -1,0 +1,13 @@
+{
+  "id": 8694,
+  "name": "TRAIL-A-LONG",
+  "slug": "trail-a-long",
+  "logo": "logos/trail-a-long.svg",
+  "models": [
+    {
+      "id": 22752,
+      "name": "Trail-A-Long",
+      "slug": "trail-a-long"
+    }
+  ]
+}

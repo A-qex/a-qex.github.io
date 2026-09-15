@@ -1,0 +1,13 @@
+{
+  "id": 9893,
+  "name": "ROSENBAUER ARFF",
+  "slug": "rosenbauer-arff",
+  "logo": "logos/rosenbauer-arff.svg",
+  "models": [
+    {
+      "id": 25422,
+      "name": "Rosenbauer Arff",
+      "slug": "rosenbauer-arff"
+    }
+  ]
+}

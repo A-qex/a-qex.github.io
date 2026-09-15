@@ -1,0 +1,13 @@
+{
+  "id": 1003,
+  "name": "EVACO ACQUISITION",
+  "slug": "evaco-acquisition",
+  "logo": "logos/evaco-acquisition.svg",
+  "models": [
+    {
+      "id": 4232,
+      "name": "Evaco Acquisition",
+      "slug": "evaco-acquisition"
+    }
+  ]
+}

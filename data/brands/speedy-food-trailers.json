@@ -1,0 +1,13 @@
+{
+  "id": 13783,
+  "name": "SPEEDY FOOD TRAILERS",
+  "slug": "speedy-food-trailers",
+  "logo": "logos/speedy-food-trailers.svg",
+  "models": [
+    {
+      "id": 36945,
+      "name": "Speedy Food Trailers",
+      "slug": "speedy-food-trailers"
+    }
+  ]
+}

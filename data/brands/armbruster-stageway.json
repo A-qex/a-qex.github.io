@@ -1,0 +1,88 @@
+{
+  "id": 5367,
+  "name": "ARMBRUSTER STAGEWAY",
+  "slug": "armbruster-stageway",
+  "logo": "logos/armbruster-stageway.svg",
+  "models": [
+    {
+      "id": 13765,
+      "name": "Cadillac Funeral Car",
+      "slug": "cadillac-funeral-car"
+    },
+    {
+      "id": 13766,
+      "name": "Cadillac First Call",
+      "slug": "cadillac-first-call"
+    },
+    {
+      "id": 13767,
+      "name": "Cadillac Limousine",
+      "slug": "cadillac-limousine"
+    },
+    {
+      "id": 13768,
+      "name": "Cadillac Ski Cruiser",
+      "slug": "cadillac-ski-cruiser"
+    },
+    {
+      "id": 13769,
+      "name": "Buick Funeral Car",
+      "slug": "buick-funeral-car"
+    },
+    {
+      "id": 13770,
+      "name": "Buick First Call",
+      "slug": "buick-first-call"
+    },
+    {
+      "id": 13771,
+      "name": "Buick Limousine",
+      "slug": "buick-limousine"
+    },
+    {
+      "id": 13772,
+      "name": "Buick Ski Cruiser",
+      "slug": "buick-ski-cruiser"
+    },
+    {
+      "id": 13775,
+      "name": "Mercedes Limousine",
+      "slug": "mercedes-limousine"
+    },
+    {
+      "id": 13778,
+      "name": "Mercedes Ski Cruiser",
+      "slug": "mercedes-ski-cruiser"
+    },
+    {
+      "id": 13779,
+      "name": "Mercedes Funeral Car",
+      "slug": "mercedes-funeral-car"
+    },
+    {
+      "id": 13780,
+      "name": "Mercedes First Call",
+      "slug": "mercedes-first-call"
+    },
+    {
+      "id": 13781,
+      "name": "Lincoln Ski Cruiser",
+      "slug": "lincoln-ski-cruiser"
+    },
+    {
+      "id": 13782,
+      "name": "Lincoln Funeral Car",
+      "slug": "lincoln-funeral-car"
+    },
+    {
+      "id": 13783,
+      "name": "Lincoln First Call",
+      "slug": "lincoln-first-call"
+    },
+    {
+      "id": 13784,
+      "name": "Lincoln Limousine",
+      "slug": "lincoln-limousine"
+    }
+  ]
+}

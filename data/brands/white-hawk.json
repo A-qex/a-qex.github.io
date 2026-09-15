@@ -1,0 +1,58 @@
+{
+  "id": 11669,
+  "name": "WHITE HAWK",
+  "slug": "white-hawk",
+  "logo": "logos/white-hawk.svg",
+  "models": [
+    {
+      "id": 30976,
+      "name": "29BH",
+      "slug": "29bh"
+    },
+    {
+      "id": 30977,
+      "name": "32BH",
+      "slug": "32bh"
+    },
+    {
+      "id": 30978,
+      "name": "24MRB",
+      "slug": "24mrb"
+    },
+    {
+      "id": 30979,
+      "name": "26FK",
+      "slug": "26fk"
+    },
+    {
+      "id": 30980,
+      "name": "27RK",
+      "slug": "27rk"
+    },
+    {
+      "id": 30981,
+      "name": "27RB",
+      "slug": "27rb"
+    },
+    {
+      "id": 30982,
+      "name": "25MBH",
+      "slug": "25mbh"
+    },
+    {
+      "id": 30983,
+      "name": "29RL",
+      "slug": "29rl"
+    },
+    {
+      "id": 30984,
+      "name": "32RL",
+      "slug": "32rl"
+    },
+    {
+      "id": 30985,
+      "name": "32QBH",
+      "slug": "32qbh"
+    }
+  ]
+}

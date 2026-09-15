@@ -1,0 +1,13 @@
+{
+  "id": 12751,
+  "name": "PG TRAILERS",
+  "slug": "pg-trailers",
+  "logo": "logos/pg-trailers.svg",
+  "models": [
+    {
+      "id": 33580,
+      "name": "PG Trailers",
+      "slug": "pg-trailers"
+    }
+  ]
+}

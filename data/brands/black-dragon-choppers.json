@@ -1,0 +1,13 @@
+{
+  "id": 1279,
+  "name": "BLACK DRAGON CHOPPERS",
+  "slug": "black-dragon-choppers",
+  "logo": "logos/black-dragon-choppers.svg",
+  "models": [
+    {
+      "id": 26719,
+      "name": "Black Dragon Choppers",
+      "slug": "black-dragon-choppers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2874,
+  "name": "RAT KING KUSTOMZ TRAILER",
+  "slug": "rat-king-kustomz-trailer",
+  "logo": "logos/rat-king-kustomz-trailer.svg",
+  "models": [
+    {
+      "id": 6818,
+      "name": "Rat King Kustomz Trailer",
+      "slug": "rat-king-kustomz-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14007,
+  "name": "BOCA EV",
+  "slug": "boca-ev",
+  "logo": "logos/boca-ev.svg",
+  "models": [
+    {
+      "id": 37599,
+      "name": "Boca EV",
+      "slug": "boca-ev"
+    }
+  ]
+}

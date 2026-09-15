@@ -1,0 +1,13 @@
+{
+  "id": 11420,
+  "name": "WELDCO MFG",
+  "slug": "weldco-mfg",
+  "logo": "logos/weldco-mfg.svg",
+  "models": [
+    {
+      "id": 29551,
+      "name": "WELDCO MFG",
+      "slug": "weldco-mfg"
+    }
+  ]
+}

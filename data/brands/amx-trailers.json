@@ -1,0 +1,13 @@
+{
+  "id": 14219,
+  "name": "AMX TRAILERS",
+  "slug": "amx-trailers",
+  "logo": "logos/amx-trailers.svg",
+  "models": [
+    {
+      "id": 38519,
+      "name": "AMX Trailers",
+      "slug": "amx-trailers"
+    }
+  ]
+}

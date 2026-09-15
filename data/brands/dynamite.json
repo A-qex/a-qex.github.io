@@ -1,0 +1,18 @@
+{
+  "id": 10986,
+  "name": "DYNAMITE",
+  "slug": "dynamite",
+  "logo": "logos/dynamite.svg",
+  "models": [
+    {
+      "id": 28745,
+      "name": "DYNAMITE",
+      "slug": "dynamite"
+    },
+    {
+      "id": 37402,
+      "name": "DYNAMITE MANUFACTURING",
+      "slug": "dynamite-manufacturing"
+    }
+  ]
+}

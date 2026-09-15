@@ -1,0 +1,13 @@
+{
+  "id": 662,
+  "name": "CYTEC TRAILERS",
+  "slug": "cytec-trailers",
+  "logo": "logos/cytec-trailers.svg",
+  "models": [
+    {
+      "id": 3737,
+      "name": "Cytec Trailers",
+      "slug": "cytec-trailers"
+    }
+  ]
+}

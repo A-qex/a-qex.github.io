@@ -1,0 +1,13 @@
+{
+  "id": 10486,
+  "name": "BERNIER TRAILER",
+  "slug": "bernier-trailer",
+  "logo": "logos/bernier-trailer.svg",
+  "models": [
+    {
+      "id": 27603,
+      "name": "Bernier Trailer",
+      "slug": "bernier-trailer"
+    }
+  ]
+}

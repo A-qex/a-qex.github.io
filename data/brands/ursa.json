@@ -1,0 +1,13 @@
+{
+  "id": 10897,
+  "name": "URSA",
+  "slug": "ursa",
+  "logo": "logos/ursa.svg",
+  "models": [
+    {
+      "id": 28491,
+      "name": "URSA",
+      "slug": "ursa"
+    }
+  ]
+}

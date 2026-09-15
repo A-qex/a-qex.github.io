@@ -1,0 +1,13 @@
+{
+  "id": 8704,
+  "name": "TRIPLE J ENTERPRISES",
+  "slug": "triple-j-enterprises",
+  "logo": "logos/triple-j-enterprises.svg",
+  "models": [
+    {
+      "id": 22767,
+      "name": "Triple J Enterprises",
+      "slug": "triple-j-enterprises"
+    }
+  ]
+}

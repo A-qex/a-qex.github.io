@@ -1,0 +1,18 @@
+{
+  "id": 13531,
+  "name": "NICHOLS",
+  "slug": "nichols",
+  "logo": "logos/nichols.svg",
+  "models": [
+    {
+      "id": 6090,
+      "name": "NICHOLSON MANUFACTURING, INC.",
+      "slug": "nicholson-manufacturing-inc"
+    },
+    {
+      "id": 36054,
+      "name": "Nichols",
+      "slug": "nichols"
+    }
+  ]
+}

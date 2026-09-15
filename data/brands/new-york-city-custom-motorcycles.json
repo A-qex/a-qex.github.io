@@ -1,0 +1,13 @@
+{
+  "id": 5213,
+  "name": "NEW YORK CITY CUSTOM MOTORCYCLES",
+  "slug": "new-york-city-custom-motorcycles",
+  "logo": "logos/new-york-city-custom-motorcycles.svg",
+  "models": [
+    {
+      "id": 6007,
+      "name": "NEW YORK CITY CUSTOM MOTORCYCLES INC. dba NYC CHOPPERS",
+      "slug": "new-york-city-custom-motorcycles-inc-dba-nyc-choppers"
+    }
+  ]
+}

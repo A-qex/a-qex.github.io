@@ -1,0 +1,38 @@
+{
+  "id": 4697,
+  "name": "CARTS UNLIMITED",
+  "slug": "carts-unlimited",
+  "logo": "logos/carts-unlimited.svg",
+  "models": [
+    {
+      "id": 9962,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 26765,
+      "name": "Luxury Edition",
+      "slug": "luxury-edition"
+    },
+    {
+      "id": 26766,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 26767,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 32248,
+      "name": "Food Carts Unlimited",
+      "slug": "food-carts-unlimited"
+    },
+    {
+      "id": 37863,
+      "name": "Carts Unlimited",
+      "slug": "carts-unlimited"
+    }
+  ]
+}

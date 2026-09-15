@@ -1,0 +1,58 @@
+{
+  "id": 13431,
+  "name": "YUEBEN",
+  "slug": "yueben",
+  "logo": "logos/yueben.svg",
+  "models": [
+    {
+      "id": 35583,
+      "name": "H2",
+      "slug": "h2"
+    },
+    {
+      "id": 35591,
+      "name": "H3",
+      "slug": "h3"
+    },
+    {
+      "id": 35599,
+      "name": "Zorex",
+      "slug": "zorex"
+    },
+    {
+      "id": 35607,
+      "name": "PA6",
+      "slug": "pa6"
+    },
+    {
+      "id": 35615,
+      "name": "Plus",
+      "slug": "plus"
+    },
+    {
+      "id": 35623,
+      "name": "G500",
+      "slug": "g500"
+    },
+    {
+      "id": 35631,
+      "name": "G300",
+      "slug": "g300"
+    },
+    {
+      "id": 35639,
+      "name": "Stage",
+      "slug": "stage"
+    },
+    {
+      "id": 35647,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 35655,
+      "name": "Votex",
+      "slug": "votex"
+    }
+  ]
+}

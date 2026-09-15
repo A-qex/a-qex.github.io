@@ -1,0 +1,13 @@
+{
+  "id": 962,
+  "name": "DREAM COACH TRAILERS",
+  "slug": "dream-coach-trailers",
+  "logo": "logos/dream-coach-trailers.svg",
+  "models": [
+    {
+      "id": 5620,
+      "name": "Dream Coach Trailers",
+      "slug": "dream-coach-trailers"
+    }
+  ]
+}

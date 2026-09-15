@@ -1,0 +1,13 @@
+{
+  "id": 8711,
+  "name": "COASTAL TRAILERS",
+  "slug": "coastal-trailers",
+  "logo": "logos/coastal-trailers.svg",
+  "models": [
+    {
+      "id": 22775,
+      "name": "Coastal Trailers",
+      "slug": "coastal-trailers"
+    }
+  ]
+}

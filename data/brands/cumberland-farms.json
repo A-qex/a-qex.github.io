@@ -1,0 +1,13 @@
+{
+  "id": 6031,
+  "name": "CUMBERLAND FARMS",
+  "slug": "cumberland-farms",
+  "logo": "logos/cumberland-farms.svg",
+  "models": [
+    {
+      "id": 15805,
+      "name": "Cumberland Farms",
+      "slug": "cumberland-farms"
+    }
+  ]
+}

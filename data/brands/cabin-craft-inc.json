@@ -1,0 +1,13 @@
+{
+  "id": 8029,
+  "name": "CABIN CRAFT INC",
+  "slug": "cabin-craft-inc",
+  "logo": "logos/cabin-craft-inc.svg",
+  "models": [
+    {
+      "id": 21484,
+      "name": "Recreational Vehicle",
+      "slug": "recreational-vehicle"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4005,
+  "name": "CENTURION",
+  "slug": "centurion",
+  "logo": "logos/centurion.svg",
+  "models": [
+    {
+      "id": 8662,
+      "name": "CENTURION",
+      "slug": "centurion"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 10775,
+  "name": "ALL CUSTOM",
+  "slug": "all-custom",
+  "logo": "logos/all-custom.svg",
+  "models": [
+    {
+      "id": 4787,
+      "name": "All Custom Fabrications",
+      "slug": "all-custom-fabrications"
+    },
+    {
+      "id": 27361,
+      "name": "Joe Marshall Customs",
+      "slug": "joe-marshall-customs"
+    },
+    {
+      "id": 28266,
+      "name": "ALL CUSTOM",
+      "slug": "all-custom"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9213,
+  "name": "BEAN TRAILER",
+  "slug": "bean-trailer",
+  "logo": "logos/bean-trailer.svg",
+  "models": [
+    {
+      "id": 23448,
+      "name": "Bean Trailer",
+      "slug": "bean-trailer"
+    }
+  ]
+}

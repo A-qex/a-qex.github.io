@@ -1,0 +1,13 @@
+{
+  "id": 787,
+  "name": "ADRIAN HOMES",
+  "slug": "adrian-homes",
+  "logo": "logos/adrian-homes.svg",
+  "models": [
+    {
+      "id": 3954,
+      "name": "Adrian Homes",
+      "slug": "adrian-homes"
+    }
+  ]
+}

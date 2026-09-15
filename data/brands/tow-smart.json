@@ -1,0 +1,13 @@
+{
+  "id": 13590,
+  "name": "TOW SMART",
+  "slug": "tow-smart",
+  "logo": "logos/tow-smart.svg",
+  "models": [
+    {
+      "id": 36148,
+      "name": "Tow Smart",
+      "slug": "tow-smart"
+    }
+  ]
+}

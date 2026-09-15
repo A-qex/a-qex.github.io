@@ -1,0 +1,13 @@
+{
+  "id": 1251,
+  "name": "CRYSTAL WELDING",
+  "slug": "crystal-welding",
+  "logo": "logos/crystal-welding.svg",
+  "models": [
+    {
+      "id": 5639,
+      "name": "Crystal Welding",
+      "slug": "crystal-welding"
+    }
+  ]
+}

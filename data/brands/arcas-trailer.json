@@ -1,0 +1,13 @@
+{
+  "id": 12702,
+  "name": "ARCAS TRAILER",
+  "slug": "arcas-trailer",
+  "logo": "logos/arcas-trailer.svg",
+  "models": [
+    {
+      "id": 33274,
+      "name": "ARCAS TRAILER",
+      "slug": "arcas-trailer"
+    }
+  ]
+}

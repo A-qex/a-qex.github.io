@@ -1,0 +1,13 @@
+{
+  "id": 2486,
+  "name": "OLD GLORY TRAILERS",
+  "slug": "old-glory-trailers",
+  "logo": "logos/old-glory-trailers.svg",
+  "models": [
+    {
+      "id": 6307,
+      "name": "Old Glory Trailer",
+      "slug": "old-glory-trailer"
+    }
+  ]
+}

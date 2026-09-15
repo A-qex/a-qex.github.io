@@ -1,0 +1,13 @@
+{
+  "id": 889,
+  "name": "CARGO TRAILER SALES",
+  "slug": "cargo-trailer-sales",
+  "logo": "logos/cargo-trailer-sales.svg",
+  "models": [
+    {
+      "id": 4064,
+      "name": "Cargo Trailer Sales",
+      "slug": "cargo-trailer-sales"
+    }
+  ]
+}

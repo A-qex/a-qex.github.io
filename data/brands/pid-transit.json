@@ -1,0 +1,13 @@
+{
+  "id": 7472,
+  "name": "PID TRANSIT",
+  "slug": "pid-transit",
+  "logo": "logos/pid-transit.svg",
+  "models": [
+    {
+      "id": 20287,
+      "name": "PID Transit",
+      "slug": "pid-transit"
+    }
+  ]
+}

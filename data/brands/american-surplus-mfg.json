@@ -1,0 +1,13 @@
+{
+  "id": 740,
+  "name": "AMERICAN SURPLUS & MFG",
+  "slug": "american-surplus-mfg",
+  "logo": "logos/american-surplus-mfg.svg",
+  "models": [
+    {
+      "id": 3882,
+      "name": "American Surplus & MFG",
+      "slug": "american-surplus-mfg"
+    }
+  ]
+}

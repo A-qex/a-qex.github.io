@@ -1,0 +1,13 @@
+{
+  "id": 6754,
+  "name": "AUTO-MANIA",
+  "slug": "auto-mania",
+  "logo": "logos/auto-mania.svg",
+  "models": [
+    {
+      "id": 18172,
+      "name": "AUTO-MANIA",
+      "slug": "auto-mania"
+    }
+  ]
+}

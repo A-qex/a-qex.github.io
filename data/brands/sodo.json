@@ -1,0 +1,68 @@
+{
+  "id": 12270,
+  "name": "SODO",
+  "slug": "sodo",
+  "logo": "logos/sodo.svg",
+  "models": [
+    {
+      "id": 31978,
+      "name": "EA",
+      "slug": "ea"
+    },
+    {
+      "id": 31980,
+      "name": "EB",
+      "slug": "eb"
+    },
+    {
+      "id": 31982,
+      "name": "EC",
+      "slug": "ec"
+    },
+    {
+      "id": 31984,
+      "name": "ED",
+      "slug": "ed"
+    },
+    {
+      "id": 31986,
+      "name": "EE",
+      "slug": "ee"
+    },
+    {
+      "id": 31988,
+      "name": "EF",
+      "slug": "ef"
+    },
+    {
+      "id": 31990,
+      "name": "EG",
+      "slug": "eg"
+    },
+    {
+      "id": 31992,
+      "name": "EH",
+      "slug": "eh"
+    },
+    {
+      "id": 31994,
+      "name": "EP",
+      "slug": "ep"
+    },
+    {
+      "id": 31996,
+      "name": "EM",
+      "slug": "em"
+    },
+    {
+      "id": 31998,
+      "name": "EL",
+      "slug": "el"
+    },
+    {
+      "id": 32000,
+      "name": "ET",
+      "slug": "et"
+    }
+  ]
+}

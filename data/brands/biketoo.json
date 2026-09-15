@@ -1,0 +1,13 @@
+{
+  "id": 1169,
+  "name": "BIKETOO",
+  "slug": "biketoo",
+  "logo": "logos/biketoo.svg",
+  "models": [
+    {
+      "id": 26718,
+      "name": "Mercury",
+      "slug": "mercury"
+    }
+  ]
+}

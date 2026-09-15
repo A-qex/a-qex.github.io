@@ -1,0 +1,13 @@
+{
+  "id": 2452,
+  "name": "OAKLEY TRAILERS",
+  "slug": "oakley-trailers",
+  "logo": "logos/oakley-trailers.svg",
+  "models": [
+    {
+      "id": 6264,
+      "name": "Oakley Trailer",
+      "slug": "oakley-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6352,
+  "name": "SKEETER PRODUCTS",
+  "slug": "skeeter-products",
+  "logo": "logos/skeeter-products.svg",
+  "models": [
+    {
+      "id": 17583,
+      "name": "Skeeter Products",
+      "slug": "skeeter-products"
+    }
+  ]
+}

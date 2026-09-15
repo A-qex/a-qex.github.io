@@ -1,0 +1,18 @@
+{
+  "id": 5555,
+  "name": "STERLING MOTOR CAR",
+  "slug": "sterling-motor-car",
+  "logo": "logos/sterling-motor-car.svg",
+  "models": [
+    {
+      "id": 14349,
+      "name": "827",
+      "slug": "827"
+    },
+    {
+      "id": 31892,
+      "name": "825",
+      "slug": "825"
+    }
+  ]
+}

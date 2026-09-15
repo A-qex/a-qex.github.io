@@ -1,0 +1,13 @@
+{
+  "id": 2465,
+  "name": "OILFIELD REPAIR TRAILERS",
+  "slug": "oilfield-repair-trailers",
+  "logo": "logos/oilfield-repair-trailers.svg",
+  "models": [
+    {
+      "id": 6277,
+      "name": "Oilfield Repair Trailer",
+      "slug": "oilfield-repair-trailer"
+    }
+  ]
+}

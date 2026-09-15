@@ -1,0 +1,13 @@
+{
+  "id": 13707,
+  "name": "BRAVO ZULU",
+  "slug": "bravo-zulu",
+  "logo": "logos/bravo-zulu.svg",
+  "models": [
+    {
+      "id": 36596,
+      "name": "Bravo Zulu",
+      "slug": "bravo-zulu"
+    }
+  ]
+}

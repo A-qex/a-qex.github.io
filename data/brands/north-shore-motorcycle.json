@@ -1,0 +1,13 @@
+{
+  "id": 2498,
+  "name": "NORTH SHORE MOTORCYCLE",
+  "slug": "north-shore-motorcycle",
+  "logo": "logos/north-shore-motorcycle.svg",
+  "models": [
+    {
+      "id": 6320,
+      "name": "North Shore Motorcycle",
+      "slug": "north-shore-motorcycle"
+    }
+  ]
+}

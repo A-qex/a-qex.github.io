@@ -1,0 +1,13 @@
+{
+  "id": 1359,
+  "name": "EH CONCEPTS",
+  "slug": "eh-concepts",
+  "logo": "logos/eh-concepts.svg",
+  "models": [
+    {
+      "id": 4702,
+      "name": "EH Concepts",
+      "slug": "eh-concepts"
+    }
+  ]
+}

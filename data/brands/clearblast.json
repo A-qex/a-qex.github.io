@@ -1,0 +1,13 @@
+{
+  "id": 10380,
+  "name": "CLEARBLAST",
+  "slug": "clearblast",
+  "logo": "logos/clearblast.svg",
+  "models": [
+    {
+      "id": 27400,
+      "name": "Clearblast",
+      "slug": "clearblast"
+    }
+  ]
+}

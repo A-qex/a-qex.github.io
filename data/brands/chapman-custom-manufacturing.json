@@ -1,0 +1,13 @@
+{
+  "id": 4615,
+  "name": "CHAPMAN CUSTOM MANUFACTURING",
+  "slug": "chapman-custom-manufacturing",
+  "logo": "logos/chapman-custom-manufacturing.svg",
+  "models": [
+    {
+      "id": 9802,
+      "name": "Chapman Custom Manufacturing, LLC",
+      "slug": "chapman-custom-manufacturing-llc"
+    }
+  ]
+}

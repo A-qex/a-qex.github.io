@@ -1,0 +1,83 @@
+{
+  "id": 3817,
+  "name": "STEPP MANUFACTURING CO",
+  "slug": "stepp-manufacturing-co",
+  "logo": "logos/stepp-manufacturing-co.svg",
+  "models": [
+    {
+      "id": 8323,
+      "name": "Pre-mix Heater",
+      "slug": "pre-mix-heater"
+    },
+    {
+      "id": 8324,
+      "name": "Oil Jacketed Kettle",
+      "slug": "oil-jacketed-kettle"
+    },
+    {
+      "id": 8325,
+      "name": "Flue-Fired Kettle",
+      "slug": "flue-fired-kettle"
+    },
+    {
+      "id": 8326,
+      "name": "Bottom Fired Kettle",
+      "slug": "bottom-fired-kettle"
+    },
+    {
+      "id": 8327,
+      "name": "Mini Tank",
+      "slug": "mini-tank"
+    },
+    {
+      "id": 8328,
+      "name": "Master Mix",
+      "slug": "master-mix"
+    },
+    {
+      "id": 8329,
+      "name": "Recycler",
+      "slug": "recycler"
+    },
+    {
+      "id": 8330,
+      "name": "Truck Distributor",
+      "slug": "truck-distributor"
+    },
+    {
+      "id": 8331,
+      "name": "Trailer Distributor",
+      "slug": "trailer-distributor"
+    },
+    {
+      "id": 8332,
+      "name": "Slip-in Distributor",
+      "slug": "slip-in-distributor"
+    },
+    {
+      "id": 8333,
+      "name": "Infared Heater",
+      "slug": "infared-heater"
+    },
+    {
+      "id": 8334,
+      "name": "Street Flusher",
+      "slug": "street-flusher"
+    },
+    {
+      "id": 8335,
+      "name": "Roofing Tank",
+      "slug": "roofing-tank"
+    },
+    {
+      "id": 8336,
+      "name": "Roofing Storage Tank",
+      "slug": "roofing-storage-tank"
+    },
+    {
+      "id": 8337,
+      "name": "Emulsion Storage Tank",
+      "slug": "emulsion-storage-tank"
+    }
+  ]
+}

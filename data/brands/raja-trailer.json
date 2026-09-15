@@ -1,0 +1,13 @@
+{
+  "id": 5438,
+  "name": "RAJA TRAILER",
+  "slug": "raja-trailer",
+  "logo": "logos/raja-trailer.svg",
+  "models": [
+    {
+      "id": 14147,
+      "name": "Raja Trailer",
+      "slug": "raja-trailer"
+    }
+  ]
+}

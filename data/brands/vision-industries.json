@@ -1,0 +1,13 @@
+{
+  "id": 3440,
+  "name": "VISION INDUSTRIES",
+  "slug": "vision-industries",
+  "logo": "logos/vision-industries.svg",
+  "models": [
+    {
+      "id": 11402,
+      "name": "SZR",
+      "slug": "szr"
+    }
+  ]
+}

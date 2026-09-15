@@ -1,0 +1,13 @@
+{
+  "id": 5861,
+  "name": "OMNI",
+  "slug": "omni",
+  "logo": "logos/omni.svg",
+  "models": [
+    {
+      "id": 15299,
+      "name": "Omni Trailer",
+      "slug": "omni-trailer"
+    }
+  ]
+}

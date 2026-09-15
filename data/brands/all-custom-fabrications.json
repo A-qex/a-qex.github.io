@@ -1,0 +1,13 @@
+{
+  "id": 1438,
+  "name": "ALL CUSTOM FABRICATIONS",
+  "slug": "all-custom-fabrications",
+  "logo": "logos/all-custom-fabrications.svg",
+  "models": [
+    {
+      "id": 4787,
+      "name": "All Custom Fabrications",
+      "slug": "all-custom-fabrications"
+    }
+  ]
+}

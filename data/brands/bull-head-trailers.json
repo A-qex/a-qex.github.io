@@ -1,0 +1,13 @@
+{
+  "id": 12855,
+  "name": "BULL HEAD TRAILERS",
+  "slug": "bull-head-trailers",
+  "logo": "logos/bull-head-trailers.svg",
+  "models": [
+    {
+      "id": 33803,
+      "name": "Bull Head Trailers",
+      "slug": "bull-head-trailers"
+    }
+  ]
+}

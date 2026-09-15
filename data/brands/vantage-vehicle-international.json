@@ -1,0 +1,98 @@
+{
+  "id": 3364,
+  "name": "VANTAGE VEHICLE INTERNATIONAL",
+  "slug": "vantage-vehicle-international",
+  "logo": "logos/vantage-vehicle-international.svg",
+  "models": [
+    {
+      "id": 7622,
+      "name": "Vantage Vehicle International, Inc.",
+      "slug": "vantage-vehicle-international-inc"
+    },
+    {
+      "id": 11183,
+      "name": "Premium (gasoline)",
+      "slug": "premium-gasoline"
+    },
+    {
+      "id": 11184,
+      "name": "Superior (gasoline)",
+      "slug": "superior-gasoline"
+    },
+    {
+      "id": 11185,
+      "name": "Primo (gasoline)",
+      "slug": "primo-gasoline"
+    },
+    {
+      "id": 11186,
+      "name": "Green (electric)",
+      "slug": "green-electric"
+    },
+    {
+      "id": 11187,
+      "name": "ePrimo 4x4 (lithium electric)",
+      "slug": "eprimo-4x4-lithium-electric"
+    },
+    {
+      "id": 11188,
+      "name": "ePrimo 4x2 (lithium electric)",
+      "slug": "eprimo-4x2-lithium-electric"
+    },
+    {
+      "id": 11189,
+      "name": "Hybrid",
+      "slug": "hybrid"
+    },
+    {
+      "id": 11190,
+      "name": "Green (lithium electric)",
+      "slug": "green-lithium-electric"
+    },
+    {
+      "id": 13954,
+      "name": "Active(Gasoline)",
+      "slug": "active-gasoline"
+    },
+    {
+      "id": 13955,
+      "name": "E-Active (Electric)",
+      "slug": "e-active-electric"
+    },
+    {
+      "id": 13956,
+      "name": "ePrimo 4x2 (electric)",
+      "slug": "eprimo-4x2-electric"
+    },
+    {
+      "id": 13957,
+      "name": "E-Active (Lithium Electric)",
+      "slug": "e-active-lithium-electric"
+    },
+    {
+      "id": 34298,
+      "name": "LiV9DC cargo van",
+      "slug": "liv9dc-cargo-van"
+    },
+    {
+      "id": 34299,
+      "name": "LiV9DX extended cab truck",
+      "slug": "liv9dx-extended-cab-truck"
+    },
+    {
+      "id": 34300,
+      "name": "LiV9DR crew cab truck",
+      "slug": "liv9dr-crew-cab-truck"
+    },
+    {
+      "id": 34301,
+      "name": "LiV9DP passenger van",
+      "slug": "liv9dp-passenger-van"
+    },
+    {
+      "id": 34302,
+      "name": "E-Active Canada (Lithium electric)",
+      "slug": "e-active-canada-lithium-electric"
+    }
+  ]
+}

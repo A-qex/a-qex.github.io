@@ -1,0 +1,13 @@
+{
+  "id": 9484,
+  "name": "AMERICAN AUGERS",
+  "slug": "american-augers",
+  "logo": "logos/american-augers.svg",
+  "models": [
+    {
+      "id": 23749,
+      "name": "American Augers",
+      "slug": "american-augers"
+    }
+  ]
+}

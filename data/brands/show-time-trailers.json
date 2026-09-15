@@ -1,0 +1,13 @@
+{
+  "id": 10937,
+  "name": "SHOW-TIME TRAILERS",
+  "slug": "show-time-trailers",
+  "logo": "logos/show-time-trailers.svg",
+  "models": [
+    {
+      "id": 28633,
+      "name": "SHOW-TIME Trailers",
+      "slug": "show-time-trailers"
+    }
+  ]
+}

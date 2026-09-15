@@ -1,0 +1,13 @@
+{
+  "id": 859,
+  "name": "DUTCH PARK HOMES",
+  "slug": "dutch-park-homes",
+  "logo": "logos/dutch-park-homes.svg",
+  "models": [
+    {
+      "id": 4042,
+      "name": "Dutch Park Homes",
+      "slug": "dutch-park-homes"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 834,
+  "name": "APEX MOTOR",
+  "slug": "apex-motor",
+  "logo": "logos/apex-motor.svg",
+  "models": [
+    {
+      "id": 4006,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3372,
+  "name": "VERADYN",
+  "slug": "veradyn",
+  "logo": "logos/veradyn.svg",
+  "models": [
+    {
+      "id": 7631,
+      "name": "Veradyn LLC",
+      "slug": "veradyn-llc"
+    }
+  ]
+}

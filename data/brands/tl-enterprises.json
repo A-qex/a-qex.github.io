@@ -1,0 +1,13 @@
+{
+  "id": 7291,
+  "name": "TL ENTERPRISES",
+  "slug": "tl-enterprises",
+  "logo": "logos/tl-enterprises.svg",
+  "models": [
+    {
+      "id": 19623,
+      "name": "TL ENTERPRISES",
+      "slug": "tl-enterprises"
+    }
+  ]
+}

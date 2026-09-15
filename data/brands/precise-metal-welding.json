@@ -1,0 +1,13 @@
+{
+  "id": 3023,
+  "name": "PRECISE METAL WELDING",
+  "slug": "precise-metal-welding",
+  "logo": "logos/precise-metal-welding.svg",
+  "models": [
+    {
+      "id": 7047,
+      "name": "Precise Metal Welding",
+      "slug": "precise-metal-welding"
+    }
+  ]
+}

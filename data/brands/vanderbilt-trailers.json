@@ -1,0 +1,13 @@
+{
+  "id": 11540,
+  "name": "VANDERBILT TRAILERS",
+  "slug": "vanderbilt-trailers",
+  "logo": "logos/vanderbilt-trailers.svg",
+  "models": [
+    {
+      "id": 29814,
+      "name": "VANDERBILT TRAILERS",
+      "slug": "vanderbilt-trailers"
+    }
+  ]
+}

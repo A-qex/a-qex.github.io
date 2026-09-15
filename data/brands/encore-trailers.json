@@ -1,0 +1,13 @@
+{
+  "id": 8706,
+  "name": "ENCORE TRAILERS",
+  "slug": "encore-trailers",
+  "logo": "logos/encore-trailers.svg",
+  "models": [
+    {
+      "id": 22770,
+      "name": "Encore Trailers",
+      "slug": "encore-trailers"
+    }
+  ]
+}

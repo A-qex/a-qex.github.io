@@ -1,0 +1,18 @@
+{
+  "id": 2804,
+  "name": "REWACO SPEZIALFAHRZEUGE GMBH DBA REWACO",
+  "slug": "rewaco-spezialfahrzeuge-gmbh-dba-rewaco",
+  "logo": "logos/rewaco-spezialfahrzeuge-gmbh-dba-rewaco.svg",
+  "models": [
+    {
+      "id": 6745,
+      "name": "Rewaco Spezialfahrzeuge GMBH dba Rewaco",
+      "slug": "rewaco-spezialfahrzeuge-gmbh-dba-rewaco"
+    },
+    {
+      "id": 12294,
+      "name": "First Classic Trike Series of Rewaco",
+      "slug": "first-classic-trike-series-of-rewaco"
+    }
+  ]
+}

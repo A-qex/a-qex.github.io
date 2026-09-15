@@ -1,0 +1,13 @@
+{
+  "id": 5325,
+  "name": "VERTICAL WORKS INC",
+  "slug": "vertical-works-inc",
+  "logo": "logos/vertical-works-inc.svg",
+  "models": [
+    {
+      "id": 13619,
+      "name": "Vertical Works",
+      "slug": "vertical-works"
+    }
+  ]
+}

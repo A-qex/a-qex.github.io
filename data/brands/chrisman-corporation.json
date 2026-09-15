@@ -1,0 +1,13 @@
+{
+  "id": 6090,
+  "name": "CHRISMAN CORPORATION",
+  "slug": "chrisman-corporation",
+  "logo": "logos/chrisman-corporation.svg",
+  "models": [
+    {
+      "id": 16185,
+      "name": "American Classic Motorcycles",
+      "slug": "american-classic-motorcycles"
+    }
+  ]
+}

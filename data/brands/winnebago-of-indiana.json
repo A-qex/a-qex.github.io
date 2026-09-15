@@ -1,0 +1,93 @@
+{
+  "id": 548,
+  "name": "WINNEBAGO OF INDIANA",
+  "slug": "winnebago-of-indiana",
+  "logo": "logos/winnebago-of-indiana.svg",
+  "models": [
+    {
+      "id": 30250,
+      "name": "Destination",
+      "slug": "destination"
+    },
+    {
+      "id": 30251,
+      "name": "Hike",
+      "slug": "hike"
+    },
+    {
+      "id": 30252,
+      "name": "Latitude",
+      "slug": "latitude"
+    },
+    {
+      "id": 30253,
+      "name": "Minnie",
+      "slug": "minnie"
+    },
+    {
+      "id": 30254,
+      "name": "Micro Minnie",
+      "slug": "micro-minnie"
+    },
+    {
+      "id": 30255,
+      "name": "Instinct",
+      "slug": "instinct"
+    },
+    {
+      "id": 30256,
+      "name": "Spyder",
+      "slug": "spyder"
+    },
+    {
+      "id": 30257,
+      "name": "Scorpion",
+      "slug": "scorpion"
+    },
+    {
+      "id": 30258,
+      "name": "Ultralite",
+      "slug": "ultralite"
+    },
+    {
+      "id": 30259,
+      "name": "Voyage",
+      "slug": "voyage"
+    },
+    {
+      "id": 30260,
+      "name": "Winnie",
+      "slug": "winnie"
+    },
+    {
+      "id": 36075,
+      "name": "Access",
+      "slug": "access"
+    },
+    {
+      "id": 36076,
+      "name": "M Series",
+      "slug": "m-series"
+    },
+    {
+      "id": 36077,
+      "name": "Thrive",
+      "slug": "thrive"
+    },
+    {
+      "id": 36080,
+      "name": "One",
+      "slug": "one"
+    },
+    {
+      "id": 36081,
+      "name": "Lite Five",
+      "slug": "lite-five"
+    },
+    {
+      "id": 38382,
+      "name": "Rhapsody",
+      "slug": "rhapsody"
+    }
+  ]
+}

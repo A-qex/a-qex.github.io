@@ -1,0 +1,13 @@
+{
+  "id": 8393,
+  "name": "TITAN FABRICATION & WELDING",
+  "slug": "titan-fabrication-welding",
+  "logo": "logos/titan-fabrication-welding.svg",
+  "models": [
+    {
+      "id": 22277,
+      "name": "Titan Fabrication & Welding Trailer",
+      "slug": "titan-fabrication-welding-trailer"
+    }
+  ]
+}

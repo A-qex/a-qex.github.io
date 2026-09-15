@@ -1,0 +1,13 @@
+{
+  "id": 8735,
+  "name": "US PREFAB",
+  "slug": "us-prefab",
+  "logo": "logos/us-prefab.svg",
+  "models": [
+    {
+      "id": 22828,
+      "name": "US Prefab",
+      "slug": "us-prefab"
+    }
+  ]
+}

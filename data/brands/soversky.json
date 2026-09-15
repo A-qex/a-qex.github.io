@@ -1,0 +1,198 @@
+{
+  "id": 11338,
+  "name": "SOVERSKY",
+  "slug": "soversky",
+  "logo": "logos/soversky.svg",
+  "models": [
+    {
+      "id": 29402,
+      "name": "M7",
+      "slug": "m7"
+    },
+    {
+      "id": 29405,
+      "name": "H10",
+      "slug": "h10"
+    },
+    {
+      "id": 30557,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30558,
+      "name": "SMD",
+      "slug": "smd"
+    },
+    {
+      "id": 30564,
+      "name": "H1",
+      "slug": "h1"
+    },
+    {
+      "id": 31387,
+      "name": "M1",
+      "slug": "m1"
+    },
+    {
+      "id": 31390,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 31393,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 31396,
+      "name": "M6",
+      "slug": "m6"
+    },
+    {
+      "id": 31399,
+      "name": "M4",
+      "slug": "m4"
+    },
+    {
+      "id": 31402,
+      "name": "M5",
+      "slug": "m5"
+    },
+    {
+      "id": 31405,
+      "name": "M8",
+      "slug": "m8"
+    },
+    {
+      "id": 31408,
+      "name": "M11",
+      "slug": "m11"
+    },
+    {
+      "id": 31411,
+      "name": "M9",
+      "slug": "m9"
+    },
+    {
+      "id": 31414,
+      "name": "H8",
+      "slug": "h8"
+    },
+    {
+      "id": 32679,
+      "name": "HB1",
+      "slug": "hb1"
+    },
+    {
+      "id": 32686,
+      "name": "B01",
+      "slug": "b01"
+    },
+    {
+      "id": 32692,
+      "name": "C06",
+      "slug": "c06"
+    },
+    {
+      "id": 32699,
+      "name": "NC05",
+      "slug": "nc05"
+    },
+    {
+      "id": 32706,
+      "name": "NC09",
+      "slug": "nc09"
+    },
+    {
+      "id": 32713,
+      "name": "HR7",
+      "slug": "hr7"
+    },
+    {
+      "id": 32720,
+      "name": "HS1",
+      "slug": "hs1"
+    },
+    {
+      "id": 32727,
+      "name": "Q01",
+      "slug": "q01"
+    },
+    {
+      "id": 32734,
+      "name": "Q05",
+      "slug": "q05"
+    },
+    {
+      "id": 32741,
+      "name": "KH01",
+      "slug": "kh01"
+    },
+    {
+      "id": 32748,
+      "name": "HS6",
+      "slug": "hs6"
+    },
+    {
+      "id": 32755,
+      "name": "MH3",
+      "slug": "mh3"
+    },
+    {
+      "id": 32762,
+      "name": "HR4",
+      "slug": "hr4"
+    },
+    {
+      "id": 32769,
+      "name": "HR2",
+      "slug": "hr2"
+    },
+    {
+      "id": 32776,
+      "name": "HR9",
+      "slug": "hr9"
+    },
+    {
+      "id": 32783,
+      "name": "HS2",
+      "slug": "hs2"
+    },
+    {
+      "id": 32790,
+      "name": "HT5",
+      "slug": "ht5"
+    },
+    {
+      "id": 32797,
+      "name": "HR8",
+      "slug": "hr8"
+    },
+    {
+      "id": 32804,
+      "name": "HR10",
+      "slug": "hr10"
+    },
+    {
+      "id": 32811,
+      "name": "MH6",
+      "slug": "mh6"
+    },
+    {
+      "id": 32818,
+      "name": "MX06",
+      "slug": "mx06"
+    },
+    {
+      "id": 32825,
+      "name": "MX09",
+      "slug": "mx09"
+    },
+    {
+      "id": 32832,
+      "name": "MX10",
+      "slug": "mx10"
+    }
+  ]
+}

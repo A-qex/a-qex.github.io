@@ -1,0 +1,13 @@
+{
+  "id": 4290,
+  "name": "NEW MARKET METAL CRAFT",
+  "slug": "new-market-metal-craft",
+  "logo": "logos/new-market-metal-craft.svg",
+  "models": [
+    {
+      "id": 9080,
+      "name": "New Market Metal Craft",
+      "slug": "new-market-metal-craft"
+    }
+  ]
+}

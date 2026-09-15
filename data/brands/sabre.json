@@ -1,0 +1,28 @@
+{
+  "id": 14196,
+  "name": "SABRE",
+  "slug": "sabre",
+  "logo": "logos/sabre.svg",
+  "models": [
+    {
+      "id": 7525,
+      "name": "Sabre Trailers",
+      "slug": "sabre-trailers"
+    },
+    {
+      "id": 23581,
+      "name": "Sabre Luxury Coach Inc.",
+      "slug": "sabre-luxury-coach-inc"
+    },
+    {
+      "id": 24095,
+      "name": "Sabre Bus & Coach Corporation",
+      "slug": "sabre-bus-coach-corporation"
+    },
+    {
+      "id": 38414,
+      "name": "Sabre",
+      "slug": "sabre"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 7566,
+  "name": "CHIEF FIRE",
+  "slug": "chief-fire",
+  "logo": "logos/chief-fire.svg",
+  "models": [
+    {
+      "id": 20486,
+      "name": "Boost Pump",
+      "slug": "boost-pump"
+    },
+    {
+      "id": 20487,
+      "name": "Foam Trailer",
+      "slug": "foam-trailer"
+    },
+    {
+      "id": 20488,
+      "name": "General",
+      "slug": "general"
+    },
+    {
+      "id": 20489,
+      "name": "Hybrid Trailer",
+      "slug": "hybrid-trailer"
+    },
+    {
+      "id": 20490,
+      "name": "Monitor Trailer",
+      "slug": "monitor-trailer"
+    },
+    {
+      "id": 20491,
+      "name": "Submersible Trailer",
+      "slug": "submersible-trailer"
+    }
+  ]
+}

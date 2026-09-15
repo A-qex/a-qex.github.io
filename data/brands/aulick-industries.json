@@ -1,0 +1,13 @@
+{
+  "id": 10022,
+  "name": "AULICK INDUSTRIES",
+  "slug": "aulick-industries",
+  "logo": "logos/aulick-industries.svg",
+  "models": [
+    {
+      "id": 25891,
+      "name": "Aulick Industries",
+      "slug": "aulick-industries"
+    }
+  ]
+}

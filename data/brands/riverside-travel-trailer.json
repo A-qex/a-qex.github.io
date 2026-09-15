@@ -1,0 +1,13 @@
+{
+  "id": 2946,
+  "name": "RIVERSIDE TRAVEL TRAILER",
+  "slug": "riverside-travel-trailer",
+  "logo": "logos/riverside-travel-trailer.svg",
+  "models": [
+    {
+      "id": 6902,
+      "name": "Riverside Travel Trailers, Inc",
+      "slug": "riverside-travel-trailers-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4372,
+  "name": "TDS DISPOSAL SERVICES",
+  "slug": "tds-disposal-services",
+  "logo": "logos/tds-disposal-services.svg",
+  "models": [
+    {
+      "id": 9177,
+      "name": "TDS Disposal Services",
+      "slug": "tds-disposal-services"
+    }
+  ]
+}

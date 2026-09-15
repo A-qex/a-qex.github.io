@@ -1,0 +1,13 @@
+{
+  "id": 13636,
+  "name": "XTREME MANUFACTURING",
+  "slug": "xtreme-manufacturing",
+  "logo": "logos/xtreme-manufacturing.svg",
+  "models": [
+    {
+      "id": 36387,
+      "name": "Xtreme Manufacturing",
+      "slug": "xtreme-manufacturing"
+    }
+  ]
+}

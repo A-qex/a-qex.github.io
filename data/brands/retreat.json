@@ -1,0 +1,23 @@
+{
+  "id": 11107,
+  "name": "RETREAT",
+  "slug": "retreat",
+  "logo": "logos/retreat.svg",
+  "models": [
+    {
+      "id": 12088,
+      "name": "Franklin Retreats",
+      "slug": "franklin-retreats"
+    },
+    {
+      "id": 28941,
+      "name": "Retreat",
+      "slug": "retreat"
+    },
+    {
+      "id": 30723,
+      "name": "Elite Retreat Homes",
+      "slug": "elite-retreat-homes"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13168,
+  "name": "EAST TEXAS BUILDING SYSTEMS",
+  "slug": "east-texas-building-systems",
+  "logo": "logos/east-texas-building-systems.svg",
+  "models": [
+    {
+      "id": 34887,
+      "name": "Massimo",
+      "slug": "massimo"
+    }
+  ]
+}

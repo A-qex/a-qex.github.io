@@ -1,0 +1,13 @@
+{
+  "id": 1039,
+  "name": "STARS",
+  "slug": "stars",
+  "logo": "logos/stars.svg",
+  "models": [
+    {
+      "id": 4282,
+      "name": "Five Stars Trailers",
+      "slug": "five-stars-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12280,
+  "name": "AYRO",
+  "slug": "ayro",
+  "logo": "logos/ayro.svg",
+  "models": [
+    {
+      "id": 32011,
+      "name": "AYRO",
+      "slug": "ayro"
+    }
+  ]
+}

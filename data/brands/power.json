@@ -1,0 +1,723 @@
+{
+  "id": 5729,
+  "name": "POWER",
+  "slug": "power",
+  "logo": "logos/power.svg",
+  "models": [
+    {
+      "id": 4545,
+      "name": "Gen VI",
+      "slug": "gen-vi"
+    },
+    {
+      "id": 4546,
+      "name": "Gen VII",
+      "slug": "gen-vii"
+    },
+    {
+      "id": 4547,
+      "name": "Gen VIII",
+      "slug": "gen-viii"
+    },
+    {
+      "id": 4830,
+      "name": "GREEN POWER TECHNOLOGY",
+      "slug": "green-power-technology"
+    },
+    {
+      "id": 4890,
+      "name": "Disaster Power & Equipment",
+      "slug": "disaster-power-equipment"
+    },
+    {
+      "id": 5077,
+      "name": "CK POWER",
+      "slug": "ck-power"
+    },
+    {
+      "id": 5169,
+      "name": "CMD POWERSYSTEMS",
+      "slug": "cmd-powersystems"
+    },
+    {
+      "id": 6179,
+      "name": "Helmuth Quality Power Systems",
+      "slug": "helmuth-quality-power-systems"
+    },
+    {
+      "id": 6223,
+      "name": "Norman Power Systems",
+      "slug": "norman-power-systems"
+    },
+    {
+      "id": 6806,
+      "name": "Rapid Power",
+      "slug": "rapid-power"
+    },
+    {
+      "id": 6862,
+      "name": "MQ Power (Multiquip)",
+      "slug": "mq-power-multiquip"
+    },
+    {
+      "id": 6984,
+      "name": "Power Dynamics",
+      "slug": "power-dynamics"
+    },
+    {
+      "id": 6993,
+      "name": "Power Factory",
+      "slug": "power-factory"
+    },
+    {
+      "id": 6996,
+      "name": "Power Play RV",
+      "slug": "power-play-rv"
+    },
+    {
+      "id": 6997,
+      "name": "Power Products",
+      "slug": "power-products"
+    },
+    {
+      "id": 6998,
+      "name": "Power Up Mobile",
+      "slug": "power-up-mobile"
+    },
+    {
+      "id": 7000,
+      "name": "Powers Auto & Custom Bikes",
+      "slug": "powers-auto-custom-bikes"
+    },
+    {
+      "id": 7013,
+      "name": "Powersecure",
+      "slug": "powersecure"
+    },
+    {
+      "id": 7024,
+      "name": "Pratt & Whitney Power Systems",
+      "slug": "pratt-whitney-power-systems"
+    },
+    {
+      "id": 7115,
+      "name": "Premier Pump and Power",
+      "slug": "premier-pump-and-power"
+    },
+    {
+      "id": 8074,
+      "name": "ElecTruck",
+      "slug": "electruck"
+    },
+    {
+      "id": 8610,
+      "name": "Wangye",
+      "slug": "wangye"
+    },
+    {
+      "id": 8611,
+      "name": "Sanben",
+      "slug": "sanben"
+    },
+    {
+      "id": 8612,
+      "name": "United Motors",
+      "slug": "united-motors"
+    },
+    {
+      "id": 8613,
+      "name": "Motofino",
+      "slug": "motofino"
+    },
+    {
+      "id": 9014,
+      "name": "Knucklehead Power USA, Inc.",
+      "slug": "knucklehead-power-usa-inc"
+    },
+    {
+      "id": 9261,
+      "name": "Warren Power Attachments, LLC.",
+      "slug": "warren-power-attachments-llc"
+    },
+    {
+      "id": 9329,
+      "name": "Power Sports Factory dba Yamati Motorcycles",
+      "slug": "power-sports-factory-dba-yamati-motorcycles"
+    },
+    {
+      "id": 9618,
+      "name": "Power, Process & Industrial LLC",
+      "slug": "power-process-industrial-llc"
+    },
+    {
+      "id": 9848,
+      "name": "LSV",
+      "slug": "lsv"
+    },
+    {
+      "id": 9969,
+      "name": "Tradewinds Power Corp",
+      "slug": "tradewinds-power-corp"
+    },
+    {
+      "id": 11987,
+      "name": "Pinnacle Power Services Inc.",
+      "slug": "pinnacle-power-services-inc"
+    },
+    {
+      "id": 12080,
+      "name": "Transit Bus",
+      "slug": "transit-bus"
+    },
+    {
+      "id": 12081,
+      "name": "School Bus",
+      "slug": "school-bus"
+    },
+    {
+      "id": 12082,
+      "name": "Commercial / Shuttle Bus / Coach",
+      "slug": "commercial-shuttle-bus-coach"
+    },
+    {
+      "id": 13301,
+      "name": "Taylor Power Systems",
+      "slug": "taylor-power-systems"
+    },
+    {
+      "id": 14177,
+      "name": "Global Power Components",
+      "slug": "global-power-components"
+    },
+    {
+      "id": 14762,
+      "name": "Panther",
+      "slug": "panther"
+    },
+    {
+      "id": 14763,
+      "name": "Condor",
+      "slug": "condor"
+    },
+    {
+      "id": 14764,
+      "name": "Puma",
+      "slug": "puma"
+    },
+    {
+      "id": 14765,
+      "name": "3HW",
+      "slug": "3hw"
+    },
+    {
+      "id": 14964,
+      "name": "Road",
+      "slug": "road"
+    },
+    {
+      "id": 14965,
+      "name": "Yard",
+      "slug": "yard"
+    },
+    {
+      "id": 15262,
+      "name": "Kent Power Inc.",
+      "slug": "kent-power-inc"
+    },
+    {
+      "id": 15717,
+      "name": "Monster Power Equipment Inc.",
+      "slug": "monster-power-equipment-inc"
+    },
+    {
+      "id": 15811,
+      "name": "Firepower Trailer",
+      "slug": "firepower-trailer"
+    },
+    {
+      "id": 17565,
+      "name": "C N Power Systems Inc",
+      "slug": "c-n-power-systems-inc"
+    },
+    {
+      "id": 17573,
+      "name": "Johnson Powerlifts",
+      "slug": "johnson-powerlifts"
+    },
+    {
+      "id": 18049,
+      "name": "BELL POWER SYSTEMS, INC.",
+      "slug": "bell-power-systems-inc"
+    },
+    {
+      "id": 18338,
+      "name": "Power Tail",
+      "slug": "power-tail"
+    },
+    {
+      "id": 18339,
+      "name": "Power Dyna",
+      "slug": "power-dyna"
+    },
+    {
+      "id": 18340,
+      "name": "Power Rider",
+      "slug": "power-rider"
+    },
+    {
+      "id": 18341,
+      "name": "Power Boy",
+      "slug": "power-boy"
+    },
+    {
+      "id": 18342,
+      "name": "Power King",
+      "slug": "power-king"
+    },
+    {
+      "id": 18500,
+      "name": "Ballard Power Systems Inc.",
+      "slug": "ballard-power-systems-inc"
+    },
+    {
+      "id": 19266,
+      "name": "Powertek",
+      "slug": "powertek"
+    },
+    {
+      "id": 19294,
+      "name": "MODEL A",
+      "slug": "model-a"
+    },
+    {
+      "id": 19295,
+      "name": "MODEL B",
+      "slug": "model-b"
+    },
+    {
+      "id": 19296,
+      "name": "MODEL C",
+      "slug": "model-c"
+    },
+    {
+      "id": 19297,
+      "name": "MODEL D",
+      "slug": "model-d"
+    },
+    {
+      "id": 19298,
+      "name": "MODEL E",
+      "slug": "model-e"
+    },
+    {
+      "id": 19299,
+      "name": "MODEL F",
+      "slug": "model-f"
+    },
+    {
+      "id": 20436,
+      "name": "Generac Power Systems Inc Trailer",
+      "slug": "generac-power-systems-inc-trailer"
+    },
+    {
+      "id": 20809,
+      "name": "Boss Powersports",
+      "slug": "boss-powersports"
+    },
+    {
+      "id": 20837,
+      "name": "ADVANCED MANUFACTURING & POWER SYSTEMS, INC.",
+      "slug": "advanced-manufacturing-power-systems-inc"
+    },
+    {
+      "id": 21813,
+      "name": "Power Manufacturing Inc Trailer",
+      "slug": "power-manufacturing-inc-trailer"
+    },
+    {
+      "id": 22574,
+      "name": "Roadpower 50",
+      "slug": "roadpower-50"
+    },
+    {
+      "id": 22575,
+      "name": "Roadpower 125",
+      "slug": "roadpower-125"
+    },
+    {
+      "id": 22576,
+      "name": "Retro 50",
+      "slug": "retro-50"
+    },
+    {
+      "id": 22577,
+      "name": "VX150",
+      "slug": "vx150"
+    },
+    {
+      "id": 22600,
+      "name": "DLC Power Diesel Corp.",
+      "slug": "dlc-power-diesel-corp"
+    },
+    {
+      "id": 22704,
+      "name": "Power & Chrome",
+      "slug": "power-chrome"
+    },
+    {
+      "id": 23033,
+      "name": "Tram Power Car",
+      "slug": "tram-power-car"
+    },
+    {
+      "id": 23143,
+      "name": "Power Equipment Co.",
+      "slug": "power-equipment-co"
+    },
+    {
+      "id": 23741,
+      "name": "Central Power Systems and Services",
+      "slug": "central-power-systems-and-services"
+    },
+    {
+      "id": 24800,
+      "name": "Power Trip Rentals, LLC",
+      "slug": "power-trip-rentals-llc"
+    },
+    {
+      "id": 25382,
+      "name": "Leaf Vacuum",
+      "slug": "leaf-vacuum"
+    },
+    {
+      "id": 25383,
+      "name": "TL20W-29BV",
+      "slug": "tl20w-29bv"
+    },
+    {
+      "id": 25384,
+      "name": "TL20W-26CH-EFI",
+      "slug": "tl20w-26ch-efi"
+    },
+    {
+      "id": 25385,
+      "name": "TLB25-35BV",
+      "slug": "tlb25-35bv"
+    },
+    {
+      "id": 25386,
+      "name": "TLB25-37CH",
+      "slug": "tlb25-37ch"
+    },
+    {
+      "id": 25387,
+      "name": "TLB25-48KBD",
+      "slug": "tlb25-48kbd"
+    },
+    {
+      "id": 25845,
+      "name": "C&C Fluid Power LLC",
+      "slug": "c-c-fluid-power-llc"
+    },
+    {
+      "id": 26544,
+      "name": "ElecTruck ER",
+      "slug": "electruck-er"
+    },
+    {
+      "id": 27194,
+      "name": "OT",
+      "slug": "ot"
+    },
+    {
+      "id": 27195,
+      "name": "OS",
+      "slug": "os"
+    },
+    {
+      "id": 27196,
+      "name": "OB",
+      "slug": "ob"
+    },
+    {
+      "id": 27405,
+      "name": "Incomplete Vehicle",
+      "slug": "incomplete-vehicle"
+    },
+    {
+      "id": 27468,
+      "name": "TLB25-49KBD",
+      "slug": "tlb25-49kbd"
+    },
+    {
+      "id": 27683,
+      "name": "POWER LINE CARGO LLC",
+      "slug": "power-line-cargo-llc"
+    },
+    {
+      "id": 28514,
+      "name": "Coastline Power Solutions",
+      "slug": "coastline-power-solutions"
+    },
+    {
+      "id": 29211,
+      "name": "DTM Powersports",
+      "slug": "dtm-powersports"
+    },
+    {
+      "id": 29869,
+      "name": "Scag Power Equipment",
+      "slug": "scag-power-equipment"
+    },
+    {
+      "id": 30655,
+      "name": "WestGen Power Solutions",
+      "slug": "westgen-power-solutions"
+    },
+    {
+      "id": 30899,
+      "name": "Hipower Systems",
+      "slug": "hipower-systems"
+    },
+    {
+      "id": 31343,
+      "name": "2DPW",
+      "slug": "2dpw"
+    },
+    {
+      "id": 31344,
+      "name": "4DPW",
+      "slug": "4dpw"
+    },
+    {
+      "id": 31345,
+      "name": "WC53",
+      "slug": "wc53"
+    },
+    {
+      "id": 31346,
+      "name": "Mega Cab",
+      "slug": "mega-cab"
+    },
+    {
+      "id": 31479,
+      "name": "EV STAR",
+      "slug": "ev-star"
+    },
+    {
+      "id": 31546,
+      "name": "EPIC",
+      "slug": "epic"
+    },
+    {
+      "id": 32318,
+      "name": "TL2OW-33BV",
+      "slug": "tl2ow-33bv"
+    },
+    {
+      "id": 32384,
+      "name": "Triton Power",
+      "slug": "triton-power"
+    },
+    {
+      "id": 33761,
+      "name": "POWER TRAILERS",
+      "slug": "power-trailers"
+    },
+    {
+      "id": 33950,
+      "name": "NANO BEAST",
+      "slug": "nano-beast"
+    },
+    {
+      "id": 33951,
+      "name": "BEAST",
+      "slug": "beast"
+    },
+    {
+      "id": 33952,
+      "name": "EV/AV Star",
+      "slug": "ev-av-star"
+    },
+    {
+      "id": 33953,
+      "name": "MFSAB",
+      "slug": "mfsab"
+    },
+    {
+      "id": 34038,
+      "name": "EV Star Cargo",
+      "slug": "ev-star-cargo"
+    },
+    {
+      "id": 34039,
+      "name": "EV Star Cargo Plus",
+      "slug": "ev-star-cargo-plus"
+    },
+    {
+      "id": 34040,
+      "name": "EV Star Utility Plus",
+      "slug": "ev-star-utility-plus"
+    },
+    {
+      "id": 34041,
+      "name": "EV Star Conventional Truck",
+      "slug": "ev-star-conventional-truck"
+    },
+    {
+      "id": 34042,
+      "name": "EV Star Cab Chassis / Cutaway",
+      "slug": "ev-star-cab-chassis-cutaway"
+    },
+    {
+      "id": 34043,
+      "name": "EV Star Plus",
+      "slug": "ev-star-plus"
+    },
+    {
+      "id": 34721,
+      "name": "GMS Powersports",
+      "slug": "gms-powersports"
+    },
+    {
+      "id": 35402,
+      "name": "PowerLink",
+      "slug": "powerlink"
+    },
+    {
+      "id": 35403,
+      "name": "PowerLink",
+      "slug": "powerlink"
+    },
+    {
+      "id": 35524,
+      "name": "Power House",
+      "slug": "power-house"
+    },
+    {
+      "id": 35681,
+      "name": "Powerbase Solar",
+      "slug": "powerbase-solar"
+    },
+    {
+      "id": 35869,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 35876,
+      "name": "EM02",
+      "slug": "em02"
+    },
+    {
+      "id": 35883,
+      "name": "EM03",
+      "slug": "em03"
+    },
+    {
+      "id": 35890,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 35897,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 35904,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 35911,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 35918,
+      "name": "EM08",
+      "slug": "em08"
+    },
+    {
+      "id": 35925,
+      "name": "EM09",
+      "slug": "em09"
+    },
+    {
+      "id": 35932,
+      "name": "EM10",
+      "slug": "em10"
+    },
+    {
+      "id": 35939,
+      "name": "EM11",
+      "slug": "em11"
+    },
+    {
+      "id": 35946,
+      "name": "EM12",
+      "slug": "em12"
+    },
+    {
+      "id": 35953,
+      "name": "EM13",
+      "slug": "em13"
+    },
+    {
+      "id": 35960,
+      "name": "EM14",
+      "slug": "em14"
+    },
+    {
+      "id": 35967,
+      "name": "EM15",
+      "slug": "em15"
+    },
+    {
+      "id": 35974,
+      "name": "EM16",
+      "slug": "em16"
+    },
+    {
+      "id": 35981,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 35988,
+      "name": "EM18",
+      "slug": "em18"
+    },
+    {
+      "id": 35995,
+      "name": "EM19",
+      "slug": "em19"
+    },
+    {
+      "id": 36002,
+      "name": "EM20",
+      "slug": "em20"
+    },
+    {
+      "id": 36468,
+      "name": "Aberdeen Power Group",
+      "slug": "aberdeen-power-group"
+    },
+    {
+      "id": 36710,
+      "name": "Pivot Power Inc.",
+      "slug": "pivot-power-inc"
+    },
+    {
+      "id": 37156,
+      "name": "PowerHaul Trailers",
+      "slug": "powerhaul-trailers"
+    },
+    {
+      "id": 37975,
+      "name": "4DPW-LB",
+      "slug": "4dpw-lb"
+    }
+  ]
+}

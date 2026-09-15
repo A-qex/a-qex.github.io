@@ -1,0 +1,13 @@
+{
+  "id": 3044,
+  "name": "STUNTERX STUNTSHOP",
+  "slug": "stunterx-stuntshop",
+  "logo": "logos/stunterx-stuntshop.svg",
+  "models": [
+    {
+      "id": 7065,
+      "name": "X Model",
+      "slug": "x-model"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2793,
+  "name": "REID'S TRAILER",
+  "slug": "reid-s-trailer",
+  "logo": "logos/reid-s-trailer.svg",
+  "models": [
+    {
+      "id": 6734,
+      "name": "Reid's Trailer, Inc.",
+      "slug": "reid-s-trailer-inc"
+    }
+  ]
+}

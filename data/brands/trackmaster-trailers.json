@@ -1,0 +1,13 @@
+{
+  "id": 7352,
+  "name": "TRACKMASTER TRAILERS",
+  "slug": "trackmaster-trailers",
+  "logo": "logos/trackmaster-trailers.svg",
+  "models": [
+    {
+      "id": 19707,
+      "name": "Trackmaster Trailers",
+      "slug": "trackmaster-trailers"
+    }
+  ]
+}

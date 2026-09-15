@@ -1,0 +1,13 @@
+{
+  "id": 13820,
+  "name": "TRAILERS UNLIMITED (H-CUSTOM)",
+  "slug": "trailers-unlimited-h-custom",
+  "logo": "logos/trailers-unlimited-h-custom.svg",
+  "models": [
+    {
+      "id": 37128,
+      "name": "Trailers Unlimited",
+      "slug": "trailers-unlimited"
+    }
+  ]
+}

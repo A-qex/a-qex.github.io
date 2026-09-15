@@ -1,0 +1,18 @@
+{
+  "id": 957,
+  "name": "DRAGON TRIKES",
+  "slug": "dragon-trikes",
+  "logo": "logos/dragon-trikes.svg",
+  "models": [
+    {
+      "id": 27049,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 27050,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

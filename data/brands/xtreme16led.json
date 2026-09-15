@@ -1,0 +1,13 @@
+{
+  "id": 10115,
+  "name": "XTREME16LED",
+  "slug": "xtreme16led",
+  "logo": "logos/xtreme16led.svg",
+  "models": [
+    {
+      "id": 26150,
+      "name": "XTREME16LED",
+      "slug": "xtreme16led"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12433,
+  "name": "ALCC",
+  "slug": "alcc",
+  "logo": "logos/alcc.svg",
+  "models": [
+    {
+      "id": 32392,
+      "name": "ALCC",
+      "slug": "alcc"
+    }
+  ]
+}

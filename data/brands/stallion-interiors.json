@@ -1,0 +1,18 @@
+{
+  "id": 4778,
+  "name": "STALLION INTERIORS",
+  "slug": "stallion-interiors",
+  "logo": "logos/stallion-interiors.svg",
+  "models": [
+    {
+      "id": 10502,
+      "name": "Grizzly Trail",
+      "slug": "grizzly-trail"
+    },
+    {
+      "id": 10503,
+      "name": "Horse Trailer",
+      "slug": "horse-trailer"
+    }
+  ]
+}

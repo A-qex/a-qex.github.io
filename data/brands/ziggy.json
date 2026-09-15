@@ -1,0 +1,23 @@
+{
+  "id": 9999,
+  "name": "ZIGGY",
+  "slug": "ziggy",
+  "logo": "logos/ziggy.svg",
+  "models": [
+    {
+      "id": 25852,
+      "name": "ZIGGY",
+      "slug": "ziggy"
+    },
+    {
+      "id": 26590,
+      "name": "Ampere",
+      "slug": "ampere"
+    },
+    {
+      "id": 26591,
+      "name": "Kinetic",
+      "slug": "kinetic"
+    }
+  ]
+}

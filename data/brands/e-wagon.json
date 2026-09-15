@@ -1,0 +1,18 @@
+{
+  "id": 13511,
+  "name": "E-WAGON",
+  "slug": "e-wagon",
+  "logo": "logos/e-wagon.svg",
+  "models": [
+    {
+      "id": 36019,
+      "name": "G600",
+      "slug": "g600"
+    },
+    {
+      "id": 37232,
+      "name": "G6",
+      "slug": "g6"
+    }
+  ]
+}

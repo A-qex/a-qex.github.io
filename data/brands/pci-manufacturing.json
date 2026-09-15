@@ -1,0 +1,13 @@
+{
+  "id": 2658,
+  "name": "PCI MANUFACTURING",
+  "slug": "pci-manufacturing",
+  "logo": "logos/pci-manufacturing.svg",
+  "models": [
+    {
+      "id": 6527,
+      "name": "PCI Manufacturing",
+      "slug": "pci-manufacturing"
+    }
+  ]
+}

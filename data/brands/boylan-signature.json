@@ -1,0 +1,13 @@
+{
+  "id": 1580,
+  "name": "BOYLAN SIGNATURE",
+  "slug": "boylan-signature",
+  "logo": "logos/boylan-signature.svg",
+  "models": [
+    {
+      "id": 22671,
+      "name": "Boylan Signature",
+      "slug": "boylan-signature"
+    }
+  ]
+}

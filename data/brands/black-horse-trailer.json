@@ -1,0 +1,13 @@
+{
+  "id": 5136,
+  "name": "BLACK HORSE TRAILER",
+  "slug": "black-horse-trailer",
+  "logo": "logos/black-horse-trailer.svg",
+  "models": [
+    {
+      "id": 12860,
+      "name": "Black Horse Trailer",
+      "slug": "black-horse-trailer"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": 13426,
+  "name": "DAFU",
+  "slug": "dafu",
+  "logo": "logos/dafu.svg",
+  "models": [
+    {
+      "id": 35565,
+      "name": "XY",
+      "slug": "xy"
+    },
+    {
+      "id": 35566,
+      "name": "Z6",
+      "slug": "z6"
+    },
+    {
+      "id": 35567,
+      "name": "JL",
+      "slug": "jl"
+    },
+    {
+      "id": 35568,
+      "name": "DJ",
+      "slug": "dj"
+    },
+    {
+      "id": 35569,
+      "name": "AB",
+      "slug": "ab"
+    },
+    {
+      "id": 35570,
+      "name": "GW",
+      "slug": "gw"
+    },
+    {
+      "id": 35571,
+      "name": "TK",
+      "slug": "tk"
+    },
+    {
+      "id": 35572,
+      "name": "TI",
+      "slug": "ti"
+    },
+    {
+      "id": 35573,
+      "name": "ZL",
+      "slug": "zl"
+    },
+    {
+      "id": 35574,
+      "name": "YY",
+      "slug": "yy"
+    },
+    {
+      "id": 35575,
+      "name": "HB",
+      "slug": "hb"
+    },
+    {
+      "id": 35576,
+      "name": "TZ",
+      "slug": "tz"
+    },
+    {
+      "id": 35577,
+      "name": "CB",
+      "slug": "cb"
+    }
+  ]
+}

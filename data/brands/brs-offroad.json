@@ -1,0 +1,13 @@
+{
+  "id": 11418,
+  "name": "BRS OFFROAD",
+  "slug": "brs-offroad",
+  "logo": "logos/brs-offroad.svg",
+  "models": [
+    {
+      "id": 29548,
+      "name": "BRS Offroad",
+      "slug": "brs-offroad"
+    }
+  ]
+}

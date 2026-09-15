@@ -1,0 +1,13 @@
+{
+  "id": 620,
+  "name": "CRAZY HORSE IRON",
+  "slug": "crazy-horse-iron",
+  "logo": "logos/crazy-horse-iron.svg",
+  "models": [
+    {
+      "id": 8974,
+      "name": "Crazy Horse Iron",
+      "slug": "crazy-horse-iron"
+    }
+  ]
+}

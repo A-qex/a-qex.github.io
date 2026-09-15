@@ -1,0 +1,38 @@
+{
+  "id": 3830,
+  "name": "VMI OFFROAD XTENDER",
+  "slug": "vmi-offroad-xtender",
+  "logo": "logos/vmi-offroad-xtender.svg",
+  "models": [
+    {
+      "id": 8368,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 8369,
+      "name": "OX",
+      "slug": "ox"
+    },
+    {
+      "id": 8370,
+      "name": "Alpine",
+      "slug": "alpine"
+    },
+    {
+      "id": 8371,
+      "name": "Compass",
+      "slug": "compass"
+    },
+    {
+      "id": 8372,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 8374,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    }
+  ]
+}

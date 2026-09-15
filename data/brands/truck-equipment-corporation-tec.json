@@ -1,0 +1,13 @@
+{
+  "id": 7976,
+  "name": "TRUCK EQUIPMENT CORPORATION(TEC)",
+  "slug": "truck-equipment-corporation-tec",
+  "logo": "logos/truck-equipment-corporation-tec.svg",
+  "models": [
+    {
+      "id": 21350,
+      "name": "MVE 8000",
+      "slug": "mve-8000"
+    }
+  ]
+}

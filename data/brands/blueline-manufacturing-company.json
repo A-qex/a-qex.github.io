@@ -1,0 +1,13 @@
+{
+  "id": 3948,
+  "name": "BLUELINE MANUFACTURING COMPANY",
+  "slug": "blueline-manufacturing-company",
+  "logo": "logos/blueline-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 8586,
+      "name": "Blueline Manufacturing Company",
+      "slug": "blueline-manufacturing-company"
+    }
+  ]
+}

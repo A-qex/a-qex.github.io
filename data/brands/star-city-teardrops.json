@@ -1,0 +1,13 @@
+{
+  "id": 9054,
+  "name": "STAR CITY TEARDROPS",
+  "slug": "star-city-teardrops",
+  "logo": "logos/star-city-teardrops.svg",
+  "models": [
+    {
+      "id": 23280,
+      "name": "Star City Teardrops",
+      "slug": "star-city-teardrops"
+    }
+  ]
+}

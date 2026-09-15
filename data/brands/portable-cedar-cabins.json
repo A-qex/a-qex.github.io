@@ -1,0 +1,13 @@
+{
+  "id": 12043,
+  "name": "PORTABLE CEDAR CABINS",
+  "slug": "portable-cedar-cabins",
+  "logo": "logos/portable-cedar-cabins.svg",
+  "models": [
+    {
+      "id": 31231,
+      "name": "PORTABLE CEDAR CABINS",
+      "slug": "portable-cedar-cabins"
+    }
+  ]
+}

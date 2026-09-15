@@ -1,0 +1,13 @@
+{
+  "id": 4027,
+  "name": "CHARLESTON MARINE CONTAINERS",
+  "slug": "charleston-marine-containers",
+  "logo": "logos/charleston-marine-containers.svg",
+  "models": [
+    {
+      "id": 8698,
+      "name": "CHARLESTON MARINE CONTAINERS",
+      "slug": "charleston-marine-containers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5397,
+  "name": "ELASTEC",
+  "slug": "elastec",
+  "logo": "logos/elastec.svg",
+  "models": [
+    {
+      "id": 13948,
+      "name": "Elastec Trailers",
+      "slug": "elastec-trailers"
+    }
+  ]
+}

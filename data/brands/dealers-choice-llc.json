@@ -1,0 +1,13 @@
+{
+  "id": 7602,
+  "name": "DEALERS CHOICE LLC",
+  "slug": "dealers-choice-llc",
+  "logo": "logos/dealers-choice-llc.svg",
+  "models": [
+    {
+      "id": 20543,
+      "name": "Dealers Choice LLC Trailer",
+      "slug": "dealers-choice-llc-trailer"
+    }
+  ]
+}

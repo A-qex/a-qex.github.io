@@ -1,0 +1,23 @@
+{
+  "id": 3617,
+  "name": "WAYNE'S",
+  "slug": "wayne-s",
+  "logo": "logos/wayne-s.svg",
+  "models": [
+    {
+      "id": 8001,
+      "name": "Wayne's Inc.",
+      "slug": "wayne-s-inc"
+    },
+    {
+      "id": 21242,
+      "name": "Wayne's Trailer Supply",
+      "slug": "wayne-s-trailer-supply"
+    },
+    {
+      "id": 23727,
+      "name": "Wayne's Screen Machine",
+      "slug": "wayne-s-screen-machine"
+    }
+  ]
+}

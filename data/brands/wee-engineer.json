@@ -1,0 +1,13 @@
+{
+  "id": 3620,
+  "name": "WEE ENGINEER",
+  "slug": "wee-engineer",
+  "logo": "logos/wee-engineer.svg",
+  "models": [
+    {
+      "id": 8004,
+      "name": "Wee Engineer Inc.",
+      "slug": "wee-engineer-inc"
+    }
+  ]
+}

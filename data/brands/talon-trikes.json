@@ -1,0 +1,13 @@
+{
+  "id": 3231,
+  "name": "TALON TRIKES",
+  "slug": "talon-trikes",
+  "logo": "logos/talon-trikes.svg",
+  "models": [
+    {
+      "id": 7364,
+      "name": "Talon Trikes",
+      "slug": "talon-trikes"
+    }
+  ]
+}

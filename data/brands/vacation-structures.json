@@ -1,0 +1,13 @@
+{
+  "id": 3781,
+  "name": "VACATION STRUCTURES",
+  "slug": "vacation-structures",
+  "logo": "logos/vacation-structures.svg",
+  "models": [
+    {
+      "id": 8287,
+      "name": "Vacation Structures",
+      "slug": "vacation-structures"
+    }
+  ]
+}

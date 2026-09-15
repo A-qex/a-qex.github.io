@@ -1,0 +1,333 @@
+{
+  "id": 12625,
+  "name": "EAST",
+  "slug": "east",
+  "logo": "logos/east.svg",
+  "models": [
+    {
+      "id": 4675,
+      "name": "East Coast Trailers",
+      "slug": "east-coast-trailers"
+    },
+    {
+      "id": 4686,
+      "name": "East Manufacturing Corp",
+      "slug": "east-manufacturing-corp"
+    },
+    {
+      "id": 4701,
+      "name": "East Texas Trailers",
+      "slug": "east-texas-trailers"
+    },
+    {
+      "id": 4704,
+      "name": "Easton Custom L.L.C",
+      "slug": "easton-custom-l-l-c"
+    },
+    {
+      "id": 4707,
+      "name": "Eastern Rod and Chopper",
+      "slug": "eastern-rod-and-chopper"
+    },
+    {
+      "id": 5050,
+      "name": "Choppers East",
+      "slug": "choppers-east"
+    },
+    {
+      "id": 5177,
+      "name": "DownEaster",
+      "slug": "downeaster"
+    },
+    {
+      "id": 6360,
+      "name": "Northeast Custom Cycles LLC",
+      "slug": "northeast-custom-cycles-llc"
+    },
+    {
+      "id": 6796,
+      "name": "South East Industries, LLC",
+      "slug": "south-east-industries-llc"
+    },
+    {
+      "id": 6838,
+      "name": "Southeastern Steel Choppers, Inc.",
+      "slug": "southeastern-steel-choppers-inc"
+    },
+    {
+      "id": 8290,
+      "name": "Valew Quality Truck Bodies East",
+      "slug": "valew-quality-truck-bodies-east"
+    },
+    {
+      "id": 8817,
+      "name": "Eastcoast Bikeworks",
+      "slug": "eastcoast-bikeworks"
+    },
+    {
+      "id": 8818,
+      "name": "Eastern Trailer Sales",
+      "slug": "eastern-trailer-sales"
+    },
+    {
+      "id": 13014,
+      "name": "East Coast Manufacturing & Design",
+      "slug": "east-coast-manufacturing-design"
+    },
+    {
+      "id": 15803,
+      "name": "East/West Trailer",
+      "slug": "east-west-trailer"
+    },
+    {
+      "id": 18105,
+      "name": "EASTERN, INC.",
+      "slug": "eastern-inc"
+    },
+    {
+      "id": 18226,
+      "name": "EASTERN METAL WORKS",
+      "slug": "eastern-metal-works"
+    },
+    {
+      "id": 18353,
+      "name": "EAST COAST RACE CARS, INC.",
+      "slug": "east-coast-race-cars-inc"
+    },
+    {
+      "id": 18769,
+      "name": "East Kentucky Trailers Mfg Co",
+      "slug": "east-kentucky-trailers-mfg-co"
+    },
+    {
+      "id": 19585,
+      "name": "EASTERN WHOLESALE DISTRIBUTORS",
+      "slug": "eastern-wholesale-distributors"
+    },
+    {
+      "id": 19758,
+      "name": "33 East Maintenance Inc",
+      "slug": "33-east-maintenance-inc"
+    },
+    {
+      "id": 19858,
+      "name": "East Prairie Fabrication Trailer",
+      "slug": "east-prairie-fabrication-trailer"
+    },
+    {
+      "id": 20280,
+      "name": "Rederick Metal Industries Corp.",
+      "slug": "rederick-metal-industries-corp"
+    },
+    {
+      "id": 20964,
+      "name": "East Tennessee Trailers LLC",
+      "slug": "east-tennessee-trailers-llc"
+    },
+    {
+      "id": 21159,
+      "name": "South East Body Corporation Trailer",
+      "slug": "south-east-body-corporation-trailer"
+    },
+    {
+      "id": 21267,
+      "name": "Northeast Fabricators, LLC Trailer",
+      "slug": "northeast-fabricators-llc-trailer"
+    },
+    {
+      "id": 21628,
+      "name": "Southeastern Seating",
+      "slug": "southeastern-seating"
+    },
+    {
+      "id": 21665,
+      "name": "NORTH - EAST STEEL FABRICATION",
+      "slug": "north-east-steel-fabrication"
+    },
+    {
+      "id": 22241,
+      "name": "Independent Cycle East",
+      "slug": "independent-cycle-east"
+    },
+    {
+      "id": 22385,
+      "name": "Eastmond Trailer Company",
+      "slug": "eastmond-trailer-company"
+    },
+    {
+      "id": 22751,
+      "name": "East Side Custom Choppers",
+      "slug": "east-side-custom-choppers"
+    },
+    {
+      "id": 22833,
+      "name": "East Texas Longhorn Trailers, LLC",
+      "slug": "east-texas-longhorn-trailers-llc"
+    },
+    {
+      "id": 23000,
+      "name": "East River Machine Corporation",
+      "slug": "east-river-machine-corporation"
+    },
+    {
+      "id": 23014,
+      "name": "Southeastern Truck Body & Equipment, Inc.",
+      "slug": "southeastern-truck-body-equipment-inc"
+    },
+    {
+      "id": 23283,
+      "name": "East to West",
+      "slug": "east-to-west"
+    },
+    {
+      "id": 25526,
+      "name": "East Coast Oven and Pizza Co.",
+      "slug": "east-coast-oven-and-pizza-co"
+    },
+    {
+      "id": 25796,
+      "name": "Chopper Hardtail",
+      "slug": "chopper-hardtail"
+    },
+    {
+      "id": 25797,
+      "name": "Chopper Softtail",
+      "slug": "chopper-softtail"
+    },
+    {
+      "id": 25798,
+      "name": "Chopper Swingarm",
+      "slug": "chopper-swingarm"
+    },
+    {
+      "id": 25799,
+      "name": "Chopper Four Link",
+      "slug": "chopper-four-link"
+    },
+    {
+      "id": 25800,
+      "name": "Pro-Street Hardtail",
+      "slug": "pro-street-hardtail"
+    },
+    {
+      "id": 25801,
+      "name": "Pro-Street Softtail",
+      "slug": "pro-street-softtail"
+    },
+    {
+      "id": 25802,
+      "name": "Pro-Street Swingarm",
+      "slug": "pro-street-swingarm"
+    },
+    {
+      "id": 25803,
+      "name": "Pro-Street Four Link",
+      "slug": "pro-street-four-link"
+    },
+    {
+      "id": 25804,
+      "name": "Stock Hardtail",
+      "slug": "stock-hardtail"
+    },
+    {
+      "id": 25805,
+      "name": "Stock Softtail",
+      "slug": "stock-softtail"
+    },
+    {
+      "id": 25806,
+      "name": "Stock Swingarm",
+      "slug": "stock-swingarm"
+    },
+    {
+      "id": 25807,
+      "name": "Stock Four Link",
+      "slug": "stock-four-link"
+    },
+    {
+      "id": 25808,
+      "name": "Bobber Hardtail",
+      "slug": "bobber-hardtail"
+    },
+    {
+      "id": 25809,
+      "name": "Bobber Softtail",
+      "slug": "bobber-softtail"
+    },
+    {
+      "id": 25810,
+      "name": "Bobber Swingarm",
+      "slug": "bobber-swingarm"
+    },
+    {
+      "id": 25811,
+      "name": "Bobber Four Link",
+      "slug": "bobber-four-link"
+    },
+    {
+      "id": 27536,
+      "name": "XT16 HR East West",
+      "slug": "xt16-hr-east-west"
+    },
+    {
+      "id": 28097,
+      "name": "Beast",
+      "slug": "beast"
+    },
+    {
+      "id": 28486,
+      "name": "EAST COAST",
+      "slug": "east-coast"
+    },
+    {
+      "id": 29531,
+      "name": "Beast Mode",
+      "slug": "beast-mode"
+    },
+    {
+      "id": 30757,
+      "name": "EAST TEXAS TRAILERS S.A. DE C.V.",
+      "slug": "east-texas-trailers-s-a-de-c-v"
+    },
+    {
+      "id": 33130,
+      "name": "East",
+      "slug": "east"
+    },
+    {
+      "id": 34057,
+      "name": "EAST COAST",
+      "slug": "east-coast"
+    },
+    {
+      "id": 34714,
+      "name": "EAST RIVER MANUFACTURING",
+      "slug": "east-river-manufacturing"
+    },
+    {
+      "id": 34887,
+      "name": "Massimo",
+      "slug": "massimo"
+    },
+    {
+      "id": 36057,
+      "name": "Easton",
+      "slug": "easton"
+    },
+    {
+      "id": 36472,
+      "name": "Southeastern Steel",
+      "slug": "southeastern-steel"
+    },
+    {
+      "id": 36944,
+      "name": "North East JL Trailers",
+      "slug": "north-east-jl-trailers"
+    },
+    {
+      "id": 37543,
+      "name": "Beast Cargo LLC",
+      "slug": "beast-cargo-llc"
+    }
+  ]
+}

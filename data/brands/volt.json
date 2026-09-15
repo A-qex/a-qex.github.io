@@ -1,0 +1,68 @@
+{
+  "id": 10293,
+  "name": "VOLT",
+  "slug": "volt",
+  "logo": "logos/volt.svg",
+  "models": [
+    {
+      "id": 9783,
+      "name": "Envoltz, LLC",
+      "slug": "envoltz-llc"
+    },
+    {
+      "id": 13732,
+      "name": "ISE Research Corporation",
+      "slug": "ise-research-corporation"
+    },
+    {
+      "id": 26247,
+      "name": "BCN",
+      "slug": "bcn"
+    },
+    {
+      "id": 27219,
+      "name": "2+2",
+      "slug": "2-2"
+    },
+    {
+      "id": 27220,
+      "name": "2+2 LIFTED",
+      "slug": "2-2-lifted"
+    },
+    {
+      "id": 27221,
+      "name": "4+2",
+      "slug": "4-2"
+    },
+    {
+      "id": 27222,
+      "name": "4+2 LIFTED",
+      "slug": "4-2-lifted"
+    },
+    {
+      "id": 28947,
+      "name": "Voltage",
+      "slug": "voltage"
+    },
+    {
+      "id": 33007,
+      "name": "Voltex",
+      "slug": "voltex"
+    },
+    {
+      "id": 34871,
+      "name": "Macizo",
+      "slug": "macizo"
+    },
+    {
+      "id": 37870,
+      "name": "Surge V",
+      "slug": "surge-v"
+    },
+    {
+      "id": 37871,
+      "name": "Surge Spark",
+      "slug": "surge-spark"
+    }
+  ]
+}

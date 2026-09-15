@@ -1,0 +1,13 @@
+{
+  "id": 3483,
+  "name": "TWIKE FINE MOTOR GMBH",
+  "slug": "twike-fine-motor-gmbh",
+  "logo": "logos/twike-fine-motor-gmbh.svg",
+  "models": [
+    {
+      "id": 7779,
+      "name": "Twike Fine Motor GmbH",
+      "slug": "twike-fine-motor-gmbh"
+    }
+  ]
+}

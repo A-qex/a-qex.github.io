@@ -1,0 +1,13 @@
+{
+  "id": 862,
+  "name": "DYMAC INTERNATIONAL",
+  "slug": "dymac-international",
+  "logo": "logos/dymac-international.svg",
+  "models": [
+    {
+      "id": 4044,
+      "name": "DYMAC International",
+      "slug": "dymac-international"
+    }
+  ]
+}

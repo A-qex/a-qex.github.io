@@ -1,0 +1,13 @@
+{
+  "id": 1671,
+  "name": "BAIR BODIES AND TRAILERS",
+  "slug": "bair-bodies-and-trailers",
+  "logo": "logos/bair-bodies-and-trailers.svg",
+  "models": [
+    {
+      "id": 5081,
+      "name": "Bair Bodies and Trailers",
+      "slug": "bair-bodies-and-trailers"
+    }
+  ]
+}

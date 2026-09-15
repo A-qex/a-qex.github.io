@@ -1,0 +1,78 @@
+{
+  "id": 13195,
+  "name": "RELIANCE TRAILER",
+  "slug": "reliance-trailer",
+  "logo": "logos/reliance-trailer.svg",
+  "models": [
+    {
+      "id": 6738,
+      "name": "Reliance Trailer Sales, LLC",
+      "slug": "reliance-trailer-sales-llc"
+    },
+    {
+      "id": 21830,
+      "name": "Reliance Trailers",
+      "slug": "reliance-trailers"
+    },
+    {
+      "id": 35039,
+      "name": "FR220A, FR250A, FR280A, FR300A",
+      "slug": "fr220a-fr250a-fr280a-fr300a"
+    },
+    {
+      "id": 35040,
+      "name": "FR220B, FR250B, FR280B, FR300B",
+      "slug": "fr220b-fr250b-fr280b-fr300b"
+    },
+    {
+      "id": 35041,
+      "name": "FR220W, FR250W, FR280W, FR300W, FR350W",
+      "slug": "fr220w-fr250w-fr280w-fr300w-fr350w"
+    },
+    {
+      "id": 35042,
+      "name": "FR220WH, FR250WH, FR280WH, FR300WH, FR350WH",
+      "slug": "fr220wh-fr250wh-fr280wh-fr300wh-fr350wh"
+    },
+    {
+      "id": 35043,
+      "name": "FR220H, FR250H, FR280H, FR300H, FR350H",
+      "slug": "fr220h-fr250h-fr280h-fr300h-fr350h"
+    },
+    {
+      "id": 35044,
+      "name": "FS220R, FS250R, FS280R, FS300R, FS350R",
+      "slug": "fs220r-fs250r-fs280r-fs300r-fs350r"
+    },
+    {
+      "id": 35045,
+      "name": "FS400R, FS450R, FS500R, FS550R",
+      "slug": "fs400r-fs450r-fs500r-fs550r"
+    },
+    {
+      "id": 35046,
+      "name": "FS250, FS280, FS300, FS350, FS400, FS500",
+      "slug": "fs250-fs280-fs300-fs350-fs400-fs500"
+    },
+    {
+      "id": 35047,
+      "name": "BT270, BT300, BT350, BT400, BT450, BT500, BT580",
+      "slug": "bt270-bt300-bt350-bt400-bt450-bt500-bt580"
+    },
+    {
+      "id": 35048,
+      "name": "BT450CT, BT420DZ, BT520DZ",
+      "slug": "bt450ct-bt420dz-bt520dz"
+    },
+    {
+      "id": 35049,
+      "name": "HS120, HS200, HS230, CR180, CC180, IC160",
+      "slug": "hs120-hs200-hs230-cr180-cc180-ic160"
+    },
+    {
+      "id": 35050,
+      "name": "JX-FC, JX-DC, JX-FV, JX-HO, JX-HD, JX-GT, JX-HC, JX-JT, JX-FT, JX-FB, JX-FK",
+      "slug": "jx-fc-jx-dc-jx-fv-jx-ho-jx-hd-jx-gt-jx-hc-jx-jt-jx-ft-jx-fb-jx-fk"
+    }
+  ]
+}

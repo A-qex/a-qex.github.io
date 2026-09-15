@@ -1,0 +1,13 @@
+{
+  "id": 9481,
+  "name": "NTC",
+  "slug": "ntc",
+  "logo": "logos/ntc.svg",
+  "models": [
+    {
+      "id": 17782,
+      "name": "VANGUARD NATIONAL TRAILER CORPORATION (VNTC)",
+      "slug": "vanguard-national-trailer-corporation-vntc"
+    }
+  ]
+}

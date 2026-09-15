@@ -1,0 +1,13 @@
+{
+  "id": 8104,
+  "name": "POLK'S FARM & FAB",
+  "slug": "polk-s-farm-fab",
+  "logo": "logos/polk-s-farm-fab.svg",
+  "models": [
+    {
+      "id": 21634,
+      "name": "Polk's Farm & Fab Trailer",
+      "slug": "polk-s-farm-fab-trailer"
+    }
+  ]
+}

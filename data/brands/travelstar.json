@@ -1,0 +1,83 @@
+{
+  "id": 12994,
+  "name": "TRAVELSTAR",
+  "slug": "travelstar",
+  "logo": "logos/travelstar.svg",
+  "models": [
+    {
+      "id": 34206,
+      "name": "25 TH",
+      "slug": "25-th"
+    },
+    {
+      "id": 34207,
+      "name": "20 FBS",
+      "slug": "20-fbs"
+    },
+    {
+      "id": 34208,
+      "name": "182 RB",
+      "slug": "182-rb"
+    },
+    {
+      "id": 34209,
+      "name": "26 BH",
+      "slug": "26-bh"
+    },
+    {
+      "id": 34210,
+      "name": "19 BH",
+      "slug": "19-bh"
+    },
+    {
+      "id": 34211,
+      "name": "26 BHS",
+      "slug": "26-bhs"
+    },
+    {
+      "id": 34212,
+      "name": "180 BHS",
+      "slug": "180-bhs"
+    },
+    {
+      "id": 34213,
+      "name": "20 MB",
+      "slug": "20-mb"
+    },
+    {
+      "id": 34214,
+      "name": "26 RLS",
+      "slug": "26-rls"
+    },
+    {
+      "id": 34215,
+      "name": "27 BH",
+      "slug": "27-bh"
+    },
+    {
+      "id": 34216,
+      "name": "28 BHS",
+      "slug": "28-bhs"
+    },
+    {
+      "id": 34217,
+      "name": "263 TH",
+      "slug": "263-th"
+    },
+    {
+      "id": 34218,
+      "name": "188 BHS",
+      "slug": "188-bhs"
+    },
+    {
+      "id": 34219,
+      "name": "22 MLS",
+      "slug": "22-mls"
+    },
+    {
+      "id": 34220,
+      "name": "27 BHP",
+      "slug": "27-bhp"
+    }
+  ]
+}

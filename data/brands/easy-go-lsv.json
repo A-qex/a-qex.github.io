@@ -1,0 +1,13 @@
+{
+  "id": 10054,
+  "name": "EASY GO LSV",
+  "slug": "easy-go-lsv",
+  "logo": "logos/easy-go-lsv.svg",
+  "models": [
+    {
+      "id": 25992,
+      "name": "Easy Go LSV",
+      "slug": "easy-go-lsv"
+    }
+  ]
+}

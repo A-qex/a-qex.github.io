@@ -1,0 +1,13 @@
+{
+  "id": 3067,
+  "name": "STURDY BUILT SERVICES",
+  "slug": "sturdy-built-services",
+  "logo": "logos/sturdy-built-services.svg",
+  "models": [
+    {
+      "id": 7089,
+      "name": "Sturdy Built Services",
+      "slug": "sturdy-built-services"
+    }
+  ]
+}

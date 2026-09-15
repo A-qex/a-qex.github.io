@@ -1,0 +1,13 @@
+{
+  "id": 11031,
+  "name": "RENTAL TRAILERS",
+  "slug": "rental-trailers",
+  "logo": "logos/rental-trailers.svg",
+  "models": [
+    {
+      "id": 28810,
+      "name": "RENTAL TRAILERS",
+      "slug": "rental-trailers"
+    }
+  ]
+}

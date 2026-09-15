@@ -1,0 +1,13 @@
+{
+  "id": 1307,
+  "name": "EAGLE HEAD LIFTS",
+  "slug": "eagle-head-lifts",
+  "logo": "logos/eagle-head-lifts.svg",
+  "models": [
+    {
+      "id": 4655,
+      "name": "Eagle Head Lifts",
+      "slug": "eagle-head-lifts"
+    }
+  ]
+}

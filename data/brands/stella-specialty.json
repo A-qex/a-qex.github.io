@@ -1,0 +1,13 @@
+{
+  "id": 9483,
+  "name": "STELLA SPECIALTY",
+  "slug": "stella-specialty",
+  "logo": "logos/stella-specialty.svg",
+  "models": [
+    {
+      "id": 23748,
+      "name": "Stella Specialty",
+      "slug": "stella-specialty"
+    }
+  ]
+}

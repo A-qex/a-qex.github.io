@@ -1,0 +1,13 @@
+{
+  "id": 1659,
+  "name": "CASINJAC",
+  "slug": "casinjac",
+  "logo": "logos/casinjac.svg",
+  "models": [
+    {
+      "id": 5694,
+      "name": "Casinjac",
+      "slug": "casinjac"
+    }
+  ]
+}

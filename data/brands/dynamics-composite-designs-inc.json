@@ -1,0 +1,13 @@
+{
+  "id": 7301,
+  "name": "DYNAMICS COMPOSITE DESIGNS, INC",
+  "slug": "dynamics-composite-designs-inc",
+  "logo": "logos/dynamics-composite-designs-inc.svg",
+  "models": [
+    {
+      "id": 19636,
+      "name": "AERO",
+      "slug": "aero"
+    }
+  ]
+}

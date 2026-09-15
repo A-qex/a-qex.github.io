@@ -1,0 +1,18 @@
+{
+  "id": 3344,
+  "name": "THE ELECTRIC VEHICLE COMPANY",
+  "slug": "the-electric-vehicle-company",
+  "logo": "logos/the-electric-vehicle-company.svg",
+  "models": [
+    {
+      "id": 17241,
+      "name": "MaxiScooter",
+      "slug": "maxiscooter"
+    },
+    {
+      "id": 17242,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    }
+  ]
+}

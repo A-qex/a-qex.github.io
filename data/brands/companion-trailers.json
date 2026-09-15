@@ -1,0 +1,13 @@
+{
+  "id": 1836,
+  "name": "COMPANION TRAILERS",
+  "slug": "companion-trailers",
+  "logo": "logos/companion-trailers.svg",
+  "models": [
+    {
+      "id": 5325,
+      "name": "COMPANION TRAILERS",
+      "slug": "companion-trailers"
+    }
+  ]
+}

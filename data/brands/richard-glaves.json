@@ -1,0 +1,13 @@
+{
+  "id": 7630,
+  "name": "RICHARD GLAVES",
+  "slug": "richard-glaves",
+  "logo": "logos/richard-glaves.svg",
+  "models": [
+    {
+      "id": 20570,
+      "name": "Richard Glaves Trailer",
+      "slug": "richard-glaves-trailer"
+    }
+  ]
+}

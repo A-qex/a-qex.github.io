@@ -1,0 +1,13 @@
+{
+  "id": 12045,
+  "name": "TRUXCO",
+  "slug": "truxco",
+  "logo": "logos/truxco.svg",
+  "models": [
+    {
+      "id": 31235,
+      "name": "Truxco",
+      "slug": "truxco"
+    }
+  ]
+}

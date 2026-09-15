@@ -1,0 +1,13 @@
+{
+  "id": 12370,
+  "name": "VLY",
+  "slug": "vly",
+  "logo": "logos/vly.svg",
+  "models": [
+    {
+      "id": 32275,
+      "name": "VLY",
+      "slug": "vly"
+    }
+  ]
+}

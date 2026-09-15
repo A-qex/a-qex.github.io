@@ -1,0 +1,13 @@
+{
+  "id": 6244,
+  "name": "ROCK-N DIAMOND",
+  "slug": "rock-n-diamond",
+  "logo": "logos/rock-n-diamond.svg",
+  "models": [
+    {
+      "id": 34762,
+      "name": "Rock-N Diamond",
+      "slug": "rock-n-diamond"
+    }
+  ]
+}

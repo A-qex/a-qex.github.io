@@ -1,0 +1,18 @@
+{
+  "id": 1657,
+  "name": "BADGER EQUIPMENT",
+  "slug": "badger-equipment",
+  "logo": "logos/badger-equipment.svg",
+  "models": [
+    {
+      "id": 5074,
+      "name": "Cab Down",
+      "slug": "cab-down"
+    },
+    {
+      "id": 5075,
+      "name": "Little Giant",
+      "slug": "little-giant"
+    }
+  ]
+}

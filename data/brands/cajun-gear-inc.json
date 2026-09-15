@@ -1,0 +1,13 @@
+{
+  "id": 6345,
+  "name": "CAJUN GEAR INC",
+  "slug": "cajun-gear-inc",
+  "logo": "logos/cajun-gear-inc.svg",
+  "models": [
+    {
+      "id": 17574,
+      "name": "Cajun Gear Inc",
+      "slug": "cajun-gear-inc"
+    }
+  ]
+}

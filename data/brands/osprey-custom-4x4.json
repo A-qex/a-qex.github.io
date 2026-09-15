@@ -1,0 +1,23 @@
+{
+  "id": 10094,
+  "name": "OSPREY CUSTOM 4X4",
+  "slug": "osprey-custom-4x4",
+  "logo": "logos/osprey-custom-4x4.svg",
+  "models": [
+    {
+      "id": 26049,
+      "name": "OC90",
+      "slug": "oc90"
+    },
+    {
+      "id": 26050,
+      "name": "OC110",
+      "slug": "oc110"
+    },
+    {
+      "id": 26051,
+      "name": "OC130",
+      "slug": "oc130"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12219,
+  "name": "SPARTAN TECHS",
+  "slug": "spartan-techs",
+  "logo": "logos/spartan-techs.svg",
+  "models": [
+    {
+      "id": 31855,
+      "name": "SPARTAN TECHS",
+      "slug": "spartan-techs"
+    }
+  ]
+}

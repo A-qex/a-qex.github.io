@@ -1,0 +1,13 @@
+{
+  "id": 9682,
+  "name": "WAYCASTER PERFORMANCE",
+  "slug": "waycaster-performance",
+  "logo": "logos/waycaster-performance.svg",
+  "models": [
+    {
+      "id": 24718,
+      "name": "Waycaster Performance",
+      "slug": "waycaster-performance"
+    }
+  ]
+}

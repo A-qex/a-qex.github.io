@@ -1,0 +1,23 @@
+{
+  "id": 4846,
+  "name": "ATT R&D",
+  "slug": "att-r-d",
+  "logo": "logos/att-r-d.svg",
+  "models": [
+    {
+      "id": 10939,
+      "name": "Always",
+      "slug": "always"
+    },
+    {
+      "id": 10940,
+      "name": "Invita",
+      "slug": "invita"
+    },
+    {
+      "id": 10941,
+      "name": "Parade",
+      "slug": "parade"
+    }
+  ]
+}

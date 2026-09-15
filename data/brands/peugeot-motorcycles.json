@@ -1,0 +1,28 @@
+{
+  "id": 8516,
+  "name": "PEUGEOT MOTORCYCLES",
+  "slug": "peugeot-motorcycles",
+  "logo": "logos/peugeot-motorcycles.svg",
+  "models": [
+    {
+      "id": 22458,
+      "name": "Speedfight2",
+      "slug": "speedfight2"
+    },
+    {
+      "id": 22459,
+      "name": "Vivacity",
+      "slug": "vivacity"
+    },
+    {
+      "id": 22460,
+      "name": "Looxor",
+      "slug": "looxor"
+    },
+    {
+      "id": 22461,
+      "name": "Trekker",
+      "slug": "trekker"
+    }
+  ]
+}

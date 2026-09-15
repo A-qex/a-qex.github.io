@@ -1,0 +1,13 @@
+{
+  "id": 6286,
+  "name": "OSBORNES WELDING",
+  "slug": "osbornes-welding",
+  "logo": "logos/osbornes-welding.svg",
+  "models": [
+    {
+      "id": 17401,
+      "name": "Osbornes Welding",
+      "slug": "osbornes-welding"
+    }
+  ]
+}

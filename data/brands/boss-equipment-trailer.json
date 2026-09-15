@@ -1,0 +1,13 @@
+{
+  "id": 6000,
+  "name": "BOSS EQUIPMENT TRAILER",
+  "slug": "boss-equipment-trailer",
+  "logo": "logos/boss-equipment-trailer.svg",
+  "models": [
+    {
+      "id": 15747,
+      "name": "Boss Equipment Trailer",
+      "slug": "boss-equipment-trailer"
+    }
+  ]
+}

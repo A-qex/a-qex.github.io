@@ -1,0 +1,13 @@
+{
+  "id": 6487,
+  "name": "AUSTIN EV METRO",
+  "slug": "austin-ev-metro",
+  "logo": "logos/austin-ev-metro.svg",
+  "models": [
+    {
+      "id": 17801,
+      "name": "ACME",
+      "slug": "acme"
+    }
+  ]
+}

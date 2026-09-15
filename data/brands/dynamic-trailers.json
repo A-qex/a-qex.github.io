@@ -1,0 +1,13 @@
+{
+  "id": 1227,
+  "name": "DYNAMIC TRAILERS",
+  "slug": "dynamic-trailers",
+  "logo": "logos/dynamic-trailers.svg",
+  "models": [
+    {
+      "id": 4549,
+      "name": "Dynamic Trailers",
+      "slug": "dynamic-trailers"
+    }
+  ]
+}

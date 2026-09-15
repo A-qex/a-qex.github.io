@@ -1,0 +1,13 @@
+{
+  "id": 11984,
+  "name": "COSMI",
+  "slug": "cosmi",
+  "logo": "logos/cosmi.svg",
+  "models": [
+    {
+      "id": 31081,
+      "name": "COSMI",
+      "slug": "cosmi"
+    }
+  ]
+}

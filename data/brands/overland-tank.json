@@ -1,0 +1,13 @@
+{
+  "id": 2492,
+  "name": "OVERLAND TANK",
+  "slug": "overland-tank",
+  "logo": "logos/overland-tank.svg",
+  "models": [
+    {
+      "id": 6314,
+      "name": "Overland Tank",
+      "slug": "overland-tank"
+    }
+  ]
+}

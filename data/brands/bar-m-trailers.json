@@ -1,0 +1,13 @@
+{
+  "id": 12528,
+  "name": "BAR M TRAILERS",
+  "slug": "bar-m-trailers",
+  "logo": "logos/bar-m-trailers.svg",
+  "models": [
+    {
+      "id": 32651,
+      "name": "Bar M Trailers",
+      "slug": "bar-m-trailers"
+    }
+  ]
+}

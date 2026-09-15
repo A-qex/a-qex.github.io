@@ -1,0 +1,13 @@
+{
+  "id": 14141,
+  "name": "BLAISON HOMES",
+  "slug": "blaison-homes",
+  "logo": "logos/blaison-homes.svg",
+  "models": [
+    {
+      "id": 38112,
+      "name": "Blaison Homes",
+      "slug": "blaison-homes"
+    }
+  ]
+}

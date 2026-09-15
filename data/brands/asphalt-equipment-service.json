@@ -1,0 +1,13 @@
+{
+  "id": 3940,
+  "name": "ASPHALT EQUIPMENT & SERVICE",
+  "slug": "asphalt-equipment-service",
+  "logo": "logos/asphalt-equipment-service.svg",
+  "models": [
+    {
+      "id": 8571,
+      "name": "Asphalt Equipment & Service",
+      "slug": "asphalt-equipment-service"
+    }
+  ]
+}

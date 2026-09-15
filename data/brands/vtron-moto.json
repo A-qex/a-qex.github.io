@@ -1,0 +1,108 @@
+{
+  "id": 13495,
+  "name": "VTRON MOTO",
+  "slug": "vtron-moto",
+  "logo": "logos/vtron-moto.svg",
+  "models": [
+    {
+      "id": 35867,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 35874,
+      "name": "EM02",
+      "slug": "em02"
+    },
+    {
+      "id": 35881,
+      "name": "EM03",
+      "slug": "em03"
+    },
+    {
+      "id": 35888,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 35895,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 35902,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 35909,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 35916,
+      "name": "EM08",
+      "slug": "em08"
+    },
+    {
+      "id": 35923,
+      "name": "EM09",
+      "slug": "em09"
+    },
+    {
+      "id": 35930,
+      "name": "EM10",
+      "slug": "em10"
+    },
+    {
+      "id": 35937,
+      "name": "EM11",
+      "slug": "em11"
+    },
+    {
+      "id": 35944,
+      "name": "EM12",
+      "slug": "em12"
+    },
+    {
+      "id": 35951,
+      "name": "EM13",
+      "slug": "em13"
+    },
+    {
+      "id": 35958,
+      "name": "EM14",
+      "slug": "em14"
+    },
+    {
+      "id": 35965,
+      "name": "EM15",
+      "slug": "em15"
+    },
+    {
+      "id": 35972,
+      "name": "EM16",
+      "slug": "em16"
+    },
+    {
+      "id": 35979,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 35986,
+      "name": "EM18",
+      "slug": "em18"
+    },
+    {
+      "id": 35993,
+      "name": "EM19",
+      "slug": "em19"
+    },
+    {
+      "id": 36000,
+      "name": "EM20",
+      "slug": "em20"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 6886,
+  "name": "SMITH TRAILERS",
+  "slug": "smith-trailers",
+  "logo": "logos/smith-trailers.svg",
+  "models": [
+    {
+      "id": 5429,
+      "name": "Blacksmith Trailers",
+      "slug": "blacksmith-trailers"
+    },
+    {
+      "id": 18395,
+      "name": "SMITH TRAILERS",
+      "slug": "smith-trailers"
+    },
+    {
+      "id": 27646,
+      "name": "Newsmith Trailers",
+      "slug": "newsmith-trailers"
+    }
+  ]
+}

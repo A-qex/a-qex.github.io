@@ -1,0 +1,13 @@
+{
+  "id": 9112,
+  "name": "COMPETITION TRAILERS",
+  "slug": "competition-trailers",
+  "logo": "logos/competition-trailers.svg",
+  "models": [
+    {
+      "id": 23345,
+      "name": "Competition Trailers",
+      "slug": "competition-trailers"
+    }
+  ]
+}

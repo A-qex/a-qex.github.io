@@ -1,0 +1,13 @@
+{
+  "id": 5830,
+  "name": "TAG-ALONG",
+  "slug": "tag-along",
+  "logo": "logos/tag-along.svg",
+  "models": [
+    {
+      "id": 15234,
+      "name": "M.G. Rhoads Co. Trailer",
+      "slug": "m-g-rhoads-co-trailer"
+    }
+  ]
+}

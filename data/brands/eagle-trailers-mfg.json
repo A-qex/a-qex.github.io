@@ -1,0 +1,13 @@
+{
+  "id": 8313,
+  "name": "EAGLE TRAILERS MFG",
+  "slug": "eagle-trailers-mfg",
+  "logo": "logos/eagle-trailers-mfg.svg",
+  "models": [
+    {
+      "id": 22101,
+      "name": "Eagle Trailers Mfg",
+      "slug": "eagle-trailers-mfg"
+    }
+  ]
+}

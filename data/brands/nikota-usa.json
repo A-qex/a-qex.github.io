@@ -1,0 +1,23 @@
+{
+  "id": 6437,
+  "name": "NIKOTA USA",
+  "slug": "nikota-usa",
+  "logo": "logos/nikota-usa.svg",
+  "models": [
+    {
+      "id": 17696,
+      "name": "Retro",
+      "slug": "retro"
+    },
+    {
+      "id": 17697,
+      "name": "Fusion",
+      "slug": "fusion"
+    },
+    {
+      "id": 17698,
+      "name": "Freedom",
+      "slug": "freedom"
+    }
+  ]
+}

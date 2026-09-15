@@ -1,0 +1,13 @@
+{
+  "id": 2865,
+  "name": "RAGING IRON CHOPPERS",
+  "slug": "raging-iron-choppers",
+  "logo": "logos/raging-iron-choppers.svg",
+  "models": [
+    {
+      "id": 6809,
+      "name": "Raging Iron Choppers",
+      "slug": "raging-iron-choppers"
+    }
+  ]
+}

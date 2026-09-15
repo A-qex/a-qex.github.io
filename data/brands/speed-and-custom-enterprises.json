@@ -1,0 +1,13 @@
+{
+  "id": 4402,
+  "name": "SPEED AND CUSTOM ENTERPRISES",
+  "slug": "speed-and-custom-enterprises",
+  "logo": "logos/speed-and-custom-enterprises.svg",
+  "models": [
+    {
+      "id": 9205,
+      "name": "Speed and Custom Enterprises, LLC",
+      "slug": "speed-and-custom-enterprises-llc"
+    }
+  ]
+}

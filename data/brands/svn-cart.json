@@ -1,0 +1,43 @@
+{
+  "id": 12399,
+  "name": "SVN-CART",
+  "slug": "svn-cart",
+  "logo": "logos/svn-cart.svg",
+  "models": [
+    {
+      "id": 32336,
+      "name": "TXV",
+      "slug": "txv"
+    },
+    {
+      "id": 32337,
+      "name": "MXV",
+      "slug": "mxv"
+    },
+    {
+      "id": 32339,
+      "name": "UTV",
+      "slug": "utv"
+    },
+    {
+      "id": 32340,
+      "name": "MGF",
+      "slug": "mgf"
+    },
+    {
+      "id": 32341,
+      "name": "LSV",
+      "slug": "lsv"
+    },
+    {
+      "id": 33123,
+      "name": "F4",
+      "slug": "f4"
+    },
+    {
+      "id": 33124,
+      "name": "F6",
+      "slug": "f6"
+    }
+  ]
+}

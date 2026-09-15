@@ -1,0 +1,13 @@
+{
+  "id": 7332,
+  "name": "WENGER CORP",
+  "slug": "wenger-corp",
+  "logo": "logos/wenger-corp.svg",
+  "models": [
+    {
+      "id": 19677,
+      "name": "Wenger Corp Trailer",
+      "slug": "wenger-corp-trailer"
+    }
+  ]
+}

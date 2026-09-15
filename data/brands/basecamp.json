@@ -1,0 +1,13 @@
+{
+  "id": 2976,
+  "name": "BASECAMP",
+  "slug": "basecamp",
+  "logo": "logos/basecamp.svg",
+  "models": [
+    {
+      "id": 6981,
+      "name": "Portland Vintage",
+      "slug": "portland-vintage"
+    }
+  ]
+}

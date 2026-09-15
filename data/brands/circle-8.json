@@ -1,0 +1,13 @@
+{
+  "id": 10869,
+  "name": "CIRCLE 8",
+  "slug": "circle-8",
+  "logo": "logos/circle-8.svg",
+  "models": [
+    {
+      "id": 28429,
+      "name": "Circle 8",
+      "slug": "circle-8"
+    }
+  ]
+}

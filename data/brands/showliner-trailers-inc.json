@@ -1,0 +1,13 @@
+{
+  "id": 8203,
+  "name": "SHOWLINER TRAILERS INC",
+  "slug": "showliner-trailers-inc",
+  "logo": "logos/showliner-trailers-inc.svg",
+  "models": [
+    {
+      "id": 21879,
+      "name": "Standard",
+      "slug": "standard"
+    }
+  ]
+}

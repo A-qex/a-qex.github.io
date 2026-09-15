@@ -1,0 +1,13 @@
+{
+  "id": 1165,
+  "name": "ARNOLD MACHINE",
+  "slug": "arnold-machine",
+  "logo": "logos/arnold-machine.svg",
+  "models": [
+    {
+      "id": 4477,
+      "name": "Arnold Machine",
+      "slug": "arnold-machine"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": 13651,
+  "name": "SPECIALTY TRAILERS",
+  "slug": "specialty-trailers",
+  "logo": "logos/specialty-trailers.svg",
+  "models": [
+    {
+      "id": 17784,
+      "name": "Quality Specialty Trailers",
+      "slug": "quality-specialty-trailers"
+    },
+    {
+      "id": 20907,
+      "name": "Line Up",
+      "slug": "line-up"
+    },
+    {
+      "id": 20908,
+      "name": "Cargo",
+      "slug": "cargo"
+    },
+    {
+      "id": 20909,
+      "name": "Center",
+      "slug": "center"
+    },
+    {
+      "id": 20910,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 20911,
+      "name": "Racecar",
+      "slug": "racecar"
+    },
+    {
+      "id": 20912,
+      "name": "Horse",
+      "slug": "horse"
+    },
+    {
+      "id": 20913,
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "id": 21266,
+      "name": "Southwest Specialty Trailers",
+      "slug": "southwest-specialty-trailers"
+    },
+    {
+      "id": 22541,
+      "name": "Elite Specialty Trailers, LLC",
+      "slug": "elite-specialty-trailers-llc"
+    },
+    {
+      "id": 23447,
+      "name": "Lang Specialty Trailers",
+      "slug": "lang-specialty-trailers"
+    },
+    {
+      "id": 36460,
+      "name": "Specialty Trailers",
+      "slug": "specialty-trailers"
+    }
+  ]
+}

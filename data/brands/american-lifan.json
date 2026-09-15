@@ -1,0 +1,13 @@
+{
+  "id": 10085,
+  "name": "AMERICAN LIFAN",
+  "slug": "american-lifan",
+  "logo": "logos/american-lifan.svg",
+  "models": [
+    {
+      "id": 26583,
+      "name": "American Lifan",
+      "slug": "american-lifan"
+    }
+  ]
+}

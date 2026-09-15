@@ -1,0 +1,13 @@
+{
+  "id": 6812,
+  "name": "ALMAR MANUFACTURING",
+  "slug": "almar-manufacturing",
+  "logo": "logos/almar-manufacturing.svg",
+  "models": [
+    {
+      "id": 18256,
+      "name": "ALMAR MANUFACTURING",
+      "slug": "almar-manufacturing"
+    }
+  ]
+}

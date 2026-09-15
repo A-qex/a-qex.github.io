@@ -1,0 +1,13 @@
+{
+  "id": 13954,
+  "name": "BETA FUELING",
+  "slug": "beta-fueling",
+  "logo": "logos/beta-fueling.svg",
+  "models": [
+    {
+      "id": 37372,
+      "name": "Beta",
+      "slug": "beta"
+    }
+  ]
+}

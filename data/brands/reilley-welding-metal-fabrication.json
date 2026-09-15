@@ -1,0 +1,13 @@
+{
+  "id": 2794,
+  "name": "REILLEY WELDING & METAL FABRICATION",
+  "slug": "reilley-welding-metal-fabrication",
+  "logo": "logos/reilley-welding-metal-fabrication.svg",
+  "models": [
+    {
+      "id": 6735,
+      "name": "Reilley Welding & Metal Fabrication",
+      "slug": "reilley-welding-metal-fabrication"
+    }
+  ]
+}

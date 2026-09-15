@@ -1,0 +1,13 @@
+{
+  "id": 11766,
+  "name": "UAM CARTS",
+  "slug": "uam-carts",
+  "logo": "logos/uam-carts.svg",
+  "models": [
+    {
+      "id": 30408,
+      "name": "UAM Carts",
+      "slug": "uam-carts"
+    }
+  ]
+}

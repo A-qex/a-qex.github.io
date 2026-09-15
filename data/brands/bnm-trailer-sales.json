@@ -1,0 +1,13 @@
+{
+  "id": 5658,
+  "name": "BNM TRAILER SALES",
+  "slug": "bnm-trailer-sales",
+  "logo": "logos/bnm-trailer-sales.svg",
+  "models": [
+    {
+      "id": 14570,
+      "name": "BNM Trailer Sales",
+      "slug": "bnm-trailer-sales"
+    }
+  ]
+}

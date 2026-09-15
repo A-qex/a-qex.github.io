@@ -1,0 +1,13 @@
+{
+  "id": 561,
+  "name": "TURTLEBACK TRAILERS",
+  "slug": "turtleback-trailers",
+  "logo": "logos/turtleback-trailers.svg",
+  "models": [
+    {
+      "id": 2882,
+      "name": "Turtleback Trailers",
+      "slug": "turtleback-trailers"
+    }
+  ]
+}

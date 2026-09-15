@@ -1,0 +1,13 @@
+{
+  "id": 14150,
+  "name": "SHIELD CARGO",
+  "slug": "shield-cargo",
+  "logo": "logos/shield-cargo.svg",
+  "models": [
+    {
+      "id": 38166,
+      "name": "Shield Cargo",
+      "slug": "shield-cargo"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10875,
+  "name": "NEWTON CUSTOM TRAILER",
+  "slug": "newton-custom-trailer",
+  "logo": "logos/newton-custom-trailer.svg",
+  "models": [
+    {
+      "id": 28446,
+      "name": "Newton Custom Trailer",
+      "slug": "newton-custom-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13547,
+  "name": "NORDTEK TRAILERS INC",
+  "slug": "nordtek-trailers-inc",
+  "logo": "logos/nordtek-trailers-inc.svg",
+  "models": [
+    {
+      "id": 36073,
+      "name": "Nordtek Trailers Inc",
+      "slug": "nordtek-trailers-inc"
+    }
+  ]
+}

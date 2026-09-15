@@ -1,0 +1,13 @@
+{
+  "id": 7480,
+  "name": "T&M CUSTOM TRAILERS LLC",
+  "slug": "t-m-custom-trailers-llc",
+  "logo": "logos/t-m-custom-trailers-llc.svg",
+  "models": [
+    {
+      "id": 34782,
+      "name": "T&M Custom Trailers LLC",
+      "slug": "t-m-custom-trailers-llc"
+    }
+  ]
+}

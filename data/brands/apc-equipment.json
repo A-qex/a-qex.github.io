@@ -1,0 +1,13 @@
+{
+  "id": 6749,
+  "name": "APC EQUIPMENT",
+  "slug": "apc-equipment",
+  "logo": "logos/apc-equipment.svg",
+  "models": [
+    {
+      "id": 18167,
+      "name": "APC EQUIPMENT",
+      "slug": "apc-equipment"
+    }
+  ]
+}

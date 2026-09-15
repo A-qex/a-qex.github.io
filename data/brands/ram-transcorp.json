@@ -1,0 +1,13 @@
+{
+  "id": 2834,
+  "name": "RAM TRANSCORP",
+  "slug": "ram-transcorp",
+  "logo": "logos/ram-transcorp.svg",
+  "models": [
+    {
+      "id": 6777,
+      "name": "Ram Transcorp",
+      "slug": "ram-transcorp"
+    }
+  ]
+}

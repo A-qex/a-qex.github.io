@@ -1,0 +1,13 @@
+{
+  "id": 13364,
+  "name": "AMW (AUSTIN MOTOR WORKS, INC)",
+  "slug": "amw-austin-motor-works-inc",
+  "logo": "logos/amw-austin-motor-works-inc.svg",
+  "models": [
+    {
+      "id": 35421,
+      "name": "Arc",
+      "slug": "arc"
+    }
+  ]
+}

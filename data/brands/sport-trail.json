@@ -1,0 +1,33 @@
+{
+  "id": 12509,
+  "name": "SPORT TRAIL",
+  "slug": "sport-trail",
+  "logo": "logos/sport-trail.svg",
+  "models": [
+    {
+      "id": 3857,
+      "name": "American Sport Trailer",
+      "slug": "american-sport-trailer"
+    },
+    {
+      "id": 12341,
+      "name": "TarasPort Trailers",
+      "slug": "tarasport-trailers"
+    },
+    {
+      "id": 21810,
+      "name": "Motorsport Trailers, Inc",
+      "slug": "motorsport-trailers-inc"
+    },
+    {
+      "id": 26033,
+      "name": "Pro Sport Trailers",
+      "slug": "pro-sport-trailers"
+    },
+    {
+      "id": 32619,
+      "name": "SPORT TRAIL",
+      "slug": "sport-trail"
+    }
+  ]
+}

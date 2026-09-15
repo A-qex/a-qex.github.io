@@ -1,0 +1,13 @@
+{
+  "id": 13698,
+  "name": "SIN TRANS",
+  "slug": "sin-trans",
+  "logo": "logos/sin-trans.svg",
+  "models": [
+    {
+      "id": 36578,
+      "name": "Sin Trans",
+      "slug": "sin-trans"
+    }
+  ]
+}

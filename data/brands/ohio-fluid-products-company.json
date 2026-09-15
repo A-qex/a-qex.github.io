@@ -1,0 +1,13 @@
+{
+  "id": 7778,
+  "name": "OHIO FLUID PRODUCTS COMPANY",
+  "slug": "ohio-fluid-products-company",
+  "logo": "logos/ohio-fluid-products-company.svg",
+  "models": [
+    {
+      "id": 20839,
+      "name": "Ohio Fluid Products Company",
+      "slug": "ohio-fluid-products-company"
+    }
+  ]
+}

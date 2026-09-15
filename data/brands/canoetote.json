@@ -1,0 +1,13 @@
+{
+  "id": 6170,
+  "name": "CANOETOTE",
+  "slug": "canoetote",
+  "logo": "logos/canoetote.svg",
+  "models": [
+    {
+      "id": 16308,
+      "name": "Canoetote",
+      "slug": "canoetote"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13874,
+  "name": "TIDERITE",
+  "slug": "tiderite",
+  "logo": "logos/tiderite.svg",
+  "models": [
+    {
+      "id": 37245,
+      "name": "TideRite",
+      "slug": "tiderite"
+    }
+  ]
+}

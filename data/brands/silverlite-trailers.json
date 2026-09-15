@@ -1,0 +1,88 @@
+{
+  "id": 3678,
+  "name": "SILVERLITE TRAILERS",
+  "slug": "silverlite-trailers",
+  "logo": "logos/silverlite-trailers.svg",
+  "models": [
+    {
+      "id": 8102,
+      "name": "Bandit",
+      "slug": "bandit"
+    },
+    {
+      "id": 8103,
+      "name": "Ranch Lite",
+      "slug": "ranch-lite"
+    },
+    {
+      "id": 8104,
+      "name": "Circuit Deluxe",
+      "slug": "circuit-deluxe"
+    },
+    {
+      "id": 8105,
+      "name": "Prestige/Equestralite",
+      "slug": "prestige-equestralite"
+    },
+    {
+      "id": 8106,
+      "name": "Freedom",
+      "slug": "freedom"
+    },
+    {
+      "id": 8107,
+      "name": "Cargolite",
+      "slug": "cargolite"
+    },
+    {
+      "id": 8108,
+      "name": "Patroit",
+      "slug": "patroit"
+    },
+    {
+      "id": 8109,
+      "name": "Roper",
+      "slug": "roper"
+    },
+    {
+      "id": 8110,
+      "name": "Stock Lite",
+      "slug": "stock-lite"
+    },
+    {
+      "id": 8111,
+      "name": "Trailblazer",
+      "slug": "trailblazer"
+    },
+    {
+      "id": 8112,
+      "name": "Ultralite",
+      "slug": "ultralite"
+    },
+    {
+      "id": 8113,
+      "name": "Westerner",
+      "slug": "westerner"
+    },
+    {
+      "id": 8114,
+      "name": "Car Lite",
+      "slug": "car-lite"
+    },
+    {
+      "id": 8115,
+      "name": "Spirit",
+      "slug": "spirit"
+    },
+    {
+      "id": 18508,
+      "name": "Executive",
+      "slug": "executive"
+    },
+    {
+      "id": 18509,
+      "name": "Western",
+      "slug": "western"
+    }
+  ]
+}

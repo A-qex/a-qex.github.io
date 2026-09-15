@@ -1,0 +1,13 @@
+{
+  "id": 12760,
+  "name": "TROXUS",
+  "slug": "troxus",
+  "logo": "logos/troxus.svg",
+  "models": [
+    {
+      "id": 33598,
+      "name": "TROXUS",
+      "slug": "troxus"
+    }
+  ]
+}

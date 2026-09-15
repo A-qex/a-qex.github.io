@@ -1,0 +1,13 @@
+{
+  "id": 652,
+  "name": "CUSTOM MAX TRAILERS",
+  "slug": "custom-max-trailers",
+  "logo": "logos/custom-max-trailers.svg",
+  "models": [
+    {
+      "id": 3726,
+      "name": "Custom Max Trailers",
+      "slug": "custom-max-trailers"
+    }
+  ]
+}

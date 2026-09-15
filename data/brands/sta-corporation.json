@@ -1,0 +1,18 @@
+{
+  "id": 7927,
+  "name": "STA CORPORATION",
+  "slug": "sta-corporation",
+  "logo": "logos/sta-corporation.svg",
+  "models": [
+    {
+      "id": 21196,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 21197,
+      "name": "Heavy Duty",
+      "slug": "heavy-duty"
+    }
+  ]
+}

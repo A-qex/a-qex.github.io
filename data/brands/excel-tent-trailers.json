@@ -1,0 +1,13 @@
+{
+  "id": 13569,
+  "name": "EXCEL TENT TRAILERS",
+  "slug": "excel-tent-trailers",
+  "logo": "logos/excel-tent-trailers.svg",
+  "models": [
+    {
+      "id": 36113,
+      "name": "Excel Tent Trailers",
+      "slug": "excel-tent-trailers"
+    }
+  ]
+}

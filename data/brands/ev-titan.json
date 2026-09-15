@@ -1,0 +1,13 @@
+{
+  "id": 11457,
+  "name": "EV TITAN",
+  "slug": "ev-titan",
+  "logo": "logos/ev-titan.svg",
+  "models": [
+    {
+      "id": 29642,
+      "name": "EV TITAN",
+      "slug": "ev-titan"
+    }
+  ]
+}

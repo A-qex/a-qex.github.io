@@ -1,0 +1,38 @@
+{
+  "id": 7183,
+  "name": "CART-AWAY CONCRETE",
+  "slug": "cart-away-concrete",
+  "logo": "logos/cart-away-concrete.svg",
+  "models": [
+    {
+      "id": 8639,
+      "name": "Cart-Away Concrete Systems, Inc.",
+      "slug": "cart-away-concrete-systems-inc"
+    },
+    {
+      "id": 19273,
+      "name": "Model 2.5",
+      "slug": "model-2-5"
+    },
+    {
+      "id": 19274,
+      "name": "Model 10",
+      "slug": "model-10"
+    },
+    {
+      "id": 19275,
+      "name": "Model 1.25",
+      "slug": "model-1-25"
+    },
+    {
+      "id": 19276,
+      "name": "Model 1 Poly",
+      "slug": "model-1-poly"
+    },
+    {
+      "id": 19277,
+      "name": "Model 560",
+      "slug": "model-560"
+    }
+  ]
+}

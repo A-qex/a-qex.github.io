@@ -1,0 +1,13 @@
+{
+  "id": 12686,
+  "name": "RHINO CHASSIS",
+  "slug": "rhino-chassis",
+  "logo": "logos/rhino-chassis.svg",
+  "models": [
+    {
+      "id": 33251,
+      "name": "Rhino Chassis",
+      "slug": "rhino-chassis"
+    }
+  ]
+}

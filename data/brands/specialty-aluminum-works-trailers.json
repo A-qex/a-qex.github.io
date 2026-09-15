@@ -1,0 +1,13 @@
+{
+  "id": 4403,
+  "name": "SPECIALTY ALUMINUM WORKS - TRAILERS",
+  "slug": "specialty-aluminum-works-trailers",
+  "logo": "logos/specialty-aluminum-works-trailers.svg",
+  "models": [
+    {
+      "id": 9206,
+      "name": "Specialty Aluminum Works - Trailers",
+      "slug": "specialty-aluminum-works-trailers"
+    }
+  ]
+}

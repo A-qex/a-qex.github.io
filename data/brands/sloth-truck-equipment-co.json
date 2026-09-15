@@ -1,0 +1,13 @@
+{
+  "id": 7367,
+  "name": "SLOTH TRUCK EQUIPMENT CO",
+  "slug": "sloth-truck-equipment-co",
+  "logo": "logos/sloth-truck-equipment-co.svg",
+  "models": [
+    {
+      "id": 19727,
+      "name": "Pup / Pony End Dump Trailer",
+      "slug": "pup-pony-end-dump-trailer"
+    }
+  ]
+}

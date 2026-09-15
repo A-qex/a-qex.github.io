@@ -1,0 +1,13 @@
+{
+  "id": 871,
+  "name": "BERT WALTERS AND SONS",
+  "slug": "bert-walters-and-sons",
+  "logo": "logos/bert-walters-and-sons.svg",
+  "models": [
+    {
+      "id": 5611,
+      "name": "Bert Walters and Sons",
+      "slug": "bert-walters-and-sons"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": 9768,
+  "name": "ENVIROTECH DRIVE SYSTEMS INCORPORATED",
+  "slug": "envirotech-drive-systems-incorporated",
+  "logo": "logos/envirotech-drive-systems-incorporated.svg",
+  "models": [
+    {
+      "id": 25009,
+      "name": "Urban",
+      "slug": "urban"
+    },
+    {
+      "id": 25010,
+      "name": "Logistic",
+      "slug": "logistic"
+    },
+    {
+      "id": 27213,
+      "name": "EC4",
+      "slug": "ec4"
+    },
+    {
+      "id": 27214,
+      "name": "eTuatara",
+      "slug": "etuatara"
+    },
+    {
+      "id": 27495,
+      "name": "EC15",
+      "slug": "ec15"
+    },
+    {
+      "id": 30532,
+      "name": "E Go",
+      "slug": "e-go"
+    },
+    {
+      "id": 30533,
+      "name": "Bumble Bee",
+      "slug": "bumble-bee"
+    },
+    {
+      "id": 30534,
+      "name": "E 1000",
+      "slug": "e-1000"
+    },
+    {
+      "id": 30535,
+      "name": "E 2000",
+      "slug": "e-2000"
+    },
+    {
+      "id": 32347,
+      "name": "Zipper",
+      "slug": "zipper"
+    },
+    {
+      "id": 35286,
+      "name": "Logistic",
+      "slug": "logistic"
+    }
+  ]
+}

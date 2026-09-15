@@ -1,0 +1,13 @@
+{
+  "id": 6247,
+  "name": "STARBOARD",
+  "slug": "starboard",
+  "logo": "logos/starboard.svg",
+  "models": [
+    {
+      "id": 17323,
+      "name": "Starboard Trailer",
+      "slug": "starboard-trailer"
+    }
+  ]
+}

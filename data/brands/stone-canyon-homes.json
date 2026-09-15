@@ -1,0 +1,13 @@
+{
+  "id": 12129,
+  "name": "STONE CANYON HOMES",
+  "slug": "stone-canyon-homes",
+  "logo": "logos/stone-canyon-homes.svg",
+  "models": [
+    {
+      "id": 31538,
+      "name": "Stone Canyon Homes",
+      "slug": "stone-canyon-homes"
+    }
+  ]
+}

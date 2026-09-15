@@ -1,0 +1,13 @@
+{
+  "id": 12259,
+  "name": "THERMO KING OF FARGO",
+  "slug": "thermo-king-of-fargo",
+  "logo": "logos/thermo-king-of-fargo.svg",
+  "models": [
+    {
+      "id": 31958,
+      "name": "Thermo King of Fargo",
+      "slug": "thermo-king-of-fargo"
+    }
+  ]
+}

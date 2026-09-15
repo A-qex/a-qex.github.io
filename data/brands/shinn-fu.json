@@ -1,0 +1,13 @@
+{
+  "id": 5981,
+  "name": "SHINN FU",
+  "slug": "shinn-fu",
+  "logo": "logos/shinn-fu.svg",
+  "models": [
+    {
+      "id": 15708,
+      "name": "SHINN FU",
+      "slug": "shinn-fu"
+    }
+  ]
+}

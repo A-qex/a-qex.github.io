@@ -1,0 +1,13 @@
+{
+  "id": 8071,
+  "name": "WINDSOR TRAILER",
+  "slug": "windsor-trailer",
+  "logo": "logos/windsor-trailer.svg",
+  "models": [
+    {
+      "id": 21546,
+      "name": "Windsor Trailer",
+      "slug": "windsor-trailer"
+    }
+  ]
+}

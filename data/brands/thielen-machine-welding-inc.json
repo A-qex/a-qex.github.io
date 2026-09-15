@@ -1,0 +1,13 @@
+{
+  "id": 6760,
+  "name": "THIELEN MACHINE & WELDING, INC",
+  "slug": "thielen-machine-welding-inc",
+  "logo": "logos/thielen-machine-welding-inc.svg",
+  "models": [
+    {
+      "id": 18180,
+      "name": "Slat Trax",
+      "slug": "slat-trax"
+    }
+  ]
+}

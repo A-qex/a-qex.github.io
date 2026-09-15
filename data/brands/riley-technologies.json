@@ -1,0 +1,13 @@
+{
+  "id": 2933,
+  "name": "RILEY TECHNOLOGIES",
+  "slug": "riley-technologies",
+  "logo": "logos/riley-technologies.svg",
+  "models": [
+    {
+      "id": 6915,
+      "name": "Riley Technologies, LLC",
+      "slug": "riley-technologies-llc"
+    }
+  ]
+}

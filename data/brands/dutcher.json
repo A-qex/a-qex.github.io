@@ -1,0 +1,18 @@
+{
+  "id": 6020,
+  "name": "DUTCHER",
+  "slug": "dutcher",
+  "logo": "logos/dutcher.svg",
+  "models": [
+    {
+      "id": 15789,
+      "name": "Dutcher",
+      "slug": "dutcher"
+    },
+    {
+      "id": 23163,
+      "name": "TransiTax",
+      "slug": "transitax"
+    }
+  ]
+}

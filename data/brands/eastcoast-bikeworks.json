@@ -1,0 +1,13 @@
+{
+  "id": 4107,
+  "name": "EASTCOAST BIKEWORKS",
+  "slug": "eastcoast-bikeworks",
+  "logo": "logos/eastcoast-bikeworks.svg",
+  "models": [
+    {
+      "id": 8817,
+      "name": "Eastcoast Bikeworks",
+      "slug": "eastcoast-bikeworks"
+    }
+  ]
+}

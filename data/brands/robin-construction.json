@@ -1,0 +1,13 @@
+{
+  "id": 3168,
+  "name": "ROBIN CONSTRUCTION",
+  "slug": "robin-construction",
+  "logo": "logos/robin-construction.svg",
+  "models": [
+    {
+      "id": 7269,
+      "name": "Robin Construction, LLC",
+      "slug": "robin-construction-llc"
+    }
+  ]
+}

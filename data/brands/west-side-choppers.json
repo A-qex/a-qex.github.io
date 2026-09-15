@@ -1,0 +1,13 @@
+{
+  "id": 3746,
+  "name": "WEST SIDE CHOPPERS",
+  "slug": "west-side-choppers",
+  "logo": "logos/west-side-choppers.svg",
+  "models": [
+    {
+      "id": 8214,
+      "name": "West Side Choppers",
+      "slug": "west-side-choppers"
+    }
+  ]
+}

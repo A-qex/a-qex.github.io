@@ -1,0 +1,18 @@
+{
+  "id": 4767,
+  "name": "PAGANI",
+  "slug": "pagani",
+  "logo": "logos/pagani.svg",
+  "models": [
+    {
+      "id": 10444,
+      "name": "Huayra",
+      "slug": "huayra"
+    },
+    {
+      "id": 36962,
+      "name": "Utopia",
+      "slug": "utopia"
+    }
+  ]
+}

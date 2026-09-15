@@ -1,0 +1,18 @@
+{
+  "id": 594,
+  "name": "SLINGSHOT",
+  "slug": "slingshot",
+  "logo": "logos/slingshot.svg",
+  "models": [
+    {
+      "id": 3524,
+      "name": "Slingshot",
+      "slug": "slingshot"
+    },
+    {
+      "id": 31500,
+      "name": "Roush Edition",
+      "slug": "roush-edition"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 6830,
+  "name": "TRAIL-ET",
+  "slug": "trail-et",
+  "logo": "logos/trail-et.svg",
+  "models": [
+    {
+      "id": 18294,
+      "name": "Jetstar Eventor",
+      "slug": "jetstar-eventor"
+    },
+    {
+      "id": 18295,
+      "name": "Apollo Eventor",
+      "slug": "apollo-eventor"
+    },
+    {
+      "id": 18296,
+      "name": "Conquest Eventor",
+      "slug": "conquest-eventor"
+    }
+  ]
+}

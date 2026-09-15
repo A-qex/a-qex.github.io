@@ -1,0 +1,13 @@
+{
+  "id": 6274,
+  "name": "PEMCO EQUIPMENT CO",
+  "slug": "pemco-equipment-co",
+  "logo": "logos/pemco-equipment-co.svg",
+  "models": [
+    {
+      "id": 35236,
+      "name": "Pemco Equipment Co",
+      "slug": "pemco-equipment-co"
+    }
+  ]
+}

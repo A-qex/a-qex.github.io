@@ -1,0 +1,13 @@
+{
+  "id": 13292,
+  "name": "VERTEX",
+  "slug": "vertex",
+  "logo": "logos/vertex.svg",
+  "models": [
+    {
+      "id": 35256,
+      "name": "Vertex",
+      "slug": "vertex"
+    }
+  ]
+}

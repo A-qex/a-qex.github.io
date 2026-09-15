@@ -1,0 +1,18 @@
+{
+  "id": 990,
+  "name": "EVAC",
+  "slug": "evac",
+  "logo": "logos/evac.svg",
+  "models": [
+    {
+      "id": 4212,
+      "name": "EVAC",
+      "slug": "evac"
+    },
+    {
+      "id": 4232,
+      "name": "Evaco Acquisition",
+      "slug": "evaco-acquisition"
+    }
+  ]
+}

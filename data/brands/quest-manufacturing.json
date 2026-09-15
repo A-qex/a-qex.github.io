@@ -1,0 +1,13 @@
+{
+  "id": 479,
+  "name": "QUEST MANUFACTURING",
+  "slug": "quest-manufacturing",
+  "logo": "logos/quest-manufacturing.svg",
+  "models": [
+    {
+      "id": 1885,
+      "name": "Quest Manufacturing",
+      "slug": "quest-manufacturing"
+    }
+  ]
+}

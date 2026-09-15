@@ -1,0 +1,13 @@
+{
+  "id": 7810,
+  "name": "BRAXTON CREEK",
+  "slug": "braxton-creek",
+  "logo": "logos/braxton-creek.svg",
+  "models": [
+    {
+      "id": 20976,
+      "name": "Braxton Creek",
+      "slug": "braxton-creek"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3850,
+  "name": "WILLIAM STEELE WELDING & FABRICATION",
+  "slug": "william-steele-welding-fabrication",
+  "logo": "logos/william-steele-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 8395,
+      "name": "William Steele Welding & Fabrication LLC",
+      "slug": "william-steele-welding-fabrication-llc"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 13928,
+  "name": "BLP",
+  "slug": "blp",
+  "logo": "logos/blp.svg",
+  "models": [
+    {
+      "id": 37328,
+      "name": "Zevo",
+      "slug": "zevo"
+    },
+    {
+      "id": 37329,
+      "name": "Zevo X",
+      "slug": "zevo-x"
+    },
+    {
+      "id": 37330,
+      "name": "Zevo XL",
+      "slug": "zevo-xl"
+    }
+  ]
+}

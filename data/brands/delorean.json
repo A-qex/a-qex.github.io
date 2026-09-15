@@ -1,0 +1,13 @@
+{
+  "id": 13022,
+  "name": "DELOREAN",
+  "slug": "delorean",
+  "logo": "logos/delorean.svg",
+  "models": [
+    {
+      "id": 34304,
+      "name": "DMC-12",
+      "slug": "dmc-12"
+    }
+  ]
+}

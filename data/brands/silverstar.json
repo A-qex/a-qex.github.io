@@ -1,0 +1,88 @@
+{
+  "id": 12046,
+  "name": "SILVERSTAR",
+  "slug": "silverstar",
+  "logo": "logos/silverstar.svg",
+  "models": [
+    {
+      "id": 31254,
+      "name": "322RLS",
+      "slug": "322rls"
+    },
+    {
+      "id": 31255,
+      "name": "330BHS",
+      "slug": "330bhs"
+    },
+    {
+      "id": 31256,
+      "name": "338BHS",
+      "slug": "338bhs"
+    },
+    {
+      "id": 31257,
+      "name": "371MBH",
+      "slug": "371mbh"
+    },
+    {
+      "id": 31258,
+      "name": "376FBH",
+      "slug": "376fbh"
+    },
+    {
+      "id": 31259,
+      "name": "373RBS",
+      "slug": "373rbs"
+    },
+    {
+      "id": 31260,
+      "name": "395BHS",
+      "slug": "395bhs"
+    },
+    {
+      "id": 31261,
+      "name": "379FBS",
+      "slug": "379fbs"
+    },
+    {
+      "id": 31262,
+      "name": "264RLS",
+      "slug": "264rls"
+    },
+    {
+      "id": 31263,
+      "name": "354MBH",
+      "slug": "354mbh"
+    },
+    {
+      "id": 31264,
+      "name": "364BHS",
+      "slug": "364bhs"
+    },
+    {
+      "id": 31265,
+      "name": "234RLS",
+      "slug": "234rls"
+    },
+    {
+      "id": 31266,
+      "name": "304BHS",
+      "slug": "304bhs"
+    },
+    {
+      "id": 31267,
+      "name": "274BHS",
+      "slug": "274bhs"
+    },
+    {
+      "id": 31268,
+      "name": "244BHS",
+      "slug": "244bhs"
+    },
+    {
+      "id": 32121,
+      "name": "286RLS",
+      "slug": "286rls"
+    }
+  ]
+}

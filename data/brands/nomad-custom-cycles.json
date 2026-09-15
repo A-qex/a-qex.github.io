@@ -1,0 +1,13 @@
+{
+  "id": 4303,
+  "name": "NOMAD CUSTOM CYCLES",
+  "slug": "nomad-custom-cycles",
+  "logo": "logos/nomad-custom-cycles.svg",
+  "models": [
+    {
+      "id": 9098,
+      "name": "Nomad Custom Cycles",
+      "slug": "nomad-custom-cycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3533,
+  "name": "STEHL TOW",
+  "slug": "stehl-tow",
+  "logo": "logos/stehl-tow.svg",
+  "models": [
+    {
+      "id": 7877,
+      "name": "Stehl Tow",
+      "slug": "stehl-tow"
+    }
+  ]
+}

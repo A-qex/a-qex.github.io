@@ -1,0 +1,13 @@
+{
+  "id": 8645,
+  "name": "WHITE RIVER MARINE GROUP",
+  "slug": "white-river-marine-group",
+  "logo": "logos/white-river-marine-group.svg",
+  "models": [
+    {
+      "id": 22696,
+      "name": "White River Marine Group",
+      "slug": "white-river-marine-group"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 636,
+  "name": "CUSTOM CHOPPERS BY OTIS",
+  "slug": "custom-choppers-by-otis",
+  "logo": "logos/custom-choppers-by-otis.svg",
+  "models": [
+    {
+      "id": 3799,
+      "name": "Custom Choppers by Otis",
+      "slug": "custom-choppers-by-otis"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 11069,
+  "name": "DVELE",
+  "slug": "dvele",
+  "logo": "logos/dvele.svg",
+  "models": [
+    {
+      "id": 28964,
+      "name": "Dvele",
+      "slug": "dvele"
+    },
+    {
+      "id": 28965,
+      "name": "Others",
+      "slug": "others"
+    }
+  ]
+}

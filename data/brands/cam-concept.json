@@ -1,0 +1,13 @@
+{
+  "id": 5437,
+  "name": "CAM-CONCEPT",
+  "slug": "cam-concept",
+  "logo": "logos/cam-concept.svg",
+  "models": [
+    {
+      "id": 14146,
+      "name": "Cam-Concept",
+      "slug": "cam-concept"
+    }
+  ]
+}

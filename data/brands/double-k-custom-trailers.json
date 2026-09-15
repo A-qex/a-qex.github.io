@@ -1,0 +1,13 @@
+{
+  "id": 4057,
+  "name": "DOUBLE K CUSTOM TRAILERS",
+  "slug": "double-k-custom-trailers",
+  "logo": "logos/double-k-custom-trailers.svg",
+  "models": [
+    {
+      "id": 8727,
+      "name": "Double K Custom Trailers",
+      "slug": "double-k-custom-trailers"
+    }
+  ]
+}

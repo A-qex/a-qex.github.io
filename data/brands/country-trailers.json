@@ -1,0 +1,28 @@
+{
+  "id": 616,
+  "name": "COUNTRY TRAILERS",
+  "slug": "country-trailers",
+  "logo": "logos/country-trailers.svg",
+  "models": [
+    {
+      "id": 3683,
+      "name": "Country Trailers",
+      "slug": "country-trailers"
+    },
+    {
+      "id": 6294,
+      "name": "North Country Trailers",
+      "slug": "north-country-trailers"
+    },
+    {
+      "id": 7457,
+      "name": "Sun Country Trailers",
+      "slug": "sun-country-trailers"
+    },
+    {
+      "id": 25199,
+      "name": "Colorado Backcountry Trailers, LLC",
+      "slug": "colorado-backcountry-trailers-llc"
+    }
+  ]
+}

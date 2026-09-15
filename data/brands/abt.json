@@ -1,0 +1,38 @@
+{
+  "id": 13540,
+  "name": "ABT",
+  "slug": "abt",
+  "logo": "logos/abt.svg",
+  "models": [
+    {
+      "id": 4169,
+      "name": "Fabtech",
+      "slug": "fabtech"
+    },
+    {
+      "id": 19263,
+      "name": "MARION FABTECH, INC",
+      "slug": "marion-fabtech-inc"
+    },
+    {
+      "id": 23657,
+      "name": "Abtec of Wisconsin, Inc.",
+      "slug": "abtec-of-wisconsin-inc"
+    },
+    {
+      "id": 26443,
+      "name": "FABTECH, LLC",
+      "slug": "fabtech-llc"
+    },
+    {
+      "id": 29439,
+      "name": "WABTEC CORPORATION",
+      "slug": "wabtec-corporation"
+    },
+    {
+      "id": 36063,
+      "name": "ABT",
+      "slug": "abt"
+    }
+  ]
+}

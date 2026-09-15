@@ -1,0 +1,13 @@
+{
+  "id": 9757,
+  "name": "REFUGE ROCK TRAILERS",
+  "slug": "refuge-rock-trailers",
+  "logo": "logos/refuge-rock-trailers.svg",
+  "models": [
+    {
+      "id": 24965,
+      "name": "Refuge Rock Trailers",
+      "slug": "refuge-rock-trailers"
+    }
+  ]
+}

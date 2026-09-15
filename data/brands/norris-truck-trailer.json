@@ -1,0 +1,13 @@
+{
+  "id": 4304,
+  "name": "NORRIS TRUCK & TRAILER",
+  "slug": "norris-truck-trailer",
+  "logo": "logos/norris-truck-trailer.svg",
+  "models": [
+    {
+      "id": 9099,
+      "name": "Norris Truck & Trailer",
+      "slug": "norris-truck-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3997,
+  "name": "CASCON TRANSPORTATION EQUIPMENT",
+  "slug": "cascon-transportation-equipment",
+  "logo": "logos/cascon-transportation-equipment.svg",
+  "models": [
+    {
+      "id": 8641,
+      "name": "Cascon Transportation Equipment Co.",
+      "slug": "cascon-transportation-equipment-co"
+    }
+  ]
+}

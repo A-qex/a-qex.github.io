@@ -1,0 +1,23 @@
+{
+  "id": 11134,
+  "name": "BARRETT TRAILERS",
+  "slug": "barrett-trailers",
+  "logo": "logos/barrett-trailers.svg",
+  "models": [
+    {
+      "id": 12525,
+      "name": "Barrett Trailers, Inc.",
+      "slug": "barrett-trailers-inc"
+    },
+    {
+      "id": 29056,
+      "name": "Barrett Trailers",
+      "slug": "barrett-trailers"
+    },
+    {
+      "id": 35431,
+      "name": "BARRETT TRAILERS, LLC",
+      "slug": "barrett-trailers-llc"
+    }
+  ]
+}

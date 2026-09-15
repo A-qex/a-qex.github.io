@@ -1,0 +1,13 @@
+{
+  "id": 9114,
+  "name": "PENDERGRAFT TRAILERS",
+  "slug": "pendergraft-trailers",
+  "logo": "logos/pendergraft-trailers.svg",
+  "models": [
+    {
+      "id": 23347,
+      "name": "Pendergraft Trailers",
+      "slug": "pendergraft-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6938,
+  "name": "WICHITA TRAILER MANUFACTURING",
+  "slug": "wichita-trailer-manufacturing",
+  "logo": "logos/wichita-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 18498,
+      "name": "Wichita Trailer Manufacturing",
+      "slug": "wichita-trailer-manufacturing"
+    }
+  ]
+}

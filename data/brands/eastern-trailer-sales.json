@@ -1,0 +1,13 @@
+{
+  "id": 4108,
+  "name": "EASTERN TRAILER SALES",
+  "slug": "eastern-trailer-sales",
+  "logo": "logos/eastern-trailer-sales.svg",
+  "models": [
+    {
+      "id": 8818,
+      "name": "Eastern Trailer Sales",
+      "slug": "eastern-trailer-sales"
+    }
+  ]
+}

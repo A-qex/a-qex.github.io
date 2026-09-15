@@ -1,0 +1,13 @@
+{
+  "id": 5887,
+  "name": "REZNER",
+  "slug": "rezner",
+  "logo": "logos/rezner.svg",
+  "models": [
+    {
+      "id": 15334,
+      "name": "Rezner Trailer",
+      "slug": "rezner-trailer"
+    }
+  ]
+}

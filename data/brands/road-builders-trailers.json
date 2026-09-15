@@ -1,0 +1,13 @@
+{
+  "id": 7376,
+  "name": "ROAD BUILDERS TRAILERS",
+  "slug": "road-builders-trailers",
+  "logo": "logos/road-builders-trailers.svg",
+  "models": [
+    {
+      "id": 19739,
+      "name": "Belly Dump",
+      "slug": "belly-dump"
+    }
+  ]
+}

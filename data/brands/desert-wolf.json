@@ -1,0 +1,13 @@
+{
+  "id": 939,
+  "name": "DESERT WOLF",
+  "slug": "desert-wolf",
+  "logo": "logos/desert-wolf.svg",
+  "models": [
+    {
+      "id": 4139,
+      "name": "Cub Lynx",
+      "slug": "cub-lynx"
+    }
+  ]
+}

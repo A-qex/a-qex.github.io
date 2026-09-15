@@ -1,0 +1,13 @@
+{
+  "id": 5239,
+  "name": "STILL TRAILER MANUFACTURING",
+  "slug": "still-trailer-manufacturing",
+  "logo": "logos/still-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 13292,
+      "name": "Still Trailer Manufacturing",
+      "slug": "still-trailer-manufacturing"
+    }
+  ]
+}

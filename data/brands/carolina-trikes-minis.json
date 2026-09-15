@@ -1,0 +1,13 @@
+{
+  "id": 1009,
+  "name": "CAROLINA TRIKES & MINIS",
+  "slug": "carolina-trikes-minis",
+  "logo": "logos/carolina-trikes-minis.svg",
+  "models": [
+    {
+      "id": 4239,
+      "name": "Carolina Trikes & Minis",
+      "slug": "carolina-trikes-minis"
+    }
+  ]
+}

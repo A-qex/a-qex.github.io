@@ -1,0 +1,13 @@
+{
+  "id": 3319,
+  "name": "SABERS SPECIALTIES",
+  "slug": "sabers-specialties",
+  "logo": "logos/sabers-specialties.svg",
+  "models": [
+    {
+      "id": 7481,
+      "name": "Sabers Specialties",
+      "slug": "sabers-specialties"
+    }
+  ]
+}

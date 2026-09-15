@@ -1,0 +1,13 @@
+{
+  "id": 9286,
+  "name": "CUSTOM WELDING AND TRAILERS",
+  "slug": "custom-welding-and-trailers",
+  "logo": "logos/custom-welding-and-trailers.svg",
+  "models": [
+    {
+      "id": 23519,
+      "name": "Custom Welding and Trailers",
+      "slug": "custom-welding-and-trailers"
+    }
+  ]
+}

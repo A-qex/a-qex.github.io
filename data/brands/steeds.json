@@ -1,0 +1,23 @@
+{
+  "id": 6205,
+  "name": "STEEDS",
+  "slug": "steeds",
+  "logo": "logos/steeds.svg",
+  "models": [
+    {
+      "id": 17216,
+      "name": "Clydesdale",
+      "slug": "clydesdale"
+    },
+    {
+      "id": 17217,
+      "name": "Quarterhorse",
+      "slug": "quarterhorse"
+    },
+    {
+      "id": 17218,
+      "name": "Thoroughbred",
+      "slug": "thoroughbred"
+    }
+  ]
+}

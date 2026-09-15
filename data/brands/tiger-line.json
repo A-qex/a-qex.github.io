@@ -1,0 +1,13 @@
+{
+  "id": 9555,
+  "name": "TIGER LINE",
+  "slug": "tiger-line",
+  "logo": "logos/tiger-line.svg",
+  "models": [
+    {
+      "id": 23862,
+      "name": "Tiger Line",
+      "slug": "tiger-line"
+    }
+  ]
+}

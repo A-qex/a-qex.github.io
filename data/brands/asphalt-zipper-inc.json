@@ -1,0 +1,13 @@
+{
+  "id": 7390,
+  "name": "ASPHALT ZIPPER INC",
+  "slug": "asphalt-zipper-inc",
+  "logo": "logos/asphalt-zipper-inc.svg",
+  "models": [
+    {
+      "id": 19760,
+      "name": "Cyclo-Mill Asphalt Milling Machines",
+      "slug": "cyclo-mill-asphalt-milling-machines"
+    }
+  ]
+}

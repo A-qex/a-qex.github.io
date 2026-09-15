@@ -1,0 +1,13 @@
+{
+  "id": 8264,
+  "name": "T&T SALES OF ELBERTON INC",
+  "slug": "t-t-sales-of-elberton-inc",
+  "logo": "logos/t-t-sales-of-elberton-inc.svg",
+  "models": [
+    {
+      "id": 22007,
+      "name": "T&T Sales of Elberton Inc",
+      "slug": "t-t-sales-of-elberton-inc"
+    }
+  ]
+}

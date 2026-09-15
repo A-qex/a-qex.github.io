@@ -1,0 +1,13 @@
+{
+  "id": 13740,
+  "name": "CAMPBOUND",
+  "slug": "campbound",
+  "logo": "logos/campbound.svg",
+  "models": [
+    {
+      "id": 36717,
+      "name": "Campbound",
+      "slug": "campbound"
+    }
+  ]
+}

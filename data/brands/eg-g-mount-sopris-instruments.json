@@ -1,0 +1,13 @@
+{
+  "id": 8866,
+  "name": "EG & G MOUNT SOPRIS INSTRUMENTS",
+  "slug": "eg-g-mount-sopris-instruments",
+  "logo": "logos/eg-g-mount-sopris-instruments.svg",
+  "models": [
+    {
+      "id": 22970,
+      "name": "EG & G Mount Sopris Instruments",
+      "slug": "eg-g-mount-sopris-instruments"
+    }
+  ]
+}

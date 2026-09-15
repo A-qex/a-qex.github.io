@@ -1,0 +1,13 @@
+{
+  "id": 5003,
+  "name": "CROW FABRICATION, LLC",
+  "slug": "crow-fabrication-llc",
+  "logo": "logos/crow-fabrication-llc.svg",
+  "models": [
+    {
+      "id": 12269,
+      "name": "Crow Fabrication, LLC",
+      "slug": "crow-fabrication-llc"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 10975,
+  "name": "COMBAT",
+  "slug": "combat",
+  "logo": "logos/combat.svg",
+  "models": [
+    {
+      "id": 9616,
+      "name": "Combat Support Products Inc.",
+      "slug": "combat-support-products-inc"
+    },
+    {
+      "id": 28720,
+      "name": "51Fighter",
+      "slug": "51fighter"
+    },
+    {
+      "id": 28721,
+      "name": "Hellcat",
+      "slug": "hellcat"
+    },
+    {
+      "id": 28722,
+      "name": "Wraith",
+      "slug": "wraith"
+    },
+    {
+      "id": 28724,
+      "name": "117Fighter",
+      "slug": "117fighter"
+    },
+    {
+      "id": 28726,
+      "name": "Bomber",
+      "slug": "bomber"
+    },
+    {
+      "id": 33181,
+      "name": "Fighter",
+      "slug": "fighter"
+    }
+  ]
+}

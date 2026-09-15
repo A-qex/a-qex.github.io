@@ -1,0 +1,13 @@
+{
+  "id": 4798,
+  "name": "AEC ENTERPRISES",
+  "slug": "aec-enterprises",
+  "logo": "logos/aec-enterprises.svg",
+  "models": [
+    {
+      "id": 10579,
+      "name": "AEC Enterprises",
+      "slug": "aec-enterprises"
+    }
+  ]
+}

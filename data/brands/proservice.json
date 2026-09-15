@@ -1,0 +1,13 @@
+{
+  "id": 3124,
+  "name": "PROSERVICE",
+  "slug": "proservice",
+  "logo": "logos/proservice.svg",
+  "models": [
+    {
+      "id": 7208,
+      "name": "UtiliPro",
+      "slug": "utilipro"
+    }
+  ]
+}

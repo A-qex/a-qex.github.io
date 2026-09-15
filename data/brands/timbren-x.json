@@ -1,0 +1,13 @@
+{
+  "id": 13487,
+  "name": "TIMBREN X",
+  "slug": "timbren-x",
+  "logo": "logos/timbren-x.svg",
+  "models": [
+    {
+      "id": 35826,
+      "name": "Timbren X",
+      "slug": "timbren-x"
+    }
+  ]
+}

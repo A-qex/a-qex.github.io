@@ -1,0 +1,13 @@
+{
+  "id": 14168,
+  "name": "TITANHAUL",
+  "slug": "titanhaul",
+  "logo": "logos/titanhaul.svg",
+  "models": [
+    {
+      "id": 38303,
+      "name": "TitanHaul",
+      "slug": "titanhaul"
+    }
+  ]
+}

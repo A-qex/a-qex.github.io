@@ -1,0 +1,18 @@
+{
+  "id": 5382,
+  "name": "SUMMIT TRAILER",
+  "slug": "summit-trailer",
+  "logo": "logos/summit-trailer.svg",
+  "models": [
+    {
+      "id": 13893,
+      "name": "Summit Trailer",
+      "slug": "summit-trailer"
+    },
+    {
+      "id": 33938,
+      "name": "SUMMIT TRAILERS",
+      "slug": "summit-trailers"
+    }
+  ]
+}

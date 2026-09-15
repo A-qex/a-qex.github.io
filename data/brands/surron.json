@@ -1,0 +1,33 @@
+{
+  "id": 12310,
+  "name": "SURRON",
+  "slug": "surron",
+  "logo": "logos/surron.svg",
+  "models": [
+    {
+      "id": 32057,
+      "name": "Light Bee X",
+      "slug": "light-bee-x"
+    },
+    {
+      "id": 32058,
+      "name": "Storm Bee E N.A.",
+      "slug": "storm-bee-e-n-a"
+    },
+    {
+      "id": 32059,
+      "name": "Ultra Bee T N.A.",
+      "slug": "ultra-bee-t-n-a"
+    },
+    {
+      "id": 33101,
+      "name": "Light Bee S",
+      "slug": "light-bee-s"
+    },
+    {
+      "id": 35516,
+      "name": "Hyper Bee",
+      "slug": "hyper-bee"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 12103,
+  "name": "TUSKY",
+  "slug": "tusky",
+  "logo": "logos/tusky.svg",
+  "models": [
+    {
+      "id": 31480,
+      "name": "Proto",
+      "slug": "proto"
+    },
+    {
+      "id": 37983,
+      "name": "TUSKY",
+      "slug": "tusky"
+    }
+  ]
+}

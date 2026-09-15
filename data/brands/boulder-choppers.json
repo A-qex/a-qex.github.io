@@ -1,0 +1,13 @@
+{
+  "id": 3951,
+  "name": "BOULDER CHOPPERS",
+  "slug": "boulder-choppers",
+  "logo": "logos/boulder-choppers.svg",
+  "models": [
+    {
+      "id": 8583,
+      "name": "Boulder Choppers Inc.",
+      "slug": "boulder-choppers-inc"
+    }
+  ]
+}

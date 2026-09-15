@@ -1,0 +1,13 @@
+{
+  "id": 10201,
+  "name": "BENCHMARK TRAILERS",
+  "slug": "benchmark-trailers",
+  "logo": "logos/benchmark-trailers.svg",
+  "models": [
+    {
+      "id": 26543,
+      "name": "Benchmark Trailers",
+      "slug": "benchmark-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11087,
+  "name": "AVALANCHE",
+  "slug": "avalanche",
+  "logo": "logos/avalanche.svg",
+  "models": [
+    {
+      "id": 28921,
+      "name": "Avalanche",
+      "slug": "avalanche"
+    }
+  ]
+}

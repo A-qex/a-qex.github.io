@@ -1,0 +1,58 @@
+{
+  "id": 14189,
+  "name": "SIRISTAR",
+  "slug": "siristar",
+  "logo": "logos/siristar.svg",
+  "models": [
+    {
+      "id": 38370,
+      "name": "SRS",
+      "slug": "srs"
+    },
+    {
+      "id": 38371,
+      "name": "SRC",
+      "slug": "src"
+    },
+    {
+      "id": 38372,
+      "name": "SRD",
+      "slug": "srd"
+    },
+    {
+      "id": 38373,
+      "name": "SQS",
+      "slug": "sqs"
+    },
+    {
+      "id": 38374,
+      "name": "SQD",
+      "slug": "sqd"
+    },
+    {
+      "id": 38375,
+      "name": "SAS",
+      "slug": "sas"
+    },
+    {
+      "id": 38376,
+      "name": "SAD",
+      "slug": "sad"
+    },
+    {
+      "id": 38377,
+      "name": "SGS",
+      "slug": "sgs"
+    },
+    {
+      "id": 38378,
+      "name": "SE",
+      "slug": "se"
+    },
+    {
+      "id": 38379,
+      "name": "ST",
+      "slug": "st"
+    }
+  ]
+}

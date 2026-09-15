@@ -1,0 +1,28 @@
+{
+  "id": 2672,
+  "name": "PROTERRA",
+  "slug": "proterra",
+  "logo": "logos/proterra.svg",
+  "models": [
+    {
+      "id": 20777,
+      "name": "Transit Bus",
+      "slug": "transit-bus"
+    },
+    {
+      "id": 20778,
+      "name": "School Bus",
+      "slug": "school-bus"
+    },
+    {
+      "id": 20779,
+      "name": "Commercial Bus / Shuttle",
+      "slug": "commercial-bus-shuttle"
+    },
+    {
+      "id": 20780,
+      "name": "Cutaway",
+      "slug": "cutaway"
+    }
+  ]
+}

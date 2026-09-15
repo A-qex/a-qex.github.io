@@ -1,0 +1,58 @@
+{
+  "id": 10032,
+  "name": "TINBOT",
+  "slug": "tinbot",
+  "logo": "logos/tinbot.svg",
+  "models": [
+    {
+      "id": 25908,
+      "name": "ES1-S",
+      "slug": "es1-s"
+    },
+    {
+      "id": 25909,
+      "name": "ES1-X",
+      "slug": "es1-x"
+    },
+    {
+      "id": 25910,
+      "name": "XS1-S",
+      "slug": "xs1-s"
+    },
+    {
+      "id": 25911,
+      "name": "XS2-X",
+      "slug": "xs2-x"
+    },
+    {
+      "id": 30584,
+      "name": "RS1",
+      "slug": "rs1"
+    },
+    {
+      "id": 30586,
+      "name": "CS1",
+      "slug": "cs1"
+    },
+    {
+      "id": 30588,
+      "name": "TS1",
+      "slug": "ts1"
+    },
+    {
+      "id": 30590,
+      "name": "SS1",
+      "slug": "ss1"
+    },
+    {
+      "id": 30592,
+      "name": "GS1",
+      "slug": "gs1"
+    },
+    {
+      "id": 30594,
+      "name": "HS1",
+      "slug": "hs1"
+    }
+  ]
+}

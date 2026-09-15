@@ -1,0 +1,43 @@
+{
+  "id": 6406,
+  "name": "E-TON",
+  "slug": "e-ton",
+  "logo": "logos/e-ton.svg",
+  "models": [
+    {
+      "id": 4131,
+      "name": "PN2 / Beamer Scooter",
+      "slug": "pn2-beamer-scooter"
+    },
+    {
+      "id": 4132,
+      "name": "SF1 / Matrix Scooter",
+      "slug": "sf1-matrix-scooter"
+    },
+    {
+      "id": 4160,
+      "name": "Beamer",
+      "slug": "beamer"
+    },
+    {
+      "id": 4161,
+      "name": "UAD",
+      "slug": "uad"
+    },
+    {
+      "id": 17659,
+      "name": "Beamer",
+      "slug": "beamer"
+    },
+    {
+      "id": 21860,
+      "name": "E-Ton America Scooter",
+      "slug": "e-ton-america-scooter"
+    },
+    {
+      "id": 22298,
+      "name": "Beamer II",
+      "slug": "beamer-ii"
+    }
+  ]
+}

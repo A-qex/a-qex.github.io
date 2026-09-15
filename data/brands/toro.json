@@ -1,0 +1,223 @@
+{
+  "id": 10794,
+  "name": "TORO",
+  "slug": "toro",
+  "logo": "logos/toro.svg",
+  "models": [
+    {
+      "id": 7651,
+      "name": "The Toro Company",
+      "slug": "the-toro-company"
+    },
+    {
+      "id": 7653,
+      "name": "44539",
+      "slug": "44539"
+    },
+    {
+      "id": 7654,
+      "name": "22604",
+      "slug": "22604"
+    },
+    {
+      "id": 7655,
+      "name": "22606/68020C",
+      "slug": "22606-68020c"
+    },
+    {
+      "id": 7656,
+      "name": "68004C",
+      "slug": "68004c"
+    },
+    {
+      "id": 7657,
+      "name": "68006C",
+      "slug": "68006c"
+    },
+    {
+      "id": 7658,
+      "name": "68007C",
+      "slug": "68007c"
+    },
+    {
+      "id": 7659,
+      "name": "68008C",
+      "slug": "68008c"
+    },
+    {
+      "id": 7660,
+      "name": "68009C",
+      "slug": "68009c"
+    },
+    {
+      "id": 7661,
+      "name": "68011C",
+      "slug": "68011c"
+    },
+    {
+      "id": 7662,
+      "name": "68012C",
+      "slug": "68012c"
+    },
+    {
+      "id": 7663,
+      "name": "68013C",
+      "slug": "68013c"
+    },
+    {
+      "id": 7664,
+      "name": "68014C",
+      "slug": "68014c"
+    },
+    {
+      "id": 7665,
+      "name": "68016C",
+      "slug": "68016c"
+    },
+    {
+      "id": 7666,
+      "name": "68017C",
+      "slug": "68017c"
+    },
+    {
+      "id": 7667,
+      "name": "68019C",
+      "slug": "68019c"
+    },
+    {
+      "id": 7669,
+      "name": "68021C",
+      "slug": "68021c"
+    },
+    {
+      "id": 7670,
+      "name": "68023C",
+      "slug": "68023c"
+    },
+    {
+      "id": 7671,
+      "name": "68024C",
+      "slug": "68024c"
+    },
+    {
+      "id": 18594,
+      "name": "44553",
+      "slug": "44553"
+    },
+    {
+      "id": 18595,
+      "name": "22614",
+      "slug": "22614"
+    },
+    {
+      "id": 18596,
+      "name": "22614G",
+      "slug": "22614g"
+    },
+    {
+      "id": 18597,
+      "name": "32614",
+      "slug": "32614"
+    },
+    {
+      "id": 18598,
+      "name": "60212C",
+      "slug": "60212c"
+    },
+    {
+      "id": 18599,
+      "name": "60213C",
+      "slug": "60213c"
+    },
+    {
+      "id": 18600,
+      "name": "68009HD",
+      "slug": "68009hd"
+    },
+    {
+      "id": 18601,
+      "name": "68021HD",
+      "slug": "68021hd"
+    },
+    {
+      "id": 18602,
+      "name": "60216C",
+      "slug": "60216c"
+    },
+    {
+      "id": 18603,
+      "name": "38018C",
+      "slug": "38018c"
+    },
+    {
+      "id": 18604,
+      "name": "60219C",
+      "slug": "60219c"
+    },
+    {
+      "id": 18605,
+      "name": "60220C",
+      "slug": "60220c"
+    },
+    {
+      "id": 18606,
+      "name": "68020C",
+      "slug": "68020c"
+    },
+    {
+      "id": 18607,
+      "name": "68010C",
+      "slug": "68010c"
+    },
+    {
+      "id": 18608,
+      "name": "60218C",
+      "slug": "60218c"
+    },
+    {
+      "id": 18610,
+      "name": "Debris blower",
+      "slug": "debris-blower"
+    },
+    {
+      "id": 18611,
+      "name": "Log splitter",
+      "slug": "log-splitter"
+    },
+    {
+      "id": 18612,
+      "name": "Concrete mixer",
+      "slug": "concrete-mixer"
+    },
+    {
+      "id": 18613,
+      "name": "Mortar mixer",
+      "slug": "mortar-mixer"
+    },
+    {
+      "id": 23834,
+      "name": "68018C",
+      "slug": "68018c"
+    },
+    {
+      "id": 26480,
+      "name": "Toro Cargo, LLC",
+      "slug": "toro-cargo-llc"
+    },
+    {
+      "id": 28315,
+      "name": "Toro",
+      "slug": "toro"
+    },
+    {
+      "id": 30773,
+      "name": "VelociWrapper",
+      "slug": "velociwrapper"
+    },
+    {
+      "id": 36582,
+      "name": "UTX",
+      "slug": "utx"
+    }
+  ]
+}

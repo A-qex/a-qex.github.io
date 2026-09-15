@@ -1,0 +1,13 @@
+{
+  "id": 6449,
+  "name": "RADIOACTIVE CYCLES",
+  "slug": "radioactive-cycles",
+  "logo": "logos/radioactive-cycles.svg",
+  "models": [
+    {
+      "id": 17716,
+      "name": "RADIOACTIVE CYCLES",
+      "slug": "radioactive-cycles"
+    }
+  ]
+}

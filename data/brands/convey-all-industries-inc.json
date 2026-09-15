@@ -1,0 +1,13 @@
+{
+  "id": 8420,
+  "name": "CONVEY-ALL INDUSTRIES INC",
+  "slug": "convey-all-industries-inc",
+  "logo": "logos/convey-all-industries-inc.svg",
+  "models": [
+    {
+      "id": 22341,
+      "name": "Convey-All Industries Inc Trailer",
+      "slug": "convey-all-industries-inc-trailer"
+    }
+  ]
+}

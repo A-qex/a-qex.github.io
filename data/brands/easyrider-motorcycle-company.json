@@ -1,0 +1,18 @@
+{
+  "id": 1373,
+  "name": "EASYRIDER MOTORCYCLE COMPANY",
+  "slug": "easyrider-motorcycle-company",
+  "logo": "logos/easyrider-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 4714,
+      "name": "Easyrider Motorcycle Company",
+      "slug": "easyrider-motorcycle-company"
+    },
+    {
+      "id": 4738,
+      "name": "Easyrider Motorcycle company trailers",
+      "slug": "easyrider-motorcycle-company-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1727,
+  "name": "BALON CORPORATION",
+  "slug": "balon-corporation",
+  "logo": "logos/balon-corporation.svg",
+  "models": [
+    {
+      "id": 5129,
+      "name": "Balon Corporation",
+      "slug": "balon-corporation"
+    }
+  ]
+}

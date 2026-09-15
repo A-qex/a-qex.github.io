@@ -1,0 +1,43 @@
+{
+  "id": 13526,
+  "name": "NICOT",
+  "slug": "nicot",
+  "logo": "logos/nicot.svg",
+  "models": [
+    {
+      "id": 36043,
+      "name": "C4",
+      "slug": "c4"
+    },
+    {
+      "id": 36044,
+      "name": "S3",
+      "slug": "s3"
+    },
+    {
+      "id": 36045,
+      "name": "C2",
+      "slug": "c2"
+    },
+    {
+      "id": 36046,
+      "name": "N2",
+      "slug": "n2"
+    },
+    {
+      "id": 36047,
+      "name": "N3",
+      "slug": "n3"
+    },
+    {
+      "id": 36048,
+      "name": "N1",
+      "slug": "n1"
+    },
+    {
+      "id": 36049,
+      "name": "N0",
+      "slug": "n0"
+    }
+  ]
+}

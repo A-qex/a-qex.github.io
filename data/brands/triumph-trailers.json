@@ -1,0 +1,13 @@
+{
+  "id": 12705,
+  "name": "TRIUMPH TRAILERS",
+  "slug": "triumph-trailers",
+  "logo": "logos/triumph-trailers.svg",
+  "models": [
+    {
+      "id": 33305,
+      "name": "TRIUMPH TRAILERS",
+      "slug": "triumph-trailers"
+    }
+  ]
+}

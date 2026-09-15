@@ -1,0 +1,33 @@
+{
+  "id": 11468,
+  "name": "RAFT TRAILER",
+  "slug": "raft-trailer",
+  "logo": "logos/raft-trailer.svg",
+  "models": [
+    {
+      "id": 21191,
+      "name": "Dixie Craft Trailers Inc",
+      "slug": "dixie-craft-trailers-inc"
+    },
+    {
+      "id": 22099,
+      "name": "Metal Craft Trailers",
+      "slug": "metal-craft-trailers"
+    },
+    {
+      "id": 23347,
+      "name": "Pendergraft Trailers",
+      "slug": "pendergraft-trailers"
+    },
+    {
+      "id": 25201,
+      "name": "Watertown Draft Trailer LLC",
+      "slug": "watertown-draft-trailer-llc"
+    },
+    {
+      "id": 29663,
+      "name": "Raft Trailer",
+      "slug": "raft-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13758,
+  "name": "PHIBER MANUFACTURING INC",
+  "slug": "phiber-manufacturing-inc",
+  "logo": "logos/phiber-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 36840,
+      "name": "Carrier",
+      "slug": "carrier"
+    }
+  ]
+}

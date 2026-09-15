@@ -1,0 +1,13 @@
+{
+  "id": 3046,
+  "name": "STUPID CHOPPERS",
+  "slug": "stupid-choppers",
+  "logo": "logos/stupid-choppers.svg",
+  "models": [
+    {
+      "id": 7068,
+      "name": "Stupid Choppers",
+      "slug": "stupid-choppers"
+    }
+  ]
+}

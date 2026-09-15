@@ -1,0 +1,13 @@
+{
+  "id": 11805,
+  "name": "STEEL CREEK",
+  "slug": "steel-creek",
+  "logo": "logos/steel-creek.svg",
+  "models": [
+    {
+      "id": 30513,
+      "name": "Steel Creek",
+      "slug": "steel-creek"
+    }
+  ]
+}

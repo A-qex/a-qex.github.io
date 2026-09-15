@@ -1,0 +1,13 @@
+{
+  "id": 12697,
+  "name": "NURSERY HAULERS",
+  "slug": "nursery-haulers",
+  "logo": "logos/nursery-haulers.svg",
+  "models": [
+    {
+      "id": 33268,
+      "name": "Nursery Haulers",
+      "slug": "nursery-haulers"
+    }
+  ]
+}

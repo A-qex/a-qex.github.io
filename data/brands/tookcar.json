@@ -1,0 +1,38 @@
+{
+  "id": 13688,
+  "name": "TOOKCAR",
+  "slug": "tookcar",
+  "logo": "logos/tookcar.svg",
+  "models": [
+    {
+      "id": 36533,
+      "name": "Cool Breeze",
+      "slug": "cool-breeze"
+    },
+    {
+      "id": 36535,
+      "name": "Box",
+      "slug": "box"
+    },
+    {
+      "id": 36537,
+      "name": "Bread",
+      "slug": "bread"
+    },
+    {
+      "id": 36539,
+      "name": "Creative",
+      "slug": "creative"
+    },
+    {
+      "id": 36541,
+      "name": "Carriage",
+      "slug": "carriage"
+    },
+    {
+      "id": 36543,
+      "name": "Campervan",
+      "slug": "campervan"
+    }
+  ]
+}

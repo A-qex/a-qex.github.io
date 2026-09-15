@@ -1,0 +1,18 @@
+{
+  "id": 4827,
+  "name": "RAMPLESS",
+  "slug": "rampless",
+  "logo": "logos/rampless.svg",
+  "models": [
+    {
+      "id": 10714,
+      "name": "Rampless",
+      "slug": "rampless"
+    },
+    {
+      "id": 12086,
+      "name": "Rampless Motorcycle Trailers",
+      "slug": "rampless-motorcycle-trailers"
+    }
+  ]
+}

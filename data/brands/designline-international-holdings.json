@@ -1,0 +1,13 @@
+{
+  "id": 942,
+  "name": "DESIGNLINE INTERNATIONAL HOLDINGS",
+  "slug": "designline-international-holdings",
+  "logo": "logos/designline-international-holdings.svg",
+  "models": [
+    {
+      "id": 4145,
+      "name": "DesignLine International Holdings",
+      "slug": "designline-international-holdings"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 7314,
+  "name": "BARTEL WELDING",
+  "slug": "bartel-welding",
+  "logo": "logos/bartel-welding.svg",
+  "models": [
+    {
+      "id": 19650,
+      "name": "Bartel Welding",
+      "slug": "bartel-welding"
+    },
+    {
+      "id": 21843,
+      "name": "Recreation",
+      "slug": "recreation"
+    },
+    {
+      "id": 21844,
+      "name": "Commercial",
+      "slug": "commercial"
+    }
+  ]
+}

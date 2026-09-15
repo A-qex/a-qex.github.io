@@ -1,0 +1,13 @@
+{
+  "id": 6431,
+  "name": "RAMSHORN WELDING",
+  "slug": "ramshorn-welding",
+  "logo": "logos/ramshorn-welding.svg",
+  "models": [
+    {
+      "id": 17690,
+      "name": "RAMSHORN WELDING",
+      "slug": "ramshorn-welding"
+    }
+  ]
+}

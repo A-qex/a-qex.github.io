@@ -1,0 +1,33 @@
+{
+  "id": 1609,
+  "name": "BACK YARD CHOPPERS",
+  "slug": "back-yard-choppers",
+  "logo": "logos/back-yard-choppers.svg",
+  "models": [
+    {
+      "id": 5019,
+      "name": "Straight Leg",
+      "slug": "straight-leg"
+    },
+    {
+      "id": 5020,
+      "name": "Wishbone",
+      "slug": "wishbone"
+    },
+    {
+      "id": 5021,
+      "name": "Single Down",
+      "slug": "single-down"
+    },
+    {
+      "id": 5022,
+      "name": "Softtail",
+      "slug": "softtail"
+    },
+    {
+      "id": 5023,
+      "name": "Sportster",
+      "slug": "sportster"
+    }
+  ]
+}

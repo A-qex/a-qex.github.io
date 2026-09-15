@@ -1,0 +1,13 @@
+{
+  "id": 4152,
+  "name": "COAST 2 COAST CHOPPERS",
+  "slug": "coast-2-coast-choppers",
+  "logo": "logos/coast-2-coast-choppers.svg",
+  "models": [
+    {
+      "id": 8899,
+      "name": "COAST 2 COAST CHOPPERS",
+      "slug": "coast-2-coast-choppers"
+    }
+  ]
+}

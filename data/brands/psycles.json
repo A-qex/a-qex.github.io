@@ -1,0 +1,18 @@
+{
+  "id": 2560,
+  "name": "PSYCLES",
+  "slug": "psycles",
+  "logo": "logos/psycles.svg",
+  "models": [
+    {
+      "id": 6389,
+      "name": "Psycles",
+      "slug": "psycles"
+    },
+    {
+      "id": 7974,
+      "name": "SIK N TWISTED PSYCLES",
+      "slug": "sik-n-twisted-psycles"
+    }
+  ]
+}

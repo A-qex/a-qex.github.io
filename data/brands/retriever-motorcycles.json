@@ -1,0 +1,13 @@
+{
+  "id": 1819,
+  "name": "RETRIEVER MOTORCYCLES",
+  "slug": "retriever-motorcycles",
+  "logo": "logos/retriever-motorcycles.svg",
+  "models": [
+    {
+      "id": 7458,
+      "name": "GL1800",
+      "slug": "gl1800"
+    }
+  ]
+}

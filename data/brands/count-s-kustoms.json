@@ -1,0 +1,13 @@
+{
+  "id": 672,
+  "name": "COUNT'S KUSTOMS",
+  "slug": "count-s-kustoms",
+  "logo": "logos/count-s-kustoms.svg",
+  "models": [
+    {
+      "id": 3781,
+      "name": "Count's Kustoms",
+      "slug": "count-s-kustoms"
+    }
+  ]
+}

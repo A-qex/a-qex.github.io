@@ -1,0 +1,13 @@
+{
+  "id": 872,
+  "name": "BESLER INDUSTRIES",
+  "slug": "besler-industries",
+  "logo": "logos/besler-industries.svg",
+  "models": [
+    {
+      "id": 5612,
+      "name": "Besler Industries",
+      "slug": "besler-industries"
+    }
+  ]
+}

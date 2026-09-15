@@ -1,0 +1,13 @@
+{
+  "id": 6086,
+  "name": "BIG SMITH SALES & SERVICE",
+  "slug": "big-smith-sales-service",
+  "logo": "logos/big-smith-sales-service.svg",
+  "models": [
+    {
+      "id": 16181,
+      "name": "Big Smith Sales & Service",
+      "slug": "big-smith-sales-service"
+    }
+  ]
+}

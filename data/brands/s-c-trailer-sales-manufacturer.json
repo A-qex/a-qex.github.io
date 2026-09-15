@@ -1,0 +1,13 @@
+{
+  "id": 3244,
+  "name": "S & C TRAILER SALES & MANUFACTURER",
+  "slug": "s-c-trailer-sales-manufacturer",
+  "logo": "logos/s-c-trailer-sales-manufacturer.svg",
+  "models": [
+    {
+      "id": 7379,
+      "name": "S & C Trailer Sales & Manufacturer",
+      "slug": "s-c-trailer-sales-manufacturer"
+    }
+  ]
+}

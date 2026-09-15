@@ -1,0 +1,13 @@
+{
+  "id": 6774,
+  "name": "COLE STEEL",
+  "slug": "cole-steel",
+  "logo": "logos/cole-steel.svg",
+  "models": [
+    {
+      "id": 18196,
+      "name": "COLE STEEL",
+      "slug": "cole-steel"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2562,
+  "name": "NORTHWEST ALUMINUM TRAILERS",
+  "slug": "northwest-aluminum-trailers",
+  "logo": "logos/northwest-aluminum-trailers.svg",
+  "models": [
+    {
+      "id": 6391,
+      "name": "Northwest Aluminum Trailers",
+      "slug": "northwest-aluminum-trailers"
+    }
+  ]
+}

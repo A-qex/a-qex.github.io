@@ -1,0 +1,773 @@
+{
+  "id": 11842,
+  "name": "ARC",
+  "slug": "arc",
+  "logo": "logos/arc.svg",
+  "models": [
+    {
+      "id": 4019,
+      "name": "Applied Research/Vertek",
+      "slug": "applied-research-vertek"
+    },
+    {
+      "id": 4032,
+      "name": "Arcade Iron Motorcycle Company",
+      "slug": "arcade-iron-motorcycle-company"
+    },
+    {
+      "id": 4033,
+      "name": "Origin A",
+      "slug": "origin-a"
+    },
+    {
+      "id": 4034,
+      "name": "Arcweld",
+      "slug": "arcweld"
+    },
+    {
+      "id": 4035,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 5765,
+      "name": "Karcher North America (KNA)",
+      "slug": "karcher-north-america-kna"
+    },
+    {
+      "id": 5912,
+      "name": "Marceaux Cycle Works",
+      "slug": "marceaux-cycle-works"
+    },
+    {
+      "id": 6280,
+      "name": "Garcia Industries",
+      "slug": "garcia-industries"
+    },
+    {
+      "id": 6374,
+      "name": "National Oilwell Varco",
+      "slug": "national-oilwell-varco"
+    },
+    {
+      "id": 9760,
+      "name": "Calmarc Cabs",
+      "slug": "calmarc-cabs"
+    },
+    {
+      "id": 9949,
+      "name": "Monarch, LLC",
+      "slug": "monarch-llc"
+    },
+    {
+      "id": 10483,
+      "name": "Matri-Arc Creations LLC",
+      "slug": "matri-arc-creations-llc"
+    },
+    {
+      "id": 11992,
+      "name": "Barclay Truck Rebuilders",
+      "slug": "barclay-truck-rebuilders"
+    },
+    {
+      "id": 13558,
+      "name": "Legacy",
+      "slug": "legacy"
+    },
+    {
+      "id": 13559,
+      "name": "Eagle",
+      "slug": "eagle"
+    },
+    {
+      "id": 15139,
+      "name": "Starlite 14",
+      "slug": "starlite-14"
+    },
+    {
+      "id": 15140,
+      "name": "Starlite 16",
+      "slug": "starlite-16"
+    },
+    {
+      "id": 15141,
+      "name": "Starlite 17",
+      "slug": "starlite-17"
+    },
+    {
+      "id": 15142,
+      "name": "Starlite 19",
+      "slug": "starlite-19"
+    },
+    {
+      "id": 15143,
+      "name": "Starlite 21",
+      "slug": "starlite-21"
+    },
+    {
+      "id": 15144,
+      "name": "Starlite 21 TD",
+      "slug": "starlite-21-td"
+    },
+    {
+      "id": 15145,
+      "name": "Starlite 21 SD",
+      "slug": "starlite-21-sd"
+    },
+    {
+      "id": 15146,
+      "name": "2000",
+      "slug": "2000"
+    },
+    {
+      "id": 15147,
+      "name": "2001",
+      "slug": "2001"
+    },
+    {
+      "id": 15148,
+      "name": "2002",
+      "slug": "2002"
+    },
+    {
+      "id": 15149,
+      "name": "2300",
+      "slug": "2300"
+    },
+    {
+      "id": 15150,
+      "name": "2301",
+      "slug": "2301"
+    },
+    {
+      "id": 15151,
+      "name": "Aerostar 700",
+      "slug": "aerostar-700"
+    },
+    {
+      "id": 15152,
+      "name": "Aerostar 800",
+      "slug": "aerostar-800"
+    },
+    {
+      "id": 15153,
+      "name": "Aerostar 1000",
+      "slug": "aerostar-1000"
+    },
+    {
+      "id": 15157,
+      "name": "750",
+      "slug": "750"
+    },
+    {
+      "id": 15863,
+      "name": "Monarch Trailer",
+      "slug": "monarch-trailer"
+    },
+    {
+      "id": 16233,
+      "name": "Barcroft Welding and Ornamental Iron",
+      "slug": "barcroft-welding-and-ornamental-iron"
+    },
+    {
+      "id": 17967,
+      "name": "Arch Cargo Trailers",
+      "slug": "arch-cargo-trailers"
+    },
+    {
+      "id": 18670,
+      "name": "HARCO TRAILERS",
+      "slug": "harco-trailers"
+    },
+    {
+      "id": 18830,
+      "name": "Leisurestar 22D",
+      "slug": "leisurestar-22d"
+    },
+    {
+      "id": 18831,
+      "name": "Leisurestar 26S",
+      "slug": "leisurestar-26s"
+    },
+    {
+      "id": 18832,
+      "name": "Leisurestar 26K",
+      "slug": "leisurestar-26k"
+    },
+    {
+      "id": 18834,
+      "name": "Meteor",
+      "slug": "meteor"
+    },
+    {
+      "id": 18835,
+      "name": "Starmate",
+      "slug": "starmate"
+    },
+    {
+      "id": 18836,
+      "name": "Starmaster",
+      "slug": "starmaster"
+    },
+    {
+      "id": 18837,
+      "name": "Starflyer",
+      "slug": "starflyer"
+    },
+    {
+      "id": 18838,
+      "name": "Starstream",
+      "slug": "starstream"
+    },
+    {
+      "id": 18839,
+      "name": "Nova",
+      "slug": "nova"
+    },
+    {
+      "id": 18840,
+      "name": "Constellation",
+      "slug": "constellation"
+    },
+    {
+      "id": 18841,
+      "name": "Starliner (BSMT)",
+      "slug": "starliner-bsmt"
+    },
+    {
+      "id": 18842,
+      "name": "Meteorite",
+      "slug": "meteorite"
+    },
+    {
+      "id": 18843,
+      "name": "Starburst",
+      "slug": "starburst"
+    },
+    {
+      "id": 18844,
+      "name": "Starmaster Vista",
+      "slug": "starmaster-vista"
+    },
+    {
+      "id": 18845,
+      "name": "Starflyer Vista",
+      "slug": "starflyer-vista"
+    },
+    {
+      "id": 18846,
+      "name": "Starflite",
+      "slug": "starflite"
+    },
+    {
+      "id": 18847,
+      "name": "Sportstar",
+      "slug": "sportstar"
+    },
+    {
+      "id": 18848,
+      "name": "Roadstar",
+      "slug": "roadstar"
+    },
+    {
+      "id": 18849,
+      "name": "Lonestar",
+      "slug": "lonestar"
+    },
+    {
+      "id": 18850,
+      "name": "Leisurestar 850",
+      "slug": "leisurestar-850"
+    },
+    {
+      "id": 18851,
+      "name": "Leisurestar 851",
+      "slug": "leisurestar-851"
+    },
+    {
+      "id": 18852,
+      "name": "Leisurestar 852",
+      "slug": "leisurestar-852"
+    },
+    {
+      "id": 18853,
+      "name": "Leisurestar 950",
+      "slug": "leisurestar-950"
+    },
+    {
+      "id": 18854,
+      "name": "Leisurestar 1050",
+      "slug": "leisurestar-1050"
+    },
+    {
+      "id": 18855,
+      "name": "Leisurestar 951",
+      "slug": "leisurestar-951"
+    },
+    {
+      "id": 18856,
+      "name": "Leisurestar 30K",
+      "slug": "leisurestar-30k"
+    },
+    {
+      "id": 18982,
+      "name": "ARC Manufacturing",
+      "slug": "arc-manufacturing"
+    },
+    {
+      "id": 19271,
+      "name": "M & T RESEARCH AND DEVELOPMENT",
+      "slug": "m-t-research-and-development"
+    },
+    {
+      "id": 19783,
+      "name": "Luggage Trailer",
+      "slug": "luggage-trailer"
+    },
+    {
+      "id": 19794,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 19795,
+      "name": "Parachute",
+      "slug": "parachute"
+    },
+    {
+      "id": 19796,
+      "name": "Single",
+      "slug": "single"
+    },
+    {
+      "id": 19797,
+      "name": "Double",
+      "slug": "double"
+    },
+    {
+      "id": 19798,
+      "name": "Narrow",
+      "slug": "narrow"
+    },
+    {
+      "id": 20492,
+      "name": "BARCO Industrial Supply",
+      "slug": "barco-industrial-supply"
+    },
+    {
+      "id": 21160,
+      "name": "Marci's Diesel Service Inc",
+      "slug": "marci-s-diesel-service-inc"
+    },
+    {
+      "id": 22230,
+      "name": "V-Nose",
+      "slug": "v-nose"
+    },
+    {
+      "id": 22231,
+      "name": "Inline",
+      "slug": "inline"
+    },
+    {
+      "id": 22232,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 22233,
+      "name": "ATV",
+      "slug": "atv"
+    },
+    {
+      "id": 22234,
+      "name": "PPT",
+      "slug": "ppt"
+    },
+    {
+      "id": 22235,
+      "name": "Camper",
+      "slug": "camper"
+    },
+    {
+      "id": 22610,
+      "name": "Anarchy Motorcycle Company, LLC",
+      "slug": "anarchy-motorcycle-company-llc"
+    },
+    {
+      "id": 22924,
+      "name": "TerraMarc Industries",
+      "slug": "terramarc-industries"
+    },
+    {
+      "id": 23049,
+      "name": "Monarch Trailers Co",
+      "slug": "monarch-trailers-co"
+    },
+    {
+      "id": 23225,
+      "name": "EZCS",
+      "slug": "ezcs"
+    },
+    {
+      "id": 23226,
+      "name": "TEZCS",
+      "slug": "tezcs"
+    },
+    {
+      "id": 23227,
+      "name": "EZY",
+      "slug": "ezy"
+    },
+    {
+      "id": 23228,
+      "name": "EZS",
+      "slug": "ezs"
+    },
+    {
+      "id": 23229,
+      "name": "STCB80/STCLE80",
+      "slug": "stcb80-stcle80"
+    },
+    {
+      "id": 23230,
+      "name": "STC",
+      "slug": "stc"
+    },
+    {
+      "id": 23231,
+      "name": "STC80",
+      "slug": "stc80"
+    },
+    {
+      "id": 23232,
+      "name": "STC90",
+      "slug": "stc90"
+    },
+    {
+      "id": 23234,
+      "name": "STC102",
+      "slug": "stc102"
+    },
+    {
+      "id": 23235,
+      "name": "TSTC96",
+      "slug": "tstc96"
+    },
+    {
+      "id": 23236,
+      "name": "TSTCL96",
+      "slug": "tstcl96"
+    },
+    {
+      "id": 23269,
+      "name": "EZCSX",
+      "slug": "ezcsx"
+    },
+    {
+      "id": 23349,
+      "name": "Archer Manufacturing Corporation",
+      "slug": "archer-manufacturing-corporation"
+    },
+    {
+      "id": 23709,
+      "name": "Architectural Welding & Design",
+      "slug": "architectural-welding-design"
+    },
+    {
+      "id": 23885,
+      "name": "100",
+      "slug": "100"
+    },
+    {
+      "id": 23886,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 23887,
+      "name": "300/3000",
+      "slug": "300-3000"
+    },
+    {
+      "id": 23888,
+      "name": "400/4000",
+      "slug": "400-4000"
+    },
+    {
+      "id": 23889,
+      "name": "500/5000",
+      "slug": "500-5000"
+    },
+    {
+      "id": 23890,
+      "name": "600/6000",
+      "slug": "600-6000"
+    },
+    {
+      "id": 23891,
+      "name": "700/7000",
+      "slug": "700-7000"
+    },
+    {
+      "id": 23892,
+      "name": "8000",
+      "slug": "8000"
+    },
+    {
+      "id": 23893,
+      "name": "900",
+      "slug": "900"
+    },
+    {
+      "id": 23894,
+      "name": "T-4",
+      "slug": "t-4"
+    },
+    {
+      "id": 24878,
+      "name": "Monarch - VC",
+      "slug": "monarch-vc"
+    },
+    {
+      "id": 25666,
+      "name": "Arc Zone",
+      "slug": "arc-zone"
+    },
+    {
+      "id": 26508,
+      "name": "Arctic Cat",
+      "slug": "arctic-cat"
+    },
+    {
+      "id": 26987,
+      "name": "E-Merge",
+      "slug": "e-merge"
+    },
+    {
+      "id": 27169,
+      "name": "3C",
+      "slug": "3c"
+    },
+    {
+      "id": 27170,
+      "name": "4C",
+      "slug": "4c"
+    },
+    {
+      "id": 27171,
+      "name": "5C",
+      "slug": "5c"
+    },
+    {
+      "id": 27172,
+      "name": "6C",
+      "slug": "6c"
+    },
+    {
+      "id": 27173,
+      "name": "7C",
+      "slug": "7c"
+    },
+    {
+      "id": 27174,
+      "name": "345",
+      "slug": "345"
+    },
+    {
+      "id": 27175,
+      "name": "338",
+      "slug": "338"
+    },
+    {
+      "id": 27176,
+      "name": "Drawworks Trailer",
+      "slug": "drawworks-trailer"
+    },
+    {
+      "id": 27177,
+      "name": "Equipment Trailer",
+      "slug": "equipment-trailer"
+    },
+    {
+      "id": 27376,
+      "name": "Barco Pump Co.",
+      "slug": "barco-pump-co"
+    },
+    {
+      "id": 28428,
+      "name": "Garcia's Trailers",
+      "slug": "garcia-s-trailers"
+    },
+    {
+      "id": 28917,
+      "name": "Arcadia",
+      "slug": "arcadia"
+    },
+    {
+      "id": 29087,
+      "name": "ARC LINE MANUFACTURING LLC",
+      "slug": "arc-line-manufacturing-llc"
+    },
+    {
+      "id": 29763,
+      "name": "ArcticMax",
+      "slug": "arcticmax"
+    },
+    {
+      "id": 30596,
+      "name": "VECTOR",
+      "slug": "vector"
+    },
+    {
+      "id": 31119,
+      "name": "BA-2 - 170",
+      "slug": "ba-2-170"
+    },
+    {
+      "id": 31120,
+      "name": "BA-3 - 178",
+      "slug": "ba-3-178"
+    },
+    {
+      "id": 31350,
+      "name": "Arctic Blast",
+      "slug": "arctic-blast"
+    },
+    {
+      "id": 31382,
+      "name": "ROMARCO",
+      "slug": "romarco"
+    },
+    {
+      "id": 31655,
+      "name": "Arcs",
+      "slug": "arcs"
+    },
+    {
+      "id": 32068,
+      "name": "ARCHE OLIVE COMPANY LLC.",
+      "slug": "arche-olive-company-llc"
+    },
+    {
+      "id": 33274,
+      "name": "ARCAS TRAILER",
+      "slug": "arcas-trailer"
+    },
+    {
+      "id": 33723,
+      "name": "BA-600",
+      "slug": "ba-600"
+    },
+    {
+      "id": 33724,
+      "name": "BA-700",
+      "slug": "ba-700"
+    },
+    {
+      "id": 33725,
+      "name": "BA-800",
+      "slug": "ba-800"
+    },
+    {
+      "id": 33726,
+      "name": "BA4L-600",
+      "slug": "ba4l-600"
+    },
+    {
+      "id": 33727,
+      "name": "BA4L-700",
+      "slug": "ba4l-700"
+    },
+    {
+      "id": 33728,
+      "name": "BA4L-800",
+      "slug": "ba4l-800"
+    },
+    {
+      "id": 33729,
+      "name": "BA4-700",
+      "slug": "ba4-700"
+    },
+    {
+      "id": 33730,
+      "name": "BA4-800",
+      "slug": "ba4-800"
+    },
+    {
+      "id": 33731,
+      "name": "BA4-1000",
+      "slug": "ba4-1000"
+    },
+    {
+      "id": 33732,
+      "name": "BA5-800",
+      "slug": "ba5-800"
+    },
+    {
+      "id": 33733,
+      "name": "BA5-1000",
+      "slug": "ba5-1000"
+    },
+    {
+      "id": 33734,
+      "name": "BA5-1200",
+      "slug": "ba5-1200"
+    },
+    {
+      "id": 33816,
+      "name": "Deliverator",
+      "slug": "deliverator"
+    },
+    {
+      "id": 33817,
+      "name": "Camera Car",
+      "slug": "camera-car"
+    },
+    {
+      "id": 33818,
+      "name": "Rapid Responder",
+      "slug": "rapid-responder"
+    },
+    {
+      "id": 33819,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 33820,
+      "name": "FUV",
+      "slug": "fuv"
+    },
+    {
+      "id": 33861,
+      "name": "ARCANE TRAILERS",
+      "slug": "arcane-trailers"
+    },
+    {
+      "id": 34130,
+      "name": "BEARCO",
+      "slug": "bearco"
+    },
+    {
+      "id": 35051,
+      "name": "Saskarc Industries Inc",
+      "slug": "saskarc-industries-inc"
+    },
+    {
+      "id": 35194,
+      "name": "Bearcat",
+      "slug": "bearcat"
+    },
+    {
+      "id": 36015,
+      "name": "Architecture Steel LLC",
+      "slug": "architecture-steel-llc"
+    },
+    {
+      "id": 37417,
+      "name": "US ARC FORCE, INC.",
+      "slug": "us-arc-force-inc"
+    }
+  ]
+}

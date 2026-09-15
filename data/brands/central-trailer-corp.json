@@ -1,0 +1,13 @@
+{
+  "id": 8171,
+  "name": "CENTRAL TRAILER CORP",
+  "slug": "central-trailer-corp",
+  "logo": "logos/central-trailer-corp.svg",
+  "models": [
+    {
+      "id": 21814,
+      "name": "Central Trailer Corp",
+      "slug": "central-trailer-corp"
+    }
+  ]
+}

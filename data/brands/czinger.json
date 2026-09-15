@@ -1,0 +1,13 @@
+{
+  "id": 10256,
+  "name": "CZINGER",
+  "slug": "czinger",
+  "logo": "logos/czinger.svg",
+  "models": [
+    {
+      "id": 27053,
+      "name": "21C",
+      "slug": "21c"
+    }
+  ]
+}

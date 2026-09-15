@@ -1,0 +1,13 @@
+{
+  "id": 5961,
+  "name": "UNITED HAULER",
+  "slug": "united-hauler",
+  "logo": "logos/united-hauler.svg",
+  "models": [
+    {
+      "id": 15662,
+      "name": "FD-4",
+      "slug": "fd-4"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3214,
+  "name": "SFS TRUCK SALES",
+  "slug": "sfs-truck-sales",
+  "logo": "logos/sfs-truck-sales.svg",
+  "models": [
+    {
+      "id": 7318,
+      "name": "SFS Truck Sales",
+      "slug": "sfs-truck-sales"
+    }
+  ]
+}

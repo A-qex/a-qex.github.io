@@ -1,0 +1,13 @@
+{
+  "id": 1298,
+  "name": "EAGLE FORD TANKS & TRAILERS LLC",
+  "slug": "eagle-ford-tanks-trailers-llc",
+  "logo": "logos/eagle-ford-tanks-trailers-llc.svg",
+  "models": [
+    {
+      "id": 4645,
+      "name": "Eagle Ford Tanks & Trailers LLC",
+      "slug": "eagle-ford-tanks-trailers-llc"
+    }
+  ]
+}

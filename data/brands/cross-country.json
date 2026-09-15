@@ -1,0 +1,23 @@
+{
+  "id": 680,
+  "name": "CROSS COUNTRY",
+  "slug": "cross-country",
+  "logo": "logos/cross-country.svg",
+  "models": [
+    {
+      "id": 3798,
+      "name": "Cross Country",
+      "slug": "cross-country"
+    },
+    {
+      "id": 30894,
+      "name": "Cross Country Mfg.",
+      "slug": "cross-country-mfg"
+    },
+    {
+      "id": 38039,
+      "name": "Cross Country",
+      "slug": "cross-country"
+    }
+  ]
+}

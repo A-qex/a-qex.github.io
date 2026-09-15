@@ -1,0 +1,13 @@
+{
+  "id": 9100,
+  "name": "ASH COMPANY OF MOUNTAIN LAKE",
+  "slug": "ash-company-of-mountain-lake",
+  "logo": "logos/ash-company-of-mountain-lake.svg",
+  "models": [
+    {
+      "id": 23333,
+      "name": "Ash Company of Mountain Lake",
+      "slug": "ash-company-of-mountain-lake"
+    }
+  ]
+}

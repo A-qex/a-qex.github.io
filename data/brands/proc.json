@@ -1,0 +1,48 @@
+{
+  "id": 7864,
+  "name": "PROC",
+  "slug": "proc",
+  "logo": "logos/proc.svg",
+  "models": [
+    {
+      "id": 7447,
+      "name": "Materials Processing Systems",
+      "slug": "materials-processing-systems"
+    },
+    {
+      "id": 9618,
+      "name": "Power, Process & Industrial LLC",
+      "slug": "power-process-industrial-llc"
+    },
+    {
+      "id": 13675,
+      "name": "Process Engineering",
+      "slug": "process-engineering"
+    },
+    {
+      "id": 21068,
+      "name": "Load Divider Dolly",
+      "slug": "load-divider-dolly"
+    },
+    {
+      "id": 21824,
+      "name": "Industrial Process Services Inc Trailer",
+      "slug": "industrial-process-services-inc-trailer"
+    },
+    {
+      "id": 30380,
+      "name": "MOBILE PROCESSING TRAILERS AND SUPPLY",
+      "slug": "mobile-processing-trailers-and-supply"
+    },
+    {
+      "id": 34728,
+      "name": "Process Engineering Inc",
+      "slug": "process-engineering-inc"
+    },
+    {
+      "id": 35261,
+      "name": "Red Runner Processors",
+      "slug": "red-runner-processors"
+    }
+  ]
+}

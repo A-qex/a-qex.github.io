@@ -1,0 +1,13 @@
+{
+  "id": 13285,
+  "name": "ADVANCED TRAILER MANUFACTURING",
+  "slug": "advanced-trailer-manufacturing",
+  "logo": "logos/advanced-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 35248,
+      "name": "Advanced Trailer Manufacturing",
+      "slug": "advanced-trailer-manufacturing"
+    }
+  ]
+}

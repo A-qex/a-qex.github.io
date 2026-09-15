@@ -1,0 +1,13 @@
+{
+  "id": 4412,
+  "name": "TRANSPORTATION TECHNIQUES",
+  "slug": "transportation-techniques",
+  "logo": "logos/transportation-techniques.svg",
+  "models": [
+    {
+      "id": 9241,
+      "name": "Transportation Techniques",
+      "slug": "transportation-techniques"
+    }
+  ]
+}

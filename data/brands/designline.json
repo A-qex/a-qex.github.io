@@ -1,0 +1,33 @@
+{
+  "id": 1052,
+  "name": "DESIGNLINE",
+  "slug": "designline",
+  "logo": "logos/designline.svg",
+  "models": [
+    {
+      "id": 4145,
+      "name": "DesignLine International Holdings",
+      "slug": "designline-international-holdings"
+    },
+    {
+      "id": 4146,
+      "name": "DesignLine USA",
+      "slug": "designline-usa"
+    },
+    {
+      "id": 25813,
+      "name": "ECOCoach",
+      "slug": "ecocoach"
+    },
+    {
+      "id": 25816,
+      "name": "ECOSaver",
+      "slug": "ecosaver"
+    },
+    {
+      "id": 25817,
+      "name": "ECOSmart",
+      "slug": "ecosmart"
+    }
+  ]
+}

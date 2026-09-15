@@ -1,0 +1,13 @@
+{
+  "id": 12185,
+  "name": "STREET LEGAL CARTS (SLC)",
+  "slug": "street-legal-carts-slc",
+  "logo": "logos/street-legal-carts-slc.svg",
+  "models": [
+    {
+      "id": 31695,
+      "name": "Street Legal Carts (SLC)",
+      "slug": "street-legal-carts-slc"
+    }
+  ]
+}

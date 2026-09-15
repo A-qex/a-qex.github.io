@@ -1,0 +1,23 @@
+{
+  "id": 7336,
+  "name": "CUSTOM TRAILERS INC",
+  "slug": "custom-trailers-inc",
+  "logo": "logos/custom-trailers-inc.svg",
+  "models": [
+    {
+      "id": 19679,
+      "name": "Custom Trailers",
+      "slug": "custom-trailers"
+    },
+    {
+      "id": 20961,
+      "name": "Roy's Custom Trailers Inc",
+      "slug": "roy-s-custom-trailers-inc"
+    },
+    {
+      "id": 28317,
+      "name": "National Custom Trailers Inc.",
+      "slug": "national-custom-trailers-inc"
+    }
+  ]
+}

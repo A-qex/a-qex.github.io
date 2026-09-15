@@ -1,0 +1,13 @@
+{
+  "id": 1277,
+  "name": "BJN MANUFACTURING",
+  "slug": "bjn-manufacturing",
+  "logo": "logos/bjn-manufacturing.svg",
+  "models": [
+    {
+      "id": 5644,
+      "name": "BJN Manufacturing",
+      "slug": "bjn-manufacturing"
+    }
+  ]
+}

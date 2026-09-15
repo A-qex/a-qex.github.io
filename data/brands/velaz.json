@@ -1,0 +1,13 @@
+{
+  "id": 13684,
+  "name": "VELAZ",
+  "slug": "velaz",
+  "logo": "logos/velaz.svg",
+  "models": [
+    {
+      "id": 36523,
+      "name": "VELAZ",
+      "slug": "velaz"
+    }
+  ]
+}

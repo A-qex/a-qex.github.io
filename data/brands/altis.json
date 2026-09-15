@@ -1,0 +1,33 @@
+{
+  "id": 14201,
+  "name": "ALTIS",
+  "slug": "altis",
+  "logo": "logos/altis.svg",
+  "models": [
+    {
+      "id": 38418,
+      "name": "Delta",
+      "slug": "delta"
+    },
+    {
+      "id": 38419,
+      "name": "Delta S",
+      "slug": "delta-s"
+    },
+    {
+      "id": 38420,
+      "name": "Delta Plus",
+      "slug": "delta-plus"
+    },
+    {
+      "id": 38421,
+      "name": "Sigma",
+      "slug": "sigma"
+    },
+    {
+      "id": 38422,
+      "name": "Omega",
+      "slug": "omega"
+    }
+  ]
+}

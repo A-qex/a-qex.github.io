@@ -1,0 +1,13 @@
+{
+  "id": 9945,
+  "name": "BRAND M, LLC",
+  "slug": "brand-m-llc",
+  "logo": "logos/brand-m-llc.svg",
+  "models": [
+    {
+      "id": 25664,
+      "name": "Brand M, LLC",
+      "slug": "brand-m-llc"
+    }
+  ]
+}

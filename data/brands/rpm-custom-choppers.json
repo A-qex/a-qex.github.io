@@ -1,0 +1,13 @@
+{
+  "id": 4315,
+  "name": "RPM CUSTOM CHOPPERS",
+  "slug": "rpm-custom-choppers",
+  "logo": "logos/rpm-custom-choppers.svg",
+  "models": [
+    {
+      "id": 9108,
+      "name": "RPM Custom Choppers",
+      "slug": "rpm-custom-choppers"
+    }
+  ]
+}

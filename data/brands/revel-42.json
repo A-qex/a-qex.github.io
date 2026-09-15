@@ -1,0 +1,13 @@
+{
+  "id": 6426,
+  "name": "REVEL 42",
+  "slug": "revel-42",
+  "logo": "logos/revel-42.svg",
+  "models": [
+    {
+      "id": 17681,
+      "name": "Revel 42",
+      "slug": "revel-42"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4974,
+  "name": "CAMP365",
+  "slug": "camp365",
+  "logo": "logos/camp365.svg",
+  "models": [
+    {
+      "id": 12171,
+      "name": "Camp365",
+      "slug": "camp365"
+    }
+  ]
+}

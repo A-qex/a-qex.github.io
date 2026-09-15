@@ -1,0 +1,13 @@
+{
+  "id": 3293,
+  "name": "TENTRAX",
+  "slug": "tentrax",
+  "logo": "logos/tentrax.svg",
+  "models": [
+    {
+      "id": 7436,
+      "name": "Tentrax",
+      "slug": "tentrax"
+    }
+  ]
+}

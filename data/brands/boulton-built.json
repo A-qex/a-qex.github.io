@@ -1,0 +1,13 @@
+{
+  "id": 12020,
+  "name": "BOULTON BUILT",
+  "slug": "boulton-built",
+  "logo": "logos/boulton-built.svg",
+  "models": [
+    {
+      "id": 31155,
+      "name": "BOULTON BUILT",
+      "slug": "boulton-built"
+    }
+  ]
+}

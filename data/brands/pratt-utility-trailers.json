@@ -1,0 +1,13 @@
+{
+  "id": 13001,
+  "name": "PRATT UTILITY TRAILERS",
+  "slug": "pratt-utility-trailers",
+  "logo": "logos/pratt-utility-trailers.svg",
+  "models": [
+    {
+      "id": 34271,
+      "name": "PRATT UTILITY TRAILERS",
+      "slug": "pratt-utility-trailers"
+    }
+  ]
+}

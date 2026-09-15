@@ -1,0 +1,13 @@
+{
+  "id": 4572,
+  "name": "VELOCETTE TRAILERS",
+  "slug": "velocette-trailers",
+  "logo": "logos/velocette-trailers.svg",
+  "models": [
+    {
+      "id": 9732,
+      "name": "Velocette Trailers LLC",
+      "slug": "velocette-trailers-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3171,
+  "name": "ROCK BOTTOM CHOPPERS",
+  "slug": "rock-bottom-choppers",
+  "logo": "logos/rock-bottom-choppers.svg",
+  "models": [
+    {
+      "id": 7272,
+      "name": "Rock Bottom Choppers",
+      "slug": "rock-bottom-choppers"
+    }
+  ]
+}

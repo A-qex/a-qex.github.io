@@ -1,0 +1,13 @@
+{
+  "id": 9274,
+  "name": "DAKOTA CORPORATION",
+  "slug": "dakota-corporation",
+  "logo": "logos/dakota-corporation.svg",
+  "models": [
+    {
+      "id": 23507,
+      "name": "Dakota Corporation",
+      "slug": "dakota-corporation"
+    }
+  ]
+}

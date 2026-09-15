@@ -1,0 +1,13 @@
+{
+  "id": 3279,
+  "name": "TRAILER FRANCHISE",
+  "slug": "trailer-franchise",
+  "logo": "logos/trailer-franchise.svg",
+  "models": [
+    {
+      "id": 7421,
+      "name": "TRAILER FRANCHISE",
+      "slug": "trailer-franchise"
+    }
+  ]
+}

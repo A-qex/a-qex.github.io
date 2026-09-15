@@ -1,0 +1,13 @@
+{
+  "id": 1158,
+  "name": "EMI TECHNOLOGIES",
+  "slug": "emi-technologies",
+  "logo": "logos/emi-technologies.svg",
+  "models": [
+    {
+      "id": 4468,
+      "name": "EMI Technologies",
+      "slug": "emi-technologies"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": 5392,
+  "name": "PEGASUS",
+  "slug": "pegasus",
+  "logo": "logos/pegasus.svg",
+  "models": [
+    {
+      "id": 13908,
+      "name": "President",
+      "slug": "president"
+    },
+    {
+      "id": 13909,
+      "name": "Magnum",
+      "slug": "magnum"
+    },
+    {
+      "id": 13910,
+      "name": "Premier",
+      "slug": "premier"
+    },
+    {
+      "id": 13911,
+      "name": "Shuttle",
+      "slug": "shuttle"
+    },
+    {
+      "id": 13912,
+      "name": "Shuttle Plus",
+      "slug": "shuttle-plus"
+    },
+    {
+      "id": 13913,
+      "name": "President SL",
+      "slug": "president-sl"
+    },
+    {
+      "id": 13914,
+      "name": "Patriot",
+      "slug": "patriot"
+    },
+    {
+      "id": 13915,
+      "name": "Magnum Plus CE",
+      "slug": "magnum-plus-ce"
+    },
+    {
+      "id": 13916,
+      "name": "Triumph",
+      "slug": "triumph"
+    },
+    {
+      "id": 13917,
+      "name": "President Van",
+      "slug": "president-van"
+    },
+    {
+      "id": 13918,
+      "name": "Magnum Plus",
+      "slug": "magnum-plus"
+    },
+    {
+      "id": 13919,
+      "name": "Senator",
+      "slug": "senator"
+    },
+    {
+      "id": 13920,
+      "name": "Pegasus",
+      "slug": "pegasus"
+    }
+  ]
+}

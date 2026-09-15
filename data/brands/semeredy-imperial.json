@@ -1,0 +1,13 @@
+{
+  "id": 3165,
+  "name": "SEMEREDY IMPERIAL",
+  "slug": "semeredy-imperial",
+  "logo": "logos/semeredy-imperial.svg",
+  "models": [
+    {
+      "id": 7266,
+      "name": "Semeredy Imperial",
+      "slug": "semeredy-imperial"
+    }
+  ]
+}

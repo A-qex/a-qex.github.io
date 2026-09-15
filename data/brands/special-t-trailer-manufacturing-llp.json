@@ -1,0 +1,13 @@
+{
+  "id": 8506,
+  "name": "SPECIAL T TRAILER MANUFACTURING LLP",
+  "slug": "special-t-trailer-manufacturing-llp",
+  "logo": "logos/special-t-trailer-manufacturing-llp.svg",
+  "models": [
+    {
+      "id": 22450,
+      "name": "Special T Trailer Manufacturing LLP Trailer",
+      "slug": "special-t-trailer-manufacturing-llp-trailer"
+    }
+  ]
+}

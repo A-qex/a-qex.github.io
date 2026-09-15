@@ -1,0 +1,13 @@
+{
+  "id": 6052,
+  "name": "BOCATS",
+  "slug": "bocats",
+  "logo": "logos/bocats.svg",
+  "models": [
+    {
+      "id": 15830,
+      "name": "Bocats Trailer",
+      "slug": "bocats-trailer"
+    }
+  ]
+}

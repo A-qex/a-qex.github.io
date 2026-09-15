@@ -1,0 +1,23 @@
+{
+  "id": 10108,
+  "name": "TRINITY HIGHWAY PRODUCTS",
+  "slug": "trinity-highway-products",
+  "logo": "logos/trinity-highway-products.svg",
+  "models": [
+    {
+      "id": 26094,
+      "name": "SST",
+      "slug": "sst"
+    },
+    {
+      "id": 26095,
+      "name": "SMT",
+      "slug": "smt"
+    },
+    {
+      "id": 26096,
+      "name": "VORTEQ",
+      "slug": "vorteq"
+    }
+  ]
+}

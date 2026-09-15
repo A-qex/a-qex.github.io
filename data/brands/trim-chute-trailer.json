@@ -1,0 +1,13 @@
+{
+  "id": 13626,
+  "name": "TRIM CHUTE TRAILER",
+  "slug": "trim-chute-trailer",
+  "logo": "logos/trim-chute-trailer.svg",
+  "models": [
+    {
+      "id": 36362,
+      "name": "Trim Chute Trailer",
+      "slug": "trim-chute-trailer"
+    }
+  ]
+}

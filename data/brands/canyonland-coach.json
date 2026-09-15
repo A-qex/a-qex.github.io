@@ -1,0 +1,13 @@
+{
+  "id": 12235,
+  "name": "CANYONLAND COACH",
+  "slug": "canyonland-coach",
+  "logo": "logos/canyonland-coach.svg",
+  "models": [
+    {
+      "id": 31903,
+      "name": "CanyonLand Coach",
+      "slug": "canyonland-coach"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1427,
+  "name": "ECOJOHN",
+  "slug": "ecojohn",
+  "logo": "logos/ecojohn.svg",
+  "models": [
+    {
+      "id": 4776,
+      "name": "Ecojohn, INC",
+      "slug": "ecojohn-inc"
+    }
+  ]
+}

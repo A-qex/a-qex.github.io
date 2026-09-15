@@ -1,0 +1,18 @@
+{
+  "id": 2633,
+  "name": "PAVER MOTORCYCLES",
+  "slug": "paver-motorcycles",
+  "logo": "logos/paver-motorcycles.svg",
+  "models": [
+    {
+      "id": 6474,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 27227,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

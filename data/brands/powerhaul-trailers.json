@@ -1,0 +1,13 @@
+{
+  "id": 13834,
+  "name": "POWERHAUL TRAILERS",
+  "slug": "powerhaul-trailers",
+  "logo": "logos/powerhaul-trailers.svg",
+  "models": [
+    {
+      "id": 37156,
+      "name": "PowerHaul Trailers",
+      "slug": "powerhaul-trailers"
+    }
+  ]
+}

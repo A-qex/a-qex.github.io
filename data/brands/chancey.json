@@ -1,0 +1,13 @@
+{
+  "id": 6051,
+  "name": "CHANCEY",
+  "slug": "chancey",
+  "logo": "logos/chancey.svg",
+  "models": [
+    {
+      "id": 15829,
+      "name": "Chancey Trailer",
+      "slug": "chancey-trailer"
+    }
+  ]
+}

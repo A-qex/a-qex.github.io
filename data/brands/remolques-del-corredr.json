@@ -1,0 +1,13 @@
+{
+  "id": 11859,
+  "name": "REMOLQUES DEL CORREDR",
+  "slug": "remolques-del-corredr",
+  "logo": "logos/remolques-del-corredr.svg",
+  "models": [
+    {
+      "id": 30617,
+      "name": "REMOLQUES DEL CORREDR",
+      "slug": "remolques-del-corredr"
+    }
+  ]
+}

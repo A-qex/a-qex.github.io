@@ -1,0 +1,13 @@
+{
+  "id": 1086,
+  "name": "ELITE TRAILER MANUFACTURING",
+  "slug": "elite-trailer-manufacturing",
+  "logo": "logos/elite-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 4366,
+      "name": "Elite Trailer Manufacturing",
+      "slug": "elite-trailer-manufacturing"
+    }
+  ]
+}

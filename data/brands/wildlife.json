@@ -1,0 +1,13 @@
+{
+  "id": 7828,
+  "name": "WILDLIFE",
+  "slug": "wildlife",
+  "logo": "logos/wildlife.svg",
+  "models": [
+    {
+      "id": 21004,
+      "name": "Wildlife",
+      "slug": "wildlife"
+    }
+  ]
+}

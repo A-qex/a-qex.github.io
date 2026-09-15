@@ -1,0 +1,13 @@
+{
+  "id": 11210,
+  "name": "DTM POWERSPORTS",
+  "slug": "dtm-powersports",
+  "logo": "logos/dtm-powersports.svg",
+  "models": [
+    {
+      "id": 29211,
+      "name": "DTM Powersports",
+      "slug": "dtm-powersports"
+    }
+  ]
+}

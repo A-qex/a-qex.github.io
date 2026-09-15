@@ -1,0 +1,13 @@
+{
+  "id": 3021,
+  "name": "PREBOLA PRODUCTS",
+  "slug": "prebola-products",
+  "logo": "logos/prebola-products.svg",
+  "models": [
+    {
+      "id": 7033,
+      "name": "Prebola Products",
+      "slug": "prebola-products"
+    }
+  ]
+}

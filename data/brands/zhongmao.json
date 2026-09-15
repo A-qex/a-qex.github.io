@@ -1,0 +1,13 @@
+{
+  "id": 2004,
+  "name": "ZHONGMAO",
+  "slug": "zhongmao",
+  "logo": "logos/zhongmao.svg",
+  "models": [
+    {
+      "id": 5738,
+      "name": "Zhongmao",
+      "slug": "zhongmao"
+    }
+  ]
+}

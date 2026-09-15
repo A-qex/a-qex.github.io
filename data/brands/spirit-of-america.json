@@ -1,0 +1,13 @@
+{
+  "id": 13908,
+  "name": "SPIRIT OF AMERICA",
+  "slug": "spirit-of-america",
+  "logo": "logos/spirit-of-america.svg",
+  "models": [
+    {
+      "id": 37305,
+      "name": "Spirit of America",
+      "slug": "spirit-of-america"
+    }
+  ]
+}

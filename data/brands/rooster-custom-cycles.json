@@ -1,0 +1,48 @@
+{
+  "id": 2965,
+  "name": "ROOSTER CUSTOM CYCLES",
+  "slug": "rooster-custom-cycles",
+  "logo": "logos/rooster-custom-cycles.svg",
+  "models": [
+    {
+      "id": 6963,
+      "name": "Revenge",
+      "slug": "revenge"
+    },
+    {
+      "id": 6964,
+      "name": "Fat Ass Rooster",
+      "slug": "fat-ass-rooster"
+    },
+    {
+      "id": 6965,
+      "name": "Menace",
+      "slug": "menace"
+    },
+    {
+      "id": 6967,
+      "name": "Rooster Special",
+      "slug": "rooster-special"
+    },
+    {
+      "id": 6969,
+      "name": "Good Karma",
+      "slug": "good-karma"
+    },
+    {
+      "id": 6970,
+      "name": "Phoenix",
+      "slug": "phoenix"
+    },
+    {
+      "id": 6971,
+      "name": "Chaos",
+      "slug": "chaos"
+    },
+    {
+      "id": 6973,
+      "name": "Pandemonium",
+      "slug": "pandemonium"
+    }
+  ]
+}

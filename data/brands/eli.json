@@ -1,0 +1,528 @@
+{
+  "id": 12630,
+  "name": "ELI",
+  "slug": "eli",
+  "logo": "logos/eli.svg",
+  "models": [
+    {
+      "id": 4268,
+      "name": "Fineline Trailers",
+      "slug": "fineline-trailers"
+    },
+    {
+      "id": 4272,
+      "name": "First Fueling Systems",
+      "slug": "first-fueling-systems"
+    },
+    {
+      "id": 4348,
+      "name": "Elite Equipment",
+      "slug": "elite-equipment"
+    },
+    {
+      "id": 4356,
+      "name": "Elite Tool",
+      "slug": "elite-tool"
+    },
+    {
+      "id": 4366,
+      "name": "Elite Trailer Manufacturing",
+      "slug": "elite-trailer-manufacturing"
+    },
+    {
+      "id": 4371,
+      "name": "Elite Trailers",
+      "slug": "elite-trailers"
+    },
+    {
+      "id": 4905,
+      "name": "Amelit, Inc.",
+      "slug": "amelit-inc"
+    },
+    {
+      "id": 4912,
+      "name": "Reliance",
+      "slug": "reliance"
+    },
+    {
+      "id": 5044,
+      "name": "Cub",
+      "slug": "cub"
+    },
+    {
+      "id": 5045,
+      "name": "Motorcycle",
+      "slug": "motorcycle"
+    },
+    {
+      "id": 5046,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 6738,
+      "name": "Reliance Trailer Sales, LLC",
+      "slug": "reliance-trailer-sales-llc"
+    },
+    {
+      "id": 7316,
+      "name": "Electric Low-Speed Vehicle",
+      "slug": "electric-low-speed-vehicle"
+    },
+    {
+      "id": 7392,
+      "name": "TareLite Trailer",
+      "slug": "tarelite-trailer"
+    },
+    {
+      "id": 7808,
+      "name": "Cubelite",
+      "slug": "cubelite"
+    },
+    {
+      "id": 8586,
+      "name": "Blueline Manufacturing Company",
+      "slug": "blueline-manufacturing-company"
+    },
+    {
+      "id": 8820,
+      "name": "Elite Custom Trailers",
+      "slug": "elite-custom-trailers"
+    },
+    {
+      "id": 8953,
+      "name": "JMJ Maintenance & Remodeling",
+      "slug": "jmj-maintenance-remodeling"
+    },
+    {
+      "id": 9937,
+      "name": "Elite Cart",
+      "slug": "elite-cart"
+    },
+    {
+      "id": 11908,
+      "name": "Delivery Concepts, Inc.",
+      "slug": "delivery-concepts-inc"
+    },
+    {
+      "id": 12240,
+      "name": "Elite Custom Trailer,LLC",
+      "slug": "elite-custom-trailer-llc"
+    },
+    {
+      "id": 12267,
+      "name": "Relic Custom Trailers, LLC",
+      "slug": "relic-custom-trailers-llc"
+    },
+    {
+      "id": 13794,
+      "name": "Zeligson",
+      "slug": "zeligson"
+    },
+    {
+      "id": 15818,
+      "name": "Elite Trailers",
+      "slug": "elite-trailers"
+    },
+    {
+      "id": 15948,
+      "name": "Hot Shot",
+      "slug": "hot-shot"
+    },
+    {
+      "id": 15949,
+      "name": "Refrigeration",
+      "slug": "refrigeration"
+    },
+    {
+      "id": 15950,
+      "name": "Freezer",
+      "slug": "freezer"
+    },
+    {
+      "id": 18036,
+      "name": "DAELIM MOTOR CO., LTD",
+      "slug": "daelim-motor-co-ltd"
+    },
+    {
+      "id": 18336,
+      "name": "MELISSA MANUFACTURING, INC.",
+      "slug": "melissa-manufacturing-inc"
+    },
+    {
+      "id": 19153,
+      "name": "Eliminator Trailers",
+      "slug": "eliminator-trailers"
+    },
+    {
+      "id": 19455,
+      "name": "ELITE TRAILERS, INC",
+      "slug": "elite-trailers-inc"
+    },
+    {
+      "id": 20578,
+      "name": "Elite Cottages",
+      "slug": "elite-cottages"
+    },
+    {
+      "id": 21830,
+      "name": "Reliance Trailers",
+      "slug": "reliance-trailers"
+    },
+    {
+      "id": 22541,
+      "name": "Elite Specialty Trailers, LLC",
+      "slug": "elite-specialty-trailers-llc"
+    },
+    {
+      "id": 22603,
+      "name": "Pipeline Manufacturing",
+      "slug": "pipeline-manufacturing"
+    },
+    {
+      "id": 25396,
+      "name": "Fuelly",
+      "slug": "fuelly"
+    },
+    {
+      "id": 26151,
+      "name": "HELIO",
+      "slug": "helio"
+    },
+    {
+      "id": 26712,
+      "name": "Stageline",
+      "slug": "stageline"
+    },
+    {
+      "id": 27239,
+      "name": "Electric Motor-Driven Cycle",
+      "slug": "electric-motor-driven-cycle"
+    },
+    {
+      "id": 27259,
+      "name": "Elite Industries",
+      "slug": "elite-industries"
+    },
+    {
+      "id": 27970,
+      "name": "FINELINE",
+      "slug": "fineline"
+    },
+    {
+      "id": 28095,
+      "name": "Reliance Repair",
+      "slug": "reliance-repair"
+    },
+    {
+      "id": 28145,
+      "name": "EXTREME WIRELINE TRUCKS AND EQUIPMENT LLC.",
+      "slug": "extreme-wireline-trucks-and-equipment-llc"
+    },
+    {
+      "id": 28222,
+      "name": "Elite LSV",
+      "slug": "elite-lsv"
+    },
+    {
+      "id": 29073,
+      "name": "ELITE AIRBOAT COMPANY",
+      "slug": "elite-airboat-company"
+    },
+    {
+      "id": 29446,
+      "name": "Elite Cargo Trailers",
+      "slug": "elite-cargo-trailers"
+    },
+    {
+      "id": 29649,
+      "name": "Elite",
+      "slug": "elite"
+    },
+    {
+      "id": 29820,
+      "name": "Reliance, Alloy, Comet, Sturdyweld",
+      "slug": "reliance-alloy-comet-sturdyweld"
+    },
+    {
+      "id": 29995,
+      "name": "OrangeLine",
+      "slug": "orangeline"
+    },
+    {
+      "id": 30261,
+      "name": "EV2",
+      "slug": "ev2"
+    },
+    {
+      "id": 30262,
+      "name": "EV4",
+      "slug": "ev4"
+    },
+    {
+      "id": 30263,
+      "name": "EV6",
+      "slug": "ev6"
+    },
+    {
+      "id": 30723,
+      "name": "Elite Retreat Homes",
+      "slug": "elite-retreat-homes"
+    },
+    {
+      "id": 31550,
+      "name": "JELIN",
+      "slug": "jelin"
+    },
+    {
+      "id": 31736,
+      "name": "DY",
+      "slug": "dy"
+    },
+    {
+      "id": 31738,
+      "name": "K50",
+      "slug": "k50"
+    },
+    {
+      "id": 31740,
+      "name": "K60",
+      "slug": "k60"
+    },
+    {
+      "id": 31742,
+      "name": "K80",
+      "slug": "k80"
+    },
+    {
+      "id": 31744,
+      "name": "JIAOLONG",
+      "slug": "jiaolong"
+    },
+    {
+      "id": 31746,
+      "name": "K70",
+      "slug": "k70"
+    },
+    {
+      "id": 31748,
+      "name": "BOM",
+      "slug": "bom"
+    },
+    {
+      "id": 33141,
+      "name": "Eli Zero",
+      "slug": "eli-zero"
+    },
+    {
+      "id": 33529,
+      "name": "Western Elite",
+      "slug": "western-elite"
+    },
+    {
+      "id": 33826,
+      "name": "Ridgeline",
+      "slug": "ridgeline"
+    },
+    {
+      "id": 34770,
+      "name": "TRUELINE",
+      "slug": "trueline"
+    },
+    {
+      "id": 34855,
+      "name": "ELITE WELDING & FABRICATION",
+      "slug": "elite-welding-fabrication"
+    },
+    {
+      "id": 35039,
+      "name": "FR220A, FR250A, FR280A, FR300A",
+      "slug": "fr220a-fr250a-fr280a-fr300a"
+    },
+    {
+      "id": 35040,
+      "name": "FR220B, FR250B, FR280B, FR300B",
+      "slug": "fr220b-fr250b-fr280b-fr300b"
+    },
+    {
+      "id": 35041,
+      "name": "FR220W, FR250W, FR280W, FR300W, FR350W",
+      "slug": "fr220w-fr250w-fr280w-fr300w-fr350w"
+    },
+    {
+      "id": 35042,
+      "name": "FR220WH, FR250WH, FR280WH, FR300WH, FR350WH",
+      "slug": "fr220wh-fr250wh-fr280wh-fr300wh-fr350wh"
+    },
+    {
+      "id": 35043,
+      "name": "FR220H, FR250H, FR280H, FR300H, FR350H",
+      "slug": "fr220h-fr250h-fr280h-fr300h-fr350h"
+    },
+    {
+      "id": 35044,
+      "name": "FS220R, FS250R, FS280R, FS300R, FS350R",
+      "slug": "fs220r-fs250r-fs280r-fs300r-fs350r"
+    },
+    {
+      "id": 35045,
+      "name": "FS400R, FS450R, FS500R, FS550R",
+      "slug": "fs400r-fs450r-fs500r-fs550r"
+    },
+    {
+      "id": 35046,
+      "name": "FS250, FS280, FS300, FS350, FS400, FS500",
+      "slug": "fs250-fs280-fs300-fs350-fs400-fs500"
+    },
+    {
+      "id": 35047,
+      "name": "BT270, BT300, BT350, BT400, BT450, BT500, BT580",
+      "slug": "bt270-bt300-bt350-bt400-bt450-bt500-bt580"
+    },
+    {
+      "id": 35048,
+      "name": "BT450CT, BT420DZ, BT520DZ",
+      "slug": "bt450ct-bt420dz-bt520dz"
+    },
+    {
+      "id": 35049,
+      "name": "HS120, HS200, HS230, CR180, CC180, IC160",
+      "slug": "hs120-hs200-hs230-cr180-cc180-ic160"
+    },
+    {
+      "id": 35050,
+      "name": "JX-FC, JX-DC, JX-FV, JX-HO, JX-HD, JX-GT, JX-HC, JX-JT, JX-FT, JX-FB, JX-FK",
+      "slug": "jx-fc-jx-dc-jx-fv-jx-ho-jx-hd-jx-gt-jx-hc-jx-jt-jx-ft-jx-fb-jx-fk"
+    },
+    {
+      "id": 35782,
+      "name": "SL75 + SL50",
+      "slug": "sl75-sl50"
+    },
+    {
+      "id": 35783,
+      "name": "SL100",
+      "slug": "sl100"
+    },
+    {
+      "id": 35784,
+      "name": "Promo",
+      "slug": "promo"
+    },
+    {
+      "id": 35785,
+      "name": "SAM440",
+      "slug": "sam440"
+    },
+    {
+      "id": 35786,
+      "name": "SL250C",
+      "slug": "sl250c"
+    },
+    {
+      "id": 35787,
+      "name": "SL260 + SL250NG",
+      "slug": "sl260-sl250ng"
+    },
+    {
+      "id": 35788,
+      "name": "SAM450",
+      "slug": "sam450"
+    },
+    {
+      "id": 35789,
+      "name": "SAM750",
+      "slug": "sam750"
+    },
+    {
+      "id": 35790,
+      "name": "SAM550 + SAM555 + SAM575 + SL",
+      "slug": "sam550-sam555-sam575-sl"
+    },
+    {
+      "id": 35791,
+      "name": "Hytowers + SAM750",
+      "slug": "hytowers-sam750"
+    },
+    {
+      "id": 35792,
+      "name": "ST100",
+      "slug": "st100"
+    },
+    {
+      "id": 35793,
+      "name": "Hyrig",
+      "slug": "hyrig"
+    },
+    {
+      "id": 35794,
+      "name": "SL150",
+      "slug": "sl150"
+    },
+    {
+      "id": 35795,
+      "name": "SP100",
+      "slug": "sp100"
+    },
+    {
+      "id": 35804,
+      "name": "Havocker",
+      "slug": "havocker"
+    },
+    {
+      "id": 35805,
+      "name": "VMX",
+      "slug": "vmx"
+    },
+    {
+      "id": 35806,
+      "name": "Havoc",
+      "slug": "havoc"
+    },
+    {
+      "id": 35807,
+      "name": "Havock",
+      "slug": "havock"
+    },
+    {
+      "id": 35808,
+      "name": "VGX",
+      "slug": "vgx"
+    },
+    {
+      "id": 35809,
+      "name": "VUX",
+      "slug": "vux"
+    },
+    {
+      "id": 35810,
+      "name": "VAX",
+      "slug": "vax"
+    },
+    {
+      "id": 37300,
+      "name": "BeeLine",
+      "slug": "beeline"
+    },
+    {
+      "id": 37372,
+      "name": "Beta",
+      "slug": "beta"
+    },
+    {
+      "id": 37946,
+      "name": "Elite",
+      "slug": "elite"
+    },
+    {
+      "id": 37982,
+      "name": "Primeline Industries",
+      "slug": "primeline-industries"
+    },
+    {
+      "id": 38352,
+      "name": "SL225",
+      "slug": "sl225"
+    }
+  ]
+}

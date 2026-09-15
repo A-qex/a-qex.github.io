@@ -1,0 +1,13 @@
+{
+  "id": 3258,
+  "name": "TATE'S CUSTOMIZATIONS",
+  "slug": "tate-s-customizations",
+  "logo": "logos/tate-s-customizations.svg",
+  "models": [
+    {
+      "id": 7395,
+      "name": "Tate's Customizations",
+      "slug": "tate-s-customizations"
+    }
+  ]
+}

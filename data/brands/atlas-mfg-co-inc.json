@@ -1,0 +1,13 @@
+{
+  "id": 7690,
+  "name": "ATLAS MFG CO INC",
+  "slug": "atlas-mfg-co-inc",
+  "logo": "logos/atlas-mfg-co-inc.svg",
+  "models": [
+    {
+      "id": 20687,
+      "name": "Atlas Mfg Co Inc Trailer",
+      "slug": "atlas-mfg-co-inc-trailer"
+    }
+  ]
+}

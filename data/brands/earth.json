@@ -1,0 +1,48 @@
+{
+  "id": 14127,
+  "name": "EARTH",
+  "slug": "earth",
+  "logo": "logos/earth.svg",
+  "models": [
+    {
+      "id": 4727,
+      "name": "Down 2 Earth Cargo LLC",
+      "slug": "down-2-earth-cargo-llc"
+    },
+    {
+      "id": 14218,
+      "name": "Down to Earth Trailers",
+      "slug": "down-to-earth-trailers"
+    },
+    {
+      "id": 18352,
+      "name": "Winch",
+      "slug": "winch"
+    },
+    {
+      "id": 19255,
+      "name": "EARTHWORM INC",
+      "slug": "earthworm-inc"
+    },
+    {
+      "id": 27559,
+      "name": "Earth Traveler",
+      "slug": "earth-traveler"
+    },
+    {
+      "id": 37857,
+      "name": "Earth First",
+      "slug": "earth-first"
+    },
+    {
+      "id": 38055,
+      "name": "Earth",
+      "slug": "earth"
+    },
+    {
+      "id": 38056,
+      "name": "Freedom",
+      "slug": "freedom"
+    }
+  ]
+}

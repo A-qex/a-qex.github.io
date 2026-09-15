@@ -1,0 +1,13 @@
+{
+  "id": 2343,
+  "name": "NORTON MOTORCYCLES",
+  "slug": "norton-motorcycles",
+  "logo": "logos/norton-motorcycles.svg",
+  "models": [
+    {
+      "id": 6119,
+      "name": "Commando",
+      "slug": "commando"
+    }
+  ]
+}

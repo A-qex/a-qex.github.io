@@ -1,0 +1,13 @@
+{
+  "id": 6603,
+  "name": "ARCH CARGO TRAILERS",
+  "slug": "arch-cargo-trailers",
+  "logo": "logos/arch-cargo-trailers.svg",
+  "models": [
+    {
+      "id": 17967,
+      "name": "Arch Cargo Trailers",
+      "slug": "arch-cargo-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2067,
+  "name": "CHIMERA KUSTOM CHOPPERS",
+  "slug": "chimera-kustom-choppers",
+  "logo": "logos/chimera-kustom-choppers.svg",
+  "models": [
+    {
+      "id": 5824,
+      "name": "Chimera Kustom Choppers",
+      "slug": "chimera-kustom-choppers"
+    }
+  ]
+}

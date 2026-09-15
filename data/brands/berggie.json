@@ -1,0 +1,13 @@
+{
+  "id": 4091,
+  "name": "BERGGIE",
+  "slug": "berggie",
+  "logo": "logos/berggie.svg",
+  "models": [
+    {
+      "id": 8802,
+      "name": "E. Bergman",
+      "slug": "e-bergman"
+    }
+  ]
+}

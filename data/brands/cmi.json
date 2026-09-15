@@ -1,0 +1,28 @@
+{
+  "id": 682,
+  "name": "CMI",
+  "slug": "cmi",
+  "logo": "logos/cmi.svg",
+  "models": [
+    {
+      "id": 3802,
+      "name": "CMI",
+      "slug": "cmi"
+    },
+    {
+      "id": 5170,
+      "name": "CMI TEREX",
+      "slug": "cmi-terex"
+    },
+    {
+      "id": 6031,
+      "name": "McMiller's Chop Shop",
+      "slug": "mcmiller-s-chop-shop"
+    },
+    {
+      "id": 19728,
+      "name": "XJ",
+      "slug": "xj"
+    }
+  ]
+}

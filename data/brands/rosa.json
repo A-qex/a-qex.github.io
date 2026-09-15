@@ -1,0 +1,18 @@
+{
+  "id": 9861,
+  "name": "ROSA",
+  "slug": "rosa",
+  "logo": "logos/rosa.svg",
+  "models": [
+    {
+      "id": 23667,
+      "name": "Ponderosa Trailers",
+      "slug": "ponderosa-trailers"
+    },
+    {
+      "id": 25377,
+      "name": "Rosa",
+      "slug": "rosa"
+    }
+  ]
+}

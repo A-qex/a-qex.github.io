@@ -1,0 +1,13 @@
+{
+  "id": 2218,
+  "name": "STRONGBACK TRAILERS",
+  "slug": "strongback-trailers",
+  "logo": "logos/strongback-trailers.svg",
+  "models": [
+    {
+      "id": 6006,
+      "name": "Strongback Trailers",
+      "slug": "strongback-trailers"
+    }
+  ]
+}

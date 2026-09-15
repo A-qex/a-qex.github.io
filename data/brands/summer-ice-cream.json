@@ -1,0 +1,13 @@
+{
+  "id": 12567,
+  "name": "SUMMER ICE CREAM",
+  "slug": "summer-ice-cream",
+  "logo": "logos/summer-ice-cream.svg",
+  "models": [
+    {
+      "id": 32993,
+      "name": "HY-VL111",
+      "slug": "hy-vl111"
+    }
+  ]
+}

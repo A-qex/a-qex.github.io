@@ -1,0 +1,13 @@
+{
+  "id": 4730,
+  "name": "PEACHLAND DESIGN AND FABRICATION",
+  "slug": "peachland-design-and-fabrication",
+  "logo": "logos/peachland-design-and-fabrication.svg",
+  "models": [
+    {
+      "id": 10000,
+      "name": "Peachland Design and Fabrication, Inc.",
+      "slug": "peachland-design-and-fabrication-inc"
+    }
+  ]
+}

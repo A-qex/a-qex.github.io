@@ -1,0 +1,13 @@
+{
+  "id": 3835,
+  "name": "ZACKY'S CUSTOM RODS",
+  "slug": "zacky-s-custom-rods",
+  "logo": "logos/zacky-s-custom-rods.svg",
+  "models": [
+    {
+      "id": 8378,
+      "name": "Zacky's Custom Rods",
+      "slug": "zacky-s-custom-rods"
+    }
+  ]
+}

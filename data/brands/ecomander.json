@@ -1,0 +1,13 @@
+{
+  "id": 14066,
+  "name": "ECOMANDER",
+  "slug": "ecomander",
+  "logo": "logos/ecomander.svg",
+  "models": [
+    {
+      "id": 37885,
+      "name": "Ecomander",
+      "slug": "ecomander"
+    }
+  ]
+}

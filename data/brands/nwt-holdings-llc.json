@@ -1,0 +1,13 @@
+{
+  "id": 8262,
+  "name": "NWT HOLDINGS, LLC",
+  "slug": "nwt-holdings-llc",
+  "logo": "logos/nwt-holdings-llc.svg",
+  "models": [
+    {
+      "id": 22005,
+      "name": "NWT Holdings, LLC",
+      "slug": "nwt-holdings-llc"
+    }
+  ]
+}

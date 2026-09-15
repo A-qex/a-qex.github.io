@@ -1,0 +1,13 @@
+{
+  "id": 9129,
+  "name": "EVO-NTS TRAILERS",
+  "slug": "evo-nts-trailers",
+  "logo": "logos/evo-nts-trailers.svg",
+  "models": [
+    {
+      "id": 23363,
+      "name": "EVO-NTS Trailers",
+      "slug": "evo-nts-trailers"
+    }
+  ]
+}

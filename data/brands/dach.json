@@ -1,0 +1,18 @@
+{
+  "id": 13294,
+  "name": "DACH",
+  "slug": "dach",
+  "logo": "logos/dach.svg",
+  "models": [
+    {
+      "id": 35192,
+      "name": "DACHI GOLF CART",
+      "slug": "dachi-golf-cart"
+    },
+    {
+      "id": 35258,
+      "name": "Dach",
+      "slug": "dach"
+    }
+  ]
+}

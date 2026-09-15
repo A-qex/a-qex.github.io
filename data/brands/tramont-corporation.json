@@ -1,0 +1,13 @@
+{
+  "id": 4466,
+  "name": "TRAMONT CORPORATION",
+  "slug": "tramont-corporation",
+  "logo": "logos/tramont-corporation.svg",
+  "models": [
+    {
+      "id": 9326,
+      "name": "Tramont Corporation",
+      "slug": "tramont-corporation"
+    }
+  ]
+}

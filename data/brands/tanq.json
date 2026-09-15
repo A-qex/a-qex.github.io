@@ -1,0 +1,43 @@
+{
+  "id": 12816,
+  "name": "TANQ",
+  "slug": "tanq",
+  "logo": "logos/tanq.svg",
+  "models": [
+    {
+      "id": 4585,
+      "name": "Auto Tanques y Tolvas Troy S.A. de C.V.",
+      "slug": "auto-tanques-y-tolvas-troy-s-a-de-c-v"
+    },
+    {
+      "id": 7382,
+      "name": "Elk",
+      "slug": "elk"
+    },
+    {
+      "id": 7383,
+      "name": "Petrobahn",
+      "slug": "petrobahn"
+    },
+    {
+      "id": 7384,
+      "name": "Tanques y Remolques SILMEX",
+      "slug": "tanques-y-remolques-silmex"
+    },
+    {
+      "id": 7977,
+      "name": "SILOS Y TANQUES GONZALEZ",
+      "slug": "silos-y-tanques-gonzalez"
+    },
+    {
+      "id": 26017,
+      "name": "Tanques Y Remolques Guerra, SA de CV",
+      "slug": "tanques-y-remolques-guerra-sa-de-cv"
+    },
+    {
+      "id": 33688,
+      "name": "TANQ",
+      "slug": "tanq"
+    }
+  ]
+}

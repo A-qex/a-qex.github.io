@@ -1,0 +1,13 @@
+{
+  "id": 14234,
+  "name": "BOULEVARD",
+  "slug": "boulevard",
+  "logo": "logos/boulevard.svg",
+  "models": [
+    {
+      "id": 38553,
+      "name": "R109",
+      "slug": "r109"
+    }
+  ]
+}

@@ -1,0 +1,2993 @@
+{
+  "id": 12554,
+  "name": "ORA",
+  "slug": "ora",
+  "logo": "logos/ora.svg",
+  "models": [
+    {
+      "id": 2854,
+      "name": "Supreme Corporation",
+      "slug": "supreme-corporation"
+    },
+    {
+      "id": 2857,
+      "name": "Axess",
+      "slug": "axess"
+    },
+    {
+      "id": 2858,
+      "name": "Escort RE",
+      "slug": "escort-re"
+    },
+    {
+      "id": 2859,
+      "name": "EZ - Rider",
+      "slug": "ez-rider"
+    },
+    {
+      "id": 2860,
+      "name": "Transmark",
+      "slug": "transmark"
+    },
+    {
+      "id": 3712,
+      "name": "ABASTECEDORA DE TRACTOPARTES Y REFACCIONES",
+      "slug": "abastecedora-de-tractopartes-y-refacciones"
+    },
+    {
+      "id": 3797,
+      "name": "Coras Welding",
+      "slug": "coras-welding"
+    },
+    {
+      "id": 3812,
+      "name": "King Scorpion",
+      "slug": "king-scorpion"
+    },
+    {
+      "id": 3813,
+      "name": "Scorpion",
+      "slug": "scorpion"
+    },
+    {
+      "id": 3814,
+      "name": "96R6",
+      "slug": "96r6"
+    },
+    {
+      "id": 3815,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 3816,
+      "name": "Fat Jack",
+      "slug": "fat-jack"
+    },
+    {
+      "id": 3817,
+      "name": "Pavement Powder",
+      "slug": "pavement-powder"
+    },
+    {
+      "id": 3818,
+      "name": "Z-40",
+      "slug": "z-40"
+    },
+    {
+      "id": 3819,
+      "name": "\"S\" Series",
+      "slug": "s-series"
+    },
+    {
+      "id": 3831,
+      "name": "Z-Frame",
+      "slug": "z-frame"
+    },
+    {
+      "id": 4314,
+      "name": "ECOCoach",
+      "slug": "ecocoach"
+    },
+    {
+      "id": 4315,
+      "name": "ECOSaver",
+      "slug": "ecosaver"
+    },
+    {
+      "id": 4316,
+      "name": "ECOSmart",
+      "slug": "ecosmart"
+    },
+    {
+      "id": 4538,
+      "name": "dynamax",
+      "slug": "dynamax"
+    },
+    {
+      "id": 4569,
+      "name": "AgriFleet Leasing Corporation",
+      "slug": "agrifleet-leasing-corporation"
+    },
+    {
+      "id": 4577,
+      "name": "Aurora Trailers",
+      "slug": "aurora-trailers"
+    },
+    {
+      "id": 4803,
+      "name": "Eco-Fueler Corporation",
+      "slug": "eco-fueler-corporation"
+    },
+    {
+      "id": 4909,
+      "name": "American Airboat Corporation",
+      "slug": "american-airboat-corporation"
+    },
+    {
+      "id": 5033,
+      "name": "Donnerite",
+      "slug": "donnerite"
+    },
+    {
+      "id": 5129,
+      "name": "Balon Corporation",
+      "slug": "balon-corporation"
+    },
+    {
+      "id": 5265,
+      "name": "Integradora Maquirent, S.A DE C.V. dba Wink Equipment",
+      "slug": "integradora-maquirent-s-a-de-c-v-dba-wink-equipment"
+    },
+    {
+      "id": 5365,
+      "name": "Ravenhawk",
+      "slug": "ravenhawk"
+    },
+    {
+      "id": 5372,
+      "name": "Jincheng Corporation",
+      "slug": "jincheng-corporation"
+    },
+    {
+      "id": 5444,
+      "name": "Johnstown Tube Laser, LLC dba Environmental Tank Corporation",
+      "slug": "johnstown-tube-laser-llc-dba-environmental-tank-corporation"
+    },
+    {
+      "id": 5609,
+      "name": "Berg Equipment Corporation",
+      "slug": "berg-equipment-corporation"
+    },
+    {
+      "id": 5622,
+      "name": "Dream Ridge Development Corporation",
+      "slug": "dream-ridge-development-corporation"
+    },
+    {
+      "id": 5655,
+      "name": "Blackrock Trailers Corporation",
+      "slug": "blackrock-trailers-corporation"
+    },
+    {
+      "id": 5804,
+      "name": "Kendon Industries Incorporated",
+      "slug": "kendon-industries-incorporated"
+    },
+    {
+      "id": 5894,
+      "name": "Landoll Corporation",
+      "slug": "landoll-corporation"
+    },
+    {
+      "id": 5897,
+      "name": "MADEWELL PRODUCTS CORPORATION",
+      "slug": "madewell-products-corporation"
+    },
+    {
+      "id": 5919,
+      "name": "Majona Steel Corporation",
+      "slug": "majona-steel-corporation"
+    },
+    {
+      "id": 5920,
+      "name": "Majestic Corporation",
+      "slug": "majestic-corporation"
+    },
+    {
+      "id": 5957,
+      "name": "Hammelmann Corporation",
+      "slug": "hammelmann-corporation"
+    },
+    {
+      "id": 6292,
+      "name": "Orange County Choppers",
+      "slug": "orange-county-choppers"
+    },
+    {
+      "id": 6333,
+      "name": "Mobile Medical International Corporation Trailer",
+      "slug": "mobile-medical-international-corporation-trailer"
+    },
+    {
+      "id": 6473,
+      "name": "Newmar Corporation",
+      "slug": "newmar-corporation"
+    },
+    {
+      "id": 6635,
+      "name": "Quality Manufacturing Corporation",
+      "slug": "quality-manufacturing-corporation"
+    },
+    {
+      "id": 6655,
+      "name": "Hi-Vac Corporation",
+      "slug": "hi-vac-corporation"
+    },
+    {
+      "id": 7104,
+      "name": "Summit Industries Incorporated",
+      "slug": "summit-industries-incorporated"
+    },
+    {
+      "id": 7296,
+      "name": "Rollon Trailer Corporation",
+      "slug": "rollon-trailer-corporation"
+    },
+    {
+      "id": 7320,
+      "name": "Skyline Corporation",
+      "slug": "skyline-corporation"
+    },
+    {
+      "id": 7403,
+      "name": "TRAIL-A-TOY MANUFACTURING",
+      "slug": "trail-a-toy-manufacturing"
+    },
+    {
+      "id": 7404,
+      "name": "TBM Sand & Storage Logistic LLC",
+      "slug": "tbm-sand-storage-logistic-llc"
+    },
+    {
+      "id": 7511,
+      "name": "The Brinkmann Corporation",
+      "slug": "the-brinkmann-corporation"
+    },
+    {
+      "id": 7524,
+      "name": "Dickirson Corporation",
+      "slug": "dickirson-corporation"
+    },
+    {
+      "id": 7630,
+      "name": "Venturetech Corporation",
+      "slug": "venturetech-corporation"
+    },
+    {
+      "id": 7749,
+      "name": "Standard Motor Corporation",
+      "slug": "standard-motor-corporation"
+    },
+    {
+      "id": 7833,
+      "name": "Timberwolf Manufacturing Corporation",
+      "slug": "timberwolf-manufacturing-corporation"
+    },
+    {
+      "id": 7889,
+      "name": "Wacker Neuson Corporation dba Wacker Neuson",
+      "slug": "wacker-neuson-corporation-dba-wacker-neuson"
+    },
+    {
+      "id": 7971,
+      "name": "SIERRA MOTOR CORPORATION",
+      "slug": "sierra-motor-corporation"
+    },
+    {
+      "id": 8097,
+      "name": "SLATER INCORPORATED",
+      "slug": "slater-incorporated"
+    },
+    {
+      "id": 8251,
+      "name": "SNAPCO INCORPORATED",
+      "slug": "snapco-incorporated"
+    },
+    {
+      "id": 8720,
+      "name": "Delta Scientific Corporation",
+      "slug": "delta-scientific-corporation"
+    },
+    {
+      "id": 8808,
+      "name": "GDM Incorporated",
+      "slug": "gdm-incorporated"
+    },
+    {
+      "id": 8929,
+      "name": "Wood-Tex Trailer",
+      "slug": "wood-tex-trailer"
+    },
+    {
+      "id": 8930,
+      "name": "Wood-Tex RV",
+      "slug": "wood-tex-rv"
+    },
+    {
+      "id": 8943,
+      "name": "Iron Panther Incorporated",
+      "slug": "iron-panther-incorporated"
+    },
+    {
+      "id": 9265,
+      "name": "Wicked Choppers Corporation",
+      "slug": "wicked-choppers-corporation"
+    },
+    {
+      "id": 9326,
+      "name": "Tramont Corporation",
+      "slug": "tramont-corporation"
+    },
+    {
+      "id": 9494,
+      "name": "Z Electric Vehicle Corporation",
+      "slug": "z-electric-vehicle-corporation"
+    },
+    {
+      "id": 9776,
+      "name": "Ross Technology Corporation",
+      "slug": "ross-technology-corporation"
+    },
+    {
+      "id": 9916,
+      "name": "Colorado Teardrop Trailers, LLC",
+      "slug": "colorado-teardrop-trailers-llc"
+    },
+    {
+      "id": 9919,
+      "name": "American Best Corporation",
+      "slug": "american-best-corporation"
+    },
+    {
+      "id": 11177,
+      "name": "Marrel",
+      "slug": "marrel"
+    },
+    {
+      "id": 11244,
+      "name": "MX 400",
+      "slug": "mx-400"
+    },
+    {
+      "id": 11504,
+      "name": "EZ - Rider II",
+      "slug": "ez-rider-ii"
+    },
+    {
+      "id": 11505,
+      "name": "EZ - Rider II MAX",
+      "slug": "ez-rider-ii-max"
+    },
+    {
+      "id": 11858,
+      "name": "Crown Food Carts Incorporated",
+      "slug": "crown-food-carts-incorporated"
+    },
+    {
+      "id": 11940,
+      "name": "Universal Trailer Corporation Horse/Livestock Group",
+      "slug": "universal-trailer-corporation-horse-livestock-group"
+    },
+    {
+      "id": 12400,
+      "name": "Mobile Refuse Collection Vehicle",
+      "slug": "mobile-refuse-collection-vehicle"
+    },
+    {
+      "id": 12436,
+      "name": "Mac-Lander Incorporated",
+      "slug": "mac-lander-incorporated"
+    },
+    {
+      "id": 12437,
+      "name": "Rapid Intervention Wildfire Vehicle",
+      "slug": "rapid-intervention-wildfire-vehicle"
+    },
+    {
+      "id": 12438,
+      "name": "Incomplete Vehicle",
+      "slug": "incomplete-vehicle"
+    },
+    {
+      "id": 12790,
+      "name": "Jerr-Dan Corporation",
+      "slug": "jerr-dan-corporation"
+    },
+    {
+      "id": 12791,
+      "name": "Motorhome - Chassis",
+      "slug": "motorhome-chassis"
+    },
+    {
+      "id": 12814,
+      "name": "Sheller-Globe Corporation",
+      "slug": "sheller-globe-corporation"
+    },
+    {
+      "id": 12945,
+      "name": "Corullo Forest Products Corporation",
+      "slug": "corullo-forest-products-corporation"
+    },
+    {
+      "id": 13007,
+      "name": "Dynamic Manufacturing Corporation",
+      "slug": "dynamic-manufacturing-corporation"
+    },
+    {
+      "id": 13021,
+      "name": "El Dorado Foundry Machine & Supply Company, Inc.",
+      "slug": "el-dorado-foundry-machine-supply-company-inc"
+    },
+    {
+      "id": 13056,
+      "name": "Motorhome Chassis",
+      "slug": "motorhome-chassis"
+    },
+    {
+      "id": 13971,
+      "name": "Maddock",
+      "slug": "maddock"
+    },
+    {
+      "id": 14308,
+      "name": "Marauder Travelers Incorporated",
+      "slug": "marauder-travelers-incorporated"
+    },
+    {
+      "id": 14901,
+      "name": "Burkett's Autorama",
+      "slug": "burkett-s-autorama"
+    },
+    {
+      "id": 15136,
+      "name": "Aeromate",
+      "slug": "aeromate"
+    },
+    {
+      "id": 15219,
+      "name": "T-Series Pure Electric Terminal Truck",
+      "slug": "t-series-pure-electric-terminal-truck"
+    },
+    {
+      "id": 15776,
+      "name": "AH64A Test Van",
+      "slug": "ah64a-test-van"
+    },
+    {
+      "id": 15810,
+      "name": "Axis Corporation",
+      "slug": "axis-corporation"
+    },
+    {
+      "id": 16185,
+      "name": "American Classic Motorcycles",
+      "slug": "american-classic-motorcycles"
+    },
+    {
+      "id": 16192,
+      "name": "Escort",
+      "slug": "escort"
+    },
+    {
+      "id": 17316,
+      "name": "Bartley Corporation",
+      "slug": "bartley-corporation"
+    },
+    {
+      "id": 17342,
+      "name": "1STAV810-161I",
+      "slug": "1stav810-161i"
+    },
+    {
+      "id": 17343,
+      "name": "1STA810-161I",
+      "slug": "1sta810-161i"
+    },
+    {
+      "id": 17344,
+      "name": "1STA812-181I",
+      "slug": "1sta812-181i"
+    },
+    {
+      "id": 17345,
+      "name": "1STG810-161I",
+      "slug": "1stg810-161i"
+    },
+    {
+      "id": 17346,
+      "name": "1STS810-161I",
+      "slug": "1sts810-161i"
+    },
+    {
+      "id": 17347,
+      "name": "1STA814-181I",
+      "slug": "1sta814-181i"
+    },
+    {
+      "id": 17348,
+      "name": "1STA814-321E1I",
+      "slug": "1sta814-321e1i"
+    },
+    {
+      "id": 17349,
+      "name": "1STA814-321H1I",
+      "slug": "1sta814-321h1i"
+    },
+    {
+      "id": 17350,
+      "name": "1STA814-322E",
+      "slug": "1sta814-322e"
+    },
+    {
+      "id": 17351,
+      "name": "1STA814-322H",
+      "slug": "1sta814-322h"
+    },
+    {
+      "id": 17352,
+      "name": "1STA814-292I",
+      "slug": "1sta814-292i"
+    },
+    {
+      "id": 17353,
+      "name": "1STA816-292I",
+      "slug": "1sta816-292i"
+    },
+    {
+      "id": 17354,
+      "name": "1STA816-321H1I",
+      "slug": "1sta816-321h1i"
+    },
+    {
+      "id": 17355,
+      "name": "1STG88-151I",
+      "slug": "1stg88-151i"
+    },
+    {
+      "id": 17356,
+      "name": "1STA818-321H1I",
+      "slug": "1sta818-321h1i"
+    },
+    {
+      "id": 17357,
+      "name": "1STA818-322H",
+      "slug": "1sta818-322h"
+    },
+    {
+      "id": 17358,
+      "name": "1STA820-321E1I",
+      "slug": "1sta820-321e1i"
+    },
+    {
+      "id": 17359,
+      "name": "1STA820-321H1I",
+      "slug": "1sta820-321h1i"
+    },
+    {
+      "id": 17360,
+      "name": "1STA820-322E",
+      "slug": "1sta820-322e"
+    },
+    {
+      "id": 17361,
+      "name": "1STA820-322H",
+      "slug": "1sta820-322h"
+    },
+    {
+      "id": 17362,
+      "name": "1STA826-452H1I",
+      "slug": "1sta826-452h1i"
+    },
+    {
+      "id": 17363,
+      "name": "1STA828-452H1I",
+      "slug": "1sta828-452h1i"
+    },
+    {
+      "id": 17364,
+      "name": "1STA826-452E1I",
+      "slug": "1sta826-452e1i"
+    },
+    {
+      "id": 17365,
+      "name": "1STA88-151I",
+      "slug": "1sta88-151i"
+    },
+    {
+      "id": 17366,
+      "name": "1STA812S-181I",
+      "slug": "1sta812s-181i"
+    },
+    {
+      "id": 17367,
+      "name": "1STA812-321H1I",
+      "slug": "1sta812-321h1i"
+    },
+    {
+      "id": 17368,
+      "name": "1STS48-111I",
+      "slug": "1sts48-111i"
+    },
+    {
+      "id": 17369,
+      "name": "1STS812-181I",
+      "slug": "1sts812-181i"
+    },
+    {
+      "id": 17370,
+      "name": "1STS812-321H1",
+      "slug": "1sts812-321h1"
+    },
+    {
+      "id": 17371,
+      "name": "1STS812-322H",
+      "slug": "1sts812-322h"
+    },
+    {
+      "id": 17372,
+      "name": "1STS812-292I",
+      "slug": "1sts812-292i"
+    },
+    {
+      "id": 17373,
+      "name": "1STA828-452E1I",
+      "slug": "1sta828-452e1i"
+    },
+    {
+      "id": 17429,
+      "name": "301A",
+      "slug": "301a"
+    },
+    {
+      "id": 17430,
+      "name": "301B",
+      "slug": "301b"
+    },
+    {
+      "id": 17431,
+      "name": "301E",
+      "slug": "301e"
+    },
+    {
+      "id": 17432,
+      "name": "402B",
+      "slug": "402b"
+    },
+    {
+      "id": 17433,
+      "name": "302A",
+      "slug": "302a"
+    },
+    {
+      "id": 17434,
+      "name": "302C",
+      "slug": "302c"
+    },
+    {
+      "id": 17435,
+      "name": "302D",
+      "slug": "302d"
+    },
+    {
+      "id": 17436,
+      "name": "305D",
+      "slug": "305d"
+    },
+    {
+      "id": 17438,
+      "name": "342A",
+      "slug": "342a"
+    },
+    {
+      "id": 17439,
+      "name": "343A",
+      "slug": "343a"
+    },
+    {
+      "id": 17440,
+      "name": "LP1440A",
+      "slug": "lp1440a"
+    },
+    {
+      "id": 17441,
+      "name": "312D",
+      "slug": "312d"
+    },
+    {
+      "id": 17442,
+      "name": "313D",
+      "slug": "313d"
+    },
+    {
+      "id": 17443,
+      "name": "314D",
+      "slug": "314d"
+    },
+    {
+      "id": 17444,
+      "name": "123",
+      "slug": "123"
+    },
+    {
+      "id": 17445,
+      "name": "124",
+      "slug": "124"
+    },
+    {
+      "id": 17447,
+      "name": "136",
+      "slug": "136"
+    },
+    {
+      "id": 17448,
+      "name": "142",
+      "slug": "142"
+    },
+    {
+      "id": 17449,
+      "name": "146",
+      "slug": "146"
+    },
+    {
+      "id": 17450,
+      "name": "152",
+      "slug": "152"
+    },
+    {
+      "id": 17452,
+      "name": "155",
+      "slug": "155"
+    },
+    {
+      "id": 17453,
+      "name": "156",
+      "slug": "156"
+    },
+    {
+      "id": 17454,
+      "name": "160AG",
+      "slug": "160ag"
+    },
+    {
+      "id": 17455,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 17456,
+      "name": "312",
+      "slug": "312"
+    },
+    {
+      "id": 17457,
+      "name": "316",
+      "slug": "316"
+    },
+    {
+      "id": 17461,
+      "name": "322",
+      "slug": "322"
+    },
+    {
+      "id": 17462,
+      "name": "323",
+      "slug": "323"
+    },
+    {
+      "id": 17470,
+      "name": "340A",
+      "slug": "340a"
+    },
+    {
+      "id": 17471,
+      "name": "341A",
+      "slug": "341a"
+    },
+    {
+      "id": 17473,
+      "name": "350",
+      "slug": "350"
+    },
+    {
+      "id": 17477,
+      "name": "380",
+      "slug": "380"
+    },
+    {
+      "id": 17478,
+      "name": "381",
+      "slug": "381"
+    },
+    {
+      "id": 17481,
+      "name": "435B",
+      "slug": "435b"
+    },
+    {
+      "id": 17482,
+      "name": "440A",
+      "slug": "440a"
+    },
+    {
+      "id": 17483,
+      "name": "455A",
+      "slug": "455a"
+    },
+    {
+      "id": 17489,
+      "name": "845F",
+      "slug": "845f"
+    },
+    {
+      "id": 17490,
+      "name": "855F",
+      "slug": "855f"
+    },
+    {
+      "id": 17492,
+      "name": "950D",
+      "slug": "950d"
+    },
+    {
+      "id": 17493,
+      "name": "L0612",
+      "slug": "l0612"
+    },
+    {
+      "id": 17494,
+      "name": "C816",
+      "slug": "c816"
+    },
+    {
+      "id": 17496,
+      "name": "LT0816-4/CT0816-4",
+      "slug": "lt0816-4-ct0816-4"
+    },
+    {
+      "id": 17497,
+      "name": "C1016",
+      "slug": "c1016"
+    },
+    {
+      "id": 17498,
+      "name": "L1012/L1014/L1016",
+      "slug": "l1012-l1014-l1016"
+    },
+    {
+      "id": 17499,
+      "name": "CT1016-4/LT1016-4",
+      "slug": "ct1016-4-lt1016-4"
+    },
+    {
+      "id": 17500,
+      "name": "CT1016/CT1020/LT1016/LT1020",
+      "slug": "ct1016-ct1020-lt1016-lt1020"
+    },
+    {
+      "id": 17501,
+      "name": "L1216/L1218",
+      "slug": "l1216-l1218"
+    },
+    {
+      "id": 17505,
+      "name": "L2024/L2024HD",
+      "slug": "l2024-l2024hd"
+    },
+    {
+      "id": 17506,
+      "name": "L2424",
+      "slug": "l2424"
+    },
+    {
+      "id": 17507,
+      "name": "L4024",
+      "slug": "l4024"
+    },
+    {
+      "id": 17510,
+      "name": "317",
+      "slug": "317"
+    },
+    {
+      "id": 17511,
+      "name": "318",
+      "slug": "318"
+    },
+    {
+      "id": 17512,
+      "name": "319",
+      "slug": "319"
+    },
+    {
+      "id": 17513,
+      "name": "324",
+      "slug": "324"
+    },
+    {
+      "id": 17514,
+      "name": "325",
+      "slug": "325"
+    },
+    {
+      "id": 17515,
+      "name": "326",
+      "slug": "326"
+    },
+    {
+      "id": 17516,
+      "name": "327",
+      "slug": "327"
+    },
+    {
+      "id": 17517,
+      "name": "329",
+      "slug": "329"
+    },
+    {
+      "id": 17518,
+      "name": "330",
+      "slug": "330"
+    },
+    {
+      "id": 17519,
+      "name": "334",
+      "slug": "334"
+    },
+    {
+      "id": 17520,
+      "name": "336",
+      "slug": "336"
+    },
+    {
+      "id": 17521,
+      "name": "345",
+      "slug": "345"
+    },
+    {
+      "id": 17522,
+      "name": "360",
+      "slug": "360"
+    },
+    {
+      "id": 17523,
+      "name": "370",
+      "slug": "370"
+    },
+    {
+      "id": 17524,
+      "name": "610",
+      "slug": "610"
+    },
+    {
+      "id": 17525,
+      "name": "660",
+      "slug": "660"
+    },
+    {
+      "id": 17526,
+      "name": "670",
+      "slug": "670"
+    },
+    {
+      "id": 17545,
+      "name": "STROHL CORPORATION",
+      "slug": "strohl-corporation"
+    },
+    {
+      "id": 17570,
+      "name": "FIRST VERSION",
+      "slug": "first-version"
+    },
+    {
+      "id": 17607,
+      "name": "1STA816-322H",
+      "slug": "1sta816-322h"
+    },
+    {
+      "id": 17608,
+      "name": "1STA48-111I",
+      "slug": "1sta48-111i"
+    },
+    {
+      "id": 17670,
+      "name": "NEW BUCK CORPORATION",
+      "slug": "new-buck-corporation"
+    },
+    {
+      "id": 17676,
+      "name": "FLEMING TRAILERS INCORPORATED",
+      "slug": "fleming-trailers-incorporated"
+    },
+    {
+      "id": 17782,
+      "name": "VANGUARD NATIONAL TRAILER CORPORATION (VNTC)",
+      "slug": "vanguard-national-trailer-corporation-vntc"
+    },
+    {
+      "id": 18066,
+      "name": "Key Largo",
+      "slug": "key-largo"
+    },
+    {
+      "id": 18067,
+      "name": "Funtime",
+      "slug": "funtime"
+    },
+    {
+      "id": 18068,
+      "name": "Golden Falcon",
+      "slug": "golden-falcon"
+    },
+    {
+      "id": 18069,
+      "name": "Weekender",
+      "slug": "weekender"
+    },
+    {
+      "id": 18070,
+      "name": "Layton",
+      "slug": "layton"
+    },
+    {
+      "id": 18071,
+      "name": "Nomad",
+      "slug": "nomad"
+    },
+    {
+      "id": 18072,
+      "name": "Skyline Park",
+      "slug": "skyline-park"
+    },
+    {
+      "id": 18073,
+      "name": "Aljo Aly",
+      "slug": "aljo-aly"
+    },
+    {
+      "id": 18074,
+      "name": "Seaview",
+      "slug": "seaview"
+    },
+    {
+      "id": 18075,
+      "name": "Crestwood Lite",
+      "slug": "crestwood-lite"
+    },
+    {
+      "id": 18076,
+      "name": "Outland",
+      "slug": "outland"
+    },
+    {
+      "id": 18077,
+      "name": "Mountain View",
+      "slug": "mountain-view"
+    },
+    {
+      "id": 18078,
+      "name": "Boomer",
+      "slug": "boomer"
+    },
+    {
+      "id": 18177,
+      "name": "F1",
+      "slug": "f1"
+    },
+    {
+      "id": 18234,
+      "name": "ECONOBOY CORPORATION",
+      "slug": "econoboy-corporation"
+    },
+    {
+      "id": 18239,
+      "name": "Dosko Industries, Incorporated",
+      "slug": "dosko-industries-incorporated"
+    },
+    {
+      "id": 18440,
+      "name": "BURTEK INCORPORATED",
+      "slug": "burtek-incorporated"
+    },
+    {
+      "id": 18519,
+      "name": "Four Winds International Corporation",
+      "slug": "four-winds-international-corporation"
+    },
+    {
+      "id": 18529,
+      "name": "WACKER CORPORATION",
+      "slug": "wacker-corporation"
+    },
+    {
+      "id": 18585,
+      "name": "310",
+      "slug": "310"
+    },
+    {
+      "id": 18586,
+      "name": "351",
+      "slug": "351"
+    },
+    {
+      "id": 18592,
+      "name": "328",
+      "slug": "328"
+    },
+    {
+      "id": 18593,
+      "name": "600",
+      "slug": "600"
+    },
+    {
+      "id": 18648,
+      "name": "14' model",
+      "slug": "14-model"
+    },
+    {
+      "id": 18649,
+      "name": "17' model",
+      "slug": "17-model"
+    },
+    {
+      "id": 18819,
+      "name": "NEW PROGRESS INCORPORATED",
+      "slug": "new-progress-incorporated"
+    },
+    {
+      "id": 19152,
+      "name": "Logan Vault Handler",
+      "slug": "logan-vault-handler"
+    },
+    {
+      "id": 19270,
+      "name": "HYDRA RIG INCORPORATED",
+      "slug": "hydra-rig-incorporated"
+    },
+    {
+      "id": 19514,
+      "name": "ROUTE",
+      "slug": "route"
+    },
+    {
+      "id": 19515,
+      "name": "TRANSPORT",
+      "slug": "transport"
+    },
+    {
+      "id": 19516,
+      "name": "DOLLY",
+      "slug": "dolly"
+    },
+    {
+      "id": 19554,
+      "name": "B-Line Corporation",
+      "slug": "b-line-corporation"
+    },
+    {
+      "id": 19581,
+      "name": "SKATER 24",
+      "slug": "skater-24"
+    },
+    {
+      "id": 19582,
+      "name": "SKATER 28",
+      "slug": "skater-28"
+    },
+    {
+      "id": 19583,
+      "name": "SKATER 32",
+      "slug": "skater-32"
+    },
+    {
+      "id": 19584,
+      "name": "SKATER 40",
+      "slug": "skater-40"
+    },
+    {
+      "id": 19613,
+      "name": "Texas Trailer Corporation",
+      "slug": "texas-trailer-corporation"
+    },
+    {
+      "id": 19661,
+      "name": "Foral Company",
+      "slug": "foral-company"
+    },
+    {
+      "id": 19733,
+      "name": "Model 15",
+      "slug": "model-15"
+    },
+    {
+      "id": 19734,
+      "name": "Model 20",
+      "slug": "model-20"
+    },
+    {
+      "id": 19763,
+      "name": "Klein Trailers",
+      "slug": "klein-trailers"
+    },
+    {
+      "id": 19769,
+      "name": "Ultra Acquisition Corporation Motorcycle",
+      "slug": "ultra-acquisition-corporation-motorcycle"
+    },
+    {
+      "id": 20308,
+      "name": "Excalibur Automobile Corporation Trailer",
+      "slug": "excalibur-automobile-corporation-trailer"
+    },
+    {
+      "id": 20541,
+      "name": "Norac Systems International Inc",
+      "slug": "norac-systems-international-inc"
+    },
+    {
+      "id": 20546,
+      "name": "Truck Single Axle",
+      "slug": "truck-single-axle"
+    },
+    {
+      "id": 20590,
+      "name": "Golden Building Corporation",
+      "slug": "golden-building-corporation"
+    },
+    {
+      "id": 20796,
+      "name": "Sandbagger Corporation Trailer",
+      "slug": "sandbagger-corporation-trailer"
+    },
+    {
+      "id": 20821,
+      "name": "The Hunter/El Cazador",
+      "slug": "the-hunter-el-cazador"
+    },
+    {
+      "id": 20822,
+      "name": "Calypso",
+      "slug": "calypso"
+    },
+    {
+      "id": 20823,
+      "name": "M151",
+      "slug": "m151"
+    },
+    {
+      "id": 20824,
+      "name": "M2000",
+      "slug": "m2000"
+    },
+    {
+      "id": 20825,
+      "name": "Super Hunter",
+      "slug": "super-hunter"
+    },
+    {
+      "id": 20840,
+      "name": "STEEL TRAILERS OF COLORADO",
+      "slug": "steel-trailers-of-colorado"
+    },
+    {
+      "id": 20907,
+      "name": "Line Up",
+      "slug": "line-up"
+    },
+    {
+      "id": 20908,
+      "name": "Cargo",
+      "slug": "cargo"
+    },
+    {
+      "id": 20909,
+      "name": "Center",
+      "slug": "center"
+    },
+    {
+      "id": 20910,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 20911,
+      "name": "Racecar",
+      "slug": "racecar"
+    },
+    {
+      "id": 20912,
+      "name": "Horse",
+      "slug": "horse"
+    },
+    {
+      "id": 20913,
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "id": 20994,
+      "name": "CCG Corporation Trailer",
+      "slug": "ccg-corporation-trailer"
+    },
+    {
+      "id": 21052,
+      "name": "Korando LHD",
+      "slug": "korando-lhd"
+    },
+    {
+      "id": 21053,
+      "name": "Korando Family LHD",
+      "slug": "korando-family-lhd"
+    },
+    {
+      "id": 21054,
+      "name": "Korando RHD",
+      "slug": "korando-rhd"
+    },
+    {
+      "id": 21055,
+      "name": "Korando Family RHD",
+      "slug": "korando-family-rhd"
+    },
+    {
+      "id": 21056,
+      "name": "Model 10",
+      "slug": "model-10"
+    },
+    {
+      "id": 21057,
+      "name": "Model 15S",
+      "slug": "model-15s"
+    },
+    {
+      "id": 21058,
+      "name": "Model 20S",
+      "slug": "model-20s"
+    },
+    {
+      "id": 21059,
+      "name": "Model 35",
+      "slug": "model-35"
+    },
+    {
+      "id": 21060,
+      "name": "Model 45",
+      "slug": "model-45"
+    },
+    {
+      "id": 21156,
+      "name": "8000 Series",
+      "slug": "8000-series"
+    },
+    {
+      "id": 21157,
+      "name": "200 Series",
+      "slug": "200-series"
+    },
+    {
+      "id": 21159,
+      "name": "South East Body Corporation Trailer",
+      "slug": "south-east-body-corporation-trailer"
+    },
+    {
+      "id": 21196,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 21197,
+      "name": "Heavy Duty",
+      "slug": "heavy-duty"
+    },
+    {
+      "id": 21235,
+      "name": "Van Trailer",
+      "slug": "van-trailer"
+    },
+    {
+      "id": 21236,
+      "name": "TOFC Van",
+      "slug": "tofc-van"
+    },
+    {
+      "id": 21237,
+      "name": "Platform",
+      "slug": "platform"
+    },
+    {
+      "id": 21238,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 21239,
+      "name": "Chassis",
+      "slug": "chassis"
+    },
+    {
+      "id": 21240,
+      "name": "Softside",
+      "slug": "softside"
+    },
+    {
+      "id": 21350,
+      "name": "MVE 8000",
+      "slug": "mve-8000"
+    },
+    {
+      "id": 21442,
+      "name": "E-Wheel",
+      "slug": "e-wheel"
+    },
+    {
+      "id": 21459,
+      "name": "Rhino Corporation Trailer",
+      "slug": "rhino-corporation-trailer"
+    },
+    {
+      "id": 21563,
+      "name": "Millennium Motorcycle Corporation",
+      "slug": "millennium-motorcycle-corporation"
+    },
+    {
+      "id": 21678,
+      "name": "American Homestar Corporation",
+      "slug": "american-homestar-corporation"
+    },
+    {
+      "id": 21911,
+      "name": "Round Top",
+      "slug": "round-top"
+    },
+    {
+      "id": 21912,
+      "name": "Road Raider",
+      "slug": "road-raider"
+    },
+    {
+      "id": 21992,
+      "name": "ES",
+      "slug": "es"
+    },
+    {
+      "id": 21993,
+      "name": "EL",
+      "slug": "el"
+    },
+    {
+      "id": 21994,
+      "name": "EUS",
+      "slug": "eus"
+    },
+    {
+      "id": 21995,
+      "name": "EUL",
+      "slug": "eul"
+    },
+    {
+      "id": 21996,
+      "name": "GS",
+      "slug": "gs"
+    },
+    {
+      "id": 21997,
+      "name": "GL",
+      "slug": "gl"
+    },
+    {
+      "id": 21998,
+      "name": "GUS",
+      "slug": "gus"
+    },
+    {
+      "id": 21999,
+      "name": "GUL",
+      "slug": "gul"
+    },
+    {
+      "id": 22000,
+      "name": "ESH",
+      "slug": "esh"
+    },
+    {
+      "id": 22115,
+      "name": "Colorado Custom Center, Inc.",
+      "slug": "colorado-custom-center-inc"
+    },
+    {
+      "id": 22267,
+      "name": "Chipper",
+      "slug": "chipper"
+    },
+    {
+      "id": 22268,
+      "name": "Debarker",
+      "slug": "debarker"
+    },
+    {
+      "id": 22269,
+      "name": "Tub Grinder",
+      "slug": "tub-grinder"
+    },
+    {
+      "id": 22271,
+      "name": "Horizontal Grinder",
+      "slug": "horizontal-grinder"
+    },
+    {
+      "id": 22272,
+      "name": "Logging Trailer",
+      "slug": "logging-trailer"
+    },
+    {
+      "id": 22345,
+      "name": "Specialty Steel Incorporated",
+      "slug": "specialty-steel-incorporated"
+    },
+    {
+      "id": 22363,
+      "name": "Trailer Corporation of America, Inc.",
+      "slug": "trailer-corporation-of-america-inc"
+    },
+    {
+      "id": 22498,
+      "name": "Leewood Incorporated",
+      "slug": "leewood-incorporated"
+    },
+    {
+      "id": 22701,
+      "name": "TurfMaker Corporation",
+      "slug": "turfmaker-corporation"
+    },
+    {
+      "id": 22721,
+      "name": "LCH Holding Corporation",
+      "slug": "lch-holding-corporation"
+    },
+    {
+      "id": 22877,
+      "name": "Zamora Sales and Service",
+      "slug": "zamora-sales-and-service"
+    },
+    {
+      "id": 22917,
+      "name": "Newco",
+      "slug": "newco"
+    },
+    {
+      "id": 22996,
+      "name": "Bilt-Redi Corporation",
+      "slug": "bilt-redi-corporation"
+    },
+    {
+      "id": 23000,
+      "name": "East River Machine Corporation",
+      "slug": "east-river-machine-corporation"
+    },
+    {
+      "id": 23001,
+      "name": "Excavation Technology Corporation",
+      "slug": "excavation-technology-corporation"
+    },
+    {
+      "id": 23113,
+      "name": "Sterling Corporation dba HomeCorp, Inc.",
+      "slug": "sterling-corporation-dba-homecorp-inc"
+    },
+    {
+      "id": 23138,
+      "name": "Coast Container Corporation",
+      "slug": "coast-container-corporation"
+    },
+    {
+      "id": 23146,
+      "name": "McCullough Trailer Corporation",
+      "slug": "mccullough-trailer-corporation"
+    },
+    {
+      "id": 23173,
+      "name": "Reilly Incorporated",
+      "slug": "reilly-incorporated"
+    },
+    {
+      "id": 23175,
+      "name": "Rodco Manufacturing Incorporated",
+      "slug": "rodco-manufacturing-incorporated"
+    },
+    {
+      "id": 23337,
+      "name": "Allvan Corporation",
+      "slug": "allvan-corporation"
+    },
+    {
+      "id": 23349,
+      "name": "Archer Manufacturing Corporation",
+      "slug": "archer-manufacturing-corporation"
+    },
+    {
+      "id": 23375,
+      "name": "Sioux Steam Cleaner Corporation",
+      "slug": "sioux-steam-cleaner-corporation"
+    },
+    {
+      "id": 23386,
+      "name": "Ferrotek Corporation",
+      "slug": "ferrotek-corporation"
+    },
+    {
+      "id": 23401,
+      "name": "PDI Torax Systems",
+      "slug": "pdi-torax-systems"
+    },
+    {
+      "id": 23426,
+      "name": "Anvil Products Corporation",
+      "slug": "anvil-products-corporation"
+    },
+    {
+      "id": 23455,
+      "name": "Roamer Corporation",
+      "slug": "roamer-corporation"
+    },
+    {
+      "id": 23486,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 23500,
+      "name": "R-Way Corporation",
+      "slug": "r-way-corporation"
+    },
+    {
+      "id": 23507,
+      "name": "Dakota Corporation",
+      "slug": "dakota-corporation"
+    },
+    {
+      "id": 23630,
+      "name": "Onan Corporation",
+      "slug": "onan-corporation"
+    },
+    {
+      "id": 23643,
+      "name": "Aurora Modular Industries",
+      "slug": "aurora-modular-industries"
+    },
+    {
+      "id": 23675,
+      "name": "Keehn Service Corporation",
+      "slug": "keehn-service-corporation"
+    },
+    {
+      "id": 23685,
+      "name": "Gardner-Pacific Corporation",
+      "slug": "gardner-pacific-corporation"
+    },
+    {
+      "id": 23686,
+      "name": "Mark Body Truck & Equipment Incorporated",
+      "slug": "mark-body-truck-equipment-incorporated"
+    },
+    {
+      "id": 23781,
+      "name": "Hess-Sexton Corporation",
+      "slug": "hess-sexton-corporation"
+    },
+    {
+      "id": 23782,
+      "name": "Exciter",
+      "slug": "exciter"
+    },
+    {
+      "id": 23783,
+      "name": "Mutilator",
+      "slug": "mutilator"
+    },
+    {
+      "id": 23784,
+      "name": "Predator",
+      "slug": "predator"
+    },
+    {
+      "id": 23785,
+      "name": "Devastator",
+      "slug": "devastator"
+    },
+    {
+      "id": 23786,
+      "name": "Liberator",
+      "slug": "liberator"
+    },
+    {
+      "id": 23787,
+      "name": "Violator",
+      "slug": "violator"
+    },
+    {
+      "id": 23788,
+      "name": "Ravager",
+      "slug": "ravager"
+    },
+    {
+      "id": 23789,
+      "name": "Prohibitor",
+      "slug": "prohibitor"
+    },
+    {
+      "id": 23790,
+      "name": "Ripper",
+      "slug": "ripper"
+    },
+    {
+      "id": 23906,
+      "name": "Pumps Incorporated",
+      "slug": "pumps-incorporated"
+    },
+    {
+      "id": 23907,
+      "name": "Sedan",
+      "slug": "sedan"
+    },
+    {
+      "id": 23908,
+      "name": "Phaeton",
+      "slug": "phaeton"
+    },
+    {
+      "id": 23909,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 23946,
+      "name": "Limousine",
+      "slug": "limousine"
+    },
+    {
+      "id": 24028,
+      "name": "Eaz-Lift Spring Corporation",
+      "slug": "eaz-lift-spring-corporation"
+    },
+    {
+      "id": 24031,
+      "name": "Model RTC",
+      "slug": "model-rtc"
+    },
+    {
+      "id": 24032,
+      "name": "Model RTDF",
+      "slug": "model-rtdf"
+    },
+    {
+      "id": 24095,
+      "name": "Sabre Bus & Coach Corporation",
+      "slug": "sabre-bus-coach-corporation"
+    },
+    {
+      "id": 24341,
+      "name": "35V82T",
+      "slug": "35v82t"
+    },
+    {
+      "id": 24342,
+      "name": "35V250",
+      "slug": "35v250"
+    },
+    {
+      "id": 24343,
+      "name": "35V300",
+      "slug": "35v300"
+    },
+    {
+      "id": 24344,
+      "name": "37V250",
+      "slug": "37v250"
+    },
+    {
+      "id": 24345,
+      "name": "37V300",
+      "slug": "37v300"
+    },
+    {
+      "id": 24346,
+      "name": "37V6V92",
+      "slug": "37v6v92"
+    },
+    {
+      "id": 24347,
+      "name": "40V300",
+      "slug": "40v300"
+    },
+    {
+      "id": 24348,
+      "name": "40V6V92",
+      "slug": "40v6v92"
+    },
+    {
+      "id": 24349,
+      "name": "26N6BT",
+      "slug": "26n6bt"
+    },
+    {
+      "id": 24350,
+      "name": "26N82",
+      "slug": "26n82"
+    },
+    {
+      "id": 24351,
+      "name": "30N6BT",
+      "slug": "30n6bt"
+    },
+    {
+      "id": 24352,
+      "name": "30N82T",
+      "slug": "30n82t"
+    },
+    {
+      "id": 24353,
+      "name": "30NE82T",
+      "slug": "30ne82t"
+    },
+    {
+      "id": 24354,
+      "name": "30N250",
+      "slug": "30n250"
+    },
+    {
+      "id": 24355,
+      "name": "30NE250",
+      "slug": "30ne250"
+    },
+    {
+      "id": 24356,
+      "name": "37N6V92",
+      "slug": "37n6v92"
+    },
+    {
+      "id": 24357,
+      "name": "37NE6V92",
+      "slug": "37ne6v92"
+    },
+    {
+      "id": 24359,
+      "name": "2R-40N-505",
+      "slug": "2r-40n-505"
+    },
+    {
+      "id": 24360,
+      "name": "2A-36C-426",
+      "slug": "2a-36c-426"
+    },
+    {
+      "id": 24361,
+      "name": "2A-36C-855",
+      "slug": "2a-36c-855"
+    },
+    {
+      "id": 24363,
+      "name": "3A-40C-426",
+      "slug": "3a-40c-426"
+    },
+    {
+      "id": 24364,
+      "name": "3A-40C-855",
+      "slug": "3a-40c-855"
+    },
+    {
+      "id": 24365,
+      "name": "3A-40N-855",
+      "slug": "3a-40n-855"
+    },
+    {
+      "id": 24366,
+      "name": "2A-38C-426",
+      "slug": "2a-38c-426"
+    },
+    {
+      "id": 24367,
+      "name": "2R-36N-500",
+      "slug": "2r-36n-500"
+    },
+    {
+      "id": 24368,
+      "name": "2R-38N-636",
+      "slug": "2r-38n-636"
+    },
+    {
+      "id": 24369,
+      "name": "2R-36N-505",
+      "slug": "2r-36n-505"
+    },
+    {
+      "id": 24370,
+      "name": "2A-38N-426",
+      "slug": "2a-38n-426"
+    },
+    {
+      "id": 24371,
+      "name": "2R-38C-505",
+      "slug": "2r-38c-505"
+    },
+    {
+      "id": 24372,
+      "name": "2R-40C-505",
+      "slug": "2r-40c-505"
+    },
+    {
+      "id": 24373,
+      "name": "2R-38N-505",
+      "slug": "2r-38n-505"
+    },
+    {
+      "id": 24374,
+      "name": "2R-40N-552",
+      "slug": "2r-40n-552"
+    },
+    {
+      "id": 24375,
+      "name": "2R-38N-552",
+      "slug": "2r-38n-552"
+    },
+    {
+      "id": 24376,
+      "name": "3A-40N-426",
+      "slug": "3a-40n-426"
+    },
+    {
+      "id": 24377,
+      "name": "2A-38C-855",
+      "slug": "2a-38c-855"
+    },
+    {
+      "id": 24378,
+      "name": "2R-36N-636",
+      "slug": "2r-36n-636"
+    },
+    {
+      "id": 24379,
+      "name": "2A-40C-426",
+      "slug": "2a-40c-426"
+    },
+    {
+      "id": 24380,
+      "name": "2A-38N-855",
+      "slug": "2a-38n-855"
+    },
+    {
+      "id": 24381,
+      "name": "2A-40N-426",
+      "slug": "2a-40n-426"
+    },
+    {
+      "id": 24382,
+      "name": "2A-36N-426",
+      "slug": "2a-36n-426"
+    },
+    {
+      "id": 24383,
+      "name": "2R-36N-552",
+      "slug": "2r-36n-552"
+    },
+    {
+      "id": 24384,
+      "name": "2R-40N-552-M",
+      "slug": "2r-40n-552-m"
+    },
+    {
+      "id": 24385,
+      "name": "2R-38N-552-M",
+      "slug": "2r-38n-552-m"
+    },
+    {
+      "id": 24386,
+      "name": "2R-40C-636",
+      "slug": "2r-40c-636"
+    },
+    {
+      "id": 24387,
+      "name": "2R-38N-500",
+      "slug": "2r-38n-500"
+    },
+    {
+      "id": 24388,
+      "name": "2R-38C-636",
+      "slug": "2r-38c-636"
+    },
+    {
+      "id": 24389,
+      "name": "2R-40N-636",
+      "slug": "2r-40n-636"
+    },
+    {
+      "id": 24413,
+      "name": "01A",
+      "slug": "01a"
+    },
+    {
+      "id": 24414,
+      "name": "01B",
+      "slug": "01b"
+    },
+    {
+      "id": 24415,
+      "name": "01E",
+      "slug": "01e"
+    },
+    {
+      "id": 24416,
+      "name": "02A",
+      "slug": "02a"
+    },
+    {
+      "id": 24417,
+      "name": "02C",
+      "slug": "02c"
+    },
+    {
+      "id": 24419,
+      "name": "05D",
+      "slug": "05d"
+    },
+    {
+      "id": 24420,
+      "name": "12D",
+      "slug": "12d"
+    },
+    {
+      "id": 24421,
+      "name": "13D",
+      "slug": "13d"
+    },
+    {
+      "id": 24422,
+      "name": "362",
+      "slug": "362"
+    },
+    {
+      "id": 24423,
+      "name": "334A",
+      "slug": "334a"
+    },
+    {
+      "id": 24424,
+      "name": "336A",
+      "slug": "336a"
+    },
+    {
+      "id": 24425,
+      "name": "410",
+      "slug": "410"
+    },
+    {
+      "id": 24426,
+      "name": "425",
+      "slug": "425"
+    },
+    {
+      "id": 24427,
+      "name": "930",
+      "slug": "930"
+    },
+    {
+      "id": 24428,
+      "name": "135",
+      "slug": "135"
+    },
+    {
+      "id": 24429,
+      "name": "150",
+      "slug": "150"
+    },
+    {
+      "id": 24430,
+      "name": "825F",
+      "slug": "825f"
+    },
+    {
+      "id": 24431,
+      "name": "835F",
+      "slug": "835f"
+    },
+    {
+      "id": 24432,
+      "name": "CT816/LT816",
+      "slug": "ct816-lt816"
+    },
+    {
+      "id": 24734,
+      "name": "LT1216A/LT1220A",
+      "slug": "lt1216a-lt1220a"
+    },
+    {
+      "id": 24735,
+      "name": "LT 1420A/LT 1422A",
+      "slug": "lt-1420a-lt-1422a"
+    },
+    {
+      "id": 24739,
+      "name": "L5029A",
+      "slug": "l5029a"
+    },
+    {
+      "id": 24740,
+      "name": "LT1216-4A",
+      "slug": "lt1216-4a"
+    },
+    {
+      "id": 25009,
+      "name": "Urban",
+      "slug": "urban"
+    },
+    {
+      "id": 25010,
+      "name": "Logistic",
+      "slug": "logistic"
+    },
+    {
+      "id": 25199,
+      "name": "Colorado Backcountry Trailers, LLC",
+      "slug": "colorado-backcountry-trailers-llc"
+    },
+    {
+      "id": 25374,
+      "name": "Honda CRF",
+      "slug": "honda-crf"
+    },
+    {
+      "id": 25862,
+      "name": "Coral Oilfield Services Inc.",
+      "slug": "coral-oilfield-services-inc"
+    },
+    {
+      "id": 26197,
+      "name": "Moran Welding",
+      "slug": "moran-welding"
+    },
+    {
+      "id": 26702,
+      "name": "Truck Tandem Axle",
+      "slug": "truck-tandem-axle"
+    },
+    {
+      "id": 26703,
+      "name": "Tractor Single Axle",
+      "slug": "tractor-single-axle"
+    },
+    {
+      "id": 26704,
+      "name": "Tractor Tandem Axle",
+      "slug": "tractor-tandem-axle"
+    },
+    {
+      "id": 26705,
+      "name": "Bus Single Axle",
+      "slug": "bus-single-axle"
+    },
+    {
+      "id": 26706,
+      "name": "Bus Tandem Axle",
+      "slug": "bus-tandem-axle"
+    },
+    {
+      "id": 26707,
+      "name": "Truck Single Axle W/body",
+      "slug": "truck-single-axle-w-body"
+    },
+    {
+      "id": 26708,
+      "name": "Truck Tandem Axle W/body",
+      "slug": "truck-tandem-axle-w-body"
+    },
+    {
+      "id": 26898,
+      "name": "Utility Vehicle",
+      "slug": "utility-vehicle"
+    },
+    {
+      "id": 26899,
+      "name": "Construction Vehicle",
+      "slug": "construction-vehicle"
+    },
+    {
+      "id": 27118,
+      "name": "Van Chassis",
+      "slug": "van-chassis"
+    },
+    {
+      "id": 27143,
+      "name": "Rigid",
+      "slug": "rigid"
+    },
+    {
+      "id": 27144,
+      "name": "Softail",
+      "slug": "softail"
+    },
+    {
+      "id": 27145,
+      "name": "Dynamic Swing Arm",
+      "slug": "dynamic-swing-arm"
+    },
+    {
+      "id": 27213,
+      "name": "EC4",
+      "slug": "ec4"
+    },
+    {
+      "id": 27214,
+      "name": "eTuatara",
+      "slug": "etuatara"
+    },
+    {
+      "id": 27495,
+      "name": "EC15",
+      "slug": "ec15"
+    },
+    {
+      "id": 27783,
+      "name": "LIFETIME TRAILER CORPORATION",
+      "slug": "lifetime-trailer-corporation"
+    },
+    {
+      "id": 27832,
+      "name": "Dynamic Carts Corporation",
+      "slug": "dynamic-carts-corporation"
+    },
+    {
+      "id": 28224,
+      "name": "860F",
+      "slug": "860f"
+    },
+    {
+      "id": 28226,
+      "name": "835",
+      "slug": "835"
+    },
+    {
+      "id": 28227,
+      "name": "855",
+      "slug": "855"
+    },
+    {
+      "id": 28228,
+      "name": "Nitrogen Stinger",
+      "slug": "nitrogen-stinger"
+    },
+    {
+      "id": 28229,
+      "name": "455B",
+      "slug": "455b"
+    },
+    {
+      "id": 28230,
+      "name": "135C",
+      "slug": "135c"
+    },
+    {
+      "id": 28231,
+      "name": "150C",
+      "slug": "150c"
+    },
+    {
+      "id": 28232,
+      "name": "317E",
+      "slug": "317e"
+    },
+    {
+      "id": 28233,
+      "name": "318E",
+      "slug": "318e"
+    },
+    {
+      "id": 28234,
+      "name": "319D",
+      "slug": "319d"
+    },
+    {
+      "id": 28235,
+      "name": "324A",
+      "slug": "324a"
+    },
+    {
+      "id": 28236,
+      "name": "325C",
+      "slug": "325c"
+    },
+    {
+      "id": 28237,
+      "name": "326C",
+      "slug": "326c"
+    },
+    {
+      "id": 28238,
+      "name": "327C",
+      "slug": "327c"
+    },
+    {
+      "id": 28239,
+      "name": "330D",
+      "slug": "330d"
+    },
+    {
+      "id": 28240,
+      "name": "334D",
+      "slug": "334d"
+    },
+    {
+      "id": 28241,
+      "name": "336D",
+      "slug": "336d"
+    },
+    {
+      "id": 28242,
+      "name": "345F",
+      "slug": "345f"
+    },
+    {
+      "id": 28243,
+      "name": "353",
+      "slug": "353"
+    },
+    {
+      "id": 28244,
+      "name": "360C",
+      "slug": "360c"
+    },
+    {
+      "id": 28245,
+      "name": "370C",
+      "slug": "370c"
+    },
+    {
+      "id": 28246,
+      "name": "410B",
+      "slug": "410b"
+    },
+    {
+      "id": 28247,
+      "name": "425D",
+      "slug": "425d"
+    },
+    {
+      "id": 28248,
+      "name": "440B",
+      "slug": "440b"
+    },
+    {
+      "id": 28249,
+      "name": "610C",
+      "slug": "610c"
+    },
+    {
+      "id": 28250,
+      "name": "660C",
+      "slug": "660c"
+    },
+    {
+      "id": 28251,
+      "name": "670C",
+      "slug": "670c"
+    },
+    {
+      "id": 28252,
+      "name": "930E",
+      "slug": "930e"
+    },
+    {
+      "id": 28253,
+      "name": "950E",
+      "slug": "950e"
+    },
+    {
+      "id": 28447,
+      "name": "Diversified Storage Systems",
+      "slug": "diversified-storage-systems"
+    },
+    {
+      "id": 28751,
+      "name": "850XT",
+      "slug": "850xt"
+    },
+    {
+      "id": 28926,
+      "name": "Colorado",
+      "slug": "colorado"
+    },
+    {
+      "id": 28954,
+      "name": "Chassis Only",
+      "slug": "chassis-only"
+    },
+    {
+      "id": 28965,
+      "name": "Others",
+      "slug": "others"
+    },
+    {
+      "id": 29398,
+      "name": "Morales Trailers / OMA Trailers",
+      "slug": "morales-trailers-oma-trailers"
+    },
+    {
+      "id": 29401,
+      "name": "M7",
+      "slug": "m7"
+    },
+    {
+      "id": 29404,
+      "name": "H10",
+      "slug": "h10"
+    },
+    {
+      "id": 29439,
+      "name": "WABTEC CORPORATION",
+      "slug": "wabtec-corporation"
+    },
+    {
+      "id": 29995,
+      "name": "OrangeLine",
+      "slug": "orangeline"
+    },
+    {
+      "id": 30008,
+      "name": "Fire Truck - Chassis",
+      "slug": "fire-truck-chassis"
+    },
+    {
+      "id": 30009,
+      "name": "Trash Truck - Chassis",
+      "slug": "trash-truck-chassis"
+    },
+    {
+      "id": 30010,
+      "name": "Bus - Chassis",
+      "slug": "bus-chassis"
+    },
+    {
+      "id": 30048,
+      "name": "SYLVER MOTOR CORPORATION",
+      "slug": "sylver-motor-corporation"
+    },
+    {
+      "id": 30272,
+      "name": "AJAX TOCCO MAGNETHERMIC CORPORATION",
+      "slug": "ajax-tocco-magnethermic-corporation"
+    },
+    {
+      "id": 30532,
+      "name": "E Go",
+      "slug": "e-go"
+    },
+    {
+      "id": 30533,
+      "name": "Bumble Bee",
+      "slug": "bumble-bee"
+    },
+    {
+      "id": 30534,
+      "name": "E 1000",
+      "slug": "e-1000"
+    },
+    {
+      "id": 30535,
+      "name": "E 2000",
+      "slug": "e-2000"
+    },
+    {
+      "id": 30896,
+      "name": "840",
+      "slug": "840"
+    },
+    {
+      "id": 31378,
+      "name": "Model 5",
+      "slug": "model-5"
+    },
+    {
+      "id": 31379,
+      "name": "Model 6",
+      "slug": "model-6"
+    },
+    {
+      "id": 31386,
+      "name": "M1",
+      "slug": "m1"
+    },
+    {
+      "id": 31389,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 31392,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 31395,
+      "name": "M6",
+      "slug": "m6"
+    },
+    {
+      "id": 31398,
+      "name": "M4",
+      "slug": "m4"
+    },
+    {
+      "id": 31401,
+      "name": "M5",
+      "slug": "m5"
+    },
+    {
+      "id": 31404,
+      "name": "M8",
+      "slug": "m8"
+    },
+    {
+      "id": 31407,
+      "name": "M11",
+      "slug": "m11"
+    },
+    {
+      "id": 31410,
+      "name": "M9",
+      "slug": "m9"
+    },
+    {
+      "id": 31413,
+      "name": "H8",
+      "slug": "h8"
+    },
+    {
+      "id": 31493,
+      "name": "ANAMNESIS CORPORATION",
+      "slug": "anamnesis-corporation"
+    },
+    {
+      "id": 31926,
+      "name": "DY Innovate Corporation",
+      "slug": "dy-innovate-corporation"
+    },
+    {
+      "id": 32295,
+      "name": "E-Series Pure Electric Terminal Truck",
+      "slug": "e-series-pure-electric-terminal-truck"
+    },
+    {
+      "id": 32347,
+      "name": "Zipper",
+      "slug": "zipper"
+    },
+    {
+      "id": 32655,
+      "name": "Husk-e",
+      "slug": "husk-e"
+    },
+    {
+      "id": 32861,
+      "name": "SL1",
+      "slug": "sl1"
+    },
+    {
+      "id": 32862,
+      "name": "SL1",
+      "slug": "sl1"
+    },
+    {
+      "id": 32865,
+      "name": "SL2",
+      "slug": "sl2"
+    },
+    {
+      "id": 32866,
+      "name": "SL2",
+      "slug": "sl2"
+    },
+    {
+      "id": 32869,
+      "name": "ZS",
+      "slug": "zs"
+    },
+    {
+      "id": 32870,
+      "name": "ZS",
+      "slug": "zs"
+    },
+    {
+      "id": 32873,
+      "name": "XY",
+      "slug": "xy"
+    },
+    {
+      "id": 32874,
+      "name": "XY",
+      "slug": "xy"
+    },
+    {
+      "id": 32877,
+      "name": "ZL3",
+      "slug": "zl3"
+    },
+    {
+      "id": 32878,
+      "name": "ZL3",
+      "slug": "zl3"
+    },
+    {
+      "id": 32881,
+      "name": "TESLA",
+      "slug": "tesla"
+    },
+    {
+      "id": 32882,
+      "name": "TESLA",
+      "slug": "tesla"
+    },
+    {
+      "id": 32885,
+      "name": "V8-3",
+      "slug": "v8-3"
+    },
+    {
+      "id": 32886,
+      "name": "V8-3",
+      "slug": "v8-3"
+    },
+    {
+      "id": 32889,
+      "name": "G6",
+      "slug": "g6"
+    },
+    {
+      "id": 32890,
+      "name": "G6",
+      "slug": "g6"
+    },
+    {
+      "id": 32893,
+      "name": "JOG",
+      "slug": "jog"
+    },
+    {
+      "id": 32894,
+      "name": "JOG",
+      "slug": "jog"
+    },
+    {
+      "id": 32897,
+      "name": "JOG-2",
+      "slug": "jog-2"
+    },
+    {
+      "id": 32898,
+      "name": "JOG-2",
+      "slug": "jog-2"
+    },
+    {
+      "id": 32901,
+      "name": "JY7",
+      "slug": "jy7"
+    },
+    {
+      "id": 32902,
+      "name": "JY7",
+      "slug": "jy7"
+    },
+    {
+      "id": 32905,
+      "name": "TTX",
+      "slug": "ttx"
+    },
+    {
+      "id": 32906,
+      "name": "TTX",
+      "slug": "ttx"
+    },
+    {
+      "id": 32909,
+      "name": "Y2",
+      "slug": "y2"
+    },
+    {
+      "id": 32910,
+      "name": "Y2",
+      "slug": "y2"
+    },
+    {
+      "id": 32913,
+      "name": "V12",
+      "slug": "v12"
+    },
+    {
+      "id": 32914,
+      "name": "V12",
+      "slug": "v12"
+    },
+    {
+      "id": 32917,
+      "name": "JL",
+      "slug": "jl"
+    },
+    {
+      "id": 32918,
+      "name": "JL",
+      "slug": "jl"
+    },
+    {
+      "id": 32921,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 32922,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 32925,
+      "name": "H8",
+      "slug": "h8"
+    },
+    {
+      "id": 32926,
+      "name": "H8",
+      "slug": "h8"
+    },
+    {
+      "id": 32929,
+      "name": "CS",
+      "slug": "cs"
+    },
+    {
+      "id": 32930,
+      "name": "CS",
+      "slug": "cs"
+    },
+    {
+      "id": 32933,
+      "name": "LMJR",
+      "slug": "lmjr"
+    },
+    {
+      "id": 32934,
+      "name": "LMJR",
+      "slug": "lmjr"
+    },
+    {
+      "id": 32937,
+      "name": "SY",
+      "slug": "sy"
+    },
+    {
+      "id": 32938,
+      "name": "SY",
+      "slug": "sy"
+    },
+    {
+      "id": 32941,
+      "name": "LY",
+      "slug": "ly"
+    },
+    {
+      "id": 32942,
+      "name": "LY",
+      "slug": "ly"
+    },
+    {
+      "id": 32945,
+      "name": "H1",
+      "slug": "h1"
+    },
+    {
+      "id": 32946,
+      "name": "H1",
+      "slug": "h1"
+    },
+    {
+      "id": 32949,
+      "name": "DELIVERY",
+      "slug": "delivery"
+    },
+    {
+      "id": 32950,
+      "name": "DELIVERY",
+      "slug": "delivery"
+    },
+    {
+      "id": 32953,
+      "name": "XGW",
+      "slug": "xgw"
+    },
+    {
+      "id": 32954,
+      "name": "XGW",
+      "slug": "xgw"
+    },
+    {
+      "id": 32957,
+      "name": "LTW",
+      "slug": "ltw"
+    },
+    {
+      "id": 32958,
+      "name": "LTW",
+      "slug": "ltw"
+    },
+    {
+      "id": 32961,
+      "name": "LG",
+      "slug": "lg"
+    },
+    {
+      "id": 32962,
+      "name": "LG",
+      "slug": "lg"
+    },
+    {
+      "id": 32965,
+      "name": "XTE",
+      "slug": "xte"
+    },
+    {
+      "id": 32966,
+      "name": "XTE",
+      "slug": "xte"
+    },
+    {
+      "id": 32969,
+      "name": "XXF",
+      "slug": "xxf"
+    },
+    {
+      "id": 32970,
+      "name": "XXF",
+      "slug": "xxf"
+    },
+    {
+      "id": 32973,
+      "name": "GOGO5",
+      "slug": "gogo5"
+    },
+    {
+      "id": 32974,
+      "name": "GOGO5",
+      "slug": "gogo5"
+    },
+    {
+      "id": 32977,
+      "name": "GOGO PLUS",
+      "slug": "gogo-plus"
+    },
+    {
+      "id": 32978,
+      "name": "GOGO PLUS",
+      "slug": "gogo-plus"
+    },
+    {
+      "id": 32982,
+      "name": "FY",
+      "slug": "fy"
+    },
+    {
+      "id": 32983,
+      "name": "FY",
+      "slug": "fy"
+    },
+    {
+      "id": 32985,
+      "name": "B02",
+      "slug": "b02"
+    },
+    {
+      "id": 32986,
+      "name": "B02",
+      "slug": "b02"
+    },
+    {
+      "id": 33204,
+      "name": "BLACK HAWK TRAILER CORPORATION",
+      "slug": "black-hawk-trailer-corporation"
+    },
+    {
+      "id": 33214,
+      "name": "Saginaw Products Corporation",
+      "slug": "saginaw-products-corporation"
+    },
+    {
+      "id": 33650,
+      "name": "SUPERIOR STORAGE TANKS & TRAILERS",
+      "slug": "superior-storage-tanks-trailers"
+    },
+    {
+      "id": 33656,
+      "name": "TUSCARORA STRUCTURES",
+      "slug": "tuscarora-structures"
+    },
+    {
+      "id": 34297,
+      "name": "344",
+      "slug": "344"
+    },
+    {
+      "id": 34328,
+      "name": "800F",
+      "slug": "800f"
+    },
+    {
+      "id": 34707,
+      "name": "e-Triever",
+      "slug": "e-triever"
+    },
+    {
+      "id": 34768,
+      "name": "DRT",
+      "slug": "drt"
+    },
+    {
+      "id": 35286,
+      "name": "Logistic",
+      "slug": "logistic"
+    },
+    {
+      "id": 35316,
+      "name": "Sako Corporation",
+      "slug": "sako-corporation"
+    },
+    {
+      "id": 35422,
+      "name": "Dorado",
+      "slug": "dorado"
+    },
+    {
+      "id": 36618,
+      "name": "Panther",
+      "slug": "panther"
+    },
+    {
+      "id": 36619,
+      "name": "Jaguarundi",
+      "slug": "jaguarundi"
+    },
+    {
+      "id": 36620,
+      "name": "XT50",
+      "slug": "xt50"
+    },
+    {
+      "id": 36934,
+      "name": "Orange RV",
+      "slug": "orange-rv"
+    },
+    {
+      "id": 36935,
+      "name": "K & B INCORPORATED",
+      "slug": "k-b-incorporated"
+    },
+    {
+      "id": 36982,
+      "name": "Orange X",
+      "slug": "orange-x"
+    },
+    {
+      "id": 37622,
+      "name": "McCown Technology Corporation",
+      "slug": "mccown-technology-corporation"
+    },
+    {
+      "id": 38358,
+      "name": "346",
+      "slug": "346"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 10958,
+  "name": "SOUTHERN ST",
+  "slug": "southern-st",
+  "logo": "logos/southern-st.svg",
+  "models": [
+    {
+      "id": 22527,
+      "name": "Southern Star Trailers, Inc.",
+      "slug": "southern-star-trailers-inc"
+    },
+    {
+      "id": 22630,
+      "name": "Southern Style Trailers & Truck Accessories",
+      "slug": "southern-style-trailers-truck-accessories"
+    },
+    {
+      "id": 28669,
+      "name": "SOUTHERN ST",
+      "slug": "southern-st"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14014,
+  "name": "DELUXE TRAILERS",
+  "slug": "deluxe-trailers",
+  "logo": "logos/deluxe-trailers.svg",
+  "models": [
+    {
+      "id": 37616,
+      "name": "Deluxe Trailers",
+      "slug": "deluxe-trailers"
+    }
+  ]
+}

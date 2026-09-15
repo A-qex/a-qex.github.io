@@ -1,0 +1,13 @@
+{
+  "id": 10643,
+  "name": "RETRO RIDE TEARDROP",
+  "slug": "retro-ride-teardrop",
+  "logo": "logos/retro-ride-teardrop.svg",
+  "models": [
+    {
+      "id": 27990,
+      "name": "Retro Ride Teardrop",
+      "slug": "retro-ride-teardrop"
+    }
+  ]
+}

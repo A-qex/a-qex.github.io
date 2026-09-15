@@ -1,0 +1,13 @@
+{
+  "id": 10091,
+  "name": "ACE MFG",
+  "slug": "ace-mfg",
+  "logo": "logos/ace-mfg.svg",
+  "models": [
+    {
+      "id": 26548,
+      "name": "Ace Mfg",
+      "slug": "ace-mfg"
+    }
+  ]
+}

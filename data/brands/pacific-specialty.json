@@ -1,0 +1,13 @@
+{
+  "id": 8712,
+  "name": "PACIFIC SPECIALTY",
+  "slug": "pacific-specialty",
+  "logo": "logos/pacific-specialty.svg",
+  "models": [
+    {
+      "id": 22776,
+      "name": "Pacific Specialty",
+      "slug": "pacific-specialty"
+    }
+  ]
+}

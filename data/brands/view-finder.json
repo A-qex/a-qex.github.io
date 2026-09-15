@@ -1,0 +1,13 @@
+{
+  "id": 13471,
+  "name": "VIEW FINDER",
+  "slug": "view-finder",
+  "logo": "logos/view-finder.svg",
+  "models": [
+    {
+      "id": 2833,
+      "name": "View Finder",
+      "slug": "view-finder"
+    }
+  ]
+}

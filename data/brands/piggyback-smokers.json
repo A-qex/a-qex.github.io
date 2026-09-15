@@ -1,0 +1,13 @@
+{
+  "id": 9803,
+  "name": "PIGGYBACK SMOKERS",
+  "slug": "piggyback-smokers",
+  "logo": "logos/piggyback-smokers.svg",
+  "models": [
+    {
+      "id": 25177,
+      "name": "Piggyback Smokers",
+      "slug": "piggyback-smokers"
+    }
+  ]
+}

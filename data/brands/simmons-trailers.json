@@ -1,0 +1,13 @@
+{
+  "id": 8824,
+  "name": "SIMMONS TRAILERS",
+  "slug": "simmons-trailers",
+  "logo": "logos/simmons-trailers.svg",
+  "models": [
+    {
+      "id": 22923,
+      "name": "Simmons Trailers",
+      "slug": "simmons-trailers"
+    }
+  ]
+}

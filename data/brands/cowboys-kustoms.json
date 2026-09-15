@@ -1,0 +1,13 @@
+{
+  "id": 707,
+  "name": "COWBOYS KUSTOMS",
+  "slug": "cowboys-kustoms",
+  "logo": "logos/cowboys-kustoms.svg",
+  "models": [
+    {
+      "id": 3835,
+      "name": "Cowboys Kustoms",
+      "slug": "cowboys-kustoms"
+    }
+  ]
+}

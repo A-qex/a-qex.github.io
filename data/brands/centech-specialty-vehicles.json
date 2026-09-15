@@ -1,0 +1,13 @@
+{
+  "id": 1718,
+  "name": "CENTECH SPECIALTY VEHICLES",
+  "slug": "centech-specialty-vehicles",
+  "logo": "logos/centech-specialty-vehicles.svg",
+  "models": [
+    {
+      "id": 5154,
+      "name": "Centech Specialty Vehicles, LTD., Co.",
+      "slug": "centech-specialty-vehicles-ltd-co"
+    }
+  ]
+}

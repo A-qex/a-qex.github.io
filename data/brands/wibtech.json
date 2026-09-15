@@ -1,0 +1,13 @@
+{
+  "id": 10102,
+  "name": "WIBTECH",
+  "slug": "wibtech",
+  "logo": "logos/wibtech.svg",
+  "models": [
+    {
+      "id": 26083,
+      "name": "WibTech",
+      "slug": "wibtech"
+    }
+  ]
+}

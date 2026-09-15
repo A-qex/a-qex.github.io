@@ -1,0 +1,13 @@
+{
+  "id": 13024,
+  "name": "CLENET COACHWORKS",
+  "slug": "clenet-coachworks",
+  "logo": "logos/clenet-coachworks.svg",
+  "models": [
+    {
+      "id": 34311,
+      "name": "Asher Series",
+      "slug": "asher-series"
+    }
+  ]
+}

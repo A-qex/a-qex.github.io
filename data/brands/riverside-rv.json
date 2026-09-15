@@ -1,0 +1,13 @@
+{
+  "id": 2945,
+  "name": "RIVERSIDE RV",
+  "slug": "riverside-rv",
+  "logo": "logos/riverside-rv.svg",
+  "models": [
+    {
+      "id": 6903,
+      "name": "Riverside RV, Inc.",
+      "slug": "riverside-rv-inc"
+    }
+  ]
+}

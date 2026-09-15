@@ -1,0 +1,23 @@
+{
+  "id": 503,
+  "name": "VALEW (HAYES WELDING)",
+  "slug": "valew-hayes-welding",
+  "logo": "logos/valew-hayes-welding.svg",
+  "models": [
+    {
+      "id": 2068,
+      "name": "Hydratail",
+      "slug": "hydratail"
+    },
+    {
+      "id": 2069,
+      "name": "Vacuum Tank",
+      "slug": "vacuum-tank"
+    },
+    {
+      "id": 23511,
+      "name": "Valew (Hayes Welding)",
+      "slug": "valew-hayes-welding"
+    }
+  ]
+}

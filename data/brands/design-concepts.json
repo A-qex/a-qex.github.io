@@ -1,0 +1,18 @@
+{
+  "id": 6116,
+  "name": "DESIGN CONCEPTS",
+  "slug": "design-concepts",
+  "logo": "logos/design-concepts.svg",
+  "models": [
+    {
+      "id": 4143,
+      "name": "Design Concepts Manufacturing",
+      "slug": "design-concepts-manufacturing"
+    },
+    {
+      "id": 16231,
+      "name": "DESIGN CONCEPTS",
+      "slug": "design-concepts"
+    }
+  ]
+}

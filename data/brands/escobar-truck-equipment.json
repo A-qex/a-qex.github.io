@@ -1,0 +1,13 @@
+{
+  "id": 900,
+  "name": "ESCOBAR TRUCK EQUIPMENT",
+  "slug": "escobar-truck-equipment",
+  "logo": "logos/escobar-truck-equipment.svg",
+  "models": [
+    {
+      "id": 4074,
+      "name": "Escobar Truck Equipment",
+      "slug": "escobar-truck-equipment"
+    }
+  ]
+}

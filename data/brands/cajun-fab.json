@@ -1,0 +1,13 @@
+{
+  "id": 9971,
+  "name": "CAJUN FAB",
+  "slug": "cajun-fab",
+  "logo": "logos/cajun-fab.svg",
+  "models": [
+    {
+      "id": 25772,
+      "name": "Cajun Fab",
+      "slug": "cajun-fab"
+    }
+  ]
+}

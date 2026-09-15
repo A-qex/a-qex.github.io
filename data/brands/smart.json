@@ -1,0 +1,98 @@
+{
+  "id": 504,
+  "name": "SMART",
+  "slug": "smart",
+  "logo": "logos/smart.svg",
+  "models": [
+    {
+      "id": 2114,
+      "name": "smart",
+      "slug": "smart"
+    },
+    {
+      "id": 8101,
+      "name": "SMART MANUFACTURING",
+      "slug": "smart-manufacturing"
+    },
+    {
+      "id": 8220,
+      "name": "SMART TRANSPORT SOLUTIONS",
+      "slug": "smart-transport-solutions"
+    },
+    {
+      "id": 8354,
+      "name": "Street Smart Performance",
+      "slug": "street-smart-performance"
+    },
+    {
+      "id": 10424,
+      "name": "Fortwo",
+      "slug": "fortwo"
+    },
+    {
+      "id": 12126,
+      "name": "Smart Trailers",
+      "slug": "smart-trailers"
+    },
+    {
+      "id": 12297,
+      "name": "Smart Trailer",
+      "slug": "smart-trailer"
+    },
+    {
+      "id": 18390,
+      "name": "SMART TRAILERS, INC.",
+      "slug": "smart-trailers-inc"
+    },
+    {
+      "id": 23292,
+      "name": "Tiny SMART House",
+      "slug": "tiny-smart-house"
+    },
+    {
+      "id": 24758,
+      "name": "EQ Fortwo",
+      "slug": "eq-fortwo"
+    },
+    {
+      "id": 25775,
+      "name": "Fortwo Electric Drive",
+      "slug": "fortwo-electric-drive"
+    },
+    {
+      "id": 27412,
+      "name": "Beverage Industry",
+      "slug": "beverage-industry"
+    },
+    {
+      "id": 27413,
+      "name": "Catering / Food Industry",
+      "slug": "catering-food-industry"
+    },
+    {
+      "id": 27414,
+      "name": "Construction Industry",
+      "slug": "construction-industry"
+    },
+    {
+      "id": 27415,
+      "name": "Open Platform",
+      "slug": "open-platform"
+    },
+    {
+      "id": 27781,
+      "name": "Elyx Smart",
+      "slug": "elyx-smart"
+    },
+    {
+      "id": 29520,
+      "name": "SmartFeed",
+      "slug": "smartfeed"
+    },
+    {
+      "id": 36148,
+      "name": "Tow Smart",
+      "slug": "tow-smart"
+    }
+  ]
+}

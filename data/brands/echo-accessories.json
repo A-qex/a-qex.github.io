@@ -1,0 +1,23 @@
+{
+  "id": 4545,
+  "name": "ECHO ACCESSORIES",
+  "slug": "echo-accessories",
+  "logo": "logos/echo-accessories.svg",
+  "models": [
+    {
+      "id": 9646,
+      "name": "Echo Accessories",
+      "slug": "echo-accessories"
+    },
+    {
+      "id": 15795,
+      "name": "Echo Tec 2",
+      "slug": "echo-tec-2"
+    },
+    {
+      "id": 15796,
+      "name": "Echo Tec 5",
+      "slug": "echo-tec-5"
+    }
+  ]
+}

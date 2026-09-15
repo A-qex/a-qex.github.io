@@ -1,0 +1,13 @@
+{
+  "id": 1743,
+  "name": "BARRIER SYSTEMS",
+  "slug": "barrier-systems",
+  "logo": "logos/barrier-systems.svg",
+  "models": [
+    {
+      "id": 5160,
+      "name": "Barrier Systems",
+      "slug": "barrier-systems"
+    }
+  ]
+}

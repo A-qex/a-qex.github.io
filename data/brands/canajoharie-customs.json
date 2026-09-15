@@ -1,0 +1,13 @@
+{
+  "id": 1201,
+  "name": "CANAJOHARIE CUSTOMS",
+  "slug": "canajoharie-customs",
+  "logo": "logos/canajoharie-customs.svg",
+  "models": [
+    {
+      "id": 4528,
+      "name": "Canajoharie Customs",
+      "slug": "canajoharie-customs"
+    }
+  ]
+}

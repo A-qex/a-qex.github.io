@@ -1,0 +1,13 @@
+{
+  "id": 1769,
+  "name": "CERBERUS TRIKES",
+  "slug": "cerberus-trikes",
+  "logo": "logos/cerberus-trikes.svg",
+  "models": [
+    {
+      "id": 5204,
+      "name": "Cerberus Trikes, LLC",
+      "slug": "cerberus-trikes-llc"
+    }
+  ]
+}

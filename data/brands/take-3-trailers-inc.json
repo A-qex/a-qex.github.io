@@ -1,0 +1,13 @@
+{
+  "id": 3225,
+  "name": "TAKE 3 TRAILERS INC",
+  "slug": "take-3-trailers-inc",
+  "logo": "logos/take-3-trailers-inc.svg",
+  "models": [
+    {
+      "id": 7359,
+      "name": "Take 3 Trailers Inc",
+      "slug": "take-3-trailers-inc"
+    }
+  ]
+}

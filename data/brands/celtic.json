@@ -1,0 +1,13 @@
+{
+  "id": 11736,
+  "name": "CELTIC",
+  "slug": "celtic",
+  "logo": "logos/celtic.svg",
+  "models": [
+    {
+      "id": 30370,
+      "name": "Celtic",
+      "slug": "celtic"
+    }
+  ]
+}

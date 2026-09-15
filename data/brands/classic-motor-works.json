@@ -1,0 +1,48 @@
+{
+  "id": 5151,
+  "name": "CLASSIC MOTOR WORKS",
+  "slug": "classic-motor-works",
+  "logo": "logos/classic-motor-works.svg",
+  "models": [
+    {
+      "id": 12899,
+      "name": "Customer Specifications",
+      "slug": "customer-specifications"
+    },
+    {
+      "id": 12900,
+      "name": "Dakota Rattler",
+      "slug": "dakota-rattler"
+    },
+    {
+      "id": 12901,
+      "name": "Rustler",
+      "slug": "rustler"
+    },
+    {
+      "id": 12902,
+      "name": "Gunfighter",
+      "slug": "gunfighter"
+    },
+    {
+      "id": 12903,
+      "name": "Gambler",
+      "slug": "gambler"
+    },
+    {
+      "id": 12904,
+      "name": "Drifter",
+      "slug": "drifter"
+    },
+    {
+      "id": 12905,
+      "name": "Renegade",
+      "slug": "renegade"
+    },
+    {
+      "id": 12906,
+      "name": "Hired Gun",
+      "slug": "hired-gun"
+    }
+  ]
+}

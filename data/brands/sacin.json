@@ -1,0 +1,73 @@
+{
+  "id": 1840,
+  "name": "SACIN",
+  "slug": "sacin",
+  "logo": "logos/sacin.svg",
+  "models": [
+    {
+      "id": 5331,
+      "name": "ST125/ST150/ST160",
+      "slug": "st125-st150-st160"
+    },
+    {
+      "id": 11453,
+      "name": "DTF50",
+      "slug": "dtf50"
+    },
+    {
+      "id": 11454,
+      "name": "DTF90/110",
+      "slug": "dtf90-110"
+    },
+    {
+      "id": 11455,
+      "name": "DTF150",
+      "slug": "dtf150"
+    },
+    {
+      "id": 11456,
+      "name": "DTF/DSF/SMF200",
+      "slug": "dtf-dsf-smf200"
+    },
+    {
+      "id": 27718,
+      "name": "ST50-6/ST50-6B/ST125-6/ST125-6B",
+      "slug": "st50-6-st50-6b-st125-6-st125-6b"
+    },
+    {
+      "id": 28422,
+      "name": "ST50-8/ST50-8A/ST125-8/ST125-8A",
+      "slug": "st50-8-st50-8a-st125-8-st125-8a"
+    },
+    {
+      "id": 28425,
+      "name": "ST50-11/ST125-11",
+      "slug": "st50-11-st125-11"
+    },
+    {
+      "id": 28437,
+      "name": "ST50-1/ST125-1",
+      "slug": "st50-1-st125-1"
+    },
+    {
+      "id": 28438,
+      "name": "ST50-15/ST125-15",
+      "slug": "st50-15-st125-15"
+    },
+    {
+      "id": 28439,
+      "name": "ST50-18/ST125-18",
+      "slug": "st50-18-st125-18"
+    },
+    {
+      "id": 28441,
+      "name": "ST50-19/ST125-19",
+      "slug": "st50-19-st125-19"
+    },
+    {
+      "id": 28442,
+      "name": "ST50-A/ST125-A",
+      "slug": "st50-a-st125-a"
+    }
+  ]
+}

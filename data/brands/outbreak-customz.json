@@ -1,0 +1,28 @@
+{
+  "id": 2406,
+  "name": "OUTBREAK CUSTOMZ",
+  "slug": "outbreak-customz",
+  "logo": "logos/outbreak-customz.svg",
+  "models": [
+    {
+      "id": 6186,
+      "name": "Virus",
+      "slug": "virus"
+    },
+    {
+      "id": 6187,
+      "name": "Infection",
+      "slug": "infection"
+    },
+    {
+      "id": 6188,
+      "name": "Plauge/Pandemic",
+      "slug": "plauge-pandemic"
+    },
+    {
+      "id": 6189,
+      "name": "Epidemic",
+      "slug": "epidemic"
+    }
+  ]
+}

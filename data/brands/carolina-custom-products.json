@@ -1,0 +1,13 @@
+{
+  "id": 950,
+  "name": "CAROLINA CUSTOM PRODUCTS",
+  "slug": "carolina-custom-products",
+  "logo": "logos/carolina-custom-products.svg",
+  "models": [
+    {
+      "id": 4166,
+      "name": "Carolina Custom Products",
+      "slug": "carolina-custom-products"
+    }
+  ]
+}

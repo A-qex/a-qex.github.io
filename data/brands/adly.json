@@ -1,0 +1,73 @@
+{
+  "id": 2464,
+  "name": "ADLY",
+  "slug": "adly",
+  "logo": "logos/adly.svg",
+  "models": [
+    {
+      "id": 6255,
+      "name": "Bulleye, GTC",
+      "slug": "bulleye-gtc"
+    },
+    {
+      "id": 6256,
+      "name": "Panther, Phoenix",
+      "slug": "panther-phoenix"
+    },
+    {
+      "id": 6257,
+      "name": "Jet, Fox",
+      "slug": "jet-fox"
+    },
+    {
+      "id": 6258,
+      "name": "Thunderbike",
+      "slug": "thunderbike"
+    },
+    {
+      "id": 6259,
+      "name": "RT",
+      "slug": "rt"
+    },
+    {
+      "id": 6260,
+      "name": "GTS, GTA",
+      "slug": "gts-gta"
+    },
+    {
+      "id": 13921,
+      "name": "ATV",
+      "slug": "atv"
+    },
+    {
+      "id": 13922,
+      "name": "TB, SS",
+      "slug": "tb-ss"
+    },
+    {
+      "id": 13923,
+      "name": "PT, FX",
+      "slug": "pt-fx"
+    },
+    {
+      "id": 13924,
+      "name": "WB",
+      "slug": "wb"
+    },
+    {
+      "id": 13925,
+      "name": "JET, SF, PP, FP",
+      "slug": "jet-sf-pp-fp"
+    },
+    {
+      "id": 13926,
+      "name": "CAT",
+      "slug": "cat"
+    },
+    {
+      "id": 13927,
+      "name": "FT",
+      "slug": "ft"
+    }
+  ]
+}

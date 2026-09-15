@@ -1,0 +1,13 @@
+{
+  "id": 10692,
+  "name": "TEXAS PUSH OFF",
+  "slug": "texas-push-off",
+  "logo": "logos/texas-push-off.svg",
+  "models": [
+    {
+      "id": 28114,
+      "name": "TEXAS PUSH OFF",
+      "slug": "texas-push-off"
+    }
+  ]
+}

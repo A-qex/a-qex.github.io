@@ -1,0 +1,13 @@
+{
+  "id": 3716,
+  "name": "URWAY",
+  "slug": "urway",
+  "logo": "logos/urway.svg",
+  "models": [
+    {
+      "id": 8156,
+      "name": "Urway",
+      "slug": "urway"
+    }
+  ]
+}

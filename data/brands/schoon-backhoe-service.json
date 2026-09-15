@@ -1,0 +1,13 @@
+{
+  "id": 5900,
+  "name": "SCHOON BACKHOE SERVICE",
+  "slug": "schoon-backhoe-service",
+  "logo": "logos/schoon-backhoe-service.svg",
+  "models": [
+    {
+      "id": 15375,
+      "name": "Maxi Tote",
+      "slug": "maxi-tote"
+    }
+  ]
+}

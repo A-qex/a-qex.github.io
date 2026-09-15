@@ -1,0 +1,13 @@
+{
+  "id": 10699,
+  "name": "CHAVEZ",
+  "slug": "chavez",
+  "logo": "logos/chavez.svg",
+  "models": [
+    {
+      "id": 28135,
+      "name": "CHAVEZ",
+      "slug": "chavez"
+    }
+  ]
+}

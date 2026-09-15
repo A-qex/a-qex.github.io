@@ -1,0 +1,13 @@
+{
+  "id": 12088,
+  "name": "TRAILERS SOLUTIONS",
+  "slug": "trailers-solutions",
+  "logo": "logos/trailers-solutions.svg",
+  "models": [
+    {
+      "id": 31438,
+      "name": "Trailers Solutions",
+      "slug": "trailers-solutions"
+    }
+  ]
+}

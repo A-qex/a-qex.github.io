@@ -1,0 +1,13 @@
+{
+  "id": 4958,
+  "name": "PIPEHUNTER",
+  "slug": "pipehunter",
+  "logo": "logos/pipehunter.svg",
+  "models": [
+    {
+      "id": 7449,
+      "name": "Texas Underground aka Pipehunter",
+      "slug": "texas-underground-aka-pipehunter"
+    }
+  ]
+}

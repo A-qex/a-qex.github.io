@@ -1,0 +1,13 @@
+{
+  "id": 676,
+  "name": "COPPER RIVER FABRICATORS",
+  "slug": "copper-river-fabricators",
+  "logo": "logos/copper-river-fabricators.svg",
+  "models": [
+    {
+      "id": 3790,
+      "name": "Copper River Fabricators",
+      "slug": "copper-river-fabricators"
+    }
+  ]
+}

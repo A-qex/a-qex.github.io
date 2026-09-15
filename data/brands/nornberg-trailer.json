@@ -1,0 +1,13 @@
+{
+  "id": 8622,
+  "name": "NORNBERG TRAILER",
+  "slug": "nornberg-trailer",
+  "logo": "logos/nornberg-trailer.svg",
+  "models": [
+    {
+      "id": 22629,
+      "name": "Nornberg Trailer",
+      "slug": "nornberg-trailer"
+    }
+  ]
+}

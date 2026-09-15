@@ -1,0 +1,13 @@
+{
+  "id": 3526,
+  "name": "TRICK TRAILERS",
+  "slug": "trick-trailers",
+  "logo": "logos/trick-trailers.svg",
+  "models": [
+    {
+      "id": 7874,
+      "name": "TRICK TRAILERS",
+      "slug": "trick-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13919,
+  "name": "TGT MANUFACTURERS",
+  "slug": "tgt-manufacturers",
+  "logo": "logos/tgt-manufacturers.svg",
+  "models": [
+    {
+      "id": 37315,
+      "name": "TGT Manufacturers",
+      "slug": "tgt-manufacturers"
+    }
+  ]
+}

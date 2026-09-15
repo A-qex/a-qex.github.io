@@ -1,0 +1,13 @@
+{
+  "id": 4311,
+  "name": "ROLL-A-HOME",
+  "slug": "roll-a-home",
+  "logo": "logos/roll-a-home.svg",
+  "models": [
+    {
+      "id": 9106,
+      "name": "Roll-A-Home",
+      "slug": "roll-a-home"
+    }
+  ]
+}

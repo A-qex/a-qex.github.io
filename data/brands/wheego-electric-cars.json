@@ -1,0 +1,13 @@
+{
+  "id": 3803,
+  "name": "WHEEGO ELECTRIC CARS",
+  "slug": "wheego-electric-cars",
+  "logo": "logos/wheego-electric-cars.svg",
+  "models": [
+    {
+      "id": 8299,
+      "name": "Wheego",
+      "slug": "wheego"
+    }
+  ]
+}

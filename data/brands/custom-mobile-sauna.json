@@ -1,0 +1,13 @@
+{
+  "id": 11943,
+  "name": "CUSTOM MOBILE SAUNA",
+  "slug": "custom-mobile-sauna",
+  "logo": "logos/custom-mobile-sauna.svg",
+  "models": [
+    {
+      "id": 30881,
+      "name": "CUSTOM MOBILE SAUNA",
+      "slug": "custom-mobile-sauna"
+    }
+  ]
+}

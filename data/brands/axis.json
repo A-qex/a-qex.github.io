@@ -1,0 +1,28 @@
+{
+  "id": 12569,
+  "name": "AXIS",
+  "slug": "axis",
+  "logo": "logos/axis.svg",
+  "models": [
+    {
+      "id": 7163,
+      "name": "Proaxis",
+      "slug": "proaxis"
+    },
+    {
+      "id": 15810,
+      "name": "Axis Corporation",
+      "slug": "axis-corporation"
+    },
+    {
+      "id": 19152,
+      "name": "Logan Vault Handler",
+      "slug": "logan-vault-handler"
+    },
+    {
+      "id": 32995,
+      "name": "Axis",
+      "slug": "axis"
+    }
+  ]
+}

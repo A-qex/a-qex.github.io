@@ -1,0 +1,13 @@
+{
+  "id": 3851,
+  "name": "WILLIAMSON OCEAN-TRAILERS",
+  "slug": "williamson-ocean-trailers",
+  "logo": "logos/williamson-ocean-trailers.svg",
+  "models": [
+    {
+      "id": 8394,
+      "name": "Williamson Ocean-Trailers",
+      "slug": "williamson-ocean-trailers"
+    }
+  ]
+}

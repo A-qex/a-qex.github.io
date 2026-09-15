@@ -1,0 +1,18 @@
+{
+  "id": 6152,
+  "name": "TRINITY TRAILERS",
+  "slug": "trinity-trailers",
+  "logo": "logos/trinity-trailers.svg",
+  "models": [
+    {
+      "id": 22018,
+      "name": "Tubular Trailer",
+      "slug": "tubular-trailer"
+    },
+    {
+      "id": 24952,
+      "name": "Trinity Trailers (Trinity Truck & Trailer Service)",
+      "slug": "trinity-trailers-trinity-truck-trailer-service"
+    }
+  ]
+}

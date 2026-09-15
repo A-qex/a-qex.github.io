@@ -1,0 +1,13 @@
+{
+  "id": 615,
+  "name": "CRANE HILL",
+  "slug": "crane-hill",
+  "logo": "logos/crane-hill.svg",
+  "models": [
+    {
+      "id": 3682,
+      "name": "Crane Hill",
+      "slug": "crane-hill"
+    }
+  ]
+}

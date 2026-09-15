@@ -1,0 +1,258 @@
+{
+  "id": 13003,
+  "name": "RCO",
+  "slug": "rco",
+  "logo": "logos/rco.svg",
+  "models": [
+    {
+      "id": 6374,
+      "name": "National Oilwell Varco",
+      "slug": "national-oilwell-varco"
+    },
+    {
+      "id": 7438,
+      "name": "Terco Manufacturing",
+      "slug": "terco-manufacturing"
+    },
+    {
+      "id": 7626,
+      "name": "Vaporcon, LLC",
+      "slug": "vaporcon-llc"
+    },
+    {
+      "id": 10615,
+      "name": "TRAYLORCO",
+      "slug": "traylorco"
+    },
+    {
+      "id": 14300,
+      "name": "Intercontinental Truck Body",
+      "slug": "intercontinental-truck-body"
+    },
+    {
+      "id": 18670,
+      "name": "HARCO TRAILERS",
+      "slug": "harco-trailers"
+    },
+    {
+      "id": 20492,
+      "name": "BARCO Industrial Supply",
+      "slug": "barco-industrial-supply"
+    },
+    {
+      "id": 23885,
+      "name": "100",
+      "slug": "100"
+    },
+    {
+      "id": 23886,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 23887,
+      "name": "300/3000",
+      "slug": "300-3000"
+    },
+    {
+      "id": 23888,
+      "name": "400/4000",
+      "slug": "400-4000"
+    },
+    {
+      "id": 23889,
+      "name": "500/5000",
+      "slug": "500-5000"
+    },
+    {
+      "id": 23890,
+      "name": "600/6000",
+      "slug": "600-6000"
+    },
+    {
+      "id": 23891,
+      "name": "700/7000",
+      "slug": "700-7000"
+    },
+    {
+      "id": 23892,
+      "name": "8000",
+      "slug": "8000"
+    },
+    {
+      "id": 23893,
+      "name": "900",
+      "slug": "900"
+    },
+    {
+      "id": 23894,
+      "name": "T-4",
+      "slug": "t-4"
+    },
+    {
+      "id": 27169,
+      "name": "3C",
+      "slug": "3c"
+    },
+    {
+      "id": 27170,
+      "name": "4C",
+      "slug": "4c"
+    },
+    {
+      "id": 27171,
+      "name": "5C",
+      "slug": "5c"
+    },
+    {
+      "id": 27172,
+      "name": "6C",
+      "slug": "6c"
+    },
+    {
+      "id": 27173,
+      "name": "7C",
+      "slug": "7c"
+    },
+    {
+      "id": 27174,
+      "name": "345",
+      "slug": "345"
+    },
+    {
+      "id": 27175,
+      "name": "338",
+      "slug": "338"
+    },
+    {
+      "id": 27176,
+      "name": "Drawworks Trailer",
+      "slug": "drawworks-trailer"
+    },
+    {
+      "id": 27177,
+      "name": "Equipment Trailer",
+      "slug": "equipment-trailer"
+    },
+    {
+      "id": 27376,
+      "name": "Barco Pump Co.",
+      "slug": "barco-pump-co"
+    },
+    {
+      "id": 31382,
+      "name": "ROMARCO",
+      "slug": "romarco"
+    },
+    {
+      "id": 33561,
+      "name": "Norcoast",
+      "slug": "norcoast"
+    },
+    {
+      "id": 34130,
+      "name": "BEARCO",
+      "slug": "bearco"
+    },
+    {
+      "id": 34275,
+      "name": "RCO",
+      "slug": "rco"
+    },
+    {
+      "id": 34582,
+      "name": "SE-F Factory (2T)",
+      "slug": "se-f-factory-2t"
+    },
+    {
+      "id": 34583,
+      "name": "SEF-F Factory (4T)",
+      "slug": "sef-f-factory-4t"
+    },
+    {
+      "id": 34584,
+      "name": "SE-RS Factory (4T)",
+      "slug": "se-rs-factory-4t"
+    },
+    {
+      "id": 34585,
+      "name": "SM-RS Factory (4T)",
+      "slug": "sm-rs-factory-4t"
+    },
+    {
+      "id": 34586,
+      "name": "ST-R Racing (2T)",
+      "slug": "st-r-racing-2t"
+    },
+    {
+      "id": 37170,
+      "name": "SEF-F 250 Factory",
+      "slug": "sef-f-250-factory"
+    },
+    {
+      "id": 37171,
+      "name": "SEF-F 300 Factory",
+      "slug": "sef-f-300-factory"
+    },
+    {
+      "id": 37172,
+      "name": "SEF-F 450 Factory",
+      "slug": "sef-f-450-factory"
+    },
+    {
+      "id": 37173,
+      "name": "SEF-F 500 Factory",
+      "slug": "sef-f-500-factory"
+    },
+    {
+      "id": 37174,
+      "name": "SE-F 125 Factory",
+      "slug": "se-f-125-factory"
+    },
+    {
+      "id": 37175,
+      "name": "SE-F 250 Factory",
+      "slug": "se-f-250-factory"
+    },
+    {
+      "id": 37176,
+      "name": "SE-F 300 Factory",
+      "slug": "se-f-300-factory"
+    },
+    {
+      "id": 37177,
+      "name": "ST-F 125 Factory",
+      "slug": "st-f-125-factory"
+    },
+    {
+      "id": 37178,
+      "name": "ST-F 250 Factory",
+      "slug": "st-f-250-factory"
+    },
+    {
+      "id": 37179,
+      "name": "ST-F 300 Factory",
+      "slug": "st-f-300-factory"
+    },
+    {
+      "id": 37984,
+      "name": "SCF-F 90 Factory",
+      "slug": "scf-f-90-factory"
+    },
+    {
+      "id": 38363,
+      "name": "ST-F 250",
+      "slug": "st-f-250"
+    },
+    {
+      "id": 38364,
+      "name": "SE-F 250",
+      "slug": "se-f-250"
+    },
+    {
+      "id": 38365,
+      "name": "SE-F 300",
+      "slug": "se-f-300"
+    }
+  ]
+}

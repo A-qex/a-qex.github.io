@@ -1,0 +1,68 @@
+{
+  "id": 10651,
+  "name": "WICKED",
+  "slug": "wicked",
+  "logo": "logos/wicked.svg",
+  "models": [
+    {
+      "id": 8307,
+      "name": "Wicked Custom Cycles",
+      "slug": "wicked-custom-cycles"
+    },
+    {
+      "id": 8308,
+      "name": "Wicked Sick Designs Manufacturing T-Town Chopz Inc.",
+      "slug": "wicked-sick-designs-manufacturing-t-town-chopz-inc"
+    },
+    {
+      "id": 8309,
+      "name": "Wicked Sickles LLC",
+      "slug": "wicked-sickles-llc"
+    },
+    {
+      "id": 9265,
+      "name": "Wicked Choppers Corporation",
+      "slug": "wicked-choppers-corporation"
+    },
+    {
+      "id": 11518,
+      "name": "Shady Lady",
+      "slug": "shady-lady"
+    },
+    {
+      "id": 11519,
+      "name": "Gun Slinger",
+      "slug": "gun-slinger"
+    },
+    {
+      "id": 11520,
+      "name": "Vixen",
+      "slug": "vixen"
+    },
+    {
+      "id": 11521,
+      "name": "Black Mariah",
+      "slug": "black-mariah"
+    },
+    {
+      "id": 19520,
+      "name": "Wicked Cool Motorcycles",
+      "slug": "wicked-cool-motorcycles"
+    },
+    {
+      "id": 20625,
+      "name": "Wicked Enterprises",
+      "slug": "wicked-enterprises"
+    },
+    {
+      "id": 21262,
+      "name": "WICKED DESIGNS LLC",
+      "slug": "wicked-designs-llc"
+    },
+    {
+      "id": 28011,
+      "name": "Wicked",
+      "slug": "wicked"
+    }
+  ]
+}

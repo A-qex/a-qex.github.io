@@ -1,0 +1,13 @@
+{
+  "id": 7799,
+  "name": "TRAILER-PRO INC",
+  "slug": "trailer-pro-inc",
+  "logo": "logos/trailer-pro-inc.svg",
+  "models": [
+    {
+      "id": 20954,
+      "name": "Trailer-Pro Inc Trailer",
+      "slug": "trailer-pro-inc-trailer"
+    }
+  ]
+}

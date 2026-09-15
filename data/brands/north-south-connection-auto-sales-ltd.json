@@ -1,0 +1,13 @@
+{
+  "id": 7735,
+  "name": "NORTH SOUTH CONNECTION AUTO SALES LTD",
+  "slug": "north-south-connection-auto-sales-ltd",
+  "logo": "logos/north-south-connection-auto-sales-ltd.svg",
+  "models": [
+    {
+      "id": 20783,
+      "name": "North South Connection Auto Sales Ltd Trailer",
+      "slug": "north-south-connection-auto-sales-ltd-trailer"
+    }
+  ]
+}

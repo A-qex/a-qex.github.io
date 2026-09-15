@@ -1,0 +1,13 @@
+{
+  "id": 1491,
+  "name": "DIXIE WELDING",
+  "slug": "dixie-welding",
+  "logo": "logos/dixie-welding.svg",
+  "models": [
+    {
+      "id": 4861,
+      "name": "Dixie Welding",
+      "slug": "dixie-welding"
+    }
+  ]
+}

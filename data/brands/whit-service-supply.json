@@ -1,0 +1,13 @@
+{
+  "id": 3800,
+  "name": "WHIT SERVICE & SUPPLY",
+  "slug": "whit-service-supply",
+  "logo": "logos/whit-service-supply.svg",
+  "models": [
+    {
+      "id": 8302,
+      "name": "Whit Service & Supply, Inc.",
+      "slug": "whit-service-supply-inc"
+    }
+  ]
+}

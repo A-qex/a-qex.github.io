@@ -1,0 +1,18 @@
+{
+  "id": 5154,
+  "name": "CORBIN MOTORS",
+  "slug": "corbin-motors",
+  "logo": "logos/corbin-motors.svg",
+  "models": [
+    {
+      "id": 12921,
+      "name": "Merlin",
+      "slug": "merlin"
+    },
+    {
+      "id": 19747,
+      "name": "Sparrow",
+      "slug": "sparrow"
+    }
+  ]
+}

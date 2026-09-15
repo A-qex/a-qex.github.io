@@ -1,0 +1,93 @@
+{
+  "id": 13388,
+  "name": "RMS",
+  "slug": "rms",
+  "logo": "logos/rms.svg",
+  "models": [
+    {
+      "id": 4467,
+      "name": "Storms Welding",
+      "slug": "storms-welding"
+    },
+    {
+      "id": 5235,
+      "name": "Bazooka Farmstar Trailers",
+      "slug": "bazooka-farmstar-trailers"
+    },
+    {
+      "id": 6057,
+      "name": "Hay Seed Farms LLC",
+      "slug": "hay-seed-farms-llc"
+    },
+    {
+      "id": 12846,
+      "name": "Armstrong Trailers",
+      "slug": "armstrong-trailers"
+    },
+    {
+      "id": 15805,
+      "name": "Cumberland Farms",
+      "slug": "cumberland-farms"
+    },
+    {
+      "id": 16290,
+      "name": "Morris Farms",
+      "slug": "morris-farms"
+    },
+    {
+      "id": 17976,
+      "name": "ARMSTRONG TRAILER MANUFACTURING CO., INC.",
+      "slug": "armstrong-trailer-manufacturing-co-inc"
+    },
+    {
+      "id": 18879,
+      "name": "HYDRA PLATFORMS MFG. INC",
+      "slug": "hydra-platforms-mfg-inc"
+    },
+    {
+      "id": 20755,
+      "name": "Armstrong Trailer Products, Inc.",
+      "slug": "armstrong-trailer-products-inc"
+    },
+    {
+      "id": 21507,
+      "name": "R & R FARMS, MFG",
+      "slug": "r-r-farms-mfg"
+    },
+    {
+      "id": 23139,
+      "name": "C & S Farms",
+      "slug": "c-s-farms"
+    },
+    {
+      "id": 23799,
+      "name": "Dyreng Farms",
+      "slug": "dyreng-farms"
+    },
+    {
+      "id": 28821,
+      "name": "RMS TRAILERS",
+      "slug": "rms-trailers"
+    },
+    {
+      "id": 31156,
+      "name": "Steel Platform",
+      "slug": "steel-platform"
+    },
+    {
+      "id": 31157,
+      "name": "Combo Steel / Alum Platform",
+      "slug": "combo-steel-alum-platform"
+    },
+    {
+      "id": 31158,
+      "name": "Aluminum Platform",
+      "slug": "aluminum-platform"
+    },
+    {
+      "id": 35453,
+      "name": "RMS",
+      "slug": "rms"
+    }
+  ]
+}

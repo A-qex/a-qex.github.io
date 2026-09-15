@@ -1,0 +1,13 @@
+{
+  "id": 3005,
+  "name": "SPEARMAN MANUFACTURING",
+  "slug": "spearman-manufacturing",
+  "logo": "logos/spearman-manufacturing.svg",
+  "models": [
+    {
+      "id": 7017,
+      "name": "Spearman Manufacturing",
+      "slug": "spearman-manufacturing"
+    }
+  ]
+}

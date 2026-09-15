@@ -1,0 +1,13 @@
+{
+  "id": 11922,
+  "name": "TORO DESIGN AND MANUFACTURING LLC",
+  "slug": "toro-design-and-manufacturing-llc",
+  "logo": "logos/toro-design-and-manufacturing-llc.svg",
+  "models": [
+    {
+      "id": 30773,
+      "name": "VelociWrapper",
+      "slug": "velociwrapper"
+    }
+  ]
+}

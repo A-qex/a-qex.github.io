@@ -1,0 +1,13 @@
+{
+  "id": 8897,
+  "name": "WESCO TRAILER SALES",
+  "slug": "wesco-trailer-sales",
+  "logo": "logos/wesco-trailer-sales.svg",
+  "models": [
+    {
+      "id": 23004,
+      "name": "Wesco Trailer Sales",
+      "slug": "wesco-trailer-sales"
+    }
+  ]
+}

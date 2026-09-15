@@ -1,0 +1,13 @@
+{
+  "id": 1100,
+  "name": "BURKE ENTERPRISES",
+  "slug": "burke-enterprises",
+  "logo": "logos/burke-enterprises.svg",
+  "models": [
+    {
+      "id": 4390,
+      "name": "Burke Enterprises",
+      "slug": "burke-enterprises"
+    }
+  ]
+}

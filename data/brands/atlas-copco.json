@@ -1,0 +1,18 @@
+{
+  "id": 7426,
+  "name": "ATLAS COPCO",
+  "slug": "atlas-copco",
+  "logo": "logos/atlas-copco.svg",
+  "models": [
+    {
+      "id": 19813,
+      "name": "Atlas Copco Compressors Inc",
+      "slug": "atlas-copco-compressors-inc"
+    },
+    {
+      "id": 23800,
+      "name": "Atlas Copco",
+      "slug": "atlas-copco"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4511,
+  "name": "YUBA TRAILER",
+  "slug": "yuba-trailer",
+  "logo": "logos/yuba-trailer.svg",
+  "models": [
+    {
+      "id": 9492,
+      "name": "Yuba Trailer Inc.",
+      "slug": "yuba-trailer-inc"
+    }
+  ]
+}

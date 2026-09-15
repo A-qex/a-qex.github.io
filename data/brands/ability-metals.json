@@ -1,0 +1,13 @@
+{
+  "id": 622,
+  "name": "ABILITY METALS",
+  "slug": "ability-metals",
+  "logo": "logos/ability-metals.svg",
+  "models": [
+    {
+      "id": 3782,
+      "name": "Ability Metals",
+      "slug": "ability-metals"
+    }
+  ]
+}

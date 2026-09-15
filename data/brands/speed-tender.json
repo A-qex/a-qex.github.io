@@ -1,0 +1,13 @@
+{
+  "id": 13851,
+  "name": "SPEED TENDER",
+  "slug": "speed-tender",
+  "logo": "logos/speed-tender.svg",
+  "models": [
+    {
+      "id": 37194,
+      "name": "Speed Tender",
+      "slug": "speed-tender"
+    }
+  ]
+}

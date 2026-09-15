@@ -1,0 +1,13 @@
+{
+  "id": 10920,
+  "name": "CYLTEX",
+  "slug": "cyltex",
+  "logo": "logos/cyltex.svg",
+  "models": [
+    {
+      "id": 28594,
+      "name": "CYLTEX",
+      "slug": "cyltex"
+    }
+  ]
+}

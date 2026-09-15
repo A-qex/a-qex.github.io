@@ -1,0 +1,13 @@
+{
+  "id": 7916,
+  "name": "COCHISE CUSTOM CYCLES",
+  "slug": "cochise-custom-cycles",
+  "logo": "logos/cochise-custom-cycles.svg",
+  "models": [
+    {
+      "id": 21185,
+      "name": "Cochise Custom Cycles",
+      "slug": "cochise-custom-cycles"
+    }
+  ]
+}

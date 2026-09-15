@@ -1,0 +1,13 @@
+{
+  "id": 13772,
+  "name": "YACHT CLUB",
+  "slug": "yacht-club",
+  "logo": "logos/yacht-club.svg",
+  "models": [
+    {
+      "id": 36897,
+      "name": "Yacht Club",
+      "slug": "yacht-club"
+    }
+  ]
+}

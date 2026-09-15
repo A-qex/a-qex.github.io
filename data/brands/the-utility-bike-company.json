@@ -1,0 +1,18 @@
+{
+  "id": 13646,
+  "name": "THE UTILITY BIKE COMPANY",
+  "slug": "the-utility-bike-company",
+  "logo": "logos/the-utility-bike-company.svg",
+  "models": [
+    {
+      "id": 36424,
+      "name": "2X2 Adventure",
+      "slug": "2x2-adventure"
+    },
+    {
+      "id": 36425,
+      "name": "2x2 Work",
+      "slug": "2x2-work"
+    }
+  ]
+}

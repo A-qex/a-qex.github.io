@@ -1,0 +1,13 @@
+{
+  "id": 7554,
+  "name": "DANZER INDUSTRIES, INC",
+  "slug": "danzer-industries-inc",
+  "logo": "logos/danzer-industries-inc.svg",
+  "models": [
+    {
+      "id": 20458,
+      "name": "Danzer Industries, Inc Trailer",
+      "slug": "danzer-industries-inc-trailer"
+    }
+  ]
+}

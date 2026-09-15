@@ -1,0 +1,13 @@
+{
+  "id": 10119,
+  "name": "PRO-TAINER",
+  "slug": "pro-tainer",
+  "logo": "logos/pro-tainer.svg",
+  "models": [
+    {
+      "id": 26154,
+      "name": "Pro-Tainer",
+      "slug": "pro-tainer"
+    }
+  ]
+}

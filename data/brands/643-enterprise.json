@@ -1,0 +1,13 @@
+{
+  "id": 12345,
+  "name": "643 ENTERPRISE",
+  "slug": "643-enterprise",
+  "logo": "logos/643-enterprise.svg",
+  "models": [
+    {
+      "id": 32229,
+      "name": "643 ENTERPRISE",
+      "slug": "643-enterprise"
+    }
+  ]
+}

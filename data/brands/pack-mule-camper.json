@@ -1,0 +1,13 @@
+{
+  "id": 5591,
+  "name": "PACK MULE CAMPER",
+  "slug": "pack-mule-camper",
+  "logo": "logos/pack-mule-camper.svg",
+  "models": [
+    {
+      "id": 14490,
+      "name": "Pack Mule Camper",
+      "slug": "pack-mule-camper"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3648,
+  "name": "UNITED EXPRESSLINE",
+  "slug": "united-expressline",
+  "logo": "logos/united-expressline.svg",
+  "models": [
+    {
+      "id": 8032,
+      "name": "United Expressline",
+      "slug": "united-expressline"
+    }
+  ]
+}

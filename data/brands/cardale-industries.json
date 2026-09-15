@@ -1,0 +1,13 @@
+{
+  "id": 866,
+  "name": "CARDALE INDUSTRIES",
+  "slug": "cardale-industries",
+  "logo": "logos/cardale-industries.svg",
+  "models": [
+    {
+      "id": 4049,
+      "name": "Cardale Industries",
+      "slug": "cardale-industries"
+    }
+  ]
+}

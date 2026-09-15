@@ -1,0 +1,18 @@
+{
+  "id": 1120,
+  "name": "NOGAS ELECTRIC SCOOTER CO",
+  "slug": "nogas-electric-scooter-co",
+  "logo": "logos/nogas-electric-scooter-co.svg",
+  "models": [
+    {
+      "id": 4411,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 6167,
+      "name": "Luxury",
+      "slug": "luxury"
+    }
+  ]
+}

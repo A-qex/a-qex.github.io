@@ -1,0 +1,13 @@
+{
+  "id": 8909,
+  "name": "T&R'S USED CARS",
+  "slug": "t-r-s-used-cars",
+  "logo": "logos/t-r-s-used-cars.svg",
+  "models": [
+    {
+      "id": 23018,
+      "name": "T&R's Used Cars",
+      "slug": "t-r-s-used-cars"
+    }
+  ]
+}

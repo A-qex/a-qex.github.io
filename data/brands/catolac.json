@@ -1,0 +1,13 @@
+{
+  "id": 5071,
+  "name": "CATOLAC",
+  "slug": "catolac",
+  "logo": "logos/catolac.svg",
+  "models": [
+    {
+      "id": 12517,
+      "name": "Catolac",
+      "slug": "catolac"
+    }
+  ]
+}

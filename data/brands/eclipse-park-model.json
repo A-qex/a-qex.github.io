@@ -1,0 +1,13 @@
+{
+  "id": 11209,
+  "name": "ECLIPSE PARK MODEL",
+  "slug": "eclipse-park-model",
+  "logo": "logos/eclipse-park-model.svg",
+  "models": [
+    {
+      "id": 29209,
+      "name": "ECLIPSE PARK MODEL",
+      "slug": "eclipse-park-model"
+    }
+  ]
+}

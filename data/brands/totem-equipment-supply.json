@@ -1,0 +1,13 @@
+{
+  "id": 3713,
+  "name": "TOTEM EQUIPMENT & SUPPLY",
+  "slug": "totem-equipment-supply",
+  "logo": "logos/totem-equipment-supply.svg",
+  "models": [
+    {
+      "id": 8153,
+      "name": "Totem Equipment & Supply",
+      "slug": "totem-equipment-supply"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5878,
+  "name": "PLUNKETT",
+  "slug": "plunkett",
+  "logo": "logos/plunkett.svg",
+  "models": [
+    {
+      "id": 15322,
+      "name": "Plunkett Trailer",
+      "slug": "plunkett-trailer"
+    }
+  ]
+}

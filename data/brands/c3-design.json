@@ -1,0 +1,13 @@
+{
+  "id": 4955,
+  "name": "C3 DESIGN",
+  "slug": "c3-design",
+  "logo": "logos/c3-design.svg",
+  "models": [
+    {
+      "id": 12089,
+      "name": "C3 Design",
+      "slug": "c3-design"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5805,
+  "name": "BROUGHAM BRIDGER",
+  "slug": "brougham-bridger",
+  "logo": "logos/brougham-bridger.svg",
+  "models": [
+    {
+      "id": 15190,
+      "name": "BROUGHAM BRIDGER TRAILER",
+      "slug": "brougham-bridger-trailer"
+    }
+  ]
+}

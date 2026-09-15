@@ -1,0 +1,13 @@
+{
+  "id": 4812,
+  "name": "EMPIRE CARGO TRAILERS",
+  "slug": "empire-cargo-trailers",
+  "logo": "logos/empire-cargo-trailers.svg",
+  "models": [
+    {
+      "id": 10599,
+      "name": "Empire Cargo Trailers",
+      "slug": "empire-cargo-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9014,
+  "name": "THE CANOPY MAN",
+  "slug": "the-canopy-man",
+  "logo": "logos/the-canopy-man.svg",
+  "models": [
+    {
+      "id": 23142,
+      "name": "The Canopy Man",
+      "slug": "the-canopy-man"
+    }
+  ]
+}

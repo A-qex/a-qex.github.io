@@ -1,0 +1,43 @@
+{
+  "id": 11873,
+  "name": "RAD RYDZ",
+  "slug": "rad-rydz",
+  "logo": "logos/rad-rydz.svg",
+  "models": [
+    {
+      "id": 30637,
+      "name": "EZGO",
+      "slug": "ezgo"
+    },
+    {
+      "id": 30638,
+      "name": "Club Car",
+      "slug": "club-car"
+    },
+    {
+      "id": 30639,
+      "name": "Yamaha",
+      "slug": "yamaha"
+    },
+    {
+      "id": 30640,
+      "name": "Navitas",
+      "slug": "navitas"
+    },
+    {
+      "id": 31166,
+      "name": "Alpha",
+      "slug": "alpha"
+    },
+    {
+      "id": 33125,
+      "name": "Evolution",
+      "slug": "evolution"
+    },
+    {
+      "id": 34716,
+      "name": "Atlas",
+      "slug": "atlas"
+    }
+  ]
+}

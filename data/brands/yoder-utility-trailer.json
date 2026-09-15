@@ -1,0 +1,13 @@
+{
+  "id": 4505,
+  "name": "YODER UTILITY TRAILER",
+  "slug": "yoder-utility-trailer",
+  "logo": "logos/yoder-utility-trailer.svg",
+  "models": [
+    {
+      "id": 9469,
+      "name": "Yoder Utility Trailer",
+      "slug": "yoder-utility-trailer"
+    }
+  ]
+}

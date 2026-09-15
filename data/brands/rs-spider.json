@@ -1,0 +1,18 @@
+{
+  "id": 6263,
+  "name": "RS SPIDER",
+  "slug": "rs-spider",
+  "logo": "logos/rs-spider.svg",
+  "models": [
+    {
+      "id": 17374,
+      "name": "Sport Spider",
+      "slug": "sport-spider"
+    },
+    {
+      "id": 17375,
+      "name": "E",
+      "slug": "e"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 784,
+  "name": "ADAMS MFG",
+  "slug": "adams-mfg",
+  "logo": "logos/adams-mfg.svg",
+  "models": [
+    {
+      "id": 3951,
+      "name": "Adams MFG",
+      "slug": "adams-mfg"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9891,
+  "name": "ROSENBAUER SOUTH DAKOTA",
+  "slug": "rosenbauer-south-dakota",
+  "logo": "logos/rosenbauer-south-dakota.svg",
+  "models": [
+    {
+      "id": 25420,
+      "name": "Rosenbauer South Dakota",
+      "slug": "rosenbauer-south-dakota"
+    }
+  ]
+}

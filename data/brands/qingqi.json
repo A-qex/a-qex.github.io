@@ -1,0 +1,43 @@
+{
+  "id": 2696,
+  "name": "QINGQI",
+  "slug": "qingqi",
+  "logo": "logos/qingqi.svg",
+  "models": [
+    {
+      "id": 5374,
+      "name": "Qingqi",
+      "slug": "qingqi"
+    },
+    {
+      "id": 5924,
+      "name": "Zap Trio",
+      "slug": "zap-trio"
+    },
+    {
+      "id": 6602,
+      "name": "ZAP Xebra T",
+      "slug": "zap-xebra-t"
+    },
+    {
+      "id": 6603,
+      "name": "ZAP Xebra S",
+      "slug": "zap-xebra-s"
+    },
+    {
+      "id": 6604,
+      "name": "ZAP Electric",
+      "slug": "zap-electric"
+    },
+    {
+      "id": 6622,
+      "name": "Qingqi Group Ningbo Rhon Motorcycle",
+      "slug": "qingqi-group-ningbo-rhon-motorcycle"
+    },
+    {
+      "id": 6672,
+      "name": "Dalong",
+      "slug": "dalong"
+    }
+  ]
+}

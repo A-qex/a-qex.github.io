@@ -1,0 +1,38 @@
+{
+  "id": 1228,
+  "name": "DIVERSIFIED",
+  "slug": "diversified",
+  "logo": "logos/diversified.svg",
+  "models": [
+    {
+      "id": 4550,
+      "name": "Diversified",
+      "slug": "diversified"
+    },
+    {
+      "id": 6656,
+      "name": "Phillips Diversified Manufacturing",
+      "slug": "phillips-diversified-manufacturing"
+    },
+    {
+      "id": 9729,
+      "name": "Diversified Products LLC",
+      "slug": "diversified-products-llc"
+    },
+    {
+      "id": 18114,
+      "name": "DIVERSIFIED TRUCK & TRAILER, INC",
+      "slug": "diversified-truck-trailer-inc"
+    },
+    {
+      "id": 21654,
+      "name": "Diversified Service",
+      "slug": "diversified-service"
+    },
+    {
+      "id": 28447,
+      "name": "Diversified Storage Systems",
+      "slug": "diversified-storage-systems"
+    }
+  ]
+}

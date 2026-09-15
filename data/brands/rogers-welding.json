@@ -1,0 +1,13 @@
+{
+  "id": 13119,
+  "name": "ROGERS WELDING",
+  "slug": "rogers-welding",
+  "logo": "logos/rogers-welding.svg",
+  "models": [
+    {
+      "id": 34769,
+      "name": "ROGERS WELDING",
+      "slug": "rogers-welding"
+    }
+  ]
+}

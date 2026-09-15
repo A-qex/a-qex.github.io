@@ -1,0 +1,13 @@
+{
+  "id": 3538,
+  "name": "WANTED CHOPPERS",
+  "slug": "wanted-choppers",
+  "logo": "logos/wanted-choppers.svg",
+  "models": [
+    {
+      "id": 7881,
+      "name": "Wanted Choppers Inc.",
+      "slug": "wanted-choppers-inc"
+    }
+  ]
+}

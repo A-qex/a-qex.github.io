@@ -1,0 +1,13 @@
+{
+  "id": 11997,
+  "name": "ROVE LITE",
+  "slug": "rove-lite",
+  "logo": "logos/rove-lite.svg",
+  "models": [
+    {
+      "id": 31108,
+      "name": "Rove Lite",
+      "slug": "rove-lite"
+    }
+  ]
+}

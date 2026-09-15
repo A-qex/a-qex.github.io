@@ -1,0 +1,33 @@
+{
+  "id": 9811,
+  "name": "SOUTH WALTON",
+  "slug": "south-walton",
+  "logo": "logos/south-walton.svg",
+  "models": [
+    {
+      "id": 25186,
+      "name": "Revo",
+      "slug": "revo"
+    },
+    {
+      "id": 26654,
+      "name": "Genesis",
+      "slug": "genesis"
+    },
+    {
+      "id": 26657,
+      "name": "Alpha",
+      "slug": "alpha"
+    },
+    {
+      "id": 26660,
+      "name": "Omega",
+      "slug": "omega"
+    },
+    {
+      "id": 29534,
+      "name": "Tronic",
+      "slug": "tronic"
+    }
+  ]
+}

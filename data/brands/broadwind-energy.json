@@ -1,0 +1,13 @@
+{
+  "id": 10043,
+  "name": "BROADWIND ENERGY",
+  "slug": "broadwind-energy",
+  "logo": "logos/broadwind-energy.svg",
+  "models": [
+    {
+      "id": 25932,
+      "name": "Broadwind Energy",
+      "slug": "broadwind-energy"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 10981,
+  "name": "DRAGONFLY",
+  "slug": "dragonfly",
+  "logo": "logos/dragonfly.svg",
+  "models": [
+    {
+      "id": 28738,
+      "name": "Single, Right Drive",
+      "slug": "single-right-drive"
+    },
+    {
+      "id": 28739,
+      "name": "Dual, Right Drive",
+      "slug": "dual-right-drive"
+    },
+    {
+      "id": 28761,
+      "name": "Single, Left Drive",
+      "slug": "single-left-drive"
+    },
+    {
+      "id": 28763,
+      "name": "Single, Center Drive",
+      "slug": "single-center-drive"
+    },
+    {
+      "id": 28765,
+      "name": "Dual, Left Drive",
+      "slug": "dual-left-drive"
+    },
+    {
+      "id": 28767,
+      "name": "Dual, Center Drive",
+      "slug": "dual-center-drive"
+    },
+    {
+      "id": 31536,
+      "name": "ICE-1",
+      "slug": "ice-1"
+    },
+    {
+      "id": 31537,
+      "name": "Firefly",
+      "slug": "firefly"
+    },
+    {
+      "id": 36069,
+      "name": "Dragonfly Trailers",
+      "slug": "dragonfly-trailers"
+    }
+  ]
+}

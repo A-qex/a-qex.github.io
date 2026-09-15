@@ -1,0 +1,63 @@
+{
+  "id": 10927,
+  "name": "SEAGRAVE",
+  "slug": "seagrave",
+  "logo": "logos/seagrave.svg",
+  "models": [
+    {
+      "id": 28601,
+      "name": "Highway Maintenance",
+      "slug": "highway-maintenance"
+    },
+    {
+      "id": 28603,
+      "name": "Construction",
+      "slug": "construction"
+    },
+    {
+      "id": 28605,
+      "name": "Crane Carrier",
+      "slug": "crane-carrier"
+    },
+    {
+      "id": 28607,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 28609,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 28611,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 28613,
+      "name": "Truck Tractor",
+      "slug": "truck-tractor"
+    },
+    {
+      "id": 28615,
+      "name": "Chassis Only",
+      "slug": "chassis-only"
+    },
+    {
+      "id": 28617,
+      "name": "Refuse",
+      "slug": "refuse"
+    },
+    {
+      "id": 31891,
+      "name": "Ladder",
+      "slug": "ladder"
+    },
+    {
+      "id": 31894,
+      "name": "Glider",
+      "slug": "glider"
+    }
+  ]
+}

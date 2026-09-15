@@ -1,0 +1,13 @@
+{
+  "id": 831,
+  "name": "ANTRIM METALWORKING & REPAIR",
+  "slug": "antrim-metalworking-repair",
+  "logo": "logos/antrim-metalworking-repair.svg",
+  "models": [
+    {
+      "id": 4003,
+      "name": "Antrim Metalworking & Repair",
+      "slug": "antrim-metalworking-repair"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 11658,
+  "name": "RRR",
+  "slug": "rrr",
+  "logo": "logos/rrr.svg",
+  "models": [
+    {
+      "id": 30189,
+      "name": "RRR",
+      "slug": "rrr"
+    },
+    {
+      "id": 34706,
+      "name": "RRR",
+      "slug": "rrr"
+    }
+  ]
+}

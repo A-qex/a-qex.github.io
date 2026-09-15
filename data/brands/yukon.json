@@ -1,0 +1,18 @@
+{
+  "id": 11114,
+  "name": "YUKON",
+  "slug": "yukon",
+  "logo": "logos/yukon.svg",
+  "models": [
+    {
+      "id": 23397,
+      "name": "Yukon Marine Corp.",
+      "slug": "yukon-marine-corp"
+    },
+    {
+      "id": 28948,
+      "name": "Yukon",
+      "slug": "yukon"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": 9698,
+  "name": "DENNIS",
+  "slug": "dennis",
+  "logo": "logos/dennis.svg",
+  "models": [
+    {
+      "id": 3933,
+      "name": "Dennis Boggs Welding Works",
+      "slug": "dennis-boggs-welding-works"
+    },
+    {
+      "id": 20367,
+      "name": "Enviro 500",
+      "slug": "enviro-500"
+    },
+    {
+      "id": 24767,
+      "name": "Elite",
+      "slug": "elite"
+    },
+    {
+      "id": 24769,
+      "name": "Elite NAS1",
+      "slug": "elite-nas1"
+    },
+    {
+      "id": 26891,
+      "name": "Enviro 200",
+      "slug": "enviro-200"
+    },
+    {
+      "id": 26892,
+      "name": "Enviro 400",
+      "slug": "enviro-400"
+    },
+    {
+      "id": 26893,
+      "name": "Enviro 500 Superlo",
+      "slug": "enviro-500-superlo"
+    },
+    {
+      "id": 26894,
+      "name": "Enviro 500 EV",
+      "slug": "enviro-500-ev"
+    },
+    {
+      "id": 26895,
+      "name": "Enviro 500 Superlo EV",
+      "slug": "enviro-500-superlo-ev"
+    },
+    {
+      "id": 34085,
+      "name": "Elite",
+      "slug": "elite"
+    },
+    {
+      "id": 34086,
+      "name": "Proview",
+      "slug": "proview"
+    }
+  ]
+}

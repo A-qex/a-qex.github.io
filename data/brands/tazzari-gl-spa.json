@@ -1,0 +1,13 @@
+{
+  "id": 3346,
+  "name": "TAZZARI GL SPA",
+  "slug": "tazzari-gl-spa",
+  "logo": "logos/tazzari-gl-spa.svg",
+  "models": [
+    {
+      "id": 7537,
+      "name": "Zero",
+      "slug": "zero"
+    }
+  ]
+}

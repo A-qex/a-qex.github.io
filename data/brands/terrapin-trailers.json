@@ -1,0 +1,13 @@
+{
+  "id": 12457,
+  "name": "TERRAPIN TRAILERS",
+  "slug": "terrapin-trailers",
+  "logo": "logos/terrapin-trailers.svg",
+  "models": [
+    {
+      "id": 32446,
+      "name": "TERRAPIN TRAILERS",
+      "slug": "terrapin-trailers"
+    }
+  ]
+}

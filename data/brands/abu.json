@@ -1,0 +1,113 @@
+{
+  "id": 6141,
+  "name": "ABU",
+  "slug": "abu",
+  "logo": "logos/abu.svg",
+  "models": [
+    {
+      "id": 2883,
+      "name": "RTS Wide Front Door",
+      "slug": "rts-wide-front-door"
+    },
+    {
+      "id": 2884,
+      "name": "RTS Narrow Front Door",
+      "slug": "rts-narrow-front-door"
+    },
+    {
+      "id": 2885,
+      "name": "RTS Low Floor",
+      "slug": "rts-low-floor"
+    },
+    {
+      "id": 6173,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 6174,
+      "name": "Classic Articulated",
+      "slug": "classic-articulated"
+    },
+    {
+      "id": 6175,
+      "name": "Low Floor",
+      "slug": "low-floor"
+    },
+    {
+      "id": 6176,
+      "name": "LFS Articulated",
+      "slug": "lfs-articulated"
+    },
+    {
+      "id": 6347,
+      "name": "Vistabule",
+      "slug": "vistabule"
+    },
+    {
+      "id": 9763,
+      "name": "T806",
+      "slug": "t806"
+    },
+    {
+      "id": 9764,
+      "name": "T802",
+      "slug": "t802"
+    },
+    {
+      "id": 9765,
+      "name": "T706",
+      "slug": "t706"
+    },
+    {
+      "id": 9766,
+      "name": "T702",
+      "slug": "t702"
+    },
+    {
+      "id": 9767,
+      "name": "T602",
+      "slug": "t602"
+    },
+    {
+      "id": 9768,
+      "name": "T606",
+      "slug": "t606"
+    },
+    {
+      "id": 9769,
+      "name": "T8.502",
+      "slug": "t8-502"
+    },
+    {
+      "id": 9770,
+      "name": "Experimental Vehicle Under Development",
+      "slug": "experimental-vehicle-under-development"
+    },
+    {
+      "id": 9797,
+      "name": "LFS",
+      "slug": "lfs"
+    },
+    {
+      "id": 16268,
+      "name": "ABU Trailer",
+      "slug": "abu-trailer"
+    },
+    {
+      "id": 22554,
+      "name": "DuraBull Trailers",
+      "slug": "durabull-trailers"
+    },
+    {
+      "id": 22777,
+      "name": "Durabuilt",
+      "slug": "durabuilt"
+    },
+    {
+      "id": 29315,
+      "name": "LFS Artic",
+      "slug": "lfs-artic"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 5788,
+  "name": "COLT",
+  "slug": "colt",
+  "logo": "logos/colt.svg",
+  "models": [
+    {
+      "id": 19664,
+      "name": "Colt Trailer Mfg. Co.",
+      "slug": "colt-trailer-mfg-co"
+    },
+    {
+      "id": 33607,
+      "name": "Colt",
+      "slug": "colt"
+    }
+  ]
+}

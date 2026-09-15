@@ -1,0 +1,628 @@
+{
+  "id": 467,
+  "name": "CHEVROLET",
+  "slug": "chevrolet",
+  "logo": "logos/chevrolet.svg",
+  "models": [
+    {
+      "id": 1828,
+      "name": "Aveo",
+      "slug": "aveo"
+    },
+    {
+      "id": 1829,
+      "name": "Camaro",
+      "slug": "camaro"
+    },
+    {
+      "id": 1830,
+      "name": "Caprice Police Vehicle",
+      "slug": "caprice-police-vehicle"
+    },
+    {
+      "id": 1831,
+      "name": "Corvette",
+      "slug": "corvette"
+    },
+    {
+      "id": 1832,
+      "name": "Cruze",
+      "slug": "cruze"
+    },
+    {
+      "id": 1833,
+      "name": "Impala",
+      "slug": "impala"
+    },
+    {
+      "id": 1834,
+      "name": "Malibu",
+      "slug": "malibu"
+    },
+    {
+      "id": 1835,
+      "name": "Sonic",
+      "slug": "sonic"
+    },
+    {
+      "id": 1836,
+      "name": "Spark",
+      "slug": "spark"
+    },
+    {
+      "id": 1837,
+      "name": "SS",
+      "slug": "ss"
+    },
+    {
+      "id": 1838,
+      "name": "Volt",
+      "slug": "volt"
+    },
+    {
+      "id": 1846,
+      "name": "Captiva Sport",
+      "slug": "captiva-sport"
+    },
+    {
+      "id": 1847,
+      "name": "Equinox",
+      "slug": "equinox"
+    },
+    {
+      "id": 1848,
+      "name": "Express",
+      "slug": "express"
+    },
+    {
+      "id": 1849,
+      "name": "Orlando",
+      "slug": "orlando"
+    },
+    {
+      "id": 1850,
+      "name": "Silverado",
+      "slug": "silverado"
+    },
+    {
+      "id": 1851,
+      "name": "Suburban",
+      "slug": "suburban"
+    },
+    {
+      "id": 1852,
+      "name": "Tahoe",
+      "slug": "tahoe"
+    },
+    {
+      "id": 1853,
+      "name": "Traverse",
+      "slug": "traverse"
+    },
+    {
+      "id": 1854,
+      "name": "Tracker",
+      "slug": "tracker"
+    },
+    {
+      "id": 1921,
+      "name": "City Express",
+      "slug": "city-express"
+    },
+    {
+      "id": 3531,
+      "name": "Geo Prizm",
+      "slug": "geo-prizm"
+    },
+    {
+      "id": 3876,
+      "name": "Avalanche",
+      "slug": "avalanche"
+    },
+    {
+      "id": 4047,
+      "name": "Matiz",
+      "slug": "matiz"
+    },
+    {
+      "id": 4086,
+      "name": "Colorado",
+      "slug": "colorado"
+    },
+    {
+      "id": 4234,
+      "name": "Cobalt",
+      "slug": "cobalt"
+    },
+    {
+      "id": 4251,
+      "name": "Optra",
+      "slug": "optra"
+    },
+    {
+      "id": 4255,
+      "name": "Kalos",
+      "slug": "kalos"
+    },
+    {
+      "id": 4548,
+      "name": "Trailblazer",
+      "slug": "trailblazer"
+    },
+    {
+      "id": 4586,
+      "name": "HHR",
+      "slug": "hhr"
+    },
+    {
+      "id": 4588,
+      "name": "Uplander",
+      "slug": "uplander"
+    },
+    {
+      "id": 4687,
+      "name": "W4",
+      "slug": "w4"
+    },
+    {
+      "id": 4688,
+      "name": "W5",
+      "slug": "w5"
+    },
+    {
+      "id": 4773,
+      "name": "Monte Carlo",
+      "slug": "monte-carlo"
+    },
+    {
+      "id": 4889,
+      "name": "SSR",
+      "slug": "ssr"
+    },
+    {
+      "id": 4992,
+      "name": "Epica",
+      "slug": "epica"
+    },
+    {
+      "id": 8834,
+      "name": "Cavalier",
+      "slug": "cavalier"
+    },
+    {
+      "id": 8835,
+      "name": "U100",
+      "slug": "u100"
+    },
+    {
+      "id": 8881,
+      "name": "3 ton",
+      "slug": "3-ton"
+    },
+    {
+      "id": 8882,
+      "name": "Astro Van",
+      "slug": "astro-van"
+    },
+    {
+      "id": 8883,
+      "name": "Venture",
+      "slug": "venture"
+    },
+    {
+      "id": 9016,
+      "name": "B7",
+      "slug": "b7"
+    },
+    {
+      "id": 9064,
+      "name": "Lumina",
+      "slug": "lumina"
+    },
+    {
+      "id": 9088,
+      "name": "Alero",
+      "slug": "alero"
+    },
+    {
+      "id": 9115,
+      "name": "Caprice",
+      "slug": "caprice"
+    },
+    {
+      "id": 9116,
+      "name": "Corsica",
+      "slug": "corsica"
+    },
+    {
+      "id": 9117,
+      "name": "Beretta",
+      "slug": "beretta"
+    },
+    {
+      "id": 9139,
+      "name": "Hearse/Limo",
+      "slug": "hearse-limo"
+    },
+    {
+      "id": 10043,
+      "name": "Metro",
+      "slug": "metro"
+    },
+    {
+      "id": 10978,
+      "name": "GMT-400",
+      "slug": "gmt-400"
+    },
+    {
+      "id": 10979,
+      "name": "Military Truck",
+      "slug": "military-truck"
+    },
+    {
+      "id": 10983,
+      "name": "Forward Control",
+      "slug": "forward-control"
+    },
+    {
+      "id": 10988,
+      "name": "Trax",
+      "slug": "trax"
+    },
+    {
+      "id": 11483,
+      "name": "S-10 Pickup",
+      "slug": "s-10-pickup"
+    },
+    {
+      "id": 11489,
+      "name": "C/K Pickup",
+      "slug": "c-k-pickup"
+    },
+    {
+      "id": 11491,
+      "name": "P - Series",
+      "slug": "p-series"
+    },
+    {
+      "id": 11497,
+      "name": "Lumina APV",
+      "slug": "lumina-apv"
+    },
+    {
+      "id": 11502,
+      "name": "Blazer",
+      "slug": "blazer"
+    },
+    {
+      "id": 13634,
+      "name": "Impala Limited",
+      "slug": "impala-limited"
+    },
+    {
+      "id": 13672,
+      "name": "Bolt EV",
+      "slug": "bolt-ev"
+    },
+    {
+      "id": 13737,
+      "name": "3500HD",
+      "slug": "3500hd"
+    },
+    {
+      "id": 13738,
+      "name": "5500HD",
+      "slug": "5500hd"
+    },
+    {
+      "id": 13739,
+      "name": "3500/4500",
+      "slug": "3500-4500"
+    },
+    {
+      "id": 13740,
+      "name": "4500HD",
+      "slug": "4500hd"
+    },
+    {
+      "id": 13741,
+      "name": "4500XD",
+      "slug": "4500xd"
+    },
+    {
+      "id": 13742,
+      "name": "5500XD",
+      "slug": "5500xd"
+    },
+    {
+      "id": 14032,
+      "name": "T-Series",
+      "slug": "t-series"
+    },
+    {
+      "id": 14033,
+      "name": "C4",
+      "slug": "c4"
+    },
+    {
+      "id": 14034,
+      "name": "C5",
+      "slug": "c5"
+    },
+    {
+      "id": 14035,
+      "name": "C6",
+      "slug": "c6"
+    },
+    {
+      "id": 14036,
+      "name": "C7",
+      "slug": "c7"
+    },
+    {
+      "id": 14037,
+      "name": "C8",
+      "slug": "c8"
+    },
+    {
+      "id": 14040,
+      "name": "W7",
+      "slug": "w7"
+    },
+    {
+      "id": 14166,
+      "name": "Hearse/Limo Commercial Chassis",
+      "slug": "hearse-limo-commercial-chassis"
+    },
+    {
+      "id": 14206,
+      "name": "W3",
+      "slug": "w3"
+    },
+    {
+      "id": 14450,
+      "name": "W6",
+      "slug": "w6"
+    },
+    {
+      "id": 14451,
+      "name": "D7",
+      "slug": "d7"
+    },
+    {
+      "id": 14452,
+      "name": "P6S",
+      "slug": "p6s"
+    },
+    {
+      "id": 14457,
+      "name": "S-10 Blazer",
+      "slug": "s-10-blazer"
+    },
+    {
+      "id": 14458,
+      "name": "P Truck Forward",
+      "slug": "p-truck-forward"
+    },
+    {
+      "id": 14460,
+      "name": "Celebrity",
+      "slug": "celebrity"
+    },
+    {
+      "id": 14461,
+      "name": "Geo Spectrum",
+      "slug": "geo-spectrum"
+    },
+    {
+      "id": 14462,
+      "name": "G-Series",
+      "slug": "g-series"
+    },
+    {
+      "id": 14464,
+      "name": "Cutaway Chassis",
+      "slug": "cutaway-chassis"
+    },
+    {
+      "id": 14465,
+      "name": "Motorhome Chassis",
+      "slug": "motorhome-chassis"
+    },
+    {
+      "id": 14475,
+      "name": "Chevette",
+      "slug": "chevette"
+    },
+    {
+      "id": 14501,
+      "name": "Hi-Cube",
+      "slug": "hi-cube"
+    },
+    {
+      "id": 14502,
+      "name": "Cutaway Van",
+      "slug": "cutaway-van"
+    },
+    {
+      "id": 14506,
+      "name": "S7",
+      "slug": "s7"
+    },
+    {
+      "id": 14513,
+      "name": "Geo Sprint",
+      "slug": "geo-sprint"
+    },
+    {
+      "id": 14515,
+      "name": "Nova",
+      "slug": "nova"
+    },
+    {
+      "id": 14544,
+      "name": "S6",
+      "slug": "s6"
+    },
+    {
+      "id": 14545,
+      "name": "R Conventional",
+      "slug": "r-conventional"
+    },
+    {
+      "id": 14546,
+      "name": "V Conventional",
+      "slug": "v-conventional"
+    },
+    {
+      "id": 14547,
+      "name": "Citation",
+      "slug": "citation"
+    },
+    {
+      "id": 14616,
+      "name": "Bus Chassis",
+      "slug": "bus-chassis"
+    },
+    {
+      "id": 14617,
+      "name": "Heavy Conventional",
+      "slug": "heavy-conventional"
+    },
+    {
+      "id": 14619,
+      "name": "Aluminum Tilt",
+      "slug": "aluminum-tilt"
+    },
+    {
+      "id": 14637,
+      "name": "El Camino",
+      "slug": "el-camino"
+    },
+    {
+      "id": 15634,
+      "name": "LUV",
+      "slug": "luv"
+    },
+    {
+      "id": 17528,
+      "name": "Malibu Classic",
+      "slug": "malibu-classic"
+    },
+    {
+      "id": 22511,
+      "name": "3500",
+      "slug": "3500"
+    },
+    {
+      "id": 22512,
+      "name": "4500",
+      "slug": "4500"
+    },
+    {
+      "id": 24257,
+      "name": "Bolt Incomplete",
+      "slug": "bolt-incomplete"
+    },
+    {
+      "id": 24759,
+      "name": "FTR / 6500XD",
+      "slug": "ftr-6500xd"
+    },
+    {
+      "id": 24868,
+      "name": "6500XD",
+      "slug": "6500xd"
+    },
+    {
+      "id": 24906,
+      "name": "Silverado HD",
+      "slug": "silverado-hd"
+    },
+    {
+      "id": 25279,
+      "name": "Silverado LD",
+      "slug": "silverado-ld"
+    },
+    {
+      "id": 25609,
+      "name": "7500XD",
+      "slug": "7500xd"
+    },
+    {
+      "id": 27018,
+      "name": "W3500/W4500",
+      "slug": "w3500-w4500"
+    },
+    {
+      "id": 27019,
+      "name": "W5500/W5500 HD",
+      "slug": "w5500-w5500-hd"
+    },
+    {
+      "id": 27445,
+      "name": "Onix",
+      "slug": "onix"
+    },
+    {
+      "id": 29076,
+      "name": "Silverado LTD",
+      "slug": "silverado-ltd"
+    },
+    {
+      "id": 30005,
+      "name": "Bolt EUV",
+      "slug": "bolt-euv"
+    },
+    {
+      "id": 31672,
+      "name": "3500HG",
+      "slug": "3500hg"
+    },
+    {
+      "id": 31673,
+      "name": "4500HG",
+      "slug": "4500hg"
+    },
+    {
+      "id": 31674,
+      "name": "5500HG",
+      "slug": "5500hg"
+    },
+    {
+      "id": 31675,
+      "name": "5500XG",
+      "slug": "5500xg"
+    },
+    {
+      "id": 33684,
+      "name": "Traverse Limited",
+      "slug": "traverse-limited"
+    },
+    {
+      "id": 34069,
+      "name": "Cruze Limited",
+      "slug": "cruze-limited"
+    },
+    {
+      "id": 34272,
+      "name": "Malibu Limited",
+      "slug": "malibu-limited"
+    },
+    {
+      "id": 34740,
+      "name": "BrightDrop",
+      "slug": "brightdrop"
+    },
+    {
+      "id": 35053,
+      "name": "Suburban HD",
+      "slug": "suburban-hd"
+    },
+    {
+      "id": 36838,
+      "name": "Bolt",
+      "slug": "bolt"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9006,
+  "name": "WOLF COACH",
+  "slug": "wolf-coach",
+  "logo": "logos/wolf-coach.svg",
+  "models": [
+    {
+      "id": 23133,
+      "name": "Wolf Coach",
+      "slug": "wolf-coach"
+    }
+  ]
+}

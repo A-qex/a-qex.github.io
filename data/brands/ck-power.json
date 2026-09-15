@@ -1,0 +1,13 @@
+{
+  "id": 1665,
+  "name": "CK POWER",
+  "slug": "ck-power",
+  "logo": "logos/ck-power.svg",
+  "models": [
+    {
+      "id": 5077,
+      "name": "CK POWER",
+      "slug": "ck-power"
+    }
+  ]
+}

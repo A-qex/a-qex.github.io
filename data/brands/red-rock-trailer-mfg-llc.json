@@ -1,0 +1,13 @@
+{
+  "id": 10145,
+  "name": "RED ROCK TRAILER MFG, LLC",
+  "slug": "red-rock-trailer-mfg-llc",
+  "logo": "logos/red-rock-trailer-mfg-llc.svg",
+  "models": [
+    {
+      "id": 26242,
+      "name": "Red Rock Trailer Mfg, LLC",
+      "slug": "red-rock-trailer-mfg-llc"
+    }
+  ]
+}

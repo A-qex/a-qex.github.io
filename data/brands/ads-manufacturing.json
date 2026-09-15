@@ -1,0 +1,18 @@
+{
+  "id": 11768,
+  "name": "ADS MANUFACTURING",
+  "slug": "ads-manufacturing",
+  "logo": "logos/ads-manufacturing.svg",
+  "models": [
+    {
+      "id": 17836,
+      "name": "Crossroads Manufacturing",
+      "slug": "crossroads-manufacturing"
+    },
+    {
+      "id": 30410,
+      "name": "ADS Manufacturing",
+      "slug": "ads-manufacturing"
+    }
+  ]
+}

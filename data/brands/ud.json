@@ -1,0 +1,1108 @@
+{
+  "id": 518,
+  "name": "UD",
+  "slug": "ud",
+  "logo": "logos/ud.svg",
+  "models": [
+    {
+      "id": 1777,
+      "name": "Latitude",
+      "slug": "latitude"
+    },
+    {
+      "id": 2328,
+      "name": "UD1300",
+      "slug": "ud1300"
+    },
+    {
+      "id": 2329,
+      "name": "UD1400",
+      "slug": "ud1400"
+    },
+    {
+      "id": 2330,
+      "name": "UD1800 CS",
+      "slug": "ud1800-cs"
+    },
+    {
+      "id": 2331,
+      "name": "UD1800 HD",
+      "slug": "ud1800-hd"
+    },
+    {
+      "id": 2332,
+      "name": "UD2000",
+      "slug": "ud2000"
+    },
+    {
+      "id": 2333,
+      "name": "UD2300",
+      "slug": "ud2300"
+    },
+    {
+      "id": 2334,
+      "name": "UD2600",
+      "slug": "ud2600"
+    },
+    {
+      "id": 2335,
+      "name": "UD3300",
+      "slug": "ud3300"
+    },
+    {
+      "id": 3145,
+      "name": "TT",
+      "slug": "tt"
+    },
+    {
+      "id": 3146,
+      "name": "A4",
+      "slug": "a4"
+    },
+    {
+      "id": 3147,
+      "name": "S4",
+      "slug": "s4"
+    },
+    {
+      "id": 3148,
+      "name": "A6",
+      "slug": "a6"
+    },
+    {
+      "id": 3149,
+      "name": "RS 6",
+      "slug": "rs-6"
+    },
+    {
+      "id": 3150,
+      "name": "allroad",
+      "slug": "allroad"
+    },
+    {
+      "id": 3151,
+      "name": "A8",
+      "slug": "a8"
+    },
+    {
+      "id": 3675,
+      "name": "RS 4",
+      "slug": "rs-4"
+    },
+    {
+      "id": 3676,
+      "name": "A3",
+      "slug": "a3"
+    },
+    {
+      "id": 3677,
+      "name": "S6",
+      "slug": "s6"
+    },
+    {
+      "id": 3678,
+      "name": "S8",
+      "slug": "s8"
+    },
+    {
+      "id": 3679,
+      "name": "Q7",
+      "slug": "q7"
+    },
+    {
+      "id": 3787,
+      "name": "A5",
+      "slug": "a5"
+    },
+    {
+      "id": 3788,
+      "name": "S5",
+      "slug": "s5"
+    },
+    {
+      "id": 3789,
+      "name": "R8",
+      "slug": "r8"
+    },
+    {
+      "id": 3861,
+      "name": "TTS",
+      "slug": "tts"
+    },
+    {
+      "id": 3862,
+      "name": "Q5",
+      "slug": "q5"
+    },
+    {
+      "id": 4014,
+      "name": "RS 5",
+      "slug": "rs-5"
+    },
+    {
+      "id": 4015,
+      "name": "A7",
+      "slug": "a7"
+    },
+    {
+      "id": 4016,
+      "name": "TT RS",
+      "slug": "tt-rs"
+    },
+    {
+      "id": 4051,
+      "name": "Q3",
+      "slug": "q3"
+    },
+    {
+      "id": 4052,
+      "name": "SQ5",
+      "slug": "sq5"
+    },
+    {
+      "id": 4457,
+      "name": "Fortitude Manufacturing",
+      "slug": "fortitude-manufacturing"
+    },
+    {
+      "id": 4665,
+      "name": "Bruder Trailers",
+      "slug": "bruder-trailers"
+    },
+    {
+      "id": 5414,
+      "name": "UD1200",
+      "slug": "ud1200"
+    },
+    {
+      "id": 5421,
+      "name": "UD1800",
+      "slug": "ud1800"
+    },
+    {
+      "id": 5459,
+      "name": "UD3000",
+      "slug": "ud3000"
+    },
+    {
+      "id": 5647,
+      "name": "Drillers Mud Systems",
+      "slug": "drillers-mud-systems"
+    },
+    {
+      "id": 5941,
+      "name": "Loudo Trailers",
+      "slug": "loudo-trailers"
+    },
+    {
+      "id": 5995,
+      "name": "Ludwigsen Motor Company",
+      "slug": "ludwigsen-motor-company"
+    },
+    {
+      "id": 6293,
+      "name": "High Altitude Aviation, Inc.",
+      "slug": "high-altitude-aviation-inc"
+    },
+    {
+      "id": 6872,
+      "name": "Mud Technology International",
+      "slug": "mud-technology-international"
+    },
+    {
+      "id": 6888,
+      "name": "Muddy River MFG",
+      "slug": "muddy-river-mfg"
+    },
+    {
+      "id": 7059,
+      "name": "Custom Cycle Studio LLC Chopper",
+      "slug": "custom-cycle-studio-llc-chopper"
+    },
+    {
+      "id": 8056,
+      "name": "90",
+      "slug": "90"
+    },
+    {
+      "id": 8057,
+      "name": "100",
+      "slug": "100"
+    },
+    {
+      "id": 8058,
+      "name": "V8",
+      "slug": "v8"
+    },
+    {
+      "id": 8059,
+      "name": "Cabriolet",
+      "slug": "cabriolet"
+    },
+    {
+      "id": 8173,
+      "name": "S3",
+      "slug": "s3"
+    },
+    {
+      "id": 8258,
+      "name": "S7",
+      "slug": "s7"
+    },
+    {
+      "id": 8684,
+      "name": "Cuddle Shuttle",
+      "slug": "cuddle-shuttle"
+    },
+    {
+      "id": 8685,
+      "name": "RS 7",
+      "slug": "rs-7"
+    },
+    {
+      "id": 8970,
+      "name": "Judgement Custom Design",
+      "slug": "judgement-custom-design"
+    },
+    {
+      "id": 9164,
+      "name": "Rudes Riggs, LLC",
+      "slug": "rudes-riggs-llc"
+    },
+    {
+      "id": 9728,
+      "name": "Mudds Customs",
+      "slug": "mudds-customs"
+    },
+    {
+      "id": 9963,
+      "name": "Muddy Creek Manufacturing Inc.",
+      "slug": "muddy-creek-manufacturing-inc"
+    },
+    {
+      "id": 11396,
+      "name": "Bubble Buddy",
+      "slug": "bubble-buddy"
+    },
+    {
+      "id": 11398,
+      "name": "Transport Buddy",
+      "slug": "transport-buddy"
+    },
+    {
+      "id": 11399,
+      "name": "Utility Buddy",
+      "slug": "utility-buddy"
+    },
+    {
+      "id": 12467,
+      "name": "Spudnik Trailer",
+      "slug": "spudnik-trailer"
+    },
+    {
+      "id": 12950,
+      "name": "Custom Bikes of Lauderdale",
+      "slug": "custom-bikes-of-lauderdale"
+    },
+    {
+      "id": 13211,
+      "name": "Rude Dog Trailers",
+      "slug": "rude-dog-trailers"
+    },
+    {
+      "id": 13759,
+      "name": "A4 allroad",
+      "slug": "a4-allroad"
+    },
+    {
+      "id": 14308,
+      "name": "Marauder Travelers Incorporated",
+      "slug": "marauder-travelers-incorporated"
+    },
+    {
+      "id": 14336,
+      "name": "5000",
+      "slug": "5000"
+    },
+    {
+      "id": 14337,
+      "name": "4000",
+      "slug": "4000"
+    },
+    {
+      "id": 14342,
+      "name": "80",
+      "slug": "80"
+    },
+    {
+      "id": 14343,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 14348,
+      "name": "Coupe",
+      "slug": "coupe"
+    },
+    {
+      "id": 15408,
+      "name": "CP",
+      "slug": "cp"
+    },
+    {
+      "id": 15411,
+      "name": "UD2800",
+      "slug": "ud2800"
+    },
+    {
+      "id": 15413,
+      "name": "3000HD",
+      "slug": "3000hd"
+    },
+    {
+      "id": 15414,
+      "name": "UD600T",
+      "slug": "ud600t"
+    },
+    {
+      "id": 15486,
+      "name": "UD1100",
+      "slug": "ud1100"
+    },
+    {
+      "id": 15487,
+      "name": "UD550T",
+      "slug": "ud550t"
+    },
+    {
+      "id": 15535,
+      "name": "CMA",
+      "slug": "cma"
+    },
+    {
+      "id": 15536,
+      "name": "CLA",
+      "slug": "cla"
+    },
+    {
+      "id": 15537,
+      "name": "CPB",
+      "slug": "cpb"
+    },
+    {
+      "id": 15538,
+      "name": "CPC",
+      "slug": "cpc"
+    },
+    {
+      "id": 15748,
+      "name": "Bud Antle Inc",
+      "slug": "bud-antle-inc"
+    },
+    {
+      "id": 16783,
+      "name": "RS 3",
+      "slug": "rs-3"
+    },
+    {
+      "id": 17219,
+      "name": "Rudy's Truck Body Repair",
+      "slug": "rudy-s-truck-body-repair"
+    },
+    {
+      "id": 17835,
+      "name": "ATTITUDE CUSTOM CYCLES, INC.",
+      "slug": "attitude-custom-cycles-inc"
+    },
+    {
+      "id": 18179,
+      "name": "Sudenga Industries, Inc.",
+      "slug": "sudenga-industries-inc"
+    },
+    {
+      "id": 20298,
+      "name": "Belt Bulk Bed Trailer",
+      "slug": "belt-bulk-bed-trailer"
+    },
+    {
+      "id": 20299,
+      "name": "Chain Bulk Bed Trailer",
+      "slug": "chain-bulk-bed-trailer"
+    },
+    {
+      "id": 20300,
+      "name": "Belly Dump Trailer",
+      "slug": "belly-dump-trailer"
+    },
+    {
+      "id": 20498,
+      "name": "HITCH BUDDY",
+      "slug": "hitch-buddy"
+    },
+    {
+      "id": 21881,
+      "name": "Cloud",
+      "slug": "cloud"
+    },
+    {
+      "id": 22552,
+      "name": "Altitude Teardrop",
+      "slug": "altitude-teardrop"
+    },
+    {
+      "id": 22715,
+      "name": "Nudawn Metal Fabrication Inc.",
+      "slug": "nudawn-metal-fabrication-inc"
+    },
+    {
+      "id": 22821,
+      "name": "Action Industrial Studio",
+      "slug": "action-industrial-studio"
+    },
+    {
+      "id": 22824,
+      "name": "Dan Hudon Sales, Inc.",
+      "slug": "dan-hudon-sales-inc"
+    },
+    {
+      "id": 22853,
+      "name": "Les Soudures Chagnon Ltee",
+      "slug": "les-soudures-chagnon-ltee"
+    },
+    {
+      "id": 22947,
+      "name": "Fatcat",
+      "slug": "fatcat"
+    },
+    {
+      "id": 22948,
+      "name": "TomTom Tail",
+      "slug": "tomtom-tail"
+    },
+    {
+      "id": 22949,
+      "name": "Wild West",
+      "slug": "wild-west"
+    },
+    {
+      "id": 23411,
+      "name": "Industrial Studs Inc.",
+      "slug": "industrial-studs-inc"
+    },
+    {
+      "id": 24722,
+      "name": "Bruder Expedition",
+      "slug": "bruder-expedition"
+    },
+    {
+      "id": 24785,
+      "name": "Mudslide Chopps",
+      "slug": "mudslide-chopps"
+    },
+    {
+      "id": 24967,
+      "name": "003S",
+      "slug": "003s"
+    },
+    {
+      "id": 24968,
+      "name": "003CS",
+      "slug": "003cs"
+    },
+    {
+      "id": 24969,
+      "name": "003C",
+      "slug": "003c"
+    },
+    {
+      "id": 24970,
+      "name": "004S",
+      "slug": "004s"
+    },
+    {
+      "id": 24971,
+      "name": "004CS",
+      "slug": "004cs"
+    },
+    {
+      "id": 24972,
+      "name": "004C",
+      "slug": "004c"
+    },
+    {
+      "id": 24973,
+      "name": "005S",
+      "slug": "005s"
+    },
+    {
+      "id": 24974,
+      "name": "005CS",
+      "slug": "005cs"
+    },
+    {
+      "id": 24975,
+      "name": "005C",
+      "slug": "005c"
+    },
+    {
+      "id": 24976,
+      "name": "006S",
+      "slug": "006s"
+    },
+    {
+      "id": 24977,
+      "name": "006CS",
+      "slug": "006cs"
+    },
+    {
+      "id": 24978,
+      "name": "006C",
+      "slug": "006c"
+    },
+    {
+      "id": 25269,
+      "name": "007CS",
+      "slug": "007cs"
+    },
+    {
+      "id": 25270,
+      "name": "008S",
+      "slug": "008s"
+    },
+    {
+      "id": 25317,
+      "name": "Q8",
+      "slug": "q8"
+    },
+    {
+      "id": 25409,
+      "name": "002S",
+      "slug": "002s"
+    },
+    {
+      "id": 25410,
+      "name": "002CS",
+      "slug": "002cs"
+    },
+    {
+      "id": 25415,
+      "name": "Cloud 9 Trailers",
+      "slug": "cloud-9-trailers"
+    },
+    {
+      "id": 25842,
+      "name": "High Altitude Trailers",
+      "slug": "high-altitude-trailers"
+    },
+    {
+      "id": 25874,
+      "name": "e-tron",
+      "slug": "e-tron"
+    },
+    {
+      "id": 27028,
+      "name": "A6 allroad",
+      "slug": "a6-allroad"
+    },
+    {
+      "id": 27029,
+      "name": "Q5 e",
+      "slug": "q5-e"
+    },
+    {
+      "id": 27052,
+      "name": "Spudnik Equipment Company LLC",
+      "slug": "spudnik-equipment-company-llc"
+    },
+    {
+      "id": 27122,
+      "name": "A8 e",
+      "slug": "a8-e"
+    },
+    {
+      "id": 27401,
+      "name": "SQ7",
+      "slug": "sq7"
+    },
+    {
+      "id": 27402,
+      "name": "SQ8",
+      "slug": "sq8"
+    },
+    {
+      "id": 27403,
+      "name": "RS Q8",
+      "slug": "rs-q8"
+    },
+    {
+      "id": 27819,
+      "name": "e-tron Sportback",
+      "slug": "e-tron-sportback"
+    },
+    {
+      "id": 27952,
+      "name": "HUDSON TRAILER COMPANY",
+      "slug": "hudson-trailer-company"
+    },
+    {
+      "id": 28185,
+      "name": "Pud Pro",
+      "slug": "pud-pro"
+    },
+    {
+      "id": 28727,
+      "name": "LUDIE'S",
+      "slug": "ludie-s"
+    },
+    {
+      "id": 28847,
+      "name": "HSE16",
+      "slug": "hse16"
+    },
+    {
+      "id": 28851,
+      "name": "HA16",
+      "slug": "ha16"
+    },
+    {
+      "id": 28852,
+      "name": "HBC10",
+      "slug": "hbc10"
+    },
+    {
+      "id": 28854,
+      "name": "HD10",
+      "slug": "hd10"
+    },
+    {
+      "id": 28855,
+      "name": "HD12",
+      "slug": "hd12"
+    },
+    {
+      "id": 28856,
+      "name": "HD14",
+      "slug": "hd14"
+    },
+    {
+      "id": 28857,
+      "name": "HDC2L",
+      "slug": "hdc2l"
+    },
+    {
+      "id": 28858,
+      "name": "HDC2N",
+      "slug": "hdc2n"
+    },
+    {
+      "id": 28859,
+      "name": "HDDFZ",
+      "slug": "hddfz"
+    },
+    {
+      "id": 28860,
+      "name": "HDS4H",
+      "slug": "hds4h"
+    },
+    {
+      "id": 28861,
+      "name": "HLA25",
+      "slug": "hla25"
+    },
+    {
+      "id": 28862,
+      "name": "HS8",
+      "slug": "hs8"
+    },
+    {
+      "id": 28863,
+      "name": "HS10",
+      "slug": "hs10"
+    },
+    {
+      "id": 28865,
+      "name": "HS16",
+      "slug": "hs16"
+    },
+    {
+      "id": 28868,
+      "name": "HSE18",
+      "slug": "hse18"
+    },
+    {
+      "id": 28869,
+      "name": "HSL16",
+      "slug": "hsl16"
+    },
+    {
+      "id": 28870,
+      "name": "HSLG12",
+      "slug": "hslg12"
+    },
+    {
+      "id": 28871,
+      "name": "HSLT18",
+      "slug": "hslt18"
+    },
+    {
+      "id": 28872,
+      "name": "HTD18A",
+      "slug": "htd18a"
+    },
+    {
+      "id": 28873,
+      "name": "HTD18B",
+      "slug": "htd18b"
+    },
+    {
+      "id": 28874,
+      "name": "HTD18C",
+      "slug": "htd18c"
+    },
+    {
+      "id": 28875,
+      "name": "HTD18D",
+      "slug": "htd18d"
+    },
+    {
+      "id": 28876,
+      "name": "HTD18E",
+      "slug": "htd18e"
+    },
+    {
+      "id": 28877,
+      "name": "HTD20A",
+      "slug": "htd20a"
+    },
+    {
+      "id": 28878,
+      "name": "HTD20B",
+      "slug": "htd20b"
+    },
+    {
+      "id": 28879,
+      "name": "HTD20C",
+      "slug": "htd20c"
+    },
+    {
+      "id": 28880,
+      "name": "HTD20D",
+      "slug": "htd20d"
+    },
+    {
+      "id": 28881,
+      "name": "HTD20E",
+      "slug": "htd20e"
+    },
+    {
+      "id": 28882,
+      "name": "HTDGD",
+      "slug": "htdgd"
+    },
+    {
+      "id": 28883,
+      "name": "HTDGE",
+      "slug": "htdge"
+    },
+    {
+      "id": 28884,
+      "name": "HTHBG",
+      "slug": "hthbg"
+    },
+    {
+      "id": 28885,
+      "name": "HTHBH",
+      "slug": "hthbh"
+    },
+    {
+      "id": 28886,
+      "name": "HTLG16",
+      "slug": "htlg16"
+    },
+    {
+      "id": 28887,
+      "name": "HTMBG",
+      "slug": "htmbg"
+    },
+    {
+      "id": 28888,
+      "name": "HTMBH",
+      "slug": "htmbh"
+    },
+    {
+      "id": 28889,
+      "name": "HTMBK",
+      "slug": "htmbk"
+    },
+    {
+      "id": 28890,
+      "name": "HTMGG",
+      "slug": "htmgg"
+    },
+    {
+      "id": 28891,
+      "name": "HTMGH",
+      "slug": "htmgh"
+    },
+    {
+      "id": 28892,
+      "name": "HTR18",
+      "slug": "htr18"
+    },
+    {
+      "id": 28893,
+      "name": "VBCBH",
+      "slug": "vbcbh"
+    },
+    {
+      "id": 28894,
+      "name": "VBCB1",
+      "slug": "vbcb1"
+    },
+    {
+      "id": 28895,
+      "name": "VLGBN",
+      "slug": "vlgbn"
+    },
+    {
+      "id": 28896,
+      "name": "VLGBO",
+      "slug": "vlgbo"
+    },
+    {
+      "id": 28897,
+      "name": "VSEBM",
+      "slug": "vsebm"
+    },
+    {
+      "id": 28898,
+      "name": "VSLBG",
+      "slug": "vslbg"
+    },
+    {
+      "id": 28899,
+      "name": "VSLBH",
+      "slug": "vslbh"
+    },
+    {
+      "id": 28900,
+      "name": "VTDBD",
+      "slug": "vtdbd"
+    },
+    {
+      "id": 28901,
+      "name": "VTDGD",
+      "slug": "vtdgd"
+    },
+    {
+      "id": 28902,
+      "name": "VTMBG",
+      "slug": "vtmbg"
+    },
+    {
+      "id": 28903,
+      "name": "VTMBH",
+      "slug": "vtmbh"
+    },
+    {
+      "id": 28904,
+      "name": "VTMGG",
+      "slug": "vtmgg"
+    },
+    {
+      "id": 28905,
+      "name": "VTMGH",
+      "slug": "vtmgh"
+    },
+    {
+      "id": 28906,
+      "name": "HSE14",
+      "slug": "hse14"
+    },
+    {
+      "id": 28908,
+      "name": "HC00",
+      "slug": "hc00"
+    },
+    {
+      "id": 28998,
+      "name": "RS e-tron GT",
+      "slug": "rs-e-tron-gt"
+    },
+    {
+      "id": 29043,
+      "name": "HUDSON",
+      "slug": "hudson"
+    },
+    {
+      "id": 29090,
+      "name": "The FUD Trailer",
+      "slug": "the-fud-trailer"
+    },
+    {
+      "id": 29351,
+      "name": "Q4",
+      "slug": "q4"
+    },
+    {
+      "id": 29517,
+      "name": "Mudslide Chopps LLC",
+      "slug": "mudslide-chopps-llc"
+    },
+    {
+      "id": 29708,
+      "name": "A8 L",
+      "slug": "a8-l"
+    },
+    {
+      "id": 29994,
+      "name": "e-tron GT",
+      "slug": "e-tron-gt"
+    },
+    {
+      "id": 30234,
+      "name": "Faudoa Taco Carts & Trailers LLC",
+      "slug": "faudoa-taco-carts-trailers-llc"
+    },
+    {
+      "id": 30755,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 30770,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 30771,
+      "name": "Road",
+      "slug": "road"
+    },
+    {
+      "id": 31098,
+      "name": "Audette",
+      "slug": "audette"
+    },
+    {
+      "id": 31973,
+      "name": "UD",
+      "slug": "ud"
+    },
+    {
+      "id": 33220,
+      "name": "Proud Trailers",
+      "slug": "proud-trailers"
+    },
+    {
+      "id": 33227,
+      "name": "DR (DRILL RIG)",
+      "slug": "dr-drill-rig"
+    },
+    {
+      "id": 33228,
+      "name": "BC (BOOM CARRIER)",
+      "slug": "bc-boom-carrier"
+    },
+    {
+      "id": 33229,
+      "name": "T (STANDARD TRUCK)",
+      "slug": "t-standard-truck"
+    },
+    {
+      "id": 34061,
+      "name": "A7 e",
+      "slug": "a7-e"
+    },
+    {
+      "id": 34062,
+      "name": "A8 L e",
+      "slug": "a8-l-e"
+    },
+    {
+      "id": 34850,
+      "name": "Q6",
+      "slug": "q6"
+    },
+    {
+      "id": 34851,
+      "name": "SQ6",
+      "slug": "sq6"
+    },
+    {
+      "id": 35165,
+      "name": "RS 6 Avant",
+      "slug": "rs-6-avant"
+    },
+    {
+      "id": 35659,
+      "name": "S e-tron GT",
+      "slug": "s-e-tron-gt"
+    },
+    {
+      "id": 36021,
+      "name": "Hudson Trailers",
+      "slug": "hudson-trailers"
+    },
+    {
+      "id": 36023,
+      "name": "Hudson Hayes Fuel & Lube",
+      "slug": "hudson-hayes-fuel-lube"
+    },
+    {
+      "id": 37124,
+      "name": "Rude Boy",
+      "slug": "rude-boy"
+    },
+    {
+      "id": 37279,
+      "name": "Bentley Blower Jnr",
+      "slug": "bentley-blower-jnr"
+    },
+    {
+      "id": 38388,
+      "name": "ADX-21",
+      "slug": "adx-21"
+    },
+    {
+      "id": 38389,
+      "name": "ADX-18",
+      "slug": "adx-18"
+    },
+    {
+      "id": 38390,
+      "name": "EXP-4",
+      "slug": "exp-4"
+    },
+    {
+      "id": 38391,
+      "name": "EXP-6",
+      "slug": "exp-6"
+    },
+    {
+      "id": 38392,
+      "name": "EXP-7",
+      "slug": "exp-7"
+    },
+    {
+      "id": 38393,
+      "name": "EXP-8",
+      "slug": "exp-8"
+    },
+    {
+      "id": 38394,
+      "name": "EXP-10",
+      "slug": "exp-10"
+    },
+    {
+      "id": 38403,
+      "name": "SQ9",
+      "slug": "sq9"
+    },
+    {
+      "id": 38523,
+      "name": "Q9",
+      "slug": "q9"
+    }
+  ]
+}

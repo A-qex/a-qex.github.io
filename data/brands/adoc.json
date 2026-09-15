@@ -1,0 +1,13 @@
+{
+  "id": 13694,
+  "name": "ADOC",
+  "slug": "adoc",
+  "logo": "logos/adoc.svg",
+  "models": [
+    {
+      "id": 36573,
+      "name": "ADOC",
+      "slug": "adoc"
+    }
+  ]
+}

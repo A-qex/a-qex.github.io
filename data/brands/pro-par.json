@@ -1,0 +1,13 @@
+{
+  "id": 2540,
+  "name": "PRO-PAR",
+  "slug": "pro-par",
+  "logo": "logos/pro-par.svg",
+  "models": [
+    {
+      "id": 6371,
+      "name": "Pro-Par",
+      "slug": "pro-par"
+    }
+  ]
+}

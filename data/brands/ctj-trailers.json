@@ -1,0 +1,13 @@
+{
+  "id": 1352,
+  "name": "CTJ TRAILERS",
+  "slug": "ctj-trailers",
+  "logo": "logos/ctj-trailers.svg",
+  "models": [
+    {
+      "id": 4696,
+      "name": "CTJ Trailers",
+      "slug": "ctj-trailers"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 661,
+  "name": "CYNERGY CARGO",
+  "slug": "cynergy-cargo",
+  "logo": "logos/cynergy-cargo.svg",
+  "models": [
+    {
+      "id": 3736,
+      "name": "Cynergy Cargo",
+      "slug": "cynergy-cargo"
+    },
+    {
+      "id": 27944,
+      "name": "CYNERGY CARGO2 LLC",
+      "slug": "cynergy-cargo2-llc"
+    }
+  ]
+}

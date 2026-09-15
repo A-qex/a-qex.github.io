@@ -1,0 +1,13 @@
+{
+  "id": 4301,
+  "name": "PREMIER NORTHWEST",
+  "slug": "premier-northwest",
+  "logo": "logos/premier-northwest.svg",
+  "models": [
+    {
+      "id": 9094,
+      "name": "PREMIER NORTHWEST",
+      "slug": "premier-northwest"
+    }
+  ]
+}

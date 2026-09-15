@@ -1,0 +1,13 @@
+{
+  "id": 9035,
+  "name": "UNIVERSAL MFG",
+  "slug": "universal-mfg",
+  "logo": "logos/universal-mfg.svg",
+  "models": [
+    {
+      "id": 23178,
+      "name": "Universal MFG",
+      "slug": "universal-mfg"
+    }
+  ]
+}

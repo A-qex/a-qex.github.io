@@ -1,0 +1,18 @@
+{
+  "id": 3486,
+  "name": "TWISTED HAWAIIAN",
+  "slug": "twisted-hawaiian",
+  "logo": "logos/twisted-hawaiian.svg",
+  "models": [
+    {
+      "id": 7781,
+      "name": "TAI",
+      "slug": "tai"
+    },
+    {
+      "id": 7782,
+      "name": "MAHIE",
+      "slug": "mahie"
+    }
+  ]
+}

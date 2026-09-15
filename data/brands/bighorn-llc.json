@@ -1,0 +1,13 @@
+{
+  "id": 12237,
+  "name": "BIGHORN LLC",
+  "slug": "bighorn-llc",
+  "logo": "logos/bighorn-llc.svg",
+  "models": [
+    {
+      "id": 31914,
+      "name": "Cruise LSV",
+      "slug": "cruise-lsv"
+    }
+  ]
+}

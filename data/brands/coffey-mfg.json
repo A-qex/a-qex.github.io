@@ -1,0 +1,13 @@
+{
+  "id": 1784,
+  "name": "COFFEY MFG",
+  "slug": "coffey-mfg",
+  "logo": "logos/coffey-mfg.svg",
+  "models": [
+    {
+      "id": 5220,
+      "name": "COFFEY MFG",
+      "slug": "coffey-mfg"
+    }
+  ]
+}

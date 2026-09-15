@@ -1,0 +1,18 @@
+{
+  "id": 8999,
+  "name": "BUILT-RITE TRAILER",
+  "slug": "built-rite-trailer",
+  "logo": "logos/built-rite-trailer.svg",
+  "models": [
+    {
+      "id": 21189,
+      "name": "BUILT-RITE TRAILERS, INC",
+      "slug": "built-rite-trailers-inc"
+    },
+    {
+      "id": 23126,
+      "name": "Built-Rite Trailer",
+      "slug": "built-rite-trailer"
+    }
+  ]
+}

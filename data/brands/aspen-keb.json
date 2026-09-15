@@ -1,0 +1,13 @@
+{
+  "id": 12898,
+  "name": "ASPEN (KEB)",
+  "slug": "aspen-keb",
+  "logo": "logos/aspen-keb.svg",
+  "models": [
+    {
+      "id": 33872,
+      "name": "Aspen",
+      "slug": "aspen"
+    }
+  ]
+}

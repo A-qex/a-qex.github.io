@@ -1,0 +1,13 @@
+{
+  "id": 4790,
+  "name": "ALL PRO CYCLES",
+  "slug": "all-pro-cycles",
+  "logo": "logos/all-pro-cycles.svg",
+  "models": [
+    {
+      "id": 10567,
+      "name": "All Pro Cycles",
+      "slug": "all-pro-cycles"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 7678,
+  "name": "ELECTRIC CYCLE CO",
+  "slug": "electric-cycle-co",
+  "logo": "logos/electric-cycle-co.svg",
+  "models": [
+    {
+      "id": 20673,
+      "name": "A5 Touring Cycle",
+      "slug": "a5-touring-cycle"
+    },
+    {
+      "id": 20674,
+      "name": "Police Special",
+      "slug": "police-special"
+    },
+    {
+      "id": 20675,
+      "name": "Motopro Mountain Style",
+      "slug": "motopro-mountain-style"
+    }
+  ]
+}

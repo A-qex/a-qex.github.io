@@ -1,0 +1,23 @@
+{
+  "id": 13228,
+  "name": "XIANGYU",
+  "slug": "xiangyu",
+  "logo": "logos/xiangyu.svg",
+  "models": [
+    {
+      "id": 35117,
+      "name": "XY",
+      "slug": "xy"
+    },
+    {
+      "id": 35122,
+      "name": "XYGL",
+      "slug": "xygl"
+    },
+    {
+      "id": 35127,
+      "name": "4M",
+      "slug": "4m"
+    }
+  ]
+}

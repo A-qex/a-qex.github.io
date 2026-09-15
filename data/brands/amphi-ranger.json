@@ -1,0 +1,13 @@
+{
+  "id": 6081,
+  "name": "AMPHI-RANGER",
+  "slug": "amphi-ranger",
+  "logo": "logos/amphi-ranger.svg",
+  "models": [
+    {
+      "id": 16108,
+      "name": "AMPHI-RANGER",
+      "slug": "amphi-ranger"
+    }
+  ]
+}

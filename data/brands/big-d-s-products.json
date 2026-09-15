@@ -1,0 +1,13 @@
+{
+  "id": 7724,
+  "name": "BIG D'S PRODUCTS",
+  "slug": "big-d-s-products",
+  "logo": "logos/big-d-s-products.svg",
+  "models": [
+    {
+      "id": 20748,
+      "name": "Big D's Products",
+      "slug": "big-d-s-products"
+    }
+  ]
+}

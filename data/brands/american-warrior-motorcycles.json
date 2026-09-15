@@ -1,0 +1,28 @@
+{
+  "id": 6757,
+  "name": "AMERICAN WARRIOR MOTORCYCLES",
+  "slug": "american-warrior-motorcycles",
+  "logo": "logos/american-warrior-motorcycles.svg",
+  "models": [
+    {
+      "id": 18175,
+      "name": "Kahn",
+      "slug": "kahn"
+    },
+    {
+      "id": 26586,
+      "name": "Warrior",
+      "slug": "warrior"
+    },
+    {
+      "id": 26587,
+      "name": "Police Special",
+      "slug": "police-special"
+    },
+    {
+      "id": 26588,
+      "name": "Special",
+      "slug": "special"
+    }
+  ]
+}

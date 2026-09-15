@@ -1,0 +1,18 @@
+{
+  "id": 11712,
+  "name": "ZEC",
+  "slug": "zec",
+  "logo": "logos/zec.svg",
+  "models": [
+    {
+      "id": 27943,
+      "name": "ZECK GMBH",
+      "slug": "zeck-gmbh"
+    },
+    {
+      "id": 30279,
+      "name": "ZEC",
+      "slug": "zec"
+    }
+  ]
+}

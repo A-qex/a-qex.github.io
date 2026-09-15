@@ -1,0 +1,13 @@
+{
+  "id": 8039,
+  "name": "B & B FABRICATORS",
+  "slug": "b-b-fabricators",
+  "logo": "logos/b-b-fabricators.svg",
+  "models": [
+    {
+      "id": 21492,
+      "name": "B & B Fabricators",
+      "slug": "b-b-fabricators"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 658,
+  "name": "CYCLOPS TRIKE COMPONENTS",
+  "slug": "cyclops-trike-components",
+  "logo": "logos/cyclops-trike-components.svg",
+  "models": [
+    {
+      "id": 5041,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 27039,
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "id": 27040,
+      "name": "Stretch",
+      "slug": "stretch"
+    }
+  ]
+}

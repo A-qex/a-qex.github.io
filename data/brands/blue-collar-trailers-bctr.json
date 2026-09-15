@@ -1,0 +1,13 @@
+{
+  "id": 13638,
+  "name": "BLUE COLLAR TRAILERS (BCTR)",
+  "slug": "blue-collar-trailers-bctr",
+  "logo": "logos/blue-collar-trailers-bctr.svg",
+  "models": [
+    {
+      "id": 36392,
+      "name": "Blue Collar Trailers (BCTR)",
+      "slug": "blue-collar-trailers-bctr"
+    }
+  ]
+}

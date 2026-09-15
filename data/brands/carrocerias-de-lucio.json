@@ -1,0 +1,13 @@
+{
+  "id": 1625,
+  "name": "CARROCERIAS DE LUCIO",
+  "slug": "carrocerias-de-lucio",
+  "logo": "logos/carrocerias-de-lucio.svg",
+  "models": [
+    {
+      "id": 5047,
+      "name": "Carrocerias de Lucio",
+      "slug": "carrocerias-de-lucio"
+    }
+  ]
+}

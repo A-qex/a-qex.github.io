@@ -1,0 +1,18 @@
+{
+  "id": 10777,
+  "name": "BRILLIANT CREATIVE CAMPERS",
+  "slug": "brilliant-creative-campers",
+  "logo": "logos/brilliant-creative-campers.svg",
+  "models": [
+    {
+      "id": 28268,
+      "name": "Journey",
+      "slug": "journey"
+    },
+    {
+      "id": 28269,
+      "name": "Journey Pro",
+      "slug": "journey-pro"
+    }
+  ]
+}

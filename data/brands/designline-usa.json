@@ -1,0 +1,13 @@
+{
+  "id": 943,
+  "name": "DESIGNLINE USA",
+  "slug": "designline-usa",
+  "logo": "logos/designline-usa.svg",
+  "models": [
+    {
+      "id": 4146,
+      "name": "DesignLine USA",
+      "slug": "designline-usa"
+    }
+  ]
+}

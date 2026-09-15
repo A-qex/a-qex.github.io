@@ -1,0 +1,13 @@
+{
+  "id": 1632,
+  "name": "BRM TRAILERS",
+  "slug": "brm-trailers",
+  "logo": "logos/brm-trailers.svg",
+  "models": [
+    {
+      "id": 5689,
+      "name": "BRM Trailers",
+      "slug": "brm-trailers"
+    }
+  ]
+}

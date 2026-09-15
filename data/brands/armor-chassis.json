@@ -1,0 +1,13 @@
+{
+  "id": 6130,
+  "name": "ARMOR CHASSIS",
+  "slug": "armor-chassis",
+  "logo": "logos/armor-chassis.svg",
+  "models": [
+    {
+      "id": 16246,
+      "name": "Armor Chassis",
+      "slug": "armor-chassis"
+    }
+  ]
+}

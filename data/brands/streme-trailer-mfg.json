@@ -1,0 +1,13 @@
+{
+  "id": 3826,
+  "name": "STREME TRAILER MFG",
+  "slug": "streme-trailer-mfg",
+  "logo": "logos/streme-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 8365,
+      "name": "Streme Trailer Mfg",
+      "slug": "streme-trailer-mfg"
+    }
+  ]
+}

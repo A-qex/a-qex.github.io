@@ -1,0 +1,13 @@
+{
+  "id": 849,
+  "name": "ARCH MOTORCYCLE CO",
+  "slug": "arch-motorcycle-co",
+  "logo": "logos/arch-motorcycle-co.svg",
+  "models": [
+    {
+      "id": 4033,
+      "name": "Origin A",
+      "slug": "origin-a"
+    }
+  ]
+}

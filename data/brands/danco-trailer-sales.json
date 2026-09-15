@@ -1,0 +1,13 @@
+{
+  "id": 7504,
+  "name": "DANCO TRAILER SALES",
+  "slug": "danco-trailer-sales",
+  "logo": "logos/danco-trailer-sales.svg",
+  "models": [
+    {
+      "id": 20369,
+      "name": "Danco Trailer Sales",
+      "slug": "danco-trailer-sales"
+    }
+  ]
+}

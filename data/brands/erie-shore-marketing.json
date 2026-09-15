@@ -1,0 +1,23 @@
+{
+  "id": 2590,
+  "name": "ERIE SHORE MARKETING",
+  "slug": "erie-shore-marketing",
+  "logo": "logos/erie-shore-marketing.svg",
+  "models": [
+    {
+      "id": 6425,
+      "name": "Jimmy Catawba A",
+      "slug": "jimmy-catawba-a"
+    },
+    {
+      "id": 6427,
+      "name": "Jimmy Catawba B",
+      "slug": "jimmy-catawba-b"
+    },
+    {
+      "id": 6429,
+      "name": "Jimmy Catawba C",
+      "slug": "jimmy-catawba-c"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11132,
+  "name": "DIAMOND HAWG MFG",
+  "slug": "diamond-hawg-mfg",
+  "logo": "logos/diamond-hawg-mfg.svg",
+  "models": [
+    {
+      "id": 29053,
+      "name": "DIAMOND HAWG MFG",
+      "slug": "diamond-hawg-mfg"
+    }
+  ]
+}

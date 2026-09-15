@@ -1,0 +1,13 @@
+{
+  "id": 12346,
+  "name": "AMERICAN INDUSTRIAL MANUFACTURING",
+  "slug": "american-industrial-manufacturing",
+  "logo": "logos/american-industrial-manufacturing.svg",
+  "models": [
+    {
+      "id": 32230,
+      "name": "AMERICAN INDUSTRIAL MANUFACTURING",
+      "slug": "american-industrial-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7356,
+  "name": "ULLMAN AUTO SALES",
+  "slug": "ullman-auto-sales",
+  "logo": "logos/ullman-auto-sales.svg",
+  "models": [
+    {
+      "id": 19711,
+      "name": "Ullman Auto Sales Trailer",
+      "slug": "ullman-auto-sales-trailer"
+    }
+  ]
+}

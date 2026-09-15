@@ -1,0 +1,23 @@
+{
+  "id": 4766,
+  "name": "BRP",
+  "slug": "brp",
+  "logo": "logos/brp.svg",
+  "models": [
+    {
+      "id": 10381,
+      "name": "Underbone",
+      "slug": "underbone"
+    },
+    {
+      "id": 10461,
+      "name": "DS",
+      "slug": "ds"
+    },
+    {
+      "id": 29881,
+      "name": "BRP",
+      "slug": "brp"
+    }
+  ]
+}

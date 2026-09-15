@@ -1,0 +1,13 @@
+{
+  "id": 5130,
+  "name": "B AND M TRAILER SALES",
+  "slug": "b-and-m-trailer-sales",
+  "logo": "logos/b-and-m-trailer-sales.svg",
+  "models": [
+    {
+      "id": 12848,
+      "name": "B and M Trailer Sales",
+      "slug": "b-and-m-trailer-sales"
+    }
+  ]
+}

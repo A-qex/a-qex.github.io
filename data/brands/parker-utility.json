@@ -1,0 +1,13 @@
+{
+  "id": 2568,
+  "name": "PARKER UTILITY",
+  "slug": "parker-utility",
+  "logo": "logos/parker-utility.svg",
+  "models": [
+    {
+      "id": 6397,
+      "name": "Parker Utility Trailer",
+      "slug": "parker-utility-trailer"
+    }
+  ]
+}

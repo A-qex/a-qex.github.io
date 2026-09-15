@@ -1,0 +1,13 @@
+{
+  "id": 1459,
+  "name": "BOHNENKAMP'S WHITEWATER CUSTOMS",
+  "slug": "bohnenkamp-s-whitewater-customs",
+  "logo": "logos/bohnenkamp-s-whitewater-customs.svg",
+  "models": [
+    {
+      "id": 5670,
+      "name": "Bohnenkamp's Whitewater Customs",
+      "slug": "bohnenkamp-s-whitewater-customs"
+    }
+  ]
+}

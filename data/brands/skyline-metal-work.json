@@ -1,0 +1,13 @@
+{
+  "id": 14063,
+  "name": "SKYLINE METAL WORK",
+  "slug": "skyline-metal-work",
+  "logo": "logos/skyline-metal-work.svg",
+  "models": [
+    {
+      "id": 37874,
+      "name": "Skyline Metal Work",
+      "slug": "skyline-metal-work"
+    }
+  ]
+}

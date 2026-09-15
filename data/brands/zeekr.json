@@ -1,0 +1,13 @@
+{
+  "id": 13271,
+  "name": "ZEEKR",
+  "slug": "zeekr",
+  "logo": "logos/zeekr.svg",
+  "models": [
+    {
+      "id": 35222,
+      "name": "RT",
+      "slug": "rt"
+    }
+  ]
+}

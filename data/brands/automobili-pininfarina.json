@@ -1,0 +1,13 @@
+{
+  "id": 11346,
+  "name": "AUTOMOBILI PININFARINA",
+  "slug": "automobili-pininfarina",
+  "logo": "logos/automobili-pininfarina.svg",
+  "models": [
+    {
+      "id": 29433,
+      "name": "Battista",
+      "slug": "battista"
+    }
+  ]
+}

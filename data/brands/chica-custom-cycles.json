@@ -1,0 +1,13 @@
+{
+  "id": 2062,
+  "name": "CHICA CUSTOM CYCLES",
+  "slug": "chica-custom-cycles",
+  "logo": "logos/chica-custom-cycles.svg",
+  "models": [
+    {
+      "id": 5816,
+      "name": "Chica Custom Cycles",
+      "slug": "chica-custom-cycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4407,
+  "name": "STAR-TRANS EQUIPMENT MANUFACTURING",
+  "slug": "star-trans-equipment-manufacturing",
+  "logo": "logos/star-trans-equipment-manufacturing.svg",
+  "models": [
+    {
+      "id": 9209,
+      "name": "Star-Trans Equipment Manufacturing Inc.",
+      "slug": "star-trans-equipment-manufacturing-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1611,
+  "name": "BACKYARD CHOPPERS",
+  "slug": "backyard-choppers",
+  "logo": "logos/backyard-choppers.svg",
+  "models": [
+    {
+      "id": 5025,
+      "name": "Backyard Choppers",
+      "slug": "backyard-choppers"
+    }
+  ]
+}

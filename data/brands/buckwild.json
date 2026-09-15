@@ -1,0 +1,13 @@
+{
+  "id": 12063,
+  "name": "BUCKWILD",
+  "slug": "buckwild",
+  "logo": "logos/buckwild.svg",
+  "models": [
+    {
+      "id": 31363,
+      "name": "Buckwild",
+      "slug": "buckwild"
+    }
+  ]
+}

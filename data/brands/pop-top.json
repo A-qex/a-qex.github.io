@@ -1,0 +1,13 @@
+{
+  "id": 10714,
+  "name": "POP-TOP",
+  "slug": "pop-top",
+  "logo": "logos/pop-top.svg",
+  "models": [
+    {
+      "id": 28153,
+      "name": "Pop-Top",
+      "slug": "pop-top"
+    }
+  ]
+}

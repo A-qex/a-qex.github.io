@@ -1,0 +1,13 @@
+{
+  "id": 3183,
+  "name": "ROD CHOMPER",
+  "slug": "rod-chomper",
+  "logo": "logos/rod-chomper.svg",
+  "models": [
+    {
+      "id": 7284,
+      "name": "Rod Chomper, Inc.",
+      "slug": "rod-chomper-inc"
+    }
+  ]
+}

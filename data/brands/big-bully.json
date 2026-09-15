@@ -1,0 +1,13 @@
+{
+  "id": 11055,
+  "name": "BIG BULLY",
+  "slug": "big-bully",
+  "logo": "logos/big-bully.svg",
+  "models": [
+    {
+      "id": 28848,
+      "name": "BIG BULLY",
+      "slug": "big-bully"
+    }
+  ]
+}

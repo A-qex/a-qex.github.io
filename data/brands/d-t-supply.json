@@ -1,0 +1,13 @@
+{
+  "id": 9399,
+  "name": "D T SUPPLY",
+  "slug": "d-t-supply",
+  "logo": "logos/d-t-supply.svg",
+  "models": [
+    {
+      "id": 23661,
+      "name": "D T Supply",
+      "slug": "d-t-supply"
+    }
+  ]
+}

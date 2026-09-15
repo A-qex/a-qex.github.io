@@ -1,0 +1,23 @@
+{
+  "id": 815,
+  "name": "DEUS EX MACHINA",
+  "slug": "deus-ex-machina",
+  "logo": "logos/deus-ex-machina.svg",
+  "models": [
+    {
+      "id": 3982,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 27044,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 27045,
+      "name": "Bike / Trike",
+      "slug": "bike-trike"
+    }
+  ]
+}

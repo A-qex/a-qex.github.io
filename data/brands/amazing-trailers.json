@@ -1,0 +1,13 @@
+{
+  "id": 9474,
+  "name": "AMAZING TRAILERS",
+  "slug": "amazing-trailers",
+  "logo": "logos/amazing-trailers.svg",
+  "models": [
+    {
+      "id": 23737,
+      "name": "Amazing Trailers",
+      "slug": "amazing-trailers"
+    }
+  ]
+}

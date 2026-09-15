@@ -1,0 +1,13 @@
+{
+  "id": 8608,
+  "name": "ACCU-WELD TRUCK BODY & TRAILER INC",
+  "slug": "accu-weld-truck-body-trailer-inc",
+  "logo": "logos/accu-weld-truck-body-trailer-inc.svg",
+  "models": [
+    {
+      "id": 22613,
+      "name": "Accu-Weld Truck Body & Trailer Inc",
+      "slug": "accu-weld-truck-body-trailer-inc"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 12800,
+  "name": "TRAILER MADE",
+  "slug": "trailer-made",
+  "logo": "logos/trailer-made.svg",
+  "models": [
+    {
+      "id": 27057,
+      "name": "Trailer Made Custom Trailers",
+      "slug": "trailer-made-custom-trailers"
+    },
+    {
+      "id": 33674,
+      "name": "TRAILER MADE",
+      "slug": "trailer-made"
+    }
+  ]
+}

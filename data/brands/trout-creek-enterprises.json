@@ -1,0 +1,13 @@
+{
+  "id": 7519,
+  "name": "TROUT CREEK ENTERPRISES",
+  "slug": "trout-creek-enterprises",
+  "logo": "logos/trout-creek-enterprises.svg",
+  "models": [
+    {
+      "id": 20387,
+      "name": "Trout Creek Enterprises",
+      "slug": "trout-creek-enterprises"
+    }
+  ]
+}

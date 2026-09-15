@@ -1,0 +1,13 @@
+{
+  "id": 10039,
+  "name": "TAIL GUNNER",
+  "slug": "tail-gunner",
+  "logo": "logos/tail-gunner.svg",
+  "models": [
+    {
+      "id": 25924,
+      "name": "Tail Gunner",
+      "slug": "tail-gunner"
+    }
+  ]
+}

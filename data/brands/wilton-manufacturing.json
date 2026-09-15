@@ -1,0 +1,13 @@
+{
+  "id": 3856,
+  "name": "WILTON MANUFACTURING",
+  "slug": "wilton-manufacturing",
+  "logo": "logos/wilton-manufacturing.svg",
+  "models": [
+    {
+      "id": 8389,
+      "name": "Wilton Manufacturing LLC",
+      "slug": "wilton-manufacturing-llc"
+    }
+  ]
+}

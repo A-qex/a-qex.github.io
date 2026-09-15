@@ -1,0 +1,13 @@
+{
+  "id": 3980,
+  "name": "BADGE BOYZ CUSTOMZ",
+  "slug": "badge-boyz-customz",
+  "logo": "logos/badge-boyz-customz.svg",
+  "models": [
+    {
+      "id": 8637,
+      "name": "Badge Boyz Customz",
+      "slug": "badge-boyz-customz"
+    }
+  ]
+}

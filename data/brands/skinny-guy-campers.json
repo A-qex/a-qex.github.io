@@ -1,0 +1,13 @@
+{
+  "id": 12573,
+  "name": "SKINNY GUY CAMPERS",
+  "slug": "skinny-guy-campers",
+  "logo": "logos/skinny-guy-campers.svg",
+  "models": [
+    {
+      "id": 32998,
+      "name": "Skinny Guy Campers",
+      "slug": "skinny-guy-campers"
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "id": 5969,
+  "name": "CROSLEY",
+  "slug": "crosley",
+  "logo": "logos/crosley.svg",
+  "models": [
+    {
+      "id": 8682,
+      "name": "Crosley Trailers",
+      "slug": "crosley-trailers"
+    },
+    {
+      "id": 15678,
+      "name": "Crosley Trailers",
+      "slug": "crosley-trailers"
+    },
+    {
+      "id": 21271,
+      "name": "You-Do-It 4x6",
+      "slug": "you-do-it-4x6"
+    },
+    {
+      "id": 21272,
+      "name": "You-Do-It 4x8",
+      "slug": "you-do-it-4x8"
+    },
+    {
+      "id": 21273,
+      "name": "UT 12 4x6",
+      "slug": "ut-12-4x6"
+    },
+    {
+      "id": 21274,
+      "name": "UT 12 4x8",
+      "slug": "ut-12-4x8"
+    },
+    {
+      "id": 21275,
+      "name": "UT 12 HR",
+      "slug": "ut-12-hr"
+    },
+    {
+      "id": 21276,
+      "name": "UT 45",
+      "slug": "ut-45"
+    },
+    {
+      "id": 21277,
+      "name": "ME 46",
+      "slug": "me-46"
+    },
+    {
+      "id": 21278,
+      "name": "ME 48",
+      "slug": "me-48"
+    },
+    {
+      "id": 21279,
+      "name": "ME 510",
+      "slug": "me-510"
+    },
+    {
+      "id": 21280,
+      "name": "ME 610",
+      "slug": "me-610"
+    },
+    {
+      "id": 21281,
+      "name": "Trackin' Buddy",
+      "slug": "trackin-buddy"
+    },
+    {
+      "id": 21282,
+      "name": "Two Wheel Car Hauler",
+      "slug": "two-wheel-car-hauler"
+    },
+    {
+      "id": 21283,
+      "name": "MT-1 R",
+      "slug": "mt-1-r"
+    },
+    {
+      "id": 21284,
+      "name": "MT-2 R",
+      "slug": "mt-2-r"
+    },
+    {
+      "id": 21285,
+      "name": "MT-3 R",
+      "slug": "mt-3-r"
+    },
+    {
+      "id": 21286,
+      "name": "Car Carrier",
+      "slug": "car-carrier"
+    },
+    {
+      "id": 21287,
+      "name": "Skid Loader -7,000lbs",
+      "slug": "skid-loader-7-000lbs"
+    },
+    {
+      "id": 21288,
+      "name": "Skid Loader - 10,000lbs",
+      "slug": "skid-loader-10-000lbs"
+    },
+    {
+      "id": 21289,
+      "name": "Karry All",
+      "slug": "karry-all"
+    },
+    {
+      "id": 21290,
+      "name": "Mini-Karry All",
+      "slug": "mini-karry-all"
+    },
+    {
+      "id": 21291,
+      "name": "6x4 3Ton",
+      "slug": "6x4-3ton"
+    },
+    {
+      "id": 21292,
+      "name": "6x16 4Ton",
+      "slug": "6x16-4ton"
+    },
+    {
+      "id": 21293,
+      "name": "8x16 6Ton",
+      "slug": "8x16-6ton"
+    },
+    {
+      "id": 21294,
+      "name": "8x18 9Ton",
+      "slug": "8x18-9ton"
+    },
+    {
+      "id": 21295,
+      "name": "8x20 10Ton",
+      "slug": "8x20-10ton"
+    },
+    {
+      "id": 21296,
+      "name": "8x20 12Ton",
+      "slug": "8x20-12ton"
+    },
+    {
+      "id": 21297,
+      "name": "8x22 15Ton",
+      "slug": "8x22-15ton"
+    },
+    {
+      "id": 21298,
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "id": 21299,
+      "name": "UT12  9\" Flip Top",
+      "slug": "ut12-9-flip-top"
+    },
+    {
+      "id": 21300,
+      "name": "UT12 12\" Topper",
+      "slug": "ut12-12-topper"
+    },
+    {
+      "id": 21301,
+      "name": "5 x 5 x 8",
+      "slug": "5-x-5-x-8"
+    },
+    {
+      "id": 21302,
+      "name": "5 x 5 x 10",
+      "slug": "5-x-5-x-10"
+    },
+    {
+      "id": 21303,
+      "name": "6 x 6 x 12",
+      "slug": "6-x-6-x-12"
+    },
+    {
+      "id": 21304,
+      "name": "6 x 6 x 14",
+      "slug": "6-x-6-x-14"
+    },
+    {
+      "id": 21305,
+      "name": "6 x 6 x 16",
+      "slug": "6-x-6-x-16"
+    },
+    {
+      "id": 21307,
+      "name": "8 x 6 x 16",
+      "slug": "8-x-6-x-16"
+    },
+    {
+      "id": 24433,
+      "name": "You-Do-It 4x6",
+      "slug": "you-do-it-4x6"
+    },
+    {
+      "id": 24434,
+      "name": "You-Do-It 4x8",
+      "slug": "you-do-it-4x8"
+    },
+    {
+      "id": 24435,
+      "name": "UT 12 4x6",
+      "slug": "ut-12-4x6"
+    },
+    {
+      "id": 24436,
+      "name": "UT 12 4x8",
+      "slug": "ut-12-4x8"
+    },
+    {
+      "id": 24437,
+      "name": "UT 12 HR",
+      "slug": "ut-12-hr"
+    },
+    {
+      "id": 24438,
+      "name": "UT45",
+      "slug": "ut45"
+    },
+    {
+      "id": 24439,
+      "name": "ME 46",
+      "slug": "me-46"
+    },
+    {
+      "id": 24440,
+      "name": "ME 48",
+      "slug": "me-48"
+    },
+    {
+      "id": 24441,
+      "name": "ME 510",
+      "slug": "me-510"
+    },
+    {
+      "id": 24442,
+      "name": "ME 610",
+      "slug": "me-610"
+    },
+    {
+      "id": 24443,
+      "name": "Trackin' Buddy",
+      "slug": "trackin-buddy"
+    },
+    {
+      "id": 24444,
+      "name": "Two Wheel Car Hauler",
+      "slug": "two-wheel-car-hauler"
+    },
+    {
+      "id": 24445,
+      "name": "MT - 1 R",
+      "slug": "mt-1-r"
+    },
+    {
+      "id": 24446,
+      "name": "MT - 2 R",
+      "slug": "mt-2-r"
+    },
+    {
+      "id": 24447,
+      "name": "MT - 3 R",
+      "slug": "mt-3-r"
+    },
+    {
+      "id": 24448,
+      "name": "Car Carrier",
+      "slug": "car-carrier"
+    },
+    {
+      "id": 24449,
+      "name": "Skid Loader - 7,000 lbs",
+      "slug": "skid-loader-7-000-lbs"
+    },
+    {
+      "id": 24450,
+      "name": "Skid Loader - 10,000 lbs",
+      "slug": "skid-loader-10-000-lbs"
+    },
+    {
+      "id": 24451,
+      "name": "Karry All",
+      "slug": "karry-all"
+    },
+    {
+      "id": 24452,
+      "name": "Mini-Karry All",
+      "slug": "mini-karry-all"
+    },
+    {
+      "id": 24453,
+      "name": "6 x 14, 3 Ton",
+      "slug": "6-x-14-3-ton"
+    },
+    {
+      "id": 24454,
+      "name": "6 x 16, 4 Ton",
+      "slug": "6-x-16-4-ton"
+    },
+    {
+      "id": 24455,
+      "name": "8 x 16, 6 Ton",
+      "slug": "8-x-16-6-ton"
+    },
+    {
+      "id": 24456,
+      "name": "8 x 18, 9 Ton",
+      "slug": "8-x-18-9-ton"
+    },
+    {
+      "id": 24457,
+      "name": "8 x 20, 10 Ton",
+      "slug": "8-x-20-10-ton"
+    },
+    {
+      "id": 24458,
+      "name": "8 x 20, 12 Ton",
+      "slug": "8-x-20-12-ton"
+    },
+    {
+      "id": 24459,
+      "name": "8 x 22, 15 Ton",
+      "slug": "8-x-22-15-ton"
+    },
+    {
+      "id": 24460,
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "id": 24461,
+      "name": "UT 12 9\" Flip Top",
+      "slug": "ut-12-9-flip-top"
+    },
+    {
+      "id": 24462,
+      "name": "UT 12 12\" Topper",
+      "slug": "ut-12-12-topper"
+    },
+    {
+      "id": 24463,
+      "name": "5 x 5 x 8",
+      "slug": "5-x-5-x-8"
+    },
+    {
+      "id": 24464,
+      "name": "5 x 5 x 10",
+      "slug": "5-x-5-x-10"
+    },
+    {
+      "id": 24465,
+      "name": "6 x 6 x 12",
+      "slug": "6-x-6-x-12"
+    },
+    {
+      "id": 24466,
+      "name": "6 x 6 x 14",
+      "slug": "6-x-6-x-14"
+    },
+    {
+      "id": 24467,
+      "name": "6 x 6 x 16",
+      "slug": "6-x-6-x-16"
+    },
+    {
+      "id": 24468,
+      "name": "8 x 6 x 16",
+      "slug": "8-x-6-x-16"
+    },
+    {
+      "id": 24469,
+      "name": "6 x 10 Hydraulic Dump",
+      "slug": "6-x-10-hydraulic-dump"
+    }
+  ]
+}

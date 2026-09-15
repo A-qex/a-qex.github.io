@@ -1,0 +1,13 @@
+{
+  "id": 3690,
+  "name": "SLNYC",
+  "slug": "slnyc",
+  "logo": "logos/slnyc.svg",
+  "models": [
+    {
+      "id": 8099,
+      "name": "SLNYC",
+      "slug": "slnyc"
+    }
+  ]
+}

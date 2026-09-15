@@ -1,0 +1,13 @@
+{
+  "id": 12890,
+  "name": "SPARTAN PERFORMANCE",
+  "slug": "spartan-performance",
+  "logo": "logos/spartan-performance.svg",
+  "models": [
+    {
+      "id": 33865,
+      "name": "Spartan Performance",
+      "slug": "spartan-performance"
+    }
+  ]
+}

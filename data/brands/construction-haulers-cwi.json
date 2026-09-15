@@ -1,0 +1,13 @@
+{
+  "id": 13902,
+  "name": "CONSTRUCTION HAULERS (CWI)",
+  "slug": "construction-haulers-cwi",
+  "logo": "logos/construction-haulers-cwi.svg",
+  "models": [
+    {
+      "id": 37299,
+      "name": "Construction Haulers",
+      "slug": "construction-haulers"
+    }
+  ]
+}

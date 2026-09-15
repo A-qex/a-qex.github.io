@@ -1,0 +1,13 @@
+{
+  "id": 7373,
+  "name": "AEROGLAS",
+  "slug": "aeroglas",
+  "logo": "logos/aeroglas.svg",
+  "models": [
+    {
+      "id": 19736,
+      "name": "Aeroglas Trailer",
+      "slug": "aeroglas-trailer"
+    }
+  ]
+}

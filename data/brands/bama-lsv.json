@@ -1,0 +1,83 @@
+{
+  "id": 5272,
+  "name": "BAMA LSV",
+  "slug": "bama-lsv",
+  "logo": "logos/bama-lsv.svg",
+  "models": [
+    {
+      "id": 13359,
+      "name": "Luxury",
+      "slug": "luxury"
+    },
+    {
+      "id": 26641,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 26642,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 26643,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30802,
+      "name": "Bama",
+      "slug": "bama"
+    },
+    {
+      "id": 30803,
+      "name": "Eagle",
+      "slug": "eagle"
+    },
+    {
+      "id": 30804,
+      "name": "Vols",
+      "slug": "vols"
+    },
+    {
+      "id": 30805,
+      "name": "Patriot",
+      "slug": "patriot"
+    },
+    {
+      "id": 30806,
+      "name": "Bull Dog",
+      "slug": "bull-dog"
+    },
+    {
+      "id": 30807,
+      "name": "Wild Cat",
+      "slug": "wild-cat"
+    },
+    {
+      "id": 30808,
+      "name": "Rebels",
+      "slug": "rebels"
+    },
+    {
+      "id": 30809,
+      "name": "Hornet",
+      "slug": "hornet"
+    },
+    {
+      "id": 30810,
+      "name": "Thor",
+      "slug": "thor"
+    },
+    {
+      "id": 30811,
+      "name": "Lighthouse",
+      "slug": "lighthouse"
+    },
+    {
+      "id": 30812,
+      "name": "Iron Bull",
+      "slug": "iron-bull"
+    }
+  ]
+}

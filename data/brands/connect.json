@@ -1,0 +1,68 @@
+{
+  "id": 13215,
+  "name": "CONNECT",
+  "slug": "connect",
+  "logo": "logos/connect.svg",
+  "models": [
+    {
+      "id": 8638,
+      "name": "Baggett's Trailer Connection",
+      "slug": "baggett-s-trailer-connection"
+    },
+    {
+      "id": 9835,
+      "name": "Cobra 427 replica",
+      "slug": "cobra-427-replica"
+    },
+    {
+      "id": 9836,
+      "name": "Daytona Coupe replica",
+      "slug": "daytona-coupe-replica"
+    },
+    {
+      "id": 9837,
+      "name": "GT40 replica",
+      "slug": "gt40-replica"
+    },
+    {
+      "id": 9838,
+      "name": "1932 Ford Highboy replica",
+      "slug": "1932-ford-highboy-replica"
+    },
+    {
+      "id": 9839,
+      "name": "1934 Ford Roadster",
+      "slug": "1934-ford-roadster"
+    },
+    {
+      "id": 9840,
+      "name": "1934 Ford 5-Window Coupe replica",
+      "slug": "1934-ford-5-window-coupe-replica"
+    },
+    {
+      "id": 17527,
+      "name": "NORTH SOUTH AUTO CONNECTION",
+      "slug": "north-south-auto-connection"
+    },
+    {
+      "id": 20783,
+      "name": "North South Connection Auto Sales Ltd Trailer",
+      "slug": "north-south-connection-auto-sales-ltd-trailer"
+    },
+    {
+      "id": 27325,
+      "name": "Golf Cart Connection LLC",
+      "slug": "golf-cart-connection-llc"
+    },
+    {
+      "id": 27386,
+      "name": "Reconnect",
+      "slug": "reconnect"
+    },
+    {
+      "id": 35099,
+      "name": "Connect",
+      "slug": "connect"
+    }
+  ]
+}

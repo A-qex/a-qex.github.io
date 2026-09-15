@@ -1,0 +1,13 @@
+{
+  "id": 4587,
+  "name": "RIVERSIDE WELDING AND FABRICATION",
+  "slug": "riverside-welding-and-fabrication",
+  "logo": "logos/riverside-welding-and-fabrication.svg",
+  "models": [
+    {
+      "id": 9750,
+      "name": "Riverside Welding and Fabrication, LLC",
+      "slug": "riverside-welding-and-fabrication-llc"
+    }
+  ]
+}

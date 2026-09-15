@@ -1,0 +1,18 @@
+{
+  "id": 825,
+  "name": "ANDERSON INDUSTRIES",
+  "slug": "anderson-industries",
+  "logo": "logos/anderson-industries.svg",
+  "models": [
+    {
+      "id": 3995,
+      "name": "Fuel Horse",
+      "slug": "fuel-horse"
+    },
+    {
+      "id": 25171,
+      "name": "D74 Heater",
+      "slug": "d74-heater"
+    }
+  ]
+}

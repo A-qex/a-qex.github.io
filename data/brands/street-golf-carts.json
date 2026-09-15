@@ -1,0 +1,18 @@
+{
+  "id": 3822,
+  "name": "STREET GOLF CARTS",
+  "slug": "street-golf-carts",
+  "logo": "logos/street-golf-carts.svg",
+  "models": [
+    {
+      "id": 8349,
+      "name": "Street",
+      "slug": "street"
+    },
+    {
+      "id": 8350,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    }
+  ]
+}

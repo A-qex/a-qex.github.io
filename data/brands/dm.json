@@ -1,0 +1,548 @@
+{
+  "id": 11576,
+  "name": "DM",
+  "slug": "dm",
+  "logo": "logos/dm.svg",
+  "models": [
+    {
+      "id": 3719,
+      "name": "CDM",
+      "slug": "cdm"
+    },
+    {
+      "id": 3866,
+      "name": "American Steel Fabricators",
+      "slug": "american-steel-fabricators"
+    },
+    {
+      "id": 3953,
+      "name": "Admiral Trailers",
+      "slug": "admiral-trailers"
+    },
+    {
+      "id": 4996,
+      "name": "DM Machine",
+      "slug": "dm-machine"
+    },
+    {
+      "id": 4997,
+      "name": "Equinox",
+      "slug": "equinox"
+    },
+    {
+      "id": 4998,
+      "name": "20KW",
+      "slug": "20kw"
+    },
+    {
+      "id": 5000,
+      "name": "DMP Awnings",
+      "slug": "dmp-awnings"
+    },
+    {
+      "id": 6283,
+      "name": "Roadmaster",
+      "slug": "roadmaster"
+    },
+    {
+      "id": 6688,
+      "name": "Piedmont Custom Trailers",
+      "slug": "piedmont-custom-trailers"
+    },
+    {
+      "id": 7012,
+      "name": "Redman Welding & Trailer",
+      "slug": "redman-welding-trailer"
+    },
+    {
+      "id": 7084,
+      "name": "Roadman Campers",
+      "slug": "roadman-campers"
+    },
+    {
+      "id": 8382,
+      "name": "Admiral Drive Systems",
+      "slug": "admiral-drive-systems"
+    },
+    {
+      "id": 8808,
+      "name": "GDM Incorporated",
+      "slug": "gdm-incorporated"
+    },
+    {
+      "id": 9585,
+      "name": "Edmondson Custom Built",
+      "slug": "edmondson-custom-built"
+    },
+    {
+      "id": 9632,
+      "name": "Redman Manufacturas, S.A. DE C.V.",
+      "slug": "redman-manufacturas-s-a-de-c-v"
+    },
+    {
+      "id": 12127,
+      "name": "FDM",
+      "slug": "fdm"
+    },
+    {
+      "id": 13565,
+      "name": "Bighorn, Bighorn Traveler, Big Country, & Landmark",
+      "slug": "bighorn-bighorn-traveler-big-country-landmark"
+    },
+    {
+      "id": 15191,
+      "name": "ADMIRATION HOMES TRAILER",
+      "slug": "admiration-homes-trailer"
+    },
+    {
+      "id": 15221,
+      "name": "Landmark Industries Inc Trailer",
+      "slug": "landmark-industries-inc-trailer"
+    },
+    {
+      "id": 18379,
+      "name": "Loadmaster Trailer Company Ltd",
+      "slug": "loadmaster-trailer-company-ltd"
+    },
+    {
+      "id": 18812,
+      "name": "ROADMASTER INDUSTRIES, INC",
+      "slug": "roadmaster-industries-inc"
+    },
+    {
+      "id": 19729,
+      "name": "SSB",
+      "slug": "ssb"
+    },
+    {
+      "id": 19730,
+      "name": "GLH",
+      "slug": "glh"
+    },
+    {
+      "id": 19731,
+      "name": "SMB",
+      "slug": "smb"
+    },
+    {
+      "id": 19732,
+      "name": "RD",
+      "slug": "rd"
+    },
+    {
+      "id": 20525,
+      "name": "DMC Five Star Trailers",
+      "slug": "dmc-five-star-trailers"
+    },
+    {
+      "id": 21488,
+      "name": "TDM",
+      "slug": "tdm"
+    },
+    {
+      "id": 21916,
+      "name": "Loadmaster Manufacturing Inc Trailer",
+      "slug": "loadmaster-manufacturing-inc-trailer"
+    },
+    {
+      "id": 22023,
+      "name": "Loadmaster Trailer Mfg.",
+      "slug": "loadmaster-trailer-mfg"
+    },
+    {
+      "id": 22169,
+      "name": "DMP TRAILERS",
+      "slug": "dmp-trailers"
+    },
+    {
+      "id": 22424,
+      "name": "LoadMaster Aluminum Boat Trailers, Inc",
+      "slug": "loadmaster-aluminum-boat-trailers-inc"
+    },
+    {
+      "id": 22773,
+      "name": "DMC Inc.",
+      "slug": "dmc-inc"
+    },
+    {
+      "id": 22921,
+      "name": "Piedmont Service Trucks",
+      "slug": "piedmont-service-trucks"
+    },
+    {
+      "id": 22943,
+      "name": "RDM Products",
+      "slug": "rdm-products"
+    },
+    {
+      "id": 22965,
+      "name": "MADMAN Mfg.",
+      "slug": "madman-mfg"
+    },
+    {
+      "id": 23712,
+      "name": "Goodman HDS",
+      "slug": "goodman-hds"
+    },
+    {
+      "id": 27000,
+      "name": "Incomplete Vehicle Chassis",
+      "slug": "incomplete-vehicle-chassis"
+    },
+    {
+      "id": 28122,
+      "name": "L4",
+      "slug": "l4"
+    },
+    {
+      "id": 28123,
+      "name": "EV",
+      "slug": "ev"
+    },
+    {
+      "id": 28124,
+      "name": "L7X LSV CREW CAB",
+      "slug": "l7x-lsv-crew-cab"
+    },
+    {
+      "id": 28198,
+      "name": "Needmore Trailers",
+      "slug": "needmore-trailers"
+    },
+    {
+      "id": 28832,
+      "name": "ADMW",
+      "slug": "admw"
+    },
+    {
+      "id": 28955,
+      "name": "MDM Trailers",
+      "slug": "mdm-trailers"
+    },
+    {
+      "id": 29075,
+      "name": "ADM MANUFACTURING",
+      "slug": "adm-manufacturing"
+    },
+    {
+      "id": 29876,
+      "name": "DM",
+      "slug": "dm"
+    },
+    {
+      "id": 33343,
+      "name": "HAWK/HAWK PRO",
+      "slug": "hawk-hawk-pro"
+    },
+    {
+      "id": 33347,
+      "name": "GB100/GB200",
+      "slug": "gb100-gb200"
+    },
+    {
+      "id": 33351,
+      "name": "V80 PRO/V80 PLUS",
+      "slug": "v80-pro-v80-plus"
+    },
+    {
+      "id": 33355,
+      "name": "ROMA PRO/ROMA MAX",
+      "slug": "roma-pro-roma-max"
+    },
+    {
+      "id": 33359,
+      "name": "WAVE",
+      "slug": "wave"
+    },
+    {
+      "id": 33363,
+      "name": "V11/V15",
+      "slug": "v11-v15"
+    },
+    {
+      "id": 33367,
+      "name": "S80",
+      "slug": "s80"
+    },
+    {
+      "id": 33371,
+      "name": "Z60",
+      "slug": "z60"
+    },
+    {
+      "id": 33375,
+      "name": "XIAOLILING",
+      "slug": "xiaoliling"
+    },
+    {
+      "id": 33379,
+      "name": "C06/C07/C08/C10/C12/C24",
+      "slug": "c06-c07-c08-c10-c12-c24"
+    },
+    {
+      "id": 33383,
+      "name": "A13/A21/A22/A23/A24/A26/A27",
+      "slug": "a13-a21-a22-a23-a24-a26-a27"
+    },
+    {
+      "id": 33387,
+      "name": "S600/S700",
+      "slug": "s600-s700"
+    },
+    {
+      "id": 33391,
+      "name": "G600/G700",
+      "slug": "g600-g700"
+    },
+    {
+      "id": 33395,
+      "name": "JINYING/KAIYING/SAIYING/JUNYING",
+      "slug": "jinying-kaiying-saiying-junying"
+    },
+    {
+      "id": 33399,
+      "name": "TS1/TS2/TS3/TS5",
+      "slug": "ts1-ts2-ts3-ts5"
+    },
+    {
+      "id": 33403,
+      "name": "DM1/DM2/DM3/DM5/DM6",
+      "slug": "dm1-dm2-dm3-dm5-dm6"
+    },
+    {
+      "id": 33407,
+      "name": "MITANG/MIYOU/MIXIN/MIQI/MINI/MIWEI/MISU/MIKU",
+      "slug": "mitang-miyou-mixin-miqi-mini-miwei-misu-miku"
+    },
+    {
+      "id": 33411,
+      "name": "RONGSHI/XINSHI/RUISH/HONGSHII",
+      "slug": "rongshi-xinshi-ruish-hongshii"
+    },
+    {
+      "id": 33415,
+      "name": "EV80",
+      "slug": "ev80"
+    },
+    {
+      "id": 33419,
+      "name": "TUYUAN/TUJUN/TUJIE/TUXING/TUANG",
+      "slug": "tuyuan-tujun-tujie-tuxing-tuang"
+    },
+    {
+      "id": 33423,
+      "name": "QINTIANZHU",
+      "slug": "qintianzhu"
+    },
+    {
+      "id": 33427,
+      "name": "BAWANGLONG",
+      "slug": "bawanglong"
+    },
+    {
+      "id": 33431,
+      "name": "DAHUANGFENG",
+      "slug": "dahuangfeng"
+    },
+    {
+      "id": 33435,
+      "name": "YUTIANDI",
+      "slug": "yutiandi"
+    },
+    {
+      "id": 33439,
+      "name": "LEDIAN/LECHUN/LETIAN/LETANG/LETA/LEQING/LEBAO",
+      "slug": "ledian-lechun-letian-letang-leta-leqing-lebao"
+    },
+    {
+      "id": 33443,
+      "name": "MIYOU/MITAO/MIDOU",
+      "slug": "miyou-mitao-midou"
+    },
+    {
+      "id": 33447,
+      "name": "WEIDA/WEIXUN/WEIQI/WEIYUE/WEIYU/WEITING/WE IWUDI/WEIQING/WEIJUN/WEIQI",
+      "slug": "weida-weixun-weiqi-weiyue-weiyu-weiting-we-iwudi-weiqing-weijun-weiqi"
+    },
+    {
+      "id": 33451,
+      "name": "SUYUN/SULANG/SUKE/SUYING",
+      "slug": "suyun-sulang-suke-suying"
+    },
+    {
+      "id": 33455,
+      "name": "T3/T6/T007/TK/TTL",
+      "slug": "t3-t6-t007-tk-ttl"
+    },
+    {
+      "id": 33459,
+      "name": "XIAODIKA",
+      "slug": "xiaodika"
+    },
+    {
+      "id": 33463,
+      "name": "XINGTU/ZHENGTU",
+      "slug": "xingtu-zhengtu"
+    },
+    {
+      "id": 33467,
+      "name": "DIDONG",
+      "slug": "didong"
+    },
+    {
+      "id": 33804,
+      "name": "L5",
+      "slug": "l5"
+    },
+    {
+      "id": 33805,
+      "name": "L7",
+      "slug": "l7"
+    },
+    {
+      "id": 33806,
+      "name": "A",
+      "slug": "a"
+    },
+    {
+      "id": 35213,
+      "name": "Roadmaster LLC",
+      "slug": "roadmaster-llc"
+    },
+    {
+      "id": 35863,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 35870,
+      "name": "EM02",
+      "slug": "em02"
+    },
+    {
+      "id": 35877,
+      "name": "EM03",
+      "slug": "em03"
+    },
+    {
+      "id": 35884,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 35891,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 35898,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 35905,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 35912,
+      "name": "EM08",
+      "slug": "em08"
+    },
+    {
+      "id": 35919,
+      "name": "EM09",
+      "slug": "em09"
+    },
+    {
+      "id": 35926,
+      "name": "EM10",
+      "slug": "em10"
+    },
+    {
+      "id": 35933,
+      "name": "EM11",
+      "slug": "em11"
+    },
+    {
+      "id": 35940,
+      "name": "EM12",
+      "slug": "em12"
+    },
+    {
+      "id": 35947,
+      "name": "EM13",
+      "slug": "em13"
+    },
+    {
+      "id": 35954,
+      "name": "EM14",
+      "slug": "em14"
+    },
+    {
+      "id": 35961,
+      "name": "EM15",
+      "slug": "em15"
+    },
+    {
+      "id": 35968,
+      "name": "EM16",
+      "slug": "em16"
+    },
+    {
+      "id": 35975,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 35982,
+      "name": "EM18",
+      "slug": "em18"
+    },
+    {
+      "id": 35989,
+      "name": "EM19",
+      "slug": "em19"
+    },
+    {
+      "id": 35996,
+      "name": "EM20",
+      "slug": "em20"
+    },
+    {
+      "id": 37199,
+      "name": "Fast DMS",
+      "slug": "fast-dms"
+    },
+    {
+      "id": 37201,
+      "name": "STANDARD",
+      "slug": "standard"
+    },
+    {
+      "id": 37202,
+      "name": "INDUSTRIAL",
+      "slug": "industrial"
+    },
+    {
+      "id": 37203,
+      "name": "HEAVY",
+      "slug": "heavy"
+    },
+    {
+      "id": 37204,
+      "name": "EXTREME",
+      "slug": "extreme"
+    },
+    {
+      "id": 37312,
+      "name": "RDM Enterprises",
+      "slug": "rdm-enterprises"
+    },
+    {
+      "id": 37942,
+      "name": "YJ-Series",
+      "slug": "yj-series"
+    }
+  ]
+}

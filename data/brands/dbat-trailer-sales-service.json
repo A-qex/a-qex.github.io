@@ -1,0 +1,13 @@
+{
+  "id": 6691,
+  "name": "DBAT TRAILER SALES & SERVICE",
+  "slug": "dbat-trailer-sales-service",
+  "logo": "logos/dbat-trailer-sales-service.svg",
+  "models": [
+    {
+      "id": 18096,
+      "name": "DBAT TRAILER SALES & SERVICE",
+      "slug": "dbat-trailer-sales-service"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13565,
+  "name": "ZMOD",
+  "slug": "zmod",
+  "logo": "logos/zmod.svg",
+  "models": [
+    {
+      "id": 36101,
+      "name": "ZMod",
+      "slug": "zmod"
+    }
+  ]
+}

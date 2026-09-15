@@ -1,0 +1,13 @@
+{
+  "id": 11385,
+  "name": "SOLID POINT",
+  "slug": "solid-point",
+  "logo": "logos/solid-point.svg",
+  "models": [
+    {
+      "id": 29503,
+      "name": "Solid Point",
+      "slug": "solid-point"
+    }
+  ]
+}

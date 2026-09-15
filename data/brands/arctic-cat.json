@@ -1,0 +1,13 @@
+{
+  "id": 10190,
+  "name": "ARCTIC CAT",
+  "slug": "arctic-cat",
+  "logo": "logos/arctic-cat.svg",
+  "models": [
+    {
+      "id": 26508,
+      "name": "Arctic Cat",
+      "slug": "arctic-cat"
+    }
+  ]
+}

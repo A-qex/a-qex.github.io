@@ -1,0 +1,13 @@
+{
+  "id": 2939,
+  "name": "RIVERBED",
+  "slug": "riverbed",
+  "logo": "logos/riverbed.svg",
+  "models": [
+    {
+      "id": 6907,
+      "name": "Riverbed LLC",
+      "slug": "riverbed-llc"
+    }
+  ]
+}

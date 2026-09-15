@@ -1,0 +1,13 @@
+{
+  "id": 11435,
+  "name": "CONQUEROR TRANS",
+  "slug": "conqueror-trans",
+  "logo": "logos/conqueror-trans.svg",
+  "models": [
+    {
+      "id": 29576,
+      "name": "Conqueror Trans",
+      "slug": "conqueror-trans"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2588,
+  "name": "PACIFIC TANK ENERGY",
+  "slug": "pacific-tank-energy",
+  "logo": "logos/pacific-tank-energy.svg",
+  "models": [
+    {
+      "id": 6417,
+      "name": "Pacific Tank Trailer",
+      "slug": "pacific-tank-trailer"
+    }
+  ]
+}

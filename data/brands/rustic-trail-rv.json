@@ -1,0 +1,13 @@
+{
+  "id": 11927,
+  "name": "RUSTIC TRAIL RV",
+  "slug": "rustic-trail-rv",
+  "logo": "logos/rustic-trail-rv.svg",
+  "models": [
+    {
+      "id": 30785,
+      "name": "RUSTIC TRAIL RV",
+      "slug": "rustic-trail-rv"
+    }
+  ]
+}

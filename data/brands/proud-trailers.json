@@ -1,0 +1,13 @@
+{
+  "id": 12672,
+  "name": "PROUD TRAILERS",
+  "slug": "proud-trailers",
+  "logo": "logos/proud-trailers.svg",
+  "models": [
+    {
+      "id": 33220,
+      "name": "Proud Trailers",
+      "slug": "proud-trailers"
+    }
+  ]
+}

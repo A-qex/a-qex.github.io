@@ -1,0 +1,13 @@
+{
+  "id": 2444,
+  "name": "ONKEN'S TRAILER",
+  "slug": "onken-s-trailer",
+  "logo": "logos/onken-s-trailer.svg",
+  "models": [
+    {
+      "id": 6245,
+      "name": "Onken's Model",
+      "slug": "onken-s-model"
+    }
+  ]
+}

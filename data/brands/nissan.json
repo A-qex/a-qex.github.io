@@ -1,0 +1,228 @@
+{
+  "id": 478,
+  "name": "NISSAN",
+  "slug": "nissan",
+  "logo": "logos/nissan.svg",
+  "models": [
+    {
+      "id": 1890,
+      "name": "GT-R",
+      "slug": "gt-r"
+    },
+    {
+      "id": 1894,
+      "name": "Versa",
+      "slug": "versa"
+    },
+    {
+      "id": 1898,
+      "name": "Versa Note",
+      "slug": "versa-note"
+    },
+    {
+      "id": 1904,
+      "name": "Altima",
+      "slug": "altima"
+    },
+    {
+      "id": 1905,
+      "name": "Leaf",
+      "slug": "leaf"
+    },
+    {
+      "id": 1906,
+      "name": "370Z",
+      "slug": "370z"
+    },
+    {
+      "id": 1907,
+      "name": "Sentra",
+      "slug": "sentra"
+    },
+    {
+      "id": 1911,
+      "name": "Pathfinder",
+      "slug": "pathfinder"
+    },
+    {
+      "id": 1912,
+      "name": "Juke",
+      "slug": "juke"
+    },
+    {
+      "id": 1913,
+      "name": "Rogue",
+      "slug": "rogue"
+    },
+    {
+      "id": 1914,
+      "name": "Murano",
+      "slug": "murano"
+    },
+    {
+      "id": 1915,
+      "name": "Armada",
+      "slug": "armada"
+    },
+    {
+      "id": 1916,
+      "name": "Xterra",
+      "slug": "xterra"
+    },
+    {
+      "id": 1917,
+      "name": "Quest",
+      "slug": "quest"
+    },
+    {
+      "id": 1918,
+      "name": "NV200",
+      "slug": "nv200"
+    },
+    {
+      "id": 1919,
+      "name": "Frontier",
+      "slug": "frontier"
+    },
+    {
+      "id": 1920,
+      "name": "Titan",
+      "slug": "titan"
+    },
+    {
+      "id": 1922,
+      "name": "NV",
+      "slug": "nv"
+    },
+    {
+      "id": 2302,
+      "name": "Maxima",
+      "slug": "maxima"
+    },
+    {
+      "id": 2303,
+      "name": "350Z",
+      "slug": "350z"
+    },
+    {
+      "id": 2323,
+      "name": "X-Trail",
+      "slug": "x-trail"
+    },
+    {
+      "id": 2341,
+      "name": "Cube",
+      "slug": "cube"
+    },
+    {
+      "id": 5565,
+      "name": "240SX",
+      "slug": "240sx"
+    },
+    {
+      "id": 5566,
+      "name": "300ZX",
+      "slug": "300zx"
+    },
+    {
+      "id": 5748,
+      "name": "Pickup",
+      "slug": "pickup"
+    },
+    {
+      "id": 5756,
+      "name": "Altra-EV",
+      "slug": "altra-ev"
+    },
+    {
+      "id": 11506,
+      "name": "NX",
+      "slug": "nx"
+    },
+    {
+      "id": 11508,
+      "name": "Stanza",
+      "slug": "stanza"
+    },
+    {
+      "id": 11509,
+      "name": "Axxess",
+      "slug": "axxess"
+    },
+    {
+      "id": 13524,
+      "name": "PULSAR",
+      "slug": "pulsar"
+    },
+    {
+      "id": 14272,
+      "name": "Van",
+      "slug": "van"
+    },
+    {
+      "id": 14329,
+      "name": "Stanza Wagon",
+      "slug": "stanza-wagon"
+    },
+    {
+      "id": 14385,
+      "name": "200SX",
+      "slug": "200sx"
+    },
+    {
+      "id": 17214,
+      "name": "Rogue Sport",
+      "slug": "rogue-sport"
+    },
+    {
+      "id": 17615,
+      "name": "Sentra Classic",
+      "slug": "sentra-classic"
+    },
+    {
+      "id": 17616,
+      "name": "Altra",
+      "slug": "altra"
+    },
+    {
+      "id": 17817,
+      "name": "Micra",
+      "slug": "micra"
+    },
+    {
+      "id": 18137,
+      "name": "Rogue Select",
+      "slug": "rogue-select"
+    },
+    {
+      "id": 22791,
+      "name": "Kicks",
+      "slug": "kicks"
+    },
+    {
+      "id": 30039,
+      "name": "Nissan Z",
+      "slug": "nissan-z"
+    },
+    {
+      "id": 30884,
+      "name": "Ariya Hatchback",
+      "slug": "ariya-hatchback"
+    },
+    {
+      "id": 35324,
+      "name": "Kicks Play",
+      "slug": "kicks-play"
+    },
+    {
+      "id": 35389,
+      "name": "Kicks MPV",
+      "slug": "kicks-mpv"
+    },
+    {
+      "id": 36667,
+      "name": "Ariya MPV",
+      "slug": "ariya-mpv"
+    }
+  ]
+}

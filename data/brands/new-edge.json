@@ -1,0 +1,13 @@
+{
+  "id": 10419,
+  "name": "NEW EDGE",
+  "slug": "new-edge",
+  "logo": "logos/new-edge.svg",
+  "models": [
+    {
+      "id": 27491,
+      "name": "New Edge",
+      "slug": "new-edge"
+    }
+  ]
+}

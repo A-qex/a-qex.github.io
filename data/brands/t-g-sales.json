@@ -1,0 +1,13 @@
+{
+  "id": 7441,
+  "name": "T & G SALES",
+  "slug": "t-g-sales",
+  "logo": "logos/t-g-sales.svg",
+  "models": [
+    {
+      "id": 19833,
+      "name": "T & G Sales",
+      "slug": "t-g-sales"
+    }
+  ]
+}

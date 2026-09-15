@@ -1,0 +1,13 @@
+{
+  "id": 1074,
+  "name": "BRUMLEY MANUFACTURING",
+  "slug": "brumley-manufacturing",
+  "logo": "logos/brumley-manufacturing.svg",
+  "models": [
+    {
+      "id": 4354,
+      "name": "Brumley Manufacturing",
+      "slug": "brumley-manufacturing"
+    }
+  ]
+}

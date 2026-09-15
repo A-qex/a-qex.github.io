@@ -1,0 +1,28 @@
+{
+  "id": 3235,
+  "name": "RHM",
+  "slug": "rhm",
+  "logo": "logos/rhm.svg",
+  "models": [
+    {
+      "id": 7368,
+      "name": "Targhee",
+      "slug": "targhee"
+    },
+    {
+      "id": 7369,
+      "name": "Trekk",
+      "slug": "trekk"
+    },
+    {
+      "id": 30152,
+      "name": "Wingman",
+      "slug": "wingman"
+    },
+    {
+      "id": 30153,
+      "name": "Glacier",
+      "slug": "glacier"
+    }
+  ]
+}

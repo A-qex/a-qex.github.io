@@ -1,0 +1,13 @@
+{
+  "id": 935,
+  "name": "DEPUY'S CUSTOM CYCLES",
+  "slug": "depuy-s-custom-cycles",
+  "logo": "logos/depuy-s-custom-cycles.svg",
+  "models": [
+    {
+      "id": 4134,
+      "name": "DePuy's Custom Cycles",
+      "slug": "depuy-s-custom-cycles"
+    }
+  ]
+}

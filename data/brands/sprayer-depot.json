@@ -1,0 +1,13 @@
+{
+  "id": 12110,
+  "name": "SPRAYER DEPOT",
+  "slug": "sprayer-depot",
+  "logo": "logos/sprayer-depot.svg",
+  "models": [
+    {
+      "id": 31488,
+      "name": "SPRAYER DEPOT",
+      "slug": "sprayer-depot"
+    }
+  ]
+}

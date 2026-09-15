@@ -1,0 +1,13 @@
+{
+  "id": 10227,
+  "name": "AQUAHAWK",
+  "slug": "aquahawk",
+  "logo": "logos/aquahawk.svg",
+  "models": [
+    {
+      "id": 26860,
+      "name": "Aquahawk",
+      "slug": "aquahawk"
+    }
+  ]
+}

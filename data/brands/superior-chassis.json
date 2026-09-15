@@ -1,0 +1,13 @@
+{
+  "id": 12478,
+  "name": "SUPERIOR CHASSIS",
+  "slug": "superior-chassis",
+  "logo": "logos/superior-chassis.svg",
+  "models": [
+    {
+      "id": 32545,
+      "name": "SUPERIOR CHASSIS",
+      "slug": "superior-chassis"
+    }
+  ]
+}

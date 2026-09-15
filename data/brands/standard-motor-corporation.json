@@ -1,0 +1,13 @@
+{
+  "id": 3461,
+  "name": "STANDARD MOTOR CORPORATION",
+  "slug": "standard-motor-corporation",
+  "logo": "logos/standard-motor-corporation.svg",
+  "models": [
+    {
+      "id": 7749,
+      "name": "Standard Motor Corporation",
+      "slug": "standard-motor-corporation"
+    }
+  ]
+}

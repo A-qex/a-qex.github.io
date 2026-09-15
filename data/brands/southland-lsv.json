@@ -1,0 +1,13 @@
+{
+  "id": 12038,
+  "name": "SOUTHLAND LSV",
+  "slug": "southland-lsv",
+  "logo": "logos/southland-lsv.svg",
+  "models": [
+    {
+      "id": 31182,
+      "name": "Southland LSV",
+      "slug": "southland-lsv"
+    }
+  ]
+}

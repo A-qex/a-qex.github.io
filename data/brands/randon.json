@@ -1,0 +1,18 @@
+{
+  "id": 11702,
+  "name": "RANDON",
+  "slug": "randon",
+  "logo": "logos/randon.svg",
+  "models": [
+    {
+      "id": 30266,
+      "name": "Randon",
+      "slug": "randon"
+    },
+    {
+      "id": 30625,
+      "name": "RANDON NORTH AMERICA LLC",
+      "slug": "randon-north-america-llc"
+    }
+  ]
+}

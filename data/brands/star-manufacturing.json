@@ -1,0 +1,43 @@
+{
+  "id": 13810,
+  "name": "STAR MANUFACTURING",
+  "slug": "star-manufacturing",
+  "logo": "logos/star-manufacturing.svg",
+  "models": [
+    {
+      "id": 5171,
+      "name": "Central Star Manufacturing",
+      "slug": "central-star-manufacturing"
+    },
+    {
+      "id": 7293,
+      "name": "Rollingstar Manufacturing, Inc.",
+      "slug": "rollingstar-manufacturing-inc"
+    },
+    {
+      "id": 8216,
+      "name": "Westar Manufacturing",
+      "slug": "westar-manufacturing"
+    },
+    {
+      "id": 9084,
+      "name": "Lonestar Manufacturing",
+      "slug": "lonestar-manufacturing"
+    },
+    {
+      "id": 27421,
+      "name": "NEUSTAR MANUFACTURING INC",
+      "slug": "neustar-manufacturing-inc"
+    },
+    {
+      "id": 35108,
+      "name": "STAR MANUFACTURING INC",
+      "slug": "star-manufacturing-inc"
+    },
+    {
+      "id": 36995,
+      "name": "Star Manufacturing",
+      "slug": "star-manufacturing"
+    }
+  ]
+}

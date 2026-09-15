@@ -1,0 +1,13 @@
+{
+  "id": 10448,
+  "name": "EARTH TRAVELER",
+  "slug": "earth-traveler",
+  "logo": "logos/earth-traveler.svg",
+  "models": [
+    {
+      "id": 27559,
+      "name": "Earth Traveler",
+      "slug": "earth-traveler"
+    }
+  ]
+}

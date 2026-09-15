@@ -1,0 +1,13 @@
+{
+  "id": 2414,
+  "name": "DYNAFAB",
+  "slug": "dynafab",
+  "logo": "logos/dynafab.svg",
+  "models": [
+    {
+      "id": 6201,
+      "name": "Dynafab Trailer",
+      "slug": "dynafab-trailer"
+    }
+  ]
+}

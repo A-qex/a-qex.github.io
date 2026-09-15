@@ -1,0 +1,13 @@
+{
+  "id": 13759,
+  "name": "VENUS FAB",
+  "slug": "venus-fab",
+  "logo": "logos/venus-fab.svg",
+  "models": [
+    {
+      "id": 36841,
+      "name": "Venus Fab",
+      "slug": "venus-fab"
+    }
+  ]
+}

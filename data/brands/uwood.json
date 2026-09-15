@@ -1,0 +1,13 @@
+{
+  "id": 3774,
+  "name": "UWOOD",
+  "slug": "uwood",
+  "logo": "logos/uwood.svg",
+  "models": [
+    {
+      "id": 8279,
+      "name": "Uwood",
+      "slug": "uwood"
+    }
+  ]
+}

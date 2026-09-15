@@ -1,0 +1,13 @@
+{
+  "id": 3478,
+  "name": "QUALITY PERFORMANCE TRAILERS",
+  "slug": "quality-performance-trailers",
+  "logo": "logos/quality-performance-trailers.svg",
+  "models": [
+    {
+      "id": 7772,
+      "name": "Quality Performance Trailers",
+      "slug": "quality-performance-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4867,
+  "name": "TRANSPORT BUDDY",
+  "slug": "transport-buddy",
+  "logo": "logos/transport-buddy.svg",
+  "models": [
+    {
+      "id": 11398,
+      "name": "Transport Buddy",
+      "slug": "transport-buddy"
+    }
+  ]
+}

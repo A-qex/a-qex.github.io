@@ -1,0 +1,13 @@
+{
+  "id": 8423,
+  "name": "TEXAS PRECISION",
+  "slug": "texas-precision",
+  "logo": "logos/texas-precision.svg",
+  "models": [
+    {
+      "id": 22344,
+      "name": "Texas Precision",
+      "slug": "texas-precision"
+    }
+  ]
+}

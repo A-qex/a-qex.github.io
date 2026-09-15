@@ -1,0 +1,13 @@
+{
+  "id": 12352,
+  "name": "PORTABLE CAR HOIST",
+  "slug": "portable-car-hoist",
+  "logo": "logos/portable-car-hoist.svg",
+  "models": [
+    {
+      "id": 32246,
+      "name": "PORTABLE CAR HOIST",
+      "slug": "portable-car-hoist"
+    }
+  ]
+}

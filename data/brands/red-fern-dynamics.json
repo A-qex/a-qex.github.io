@@ -1,0 +1,13 @@
+{
+  "id": 5135,
+  "name": "RED FERN DYNAMICS",
+  "slug": "red-fern-dynamics",
+  "logo": "logos/red-fern-dynamics.svg",
+  "models": [
+    {
+      "id": 12859,
+      "name": "Red Fern Dynamics",
+      "slug": "red-fern-dynamics"
+    }
+  ]
+}

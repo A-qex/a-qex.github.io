@@ -1,0 +1,13 @@
+{
+  "id": 10735,
+  "name": "ONE WAY AUTO",
+  "slug": "one-way-auto",
+  "logo": "logos/one-way-auto.svg",
+  "models": [
+    {
+      "id": 28180,
+      "name": "ONE WAY AUTO",
+      "slug": "one-way-auto"
+    }
+  ]
+}

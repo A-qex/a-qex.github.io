@@ -1,0 +1,13 @@
+{
+  "id": 9704,
+  "name": "POWER TRIP RENTALS, LLC",
+  "slug": "power-trip-rentals-llc",
+  "logo": "logos/power-trip-rentals-llc.svg",
+  "models": [
+    {
+      "id": 24800,
+      "name": "Power Trip Rentals, LLC",
+      "slug": "power-trip-rentals-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4664,
+  "name": "RIVER STEEL",
+  "slug": "river-steel",
+  "logo": "logos/river-steel.svg",
+  "models": [
+    {
+      "id": 9911,
+      "name": "River Steel, Inc.",
+      "slug": "river-steel-inc"
+    }
+  ]
+}

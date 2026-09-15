@@ -1,0 +1,13 @@
+{
+  "id": 6702,
+  "name": "DIRECT SALES",
+  "slug": "direct-sales",
+  "logo": "logos/direct-sales.svg",
+  "models": [
+    {
+      "id": 18112,
+      "name": "DIRECT SALES",
+      "slug": "direct-sales"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 4765,
+  "name": "SMART TRAILER",
+  "slug": "smart-trailer",
+  "logo": "logos/smart-trailer.svg",
+  "models": [
+    {
+      "id": 12126,
+      "name": "Smart Trailers",
+      "slug": "smart-trailers"
+    },
+    {
+      "id": 12297,
+      "name": "Smart Trailer",
+      "slug": "smart-trailer"
+    },
+    {
+      "id": 18390,
+      "name": "SMART TRAILERS, INC.",
+      "slug": "smart-trailers-inc"
+    },
+    {
+      "id": 27412,
+      "name": "Beverage Industry",
+      "slug": "beverage-industry"
+    },
+    {
+      "id": 27413,
+      "name": "Catering / Food Industry",
+      "slug": "catering-food-industry"
+    },
+    {
+      "id": 27414,
+      "name": "Construction Industry",
+      "slug": "construction-industry"
+    },
+    {
+      "id": 27415,
+      "name": "Open Platform",
+      "slug": "open-platform"
+    }
+  ]
+}

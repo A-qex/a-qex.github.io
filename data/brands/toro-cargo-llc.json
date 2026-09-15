@@ -1,0 +1,13 @@
+{
+  "id": 10175,
+  "name": "TORO CARGO, LLC",
+  "slug": "toro-cargo-llc",
+  "logo": "logos/toro-cargo-llc.svg",
+  "models": [
+    {
+      "id": 26480,
+      "name": "Toro Cargo, LLC",
+      "slug": "toro-cargo-llc"
+    }
+  ]
+}

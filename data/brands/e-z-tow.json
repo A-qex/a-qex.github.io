@@ -1,0 +1,13 @@
+{
+  "id": 6149,
+  "name": "E-Z TOW",
+  "slug": "e-z-tow",
+  "logo": "logos/e-z-tow.svg",
+  "models": [
+    {
+      "id": 16282,
+      "name": "E-Z Tow",
+      "slug": "e-z-tow"
+    }
+  ]
+}

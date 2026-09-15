@@ -1,0 +1,13 @@
+{
+  "id": 1343,
+  "name": "BLACK WIDOW CUSTOM MOTORCYCLE WORKS",
+  "slug": "black-widow-custom-motorcycle-works",
+  "logo": "logos/black-widow-custom-motorcycle-works.svg",
+  "models": [
+    {
+      "id": 26721,
+      "name": "Black Widow Custom Motorcycle Works",
+      "slug": "black-widow-custom-motorcycle-works"
+    }
+  ]
+}

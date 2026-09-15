@@ -1,0 +1,13 @@
+{
+  "id": 8619,
+  "name": "CALI CUSTOM TRAILERS",
+  "slug": "cali-custom-trailers",
+  "logo": "logos/cali-custom-trailers.svg",
+  "models": [
+    {
+      "id": 22626,
+      "name": "Cali Custom Trailers",
+      "slug": "cali-custom-trailers"
+    }
+  ]
+}

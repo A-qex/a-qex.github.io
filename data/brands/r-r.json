@@ -1,0 +1,48 @@
+{
+  "id": 5774,
+  "name": "R & R",
+  "slug": "r-r",
+  "logo": "logos/r-r.svg",
+  "models": [
+    {
+      "id": 15129,
+      "name": "R & R Tractor Trailer Sales and Parts",
+      "slug": "r-r-tractor-trailer-sales-and-parts"
+    },
+    {
+      "id": 17571,
+      "name": "R & R CUSTOM TRAILERS & PARTS INC",
+      "slug": "r-r-custom-trailers-parts-inc"
+    },
+    {
+      "id": 18941,
+      "name": "INDEPENDENT TRAILER & REPAIR, INC",
+      "slug": "independent-trailer-repair-inc"
+    },
+    {
+      "id": 21386,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    },
+    {
+      "id": 21507,
+      "name": "R & R FARMS, MFG",
+      "slug": "r-r-farms-mfg"
+    },
+    {
+      "id": 21659,
+      "name": "R & R Welding",
+      "slug": "r-r-welding"
+    },
+    {
+      "id": 22599,
+      "name": "Colfax Trailer & Repair, LLC",
+      "slug": "colfax-trailer-repair-llc"
+    },
+    {
+      "id": 25931,
+      "name": "P&C Trailer & Repair, LLC",
+      "slug": "p-c-trailer-repair-llc"
+    }
+  ]
+}

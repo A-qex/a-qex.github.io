@@ -1,0 +1,13 @@
+{
+  "id": 2647,
+  "name": "R & H SPECIALTIES",
+  "slug": "r-h-specialties",
+  "logo": "logos/r-h-specialties.svg",
+  "models": [
+    {
+      "id": 6499,
+      "name": "R & H Specialties",
+      "slug": "r-h-specialties"
+    }
+  ]
+}

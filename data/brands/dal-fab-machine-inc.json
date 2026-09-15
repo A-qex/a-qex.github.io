@@ -1,0 +1,13 @@
+{
+  "id": 7802,
+  "name": "DAL-FAB & MACHINE, INC",
+  "slug": "dal-fab-machine-inc",
+  "logo": "logos/dal-fab-machine-inc.svg",
+  "models": [
+    {
+      "id": 20959,
+      "name": "Dal-Fab & Machine, Inc Trailer",
+      "slug": "dal-fab-machine-inc-trailer"
+    }
+  ]
+}

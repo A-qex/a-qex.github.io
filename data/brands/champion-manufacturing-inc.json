@@ -1,0 +1,13 @@
+{
+  "id": 6050,
+  "name": "CHAMPION MANUFACTURING INC",
+  "slug": "champion-manufacturing-inc",
+  "logo": "logos/champion-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 15828,
+      "name": "Champion Manufacturing Inc",
+      "slug": "champion-manufacturing-inc"
+    }
+  ]
+}

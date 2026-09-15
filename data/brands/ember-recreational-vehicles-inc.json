@@ -1,0 +1,28 @@
+{
+  "id": 11287,
+  "name": "EMBER RECREATIONAL VEHICLES, INC",
+  "slug": "ember-recreational-vehicles-inc",
+  "logo": "logos/ember-recreational-vehicles-inc.svg",
+  "models": [
+    {
+      "id": 29334,
+      "name": "Overland Series",
+      "slug": "overland-series"
+    },
+    {
+      "id": 30156,
+      "name": "Touring Edition",
+      "slug": "touring-edition"
+    },
+    {
+      "id": 30157,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 32656,
+      "name": "E-Series",
+      "slug": "e-series"
+    }
+  ]
+}

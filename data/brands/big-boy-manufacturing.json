@@ -1,0 +1,13 @@
+{
+  "id": 955,
+  "name": "BIG BOY MANUFACTURING",
+  "slug": "big-boy-manufacturing",
+  "logo": "logos/big-boy-manufacturing.svg",
+  "models": [
+    {
+      "id": 5618,
+      "name": "Big Boy Manufacturing",
+      "slug": "big-boy-manufacturing"
+    }
+  ]
+}

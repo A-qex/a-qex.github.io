@@ -1,0 +1,13 @@
+{
+  "id": 3250,
+  "name": "S & S TRAILER & TRUCK EQUIPMENT",
+  "slug": "s-s-trailer-truck-equipment",
+  "logo": "logos/s-s-trailer-truck-equipment.svg",
+  "models": [
+    {
+      "id": 7385,
+      "name": "S & S Trailer & Truck Equipment",
+      "slug": "s-s-trailer-truck-equipment"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5147,
+  "name": "CATAMARAN CRUISERS",
+  "slug": "catamaran-cruisers",
+  "logo": "logos/catamaran-cruisers.svg",
+  "models": [
+    {
+      "id": 12894,
+      "name": "Catamaran Cruisers",
+      "slug": "catamaran-cruisers"
+    }
+  ]
+}

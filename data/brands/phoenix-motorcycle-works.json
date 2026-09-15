@@ -1,0 +1,13 @@
+{
+  "id": 4244,
+  "name": "PHOENIX MOTORCYCLE WORKS",
+  "slug": "phoenix-motorcycle-works",
+  "logo": "logos/phoenix-motorcycle-works.svg",
+  "models": [
+    {
+      "id": 9021,
+      "name": "PHOENIX MOTORCYCLE WORKS",
+      "slug": "phoenix-motorcycle-works"
+    }
+  ]
+}

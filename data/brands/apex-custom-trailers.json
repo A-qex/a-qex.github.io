@@ -1,0 +1,13 @@
+{
+  "id": 8673,
+  "name": "APEX CUSTOM TRAILERS",
+  "slug": "apex-custom-trailers",
+  "logo": "logos/apex-custom-trailers.svg",
+  "models": [
+    {
+      "id": 22728,
+      "name": "Apex Custom Trailers",
+      "slug": "apex-custom-trailers"
+    }
+  ]
+}

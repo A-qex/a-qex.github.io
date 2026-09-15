@@ -1,0 +1,13 @@
+{
+  "id": 4869,
+  "name": "UTILITY BUDDY",
+  "slug": "utility-buddy",
+  "logo": "logos/utility-buddy.svg",
+  "models": [
+    {
+      "id": 11399,
+      "name": "Utility Buddy",
+      "slug": "utility-buddy"
+    }
+  ]
+}

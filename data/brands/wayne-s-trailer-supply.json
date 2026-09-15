@@ -1,0 +1,13 @@
+{
+  "id": 7948,
+  "name": "WAYNE'S TRAILER SUPPLY",
+  "slug": "wayne-s-trailer-supply",
+  "logo": "logos/wayne-s-trailer-supply.svg",
+  "models": [
+    {
+      "id": 21242,
+      "name": "Wayne's Trailer Supply",
+      "slug": "wayne-s-trailer-supply"
+    }
+  ]
+}

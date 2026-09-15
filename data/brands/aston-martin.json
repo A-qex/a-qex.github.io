@@ -1,0 +1,98 @@
+{
+  "id": 440,
+  "name": "ASTON MARTIN",
+  "slug": "aston-martin",
+  "logo": "logos/aston-martin.svg",
+  "models": [
+    {
+      "id": 1684,
+      "name": "V8 Vantage",
+      "slug": "v8-vantage"
+    },
+    {
+      "id": 1686,
+      "name": "DBS",
+      "slug": "dbs"
+    },
+    {
+      "id": 1687,
+      "name": "DB9",
+      "slug": "db9"
+    },
+    {
+      "id": 1688,
+      "name": "Rapide",
+      "slug": "rapide"
+    },
+    {
+      "id": 1695,
+      "name": "V12 Vantage",
+      "slug": "v12-vantage"
+    },
+    {
+      "id": 1697,
+      "name": "Virage",
+      "slug": "virage"
+    },
+    {
+      "id": 1701,
+      "name": "Vanquish",
+      "slug": "vanquish"
+    },
+    {
+      "id": 13751,
+      "name": "DB11",
+      "slug": "db11"
+    },
+    {
+      "id": 14157,
+      "name": "Lagonda",
+      "slug": "lagonda"
+    },
+    {
+      "id": 14162,
+      "name": "Vantage",
+      "slug": "vantage"
+    },
+    {
+      "id": 14164,
+      "name": "V8",
+      "slug": "v8"
+    },
+    {
+      "id": 19610,
+      "name": "Vanquish Zagato",
+      "slug": "vanquish-zagato"
+    },
+    {
+      "id": 27591,
+      "name": "DBX",
+      "slug": "dbx"
+    },
+    {
+      "id": 32082,
+      "name": "DB12",
+      "slug": "db12"
+    },
+    {
+      "id": 33264,
+      "name": "Valour",
+      "slug": "valour"
+    },
+    {
+      "id": 35163,
+      "name": "DB7",
+      "slug": "db7"
+    },
+    {
+      "id": 35216,
+      "name": "Valiant",
+      "slug": "valiant"
+    },
+    {
+      "id": 36621,
+      "name": "Valhalla",
+      "slug": "valhalla"
+    }
+  ]
+}

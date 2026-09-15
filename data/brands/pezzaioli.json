@@ -1,0 +1,13 @@
+{
+  "id": 4874,
+  "name": "PEZZAIOLI",
+  "slug": "pezzaioli",
+  "logo": "logos/pezzaioli.svg",
+  "models": [
+    {
+      "id": 11487,
+      "name": "Pezzaioli",
+      "slug": "pezzaioli"
+    }
+  ]
+}

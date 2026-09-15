@@ -1,0 +1,38 @@
+{
+  "id": 3873,
+  "name": "ZHEJIANG KANGDI VEHICLES",
+  "slug": "zhejiang-kangdi-vehicles",
+  "logo": "logos/zhejiang-kangdi-vehicles.svg",
+  "models": [
+    {
+      "id": 8452,
+      "name": "Utility Vehicle",
+      "slug": "utility-vehicle"
+    },
+    {
+      "id": 28578,
+      "name": "All terrain vehicle",
+      "slug": "all-terrain-vehicle"
+    },
+    {
+      "id": 28579,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 28580,
+      "name": "Golf car",
+      "slug": "golf-car"
+    },
+    {
+      "id": 28581,
+      "name": "Motorcycle",
+      "slug": "motorcycle"
+    },
+    {
+      "id": 28582,
+      "name": "Go-kart",
+      "slug": "go-kart"
+    }
+  ]
+}

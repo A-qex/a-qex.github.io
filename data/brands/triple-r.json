@@ -1,0 +1,23 @@
+{
+  "id": 7718,
+  "name": "TRIPLE R",
+  "slug": "triple-r",
+  "logo": "logos/triple-r.svg",
+  "models": [
+    {
+      "id": 7911,
+      "name": "TRIPLE R TRAILER SALES, INC",
+      "slug": "triple-r-trailer-sales-inc"
+    },
+    {
+      "id": 20742,
+      "name": "Triple R Trailer",
+      "slug": "triple-r-trailer"
+    },
+    {
+      "id": 34706,
+      "name": "RRR",
+      "slug": "rrr"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": 10378,
+  "name": "WOLF",
+  "slug": "wolf",
+  "logo": "logos/wolf.svg",
+  "models": [
+    {
+      "id": 4139,
+      "name": "Cub Lynx",
+      "slug": "cub-lynx"
+    },
+    {
+      "id": 4764,
+      "name": "GREAT WOLF TRAILERS",
+      "slug": "great-wolf-trailers"
+    },
+    {
+      "id": 5893,
+      "name": "Lone Wolf Customs",
+      "slug": "lone-wolf-customs"
+    },
+    {
+      "id": 6901,
+      "name": "Riverwolf Boats Inc.",
+      "slug": "riverwolf-boats-inc"
+    },
+    {
+      "id": 7833,
+      "name": "Timberwolf Manufacturing Corporation",
+      "slug": "timberwolf-manufacturing-corporation"
+    },
+    {
+      "id": 9083,
+      "name": "Lone Wolf Trailer Co., Inc.",
+      "slug": "lone-wolf-trailer-co-inc"
+    },
+    {
+      "id": 9276,
+      "name": "Wolfe Electric",
+      "slug": "wolfe-electric"
+    },
+    {
+      "id": 11931,
+      "name": "Wolfpack Chassis, LLC",
+      "slug": "wolfpack-chassis-llc"
+    },
+    {
+      "id": 17667,
+      "name": "WOLF TRAILERS",
+      "slug": "wolf-trailers"
+    },
+    {
+      "id": 20349,
+      "name": "Wolf-Trax Trailer",
+      "slug": "wolf-trax-trailer"
+    },
+    {
+      "id": 22546,
+      "name": "Wolfgang Cycles",
+      "slug": "wolfgang-cycles"
+    },
+    {
+      "id": 23133,
+      "name": "Wolf Coach",
+      "slug": "wolf-coach"
+    },
+    {
+      "id": 23736,
+      "name": "Wolf Industries, Inc.",
+      "slug": "wolf-industries-inc"
+    },
+    {
+      "id": 27398,
+      "name": "STRIKER",
+      "slug": "striker"
+    },
+    {
+      "id": 28950,
+      "name": "WOLF INNOVATIONS",
+      "slug": "wolf-innovations"
+    },
+    {
+      "id": 30488,
+      "name": "Wolf Mfg, LLC",
+      "slug": "wolf-mfg-llc"
+    },
+    {
+      "id": 33801,
+      "name": "IRONWOLF TRAILERS",
+      "slug": "ironwolf-trailers"
+    },
+    {
+      "id": 35170,
+      "name": "Wolf Design Metal Fabrication",
+      "slug": "wolf-design-metal-fabrication"
+    },
+    {
+      "id": 37656,
+      "name": "Wolftrack Trailers",
+      "slug": "wolftrack-trailers"
+    }
+  ]
+}

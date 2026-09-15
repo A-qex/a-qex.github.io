@@ -1,0 +1,13 @@
+{
+  "id": 8196,
+  "name": "BES&T INC",
+  "slug": "bes-t-inc",
+  "logo": "logos/bes-t-inc.svg",
+  "models": [
+    {
+      "id": 21861,
+      "name": "BES&T Inc Trailer",
+      "slug": "bes-t-inc-trailer"
+    }
+  ]
+}

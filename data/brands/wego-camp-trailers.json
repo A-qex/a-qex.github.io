@@ -1,0 +1,13 @@
+{
+  "id": 10782,
+  "name": "WEGO CAMP TRAILERS",
+  "slug": "wego-camp-trailers",
+  "logo": "logos/wego-camp-trailers.svg",
+  "models": [
+    {
+      "id": 28273,
+      "name": "WeGo Camp Trailers",
+      "slug": "wego-camp-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1880,
+  "name": "O & J TRAILER SYSTEMS",
+  "slug": "o-j-trailer-systems",
+  "logo": "logos/o-j-trailer-systems.svg",
+  "models": [
+    {
+      "id": 5376,
+      "name": "Knighten Machine & Service",
+      "slug": "knighten-machine-service"
+    }
+  ]
+}

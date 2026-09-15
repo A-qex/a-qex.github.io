@@ -1,0 +1,13 @@
+{
+  "id": 3439,
+  "name": "VIPER MOTORCYCLE COMPANY",
+  "slug": "viper-motorcycle-company",
+  "logo": "logos/viper-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 7738,
+      "name": "Viper Motorcycle Company",
+      "slug": "viper-motorcycle-company"
+    }
+  ]
+}

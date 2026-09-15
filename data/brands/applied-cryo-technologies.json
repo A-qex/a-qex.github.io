@@ -1,0 +1,13 @@
+{
+  "id": 843,
+  "name": "APPLIED CRYO TECHNOLOGIES",
+  "slug": "applied-cryo-technologies",
+  "logo": "logos/applied-cryo-technologies.svg",
+  "models": [
+    {
+      "id": 4018,
+      "name": "Applied Cryo Technologies",
+      "slug": "applied-cryo-technologies"
+    }
+  ]
+}

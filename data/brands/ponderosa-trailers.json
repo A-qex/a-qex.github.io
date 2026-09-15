@@ -1,0 +1,13 @@
+{
+  "id": 9405,
+  "name": "PONDEROSA TRAILERS",
+  "slug": "ponderosa-trailers",
+  "logo": "logos/ponderosa-trailers.svg",
+  "models": [
+    {
+      "id": 23667,
+      "name": "Ponderosa Trailers",
+      "slug": "ponderosa-trailers"
+    }
+  ]
+}

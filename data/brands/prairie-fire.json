@@ -1,0 +1,13 @@
+{
+  "id": 11907,
+  "name": "PRAIRIE FIRE",
+  "slug": "prairie-fire",
+  "logo": "logos/prairie-fire.svg",
+  "models": [
+    {
+      "id": 30747,
+      "name": "Prairie Fire",
+      "slug": "prairie-fire"
+    }
+  ]
+}

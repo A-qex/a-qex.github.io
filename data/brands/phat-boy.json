@@ -1,0 +1,13 @@
+{
+  "id": 11726,
+  "name": "PHAT BOY",
+  "slug": "phat-boy",
+  "logo": "logos/phat-boy.svg",
+  "models": [
+    {
+      "id": 30322,
+      "name": "Phat Boy",
+      "slug": "phat-boy"
+    }
+  ]
+}

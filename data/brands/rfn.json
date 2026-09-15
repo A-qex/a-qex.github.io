@@ -1,0 +1,18 @@
+{
+  "id": 14106,
+  "name": "RFN",
+  "slug": "rfn",
+  "logo": "logos/rfn.svg",
+  "models": [
+    {
+      "id": 37985,
+      "name": "Ares Rally Pro",
+      "slug": "ares-rally-pro"
+    },
+    {
+      "id": 37986,
+      "name": "Warrior Pro",
+      "slug": "warrior-pro"
+    }
+  ]
+}

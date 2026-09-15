@@ -1,0 +1,13 @@
+{
+  "id": 6313,
+  "name": "RENAISSANCE",
+  "slug": "renaissance",
+  "logo": "logos/renaissance.svg",
+  "models": [
+    {
+      "id": 17532,
+      "name": "Tropica",
+      "slug": "tropica"
+    }
+  ]
+}

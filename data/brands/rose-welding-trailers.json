@@ -1,0 +1,13 @@
+{
+  "id": 9609,
+  "name": "ROSE WELDING & TRAILERS",
+  "slug": "rose-welding-trailers",
+  "logo": "logos/rose-welding-trailers.svg",
+  "models": [
+    {
+      "id": 24058,
+      "name": "Rose Welding & Trailers",
+      "slug": "rose-welding-trailers"
+    }
+  ]
+}

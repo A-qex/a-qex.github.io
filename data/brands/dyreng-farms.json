@@ -1,0 +1,13 @@
+{
+  "id": 9519,
+  "name": "DYRENG FARMS",
+  "slug": "dyreng-farms",
+  "logo": "logos/dyreng-farms.svg",
+  "models": [
+    {
+      "id": 23799,
+      "name": "Dyreng Farms",
+      "slug": "dyreng-farms"
+    }
+  ]
+}
