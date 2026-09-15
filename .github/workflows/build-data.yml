@@ -1,0 +1,38 @@
+name: Build Car Data
+
+# Runs the data-fetch script in GitHub's cloud (no local setup needed)
+# and commits the generated /data folder back to your repo.
+#
+# Trigger it manually from the "Actions" tab in your repo on github.com,
+# or let it run automatically once a month to keep data fresh.
+
+on:
+  workflow_dispatch:      # lets you click "Run workflow" manually in the browser
+  schedule:
+    - cron: "0 3 1 * *"   # runs at 3am UTC on the 1st of every month
+
+permissions:
+  contents: write         # needed so the workflow can commit the data files
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run data build script
+        run: node build-data.js
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || git commit -m "Update car data $(date +'%Y-%m-%d')"
+          git push
