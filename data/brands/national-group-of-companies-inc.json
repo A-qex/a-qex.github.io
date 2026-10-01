@@ -1,0 +1,33 @@
+{
+  "id": 7150,
+  "name": "NATIONAL GROUP OF COMPANIES, INC",
+  "slug": "national-group-of-companies-inc",
+  "logo": "logos/national-group-of-companies-inc.svg",
+  "models": [
+    {
+      "id": 19018,
+      "name": "MOBILE UNIT",
+      "slug": "mobile-unit"
+    },
+    {
+      "id": 19019,
+      "name": "TIRE CUTTER",
+      "slug": "tire-cutter"
+    },
+    {
+      "id": 19020,
+      "name": "POWER CUTTER",
+      "slug": "power-cutter"
+    },
+    {
+      "id": 19021,
+      "name": "SUPER CUTTER",
+      "slug": "super-cutter"
+    },
+    {
+      "id": 19022,
+      "name": "MISCELLANEOUS TRAILERS",
+      "slug": "miscellaneous-trailers"
+    }
+  ]
+}

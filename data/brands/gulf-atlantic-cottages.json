@@ -1,0 +1,13 @@
+{
+  "id": 12318,
+  "name": "GULF ATLANTIC COTTAGES",
+  "slug": "gulf-atlantic-cottages",
+  "logo": "logos/gulf-atlantic-cottages.svg",
+  "models": [
+    {
+      "id": 32078,
+      "name": "Gulf Atlantic Cottages",
+      "slug": "gulf-atlantic-cottages"
+    }
+  ]
+}

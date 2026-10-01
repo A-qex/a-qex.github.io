@@ -1,0 +1,73 @@
+{
+  "id": 595,
+  "name": "GEM",
+  "slug": "gem",
+  "logo": "logos/gem.svg",
+  "models": [
+    {
+      "id": 3529,
+      "name": "GEM",
+      "slug": "gem"
+    },
+    {
+      "id": 5300,
+      "name": "Enclosed Trailer",
+      "slug": "enclosed-trailer"
+    },
+    {
+      "id": 5301,
+      "name": "Mobile Frac Storage Tank",
+      "slug": "mobile-frac-storage-tank"
+    },
+    {
+      "id": 5990,
+      "name": "Harris Waste Management Group, Inc.",
+      "slug": "harris-waste-management-group-inc"
+    },
+    {
+      "id": 8889,
+      "name": "Hageman's Custom Welding",
+      "slug": "hageman-s-custom-welding"
+    },
+    {
+      "id": 8970,
+      "name": "Judgement Custom Design",
+      "slug": "judgement-custom-design"
+    },
+    {
+      "id": 20529,
+      "name": "GEMINI AUTO & TRAILER INC",
+      "slug": "gemini-auto-trailer-inc"
+    },
+    {
+      "id": 21522,
+      "name": "Tanglewood Management LLC",
+      "slug": "tanglewood-management-llc"
+    },
+    {
+      "id": 22396,
+      "name": "Mid-South Management",
+      "slug": "mid-south-management"
+    },
+    {
+      "id": 22618,
+      "name": "GEM-L INC",
+      "slug": "gem-l-inc"
+    },
+    {
+      "id": 29552,
+      "name": "GEM",
+      "slug": "gem"
+    },
+    {
+      "id": 29553,
+      "name": "Asphalt",
+      "slug": "asphalt"
+    },
+    {
+      "id": 36436,
+      "name": "EVC",
+      "slug": "evc"
+    }
+  ]
+}

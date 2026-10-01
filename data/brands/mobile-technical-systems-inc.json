@@ -1,0 +1,13 @@
+{
+  "id": 7784,
+  "name": "MOBILE TECHNICAL SYSTEMS, INC",
+  "slug": "mobile-technical-systems-inc",
+  "logo": "logos/mobile-technical-systems-inc.svg",
+  "models": [
+    {
+      "id": 20883,
+      "name": "Mobile Technical Systems, Inc Trailer",
+      "slug": "mobile-technical-systems-inc-trailer"
+    }
+  ]
+}

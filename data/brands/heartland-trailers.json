@@ -1,0 +1,13 @@
+{
+  "id": 2281,
+  "name": "HEARTLAND TRAILERS",
+  "slug": "heartland-trailers",
+  "logo": "logos/heartland-trailers.svg",
+  "models": [
+    {
+      "id": 17846,
+      "name": "Heartland Trailers of BC",
+      "slug": "heartland-trailers-of-bc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10886,
+  "name": "IRON LITE",
+  "slug": "iron-lite",
+  "logo": "logos/iron-lite.svg",
+  "models": [
+    {
+      "id": 28466,
+      "name": "IRON LITE",
+      "slug": "iron-lite"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 888,
+  "name": "EXTREME ROAD & TRAIL",
+  "slug": "extreme-road-trail",
+  "logo": "logos/extreme-road-trail.svg",
+  "models": [
+    {
+      "id": 4063,
+      "name": "Extreme Road & Trail",
+      "slug": "extreme-road-trail"
+    }
+  ]
+}

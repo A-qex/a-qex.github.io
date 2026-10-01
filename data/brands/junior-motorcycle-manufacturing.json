@@ -1,0 +1,13 @@
+{
+  "id": 4211,
+  "name": "JUNIOR MOTORCYCLE MANUFACTURING",
+  "slug": "junior-motorcycle-manufacturing",
+  "logo": "logos/junior-motorcycle-manufacturing.svg",
+  "models": [
+    {
+      "id": 8968,
+      "name": "Junior Motorcycle Manufacturing Inc.",
+      "slug": "junior-motorcycle-manufacturing-inc"
+    }
+  ]
+}

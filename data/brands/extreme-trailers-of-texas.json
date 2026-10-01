@@ -1,0 +1,13 @@
+{
+  "id": 11340,
+  "name": "EXTREME TRAILERS OF TEXAS",
+  "slug": "extreme-trailers-of-texas",
+  "logo": "logos/extreme-trailers-of-texas.svg",
+  "models": [
+    {
+      "id": 29406,
+      "name": "EXTREME TRAILERS",
+      "slug": "extreme-trailers"
+    }
+  ]
+}

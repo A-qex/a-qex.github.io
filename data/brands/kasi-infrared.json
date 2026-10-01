@@ -1,0 +1,13 @@
+{
+  "id": 7432,
+  "name": "KASI INFRARED",
+  "slug": "kasi-infrared",
+  "logo": "logos/kasi-infrared.svg",
+  "models": [
+    {
+      "id": 19822,
+      "name": "Kasi Infrared Trailer",
+      "slug": "kasi-infrared-trailer"
+    }
+  ]
+}

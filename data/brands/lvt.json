@@ -1,0 +1,28 @@
+{
+  "id": 11637,
+  "name": "LVT",
+  "slug": "lvt",
+  "logo": "logos/lvt.svg",
+  "models": [
+    {
+      "id": 13015,
+      "name": "LVTRL",
+      "slug": "lvtrl"
+    },
+    {
+      "id": 30146,
+      "name": "Version 2",
+      "slug": "version-2"
+    },
+    {
+      "id": 30147,
+      "name": "Version 3",
+      "slug": "version-3"
+    },
+    {
+      "id": 30148,
+      "name": "Version 4",
+      "slug": "version-4"
+    }
+  ]
+}

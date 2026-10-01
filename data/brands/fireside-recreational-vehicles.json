@@ -1,0 +1,13 @@
+{
+  "id": 7298,
+  "name": "FIRESIDE RECREATIONAL VEHICLES",
+  "slug": "fireside-recreational-vehicles",
+  "logo": "logos/fireside-recreational-vehicles.svg",
+  "models": [
+    {
+      "id": 19630,
+      "name": "Fireside Recreational Vehicles",
+      "slug": "fireside-recreational-vehicles"
+    }
+  ]
+}

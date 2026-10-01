@@ -1,0 +1,13 @@
+{
+  "id": 2229,
+  "name": "MAYNARD FAB & TRAILER SALES",
+  "slug": "maynard-fab-trailer-sales",
+  "logo": "logos/maynard-fab-trailer-sales.svg",
+  "models": [
+    {
+      "id": 6022,
+      "name": "Maynard Fab & Trailer Sales LLC",
+      "slug": "maynard-fab-trailer-sales-llc"
+    }
+  ]
+}

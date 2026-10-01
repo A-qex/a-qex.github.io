@@ -1,0 +1,13 @@
+{
+  "id": 13677,
+  "name": "GONE COASTAL",
+  "slug": "gone-coastal",
+  "logo": "logos/gone-coastal.svg",
+  "models": [
+    {
+      "id": 36510,
+      "name": "Gone Coastal",
+      "slug": "gone-coastal"
+    }
+  ]
+}

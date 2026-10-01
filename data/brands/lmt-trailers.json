@@ -1,0 +1,13 @@
+{
+  "id": 11533,
+  "name": "LMT TRAILERS",
+  "slug": "lmt-trailers",
+  "logo": "logos/lmt-trailers.svg",
+  "models": [
+    {
+      "id": 29790,
+      "name": "LMT Trailers",
+      "slug": "lmt-trailers"
+    }
+  ]
+}

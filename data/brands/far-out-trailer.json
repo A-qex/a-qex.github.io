@@ -1,0 +1,13 @@
+{
+  "id": 12092,
+  "name": "FAR-OUT TRAILER",
+  "slug": "far-out-trailer",
+  "logo": "logos/far-out-trailer.svg",
+  "models": [
+    {
+      "id": 31444,
+      "name": "Far-Out Trailer",
+      "slug": "far-out-trailer"
+    }
+  ]
+}

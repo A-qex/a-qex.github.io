@@ -1,0 +1,18 @@
+{
+  "id": 8312,
+  "name": "METRY",
+  "slug": "metry",
+  "logo": "logos/metry.svg",
+  "models": [
+    {
+      "id": 22100,
+      "name": "Metry Custom Cycles",
+      "slug": "metry-custom-cycles"
+    },
+    {
+      "id": 27416,
+      "name": "Symmetry Trailers",
+      "slug": "symmetry-trailers"
+    }
+  ]
+}

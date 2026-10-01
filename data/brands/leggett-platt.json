@@ -1,0 +1,13 @@
+{
+  "id": 2394,
+  "name": "LEGGETT & PLATT",
+  "slug": "leggett-platt",
+  "logo": "logos/leggett-platt.svg",
+  "models": [
+    {
+      "id": 6172,
+      "name": "Leggett & Platt",
+      "slug": "leggett-platt"
+    }
+  ]
+}

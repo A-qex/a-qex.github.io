@@ -1,0 +1,13 @@
+{
+  "id": 14179,
+  "name": "LANMON TRAILERS",
+  "slug": "lanmon-trailers",
+  "logo": "logos/lanmon-trailers.svg",
+  "models": [
+    {
+      "id": 38356,
+      "name": "Lanmon Trailers",
+      "slug": "lanmon-trailers"
+    }
+  ]
+}

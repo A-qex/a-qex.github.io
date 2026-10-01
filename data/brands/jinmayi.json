@@ -1,0 +1,43 @@
+{
+  "id": 12181,
+  "name": "JINMAYI",
+  "slug": "jinmayi",
+  "logo": "logos/jinmayi.svg",
+  "models": [
+    {
+      "id": 31677,
+      "name": "Q1",
+      "slug": "q1"
+    },
+    {
+      "id": 31679,
+      "name": "Q2",
+      "slug": "q2"
+    },
+    {
+      "id": 31681,
+      "name": "KYLL330",
+      "slug": "kyll330"
+    },
+    {
+      "id": 31683,
+      "name": "PICKUP",
+      "slug": "pickup"
+    },
+    {
+      "id": 31685,
+      "name": "CANDY",
+      "slug": "candy"
+    },
+    {
+      "id": 31688,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 31690,
+      "name": "M30",
+      "slug": "m30"
+    }
+  ]
+}

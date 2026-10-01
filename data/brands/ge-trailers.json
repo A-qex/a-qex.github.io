@@ -1,0 +1,73 @@
+{
+  "id": 1234,
+  "name": "GE TRAILERS",
+  "slug": "ge-trailers",
+  "logo": "logos/ge-trailers.svg",
+  "models": [
+    {
+      "id": 4560,
+      "name": "Trailer",
+      "slug": "trailer"
+    },
+    {
+      "id": 5665,
+      "name": "Blueridge Trailers",
+      "slug": "blueridge-trailers"
+    },
+    {
+      "id": 9049,
+      "name": "Mirage Trailers",
+      "slug": "mirage-trailers"
+    },
+    {
+      "id": 9075,
+      "name": "Mountain Ridge Trailers",
+      "slug": "mountain-ridge-trailers"
+    },
+    {
+      "id": 10523,
+      "name": "Blue Ridge Trailers",
+      "slug": "blue-ridge-trailers"
+    },
+    {
+      "id": 23032,
+      "name": "Southern Heritage Trailers LLC",
+      "slug": "southern-heritage-trailers-llc"
+    },
+    {
+      "id": 24481,
+      "name": "Advantage Trailers",
+      "slug": "advantage-trailers"
+    },
+    {
+      "id": 28283,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    },
+    {
+      "id": 28284,
+      "name": "Step Deck",
+      "slug": "step-deck"
+    },
+    {
+      "id": 28285,
+      "name": "Dry Bulk Hopper in Steel",
+      "slug": "dry-bulk-hopper-in-steel"
+    },
+    {
+      "id": 31183,
+      "name": "Cutting Edge Trailers",
+      "slug": "cutting-edge-trailers"
+    },
+    {
+      "id": 33197,
+      "name": "Vintege Trailers",
+      "slug": "vintege-trailers"
+    },
+    {
+      "id": 34865,
+      "name": "Vantage Trailers",
+      "slug": "vantage-trailers"
+    }
+  ]
+}

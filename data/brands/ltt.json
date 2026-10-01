@@ -1,0 +1,18 @@
+{
+  "id": 5826,
+  "name": "LTT",
+  "slug": "ltt",
+  "logo": "logos/ltt.svg",
+  "models": [
+    {
+      "id": 15230,
+      "name": "LTT TRAILERS",
+      "slug": "ltt-trailers"
+    },
+    {
+      "id": 29168,
+      "name": "BUILTT",
+      "slug": "builtt"
+    }
+  ]
+}

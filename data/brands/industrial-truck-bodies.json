@@ -1,0 +1,13 @@
+{
+  "id": 2003,
+  "name": "INDUSTRIAL TRUCK BODIES",
+  "slug": "industrial-truck-bodies",
+  "logo": "logos/industrial-truck-bodies.svg",
+  "models": [
+    {
+      "id": 5736,
+      "name": "Industrial Truck Bodies",
+      "slug": "industrial-truck-bodies"
+    }
+  ]
+}

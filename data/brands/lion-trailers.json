@@ -1,0 +1,18 @@
+{
+  "id": 10328,
+  "name": "LION TRAILERS",
+  "slug": "lion-trailers",
+  "logo": "logos/lion-trailers.svg",
+  "models": [
+    {
+      "id": 7708,
+      "name": "Stallion Trailers, Inc.",
+      "slug": "stallion-trailers-inc"
+    },
+    {
+      "id": 27344,
+      "name": "Lion",
+      "slug": "lion"
+    }
+  ]
+}

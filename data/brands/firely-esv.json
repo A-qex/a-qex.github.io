@@ -1,0 +1,13 @@
+{
+  "id": 5563,
+  "name": "FIRELY ESV",
+  "slug": "firely-esv",
+  "logo": "logos/firely-esv.svg",
+  "models": [
+    {
+      "id": 14368,
+      "name": "Firely ESV",
+      "slug": "firely-esv"
+    }
+  ]
+}

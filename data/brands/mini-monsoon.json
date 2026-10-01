@@ -1,0 +1,13 @@
+{
+  "id": 11438,
+  "name": "MINI MONSOON",
+  "slug": "mini-monsoon",
+  "logo": "logos/mini-monsoon.svg",
+  "models": [
+    {
+      "id": 29581,
+      "name": "MINI MONSOON",
+      "slug": "mini-monsoon"
+    }
+  ]
+}

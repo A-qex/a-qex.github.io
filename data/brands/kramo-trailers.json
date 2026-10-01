@@ -1,0 +1,13 @@
+{
+  "id": 9908,
+  "name": "KRAMO TRAILERS",
+  "slug": "kramo-trailers",
+  "logo": "logos/kramo-trailers.svg",
+  "models": [
+    {
+      "id": 25532,
+      "name": "Kramo Trailers",
+      "slug": "kramo-trailers"
+    }
+  ]
+}

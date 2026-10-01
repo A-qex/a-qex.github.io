@@ -1,0 +1,13 @@
+{
+  "id": 8049,
+  "name": "JD ENTERPRISE",
+  "slug": "jd-enterprise",
+  "logo": "logos/jd-enterprise.svg",
+  "models": [
+    {
+      "id": 21504,
+      "name": "JD Enterprise",
+      "slug": "jd-enterprise"
+    }
+  ]
+}

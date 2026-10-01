@@ -1,0 +1,98 @@
+{
+  "id": 10648,
+  "name": "FINN",
+  "slug": "finn",
+  "logo": "logos/finn.svg",
+  "models": [
+    {
+      "id": 22547,
+      "name": "Dave Finn Motorcycles",
+      "slug": "dave-finn-motorcycles"
+    },
+    {
+      "id": 27995,
+      "name": "BB302",
+      "slug": "bb302"
+    },
+    {
+      "id": 27996,
+      "name": "B70",
+      "slug": "b70"
+    },
+    {
+      "id": 27997,
+      "name": "BB605",
+      "slug": "bb605"
+    },
+    {
+      "id": 27998,
+      "name": "BB200",
+      "slug": "bb200"
+    },
+    {
+      "id": 27999,
+      "name": "TR-HD",
+      "slug": "tr-hd"
+    },
+    {
+      "id": 28000,
+      "name": "T120",
+      "slug": "t120"
+    },
+    {
+      "id": 28001,
+      "name": "T90",
+      "slug": "t90"
+    },
+    {
+      "id": 28002,
+      "name": "B40",
+      "slug": "b40"
+    },
+    {
+      "id": 28003,
+      "name": "B260",
+      "slug": "b260"
+    },
+    {
+      "id": 28004,
+      "name": "B230",
+      "slug": "b230"
+    },
+    {
+      "id": 28005,
+      "name": "MB50",
+      "slug": "mb50"
+    },
+    {
+      "id": 28006,
+      "name": "T60",
+      "slug": "t60"
+    },
+    {
+      "id": 28007,
+      "name": "T75",
+      "slug": "t75"
+    },
+    {
+      "id": 28008,
+      "name": "MTS-15",
+      "slug": "mts-15"
+    },
+    {
+      "id": 28984,
+      "name": "MBH6",
+      "slug": "mbh6"
+    },
+    {
+      "id": 35340,
+      "name": "MBL1",
+      "slug": "mbl1"
+    },
+    {
+      "id": 35341,
+      "name": "MBM3",
+      "slug": "mbm3"
+    }
+  ]
+}

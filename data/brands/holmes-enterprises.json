@@ -1,0 +1,13 @@
+{
+  "id": 2829,
+  "name": "HOLMES ENTERPRISES",
+  "slug": "holmes-enterprises",
+  "logo": "logos/holmes-enterprises.svg",
+  "models": [
+    {
+      "id": 6770,
+      "name": "Holmes Enterprises",
+      "slug": "holmes-enterprises"
+    }
+  ]
+}

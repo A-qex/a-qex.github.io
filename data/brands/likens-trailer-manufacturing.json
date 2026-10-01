@@ -1,0 +1,13 @@
+{
+  "id": 4277,
+  "name": "LIKENS TRAILER MANUFACTURING",
+  "slug": "likens-trailer-manufacturing",
+  "logo": "logos/likens-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 9059,
+      "name": "Likens Trailer Manufacturing",
+      "slug": "likens-trailer-manufacturing"
+    }
+  ]
+}

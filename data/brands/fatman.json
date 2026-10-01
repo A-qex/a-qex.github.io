@@ -1,0 +1,18 @@
+{
+  "id": 10106,
+  "name": "FATMAN",
+  "slug": "fatman",
+  "logo": "logos/fatman.svg",
+  "models": [
+    {
+      "id": 4213,
+      "name": "Fatmancycleworks",
+      "slug": "fatmancycleworks"
+    },
+    {
+      "id": 26087,
+      "name": "FATMAN",
+      "slug": "fatman"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2178,
+  "name": "HAMMERHEAD TRAILERS",
+  "slug": "hammerhead-trailers",
+  "logo": "logos/hammerhead-trailers.svg",
+  "models": [
+    {
+      "id": 5961,
+      "name": "Hammerhead Trailers",
+      "slug": "hammerhead-trailers"
+    }
+  ]
+}

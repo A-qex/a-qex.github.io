@@ -1,0 +1,13 @@
+{
+  "id": 8380,
+  "name": "HUNTER AUTOMOTIVE GROUP, INC",
+  "slug": "hunter-automotive-group-inc",
+  "logo": "logos/hunter-automotive-group-inc.svg",
+  "models": [
+    {
+      "id": 22257,
+      "name": "Hunter",
+      "slug": "hunter"
+    }
+  ]
+}

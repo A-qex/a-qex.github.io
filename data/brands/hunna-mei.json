@@ -1,0 +1,13 @@
+{
+  "id": 5485,
+  "name": "HUNNA MEI",
+  "slug": "hunna-mei",
+  "logo": "logos/hunna-mei.svg",
+  "models": [
+    {
+      "id": 14220,
+      "name": "Hunna Mei",
+      "slug": "hunna-mei"
+    }
+  ]
+}

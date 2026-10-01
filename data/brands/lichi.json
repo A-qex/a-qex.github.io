@@ -1,0 +1,38 @@
+{
+  "id": 10284,
+  "name": "LICHI",
+  "slug": "lichi",
+  "logo": "logos/lichi.svg",
+  "models": [
+    {
+      "id": 27132,
+      "name": "B01",
+      "slug": "b01"
+    },
+    {
+      "id": 27133,
+      "name": "4123",
+      "slug": "4123"
+    },
+    {
+      "id": 27134,
+      "name": "A01",
+      "slug": "a01"
+    },
+    {
+      "id": 27135,
+      "name": "JR",
+      "slug": "jr"
+    },
+    {
+      "id": 27136,
+      "name": "FR",
+      "slug": "fr"
+    },
+    {
+      "id": 27137,
+      "name": "E9",
+      "slug": "e9"
+    }
+  ]
+}

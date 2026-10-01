@@ -1,0 +1,13 @@
+{
+  "id": 10757,
+  "name": "GREEN MOUNTAIN",
+  "slug": "green-mountain",
+  "logo": "logos/green-mountain.svg",
+  "models": [
+    {
+      "id": 28212,
+      "name": "Green Mountain",
+      "slug": "green-mountain"
+    }
+  ]
+}

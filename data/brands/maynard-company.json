@@ -1,0 +1,13 @@
+{
+  "id": 9340,
+  "name": "MAYNARD & COMPANY",
+  "slug": "maynard-company",
+  "logo": "logos/maynard-company.svg",
+  "models": [
+    {
+      "id": 23577,
+      "name": "Maynard & Company",
+      "slug": "maynard-company"
+    }
+  ]
+}

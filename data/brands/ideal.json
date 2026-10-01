@@ -1,0 +1,93 @@
+{
+  "id": 5290,
+  "name": "IDEAL",
+  "slug": "ideal",
+  "logo": "logos/ideal.svg",
+  "models": [
+    {
+      "id": 5113,
+      "name": "Silo number 4",
+      "slug": "silo-number-4"
+    },
+    {
+      "id": 5114,
+      "name": "Batch Plant number 4",
+      "slug": "batch-plant-number-4"
+    },
+    {
+      "id": 5115,
+      "name": "CS-16 Auger",
+      "slug": "cs-16-auger"
+    },
+    {
+      "id": 5116,
+      "name": "Silow-206",
+      "slug": "silow-206"
+    },
+    {
+      "id": 5117,
+      "name": "Silow-210",
+      "slug": "silow-210"
+    },
+    {
+      "id": 13482,
+      "name": "IDEAL",
+      "slug": "ideal"
+    },
+    {
+      "id": 17854,
+      "name": "Silo 357-7",
+      "slug": "silo-357-7"
+    },
+    {
+      "id": 17855,
+      "name": "Silo 357-8",
+      "slug": "silo-357-8"
+    },
+    {
+      "id": 17856,
+      "name": "Silo 357-9",
+      "slug": "silo-357-9"
+    },
+    {
+      "id": 17857,
+      "name": "Silo 357-10",
+      "slug": "silo-357-10"
+    },
+    {
+      "id": 18150,
+      "name": "IDEAL QUALITY TRAILERS, LLC",
+      "slug": "ideal-quality-trailers-llc"
+    },
+    {
+      "id": 18185,
+      "name": "Ideal Customs",
+      "slug": "ideal-customs"
+    },
+    {
+      "id": 20270,
+      "name": "Ideal Trailers",
+      "slug": "ideal-trailers"
+    },
+    {
+      "id": 25755,
+      "name": "Silow-350",
+      "slug": "silow-350"
+    },
+    {
+      "id": 31554,
+      "name": "IDEAL CARGO INC.",
+      "slug": "ideal-cargo-inc"
+    },
+    {
+      "id": 32281,
+      "name": "Silow-208",
+      "slug": "silow-208"
+    },
+    {
+      "id": 34018,
+      "name": "IDEAL",
+      "slug": "ideal"
+    }
+  ]
+}

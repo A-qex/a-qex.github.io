@@ -1,0 +1,13 @@
+{
+  "id": 1874,
+  "name": "HERITAGE CUSTOM TRAILERS",
+  "slug": "heritage-custom-trailers",
+  "logo": "logos/heritage-custom-trailers.svg",
+  "models": [
+    {
+      "id": 33859,
+      "name": "Heritage Custom Trailers",
+      "slug": "heritage-custom-trailers"
+    }
+  ]
+}

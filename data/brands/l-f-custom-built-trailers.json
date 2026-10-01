@@ -1,0 +1,13 @@
+{
+  "id": 6289,
+  "name": "L&F CUSTOM BUILT TRAILERS",
+  "slug": "l-f-custom-built-trailers",
+  "logo": "logos/l-f-custom-built-trailers.svg",
+  "models": [
+    {
+      "id": 17408,
+      "name": "L&F CUSTOM BUILT TRAILERS",
+      "slug": "l-f-custom-built-trailers"
+    }
+  ]
+}

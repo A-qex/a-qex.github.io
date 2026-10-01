@@ -1,0 +1,13 @@
+{
+  "id": 8206,
+  "name": "FLAT BED",
+  "slug": "flat-bed",
+  "logo": "logos/flat-bed.svg",
+  "models": [
+    {
+      "id": 21882,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    }
+  ]
+}

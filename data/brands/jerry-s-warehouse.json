@@ -1,0 +1,13 @@
+{
+  "id": 7942,
+  "name": "JERRY'S WAREHOUSE",
+  "slug": "jerry-s-warehouse",
+  "logo": "logos/jerry-s-warehouse.svg",
+  "models": [
+    {
+      "id": 21226,
+      "name": "Jerry's Warehouse Trailer",
+      "slug": "jerry-s-warehouse-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2249,
+  "name": "LUXXX CUSTOM CYCLE",
+  "slug": "luxxx-custom-cycle",
+  "logo": "logos/luxxx-custom-cycle.svg",
+  "models": [
+    {
+      "id": 6046,
+      "name": "Luxxx Custom Cycle",
+      "slug": "luxxx-custom-cycle"
+    }
+  ]
+}

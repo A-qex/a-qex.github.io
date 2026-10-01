@@ -1,0 +1,28 @@
+{
+  "id": 2074,
+  "name": "IRON HORSE",
+  "slug": "iron-horse",
+  "logo": "logos/iron-horse.svg",
+  "models": [
+    {
+      "id": 4353,
+      "name": "Brumby Iron Horse Cycles",
+      "slug": "brumby-iron-horse-cycles"
+    },
+    {
+      "id": 5831,
+      "name": "Iron Horse",
+      "slug": "iron-horse"
+    },
+    {
+      "id": 7926,
+      "name": "U.S. Iron Horse Motor Cycle Company",
+      "slug": "u-s-iron-horse-motor-cycle-company"
+    },
+    {
+      "id": 33224,
+      "name": "IRON HORSE CUSTOMS LLC",
+      "slug": "iron-horse-customs-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10812,
+  "name": "MANSUR",
+  "slug": "mansur",
+  "logo": "logos/mansur.svg",
+  "models": [
+    {
+      "id": 28347,
+      "name": "Mansur",
+      "slug": "mansur"
+    }
+  ]
+}

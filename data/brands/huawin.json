@@ -1,0 +1,43 @@
+{
+  "id": 3816,
+  "name": "HUAWIN",
+  "slug": "huawin",
+  "logo": "logos/huawin.svg",
+  "models": [
+    {
+      "id": 9313,
+      "name": "Zhejiang Summit Huawin Motorcycle Co., LTD.",
+      "slug": "zhejiang-summit-huawin-motorcycle-co-ltd"
+    },
+    {
+      "id": 14745,
+      "name": "HYT150-8",
+      "slug": "hyt150-8"
+    },
+    {
+      "id": 14747,
+      "name": "HY50QT-4",
+      "slug": "hy50qt-4"
+    },
+    {
+      "id": 14748,
+      "name": "HY125T-12",
+      "slug": "hy125t-12"
+    },
+    {
+      "id": 14749,
+      "name": "HY50QT-6",
+      "slug": "hy50qt-6"
+    },
+    {
+      "id": 14750,
+      "name": "HY125T-6",
+      "slug": "hy125t-6"
+    },
+    {
+      "id": 14751,
+      "name": "HY50QT-7",
+      "slug": "hy50qt-7"
+    }
+  ]
+}

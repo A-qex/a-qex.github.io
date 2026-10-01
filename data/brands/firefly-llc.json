@@ -1,0 +1,13 @@
+{
+  "id": 11853,
+  "name": "FIREFLY, LLC",
+  "slug": "firefly-llc",
+  "logo": "logos/firefly-llc.svg",
+  "models": [
+    {
+      "id": 30610,
+      "name": "Firefly, LLC",
+      "slug": "firefly-llc"
+    }
+  ]
+}

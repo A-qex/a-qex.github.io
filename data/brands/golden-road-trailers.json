@@ -1,0 +1,13 @@
+{
+  "id": 13318,
+  "name": "GOLDEN ROAD TRAILERS",
+  "slug": "golden-road-trailers",
+  "logo": "logos/golden-road-trailers.svg",
+  "models": [
+    {
+      "id": 35297,
+      "name": "Golden Road Trailers",
+      "slug": "golden-road-trailers"
+    }
+  ]
+}

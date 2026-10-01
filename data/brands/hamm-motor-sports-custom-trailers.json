@@ -1,0 +1,13 @@
+{
+  "id": 8988,
+  "name": "HAMM MOTOR SPORTS & CUSTOM TRAILERS",
+  "slug": "hamm-motor-sports-custom-trailers",
+  "logo": "logos/hamm-motor-sports-custom-trailers.svg",
+  "models": [
+    {
+      "id": 23115,
+      "name": "Hamm Motor Sports & Custom Trailers",
+      "slug": "hamm-motor-sports-custom-trailers"
+    }
+  ]
+}

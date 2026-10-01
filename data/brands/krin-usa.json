@@ -1,0 +1,13 @@
+{
+  "id": 10776,
+  "name": "KRIN USA",
+  "slug": "krin-usa",
+  "logo": "logos/krin-usa.svg",
+  "models": [
+    {
+      "id": 28267,
+      "name": "KRIN USA",
+      "slug": "krin-usa"
+    }
+  ]
+}

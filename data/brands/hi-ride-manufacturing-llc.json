@@ -1,0 +1,13 @@
+{
+  "id": 2117,
+  "name": "HI-RIDE MANUFACTURING LLC",
+  "slug": "hi-ride-manufacturing-llc",
+  "logo": "logos/hi-ride-manufacturing-llc.svg",
+  "models": [
+    {
+      "id": 5888,
+      "name": "HI-Ride Manufacturing",
+      "slug": "hi-ride-manufacturing"
+    }
+  ]
+}

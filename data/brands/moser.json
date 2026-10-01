@@ -1,0 +1,13 @@
+{
+  "id": 11998,
+  "name": "MOSER",
+  "slug": "moser",
+  "logo": "logos/moser.svg",
+  "models": [
+    {
+      "id": 31109,
+      "name": "Moser",
+      "slug": "moser"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 13065,
+  "name": "HUMMINGBIRDEV",
+  "slug": "hummingbirdev",
+  "logo": "logos/hummingbirdev.svg",
+  "models": [
+    {
+      "id": 34625,
+      "name": "HUMEV20",
+      "slug": "humev20"
+    },
+    {
+      "id": 34626,
+      "name": "HUM8S",
+      "slug": "hum8s"
+    },
+    {
+      "id": 34627,
+      "name": "HB3A-24",
+      "slug": "hb3a-24"
+    }
+  ]
+}

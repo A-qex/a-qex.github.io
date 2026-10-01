@@ -1,0 +1,23 @@
+{
+  "id": 4266,
+  "name": "MINNEAPOLIS CUSTOM CYCLE",
+  "slug": "minneapolis-custom-cycle",
+  "logo": "logos/minneapolis-custom-cycle.svg",
+  "models": [
+    {
+      "id": 9048,
+      "name": "Minneapolis Custom Cycle",
+      "slug": "minneapolis-custom-cycle"
+    },
+    {
+      "id": 20380,
+      "name": "Thunderbolt",
+      "slug": "thunderbolt"
+    },
+    {
+      "id": 20952,
+      "name": "MCC",
+      "slug": "mcc"
+    }
+  ]
+}

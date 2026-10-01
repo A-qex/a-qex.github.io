@@ -1,0 +1,13 @@
+{
+  "id": 12412,
+  "name": "LANDSEND",
+  "slug": "landsend",
+  "logo": "logos/landsend.svg",
+  "models": [
+    {
+      "id": 32354,
+      "name": "Landsend",
+      "slug": "landsend"
+    }
+  ]
+}

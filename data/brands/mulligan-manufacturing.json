@@ -1,0 +1,13 @@
+{
+  "id": 2943,
+  "name": "MULLIGAN MANUFACTURING",
+  "slug": "mulligan-manufacturing",
+  "logo": "logos/mulligan-manufacturing.svg",
+  "models": [
+    {
+      "id": 6897,
+      "name": "Mulligan Manufacturing",
+      "slug": "mulligan-manufacturing"
+    }
+  ]
+}

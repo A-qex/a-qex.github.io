@@ -1,0 +1,13 @@
+{
+  "id": 10292,
+  "name": "FLOATRIDE TRAILERS",
+  "slug": "floatride-trailers",
+  "logo": "logos/floatride-trailers.svg",
+  "models": [
+    {
+      "id": 27218,
+      "name": "Floatride Trailers",
+      "slug": "floatride-trailers"
+    }
+  ]
+}

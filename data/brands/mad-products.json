@@ -1,0 +1,13 @@
+{
+  "id": 2125,
+  "name": "MAD PRODUCTS",
+  "slug": "mad-products",
+  "logo": "logos/mad-products.svg",
+  "models": [
+    {
+      "id": 5896,
+      "name": "Mad Products",
+      "slug": "mad-products"
+    }
+  ]
+}

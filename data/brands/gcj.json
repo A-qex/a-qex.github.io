@@ -1,0 +1,18 @@
+{
+  "id": 8237,
+  "name": "GCJ",
+  "slug": "gcj",
+  "logo": "logos/gcj.svg",
+  "models": [
+    {
+      "id": 21926,
+      "name": "GCJ",
+      "slug": "gcj"
+    },
+    {
+      "id": 21927,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

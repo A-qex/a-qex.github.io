@@ -1,0 +1,13 @@
+{
+  "id": 11605,
+  "name": "LOOK TRAILERS",
+  "slug": "look-trailers",
+  "logo": "logos/look-trailers.svg",
+  "models": [
+    {
+      "id": 30028,
+      "name": "Look Trailers",
+      "slug": "look-trailers"
+    }
+  ]
+}

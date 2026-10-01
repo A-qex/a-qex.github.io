@@ -1,0 +1,23 @@
+{
+  "id": 14231,
+  "name": "LIYA",
+  "slug": "liya",
+  "logo": "logos/liya.svg",
+  "models": [
+    {
+      "id": 38543,
+      "name": "LY150",
+      "slug": "ly150"
+    },
+    {
+      "id": 38544,
+      "name": "LY50",
+      "slug": "ly50"
+    },
+    {
+      "id": 38545,
+      "name": "LY250",
+      "slug": "ly250"
+    }
+  ]
+}

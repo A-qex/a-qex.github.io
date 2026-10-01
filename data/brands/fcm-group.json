@@ -1,0 +1,13 @@
+{
+  "id": 995,
+  "name": "FCM-GROUP",
+  "slug": "fcm-group",
+  "logo": "logos/fcm-group.svg",
+  "models": [
+    {
+      "id": 4224,
+      "name": "FCM-Group",
+      "slug": "fcm-group"
+    }
+  ]
+}

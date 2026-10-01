@@ -1,0 +1,13 @@
+{
+  "id": 11009,
+  "name": "METRO TRAM",
+  "slug": "metro-tram",
+  "logo": "logos/metro-tram.svg",
+  "models": [
+    {
+      "id": 28780,
+      "name": "Metro Tram",
+      "slug": "metro-tram"
+    }
+  ]
+}

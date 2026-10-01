@@ -1,0 +1,83 @@
+{
+  "id": 12188,
+  "name": "JINMA",
+  "slug": "jinma",
+  "logo": "logos/jinma.svg",
+  "models": [
+    {
+      "id": 31677,
+      "name": "Q1",
+      "slug": "q1"
+    },
+    {
+      "id": 31679,
+      "name": "Q2",
+      "slug": "q2"
+    },
+    {
+      "id": 31681,
+      "name": "KYLL330",
+      "slug": "kyll330"
+    },
+    {
+      "id": 31683,
+      "name": "PICKUP",
+      "slug": "pickup"
+    },
+    {
+      "id": 31685,
+      "name": "CANDY",
+      "slug": "candy"
+    },
+    {
+      "id": 31688,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 31690,
+      "name": "M30",
+      "slug": "m30"
+    },
+    {
+      "id": 31708,
+      "name": "J1",
+      "slug": "j1"
+    },
+    {
+      "id": 31709,
+      "name": "J1-C",
+      "slug": "j1-c"
+    },
+    {
+      "id": 31710,
+      "name": "J1-D",
+      "slug": "j1-d"
+    },
+    {
+      "id": 31722,
+      "name": "J2",
+      "slug": "j2"
+    },
+    {
+      "id": 31723,
+      "name": "J2-C",
+      "slug": "j2-c"
+    },
+    {
+      "id": 31724,
+      "name": "J2-D",
+      "slug": "j2-d"
+    },
+    {
+      "id": 31725,
+      "name": "J2-P",
+      "slug": "j2-p"
+    },
+    {
+      "id": 31726,
+      "name": "TEV",
+      "slug": "tev"
+    }
+  ]
+}

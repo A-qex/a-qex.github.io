@@ -1,0 +1,13 @@
+{
+  "id": 2564,
+  "name": "MUZ OF NORTH AMERICA",
+  "slug": "muz-of-north-america",
+  "logo": "logos/muz-of-north-america.svg",
+  "models": [
+    {
+      "id": 6393,
+      "name": "Muz of North America",
+      "slug": "muz-of-north-america"
+    }
+  ]
+}

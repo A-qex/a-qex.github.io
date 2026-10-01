@@ -1,0 +1,13 @@
+{
+  "id": 1570,
+  "name": "HOMESTEADER",
+  "slug": "homesteader",
+  "logo": "logos/homesteader.svg",
+  "models": [
+    {
+      "id": 5676,
+      "name": "Homesteader",
+      "slug": "homesteader"
+    }
+  ]
+}

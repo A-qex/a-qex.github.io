@@ -1,0 +1,13 @@
+{
+  "id": 1923,
+  "name": "GOOGLE",
+  "slug": "google",
+  "logo": "logos/google.svg",
+  "models": [
+    {
+      "id": 10418,
+      "name": "Codename",
+      "slug": "codename"
+    }
+  ]
+}

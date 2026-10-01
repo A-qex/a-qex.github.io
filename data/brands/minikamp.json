@@ -1,0 +1,13 @@
+{
+  "id": 8970,
+  "name": "MINIKAMP",
+  "slug": "minikamp",
+  "logo": "logos/minikamp.svg",
+  "models": [
+    {
+      "id": 23097,
+      "name": "MiniKamp",
+      "slug": "minikamp"
+    }
+  ]
+}

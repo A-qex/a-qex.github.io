@@ -1,0 +1,13 @@
+{
+  "id": 2272,
+  "name": "LAWLESS WELDING",
+  "slug": "lawless-welding",
+  "logo": "logos/lawless-welding.svg",
+  "models": [
+    {
+      "id": 6084,
+      "name": "Lawless Welding",
+      "slug": "lawless-welding"
+    }
+  ]
+}

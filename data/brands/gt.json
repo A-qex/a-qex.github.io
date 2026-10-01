@@ -1,0 +1,508 @@
+{
+  "id": 10856,
+  "name": "GT",
+  "slug": "gt",
+  "logo": "logos/gt.svg",
+  "models": [
+    {
+      "id": 4399,
+      "name": "Ellington Industry Supply",
+      "slug": "ellington-industry-supply"
+    },
+    {
+      "id": 5006,
+      "name": "Bus",
+      "slug": "bus"
+    },
+    {
+      "id": 5413,
+      "name": "LEXINGTON TRAILER & HITCH",
+      "slug": "lexington-trailer-hitch"
+    },
+    {
+      "id": 7507,
+      "name": "Shandong Zhongtong Feiyan Automobile",
+      "slug": "shandong-zhongtong-feiyan-automobile"
+    },
+    {
+      "id": 7990,
+      "name": "Washington Choppers",
+      "slug": "washington-choppers"
+    },
+    {
+      "id": 8713,
+      "name": "CHONGQING KINGTON INDUSTRY GROUP",
+      "slug": "chongqing-kington-industry-group"
+    },
+    {
+      "id": 8935,
+      "name": "WORTHINGTON TRAILER L.P.",
+      "slug": "worthington-trailer-l-p"
+    },
+    {
+      "id": 8936,
+      "name": "Worthington Welding Inc.",
+      "slug": "worthington-welding-inc"
+    },
+    {
+      "id": 13351,
+      "name": "A Smith GT Bentley",
+      "slug": "a-smith-gt-bentley"
+    },
+    {
+      "id": 14356,
+      "name": "GTP",
+      "slug": "gtp"
+    },
+    {
+      "id": 15336,
+      "name": "Ringtown Wilburt Vault Works Inc",
+      "slug": "ringtown-wilburt-vault-works-inc"
+    },
+    {
+      "id": 17824,
+      "name": "LT50QT-28",
+      "slug": "lt50qt-28"
+    },
+    {
+      "id": 17825,
+      "name": "LT50QT-29",
+      "slug": "lt50qt-29"
+    },
+    {
+      "id": 17826,
+      "name": "LT50QT-30",
+      "slug": "lt50qt-30"
+    },
+    {
+      "id": 18497,
+      "name": "GT'S BOAT WORKS",
+      "slug": "gt-s-boat-works"
+    },
+    {
+      "id": 18544,
+      "name": "TRAILERS UNLIMITED OF ARLINGTON",
+      "slug": "trailers-unlimited-of-arlington"
+    },
+    {
+      "id": 19498,
+      "name": "JN50QT, JN125T, JN150T",
+      "slug": "jn50qt-jn125t-jn150t"
+    },
+    {
+      "id": 19499,
+      "name": "JN50QT-2A, JN125T-2A, JN150T-2A",
+      "slug": "jn50qt-2a-jn125t-2a-jn150t-2a"
+    },
+    {
+      "id": 19500,
+      "name": "JN50QT-3C, JN125T-3C, JN150T-3C",
+      "slug": "jn50qt-3c-jn125t-3c-jn150t-3c"
+    },
+    {
+      "id": 19501,
+      "name": "JN50QT-4A, JN125T-4A, JN150T-4A",
+      "slug": "jn50qt-4a-jn125t-4a-jn150t-4a"
+    },
+    {
+      "id": 19502,
+      "name": "JN50QT-5A, JN125T-5A, JN150T-5A",
+      "slug": "jn50qt-5a-jn125t-5a-jn150t-5a"
+    },
+    {
+      "id": 19503,
+      "name": "JN50QT-6C, JN125T-6C, JN150T-6C",
+      "slug": "jn50qt-6c-jn125t-6c-jn150t-6c"
+    },
+    {
+      "id": 19504,
+      "name": "JN50QT-7D, JN125T-7D, JN150T-7D",
+      "slug": "jn50qt-7d-jn125t-7d-jn150t-7d"
+    },
+    {
+      "id": 19505,
+      "name": "JN50QT-8B, JN125T-8B, JN150T-8B",
+      "slug": "jn50qt-8b-jn125t-8b-jn150t-8b"
+    },
+    {
+      "id": 19506,
+      "name": "JN50QT-9A, JN125T-9A, JN150T-9A",
+      "slug": "jn50qt-9a-jn125t-9a-jn150t-9a"
+    },
+    {
+      "id": 19507,
+      "name": "JN50QT-10A, JN125T-10A, JN1550T-10A",
+      "slug": "jn50qt-10a-jn125t-10a-jn1550t-10a"
+    },
+    {
+      "id": 19508,
+      "name": "JN50QT-11A, JN125T-11A, JN150T-11A",
+      "slug": "jn50qt-11a-jn125t-11a-jn150t-11a"
+    },
+    {
+      "id": 19509,
+      "name": "JN50QT-12A, JN125T-12A, JN150T-12A",
+      "slug": "jn50qt-12a-jn125t-12a-jn150t-12a"
+    },
+    {
+      "id": 19510,
+      "name": "JN50QT-13A, JN125T-13A, JN150T-13A",
+      "slug": "jn50qt-13a-jn125t-13a-jn150t-13a"
+    },
+    {
+      "id": 19511,
+      "name": "JN50QT-14A, JN125T-14A, JN150T-14A",
+      "slug": "jn50qt-14a-jn125t-14a-jn150t-14a"
+    },
+    {
+      "id": 19512,
+      "name": "JN50QT-15A, JN125T-15A, JN150T-15A",
+      "slug": "jn50qt-15a-jn125t-15a-jn150t-15a"
+    },
+    {
+      "id": 19513,
+      "name": "JN50QT-26B, JN125T-26B, JN150T-26B",
+      "slug": "jn50qt-26b-jn125t-26b-jn150t-26b"
+    },
+    {
+      "id": 21378,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 21379,
+      "name": "Enclosed",
+      "slug": "enclosed"
+    },
+    {
+      "id": 21896,
+      "name": "GT Mfg",
+      "slug": "gt-mfg"
+    },
+    {
+      "id": 22291,
+      "name": "Covington Cycle City LLC",
+      "slug": "covington-cycle-city-llc"
+    },
+    {
+      "id": 23459,
+      "name": "Farrington Chariots",
+      "slug": "farrington-chariots"
+    },
+    {
+      "id": 23591,
+      "name": "Andrews Equipment Service of Washington Inc.",
+      "slug": "andrews-equipment-service-of-washington-inc"
+    },
+    {
+      "id": 24393,
+      "name": "GTC",
+      "slug": "gtc"
+    },
+    {
+      "id": 28169,
+      "name": "KINGTEC",
+      "slug": "kingtec"
+    },
+    {
+      "id": 28395,
+      "name": "GTI",
+      "slug": "gti"
+    },
+    {
+      "id": 28405,
+      "name": "GT",
+      "slug": "gt"
+    },
+    {
+      "id": 29110,
+      "name": "GTO Trailer",
+      "slug": "gto-trailer"
+    },
+    {
+      "id": 30933,
+      "name": "TGOGO",
+      "slug": "tgogo"
+    },
+    {
+      "id": 30934,
+      "name": "TZ6",
+      "slug": "tz6"
+    },
+    {
+      "id": 30935,
+      "name": "TDPX",
+      "slug": "tdpx"
+    },
+    {
+      "id": 30936,
+      "name": "TBWS",
+      "slug": "tbws"
+    },
+    {
+      "id": 30941,
+      "name": "TMS3",
+      "slug": "tms3"
+    },
+    {
+      "id": 30943,
+      "name": "TH01",
+      "slug": "th01"
+    },
+    {
+      "id": 31785,
+      "name": "TGOGO",
+      "slug": "tgogo"
+    },
+    {
+      "id": 31786,
+      "name": "TZ6",
+      "slug": "tz6"
+    },
+    {
+      "id": 31787,
+      "name": "TDPX",
+      "slug": "tdpx"
+    },
+    {
+      "id": 31788,
+      "name": "TBWS",
+      "slug": "tbws"
+    },
+    {
+      "id": 31789,
+      "name": "TMS3",
+      "slug": "tms3"
+    },
+    {
+      "id": 31790,
+      "name": "TH01",
+      "slug": "th01"
+    },
+    {
+      "id": 31791,
+      "name": "TH02",
+      "slug": "th02"
+    },
+    {
+      "id": 31792,
+      "name": "TH03",
+      "slug": "th03"
+    },
+    {
+      "id": 31793,
+      "name": "TH04",
+      "slug": "th04"
+    },
+    {
+      "id": 31794,
+      "name": "TH05",
+      "slug": "th05"
+    },
+    {
+      "id": 31795,
+      "name": "TH06",
+      "slug": "th06"
+    },
+    {
+      "id": 31796,
+      "name": "TH07",
+      "slug": "th07"
+    },
+    {
+      "id": 31797,
+      "name": "TH08",
+      "slug": "th08"
+    },
+    {
+      "id": 31798,
+      "name": "TH09",
+      "slug": "th09"
+    },
+    {
+      "id": 31813,
+      "name": "TH02",
+      "slug": "th02"
+    },
+    {
+      "id": 31814,
+      "name": "TH03",
+      "slug": "th03"
+    },
+    {
+      "id": 31815,
+      "name": "TH04",
+      "slug": "th04"
+    },
+    {
+      "id": 31816,
+      "name": "TH05",
+      "slug": "th05"
+    },
+    {
+      "id": 31817,
+      "name": "TH06",
+      "slug": "th06"
+    },
+    {
+      "id": 31818,
+      "name": "TH07",
+      "slug": "th07"
+    },
+    {
+      "id": 31819,
+      "name": "TH08",
+      "slug": "th08"
+    },
+    {
+      "id": 31820,
+      "name": "TH09",
+      "slug": "th09"
+    },
+    {
+      "id": 32165,
+      "name": "Cappucino",
+      "slug": "cappucino"
+    },
+    {
+      "id": 32166,
+      "name": "Mojito",
+      "slug": "mojito"
+    },
+    {
+      "id": 32167,
+      "name": "Bravo",
+      "slug": "bravo"
+    },
+    {
+      "id": 32168,
+      "name": "Shiny",
+      "slug": "shiny"
+    },
+    {
+      "id": 32169,
+      "name": "Versilia",
+      "slug": "versilia"
+    },
+    {
+      "id": 32170,
+      "name": "Arron",
+      "slug": "arron"
+    },
+    {
+      "id": 32171,
+      "name": "SC",
+      "slug": "sc"
+    },
+    {
+      "id": 32172,
+      "name": "Flamenco",
+      "slug": "flamenco"
+    },
+    {
+      "id": 32173,
+      "name": "Beso",
+      "slug": "beso"
+    },
+    {
+      "id": 32174,
+      "name": "Martrix",
+      "slug": "martrix"
+    },
+    {
+      "id": 32175,
+      "name": "Retrostar",
+      "slug": "retrostar"
+    },
+    {
+      "id": 32176,
+      "name": "Racestar",
+      "slug": "racestar"
+    },
+    {
+      "id": 32177,
+      "name": "Shadowstar",
+      "slug": "shadowstar"
+    },
+    {
+      "id": 32178,
+      "name": "Titan",
+      "slug": "titan"
+    },
+    {
+      "id": 32385,
+      "name": "PGT TRAILERS",
+      "slug": "pgt-trailers"
+    },
+    {
+      "id": 34083,
+      "name": "Original",
+      "slug": "original"
+    },
+    {
+      "id": 35448,
+      "name": "Kensington Trailers LLC",
+      "slug": "kensington-trailers-llc"
+    },
+    {
+      "id": 37189,
+      "name": "Mingtai",
+      "slug": "mingtai"
+    },
+    {
+      "id": 37315,
+      "name": "TGT Manufacturers",
+      "slug": "tgt-manufacturers"
+    },
+    {
+      "id": 37862,
+      "name": "GTO Golf Kars",
+      "slug": "gto-golf-kars"
+    },
+    {
+      "id": 37894,
+      "name": "MTS-FTS",
+      "slug": "mts-fts"
+    },
+    {
+      "id": 37895,
+      "name": "MTA-FTA",
+      "slug": "mta-fta"
+    },
+    {
+      "id": 37896,
+      "name": "MTBK-FTB",
+      "slug": "mtbk-ftb"
+    },
+    {
+      "id": 37897,
+      "name": "MTGW-FTG",
+      "slug": "mtgw-ftg"
+    },
+    {
+      "id": 37898,
+      "name": "MTR-FTR",
+      "slug": "mtr-ftr"
+    },
+    {
+      "id": 37899,
+      "name": "MTPT-PT",
+      "slug": "mtpt-pt"
+    },
+    {
+      "id": 37900,
+      "name": "MTRVT-RV",
+      "slug": "mtrvt-rv"
+    },
+    {
+      "id": 37901,
+      "name": "MTTB",
+      "slug": "mttb"
+    },
+    {
+      "id": 37902,
+      "name": "GC",
+      "slug": "gc"
+    }
+  ]
+}

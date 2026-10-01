@@ -1,0 +1,13 @@
+{
+  "id": 10313,
+  "name": "MC LSV",
+  "slug": "mc-lsv",
+  "logo": "logos/mc-lsv.svg",
+  "models": [
+    {
+      "id": 27294,
+      "name": "MC LSV",
+      "slug": "mc-lsv"
+    }
+  ]
+}

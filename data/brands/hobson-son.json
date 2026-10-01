@@ -1,0 +1,13 @@
+{
+  "id": 4163,
+  "name": "HOBSON & SON",
+  "slug": "hobson-son",
+  "logo": "logos/hobson-son.svg",
+  "models": [
+    {
+      "id": 8922,
+      "name": "Hobson & Son",
+      "slug": "hobson-son"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2748,
+  "name": "MOTOCZYSZ",
+  "slug": "motoczysz",
+  "logo": "logos/motoczysz.svg",
+  "models": [
+    {
+      "id": 6670,
+      "name": "C1",
+      "slug": "c1"
+    }
+  ]
+}

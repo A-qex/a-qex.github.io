@@ -1,0 +1,13 @@
+{
+  "id": 4002,
+  "name": "IRVING EQUIPMENT",
+  "slug": "irving-equipment",
+  "logo": "logos/irving-equipment.svg",
+  "models": [
+    {
+      "id": 8659,
+      "name": "IRVING EQUIPMENT",
+      "slug": "irving-equipment"
+    }
+  ]
+}

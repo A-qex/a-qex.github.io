@@ -1,0 +1,13 @@
+{
+  "id": 12462,
+  "name": "HARD SIDE",
+  "slug": "hard-side",
+  "logo": "logos/hard-side.svg",
+  "models": [
+    {
+      "id": 32460,
+      "name": "HARD SIDE",
+      "slug": "hard-side"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4149,
+  "name": "HAWK MOTORS",
+  "slug": "hawk-motors",
+  "logo": "logos/hawk-motors.svg",
+  "models": [
+    {
+      "id": 8896,
+      "name": "Hawk Motors",
+      "slug": "hawk-motors"
+    }
+  ]
+}

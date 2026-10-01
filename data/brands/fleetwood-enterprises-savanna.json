@@ -1,0 +1,13 @@
+{
+  "id": 5649,
+  "name": "FLEETWOOD ENTERPRISES (SAVANNA)",
+  "slug": "fleetwood-enterprises-savanna",
+  "logo": "logos/fleetwood-enterprises-savanna.svg",
+  "models": [
+    {
+      "id": 24476,
+      "name": "Fleetwood Enterprises, Inc. (Savanna)",
+      "slug": "fleetwood-enterprises-inc-savanna"
+    }
+  ]
+}

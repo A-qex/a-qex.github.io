@@ -1,0 +1,13 @@
+{
+  "id": 9836,
+  "name": "FLEXTECH MANUFACTURING",
+  "slug": "flextech-manufacturing",
+  "logo": "logos/flextech-manufacturing.svg",
+  "models": [
+    {
+      "id": 25226,
+      "name": "Flextech Manufacturing",
+      "slug": "flextech-manufacturing"
+    }
+  ]
+}

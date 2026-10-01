@@ -1,0 +1,13 @@
+{
+  "id": 12976,
+  "name": "HEDGER",
+  "slug": "hedger",
+  "logo": "logos/hedger.svg",
+  "models": [
+    {
+      "id": 34073,
+      "name": "Hedger",
+      "slug": "hedger"
+    }
+  ]
+}

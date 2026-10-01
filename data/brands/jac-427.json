@@ -1,0 +1,13 @@
+{
+  "id": 6364,
+  "name": "JAC 427",
+  "slug": "jac-427",
+  "logo": "logos/jac-427.svg",
+  "models": [
+    {
+      "id": 17595,
+      "name": "Cobra",
+      "slug": "cobra"
+    }
+  ]
+}

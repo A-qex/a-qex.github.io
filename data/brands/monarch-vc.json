@@ -1,0 +1,13 @@
+{
+  "id": 9718,
+  "name": "MONARCH - VC",
+  "slug": "monarch-vc",
+  "logo": "logos/monarch-vc.svg",
+  "models": [
+    {
+      "id": 24878,
+      "name": "Monarch - VC",
+      "slug": "monarch-vc"
+    }
+  ]
+}

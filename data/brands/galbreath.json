@@ -1,0 +1,13 @@
+{
+  "id": 8963,
+  "name": "GALBREATH",
+  "slug": "galbreath",
+  "logo": "logos/galbreath.svg",
+  "models": [
+    {
+      "id": 23090,
+      "name": "Galbreath",
+      "slug": "galbreath"
+    }
+  ]
+}

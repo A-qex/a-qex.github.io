@@ -1,0 +1,13 @@
+{
+  "id": 1886,
+  "name": "KNIGHTS FABRICATION",
+  "slug": "knights-fabrication",
+  "logo": "logos/knights-fabrication.svg",
+  "models": [
+    {
+      "id": 5390,
+      "name": "Knights Fabrication",
+      "slug": "knights-fabrication"
+    }
+  ]
+}

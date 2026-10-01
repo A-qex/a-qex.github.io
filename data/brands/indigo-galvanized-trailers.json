@@ -1,0 +1,13 @@
+{
+  "id": 10649,
+  "name": "INDIGO GALVANIZED TRAILERS",
+  "slug": "indigo-galvanized-trailers",
+  "logo": "logos/indigo-galvanized-trailers.svg",
+  "models": [
+    {
+      "id": 28009,
+      "name": "Indigo Galvanized Trailers",
+      "slug": "indigo-galvanized-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12547,
+  "name": "MINGLI",
+  "slug": "mingli",
+  "logo": "logos/mingli.svg",
+  "models": [
+    {
+      "id": 32839,
+      "name": "HY-VL777",
+      "slug": "hy-vl777"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1667,
+  "name": "HORTON IRON WORKS",
+  "slug": "horton-iron-works",
+  "logo": "logos/horton-iron-works.svg",
+  "models": [
+    {
+      "id": 5699,
+      "name": "Horton Iron Works",
+      "slug": "horton-iron-works"
+    }
+  ]
+}

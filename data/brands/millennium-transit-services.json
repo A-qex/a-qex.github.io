@@ -1,0 +1,28 @@
+{
+  "id": 2475,
+  "name": "MILLENNIUM TRANSIT SERVICES",
+  "slug": "millennium-transit-services",
+  "logo": "logos/millennium-transit-services.svg",
+  "models": [
+    {
+      "id": 27204,
+      "name": "High Floor Suburban",
+      "slug": "high-floor-suburban"
+    },
+    {
+      "id": 27205,
+      "name": "Low Floor Suburban",
+      "slug": "low-floor-suburban"
+    },
+    {
+      "id": 27206,
+      "name": "High Floor Transit",
+      "slug": "high-floor-transit"
+    },
+    {
+      "id": 27207,
+      "name": "Low Floor Transit",
+      "slug": "low-floor-transit"
+    }
+  ]
+}

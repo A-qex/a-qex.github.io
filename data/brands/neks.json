@@ -1,0 +1,13 @@
+{
+  "id": 11144,
+  "name": "NEKS",
+  "slug": "neks",
+  "logo": "logos/neks.svg",
+  "models": [
+    {
+      "id": 29080,
+      "name": "NEKS",
+      "slug": "neks"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12755,
+  "name": "FISH TX",
+  "slug": "fish-tx",
+  "logo": "logos/fish-tx.svg",
+  "models": [
+    {
+      "id": 33586,
+      "name": "Fish TX",
+      "slug": "fish-tx"
+    }
+  ]
+}

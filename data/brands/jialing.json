@@ -1,0 +1,18 @@
+{
+  "id": 447,
+  "name": "JIALING",
+  "slug": "jialing",
+  "logo": "logos/jialing.svg",
+  "models": [
+    {
+      "id": 1698,
+      "name": "Hot Rod",
+      "slug": "hot-rod"
+    },
+    {
+      "id": 15606,
+      "name": "La Vita",
+      "slug": "la-vita"
+    }
+  ]
+}

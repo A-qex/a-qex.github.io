@@ -1,0 +1,113 @@
+{
+  "id": 10203,
+  "name": "G R",
+  "slug": "g-r",
+  "logo": "logos/g-r.svg",
+  "models": [
+    {
+      "id": 4778,
+      "name": "RATO",
+      "slug": "rato"
+    },
+    {
+      "id": 5547,
+      "name": "Lightning Rod Motorcycles",
+      "slug": "lightning-rod-motorcycles"
+    },
+    {
+      "id": 8628,
+      "name": "ZHEJIANG RIYA MOTORCYCLE CO",
+      "slug": "zhejiang-riya-motorcycle-co"
+    },
+    {
+      "id": 9820,
+      "name": "Big Red Engineering, LLC",
+      "slug": "big-red-engineering-llc"
+    },
+    {
+      "id": 18010,
+      "name": "KING RD. WELDING",
+      "slug": "king-rd-welding"
+    },
+    {
+      "id": 18265,
+      "name": "Express",
+      "slug": "express"
+    },
+    {
+      "id": 18266,
+      "name": "Freedom II",
+      "slug": "freedom-ii"
+    },
+    {
+      "id": 18267,
+      "name": "Freedom III",
+      "slug": "freedom-iii"
+    },
+    {
+      "id": 18268,
+      "name": "Freedom IV",
+      "slug": "freedom-iv"
+    },
+    {
+      "id": 18269,
+      "name": "Elite II",
+      "slug": "elite-ii"
+    },
+    {
+      "id": 18270,
+      "name": "Elite III",
+      "slug": "elite-iii"
+    },
+    {
+      "id": 18271,
+      "name": "Elite IV",
+      "slug": "elite-iv"
+    },
+    {
+      "id": 18272,
+      "name": "Elite V",
+      "slug": "elite-v"
+    },
+    {
+      "id": 18273,
+      "name": "Elite VI",
+      "slug": "elite-vi"
+    },
+    {
+      "id": 21131,
+      "name": "The Egg Ranch of Oregon Trailer",
+      "slug": "the-egg-ranch-of-oregon-trailer"
+    },
+    {
+      "id": 22582,
+      "name": "Irontech Rig Repair & Manufacturing Inc.",
+      "slug": "irontech-rig-repair-manufacturing-inc"
+    },
+    {
+      "id": 25203,
+      "name": "Long Run Trailers & Fabrication, LLC",
+      "slug": "long-run-trailers-fabrication-llc"
+    },
+    {
+      "id": 25823,
+      "name": "Coachmen",
+      "slug": "coachmen"
+    },
+    {
+      "id": 26599,
+      "name": "G R",
+      "slug": "g-r"
+    },
+    {
+      "id": 33269,
+      "name": "BIG ROCK TRAILERS",
+      "slug": "big-rock-trailers"
+    },
+    {
+      "id": 35675,
+      "name": "KING RACE TRAILERS",
+      "slug": "king-race-trailers"
+    }
+  ]
+}

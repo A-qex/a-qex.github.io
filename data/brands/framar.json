@@ -1,0 +1,13 @@
+{
+  "id": 11955,
+  "name": "FRAMAR",
+  "slug": "framar",
+  "logo": "logos/framar.svg",
+  "models": [
+    {
+      "id": 30892,
+      "name": "Framar",
+      "slug": "framar"
+    }
+  ]
+}

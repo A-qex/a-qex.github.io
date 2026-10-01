@@ -1,0 +1,13 @@
+{
+  "id": 4234,
+  "name": "KENCO FABRICATING COMPANY",
+  "slug": "kenco-fabricating-company",
+  "logo": "logos/kenco-fabricating-company.svg",
+  "models": [
+    {
+      "id": 9011,
+      "name": "Kenco Fabricating Company, Inc.",
+      "slug": "kenco-fabricating-company-inc"
+    }
+  ]
+}

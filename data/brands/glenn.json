@@ -1,0 +1,13 @@
+{
+  "id": 7100,
+  "name": "GLENN",
+  "slug": "glenn",
+  "logo": "logos/glenn.svg",
+  "models": [
+    {
+      "id": 18930,
+      "name": "Glenn Engineering Inc Trailer",
+      "slug": "glenn-engineering-inc-trailer"
+    }
+  ]
+}

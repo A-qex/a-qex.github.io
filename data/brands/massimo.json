@@ -1,0 +1,223 @@
+{
+  "id": 10196,
+  "name": "MASSIMO",
+  "slug": "massimo",
+  "logo": "logos/massimo.svg",
+  "models": [
+    {
+      "id": 26516,
+      "name": "Massimo",
+      "slug": "massimo"
+    },
+    {
+      "id": 29031,
+      "name": "NAJA250",
+      "slug": "naja250"
+    },
+    {
+      "id": 29032,
+      "name": "VOGER250",
+      "slug": "voger250"
+    },
+    {
+      "id": 29033,
+      "name": "JM500",
+      "slug": "jm500"
+    },
+    {
+      "id": 29922,
+      "name": "CAOFEN",
+      "slug": "caofen"
+    },
+    {
+      "id": 29923,
+      "name": "START",
+      "slug": "start"
+    },
+    {
+      "id": 29924,
+      "name": "WAY",
+      "slug": "way"
+    },
+    {
+      "id": 29925,
+      "name": "TIME",
+      "slug": "time"
+    },
+    {
+      "id": 29926,
+      "name": "HT5",
+      "slug": "ht5"
+    },
+    {
+      "id": 29927,
+      "name": "USS",
+      "slug": "uss"
+    },
+    {
+      "id": 29928,
+      "name": "TANK",
+      "slug": "tank"
+    },
+    {
+      "id": 29929,
+      "name": "LEOPARD",
+      "slug": "leopard"
+    },
+    {
+      "id": 29930,
+      "name": "FLY",
+      "slug": "fly"
+    },
+    {
+      "id": 29931,
+      "name": "F80",
+      "slug": "f80"
+    },
+    {
+      "id": 29932,
+      "name": "F10",
+      "slug": "f10"
+    },
+    {
+      "id": 29933,
+      "name": "F12",
+      "slug": "f12"
+    },
+    {
+      "id": 29934,
+      "name": "F16",
+      "slug": "f16"
+    },
+    {
+      "id": 29935,
+      "name": "F18",
+      "slug": "f18"
+    },
+    {
+      "id": 29936,
+      "name": "F33",
+      "slug": "f33"
+    },
+    {
+      "id": 29937,
+      "name": "F2000",
+      "slug": "f2000"
+    },
+    {
+      "id": 29938,
+      "name": "HUANGHE",
+      "slug": "huanghe"
+    },
+    {
+      "id": 29939,
+      "name": "SOCO",
+      "slug": "soco"
+    },
+    {
+      "id": 29940,
+      "name": "HORWIN",
+      "slug": "horwin"
+    },
+    {
+      "id": 29941,
+      "name": "LUNA",
+      "slug": "luna"
+    },
+    {
+      "id": 29942,
+      "name": "MASSIMO",
+      "slug": "massimo"
+    },
+    {
+      "id": 29943,
+      "name": "NATI",
+      "slug": "nati"
+    },
+    {
+      "id": 29944,
+      "name": "Z1",
+      "slug": "z1"
+    },
+    {
+      "id": 29945,
+      "name": "KSR",
+      "slug": "ksr"
+    },
+    {
+      "id": 29946,
+      "name": "SMILE",
+      "slug": "smile"
+    },
+    {
+      "id": 29947,
+      "name": "Z2",
+      "slug": "z2"
+    },
+    {
+      "id": 29948,
+      "name": "Z3",
+      "slug": "z3"
+    },
+    {
+      "id": 29949,
+      "name": "VERA",
+      "slug": "vera"
+    },
+    {
+      "id": 29950,
+      "name": "Z4",
+      "slug": "z4"
+    },
+    {
+      "id": 29951,
+      "name": "Z5",
+      "slug": "z5"
+    },
+    {
+      "id": 29952,
+      "name": "Z6",
+      "slug": "z6"
+    },
+    {
+      "id": 29987,
+      "name": "Z8",
+      "slug": "z8"
+    },
+    {
+      "id": 30221,
+      "name": "Alli",
+      "slug": "alli"
+    },
+    {
+      "id": 30222,
+      "name": "Gunner",
+      "slug": "gunner"
+    },
+    {
+      "id": 30223,
+      "name": "Knight",
+      "slug": "knight"
+    },
+    {
+      "id": 30224,
+      "name": "Militia",
+      "slug": "militia"
+    },
+    {
+      "id": 30225,
+      "name": "MSA",
+      "slug": "msa"
+    },
+    {
+      "id": 30226,
+      "name": "MSU",
+      "slug": "msu"
+    },
+    {
+      "id": 30227,
+      "name": "MB Mini Bike",
+      "slug": "mb-mini-bike"
+    }
+  ]
+}

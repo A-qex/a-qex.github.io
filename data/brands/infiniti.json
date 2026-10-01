@@ -1,0 +1,178 @@
+{
+  "id": 480,
+  "name": "INFINITI",
+  "slug": "infiniti",
+  "logo": "logos/infiniti.svg",
+  "models": [
+    {
+      "id": 1899,
+      "name": "QX50",
+      "slug": "qx50"
+    },
+    {
+      "id": 1900,
+      "name": "Q40",
+      "slug": "q40"
+    },
+    {
+      "id": 1901,
+      "name": "Q50",
+      "slug": "q50"
+    },
+    {
+      "id": 1902,
+      "name": "Q60",
+      "slug": "q60"
+    },
+    {
+      "id": 1903,
+      "name": "Q70",
+      "slug": "q70"
+    },
+    {
+      "id": 1908,
+      "name": "QX70",
+      "slug": "qx70"
+    },
+    {
+      "id": 1909,
+      "name": "QX80",
+      "slug": "qx80"
+    },
+    {
+      "id": 1910,
+      "name": "QX60",
+      "slug": "qx60"
+    },
+    {
+      "id": 2038,
+      "name": "Q70L",
+      "slug": "q70l"
+    },
+    {
+      "id": 2304,
+      "name": "Q45",
+      "slug": "q45"
+    },
+    {
+      "id": 2305,
+      "name": "G35",
+      "slug": "g35"
+    },
+    {
+      "id": 2306,
+      "name": "M35",
+      "slug": "m35"
+    },
+    {
+      "id": 2307,
+      "name": "M45",
+      "slug": "m45"
+    },
+    {
+      "id": 2324,
+      "name": "FX35",
+      "slug": "fx35"
+    },
+    {
+      "id": 2325,
+      "name": "FX45",
+      "slug": "fx45"
+    },
+    {
+      "id": 2326,
+      "name": "QX56",
+      "slug": "qx56"
+    },
+    {
+      "id": 2337,
+      "name": "G37",
+      "slug": "g37"
+    },
+    {
+      "id": 2338,
+      "name": "EX35",
+      "slug": "ex35"
+    },
+    {
+      "id": 2343,
+      "name": "FX50",
+      "slug": "fx50"
+    },
+    {
+      "id": 2356,
+      "name": "M56",
+      "slug": "m56"
+    },
+    {
+      "id": 2357,
+      "name": "M37",
+      "slug": "m37"
+    },
+    {
+      "id": 2358,
+      "name": "G25",
+      "slug": "g25"
+    },
+    {
+      "id": 2368,
+      "name": "M35h",
+      "slug": "m35h"
+    },
+    {
+      "id": 2373,
+      "name": "FX37",
+      "slug": "fx37"
+    },
+    {
+      "id": 2374,
+      "name": "JX35",
+      "slug": "jx35"
+    },
+    {
+      "id": 5572,
+      "name": "J30",
+      "slug": "j30"
+    },
+    {
+      "id": 5573,
+      "name": "G20",
+      "slug": "g20"
+    },
+    {
+      "id": 5813,
+      "name": "I35",
+      "slug": "i35"
+    },
+    {
+      "id": 8702,
+      "name": "I30",
+      "slug": "i30"
+    },
+    {
+      "id": 8717,
+      "name": "QX4",
+      "slug": "qx4"
+    },
+    {
+      "id": 11510,
+      "name": "M30",
+      "slug": "m30"
+    },
+    {
+      "id": 13820,
+      "name": "QX30",
+      "slug": "qx30"
+    },
+    {
+      "id": 28424,
+      "name": "QX55",
+      "slug": "qx55"
+    },
+    {
+      "id": 37657,
+      "name": "QX65",
+      "slug": "qx65"
+    }
+  ]
+}

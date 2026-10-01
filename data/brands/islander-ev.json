@@ -1,0 +1,13 @@
+{
+  "id": 14193,
+  "name": "ISLANDER EV",
+  "slug": "islander-ev",
+  "logo": "logos/islander-ev.svg",
+  "models": [
+    {
+      "id": 38387,
+      "name": "Islander EV",
+      "slug": "islander-ev"
+    }
+  ]
+}

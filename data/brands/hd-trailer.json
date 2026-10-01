@@ -1,0 +1,28 @@
+{
+  "id": 10144,
+  "name": "HD TRAILER",
+  "slug": "hd-trailer",
+  "logo": "logos/hd-trailer.svg",
+  "models": [
+    {
+      "id": 26241,
+      "name": "HD Trailer",
+      "slug": "hd-trailer"
+    },
+    {
+      "id": 27379,
+      "name": "AlphaHD Trailers",
+      "slug": "alphahd-trailers"
+    },
+    {
+      "id": 27422,
+      "name": "HD TRAILER SOLUTIONS LLC",
+      "slug": "hd-trailer-solutions-llc"
+    },
+    {
+      "id": 30635,
+      "name": "HD TRAILER MANUFACTURING, LLC",
+      "slug": "hd-trailer-manufacturing-llc"
+    }
+  ]
+}

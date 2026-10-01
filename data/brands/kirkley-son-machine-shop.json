@@ -1,0 +1,13 @@
+{
+  "id": 8148,
+  "name": "KIRKLEY & SON MACHINE SHOP",
+  "slug": "kirkley-son-machine-shop",
+  "logo": "logos/kirkley-son-machine-shop.svg",
+  "models": [
+    {
+      "id": 21786,
+      "name": "Kirkley & Son Machine Shop Trailer",
+      "slug": "kirkley-son-machine-shop-trailer"
+    }
+  ]
+}

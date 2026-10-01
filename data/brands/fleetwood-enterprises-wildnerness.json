@@ -1,0 +1,13 @@
+{
+  "id": 5641,
+  "name": "FLEETWOOD ENTERPRISES (WILDNERNESS)",
+  "slug": "fleetwood-enterprises-wildnerness",
+  "logo": "logos/fleetwood-enterprises-wildnerness.svg",
+  "models": [
+    {
+      "id": 24473,
+      "name": "Fleetwood Enterprises, Inc. (Wilderness)",
+      "slug": "fleetwood-enterprises-inc-wilderness"
+    }
+  ]
+}

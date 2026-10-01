@@ -1,0 +1,13 @@
+{
+  "id": 12708,
+  "name": "FLISTAR",
+  "slug": "flistar",
+  "logo": "logos/flistar.svg",
+  "models": [
+    {
+      "id": 33328,
+      "name": "Flistar",
+      "slug": "flistar"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4876,
+  "name": "HYUNDAI TRANSLEAD TRAILERS",
+  "slug": "hyundai-translead-trailers",
+  "logo": "logos/hyundai-translead-trailers.svg",
+  "models": [
+    {
+      "id": 11496,
+      "name": "Hyundai Translead Trailers",
+      "slug": "hyundai-translead-trailers"
+    }
+  ]
+}

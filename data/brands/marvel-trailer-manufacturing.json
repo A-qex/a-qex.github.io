@@ -1,0 +1,13 @@
+{
+  "id": 9590,
+  "name": "MARVEL TRAILER MANUFACTURING",
+  "slug": "marvel-trailer-manufacturing",
+  "logo": "logos/marvel-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 23995,
+      "name": "Marvel Trailer Manufacturing",
+      "slug": "marvel-trailer-manufacturing"
+    }
+  ]
+}

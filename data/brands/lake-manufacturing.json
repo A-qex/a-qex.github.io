@@ -1,0 +1,13 @@
+{
+  "id": 1957,
+  "name": "LAKE MANUFACTURING",
+  "slug": "lake-manufacturing",
+  "logo": "logos/lake-manufacturing.svg",
+  "models": [
+    {
+      "id": 5503,
+      "name": "Lake Manufacturing",
+      "slug": "lake-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5394,
+  "name": "HOBO",
+  "slug": "hobo",
+  "logo": "logos/hobo.svg",
+  "models": [
+    {
+      "id": 13929,
+      "name": "Hobo Trailers",
+      "slug": "hobo-trailers"
+    }
+  ]
+}

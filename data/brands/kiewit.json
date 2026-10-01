@@ -1,0 +1,38 @@
+{
+  "id": 7956,
+  "name": "KIEWIT",
+  "slug": "kiewit",
+  "logo": "logos/kiewit.svg",
+  "models": [
+    {
+      "id": 21257,
+      "name": "Booster",
+      "slug": "booster"
+    },
+    {
+      "id": 21258,
+      "name": "Ball Type",
+      "slug": "ball-type"
+    },
+    {
+      "id": 21259,
+      "name": "Fifth Wheel Trailer",
+      "slug": "fifth-wheel-trailer"
+    },
+    {
+      "id": 21260,
+      "name": "Gooseneck Trailer",
+      "slug": "gooseneck-trailer"
+    },
+    {
+      "id": 21261,
+      "name": "Pintle",
+      "slug": "pintle"
+    },
+    {
+      "id": 35115,
+      "name": "Kiewit",
+      "slug": "kiewit"
+    }
+  ]
+}

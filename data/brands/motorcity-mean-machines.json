@@ -1,0 +1,28 @@
+{
+  "id": 8553,
+  "name": "MOTORCITY MEAN MACHINES",
+  "slug": "motorcity-mean-machines",
+  "logo": "logos/motorcity-mean-machines.svg",
+  "models": [
+    {
+      "id": 22517,
+      "name": "Heathen",
+      "slug": "heathen"
+    },
+    {
+      "id": 22518,
+      "name": "Instigator",
+      "slug": "instigator"
+    },
+    {
+      "id": 22519,
+      "name": "Forsaken",
+      "slug": "forsaken"
+    },
+    {
+      "id": 22520,
+      "name": "Punisher",
+      "slug": "punisher"
+    }
+  ]
+}

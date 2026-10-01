@@ -1,0 +1,13 @@
+{
+  "id": 9501,
+  "name": "HARRISON",
+  "slug": "harrison",
+  "logo": "logos/harrison.svg",
+  "models": [
+    {
+      "id": 23765,
+      "name": "Harrison",
+      "slug": "harrison"
+    }
+  ]
+}

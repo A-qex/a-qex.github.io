@@ -1,0 +1,13 @@
+{
+  "id": 6586,
+  "name": "FAJUMES SA DE CV",
+  "slug": "fajumes-sa-de-cv",
+  "logo": "logos/fajumes-sa-de-cv.svg",
+  "models": [
+    {
+      "id": 17917,
+      "name": "Fajumes SA de CV  Trailer- Amusement Ride",
+      "slug": "fajumes-sa-de-cv-trailer-amusement-ride"
+    }
+  ]
+}

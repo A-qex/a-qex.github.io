@@ -1,0 +1,13 @@
+{
+  "id": 5824,
+  "name": "LINDIG",
+  "slug": "lindig",
+  "logo": "logos/lindig.svg",
+  "models": [
+    {
+      "id": 15228,
+      "name": "Lindig Trailer",
+      "slug": "lindig-trailer"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 1567,
+  "name": "H & M GOPHER CONTROL",
+  "slug": "h-m-gopher-control",
+  "logo": "logos/h-m-gopher-control.svg",
+  "models": [
+    {
+      "id": 4987,
+      "name": "PERC 206",
+      "slug": "perc-206"
+    },
+    {
+      "id": 4988,
+      "name": "PERC 412",
+      "slug": "perc-412"
+    },
+    {
+      "id": 4989,
+      "name": "PERC 620",
+      "slug": "perc-620"
+    }
+  ]
+}

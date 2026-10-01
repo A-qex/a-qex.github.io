@@ -1,0 +1,28 @@
+{
+  "id": 11101,
+  "name": "MONTANA",
+  "slug": "montana",
+  "logo": "logos/montana.svg",
+  "models": [
+    {
+      "id": 6623,
+      "name": "Montana Dreams",
+      "slug": "montana-dreams"
+    },
+    {
+      "id": 22349,
+      "name": "Central Montana Panels Trailer",
+      "slug": "central-montana-panels-trailer"
+    },
+    {
+      "id": 25851,
+      "name": "Montana Dave's",
+      "slug": "montana-dave-s"
+    },
+    {
+      "id": 28935,
+      "name": "Montana",
+      "slug": "montana"
+    }
+  ]
+}

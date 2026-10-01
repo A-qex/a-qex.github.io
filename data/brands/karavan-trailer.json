@@ -1,0 +1,148 @@
+{
+  "id": 5044,
+  "name": "KARAVAN TRAILER",
+  "slug": "karavan-trailer",
+  "logo": "logos/karavan-trailer.svg",
+  "models": [
+    {
+      "id": 12425,
+      "name": "Karavan Trailer",
+      "slug": "karavan-trailer"
+    },
+    {
+      "id": 27497,
+      "name": "KUT-4000",
+      "slug": "kut-4000"
+    },
+    {
+      "id": 27498,
+      "name": "KR-1250",
+      "slug": "kr-1250"
+    },
+    {
+      "id": 27499,
+      "name": "KR-2200",
+      "slug": "kr-2200"
+    },
+    {
+      "id": 27500,
+      "name": "KR-2450",
+      "slug": "kr-2450"
+    },
+    {
+      "id": 27501,
+      "name": "KR-2550",
+      "slug": "kr-2550"
+    },
+    {
+      "id": 27502,
+      "name": "KR-2950",
+      "slug": "kr-2950"
+    },
+    {
+      "id": 27503,
+      "name": "KRT-3500",
+      "slug": "krt-3500"
+    },
+    {
+      "id": 27504,
+      "name": "KR-1500",
+      "slug": "kr-1500"
+    },
+    {
+      "id": 27505,
+      "name": "KR-2000",
+      "slug": "kr-2000"
+    },
+    {
+      "id": 27506,
+      "name": "KRT-4400",
+      "slug": "krt-4400"
+    },
+    {
+      "id": 27507,
+      "name": "KR-3400",
+      "slug": "kr-3400"
+    },
+    {
+      "id": 27508,
+      "name": "KB-1200",
+      "slug": "kb-1200"
+    },
+    {
+      "id": 27509,
+      "name": "KLB (Little Brother)",
+      "slug": "klb-little-brother"
+    },
+    {
+      "id": 27510,
+      "name": "K-46",
+      "slug": "k-46"
+    },
+    {
+      "id": 27512,
+      "name": "K-58",
+      "slug": "k-58"
+    },
+    {
+      "id": 27513,
+      "name": "K-78",
+      "slug": "k-78"
+    },
+    {
+      "id": 27514,
+      "name": "KS-93",
+      "slug": "ks-93"
+    },
+    {
+      "id": 27515,
+      "name": "U-58",
+      "slug": "u-58"
+    },
+    {
+      "id": 27516,
+      "name": "KS-293",
+      "slug": "ks-293"
+    },
+    {
+      "id": 27517,
+      "name": "KS-393",
+      "slug": "ks-393"
+    },
+    {
+      "id": 27518,
+      "name": "KS-493",
+      "slug": "ks-493"
+    },
+    {
+      "id": 27519,
+      "name": "KB-600",
+      "slug": "kb-600"
+    },
+    {
+      "id": 27520,
+      "name": "KB-700",
+      "slug": "kb-700"
+    },
+    {
+      "id": 27521,
+      "name": "KB-900",
+      "slug": "kb-900"
+    },
+    {
+      "id": 27522,
+      "name": "KB-1100",
+      "slug": "kb-1100"
+    },
+    {
+      "id": 27523,
+      "name": "KB-1300",
+      "slug": "kb-1300"
+    },
+    {
+      "id": 27524,
+      "name": "KB-1500",
+      "slug": "kb-1500"
+    }
+  ]
+}

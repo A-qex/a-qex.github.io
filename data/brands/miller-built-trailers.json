@@ -1,0 +1,13 @@
+{
+  "id": 8689,
+  "name": "MILLER BUILT TRAILERS",
+  "slug": "miller-built-trailers",
+  "logo": "logos/miller-built-trailers.svg",
+  "models": [
+    {
+      "id": 22747,
+      "name": "Miller Built Trailers",
+      "slug": "miller-built-trailers"
+    }
+  ]
+}

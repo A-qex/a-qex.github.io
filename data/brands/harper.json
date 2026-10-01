@@ -1,0 +1,18 @@
+{
+  "id": 6366,
+  "name": "HARPER",
+  "slug": "harper",
+  "logo": "logos/harper.svg",
+  "models": [
+    {
+      "id": 17603,
+      "name": "Harper Trailer",
+      "slug": "harper-trailer"
+    },
+    {
+      "id": 27216,
+      "name": "Harper Pitworks",
+      "slug": "harper-pitworks"
+    }
+  ]
+}

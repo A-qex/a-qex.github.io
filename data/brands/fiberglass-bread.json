@@ -1,0 +1,13 @@
+{
+  "id": 12560,
+  "name": "FIBERGLASS BREAD",
+  "slug": "fiberglass-bread",
+  "logo": "logos/fiberglass-bread.svg",
+  "models": [
+    {
+      "id": 32989,
+      "name": "HY-VL555",
+      "slug": "hy-vl555"
+    }
+  ]
+}

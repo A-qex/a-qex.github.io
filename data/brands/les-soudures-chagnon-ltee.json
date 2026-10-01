@@ -1,0 +1,13 @@
+{
+  "id": 8760,
+  "name": "LES SOUDURES CHAGNON LTEE",
+  "slug": "les-soudures-chagnon-ltee",
+  "logo": "logos/les-soudures-chagnon-ltee.svg",
+  "models": [
+    {
+      "id": 22853,
+      "name": "Les Soudures Chagnon Ltee",
+      "slug": "les-soudures-chagnon-ltee"
+    }
+  ]
+}

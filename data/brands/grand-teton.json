@@ -1,0 +1,13 @@
+{
+  "id": 10345,
+  "name": "GRAND TETON",
+  "slug": "grand-teton",
+  "logo": "logos/grand-teton.svg",
+  "models": [
+    {
+      "id": 27337,
+      "name": "Grand Teton",
+      "slug": "grand-teton"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1284,
+  "name": "FREEMYER INDUSTRIES",
+  "slug": "freemyer-industries",
+  "logo": "logos/freemyer-industries.svg",
+  "models": [
+    {
+      "id": 4609,
+      "name": "FreeMyer Industries",
+      "slug": "freemyer-industries"
+    }
+  ]
+}

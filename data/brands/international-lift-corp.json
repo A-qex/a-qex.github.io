@@ -1,0 +1,13 @@
+{
+  "id": 6300,
+  "name": "INTERNATIONAL LIFT CORP",
+  "slug": "international-lift-corp",
+  "logo": "logos/international-lift-corp.svg",
+  "models": [
+    {
+      "id": 17422,
+      "name": "International Lift Corp",
+      "slug": "international-lift-corp"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7820,
+  "name": "EXTREME CHUTE TRAILERS",
+  "slug": "extreme-chute-trailers",
+  "logo": "logos/extreme-chute-trailers.svg",
+  "models": [
+    {
+      "id": 20988,
+      "name": "Extreme Chute Trailers",
+      "slug": "extreme-chute-trailers"
+    }
+  ]
+}

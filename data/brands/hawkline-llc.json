@@ -1,0 +1,13 @@
+{
+  "id": 5188,
+  "name": "HAWKLINE LLC",
+  "slug": "hawkline-llc",
+  "logo": "logos/hawkline-llc.svg",
+  "models": [
+    {
+      "id": 13071,
+      "name": "Hawkline LLC",
+      "slug": "hawkline-llc"
+    }
+  ]
+}

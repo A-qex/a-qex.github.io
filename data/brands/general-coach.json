@@ -1,0 +1,38 @@
+{
+  "id": 4096,
+  "name": "GENERAL COACH",
+  "slug": "general-coach",
+  "logo": "logos/general-coach.svg",
+  "models": [
+    {
+      "id": 31884,
+      "name": "Citation",
+      "slug": "citation"
+    },
+    {
+      "id": 31885,
+      "name": "Chateau",
+      "slug": "chateau"
+    },
+    {
+      "id": 31886,
+      "name": "Corsair",
+      "slug": "corsair"
+    },
+    {
+      "id": 31887,
+      "name": "Huron Ridge",
+      "slug": "huron-ridge"
+    },
+    {
+      "id": 31888,
+      "name": "Citation Estate",
+      "slug": "citation-estate"
+    },
+    {
+      "id": 31889,
+      "name": "Citation/Chateau",
+      "slug": "citation-chateau"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7331,
+  "name": "FOURSTAR TRAILERS",
+  "slug": "fourstar-trailers",
+  "logo": "logos/fourstar-trailers.svg",
+  "models": [
+    {
+      "id": 19673,
+      "name": "Fourstar Trailers",
+      "slug": "fourstar-trailers"
+    }
+  ]
+}

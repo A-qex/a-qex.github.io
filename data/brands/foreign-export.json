@@ -1,0 +1,13 @@
+{
+  "id": 13207,
+  "name": "FOREIGN EXPORT",
+  "slug": "foreign-export",
+  "logo": "logos/foreign-export.svg",
+  "models": [
+    {
+      "id": 35092,
+      "name": "Foreign Export",
+      "slug": "foreign-export"
+    }
+  ]
+}

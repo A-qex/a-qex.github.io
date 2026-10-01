@@ -1,0 +1,13 @@
+{
+  "id": 2437,
+  "name": "MIDWEST CUSTOM CYCLES",
+  "slug": "midwest-custom-cycles",
+  "logo": "logos/midwest-custom-cycles.svg",
+  "models": [
+    {
+      "id": 6237,
+      "name": "Midwest Custom Cycles",
+      "slug": "midwest-custom-cycles"
+    }
+  ]
+}

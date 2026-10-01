@@ -1,0 +1,13 @@
+{
+  "id": 10797,
+  "name": "FRUITLAND PARK TRAILERS",
+  "slug": "fruitland-park-trailers",
+  "logo": "logos/fruitland-park-trailers.svg",
+  "models": [
+    {
+      "id": 28318,
+      "name": "FRUITLAND PARK TRAILERS",
+      "slug": "fruitland-park-trailers"
+    }
+  ]
+}

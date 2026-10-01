@@ -1,0 +1,13 @@
+{
+  "id": 11665,
+  "name": "IRON RAIL",
+  "slug": "iron-rail",
+  "logo": "logos/iron-rail.svg",
+  "models": [
+    {
+      "id": 30197,
+      "name": "Iron Rail",
+      "slug": "iron-rail"
+    }
+  ]
+}

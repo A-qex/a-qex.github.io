@@ -1,0 +1,13 @@
+{
+  "id": 2065,
+  "name": "LAKESHORE WATERCRAFT",
+  "slug": "lakeshore-watercraft",
+  "logo": "logos/lakeshore-watercraft.svg",
+  "models": [
+    {
+      "id": 5818,
+      "name": "Lakeshore Watercraft",
+      "slug": "lakeshore-watercraft"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 6438,
+  "name": "MAGNUM PERFORMANCE MOTORCYCLES LLC",
+  "slug": "magnum-performance-motorcycles-llc",
+  "logo": "logos/magnum-performance-motorcycles-llc.svg",
+  "models": [
+    {
+      "id": 17699,
+      "name": "22 Magnum",
+      "slug": "22-magnum"
+    },
+    {
+      "id": 17700,
+      "name": "357 Magnum",
+      "slug": "357-magnum"
+    },
+    {
+      "id": 17701,
+      "name": "44 Magnum",
+      "slug": "44-magnum"
+    },
+    {
+      "id": 17702,
+      "name": "50 Caliber Magnum",
+      "slug": "50-caliber-magnum"
+    },
+    {
+      "id": 17703,
+      "name": "Bazooka",
+      "slug": "bazooka"
+    }
+  ]
+}

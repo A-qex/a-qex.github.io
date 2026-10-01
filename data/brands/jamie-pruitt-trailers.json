@@ -1,0 +1,13 @@
+{
+  "id": 4813,
+  "name": "JAMIE PRUITT TRAILERS",
+  "slug": "jamie-pruitt-trailers",
+  "logo": "logos/jamie-pruitt-trailers.svg",
+  "models": [
+    {
+      "id": 10600,
+      "name": "Jamie Pruitt Trailers",
+      "slug": "jamie-pruitt-trailers"
+    }
+  ]
+}

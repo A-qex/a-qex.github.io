@@ -1,0 +1,13 @@
+{
+  "id": 8741,
+  "name": "GREAT LAKES CHOPPERS",
+  "slug": "great-lakes-choppers",
+  "logo": "logos/great-lakes-choppers.svg",
+  "models": [
+    {
+      "id": 22834,
+      "name": "Great Lakes Choppers",
+      "slug": "great-lakes-choppers"
+    }
+  ]
+}

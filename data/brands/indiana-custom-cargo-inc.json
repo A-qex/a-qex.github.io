@@ -1,0 +1,13 @@
+{
+  "id": 7640,
+  "name": "INDIANA CUSTOM CARGO, INC",
+  "slug": "indiana-custom-cargo-inc",
+  "logo": "logos/indiana-custom-cargo-inc.svg",
+  "models": [
+    {
+      "id": 20582,
+      "name": "Indiana Custom Cargo, Inc",
+      "slug": "indiana-custom-cargo-inc"
+    }
+  ]
+}

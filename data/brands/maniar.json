@@ -1,0 +1,13 @@
+{
+  "id": 14174,
+  "name": "MANIAR",
+  "slug": "maniar",
+  "logo": "logos/maniar.svg",
+  "models": [
+    {
+      "id": 38330,
+      "name": "Maniar",
+      "slug": "maniar"
+    }
+  ]
+}

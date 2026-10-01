@@ -1,0 +1,13 @@
+{
+  "id": 10687,
+  "name": "KALINOWSKI",
+  "slug": "kalinowski",
+  "logo": "logos/kalinowski.svg",
+  "models": [
+    {
+      "id": 28110,
+      "name": "Kalinowski",
+      "slug": "kalinowski"
+    }
+  ]
+}

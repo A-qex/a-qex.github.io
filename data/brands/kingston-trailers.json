@@ -1,0 +1,13 @@
+{
+  "id": 5105,
+  "name": "KINGSTON TRAILERS",
+  "slug": "kingston-trailers",
+  "logo": "logos/kingston-trailers.svg",
+  "models": [
+    {
+      "id": 12713,
+      "name": "Kingston Trailers",
+      "slug": "kingston-trailers"
+    }
+  ]
+}

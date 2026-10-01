@@ -1,0 +1,68 @@
+{
+  "id": 4564,
+  "name": "FLEETWOOD ENTERPRISES",
+  "slug": "fleetwood-enterprises",
+  "logo": "logos/fleetwood-enterprises.svg",
+  "models": [
+    {
+      "id": 9669,
+      "name": "Fleetwood Enterprises, Inc.",
+      "slug": "fleetwood-enterprises-inc"
+    },
+    {
+      "id": 24470,
+      "name": "Fleetwood Enterprises, Inc. (Westport)",
+      "slug": "fleetwood-enterprises-inc-westport"
+    },
+    {
+      "id": 24471,
+      "name": "Fleetwood Enterprises, Inc. (Terry)",
+      "slug": "fleetwood-enterprises-inc-terry"
+    },
+    {
+      "id": 24472,
+      "name": "Fleetwood Enterprises, Inc. (Prowler)",
+      "slug": "fleetwood-enterprises-inc-prowler"
+    },
+    {
+      "id": 24473,
+      "name": "Fleetwood Enterprises, Inc. (Wilderness)",
+      "slug": "fleetwood-enterprises-inc-wilderness"
+    },
+    {
+      "id": 24474,
+      "name": "Fleetwood Enterprises, Inc. (Avion)",
+      "slug": "fleetwood-enterprises-inc-avion"
+    },
+    {
+      "id": 24475,
+      "name": "Fleetwood Enterprises, Inc. (Mallard)",
+      "slug": "fleetwood-enterprises-inc-mallard"
+    },
+    {
+      "id": 24476,
+      "name": "Fleetwood Enterprises, Inc. (Savanna)",
+      "slug": "fleetwood-enterprises-inc-savanna"
+    },
+    {
+      "id": 24477,
+      "name": "Fleetwood Enterprises, Inc. (Park Models)",
+      "slug": "fleetwood-enterprises-inc-park-models"
+    },
+    {
+      "id": 24478,
+      "name": "Fleetwood Enterprises, Inc. (Caribou)",
+      "slug": "fleetwood-enterprises-inc-caribou"
+    },
+    {
+      "id": 24479,
+      "name": "Fleetwood Enterprises, Inc. (Elkhorn)",
+      "slug": "fleetwood-enterprises-inc-elkhorn"
+    },
+    {
+      "id": 24480,
+      "name": "Fleetwood Enterprises, Inc. (Angler)",
+      "slug": "fleetwood-enterprises-inc-angler"
+    }
+  ]
+}

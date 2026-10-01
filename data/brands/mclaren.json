@@ -1,0 +1,108 @@
+{
+  "id": 2236,
+  "name": "MCLAREN",
+  "slug": "mclaren",
+  "logo": "logos/mclaren.svg",
+  "models": [
+    {
+      "id": 6029,
+      "name": "MP4-12C",
+      "slug": "mp4-12c"
+    },
+    {
+      "id": 10239,
+      "name": "P1",
+      "slug": "p1"
+    },
+    {
+      "id": 19783,
+      "name": "Luggage Trailer",
+      "slug": "luggage-trailer"
+    },
+    {
+      "id": 26669,
+      "name": "625C",
+      "slug": "625c"
+    },
+    {
+      "id": 26670,
+      "name": "650S",
+      "slug": "650s"
+    },
+    {
+      "id": 26671,
+      "name": "675LT",
+      "slug": "675lt"
+    },
+    {
+      "id": 26672,
+      "name": "540C",
+      "slug": "540c"
+    },
+    {
+      "id": 26673,
+      "name": "570S",
+      "slug": "570s"
+    },
+    {
+      "id": 26674,
+      "name": "570GT",
+      "slug": "570gt"
+    },
+    {
+      "id": 26675,
+      "name": "600LT",
+      "slug": "600lt"
+    },
+    {
+      "id": 26676,
+      "name": "720S",
+      "slug": "720s"
+    },
+    {
+      "id": 26677,
+      "name": "SENNA",
+      "slug": "senna"
+    },
+    {
+      "id": 26678,
+      "name": "SENNA GTR",
+      "slug": "senna-gtr"
+    },
+    {
+      "id": 26679,
+      "name": "GT",
+      "slug": "gt"
+    },
+    {
+      "id": 27471,
+      "name": "620R",
+      "slug": "620r"
+    },
+    {
+      "id": 29623,
+      "name": "765LT",
+      "slug": "765lt"
+    },
+    {
+      "id": 29624,
+      "name": "ELVA",
+      "slug": "elva"
+    },
+    {
+      "id": 32272,
+      "name": "Artura",
+      "slug": "artura"
+    },
+    {
+      "id": 33635,
+      "name": "750S",
+      "slug": "750s"
+    },
+    {
+      "id": 34579,
+      "name": "GTS",
+      "slug": "gts"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 5727,
+  "name": "HANSEN HYDRALIFT",
+  "slug": "hansen-hydralift",
+  "logo": "logos/hansen-hydralift.svg",
+  "models": [
+    {
+      "id": 14953,
+      "name": "Road",
+      "slug": "road"
+    },
+    {
+      "id": 14961,
+      "name": "Yard",
+      "slug": "yard"
+    }
+  ]
+}

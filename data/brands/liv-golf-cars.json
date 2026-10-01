@@ -1,0 +1,18 @@
+{
+  "id": 4713,
+  "name": "LIV GOLF CARS",
+  "slug": "liv-golf-cars",
+  "logo": "logos/liv-golf-cars.svg",
+  "models": [
+    {
+      "id": 10560,
+      "name": "Prosper",
+      "slug": "prosper"
+    },
+    {
+      "id": 10561,
+      "name": "Evolve",
+      "slug": "evolve"
+    }
+  ]
+}

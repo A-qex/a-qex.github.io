@@ -1,0 +1,23 @@
+{
+  "id": 5785,
+  "name": "LOHR",
+  "slug": "lohr",
+  "logo": "logos/lohr.svg",
+  "models": [
+    {
+      "id": 12650,
+      "name": "Daniel Lohr",
+      "slug": "daniel-lohr"
+    },
+    {
+      "id": 15159,
+      "name": "LOHR TRAILERS",
+      "slug": "lohr-trailers"
+    },
+    {
+      "id": 31959,
+      "name": "LOHR",
+      "slug": "lohr"
+    }
+  ]
+}

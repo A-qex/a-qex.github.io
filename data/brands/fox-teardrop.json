@@ -1,0 +1,13 @@
+{
+  "id": 9603,
+  "name": "FOX TEARDROP",
+  "slug": "fox-teardrop",
+  "logo": "logos/fox-teardrop.svg",
+  "models": [
+    {
+      "id": 24052,
+      "name": "Fox Teardrop",
+      "slug": "fox-teardrop"
+    }
+  ]
+}

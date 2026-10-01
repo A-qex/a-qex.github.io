@@ -1,0 +1,13 @@
+{
+  "id": 7389,
+  "name": "MCBS",
+  "slug": "mcbs",
+  "logo": "logos/mcbs.svg",
+  "models": [
+    {
+      "id": 19759,
+      "name": "MCBS",
+      "slug": "mcbs"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 12014,
+  "name": "MOTO MORINI",
+  "slug": "moto-morini",
+  "logo": "logos/moto-morini.svg",
+  "models": [
+    {
+      "id": 31130,
+      "name": "MM650, MM750",
+      "slug": "mm650-mm750"
+    },
+    {
+      "id": 32363,
+      "name": "MM650",
+      "slug": "mm650"
+    },
+    {
+      "id": 32364,
+      "name": "X-Cape",
+      "slug": "x-cape"
+    },
+    {
+      "id": 32365,
+      "name": "Seiemmezzo",
+      "slug": "seiemmezzo"
+    },
+    {
+      "id": 34295,
+      "name": "Calibro",
+      "slug": "calibro"
+    },
+    {
+      "id": 36511,
+      "name": "Vettore",
+      "slug": "vettore"
+    },
+    {
+      "id": 38540,
+      "name": "Rumble",
+      "slug": "rumble"
+    },
+    {
+      "id": 38541,
+      "name": "Sport",
+      "slug": "sport"
+    }
+  ]
+}

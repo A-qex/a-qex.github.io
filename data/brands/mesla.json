@@ -1,0 +1,13 @@
+{
+  "id": 9670,
+  "name": "MESLA",
+  "slug": "mesla",
+  "logo": "logos/mesla.svg",
+  "models": [
+    {
+      "id": 24509,
+      "name": "Mesla",
+      "slug": "mesla"
+    }
+  ]
+}

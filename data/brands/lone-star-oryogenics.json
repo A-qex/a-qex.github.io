@@ -1,0 +1,13 @@
+{
+  "id": 2118,
+  "name": "LONE STAR ORYOGENICS",
+  "slug": "lone-star-oryogenics",
+  "logo": "logos/lone-star-oryogenics.svg",
+  "models": [
+    {
+      "id": 5889,
+      "name": "Lone Star Oryogenics",
+      "slug": "lone-star-oryogenics"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 5732,
+  "name": "HUTCHINS",
+  "slug": "hutchins",
+  "logo": "logos/hutchins.svg",
+  "models": [
+    {
+      "id": 14970,
+      "name": "E-1800-S",
+      "slug": "e-1800-s"
+    },
+    {
+      "id": 14971,
+      "name": "DL-1200-S",
+      "slug": "dl-1200-s"
+    },
+    {
+      "id": 14973,
+      "name": "D-1200-S",
+      "slug": "d-1200-s"
+    },
+    {
+      "id": 14974,
+      "name": "EL-1800-S",
+      "slug": "el-1800-s"
+    },
+    {
+      "id": 14975,
+      "name": "F-3000-S",
+      "slug": "f-3000-s"
+    },
+    {
+      "id": 14976,
+      "name": "CL-1100-S",
+      "slug": "cl-1100-s"
+    },
+    {
+      "id": 14977,
+      "name": "C-1100-S",
+      "slug": "c-1100-s"
+    },
+    {
+      "id": 36052,
+      "name": "Hutchins Fabrication",
+      "slug": "hutchins-fabrication"
+    }
+  ]
+}

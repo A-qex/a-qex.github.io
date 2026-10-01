@@ -1,0 +1,18 @@
+{
+  "id": 10919,
+  "name": "LUCID",
+  "slug": "lucid",
+  "logo": "logos/lucid.svg",
+  "models": [
+    {
+      "id": 28593,
+      "name": "Air",
+      "slug": "air"
+    },
+    {
+      "id": 35254,
+      "name": "Gravity",
+      "slug": "gravity"
+    }
+  ]
+}

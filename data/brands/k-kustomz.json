@@ -1,0 +1,13 @@
+{
+  "id": 10466,
+  "name": "K-KUSTOMZ",
+  "slug": "k-kustomz",
+  "logo": "logos/k-kustomz.svg",
+  "models": [
+    {
+      "id": 27577,
+      "name": "K-KustomZ",
+      "slug": "k-kustomz"
+    }
+  ]
+}

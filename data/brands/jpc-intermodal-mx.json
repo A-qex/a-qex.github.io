@@ -1,0 +1,13 @@
+{
+  "id": 12293,
+  "name": "JPC INTERMODAL MX",
+  "slug": "jpc-intermodal-mx",
+  "logo": "logos/jpc-intermodal-mx.svg",
+  "models": [
+    {
+      "id": 32032,
+      "name": "JPC INTERMODAL MX",
+      "slug": "jpc-intermodal-mx"
+    }
+  ]
+}

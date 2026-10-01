@@ -1,0 +1,13 @@
+{
+  "id": 14238,
+  "name": "FBE",
+  "slug": "fbe",
+  "logo": "logos/fbe.svg",
+  "models": [
+    {
+      "id": 38600,
+      "name": "FBE",
+      "slug": "fbe"
+    }
+  ]
+}

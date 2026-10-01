@@ -1,0 +1,13 @@
+{
+  "id": 11390,
+  "name": "MWI PUMP",
+  "slug": "mwi-pump",
+  "logo": "logos/mwi-pump.svg",
+  "models": [
+    {
+      "id": 29508,
+      "name": "MWI PUMP",
+      "slug": "mwi-pump"
+    }
+  ]
+}

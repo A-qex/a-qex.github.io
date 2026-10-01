@@ -1,0 +1,18 @@
+{
+  "id": 12991,
+  "name": "MK SPORTSCARS",
+  "slug": "mk-sportscars",
+  "logo": "logos/mk-sportscars.svg",
+  "models": [
+    {
+      "id": 34131,
+      "name": "RX5",
+      "slug": "rx5"
+    },
+    {
+      "id": 34132,
+      "name": "Sport",
+      "slug": "sport"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1975,
+  "name": "JWF INDUSTRIES",
+  "slug": "jwf-industries",
+  "logo": "logos/jwf-industries.svg",
+  "models": [
+    {
+      "id": 5521,
+      "name": "JWF Industries, Inc.",
+      "slug": "jwf-industries-inc"
+    }
+  ]
+}

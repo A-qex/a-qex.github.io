@@ -1,0 +1,18 @@
+{
+  "id": 11422,
+  "name": "GEM WAEV",
+  "slug": "gem-waev",
+  "logo": "logos/gem-waev.svg",
+  "models": [
+    {
+      "id": 29552,
+      "name": "GEM",
+      "slug": "gem"
+    },
+    {
+      "id": 29553,
+      "name": "Asphalt",
+      "slug": "asphalt"
+    }
+  ]
+}

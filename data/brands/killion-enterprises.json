@@ -1,0 +1,13 @@
+{
+  "id": 4239,
+  "name": "KILLION ENTERPRISES",
+  "slug": "killion-enterprises",
+  "logo": "logos/killion-enterprises.svg",
+  "models": [
+    {
+      "id": 9012,
+      "name": "Killion Enterprises, LLC",
+      "slug": "killion-enterprises-llc"
+    }
+  ]
+}

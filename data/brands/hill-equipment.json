@@ -1,0 +1,13 @@
+{
+  "id": 4159,
+  "name": "HILL EQUIPMENT",
+  "slug": "hill-equipment",
+  "logo": "logos/hill-equipment.svg",
+  "models": [
+    {
+      "id": 8917,
+      "name": "Hill Equipment",
+      "slug": "hill-equipment"
+    }
+  ]
+}

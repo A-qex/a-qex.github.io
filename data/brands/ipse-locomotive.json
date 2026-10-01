@@ -1,0 +1,13 @@
+{
+  "id": 12520,
+  "name": "IPSE LOCOMOTIVE",
+  "slug": "ipse-locomotive",
+  "logo": "logos/ipse-locomotive.svg",
+  "models": [
+    {
+      "id": 32637,
+      "name": "IPSE LOCOMOTIVE",
+      "slug": "ipse-locomotive"
+    }
+  ]
+}

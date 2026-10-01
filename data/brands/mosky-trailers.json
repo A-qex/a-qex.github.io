@@ -1,0 +1,13 @@
+{
+  "id": 12615,
+  "name": "MOSKY TRAILERS",
+  "slug": "mosky-trailers",
+  "logo": "logos/mosky-trailers.svg",
+  "models": [
+    {
+      "id": 33121,
+      "name": "Mosky Trailers",
+      "slug": "mosky-trailers"
+    }
+  ]
+}

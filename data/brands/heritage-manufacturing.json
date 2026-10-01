@@ -1,0 +1,18 @@
+{
+  "id": 4154,
+  "name": "HERITAGE MANUFACTURING",
+  "slug": "heritage-manufacturing",
+  "logo": "logos/heritage-manufacturing.svg",
+  "models": [
+    {
+      "id": 6278,
+      "name": "Heritage Manufacturing, Inc.",
+      "slug": "heritage-manufacturing-inc"
+    },
+    {
+      "id": 8901,
+      "name": "Heritage Manufacturing",
+      "slug": "heritage-manufacturing"
+    }
+  ]
+}

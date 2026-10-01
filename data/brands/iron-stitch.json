@@ -1,0 +1,13 @@
+{
+  "id": 12881,
+  "name": "IRON STITCH",
+  "slug": "iron-stitch",
+  "logo": "logos/iron-stitch.svg",
+  "models": [
+    {
+      "id": 33855,
+      "name": "IRON STITCH",
+      "slug": "iron-stitch"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6230,
+  "name": "KARD CO",
+  "slug": "kard-co",
+  "logo": "logos/kard-co.svg",
+  "models": [
+    {
+      "id": 17269,
+      "name": "Kard Co",
+      "slug": "kard-co"
+    }
+  ]
+}

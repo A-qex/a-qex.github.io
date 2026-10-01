@@ -1,0 +1,228 @@
+{
+  "id": 11345,
+  "name": "HORWIN",
+  "slug": "horwin",
+  "logo": "logos/horwin.svg",
+  "models": [
+    {
+      "id": 29422,
+      "name": "CR",
+      "slug": "cr"
+    },
+    {
+      "id": 29423,
+      "name": "EK",
+      "slug": "ek"
+    },
+    {
+      "id": 29424,
+      "name": "SK",
+      "slug": "sk"
+    },
+    {
+      "id": 29425,
+      "name": "AM",
+      "slug": "am"
+    },
+    {
+      "id": 29426,
+      "name": "AS",
+      "slug": "as"
+    },
+    {
+      "id": 29427,
+      "name": "AK",
+      "slug": "ak"
+    },
+    {
+      "id": 29428,
+      "name": "DK",
+      "slug": "dk"
+    },
+    {
+      "id": 29429,
+      "name": "CT",
+      "slug": "ct"
+    },
+    {
+      "id": 29430,
+      "name": "CV",
+      "slug": "cv"
+    },
+    {
+      "id": 29431,
+      "name": "CK",
+      "slug": "ck"
+    },
+    {
+      "id": 29432,
+      "name": "CS",
+      "slug": "cs"
+    },
+    {
+      "id": 34342,
+      "name": "RZ",
+      "slug": "rz"
+    },
+    {
+      "id": 34349,
+      "name": "JL",
+      "slug": "jl"
+    },
+    {
+      "id": 34356,
+      "name": "HY",
+      "slug": "hy"
+    },
+    {
+      "id": 34363,
+      "name": "R1M",
+      "slug": "r1m"
+    },
+    {
+      "id": 34370,
+      "name": "BM",
+      "slug": "bm"
+    },
+    {
+      "id": 34377,
+      "name": "V8",
+      "slug": "v8"
+    },
+    {
+      "id": 34384,
+      "name": "SJ",
+      "slug": "sj"
+    },
+    {
+      "id": 34391,
+      "name": "MY",
+      "slug": "my"
+    },
+    {
+      "id": 34398,
+      "name": "JF",
+      "slug": "jf"
+    },
+    {
+      "id": 34405,
+      "name": "N19",
+      "slug": "n19"
+    },
+    {
+      "id": 34412,
+      "name": "T5",
+      "slug": "t5"
+    },
+    {
+      "id": 34419,
+      "name": "T8",
+      "slug": "t8"
+    },
+    {
+      "id": 34426,
+      "name": "T9",
+      "slug": "t9"
+    },
+    {
+      "id": 34433,
+      "name": "TG",
+      "slug": "tg"
+    },
+    {
+      "id": 34440,
+      "name": "ZP",
+      "slug": "zp"
+    },
+    {
+      "id": 34447,
+      "name": "GH",
+      "slug": "gh"
+    },
+    {
+      "id": 34454,
+      "name": "SD",
+      "slug": "sd"
+    },
+    {
+      "id": 34461,
+      "name": "QG",
+      "slug": "qg"
+    },
+    {
+      "id": 34468,
+      "name": "YN",
+      "slug": "yn"
+    },
+    {
+      "id": 34475,
+      "name": "CG",
+      "slug": "cg"
+    },
+    {
+      "id": 34482,
+      "name": "LX",
+      "slug": "lx"
+    },
+    {
+      "id": 34489,
+      "name": "RSZ",
+      "slug": "rsz"
+    },
+    {
+      "id": 34496,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 34503,
+      "name": "ADV",
+      "slug": "adv"
+    },
+    {
+      "id": 34510,
+      "name": "TZ",
+      "slug": "tz"
+    },
+    {
+      "id": 34517,
+      "name": "LH",
+      "slug": "lh"
+    },
+    {
+      "id": 34524,
+      "name": "TTX",
+      "slug": "ttx"
+    },
+    {
+      "id": 34531,
+      "name": "TK",
+      "slug": "tk"
+    },
+    {
+      "id": 34538,
+      "name": "JCH",
+      "slug": "jch"
+    },
+    {
+      "id": 34545,
+      "name": "V11",
+      "slug": "v11"
+    },
+    {
+      "id": 34552,
+      "name": "WLA",
+      "slug": "wla"
+    },
+    {
+      "id": 34559,
+      "name": "SH",
+      "slug": "sh"
+    },
+    {
+      "id": 34566,
+      "name": "M1",
+      "slug": "m1"
+    }
+  ]
+}

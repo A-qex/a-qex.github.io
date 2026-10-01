@@ -1,0 +1,13 @@
+{
+  "id": 4305,
+  "name": "NATIONAL GOLF CARS",
+  "slug": "national-golf-cars",
+  "logo": "logos/national-golf-cars.svg",
+  "models": [
+    {
+      "id": 9100,
+      "name": "National Golf Cars",
+      "slug": "national-golf-cars"
+    }
+  ]
+}

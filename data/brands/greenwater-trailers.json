@@ -1,0 +1,13 @@
+{
+  "id": 5326,
+  "name": "GREENWATER TRAILERS",
+  "slug": "greenwater-trailers",
+  "logo": "logos/greenwater-trailers.svg",
+  "models": [
+    {
+      "id": 13626,
+      "name": "Greenwater Trailers",
+      "slug": "greenwater-trailers"
+    }
+  ]
+}

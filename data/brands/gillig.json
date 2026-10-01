@@ -1,0 +1,43 @@
+{
+  "id": 554,
+  "name": "GILLIG",
+  "slug": "gillig",
+  "logo": "logos/gillig.svg",
+  "models": [
+    {
+      "id": 2861,
+      "name": "School Bus",
+      "slug": "school-bus"
+    },
+    {
+      "id": 2862,
+      "name": "Utility Bus",
+      "slug": "utility-bus"
+    },
+    {
+      "id": 2863,
+      "name": "City Transit Bus",
+      "slug": "city-transit-bus"
+    },
+    {
+      "id": 2864,
+      "name": "City Suburban Bus",
+      "slug": "city-suburban-bus"
+    },
+    {
+      "id": 2865,
+      "name": "Incomplete Vehicle",
+      "slug": "incomplete-vehicle"
+    },
+    {
+      "id": 2866,
+      "name": "Shuttle Bus",
+      "slug": "shuttle-bus"
+    },
+    {
+      "id": 2867,
+      "name": "Low Floor Bus",
+      "slug": "low-floor-bus"
+    }
+  ]
+}

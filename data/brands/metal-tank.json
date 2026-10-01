@@ -1,0 +1,13 @@
+{
+  "id": 12870,
+  "name": "METAL TANK",
+  "slug": "metal-tank",
+  "logo": "logos/metal-tank.svg",
+  "models": [
+    {
+      "id": 33839,
+      "name": "Metal Tank",
+      "slug": "metal-tank"
+    }
+  ]
+}

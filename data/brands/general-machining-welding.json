@@ -1,0 +1,13 @@
+{
+  "id": 11620,
+  "name": "GENERAL MACHINING &WELDING",
+  "slug": "general-machining-welding",
+  "logo": "logos/general-machining-welding.svg",
+  "models": [
+    {
+      "id": 30044,
+      "name": "General Machining &Welding",
+      "slug": "general-machining-welding"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2576,
+  "name": "MONSTER TANKS",
+  "slug": "monster-tanks",
+  "logo": "logos/monster-tanks.svg",
+  "models": [
+    {
+      "id": 6405,
+      "name": "Monster Tanks",
+      "slug": "monster-tanks"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7670,
+  "name": "KEITH HUBER INC",
+  "slug": "keith-huber-inc",
+  "logo": "logos/keith-huber-inc.svg",
+  "models": [
+    {
+      "id": 20665,
+      "name": "Keith Huber Inc Trailer",
+      "slug": "keith-huber-inc-trailer"
+    }
+  ]
+}

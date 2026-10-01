@@ -1,0 +1,193 @@
+{
+  "id": 6129,
+  "name": "HEARTLAND",
+  "slug": "heartland",
+  "logo": "logos/heartland.svg",
+  "models": [
+    {
+      "id": 6068,
+      "name": "Heartland Recreational Vehicles LLC",
+      "slug": "heartland-recreational-vehicles-llc"
+    },
+    {
+      "id": 6069,
+      "name": "Bighorn",
+      "slug": "bighorn"
+    },
+    {
+      "id": 6070,
+      "name": "Cyclone",
+      "slug": "cyclone"
+    },
+    {
+      "id": 6071,
+      "name": "North Country",
+      "slug": "north-country"
+    },
+    {
+      "id": 6074,
+      "name": "Elkridge",
+      "slug": "elkridge"
+    },
+    {
+      "id": 6075,
+      "name": "Bighorn, Big Country, Landmark, Silverado",
+      "slug": "bighorn-big-country-landmark-silverado"
+    },
+    {
+      "id": 6076,
+      "name": "Cyclone, Razor, Road Warrior, Torque",
+      "slug": "cyclone-razor-road-warrior-torque"
+    },
+    {
+      "id": 6077,
+      "name": "North Country, Country Ridge, Trail Runner, Country Ridge Resort, Pioneer, Fairfield",
+      "slug": "north-country-country-ridge-trail-runner-country-ridge-resort-pioneer-fairfield"
+    },
+    {
+      "id": 6078,
+      "name": "Sundance, North Trail FW, Sundance XLT FW, Greysone, Gateway",
+      "slug": "sundance-north-trail-fw-sundance-xlt-fw-greysone-gateway"
+    },
+    {
+      "id": 6079,
+      "name": "ElkRidge, ElkRidge Express",
+      "slug": "elkridge-elkridge-express"
+    },
+    {
+      "id": 6080,
+      "name": "MPG, Edge",
+      "slug": "mpg-edge"
+    },
+    {
+      "id": 6081,
+      "name": "Prowler, Prowler Shadow, Prowler Sport",
+      "slug": "prowler-prowler-shadow-prowler-sport"
+    },
+    {
+      "id": 6082,
+      "name": "Xtendables",
+      "slug": "xtendables"
+    },
+    {
+      "id": 6088,
+      "name": "North Trail, Sundance XLT TT, Caliber, Focus, Wilderness, Sundance TT, Mallard",
+      "slug": "north-trail-sundance-xlt-tt-caliber-focus-wilderness-sundance-tt-mallard"
+    },
+    {
+      "id": 10602,
+      "name": "Bighorn, Big Country, Landmark, Oakmont, Silverado",
+      "slug": "bighorn-big-country-landmark-oakmont-silverado"
+    },
+    {
+      "id": 10603,
+      "name": "Cyclone, Edge, Fuel,Razor, Road Warrior, Torque",
+      "slug": "cyclone-edge-fuel-razor-road-warrior-torque"
+    },
+    {
+      "id": 10604,
+      "name": "Country Ridge, Fairfield, Lakview, North Country, Trail Runner",
+      "slug": "country-ridge-fairfield-lakview-north-country-trail-runner"
+    },
+    {
+      "id": 10605,
+      "name": "Gateway, Greystone, North Trail FW, Sundance FW, Sundance XLT FW",
+      "slug": "gateway-greystone-north-trail-fw-sundance-fw-sundance-xlt-fw"
+    },
+    {
+      "id": 10606,
+      "name": "Caliber, Focus, Mallard, North Trail, Sundance XLT TT, Sundance TT, Wilderness",
+      "slug": "caliber-focus-mallard-north-trail-sundance-xlt-tt-sundance-tt-wilderness"
+    },
+    {
+      "id": 10607,
+      "name": "Elk Ridge, Elk Ridge Express Xtreme Light & Prowler FW  & Pioneer FW",
+      "slug": "elk-ridge-elk-ridge-express-xtreme-light-prowler-fw-pioneer-fw"
+    },
+    {
+      "id": 10608,
+      "name": "Edge & MPG",
+      "slug": "edge-mpg"
+    },
+    {
+      "id": 10609,
+      "name": "Pioneer, Prowler, Prowler Shadow, Prowler Sport, Prowler Lnyx & Resort",
+      "slug": "pioneer-prowler-prowler-shadow-prowler-sport-prowler-lnyx-resort"
+    },
+    {
+      "id": 10610,
+      "name": "Lakeview, Resort, Fairfield & Xtendables",
+      "slug": "lakeview-resort-fairfield-xtendables"
+    },
+    {
+      "id": 10611,
+      "name": "Fine Life & Perfect Cottage",
+      "slug": "fine-life-perfect-cottage"
+    },
+    {
+      "id": 13567,
+      "name": "Trail Runner",
+      "slug": "trail-runner"
+    },
+    {
+      "id": 13568,
+      "name": "Gateway, Sundance FW, Sundance XLT FW, Sundance XLT TT, & Sundance TT",
+      "slug": "gateway-sundance-fw-sundance-xlt-fw-sundance-xlt-tt-sundance-tt"
+    },
+    {
+      "id": 16244,
+      "name": "Heartland Homes",
+      "slug": "heartland-homes"
+    },
+    {
+      "id": 16245,
+      "name": "HEARTLAND MOTORCYCLE",
+      "slug": "heartland-motorcycle"
+    },
+    {
+      "id": 17846,
+      "name": "Heartland Trailers of BC",
+      "slug": "heartland-trailers-of-bc"
+    },
+    {
+      "id": 18322,
+      "name": "Cyclone,Gravity, Fuel, Road Warrior & Torque",
+      "slug": "cyclone-gravity-fuel-road-warrior-torque"
+    },
+    {
+      "id": 25460,
+      "name": "Gateway & Milestone",
+      "slug": "gateway-milestone"
+    },
+    {
+      "id": 30740,
+      "name": "Bighorn, Bighorn Traveler, Big Country, & Landmark",
+      "slug": "bighorn-bighorn-traveler-big-country-landmark"
+    },
+    {
+      "id": 30741,
+      "name": "Cyclone, Fuel, Gravity, Road Warrior, Torque, & Torque TT, Lithium",
+      "slug": "cyclone-fuel-gravity-road-warrior-torque-torque-tt-lithium"
+    },
+    {
+      "id": 30742,
+      "name": "Sundance TT",
+      "slug": "sundance-tt"
+    },
+    {
+      "id": 30743,
+      "name": "Mallard, North Trail, & Wilderness",
+      "slug": "mallard-north-trail-wilderness"
+    },
+    {
+      "id": 30744,
+      "name": "Elk Ridge, Elk Ridge Focus, & Pioneer FW",
+      "slug": "elk-ridge-elk-ridge-focus-pioneer-fw"
+    },
+    {
+      "id": 30745,
+      "name": "Pioneer, Prowler, & Prowler Lnyx",
+      "slug": "pioneer-prowler-prowler-lnyx"
+    }
+  ]
+}

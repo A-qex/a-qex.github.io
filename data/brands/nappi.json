@@ -1,0 +1,13 @@
+{
+  "id": 12638,
+  "name": "NAPPI",
+  "slug": "nappi",
+  "logo": "logos/nappi.svg",
+  "models": [
+    {
+      "id": 33162,
+      "name": "Nappi",
+      "slug": "nappi"
+    }
+  ]
+}

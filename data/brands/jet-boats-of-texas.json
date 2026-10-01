@@ -1,0 +1,13 @@
+{
+  "id": 13614,
+  "name": "JET BOATS OF TEXAS",
+  "slug": "jet-boats-of-texas",
+  "logo": "logos/jet-boats-of-texas.svg",
+  "models": [
+    {
+      "id": 36283,
+      "name": "Jet Boats of Texas",
+      "slug": "jet-boats-of-texas"
+    }
+  ]
+}

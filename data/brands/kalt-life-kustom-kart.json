@@ -1,0 +1,58 @@
+{
+  "id": 12392,
+  "name": "KALT LIFE KUSTOM KART",
+  "slug": "kalt-life-kustom-kart",
+  "logo": "logos/kalt-life-kustom-kart.svg",
+  "models": [
+    {
+      "id": 32319,
+      "name": "Yamaha",
+      "slug": "yamaha"
+    },
+    {
+      "id": 32320,
+      "name": "Club Car",
+      "slug": "club-car"
+    },
+    {
+      "id": 32321,
+      "name": "Icon",
+      "slug": "icon"
+    },
+    {
+      "id": 32322,
+      "name": "Epic",
+      "slug": "epic"
+    },
+    {
+      "id": 32323,
+      "name": "EZGO",
+      "slug": "ezgo"
+    },
+    {
+      "id": 32324,
+      "name": "Madjax",
+      "slug": "madjax"
+    },
+    {
+      "id": 32325,
+      "name": "Navitas",
+      "slug": "navitas"
+    },
+    {
+      "id": 32326,
+      "name": "Kalt Life Custom",
+      "slug": "kalt-life-custom"
+    },
+    {
+      "id": 33844,
+      "name": "Denago",
+      "slug": "denago"
+    },
+    {
+      "id": 33845,
+      "name": "Evolution",
+      "slug": "evolution"
+    }
+  ]
+}

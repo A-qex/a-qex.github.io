@@ -1,0 +1,13 @@
+{
+  "id": 4194,
+  "name": "JMW WELDING & MANUFACTURING",
+  "slug": "jmw-welding-manufacturing",
+  "logo": "logos/jmw-welding-manufacturing.svg",
+  "models": [
+    {
+      "id": 8954,
+      "name": "JMW Welding & Manufacturing",
+      "slug": "jmw-welding-manufacturing"
+    }
+  ]
+}

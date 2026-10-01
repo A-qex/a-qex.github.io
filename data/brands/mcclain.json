@@ -1,0 +1,23 @@
+{
+  "id": 7524,
+  "name": "MCCLAIN",
+  "slug": "mcclain",
+  "logo": "logos/mcclain.svg",
+  "models": [
+    {
+      "id": 9032,
+      "name": "McClain Trailers, Inc",
+      "slug": "mcclain-trailers-inc"
+    },
+    {
+      "id": 20392,
+      "name": "McClain",
+      "slug": "mcclain"
+    },
+    {
+      "id": 22413,
+      "name": "McClain Trailer Co.",
+      "slug": "mcclain-trailer-co"
+    }
+  ]
+}

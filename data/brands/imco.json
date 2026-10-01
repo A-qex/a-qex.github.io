@@ -1,0 +1,28 @@
+{
+  "id": 13486,
+  "name": "IMCO",
+  "slug": "imco",
+  "logo": "logos/imco.svg",
+  "models": [
+    {
+      "id": 4242,
+      "name": "FIMCO",
+      "slug": "fimco"
+    },
+    {
+      "id": 8472,
+      "name": "ZIMCO MANUFACTURING",
+      "slug": "zimco-manufacturing"
+    },
+    {
+      "id": 22992,
+      "name": "LIMCO Trailer",
+      "slug": "limco-trailer"
+    },
+    {
+      "id": 35811,
+      "name": "Live Floor",
+      "slug": "live-floor"
+    }
+  ]
+}

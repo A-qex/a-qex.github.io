@@ -1,0 +1,18 @@
+{
+  "id": 5310,
+  "name": "LIGHTNING MOTORS CORP",
+  "slug": "lightning-motors-corp",
+  "logo": "logos/lightning-motors-corp.svg",
+  "models": [
+    {
+      "id": 13573,
+      "name": "Lightning Motors Corp 2 Wheel Motorcycle",
+      "slug": "lightning-motors-corp-2-wheel-motorcycle"
+    },
+    {
+      "id": 13574,
+      "name": "Lightning Motors Corp 3 Wheel Motorcycle",
+      "slug": "lightning-motors-corp-3-wheel-motorcycle"
+    }
+  ]
+}

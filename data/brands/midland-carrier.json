@@ -1,0 +1,13 @@
+{
+  "id": 13276,
+  "name": "MIDLAND CARRIER",
+  "slug": "midland-carrier",
+  "logo": "logos/midland-carrier.svg",
+  "models": [
+    {
+      "id": 35228,
+      "name": "Midland Carrier",
+      "slug": "midland-carrier"
+    }
+  ]
+}

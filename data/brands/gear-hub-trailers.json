@@ -1,0 +1,13 @@
+{
+  "id": 13502,
+  "name": "GEAR HUB TRAILERS",
+  "slug": "gear-hub-trailers",
+  "logo": "logos/gear-hub-trailers.svg",
+  "models": [
+    {
+      "id": 36005,
+      "name": "Gear Hub Trailers",
+      "slug": "gear-hub-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2441,
+  "name": "MID-ATLANTIC TRANSPORT",
+  "slug": "mid-atlantic-transport",
+  "logo": "logos/mid-atlantic-transport.svg",
+  "models": [
+    {
+      "id": 6233,
+      "name": "Mid-Atlantic Transport, Inc.",
+      "slug": "mid-atlantic-transport-inc"
+    }
+  ]
+}

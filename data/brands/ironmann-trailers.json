@@ -1,0 +1,13 @@
+{
+  "id": 13630,
+  "name": "IRONMANN TRAILERS",
+  "slug": "ironmann-trailers",
+  "logo": "logos/ironmann-trailers.svg",
+  "models": [
+    {
+      "id": 36380,
+      "name": "Ironmann Trailers",
+      "slug": "ironmann-trailers"
+    }
+  ]
+}

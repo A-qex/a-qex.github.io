@@ -1,0 +1,13 @@
+{
+  "id": 6214,
+  "name": "LERCH RV",
+  "slug": "lerch-rv",
+  "logo": "logos/lerch-rv.svg",
+  "models": [
+    {
+      "id": 17227,
+      "name": "Lerch RV",
+      "slug": "lerch-rv"
+    }
+  ]
+}

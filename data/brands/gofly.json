@@ -1,0 +1,118 @@
+{
+  "id": 13137,
+  "name": "GOFLY",
+  "slug": "gofly",
+  "logo": "logos/gofly.svg",
+  "models": [
+    {
+      "id": 34815,
+      "name": "R3",
+      "slug": "r3"
+    },
+    {
+      "id": 34817,
+      "name": "DY VENOM SL",
+      "slug": "dy-venom-sl"
+    },
+    {
+      "id": 34818,
+      "name": "FALCON",
+      "slug": "falcon"
+    },
+    {
+      "id": 34819,
+      "name": "FALCON PRO",
+      "slug": "falcon-pro"
+    },
+    {
+      "id": 34820,
+      "name": "TC MAX",
+      "slug": "tc-max"
+    },
+    {
+      "id": 34821,
+      "name": "CPX",
+      "slug": "cpx"
+    },
+    {
+      "id": 34822,
+      "name": "Q1",
+      "slug": "q1"
+    },
+    {
+      "id": 34823,
+      "name": "TSX",
+      "slug": "tsx"
+    },
+    {
+      "id": 34824,
+      "name": "FLY 10",
+      "slug": "fly-10"
+    },
+    {
+      "id": 34825,
+      "name": "FLY 8",
+      "slug": "fly-8"
+    },
+    {
+      "id": 34826,
+      "name": "FLY 9",
+      "slug": "fly-9"
+    },
+    {
+      "id": 34827,
+      "name": "FLY PRO",
+      "slug": "fly-pro"
+    },
+    {
+      "id": 34828,
+      "name": "FLY 7",
+      "slug": "fly-7"
+    },
+    {
+      "id": 34829,
+      "name": "EK-1",
+      "slug": "ek-1"
+    },
+    {
+      "id": 34830,
+      "name": "Q2",
+      "slug": "q2"
+    },
+    {
+      "id": 34831,
+      "name": "EK PRO",
+      "slug": "ek-pro"
+    },
+    {
+      "id": 34832,
+      "name": "RZ",
+      "slug": "rz"
+    },
+    {
+      "id": 34833,
+      "name": "Z6",
+      "slug": "z6"
+    },
+    {
+      "id": 34834,
+      "name": "Q3",
+      "slug": "q3"
+    },
+    {
+      "id": 34835,
+      "name": "GO PLUS",
+      "slug": "go-plus"
+    },
+    {
+      "id": 34836,
+      "name": "DP-01",
+      "slug": "dp-01"
+    },
+    {
+      "id": 34837,
+      "name": "DP-03",
+      "slug": "dp-03"
+    }
+  ]
+}

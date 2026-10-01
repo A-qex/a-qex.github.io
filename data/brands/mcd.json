@@ -1,0 +1,28 @@
+{
+  "id": 12600,
+  "name": "MCD",
+  "slug": "mcd",
+  "logo": "logos/mcd.svg",
+  "models": [
+    {
+      "id": 10789,
+      "name": "MCD Manufacturing & Repair",
+      "slug": "mcd-manufacturing-repair"
+    },
+    {
+      "id": 19611,
+      "name": "MCDONALD TRAILER SALES",
+      "slug": "mcdonald-trailer-sales"
+    },
+    {
+      "id": 22258,
+      "name": "Smith-McDaniel Inc.",
+      "slug": "smith-mcdaniel-inc"
+    },
+    {
+      "id": 33096,
+      "name": "MCD",
+      "slug": "mcd"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": 10393,
+  "name": "GLICKENHAUS",
+  "slug": "glickenhaus",
+  "logo": "logos/glickenhaus.svg",
+  "models": [
+    {
+      "id": 24967,
+      "name": "003S",
+      "slug": "003s"
+    },
+    {
+      "id": 24968,
+      "name": "003CS",
+      "slug": "003cs"
+    },
+    {
+      "id": 24969,
+      "name": "003C",
+      "slug": "003c"
+    },
+    {
+      "id": 24970,
+      "name": "004S",
+      "slug": "004s"
+    },
+    {
+      "id": 24971,
+      "name": "004CS",
+      "slug": "004cs"
+    },
+    {
+      "id": 24972,
+      "name": "004C",
+      "slug": "004c"
+    },
+    {
+      "id": 24973,
+      "name": "005S",
+      "slug": "005s"
+    },
+    {
+      "id": 24974,
+      "name": "005CS",
+      "slug": "005cs"
+    },
+    {
+      "id": 24975,
+      "name": "005C",
+      "slug": "005c"
+    },
+    {
+      "id": 24976,
+      "name": "006S",
+      "slug": "006s"
+    },
+    {
+      "id": 24977,
+      "name": "006CS",
+      "slug": "006cs"
+    },
+    {
+      "id": 24978,
+      "name": "006C",
+      "slug": "006c"
+    },
+    {
+      "id": 25269,
+      "name": "007CS",
+      "slug": "007cs"
+    },
+    {
+      "id": 25270,
+      "name": "008S",
+      "slug": "008s"
+    },
+    {
+      "id": 25409,
+      "name": "002S",
+      "slug": "002s"
+    },
+    {
+      "id": 25410,
+      "name": "002CS",
+      "slug": "002cs"
+    },
+    {
+      "id": 27425,
+      "name": "4-Door Boot Baja Edition",
+      "slug": "4-door-boot-baja-edition"
+    },
+    {
+      "id": 27426,
+      "name": "4-Door Boot",
+      "slug": "4-door-boot"
+    },
+    {
+      "id": 27427,
+      "name": "2-Door Boot",
+      "slug": "2-door-boot"
+    },
+    {
+      "id": 27428,
+      "name": "2-Door Boot Baja Edition",
+      "slug": "2-door-boot-baja-edition"
+    },
+    {
+      "id": 27978,
+      "name": "004",
+      "slug": "004"
+    },
+    {
+      "id": 31777,
+      "name": "007",
+      "slug": "007"
+    }
+  ]
+}

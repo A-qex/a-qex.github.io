@@ -1,0 +1,13 @@
+{
+  "id": 2231,
+  "name": "MB EQUIPMENT SERVICES",
+  "slug": "mb-equipment-services",
+  "logo": "logos/mb-equipment-services.svg",
+  "models": [
+    {
+      "id": 6024,
+      "name": "MB Equipment Services",
+      "slug": "mb-equipment-services"
+    }
+  ]
+}

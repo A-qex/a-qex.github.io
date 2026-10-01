@@ -1,0 +1,13 @@
+{
+  "id": 5317,
+  "name": "GRANDE WEST",
+  "slug": "grande-west",
+  "logo": "logos/grande-west.svg",
+  "models": [
+    {
+      "id": 13600,
+      "name": "Vicinity",
+      "slug": "vicinity"
+    }
+  ]
+}

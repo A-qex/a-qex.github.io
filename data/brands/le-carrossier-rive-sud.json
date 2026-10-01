@@ -1,0 +1,23 @@
+{
+  "id": 12679,
+  "name": "LE CARROSSIER RIVE-SUD",
+  "slug": "le-carrossier-rive-sud",
+  "logo": "logos/le-carrossier-rive-sud.svg",
+  "models": [
+    {
+      "id": 33227,
+      "name": "DR (DRILL RIG)",
+      "slug": "dr-drill-rig"
+    },
+    {
+      "id": 33228,
+      "name": "BC (BOOM CARRIER)",
+      "slug": "bc-boom-carrier"
+    },
+    {
+      "id": 33229,
+      "name": "T (STANDARD TRUCK)",
+      "slug": "t-standard-truck"
+    }
+  ]
+}

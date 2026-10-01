@@ -1,0 +1,33 @@
+{
+  "id": 6323,
+  "name": "KAUFMAN TRAILERS",
+  "slug": "kaufman-trailers",
+  "logo": "logos/kaufman-trailers.svg",
+  "models": [
+    {
+      "id": 17541,
+      "name": "KAUFMAN TRAILERS",
+      "slug": "kaufman-trailers"
+    },
+    {
+      "id": 17977,
+      "name": "KAUFMAN TRAILERS OF NC",
+      "slug": "kaufman-trailers-of-nc"
+    },
+    {
+      "id": 20800,
+      "name": "KAUFMAN TRAILERS OF SC",
+      "slug": "kaufman-trailers-of-sc"
+    },
+    {
+      "id": 26220,
+      "name": "Kaufman Trailers of NE, Inc.",
+      "slug": "kaufman-trailers-of-ne-inc"
+    },
+    {
+      "id": 31116,
+      "name": "Kaufman Trailers Group, LLC",
+      "slug": "kaufman-trailers-group-llc"
+    }
+  ]
+}

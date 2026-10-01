@@ -1,0 +1,23 @@
+{
+  "id": 7210,
+  "name": "HESSE CORPORATION",
+  "slug": "hesse-corporation",
+  "logo": "logos/hesse-corporation.svg",
+  "models": [
+    {
+      "id": 19514,
+      "name": "ROUTE",
+      "slug": "route"
+    },
+    {
+      "id": 19515,
+      "name": "TRANSPORT",
+      "slug": "transport"
+    },
+    {
+      "id": 19516,
+      "name": "DOLLY",
+      "slug": "dolly"
+    }
+  ]
+}

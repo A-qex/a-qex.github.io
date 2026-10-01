@@ -1,0 +1,13 @@
+{
+  "id": 5797,
+  "name": "LOAD EAZ",
+  "slug": "load-eaz",
+  "logo": "logos/load-eaz.svg",
+  "models": [
+    {
+      "id": 15173,
+      "name": "Load Eaz Trailer",
+      "slug": "load-eaz-trailer"
+    }
+  ]
+}

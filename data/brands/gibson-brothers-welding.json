@@ -1,0 +1,13 @@
+{
+  "id": 3163,
+  "name": "GIBSON BROTHERS WELDING",
+  "slug": "gibson-brothers-welding",
+  "logo": "logos/gibson-brothers-welding.svg",
+  "models": [
+    {
+      "id": 7264,
+      "name": "Gibson Brothers Welding",
+      "slug": "gibson-brothers-welding"
+    }
+  ]
+}

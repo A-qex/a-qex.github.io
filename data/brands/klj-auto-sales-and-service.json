@@ -1,0 +1,13 @@
+{
+  "id": 9780,
+  "name": "KLJ AUTO SALES AND SERVICE",
+  "slug": "klj-auto-sales-and-service",
+  "logo": "logos/klj-auto-sales-and-service.svg",
+  "models": [
+    {
+      "id": 25119,
+      "name": "KLJ Auto Sales and Service",
+      "slug": "klj-auto-sales-and-service"
+    }
+  ]
+}

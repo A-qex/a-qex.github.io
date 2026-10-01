@@ -1,0 +1,13 @@
+{
+  "id": 1049,
+  "name": "FLEET MASTERS",
+  "slug": "fleet-masters",
+  "logo": "logos/fleet-masters.svg",
+  "models": [
+    {
+      "id": 4309,
+      "name": "Fleet Masters",
+      "slug": "fleet-masters"
+    }
+  ]
+}

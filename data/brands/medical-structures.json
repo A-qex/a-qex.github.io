@@ -1,0 +1,13 @@
+{
+  "id": 10189,
+  "name": "MEDICAL STRUCTURES",
+  "slug": "medical-structures",
+  "logo": "logos/medical-structures.svg",
+  "models": [
+    {
+      "id": 26507,
+      "name": "Medical Structures",
+      "slug": "medical-structures"
+    }
+  ]
+}

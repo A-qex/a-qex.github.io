@@ -1,0 +1,28 @@
+{
+  "id": 2889,
+  "name": "MOTOADVENT",
+  "slug": "motoadvent",
+  "logo": "logos/motoadvent.svg",
+  "models": [
+    {
+      "id": 6839,
+      "name": "Vintage",
+      "slug": "vintage"
+    },
+    {
+      "id": 6840,
+      "name": "Cafe Racer",
+      "slug": "cafe-racer"
+    },
+    {
+      "id": 6841,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 6842,
+      "name": "Motar",
+      "slug": "motar"
+    }
+  ]
+}

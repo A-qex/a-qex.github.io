@@ -1,0 +1,33 @@
+{
+  "id": 7765,
+  "name": "IVES MOTORS CORPORATION (IMC)",
+  "slug": "ives-motors-corporation-imc",
+  "logo": "logos/ives-motors-corporation-imc.svg",
+  "models": [
+    {
+      "id": 20821,
+      "name": "The Hunter/El Cazador",
+      "slug": "the-hunter-el-cazador"
+    },
+    {
+      "id": 20822,
+      "name": "Calypso",
+      "slug": "calypso"
+    },
+    {
+      "id": 20823,
+      "name": "M151",
+      "slug": "m151"
+    },
+    {
+      "id": 20824,
+      "name": "M2000",
+      "slug": "m2000"
+    },
+    {
+      "id": 20825,
+      "name": "Super Hunter",
+      "slug": "super-hunter"
+    }
+  ]
+}

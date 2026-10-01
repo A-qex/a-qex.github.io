@@ -1,0 +1,13 @@
+{
+  "id": 5381,
+  "name": "LUMEN",
+  "slug": "lumen",
+  "logo": "logos/lumen.svg",
+  "models": [
+    {
+      "id": 13892,
+      "name": "Impero",
+      "slug": "impero"
+    }
+  ]
+}

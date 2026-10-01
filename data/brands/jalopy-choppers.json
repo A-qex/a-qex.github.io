@@ -1,0 +1,13 @@
+{
+  "id": 2577,
+  "name": "JALOPY CHOPPERS",
+  "slug": "jalopy-choppers",
+  "logo": "logos/jalopy-choppers.svg",
+  "models": [
+    {
+      "id": 6406,
+      "name": "Jalopy Choppers",
+      "slug": "jalopy-choppers"
+    }
+  ]
+}

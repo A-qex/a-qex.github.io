@@ -1,0 +1,13 @@
+{
+  "id": 5124,
+  "name": "FONTAINE TRUCK EQUIPMENT COMPANY",
+  "slug": "fontaine-truck-equipment-company",
+  "logo": "logos/fontaine-truck-equipment-company.svg",
+  "models": [
+    {
+      "id": 12842,
+      "name": "Fontaine Truck Equipment Company",
+      "slug": "fontaine-truck-equipment-company"
+    }
+  ]
+}

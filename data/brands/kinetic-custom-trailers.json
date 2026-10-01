@@ -1,0 +1,18 @@
+{
+  "id": 13730,
+  "name": "KINETIC CUSTOM TRAILERS",
+  "slug": "kinetic-custom-trailers",
+  "logo": "logos/kinetic-custom-trailers.svg",
+  "models": [
+    {
+      "id": 27231,
+      "name": "KINETIC CUSTOM TRAILERS LTD",
+      "slug": "kinetic-custom-trailers-ltd"
+    },
+    {
+      "id": 36691,
+      "name": "Kinetic Custom Trailers",
+      "slug": "kinetic-custom-trailers"
+    }
+  ]
+}

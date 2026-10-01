@@ -1,0 +1,58 @@
+{
+  "id": 1694,
+  "name": "INNOVATIVE",
+  "slug": "innovative",
+  "logo": "logos/innovative.svg",
+  "models": [
+    {
+      "id": 5391,
+      "name": "Innovative",
+      "slug": "innovative"
+    },
+    {
+      "id": 5706,
+      "name": "Innovative Trailer Design Industries",
+      "slug": "innovative-trailer-design-industries"
+    },
+    {
+      "id": 5707,
+      "name": "Innovative Structure & Design",
+      "slug": "innovative-structure-design"
+    },
+    {
+      "id": 6015,
+      "name": "Innovative Biker",
+      "slug": "innovative-biker"
+    },
+    {
+      "id": 8964,
+      "name": "Innovative Trailer",
+      "slug": "innovative-trailer"
+    },
+    {
+      "id": 19645,
+      "name": "Innovative Enterprises Trailer",
+      "slug": "innovative-enterprises-trailer"
+    },
+    {
+      "id": 22366,
+      "name": "Innovative Trailer Mfg.",
+      "slug": "innovative-trailer-mfg"
+    },
+    {
+      "id": 23868,
+      "name": "Innovative Control dba Criminalistics, Inc.",
+      "slug": "innovative-control-dba-criminalistics-inc"
+    },
+    {
+      "id": 27088,
+      "name": "Thomas Humphries Innovative Solutions",
+      "slug": "thomas-humphries-innovative-solutions"
+    },
+    {
+      "id": 29035,
+      "name": "INNOVATIVE SPECIALTIES LLC",
+      "slug": "innovative-specialties-llc"
+    }
+  ]
+}

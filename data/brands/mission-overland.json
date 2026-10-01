@@ -1,0 +1,18 @@
+{
+  "id": 11051,
+  "name": "MISSION OVERLAND",
+  "slug": "mission-overland",
+  "logo": "logos/mission-overland.svg",
+  "models": [
+    {
+      "id": 28844,
+      "name": "Summit",
+      "slug": "summit"
+    },
+    {
+      "id": 36097,
+      "name": "Approach",
+      "slug": "approach"
+    }
+  ]
+}

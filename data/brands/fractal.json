@@ -1,0 +1,13 @@
+{
+  "id": 11803,
+  "name": "FRACTAL",
+  "slug": "fractal",
+  "logo": "logos/fractal.svg",
+  "models": [
+    {
+      "id": 30510,
+      "name": "Fractal",
+      "slug": "fractal"
+    }
+  ]
+}

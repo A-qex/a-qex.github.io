@@ -1,0 +1,78 @@
+{
+  "id": 2618,
+  "name": "NANCHANG FREEDOM TECHNOLOGY LIMITED COMPANY",
+  "slug": "nanchang-freedom-technology-limited-company",
+  "logo": "logos/nanchang-freedom-technology-limited-company.svg",
+  "models": [
+    {
+      "id": 6518,
+      "name": "E-Car",
+      "slug": "e-car"
+    },
+    {
+      "id": 6519,
+      "name": "Single Cab E-Truck",
+      "slug": "single-cab-e-truck"
+    },
+    {
+      "id": 6520,
+      "name": "E-Mini Bus",
+      "slug": "e-mini-bus"
+    },
+    {
+      "id": 6521,
+      "name": "Single Cab CNG-Truck",
+      "slug": "single-cab-cng-truck"
+    },
+    {
+      "id": 6523,
+      "name": "Single Cab LPG-Truck",
+      "slug": "single-cab-lpg-truck"
+    },
+    {
+      "id": 6524,
+      "name": "LPG-Mini Bus",
+      "slug": "lpg-mini-bus"
+    },
+    {
+      "id": 29882,
+      "name": "E-90 Car",
+      "slug": "e-90-car"
+    },
+    {
+      "id": 29883,
+      "name": "E-100 Car",
+      "slug": "e-100-car"
+    },
+    {
+      "id": 29884,
+      "name": "Double Cab E-Truck",
+      "slug": "double-cab-e-truck"
+    },
+    {
+      "id": 29885,
+      "name": "Double Cab CNG-Truck",
+      "slug": "double-cab-cng-truck"
+    },
+    {
+      "id": 29886,
+      "name": "CNG-Mini Bus",
+      "slug": "cng-mini-bus"
+    },
+    {
+      "id": 29887,
+      "name": "Double Cab LPG-Truck",
+      "slug": "double-cab-lpg-truck"
+    },
+    {
+      "id": 29888,
+      "name": "E-85 Car",
+      "slug": "e-85-car"
+    },
+    {
+      "id": 29889,
+      "name": "E-95 Car",
+      "slug": "e-95-car"
+    }
+  ]
+}

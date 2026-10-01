@@ -1,0 +1,13 @@
+{
+  "id": 6403,
+  "name": "HIGH SPEED WELDING",
+  "slug": "high-speed-welding",
+  "logo": "logos/high-speed-welding.svg",
+  "models": [
+    {
+      "id": 17655,
+      "name": "High Speed Welding",
+      "slug": "high-speed-welding"
+    }
+  ]
+}

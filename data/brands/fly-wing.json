@@ -1,0 +1,13 @@
+{
+  "id": 11625,
+  "name": "FLY WING",
+  "slug": "fly-wing",
+  "logo": "logos/fly-wing.svg",
+  "models": [
+    {
+      "id": 30059,
+      "name": "FW",
+      "slug": "fw"
+    }
+  ]
+}

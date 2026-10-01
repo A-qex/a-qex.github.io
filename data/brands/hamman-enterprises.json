@@ -1,0 +1,13 @@
+{
+  "id": 9328,
+  "name": "HAMMAN ENTERPRISES",
+  "slug": "hamman-enterprises",
+  "logo": "logos/hamman-enterprises.svg",
+  "models": [
+    {
+      "id": 23564,
+      "name": "Hamman Enterprises",
+      "slug": "hamman-enterprises"
+    }
+  ]
+}

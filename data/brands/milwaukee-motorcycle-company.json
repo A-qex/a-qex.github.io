@@ -1,0 +1,103 @@
+{
+  "id": 2473,
+  "name": "MILWAUKEE MOTORCYCLE COMPANY",
+  "slug": "milwaukee-motorcycle-company",
+  "logo": "logos/milwaukee-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 11219,
+      "name": "Captain America",
+      "slug": "captain-america"
+    },
+    {
+      "id": 11220,
+      "name": "Billy Bike",
+      "slug": "billy-bike"
+    },
+    {
+      "id": 11221,
+      "name": "Clipper",
+      "slug": "clipper"
+    },
+    {
+      "id": 11222,
+      "name": "Indestructible",
+      "slug": "indestructible"
+    },
+    {
+      "id": 11223,
+      "name": "Excalibur",
+      "slug": "excalibur"
+    },
+    {
+      "id": 11224,
+      "name": "Freedom",
+      "slug": "freedom"
+    },
+    {
+      "id": 11225,
+      "name": "Nostalgia",
+      "slug": "nostalgia"
+    },
+    {
+      "id": 11226,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 11227,
+      "name": "Independence",
+      "slug": "independence"
+    },
+    {
+      "id": 11228,
+      "name": "200SL",
+      "slug": "200sl"
+    },
+    {
+      "id": 11229,
+      "name": "Liberty",
+      "slug": "liberty"
+    },
+    {
+      "id": 11230,
+      "name": "Revolution",
+      "slug": "revolution"
+    },
+    {
+      "id": 11231,
+      "name": "Nomad",
+      "slug": "nomad"
+    },
+    {
+      "id": 11232,
+      "name": "Patriot",
+      "slug": "patriot"
+    },
+    {
+      "id": 11233,
+      "name": "Roamer",
+      "slug": "roamer"
+    },
+    {
+      "id": 11234,
+      "name": "Invincible",
+      "slug": "invincible"
+    },
+    {
+      "id": 11235,
+      "name": "Thug",
+      "slug": "thug"
+    },
+    {
+      "id": 11236,
+      "name": "Xtasy",
+      "slug": "xtasy"
+    },
+    {
+      "id": 11237,
+      "name": "Phantom",
+      "slug": "phantom"
+    }
+  ]
+}

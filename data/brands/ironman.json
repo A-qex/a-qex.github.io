@@ -1,0 +1,28 @@
+{
+  "id": 5550,
+  "name": "IRONMAN",
+  "slug": "ironman",
+  "logo": "logos/ironman.svg",
+  "models": [
+    {
+      "id": 8658,
+      "name": "IRONMAN CUSTOMS TRAILER MANUFACTURING",
+      "slug": "ironman-customs-trailer-manufacturing"
+    },
+    {
+      "id": 9833,
+      "name": "Ironman Trailer Company",
+      "slug": "ironman-trailer-company"
+    },
+    {
+      "id": 14319,
+      "name": "Ironmanwelding Co of Sierra Vista",
+      "slug": "ironmanwelding-co-of-sierra-vista"
+    },
+    {
+      "id": 36380,
+      "name": "Ironmann Trailers",
+      "slug": "ironmann-trailers"
+    }
+  ]
+}

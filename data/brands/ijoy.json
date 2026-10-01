@@ -1,0 +1,58 @@
+{
+  "id": 14172,
+  "name": "IJOY",
+  "slug": "ijoy",
+  "logo": "logos/ijoy.svg",
+  "models": [
+    {
+      "id": 38317,
+      "name": "EDB001",
+      "slug": "edb001"
+    },
+    {
+      "id": 38318,
+      "name": "EDB002",
+      "slug": "edb002"
+    },
+    {
+      "id": 38319,
+      "name": "EDB003",
+      "slug": "edb003"
+    },
+    {
+      "id": 38320,
+      "name": "EDB004",
+      "slug": "edb004"
+    },
+    {
+      "id": 38321,
+      "name": "EDB005",
+      "slug": "edb005"
+    },
+    {
+      "id": 38322,
+      "name": "EDB006",
+      "slug": "edb006"
+    },
+    {
+      "id": 38323,
+      "name": "EDB007",
+      "slug": "edb007"
+    },
+    {
+      "id": 38324,
+      "name": "EDB008",
+      "slug": "edb008"
+    },
+    {
+      "id": 38325,
+      "name": "EDB009",
+      "slug": "edb009"
+    },
+    {
+      "id": 38326,
+      "name": "EDB010",
+      "slug": "edb010"
+    }
+  ]
+}

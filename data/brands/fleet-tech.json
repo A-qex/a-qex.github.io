@@ -1,0 +1,13 @@
+{
+  "id": 11918,
+  "name": "FLEET TECH",
+  "slug": "fleet-tech",
+  "logo": "logos/fleet-tech.svg",
+  "models": [
+    {
+      "id": 30767,
+      "name": "Fleet Tech",
+      "slug": "fleet-tech"
+    }
+  ]
+}

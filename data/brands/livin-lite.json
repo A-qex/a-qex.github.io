@@ -1,0 +1,13 @@
+{
+  "id": 2058,
+  "name": "LIVIN LITE",
+  "slug": "livin-lite",
+  "logo": "logos/livin-lite.svg",
+  "models": [
+    {
+      "id": 5811,
+      "name": "Livin Lite",
+      "slug": "livin-lite"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 11794,
+  "name": "IRON STAR",
+  "slug": "iron-star",
+  "logo": "logos/iron-star.svg",
+  "models": [
+    {
+      "id": 30472,
+      "name": "Iron Star",
+      "slug": "iron-star"
+    },
+    {
+      "id": 34765,
+      "name": "Iron Star",
+      "slug": "iron-star"
+    }
+  ]
+}

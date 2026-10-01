@@ -1,0 +1,23 @@
+{
+  "id": 5312,
+  "name": "LAKELAND",
+  "slug": "lakeland",
+  "logo": "logos/lakeland.svg",
+  "models": [
+    {
+      "id": 9972,
+      "name": "Lakeland Trailers, Inc. of Hill City",
+      "slug": "lakeland-trailers-inc-of-hill-city"
+    },
+    {
+      "id": 13579,
+      "name": "LAKELAND COMPANY OF BARRON COUNTY, INC",
+      "slug": "lakeland-company-of-barron-county-inc"
+    },
+    {
+      "id": 21520,
+      "name": "Tropical Trailers",
+      "slug": "tropical-trailers"
+    }
+  ]
+}

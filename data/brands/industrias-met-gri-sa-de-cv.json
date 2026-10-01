@@ -1,0 +1,13 @@
+{
+  "id": 1700,
+  "name": "INDUSTRIAS MET GRI SA DE CV",
+  "slug": "industrias-met-gri-sa-de-cv",
+  "logo": "logos/industrias-met-gri-sa-de-cv.svg",
+  "models": [
+    {
+      "id": 5712,
+      "name": "Industrias Met GRI SA de CV",
+      "slug": "industrias-met-gri-sa-de-cv"
+    }
+  ]
+}

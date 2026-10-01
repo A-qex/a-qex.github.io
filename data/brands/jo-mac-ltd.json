@@ -1,0 +1,13 @@
+{
+  "id": 5355,
+  "name": "JO MAC LTD",
+  "slug": "jo-mac-ltd",
+  "logo": "logos/jo-mac-ltd.svg",
+  "models": [
+    {
+      "id": 13734,
+      "name": "Jo mac",
+      "slug": "jo-mac"
+    }
+  ]
+}

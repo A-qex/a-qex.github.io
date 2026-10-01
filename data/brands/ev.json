@@ -2603,6 +2603,11 @@
       "id": 38553,
       "name": "R109",
       "slug": "r109"
+    },
+    {
+      "id": 38621,
+      "name": "Solara EV",
+      "slug": "solara-ev"
     }
   ]
 }

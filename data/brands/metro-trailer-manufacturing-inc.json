@@ -1,0 +1,33 @@
+{
+  "id": 7897,
+  "name": "METRO TRAILER MANUFACTURING, INC",
+  "slug": "metro-trailer-manufacturing-inc",
+  "logo": "logos/metro-trailer-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 21150,
+      "name": "Conventional",
+      "slug": "conventional"
+    },
+    {
+      "id": 21151,
+      "name": "Conventional Dolly",
+      "slug": "conventional-dolly"
+    },
+    {
+      "id": 21152,
+      "name": "Stinger 60 Foot",
+      "slug": "stinger-60-foot"
+    },
+    {
+      "id": 21153,
+      "name": "Stinger 65 Foot",
+      "slug": "stinger-65-foot"
+    },
+    {
+      "id": 21154,
+      "name": "Stinger 75 Foot",
+      "slug": "stinger-75-foot"
+    }
+  ]
+}

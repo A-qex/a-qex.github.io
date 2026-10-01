@@ -1,0 +1,13 @@
+{
+  "id": 5795,
+  "name": "LONDON AIRE",
+  "slug": "london-aire",
+  "logo": "logos/london-aire.svg",
+  "models": [
+    {
+      "id": 15170,
+      "name": "London Aire Trailer",
+      "slug": "london-aire-trailer"
+    }
+  ]
+}

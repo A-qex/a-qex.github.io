@@ -1,0 +1,13 @@
+{
+  "id": 4122,
+  "name": "GRUMPYS CUSTOM MOTORCYCLES",
+  "slug": "grumpys-custom-motorcycles",
+  "logo": "logos/grumpys-custom-motorcycles.svg",
+  "models": [
+    {
+      "id": 8854,
+      "name": "Grumpys Custom Motorcycles",
+      "slug": "grumpys-custom-motorcycles"
+    }
+  ]
+}

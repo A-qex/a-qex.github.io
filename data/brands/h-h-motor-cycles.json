@@ -1,0 +1,18 @@
+{
+  "id": 1758,
+  "name": "H & H MOTOR CYCLES",
+  "slug": "h-h-motor-cycles",
+  "logo": "logos/h-h-motor-cycles.svg",
+  "models": [
+    {
+      "id": 5188,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 5189,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

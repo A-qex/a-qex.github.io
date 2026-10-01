@@ -1,0 +1,13 @@
+{
+  "id": 1967,
+  "name": "JSR CUSTOM",
+  "slug": "jsr-custom",
+  "logo": "logos/jsr-custom.svg",
+  "models": [
+    {
+      "id": 5513,
+      "name": "JSR Custom LLC",
+      "slug": "jsr-custom-llc"
+    }
+  ]
+}

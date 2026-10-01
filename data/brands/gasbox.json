@@ -1,0 +1,13 @@
+{
+  "id": 9646,
+  "name": "GASBOX",
+  "slug": "gasbox",
+  "logo": "logos/gasbox.svg",
+  "models": [
+    {
+      "id": 24318,
+      "name": "GASBOX",
+      "slug": "gasbox"
+    }
+  ]
+}

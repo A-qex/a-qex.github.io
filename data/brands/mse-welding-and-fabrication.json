@@ -1,0 +1,13 @@
+{
+  "id": 2916,
+  "name": "MSE WELDING AND FABRICATION",
+  "slug": "mse-welding-and-fabrication",
+  "logo": "logos/mse-welding-and-fabrication.svg",
+  "models": [
+    {
+      "id": 6869,
+      "name": "MSE Welding and Fabrication",
+      "slug": "mse-welding-and-fabrication"
+    }
+  ]
+}

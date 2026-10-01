@@ -1,0 +1,13 @@
+{
+  "id": 1970,
+  "name": "JUMPING J-JAYS FRANCHISES USA",
+  "slug": "jumping-j-jays-franchises-usa",
+  "logo": "logos/jumping-j-jays-franchises-usa.svg",
+  "models": [
+    {
+      "id": 5516,
+      "name": "Jumping J-Jays Franchises USA LLC",
+      "slug": "jumping-j-jays-franchises-usa-llc"
+    }
+  ]
+}

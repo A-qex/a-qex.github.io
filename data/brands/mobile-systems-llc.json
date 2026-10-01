@@ -1,0 +1,13 @@
+{
+  "id": 7740,
+  "name": "MOBILE SYSTEMS, LLC",
+  "slug": "mobile-systems-llc",
+  "logo": "logos/mobile-systems-llc.svg",
+  "models": [
+    {
+      "id": 20791,
+      "name": "Mobile Systems, LLC Trailer",
+      "slug": "mobile-systems-llc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4066,
+  "name": "EXTREME FABRICATION",
+  "slug": "extreme-fabrication",
+  "logo": "logos/extreme-fabrication.svg",
+  "models": [
+    {
+      "id": 8733,
+      "name": "Extreme Fabrication LLC",
+      "slug": "extreme-fabrication-llc"
+    }
+  ]
+}

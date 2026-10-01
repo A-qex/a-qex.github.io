@@ -1,0 +1,13 @@
+{
+  "id": 2070,
+  "name": "LIVINGSTON CUSTOM BOAT TRAILERS",
+  "slug": "livingston-custom-boat-trailers",
+  "logo": "logos/livingston-custom-boat-trailers.svg",
+  "models": [
+    {
+      "id": 5826,
+      "name": "Livingston Custom Boat Trailers",
+      "slug": "livingston-custom-boat-trailers"
+    }
+  ]
+}

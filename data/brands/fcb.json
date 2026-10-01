@@ -1,0 +1,13 @@
+{
+  "id": 13312,
+  "name": "FCB",
+  "slug": "fcb",
+  "logo": "logos/fcb.svg",
+  "models": [
+    {
+      "id": 35289,
+      "name": "FCB",
+      "slug": "fcb"
+    }
+  ]
+}

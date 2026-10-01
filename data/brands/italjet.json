@@ -1,0 +1,13 @@
+{
+  "id": 6379,
+  "name": "ITALJET",
+  "slug": "italjet",
+  "logo": "logos/italjet.svg",
+  "models": [
+    {
+      "id": 17626,
+      "name": "Dragster",
+      "slug": "dragster"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 6398,
+  "name": "GRYPHON BIKES & CHOPPERS",
+  "slug": "gryphon-bikes-choppers",
+  "logo": "logos/gryphon-bikes-choppers.svg",
+  "models": [
+    {
+      "id": 17646,
+      "name": "Adventure",
+      "slug": "adventure"
+    },
+    {
+      "id": 17647,
+      "name": "Dragon",
+      "slug": "dragon"
+    }
+  ]
+}

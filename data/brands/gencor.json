@@ -1,0 +1,13 @@
+{
+  "id": 10107,
+  "name": "GENCOR",
+  "slug": "gencor",
+  "logo": "logos/gencor.svg",
+  "models": [
+    {
+      "id": 26093,
+      "name": "Gencor",
+      "slug": "gencor"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2024,
+  "name": "KEINO CYCLES",
+  "slug": "keino-cycles",
+  "logo": "logos/keino-cycles.svg",
+  "models": [
+    {
+      "id": 5769,
+      "name": "Keino Cycles LLC",
+      "slug": "keino-cycles-llc"
+    }
+  ]
+}

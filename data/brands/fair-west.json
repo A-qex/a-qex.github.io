@@ -1,0 +1,13 @@
+{
+  "id": 5429,
+  "name": "FAIR WEST",
+  "slug": "fair-west",
+  "logo": "logos/fair-west.svg",
+  "models": [
+    {
+      "id": 14109,
+      "name": "Fair West",
+      "slug": "fair-west"
+    }
+  ]
+}

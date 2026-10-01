@@ -1,0 +1,13 @@
+{
+  "id": 10337,
+  "name": "ITI CARGO TRAILERS",
+  "slug": "iti-cargo-trailers",
+  "logo": "logos/iti-cargo-trailers.svg",
+  "models": [
+    {
+      "id": 27322,
+      "name": "ITI Cargo Trailers",
+      "slug": "iti-cargo-trailers"
+    }
+  ]
+}

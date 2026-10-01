@@ -1,0 +1,13 @@
+{
+  "id": 10630,
+  "name": "MCU",
+  "slug": "mcu",
+  "logo": "logos/mcu.svg",
+  "models": [
+    {
+      "id": 27972,
+      "name": "MCU",
+      "slug": "mcu"
+    }
+  ]
+}

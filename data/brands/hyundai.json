@@ -1,0 +1,208 @@
+{
+  "id": 498,
+  "name": "HYUNDAI",
+  "slug": "hyundai",
+  "logo": "logos/hyundai.svg",
+  "models": [
+    {
+      "id": 2056,
+      "name": "Equus",
+      "slug": "equus"
+    },
+    {
+      "id": 2057,
+      "name": "Santa Fe",
+      "slug": "santa-fe"
+    },
+    {
+      "id": 2058,
+      "name": "Tucson",
+      "slug": "tucson"
+    },
+    {
+      "id": 2298,
+      "name": "Veloster",
+      "slug": "veloster"
+    },
+    {
+      "id": 2458,
+      "name": "Genesis Coupe",
+      "slug": "genesis-coupe"
+    },
+    {
+      "id": 2459,
+      "name": "Sonata",
+      "slug": "sonata"
+    },
+    {
+      "id": 2735,
+      "name": "Elantra",
+      "slug": "elantra"
+    },
+    {
+      "id": 2736,
+      "name": "Entourage",
+      "slug": "entourage"
+    },
+    {
+      "id": 2771,
+      "name": "Azera",
+      "slug": "azera"
+    },
+    {
+      "id": 2772,
+      "name": "Veracruz",
+      "slug": "veracruz"
+    },
+    {
+      "id": 2773,
+      "name": "Accent",
+      "slug": "accent"
+    },
+    {
+      "id": 2774,
+      "name": "Genesis",
+      "slug": "genesis"
+    },
+    {
+      "id": 5847,
+      "name": "Tiburon",
+      "slug": "tiburon"
+    },
+    {
+      "id": 5871,
+      "name": "Elantra Touring",
+      "slug": "elantra-touring"
+    },
+    {
+      "id": 5872,
+      "name": "XG350",
+      "slug": "xg350"
+    },
+    {
+      "id": 9242,
+      "name": "Excel",
+      "slug": "excel"
+    },
+    {
+      "id": 9252,
+      "name": "Scoupe",
+      "slug": "scoupe"
+    },
+    {
+      "id": 9319,
+      "name": "XG300",
+      "slug": "xg300"
+    },
+    {
+      "id": 11447,
+      "name": "Elantra GT",
+      "slug": "elantra-gt"
+    },
+    {
+      "id": 11496,
+      "name": "Hyundai Translead Trailers",
+      "slug": "hyundai-translead-trailers"
+    },
+    {
+      "id": 12435,
+      "name": "Hyundai Steel Industries, Inc.",
+      "slug": "hyundai-steel-industries-inc"
+    },
+    {
+      "id": 14192,
+      "name": "Pony",
+      "slug": "pony"
+    },
+    {
+      "id": 14193,
+      "name": "Stellar",
+      "slug": "stellar"
+    },
+    {
+      "id": 16694,
+      "name": "Santa Fe Sport",
+      "slug": "santa-fe-sport"
+    },
+    {
+      "id": 21961,
+      "name": "Ioniq",
+      "slug": "ioniq"
+    },
+    {
+      "id": 22249,
+      "name": "Kona",
+      "slug": "kona"
+    },
+    {
+      "id": 24770,
+      "name": "Santa Fe XL",
+      "slug": "santa-fe-xl"
+    },
+    {
+      "id": 25183,
+      "name": "Nexo",
+      "slug": "nexo"
+    },
+    {
+      "id": 25847,
+      "name": "Palisade",
+      "slug": "palisade"
+    },
+    {
+      "id": 26441,
+      "name": "Venue",
+      "slug": "venue"
+    },
+    {
+      "id": 28077,
+      "name": "Veloster N",
+      "slug": "veloster-n"
+    },
+    {
+      "id": 28816,
+      "name": "Santa Cruz",
+      "slug": "santa-cruz"
+    },
+    {
+      "id": 28983,
+      "name": "Ioniq 5",
+      "slug": "ioniq-5"
+    },
+    {
+      "id": 29258,
+      "name": "Elantra N",
+      "slug": "elantra-n"
+    },
+    {
+      "id": 30756,
+      "name": "Xcient",
+      "slug": "xcient"
+    },
+    {
+      "id": 31360,
+      "name": "Ioniq 6",
+      "slug": "ioniq-6"
+    },
+    {
+      "id": 32348,
+      "name": "Kona N",
+      "slug": "kona-n"
+    },
+    {
+      "id": 33664,
+      "name": "Ioniq 5 N",
+      "slug": "ioniq-5-n"
+    },
+    {
+      "id": 35749,
+      "name": "Ioniq 9",
+      "slug": "ioniq-9"
+    },
+    {
+      "id": 36896,
+      "name": "Ioniq 6 N",
+      "slug": "ioniq-6-n"
+    }
+  ]
+}

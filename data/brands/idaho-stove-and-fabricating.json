@@ -1,0 +1,13 @@
+{
+  "id": 8952,
+  "name": "IDAHO STOVE AND FABRICATING",
+  "slug": "idaho-stove-and-fabricating",
+  "logo": "logos/idaho-stove-and-fabricating.svg",
+  "models": [
+    {
+      "id": 23079,
+      "name": "Idaho Stove and Fabricating",
+      "slug": "idaho-stove-and-fabricating"
+    }
+  ]
+}

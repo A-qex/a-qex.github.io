@@ -1,0 +1,13 @@
+{
+  "id": 12757,
+  "name": "KCH",
+  "slug": "kch",
+  "logo": "logos/kch.svg",
+  "models": [
+    {
+      "id": 33596,
+      "name": "KCH",
+      "slug": "kch"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3242,
+  "name": "MIG TRAILERS",
+  "slug": "mig-trailers",
+  "logo": "logos/mig-trailers.svg",
+  "models": [
+    {
+      "id": 7377,
+      "name": "MIG Trailers",
+      "slug": "mig-trailers"
+    }
+  ]
+}

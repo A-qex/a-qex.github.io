@@ -1,0 +1,13 @@
+{
+  "id": 1882,
+  "name": "KNIGHTHAULERS",
+  "slug": "knighthaulers",
+  "logo": "logos/knighthaulers.svg",
+  "models": [
+    {
+      "id": 5386,
+      "name": "KnightHaulers",
+      "slug": "knighthaulers"
+    }
+  ]
+}

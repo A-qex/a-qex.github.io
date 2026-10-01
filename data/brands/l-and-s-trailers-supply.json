@@ -1,0 +1,13 @@
+{
+  "id": 1993,
+  "name": "L AND S TRAILERS & SUPPLY",
+  "slug": "l-and-s-trailers-supply",
+  "logo": "logos/l-and-s-trailers-supply.svg",
+  "models": [
+    {
+      "id": 5582,
+      "name": "L and S Trailers & Supply",
+      "slug": "l-and-s-trailers-supply"
+    }
+  ]
+}

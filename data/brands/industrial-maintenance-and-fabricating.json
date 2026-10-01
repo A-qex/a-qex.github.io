@@ -1,0 +1,13 @@
+{
+  "id": 1765,
+  "name": "INDUSTRIAL MAINTENANCE AND FABRICATING",
+  "slug": "industrial-maintenance-and-fabricating",
+  "logo": "logos/industrial-maintenance-and-fabricating.svg",
+  "models": [
+    {
+      "id": 5724,
+      "name": "Industrial Maintenance and Fabricating",
+      "slug": "industrial-maintenance-and-fabricating"
+    }
+  ]
+}

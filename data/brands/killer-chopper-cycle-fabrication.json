@@ -1,0 +1,13 @@
+{
+  "id": 8812,
+  "name": "KILLER CHOPPER CYCLE FABRICATION",
+  "slug": "killer-chopper-cycle-fabrication",
+  "logo": "logos/killer-chopper-cycle-fabrication.svg",
+  "models": [
+    {
+      "id": 22910,
+      "name": "Killer Chopper Cycle Fabrication",
+      "slug": "killer-chopper-cycle-fabrication"
+    }
+  ]
+}

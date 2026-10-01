@@ -1,0 +1,13 @@
+{
+  "id": 1737,
+  "name": "IMPERIALITE",
+  "slug": "imperialite",
+  "logo": "logos/imperialite.svg",
+  "models": [
+    {
+      "id": 5718,
+      "name": "Imperialite",
+      "slug": "imperialite"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 6006,
+  "name": "LIBERTY OUTDOORS",
+  "slug": "liberty-outdoors",
+  "logo": "logos/liberty-outdoors.svg",
+  "models": [
+    {
+      "id": 15759,
+      "name": "Little Guy",
+      "slug": "little-guy"
+    },
+    {
+      "id": 15760,
+      "name": "Serro Scotty",
+      "slug": "serro-scotty"
+    },
+    {
+      "id": 15761,
+      "name": "Silver Shadow",
+      "slug": "silver-shadow"
+    },
+    {
+      "id": 15762,
+      "name": "My Pod",
+      "slug": "my-pod"
+    },
+    {
+      "id": 15763,
+      "name": "Park Liner",
+      "slug": "park-liner"
+    },
+    {
+      "id": 23739,
+      "name": "Liberty Outdoors",
+      "slug": "liberty-outdoors"
+    }
+  ]
+}

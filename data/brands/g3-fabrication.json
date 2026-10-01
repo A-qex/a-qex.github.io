@@ -1,0 +1,13 @@
+{
+  "id": 10582,
+  "name": "G3 FABRICATION",
+  "slug": "g3-fabrication",
+  "logo": "logos/g3-fabrication.svg",
+  "models": [
+    {
+      "id": 27807,
+      "name": "G3 Fabrication",
+      "slug": "g3-fabrication"
+    }
+  ]
+}

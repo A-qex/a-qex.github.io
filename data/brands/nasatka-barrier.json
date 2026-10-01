@@ -1,0 +1,18 @@
+{
+  "id": 2623,
+  "name": "NASATKA BARRIER",
+  "slug": "nasatka-barrier",
+  "logo": "logos/nasatka-barrier.svg",
+  "models": [
+    {
+      "id": 6464,
+      "name": "Nasatka Barrier",
+      "slug": "nasatka-barrier"
+    },
+    {
+      "id": 21636,
+      "name": "Barrier Trailer",
+      "slug": "barrier-trailer"
+    }
+  ]
+}

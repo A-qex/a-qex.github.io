@@ -1,0 +1,28 @@
+{
+  "id": 11344,
+  "name": "KME",
+  "slug": "kme",
+  "logo": "logos/kme.svg",
+  "models": [
+    {
+      "id": 29420,
+      "name": "KME Fire Apparatus",
+      "slug": "kme-fire-apparatus"
+    },
+    {
+      "id": 29677,
+      "name": "Severe Service",
+      "slug": "severe-service"
+    },
+    {
+      "id": 29678,
+      "name": "Predator",
+      "slug": "predator"
+    },
+    {
+      "id": 29679,
+      "name": "Panther",
+      "slug": "panther"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5796,
+  "name": "KOUNTRY LITE",
+  "slug": "kountry-lite",
+  "logo": "logos/kountry-lite.svg",
+  "models": [
+    {
+      "id": 15172,
+      "name": "Kountry Lite Trailer",
+      "slug": "kountry-lite-trailer"
+    }
+  ]
+}

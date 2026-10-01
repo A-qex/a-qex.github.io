@@ -1,0 +1,13 @@
+{
+  "id": 927,
+  "name": "FABFORM INDUSTRIES",
+  "slug": "fabform-industries",
+  "logo": "logos/fabform-industries.svg",
+  "models": [
+    {
+      "id": 4091,
+      "name": "Fabform Industries",
+      "slug": "fabform-industries"
+    }
+  ]
+}

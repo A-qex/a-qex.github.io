@@ -1,0 +1,13 @@
+{
+  "id": 11075,
+  "name": "JANSTEEL",
+  "slug": "jansteel",
+  "logo": "logos/jansteel.svg",
+  "models": [
+    {
+      "id": 28986,
+      "name": "Jansteel",
+      "slug": "jansteel"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9080,
+  "name": "MOON DOCKER TRAILERS",
+  "slug": "moon-docker-trailers",
+  "logo": "logos/moon-docker-trailers.svg",
+  "models": [
+    {
+      "id": 23313,
+      "name": "Moon Docker Trailers",
+      "slug": "moon-docker-trailers"
+    }
+  ]
+}

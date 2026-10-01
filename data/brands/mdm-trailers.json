@@ -1,0 +1,13 @@
+{
+  "id": 11065,
+  "name": "MDM TRAILERS",
+  "slug": "mdm-trailers",
+  "logo": "logos/mdm-trailers.svg",
+  "models": [
+    {
+      "id": 28955,
+      "name": "MDM Trailers",
+      "slug": "mdm-trailers"
+    }
+  ]
+}

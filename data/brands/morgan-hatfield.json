@@ -1,0 +1,13 @@
+{
+  "id": 13290,
+  "name": "MORGAN HATFIELD",
+  "slug": "morgan-hatfield",
+  "logo": "logos/morgan-hatfield.svg",
+  "models": [
+    {
+      "id": 35253,
+      "name": "Morgan Hatfield",
+      "slug": "morgan-hatfield"
+    }
+  ]
+}

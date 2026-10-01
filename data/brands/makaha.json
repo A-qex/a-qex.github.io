@@ -1,0 +1,13 @@
+{
+  "id": 5383,
+  "name": "MAKAHA",
+  "slug": "makaha",
+  "logo": "logos/makaha.svg",
+  "models": [
+    {
+      "id": 13894,
+      "name": "Makaha",
+      "slug": "makaha"
+    }
+  ]
+}

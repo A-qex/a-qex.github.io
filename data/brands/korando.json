@@ -1,0 +1,28 @@
+{
+  "id": 7860,
+  "name": "KORANDO",
+  "slug": "korando",
+  "logo": "logos/korando.svg",
+  "models": [
+    {
+      "id": 21052,
+      "name": "Korando LHD",
+      "slug": "korando-lhd"
+    },
+    {
+      "id": 21053,
+      "name": "Korando Family LHD",
+      "slug": "korando-family-lhd"
+    },
+    {
+      "id": 21054,
+      "name": "Korando RHD",
+      "slug": "korando-rhd"
+    },
+    {
+      "id": 21055,
+      "name": "Korando Family RHD",
+      "slug": "korando-family-rhd"
+    }
+  ]
+}

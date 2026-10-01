@@ -1,0 +1,13 @@
+{
+  "id": 1940,
+  "name": "GENERAL MACHINE PRODUCTS",
+  "slug": "general-machine-products",
+  "logo": "logos/general-machine-products.svg",
+  "models": [
+    {
+      "id": 5472,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    }
+  ]
+}

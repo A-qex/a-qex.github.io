@@ -1,0 +1,13 @@
+{
+  "id": 2512,
+  "name": "MISSION MOTOR COMPANY",
+  "slug": "mission-motor-company",
+  "logo": "logos/mission-motor-company.svg",
+  "models": [
+    {
+      "id": 6343,
+      "name": "Mission Motor Company",
+      "slug": "mission-motor-company"
+    }
+  ]
+}

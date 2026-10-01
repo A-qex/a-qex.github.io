@@ -1,0 +1,13 @@
+{
+  "id": 8065,
+  "name": "NELSON MANUFACTURING COMPANY",
+  "slug": "nelson-manufacturing-company",
+  "logo": "logos/nelson-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 21538,
+      "name": "Nelson Manufacturing Company",
+      "slug": "nelson-manufacturing-company"
+    }
+  ]
+}

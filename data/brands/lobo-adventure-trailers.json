@@ -1,0 +1,13 @@
+{
+  "id": 13716,
+  "name": "LOBO ADVENTURE TRAILERS",
+  "slug": "lobo-adventure-trailers",
+  "logo": "logos/lobo-adventure-trailers.svg",
+  "models": [
+    {
+      "id": 36625,
+      "name": "Lobo Adventure Trailers",
+      "slug": "lobo-adventure-trailers"
+    }
+  ]
+}

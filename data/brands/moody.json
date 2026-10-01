@@ -1,0 +1,463 @@
+{
+  "id": 6182,
+  "name": "MOODY",
+  "slug": "moody",
+  "logo": "logos/moody.svg",
+  "models": [
+    {
+      "id": 16452,
+      "name": "ECD",
+      "slug": "ecd"
+    },
+    {
+      "id": 16457,
+      "name": "CD",
+      "slug": "cd"
+    },
+    {
+      "id": 16458,
+      "name": "ELT 14/15",
+      "slug": "elt-14-15"
+    },
+    {
+      "id": 16459,
+      "name": "LT 14/15",
+      "slug": "lt-14-15"
+    },
+    {
+      "id": 16460,
+      "name": "LT 16",
+      "slug": "lt-16"
+    },
+    {
+      "id": 16461,
+      "name": "DT 14/15",
+      "slug": "dt-14-15"
+    },
+    {
+      "id": 16462,
+      "name": "DT 16",
+      "slug": "dt-16"
+    },
+    {
+      "id": 16463,
+      "name": "ESBT 14",
+      "slug": "esbt-14"
+    },
+    {
+      "id": 16464,
+      "name": "ESBT 15",
+      "slug": "esbt-15"
+    },
+    {
+      "id": 16465,
+      "name": "ESBT 16",
+      "slug": "esbt-16"
+    },
+    {
+      "id": 16466,
+      "name": "ESBT 17",
+      "slug": "esbt-17"
+    },
+    {
+      "id": 16467,
+      "name": "ESBT 18",
+      "slug": "esbt-18"
+    },
+    {
+      "id": 16468,
+      "name": "SBT16-LS3",
+      "slug": "sbt16-ls3"
+    },
+    {
+      "id": 16469,
+      "name": "SBT17-LS3",
+      "slug": "sbt17-ls3"
+    },
+    {
+      "id": 16470,
+      "name": "SBT18-LS3",
+      "slug": "sbt18-ls3"
+    },
+    {
+      "id": 16471,
+      "name": "SBT14-LS4",
+      "slug": "sbt14-ls4"
+    },
+    {
+      "id": 16472,
+      "name": "SBT15-LS4",
+      "slug": "sbt15-ls4"
+    },
+    {
+      "id": 16473,
+      "name": "SBT16-LS4",
+      "slug": "sbt16-ls4"
+    },
+    {
+      "id": 16474,
+      "name": "SBT17-LS4",
+      "slug": "sbt17-ls4"
+    },
+    {
+      "id": 16475,
+      "name": "SBT19-LS4",
+      "slug": "sbt19-ls4"
+    },
+    {
+      "id": 16476,
+      "name": "SBT20-LS4",
+      "slug": "sbt20-ls4"
+    },
+    {
+      "id": 16477,
+      "name": "VSBT 14",
+      "slug": "vsbt-14"
+    },
+    {
+      "id": 16478,
+      "name": "VSBT 15",
+      "slug": "vsbt-15"
+    },
+    {
+      "id": 16479,
+      "name": "VSBT 16",
+      "slug": "vsbt-16"
+    },
+    {
+      "id": 16480,
+      "name": "VSBT 17",
+      "slug": "vsbt-17"
+    },
+    {
+      "id": 16481,
+      "name": "VSBT 18",
+      "slug": "vsbt-18"
+    },
+    {
+      "id": 16482,
+      "name": "LBT 14",
+      "slug": "lbt-14"
+    },
+    {
+      "id": 16483,
+      "name": "LBT 15",
+      "slug": "lbt-15"
+    },
+    {
+      "id": 16484,
+      "name": "LBT 16",
+      "slug": "lbt-16"
+    },
+    {
+      "id": 16485,
+      "name": "LBT 17",
+      "slug": "lbt-17"
+    },
+    {
+      "id": 16486,
+      "name": "LBT 18",
+      "slug": "lbt-18"
+    },
+    {
+      "id": 16487,
+      "name": "SBT 14LS3",
+      "slug": "sbt-14ls3"
+    },
+    {
+      "id": 16488,
+      "name": "SBT15-LS3",
+      "slug": "sbt15-ls3"
+    },
+    {
+      "id": 16489,
+      "name": "SBT20-TH",
+      "slug": "sbt20-th"
+    },
+    {
+      "id": 16490,
+      "name": "SBT14-W3",
+      "slug": "sbt14-w3"
+    },
+    {
+      "id": 16491,
+      "name": "SBT15-W3",
+      "slug": "sbt15-w3"
+    },
+    {
+      "id": 16492,
+      "name": "SBT14-W4",
+      "slug": "sbt14-w4"
+    },
+    {
+      "id": 16493,
+      "name": "SBT15-W4",
+      "slug": "sbt15-w4"
+    },
+    {
+      "id": 16494,
+      "name": "CAT",
+      "slug": "cat"
+    },
+    {
+      "id": 16495,
+      "name": "EPB 26",
+      "slug": "epb-26"
+    },
+    {
+      "id": 16496,
+      "name": "EPB 32",
+      "slug": "epb-32"
+    },
+    {
+      "id": 16497,
+      "name": "EPBT 32",
+      "slug": "epbt-32"
+    },
+    {
+      "id": 16498,
+      "name": "SBT18-T4",
+      "slug": "sbt18-t4"
+    },
+    {
+      "id": 16499,
+      "name": "SBT19-T4",
+      "slug": "sbt19-t4"
+    },
+    {
+      "id": 16500,
+      "name": "PB 32",
+      "slug": "pb-32"
+    },
+    {
+      "id": 16501,
+      "name": "PBT 32",
+      "slug": "pbt-32"
+    },
+    {
+      "id": 16502,
+      "name": "VPT 13",
+      "slug": "vpt-13"
+    },
+    {
+      "id": 16503,
+      "name": "VPT 16",
+      "slug": "vpt-16"
+    },
+    {
+      "id": 16504,
+      "name": "GT",
+      "slug": "gt"
+    },
+    {
+      "id": 16505,
+      "name": "GT 15",
+      "slug": "gt-15"
+    },
+    {
+      "id": 16506,
+      "name": "UT",
+      "slug": "ut"
+    },
+    {
+      "id": 16507,
+      "name": "DV 16/17",
+      "slug": "dv-16-17"
+    },
+    {
+      "id": 16508,
+      "name": "DV 18/19",
+      "slug": "dv-18-19"
+    },
+    {
+      "id": 16509,
+      "name": "DV 20/21",
+      "slug": "dv-20-21"
+    },
+    {
+      "id": 16510,
+      "name": "DV 22/23",
+      "slug": "dv-22-23"
+    },
+    {
+      "id": 16512,
+      "name": "DV 24",
+      "slug": "dv-24"
+    },
+    {
+      "id": 16513,
+      "name": "AC 29/30",
+      "slug": "ac-29-30"
+    },
+    {
+      "id": 16514,
+      "name": "AC 27/95",
+      "slug": "ac-27-95"
+    },
+    {
+      "id": 16515,
+      "name": "AC 28/95",
+      "slug": "ac-28-95"
+    },
+    {
+      "id": 16517,
+      "name": "AC 32 95",
+      "slug": "ac-32-95"
+    },
+    {
+      "id": 16518,
+      "name": "AC34 95",
+      "slug": "ac34-95"
+    },
+    {
+      "id": 16519,
+      "name": "ACV 36 95",
+      "slug": "acv-36-95"
+    },
+    {
+      "id": 16520,
+      "name": "AC 30 125",
+      "slug": "ac-30-125"
+    },
+    {
+      "id": 16521,
+      "name": "AC 32 125",
+      "slug": "ac-32-125"
+    },
+    {
+      "id": 16522,
+      "name": "AC 34 125",
+      "slug": "ac-34-125"
+    },
+    {
+      "id": 16524,
+      "name": "UT 15",
+      "slug": "ut-15"
+    },
+    {
+      "id": 16526,
+      "name": "AC 36-125",
+      "slug": "ac-36-125"
+    },
+    {
+      "id": 16527,
+      "name": "PB 26",
+      "slug": "pb-26"
+    },
+    {
+      "id": 16528,
+      "name": "PBT 26",
+      "slug": "pbt-26"
+    },
+    {
+      "id": 16529,
+      "name": "DV 25/26",
+      "slug": "dv-25-26"
+    },
+    {
+      "id": 16530,
+      "name": "DV 27/28",
+      "slug": "dv-27-28"
+    },
+    {
+      "id": 16531,
+      "name": "DV 29/30",
+      "slug": "dv-29-30"
+    },
+    {
+      "id": 16532,
+      "name": "HDV 16/17",
+      "slug": "hdv-16-17"
+    },
+    {
+      "id": 16533,
+      "name": "HDV 18/19",
+      "slug": "hdv-18-19"
+    },
+    {
+      "id": 16534,
+      "name": "AC 18/19",
+      "slug": "ac-18-19"
+    },
+    {
+      "id": 16535,
+      "name": "AC 20/21",
+      "slug": "ac-20-21"
+    },
+    {
+      "id": 16536,
+      "name": "AC 22/23",
+      "slug": "ac-22-23"
+    },
+    {
+      "id": 16537,
+      "name": "AC 24",
+      "slug": "ac-24"
+    },
+    {
+      "id": 16538,
+      "name": "AC 25/26",
+      "slug": "ac-25-26"
+    },
+    {
+      "id": 16539,
+      "name": "ST18 -418",
+      "slug": "st18-418"
+    },
+    {
+      "id": 16541,
+      "name": "LT15-570",
+      "slug": "lt15-570"
+    },
+    {
+      "id": 16542,
+      "name": "LT 16/570",
+      "slug": "lt-16-570"
+    },
+    {
+      "id": 16543,
+      "name": "ST19 424",
+      "slug": "st19-424"
+    },
+    {
+      "id": 16544,
+      "name": "ST15 -W412",
+      "slug": "st15-w412"
+    },
+    {
+      "id": 16545,
+      "name": "ST15-W312",
+      "slug": "st15-w312"
+    },
+    {
+      "id": 16546,
+      "name": "DT 1512",
+      "slug": "dt-1512"
+    },
+    {
+      "id": 16547,
+      "name": "VPT 18",
+      "slug": "vpt-18"
+    },
+    {
+      "id": 16548,
+      "name": "TWT",
+      "slug": "twt"
+    },
+    {
+      "id": 16549,
+      "name": "FWT",
+      "slug": "fwt"
+    },
+    {
+      "id": 16550,
+      "name": "EPBT 26",
+      "slug": "epbt-26"
+    },
+    {
+      "id": 16551,
+      "name": "AC 16/17",
+      "slug": "ac-16-17"
+    }
+  ]
+}

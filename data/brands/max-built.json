@@ -1,0 +1,13 @@
+{
+  "id": 9769,
+  "name": "MAX BUILT",
+  "slug": "max-built",
+  "logo": "logos/max-built.svg",
+  "models": [
+    {
+      "id": 25011,
+      "name": "Max Built",
+      "slug": "max-built"
+    }
+  ]
+}

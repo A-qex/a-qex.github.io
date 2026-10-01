@@ -1,0 +1,13 @@
+{
+  "id": 2163,
+  "name": "HAHM EV",
+  "slug": "hahm-ev",
+  "logo": "logos/hahm-ev.svg",
+  "models": [
+    {
+      "id": 5937,
+      "name": "Hahm EV",
+      "slug": "hahm-ev"
+    }
+  ]
+}

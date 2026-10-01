@@ -1,0 +1,143 @@
+{
+  "id": 9043,
+  "name": "EZL MODEL",
+  "slug": "ezl-model",
+  "logo": "logos/ezl-model.svg",
+  "models": [
+    {
+      "id": 23187,
+      "name": "EZEWV",
+      "slug": "ezewv"
+    },
+    {
+      "id": 23188,
+      "name": "EZJS",
+      "slug": "ezjs"
+    },
+    {
+      "id": 23189,
+      "name": "EZL80/EZL*80",
+      "slug": "ezl80-ezl-80"
+    },
+    {
+      "id": 23190,
+      "name": "EZL90/EZ90",
+      "slug": "ezl90-ez90"
+    },
+    {
+      "id": 23191,
+      "name": "EZN/TEZN",
+      "slug": "ezn-tezn"
+    },
+    {
+      "id": 23192,
+      "name": "EZP/AP",
+      "slug": "ezp-ap"
+    },
+    {
+      "id": 23193,
+      "name": "EZT",
+      "slug": "ezt"
+    },
+    {
+      "id": 23194,
+      "name": "EZTWV",
+      "slug": "eztwv"
+    },
+    {
+      "id": 23195,
+      "name": "EZW",
+      "slug": "ezw"
+    },
+    {
+      "id": 23196,
+      "name": "EZWV/AWV",
+      "slug": "ezwv-awv"
+    },
+    {
+      "id": 23197,
+      "name": "TEZ/TEZ102",
+      "slug": "tez-tez102"
+    },
+    {
+      "id": 23198,
+      "name": "TEZB",
+      "slug": "tezb"
+    },
+    {
+      "id": 23199,
+      "name": "TEZP/TAP/TIEZP",
+      "slug": "tezp-tap-tiezp"
+    },
+    {
+      "id": 23200,
+      "name": "TEZR/TEZ102R",
+      "slug": "tezr-tez102r"
+    },
+    {
+      "id": 23201,
+      "name": "TEZWV",
+      "slug": "tezwv"
+    },
+    {
+      "id": 23202,
+      "name": "TIEZB/TIEZ102B",
+      "slug": "tiezb-tiez102b"
+    },
+    {
+      "id": 23203,
+      "name": "EZL96",
+      "slug": "ezl96"
+    },
+    {
+      "id": 23204,
+      "name": "TIEZR/TQEZR",
+      "slug": "tiezr-tqezr"
+    },
+    {
+      "id": 23205,
+      "name": "TEZL96",
+      "slug": "tezl96"
+    },
+    {
+      "id": 23206,
+      "name": "EZVB",
+      "slug": "ezvb"
+    },
+    {
+      "id": 23207,
+      "name": "EZL*\\EZWL",
+      "slug": "ezl-ezwl"
+    },
+    {
+      "id": 23208,
+      "name": "TEZL*",
+      "slug": "tezl"
+    },
+    {
+      "id": 23264,
+      "name": "EZN",
+      "slug": "ezn"
+    },
+    {
+      "id": 23265,
+      "name": "TEZ",
+      "slug": "tez"
+    },
+    {
+      "id": 23266,
+      "name": "TEZP/TAP",
+      "slug": "tezp-tap"
+    },
+    {
+      "id": 23267,
+      "name": "TEZR",
+      "slug": "tezr"
+    },
+    {
+      "id": 23845,
+      "name": "EZ Loader",
+      "slug": "ez-loader"
+    }
+  ]
+}

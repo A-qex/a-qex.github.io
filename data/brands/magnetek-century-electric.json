@@ -1,0 +1,13 @@
+{
+  "id": 6243,
+  "name": "MAGNETEK CENTURY ELECTRIC",
+  "slug": "magnetek-century-electric",
+  "logo": "logos/magnetek-century-electric.svg",
+  "models": [
+    {
+      "id": 17319,
+      "name": "MagneTek Century Electric",
+      "slug": "magnetek-century-electric"
+    }
+  ]
+}

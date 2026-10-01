@@ -1,0 +1,13 @@
+{
+  "id": 8938,
+  "name": "KISER WELDING",
+  "slug": "kiser-welding",
+  "logo": "logos/kiser-welding.svg",
+  "models": [
+    {
+      "id": 23054,
+      "name": "Kiser Welding",
+      "slug": "kiser-welding"
+    }
+  ]
+}

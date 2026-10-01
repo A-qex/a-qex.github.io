@@ -1,0 +1,58 @@
+{
+  "id": 13865,
+  "name": "NEO",
+  "slug": "neo",
+  "logo": "logos/neo.svg",
+  "models": [
+    {
+      "id": 5600,
+      "name": "Beijing North Huade Neoplan Bus",
+      "slug": "beijing-north-huade-neoplan-bus"
+    },
+    {
+      "id": 6790,
+      "name": "Neo Manufacturing",
+      "slug": "neo-manufacturing"
+    },
+    {
+      "id": 10089,
+      "name": "Transit Bus",
+      "slug": "transit-bus"
+    },
+    {
+      "id": 10090,
+      "name": "Highway Bus",
+      "slug": "highway-bus"
+    },
+    {
+      "id": 10373,
+      "name": "Shells",
+      "slug": "shells"
+    },
+    {
+      "id": 22286,
+      "name": "Neoteric Hovercraft, Inc.",
+      "slug": "neoteric-hovercraft-inc"
+    },
+    {
+      "id": 32257,
+      "name": "Grenadier",
+      "slug": "grenadier"
+    },
+    {
+      "id": 36561,
+      "name": "Neo Camper",
+      "slug": "neo-camper"
+    },
+    {
+      "id": 37233,
+      "name": "Ion",
+      "slug": "ion"
+    },
+    {
+      "id": 38099,
+      "name": "Neo 500",
+      "slug": "neo-500"
+    }
+  ]
+}

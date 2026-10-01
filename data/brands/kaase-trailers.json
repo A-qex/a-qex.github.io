@@ -1,0 +1,13 @@
+{
+  "id": 2001,
+  "name": "KAASE TRAILERS",
+  "slug": "kaase-trailers",
+  "logo": "logos/kaase-trailers.svg",
+  "models": [
+    {
+      "id": 5591,
+      "name": "Kaase Trailers, LLC.",
+      "slug": "kaase-trailers-llc"
+    }
+  ]
+}

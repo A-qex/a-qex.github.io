@@ -1,0 +1,13 @@
+{
+  "id": 13152,
+  "name": "HATTYCO",
+  "slug": "hattyco",
+  "logo": "logos/hattyco.svg",
+  "models": [
+    {
+      "id": 34867,
+      "name": "HattyCo",
+      "slug": "hattyco"
+    }
+  ]
+}

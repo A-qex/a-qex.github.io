@@ -1,0 +1,13 @@
+{
+  "id": 2438,
+  "name": "MID-STATE TANK COMPANY",
+  "slug": "mid-state-tank-company",
+  "logo": "logos/mid-state-tank-company.svg",
+  "models": [
+    {
+      "id": 6236,
+      "name": "Mid-State Tank Company, Inc.",
+      "slug": "mid-state-tank-company-inc"
+    }
+  ]
+}

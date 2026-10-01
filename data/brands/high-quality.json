@@ -1,0 +1,13 @@
+{
+  "id": 13407,
+  "name": "HIGH QUALITY",
+  "slug": "high-quality",
+  "logo": "logos/high-quality.svg",
+  "models": [
+    {
+      "id": 35522,
+      "name": "High Quality",
+      "slug": "high-quality"
+    }
+  ]
+}

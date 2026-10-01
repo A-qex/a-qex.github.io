@@ -1,0 +1,58 @@
+{
+  "id": 5714,
+  "name": "HMC",
+  "slug": "hmc",
+  "logo": "logos/hmc.svg",
+  "models": [
+    {
+      "id": 14934,
+      "name": "HLD150",
+      "slug": "hld150"
+    },
+    {
+      "id": 14935,
+      "name": "HMD230",
+      "slug": "hmd230"
+    },
+    {
+      "id": 14936,
+      "name": "HMD260",
+      "slug": "hmd260"
+    },
+    {
+      "id": 15766,
+      "name": "HD67MX",
+      "slug": "hd67mx"
+    },
+    {
+      "id": 15767,
+      "name": "LD15A",
+      "slug": "ld15a"
+    },
+    {
+      "id": 15768,
+      "name": "MD23A",
+      "slug": "md23a"
+    },
+    {
+      "id": 15769,
+      "name": "MD23M",
+      "slug": "md23m"
+    },
+    {
+      "id": 15770,
+      "name": "MD26M",
+      "slug": "md26m"
+    },
+    {
+      "id": 15771,
+      "name": "MD26A",
+      "slug": "md26a"
+    },
+    {
+      "id": 19846,
+      "name": "HD120",
+      "slug": "hd120"
+    }
+  ]
+}

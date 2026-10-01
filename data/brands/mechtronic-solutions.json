@@ -1,0 +1,13 @@
+{
+  "id": 2347,
+  "name": "MECHTRONIC SOLUTIONS",
+  "slug": "mechtronic-solutions",
+  "logo": "logos/mechtronic-solutions.svg",
+  "models": [
+    {
+      "id": 6123,
+      "name": "Mechtronic Solutions Inc.",
+      "slug": "mechtronic-solutions-inc"
+    }
+  ]
+}

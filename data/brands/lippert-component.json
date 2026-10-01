@@ -1,0 +1,18 @@
+{
+  "id": 4279,
+  "name": "LIPPERT COMPONENT",
+  "slug": "lippert-component",
+  "logo": "logos/lippert-component.svg",
+  "models": [
+    {
+      "id": 9061,
+      "name": "Lippert Components MFG., Inc.",
+      "slug": "lippert-components-mfg-inc"
+    },
+    {
+      "id": 30320,
+      "name": "Lippert Components",
+      "slug": "lippert-components"
+    }
+  ]
+}

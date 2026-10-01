@@ -1,0 +1,13 @@
+{
+  "id": 4294,
+  "name": "M P D TRAILER MANUFACTURING",
+  "slug": "m-p-d-trailer-manufacturing",
+  "logo": "logos/m-p-d-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 9085,
+      "name": "M P D Trailer Manufacturing, Inc.",
+      "slug": "m-p-d-trailer-manufacturing-inc"
+    }
+  ]
+}

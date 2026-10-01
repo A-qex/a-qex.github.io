@@ -1,0 +1,13 @@
+{
+  "id": 7217,
+  "name": "FREESPIRIT RECREATION",
+  "slug": "freespirit-recreation",
+  "logo": "logos/freespirit-recreation.svg",
+  "models": [
+    {
+      "id": 19524,
+      "name": "Freespirit Recreation",
+      "slug": "freespirit-recreation"
+    }
+  ]
+}

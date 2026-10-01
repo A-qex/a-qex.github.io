@@ -1,0 +1,23 @@
+{
+  "id": 10428,
+  "name": "JRS",
+  "slug": "jrs",
+  "logo": "logos/jrs.svg",
+  "models": [
+    {
+      "id": 5510,
+      "name": "JRS Custom Fabrication, Inc.",
+      "slug": "jrs-custom-fabrication-inc"
+    },
+    {
+      "id": 27531,
+      "name": "JRS",
+      "slug": "jrs"
+    },
+    {
+      "id": 37011,
+      "name": "JRS Food Trailers LLC",
+      "slug": "jrs-food-trailers-llc"
+    }
+  ]
+}

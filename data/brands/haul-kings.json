@@ -1,0 +1,13 @@
+{
+  "id": 11001,
+  "name": "HAUL KINGS",
+  "slug": "haul-kings",
+  "logo": "logos/haul-kings.svg",
+  "models": [
+    {
+      "id": 28771,
+      "name": "HAUL KINGS",
+      "slug": "haul-kings"
+    }
+  ]
+}

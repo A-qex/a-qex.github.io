@@ -1,0 +1,13 @@
+{
+  "id": 11351,
+  "name": "FLINSTONE",
+  "slug": "flinstone",
+  "logo": "logos/flinstone.svg",
+  "models": [
+    {
+      "id": 29441,
+      "name": "FLINSTONE",
+      "slug": "flinstone"
+    }
+  ]
+}

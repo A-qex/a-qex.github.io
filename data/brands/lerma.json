@@ -1,0 +1,38 @@
+{
+  "id": 12689,
+  "name": "LERMA",
+  "slug": "lerma",
+  "logo": "logos/lerma.svg",
+  "models": [
+    {
+      "id": 7533,
+      "name": "TRAILERMAKERS, LLC",
+      "slug": "trailermakers-llc"
+    },
+    {
+      "id": 7538,
+      "name": "TRAILERMAN TRAILERS, INC.",
+      "slug": "trailerman-trailers-inc"
+    },
+    {
+      "id": 27321,
+      "name": "Trailerman Trailers",
+      "slug": "trailerman-trailers"
+    },
+    {
+      "id": 32305,
+      "name": "Trailerman Trailers Ltd",
+      "slug": "trailerman-trailers-ltd"
+    },
+    {
+      "id": 33255,
+      "name": "TrailerMax",
+      "slug": "trailermax"
+    },
+    {
+      "id": 33256,
+      "name": "Lerma",
+      "slug": "lerma"
+    }
+  ]
+}

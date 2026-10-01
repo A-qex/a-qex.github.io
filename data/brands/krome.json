@@ -1,0 +1,23 @@
+{
+  "id": 12803,
+  "name": "KROME",
+  "slug": "krome",
+  "logo": "logos/krome.svg",
+  "models": [
+    {
+      "id": 22060,
+      "name": "Kromer Co LLC Trailer",
+      "slug": "kromer-co-llc-trailer"
+    },
+    {
+      "id": 27346,
+      "name": "KROME 728",
+      "slug": "krome-728"
+    },
+    {
+      "id": 33677,
+      "name": "Krome",
+      "slug": "krome"
+    }
+  ]
+}

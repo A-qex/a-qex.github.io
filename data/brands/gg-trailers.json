@@ -1,0 +1,13 @@
+{
+  "id": 11347,
+  "name": "GG TRAILERS",
+  "slug": "gg-trailers",
+  "logo": "logos/gg-trailers.svg",
+  "models": [
+    {
+      "id": 29438,
+      "name": "GG Trailers",
+      "slug": "gg-trailers"
+    }
+  ]
+}

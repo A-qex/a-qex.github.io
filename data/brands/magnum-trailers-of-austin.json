@@ -1,0 +1,13 @@
+{
+  "id": 3831,
+  "name": "MAGNUM TRAILERS OF AUSTIN",
+  "slug": "magnum-trailers-of-austin",
+  "logo": "logos/magnum-trailers-of-austin.svg",
+  "models": [
+    {
+      "id": 8146,
+      "name": "Magnum Trailers of Austin",
+      "slug": "magnum-trailers-of-austin"
+    }
+  ]
+}

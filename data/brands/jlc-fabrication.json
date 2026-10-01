@@ -1,0 +1,13 @@
+{
+  "id": 10020,
+  "name": "JLC FABRICATION",
+  "slug": "jlc-fabrication",
+  "logo": "logos/jlc-fabrication.svg",
+  "models": [
+    {
+      "id": 25889,
+      "name": "JLC Fabrication",
+      "slug": "jlc-fabrication"
+    }
+  ]
+}

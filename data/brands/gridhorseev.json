@@ -1,0 +1,38 @@
+{
+  "id": 14176,
+  "name": "GRIDHORSEEV",
+  "slug": "gridhorseev",
+  "logo": "logos/gridhorseev.svg",
+  "models": [
+    {
+      "id": 38345,
+      "name": "GH3",
+      "slug": "gh3"
+    },
+    {
+      "id": 38346,
+      "name": "GH4",
+      "slug": "gh4"
+    },
+    {
+      "id": 38347,
+      "name": "GH5",
+      "slug": "gh5"
+    },
+    {
+      "id": 38348,
+      "name": "GH6",
+      "slug": "gh6"
+    },
+    {
+      "id": 38349,
+      "name": "GH7",
+      "slug": "gh7"
+    },
+    {
+      "id": 38350,
+      "name": "GH8",
+      "slug": "gh8"
+    }
+  ]
+}

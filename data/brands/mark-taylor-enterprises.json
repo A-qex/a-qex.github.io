@@ -1,0 +1,13 @@
+{
+  "id": 7709,
+  "name": "MARK TAYLOR ENTERPRISES",
+  "slug": "mark-taylor-enterprises",
+  "logo": "logos/mark-taylor-enterprises.svg",
+  "models": [
+    {
+      "id": 20713,
+      "name": "Mark Taylor Enterprises Motorcycle",
+      "slug": "mark-taylor-enterprises-motorcycle"
+    }
+  ]
+}

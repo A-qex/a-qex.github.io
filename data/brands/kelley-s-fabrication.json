@@ -1,0 +1,13 @@
+{
+  "id": 9773,
+  "name": "KELLEY'S FABRICATION",
+  "slug": "kelley-s-fabrication",
+  "logo": "logos/kelley-s-fabrication.svg",
+  "models": [
+    {
+      "id": 25065,
+      "name": "Kelley's Fabrication",
+      "slug": "kelley-s-fabrication"
+    }
+  ]
+}

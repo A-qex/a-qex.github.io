@@ -1,0 +1,13 @@
+{
+  "id": 6253,
+  "name": "LES' SERVICE AND CANOPIES",
+  "slug": "les-service-and-canopies",
+  "logo": "logos/les-service-and-canopies.svg",
+  "models": [
+    {
+      "id": 17330,
+      "name": "Les' Service And Canopies",
+      "slug": "les-service-and-canopies"
+    }
+  ]
+}

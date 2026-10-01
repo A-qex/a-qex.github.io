@@ -1,0 +1,13 @@
+{
+  "id": 1061,
+  "name": "FLOW TECH FABRICATORS",
+  "slug": "flow-tech-fabricators",
+  "logo": "logos/flow-tech-fabricators.svg",
+  "models": [
+    {
+      "id": 4345,
+      "name": "Flow Tech Fabricators",
+      "slug": "flow-tech-fabricators"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9797,
+  "name": "MALTA DYNAMICS",
+  "slug": "malta-dynamics",
+  "logo": "logos/malta-dynamics.svg",
+  "models": [
+    {
+      "id": 25170,
+      "name": "Malta Dynamics",
+      "slug": "malta-dynamics"
+    }
+  ]
+}

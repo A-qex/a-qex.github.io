@@ -1,0 +1,13 @@
+{
+  "id": 4710,
+  "name": "LINEMAN & SON",
+  "slug": "lineman-son",
+  "logo": "logos/lineman-son.svg",
+  "models": [
+    {
+      "id": 9976,
+      "name": "Lineman & Son",
+      "slug": "lineman-son"
+    }
+  ]
+}

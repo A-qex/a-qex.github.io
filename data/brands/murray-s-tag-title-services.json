@@ -1,0 +1,13 @@
+{
+  "id": 2344,
+  "name": "MURRAY'S TAG & TITLE SERVICES",
+  "slug": "murray-s-tag-title-services",
+  "logo": "logos/murray-s-tag-title-services.svg",
+  "models": [
+    {
+      "id": 6120,
+      "name": "Murray's Tag & Title Services",
+      "slug": "murray-s-tag-title-services"
+    }
+  ]
+}

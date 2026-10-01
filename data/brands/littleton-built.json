@@ -1,0 +1,13 @@
+{
+  "id": 14131,
+  "name": "LITTLETON BUILT",
+  "slug": "littleton-built",
+  "logo": "logos/littleton-built.svg",
+  "models": [
+    {
+      "id": 38072,
+      "name": "Littleton Built",
+      "slug": "littleton-built"
+    }
+  ]
+}

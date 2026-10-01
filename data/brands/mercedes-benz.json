@@ -1,0 +1,318 @@
+{
+  "id": 449,
+  "name": "MERCEDES-BENZ",
+  "slug": "mercedes-benz",
+  "logo": "logos/mercedes-benz.svg",
+  "models": [
+    {
+      "id": 1703,
+      "name": "Sprinter",
+      "slug": "sprinter"
+    },
+    {
+      "id": 2079,
+      "name": "SL-Class",
+      "slug": "sl-class"
+    },
+    {
+      "id": 2080,
+      "name": "SLK-Class",
+      "slug": "slk-class"
+    },
+    {
+      "id": 2081,
+      "name": "E-Class",
+      "slug": "e-class"
+    },
+    {
+      "id": 2082,
+      "name": "CLS-Class",
+      "slug": "cls-class"
+    },
+    {
+      "id": 2083,
+      "name": "CLA-Class",
+      "slug": "cla-class"
+    },
+    {
+      "id": 2084,
+      "name": "GLA-Class",
+      "slug": "gla-class"
+    },
+    {
+      "id": 2085,
+      "name": "C-Class",
+      "slug": "c-class"
+    },
+    {
+      "id": 2086,
+      "name": "S-Class",
+      "slug": "s-class"
+    },
+    {
+      "id": 2087,
+      "name": "SLS-Class",
+      "slug": "sls-class"
+    },
+    {
+      "id": 2113,
+      "name": "B-Class",
+      "slug": "b-class"
+    },
+    {
+      "id": 2129,
+      "name": "M-Class",
+      "slug": "m-class"
+    },
+    {
+      "id": 2130,
+      "name": "GL-Class",
+      "slug": "gl-class"
+    },
+    {
+      "id": 2131,
+      "name": "G-Class",
+      "slug": "g-class"
+    },
+    {
+      "id": 2132,
+      "name": "GLK-Class",
+      "slug": "glk-class"
+    },
+    {
+      "id": 2678,
+      "name": "CL-Class",
+      "slug": "cl-class"
+    },
+    {
+      "id": 2822,
+      "name": "CLK-Class",
+      "slug": "clk-class"
+    },
+    {
+      "id": 2936,
+      "name": "SLR McLaren",
+      "slug": "slr-mclaren"
+    },
+    {
+      "id": 2939,
+      "name": "R-Class",
+      "slug": "r-class"
+    },
+    {
+      "id": 5881,
+      "name": "AMG GT",
+      "slug": "amg-gt"
+    },
+    {
+      "id": 5885,
+      "name": "GLC-Class",
+      "slug": "glc-class"
+    },
+    {
+      "id": 5886,
+      "name": "GLE-Class",
+      "slug": "gle-class"
+    },
+    {
+      "id": 11451,
+      "name": "Metris",
+      "slug": "metris"
+    },
+    {
+      "id": 11452,
+      "name": "SLC-Class",
+      "slug": "slc-class"
+    },
+    {
+      "id": 13819,
+      "name": "ML-Class",
+      "slug": "ml-class"
+    },
+    {
+      "id": 14005,
+      "name": "GLS-Class",
+      "slug": "gls-class"
+    },
+    {
+      "id": 14013,
+      "name": "190",
+      "slug": "190"
+    },
+    {
+      "id": 14014,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 14015,
+      "name": "500",
+      "slug": "500"
+    },
+    {
+      "id": 14081,
+      "name": "L1013",
+      "slug": "l1013"
+    },
+    {
+      "id": 14082,
+      "name": "L1113",
+      "slug": "l1113"
+    },
+    {
+      "id": 14083,
+      "name": "L1116",
+      "slug": "l1116"
+    },
+    {
+      "id": 14084,
+      "name": "L1316",
+      "slug": "l1316"
+    },
+    {
+      "id": 14085,
+      "name": "L1418",
+      "slug": "l1418"
+    },
+    {
+      "id": 14087,
+      "name": "L1117",
+      "slug": "l1117"
+    },
+    {
+      "id": 14088,
+      "name": "L1317",
+      "slug": "l1317"
+    },
+    {
+      "id": 14089,
+      "name": "L1419",
+      "slug": "l1419"
+    },
+    {
+      "id": 14090,
+      "name": "LP1419",
+      "slug": "lp1419"
+    },
+    {
+      "id": 14091,
+      "name": "LPS1525",
+      "slug": "lps1525"
+    },
+    {
+      "id": 14092,
+      "name": "LP1219",
+      "slug": "lp1219"
+    },
+    {
+      "id": 14093,
+      "name": "L1319",
+      "slug": "l1319"
+    },
+    {
+      "id": 14773,
+      "name": "280",
+      "slug": "280"
+    },
+    {
+      "id": 14774,
+      "name": "240",
+      "slug": "240"
+    },
+    {
+      "id": 14775,
+      "name": "380",
+      "slug": "380"
+    },
+    {
+      "id": 17597,
+      "name": "400",
+      "slug": "400"
+    },
+    {
+      "id": 17598,
+      "name": "600",
+      "slug": "600"
+    },
+    {
+      "id": 17599,
+      "name": "350",
+      "slug": "350"
+    },
+    {
+      "id": 17600,
+      "name": "420",
+      "slug": "420"
+    },
+    {
+      "id": 17601,
+      "name": "560",
+      "slug": "560"
+    },
+    {
+      "id": 17602,
+      "name": "260",
+      "slug": "260"
+    },
+    {
+      "id": 24879,
+      "name": "A-Class",
+      "slug": "a-class"
+    },
+    {
+      "id": 26498,
+      "name": "GLB-Class",
+      "slug": "glb-class"
+    },
+    {
+      "id": 26499,
+      "name": "EQC-Class",
+      "slug": "eqc-class"
+    },
+    {
+      "id": 29045,
+      "name": "EQS-Class Sedan",
+      "slug": "eqs-class-sedan"
+    },
+    {
+      "id": 30229,
+      "name": "EQE-Class Sedan",
+      "slug": "eqe-class-sedan"
+    },
+    {
+      "id": 30230,
+      "name": "EQB-Class",
+      "slug": "eqb-class"
+    },
+    {
+      "id": 30265,
+      "name": "EQS-Class SUV",
+      "slug": "eqs-class-suv"
+    },
+    {
+      "id": 31097,
+      "name": "EQE-Class SUV",
+      "slug": "eqe-class-suv"
+    },
+    {
+      "id": 33099,
+      "name": "eSprinter",
+      "slug": "esprinter"
+    },
+    {
+      "id": 33769,
+      "name": "CLE",
+      "slug": "cle"
+    },
+    {
+      "id": 38440,
+      "name": "Tourrider Business",
+      "slug": "tourrider-business"
+    },
+    {
+      "id": 38441,
+      "name": "Tourrider Premium",
+      "slug": "tourrider-premium"
+    }
+  ]
+}

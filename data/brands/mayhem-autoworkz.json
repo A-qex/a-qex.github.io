@@ -1,0 +1,73 @@
+{
+  "id": 13585,
+  "name": "MAYHEM AUTOWORKZ",
+  "slug": "mayhem-autoworkz",
+  "logo": "logos/mayhem-autoworkz.svg",
+  "models": [
+    {
+      "id": 36131,
+      "name": "Rogue",
+      "slug": "rogue"
+    },
+    {
+      "id": 36132,
+      "name": "Wraith",
+      "slug": "wraith"
+    },
+    {
+      "id": 36133,
+      "name": "Prowler",
+      "slug": "prowler"
+    },
+    {
+      "id": 36134,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 36135,
+      "name": "Chaos",
+      "slug": "chaos"
+    },
+    {
+      "id": 36136,
+      "name": "Fury",
+      "slug": "fury"
+    },
+    {
+      "id": 36137,
+      "name": "Lynx",
+      "slug": "lynx"
+    },
+    {
+      "id": 36138,
+      "name": "Bullet",
+      "slug": "bullet"
+    },
+    {
+      "id": 36139,
+      "name": "Comet",
+      "slug": "comet"
+    },
+    {
+      "id": 36140,
+      "name": "Pegasus",
+      "slug": "pegasus"
+    },
+    {
+      "id": 36141,
+      "name": "Stallion",
+      "slug": "stallion"
+    },
+    {
+      "id": 36254,
+      "name": "Alter-C",
+      "slug": "alter-c"
+    },
+    {
+      "id": 36255,
+      "name": "Alter-S",
+      "slug": "alter-s"
+    }
+  ]
+}

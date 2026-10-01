@@ -1,0 +1,13 @@
+{
+  "id": 2240,
+  "name": "MECHANICAL MAYHEM",
+  "slug": "mechanical-mayhem",
+  "logo": "logos/mechanical-mayhem.svg",
+  "models": [
+    {
+      "id": 6033,
+      "name": "Mechanical Mayhem",
+      "slug": "mechanical-mayhem"
+    }
+  ]
+}

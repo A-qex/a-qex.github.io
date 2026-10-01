@@ -1,0 +1,23 @@
+{
+  "id": 1809,
+  "name": "MALON",
+  "slug": "malon",
+  "logo": "logos/malon.svg",
+  "models": [
+    {
+      "id": 5287,
+      "name": "1st Generation",
+      "slug": "1st-generation"
+    },
+    {
+      "id": 5288,
+      "name": "2nd Generation",
+      "slug": "2nd-generation"
+    },
+    {
+      "id": 5289,
+      "name": "3rd Generation",
+      "slug": "3rd-generation"
+    }
+  ]
+}

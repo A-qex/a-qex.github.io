@@ -1,0 +1,13 @@
+{
+  "id": 11872,
+  "name": "LANCASTER LOG CABIN TRAILER",
+  "slug": "lancaster-log-cabin-trailer",
+  "logo": "logos/lancaster-log-cabin-trailer.svg",
+  "models": [
+    {
+      "id": 30636,
+      "name": "LANCASTER LOG CABIN TRAILER",
+      "slug": "lancaster-log-cabin-trailer"
+    }
+  ]
+}

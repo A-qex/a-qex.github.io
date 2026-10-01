@@ -1,0 +1,13 @@
+{
+  "id": 14114,
+  "name": "FOXLINK",
+  "slug": "foxlink",
+  "logo": "logos/foxlink.svg",
+  "models": [
+    {
+      "id": 38004,
+      "name": "Foxlink",
+      "slug": "foxlink"
+    }
+  ]
+}

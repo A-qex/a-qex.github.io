@@ -1,0 +1,13 @@
+{
+  "id": 4292,
+  "name": "MACE WELDING & FABRICATION",
+  "slug": "mace-welding-fabrication",
+  "logo": "logos/mace-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 6594,
+      "name": "JCH Solutions/Mace Welding",
+      "slug": "jch-solutions-mace-welding"
+    }
+  ]
+}

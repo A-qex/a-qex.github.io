@@ -1,0 +1,13 @@
+{
+  "id": 1900,
+  "name": "JLFD PRODUCTION (FAUTRAS HORSE TRAILERS)",
+  "slug": "jlfd-production-fautras-horse-trailers",
+  "logo": "logos/jlfd-production-fautras-horse-trailers.svg",
+  "models": [
+    {
+      "id": 5431,
+      "name": "JLFD Productuion (Fautras Horse Trailers)",
+      "slug": "jlfd-productuion-fautras-horse-trailers"
+    }
+  ]
+}

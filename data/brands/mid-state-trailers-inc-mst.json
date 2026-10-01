@@ -1,0 +1,13 @@
+{
+  "id": 7219,
+  "name": "MID-STATE TRAILERS, INC (MST)",
+  "slug": "mid-state-trailers-inc-mst",
+  "logo": "logos/mid-state-trailers-inc-mst.svg",
+  "models": [
+    {
+      "id": 19525,
+      "name": "Mid-State Trailers, Inc (MST)",
+      "slug": "mid-state-trailers-inc-mst"
+    }
+  ]
+}

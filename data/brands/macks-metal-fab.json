@@ -1,0 +1,13 @@
+{
+  "id": 6242,
+  "name": "MACKS METAL FAB",
+  "slug": "macks-metal-fab",
+  "logo": "logos/macks-metal-fab.svg",
+  "models": [
+    {
+      "id": 34906,
+      "name": "MACKS METAL FAB",
+      "slug": "macks-metal-fab"
+    }
+  ]
+}

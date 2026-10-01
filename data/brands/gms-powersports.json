@@ -1,0 +1,13 @@
+{
+  "id": 13088,
+  "name": "GMS POWERSPORTS",
+  "slug": "gms-powersports",
+  "logo": "logos/gms-powersports.svg",
+  "models": [
+    {
+      "id": 34721,
+      "name": "GMS Powersports",
+      "slug": "gms-powersports"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1044,
+  "name": "FLATT ENTERPRISES",
+  "slug": "flatt-enterprises",
+  "logo": "logos/flatt-enterprises.svg",
+  "models": [
+    {
+      "id": 4294,
+      "name": "Flatt Enterprises",
+      "slug": "flatt-enterprises"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2137,
+  "name": "MARIOUT MOTORWORKS",
+  "slug": "mariout-motorworks",
+  "logo": "logos/mariout-motorworks.svg",
+  "models": [
+    {
+      "id": 5911,
+      "name": "Mariout Motorworks LLC",
+      "slug": "mariout-motorworks-llc"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 10233,
+  "name": "MCLAUGHLIN",
+  "slug": "mclaughlin",
+  "logo": "logos/mclaughlin.svg",
+  "models": [
+    {
+      "id": 22826,
+      "name": "McLaughlin Refuse Equip., Inc.",
+      "slug": "mclaughlin-refuse-equip-inc"
+    },
+    {
+      "id": 26890,
+      "name": "CS418",
+      "slug": "cs418"
+    }
+  ]
+}

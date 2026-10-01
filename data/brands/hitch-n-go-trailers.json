@@ -1,0 +1,13 @@
+{
+  "id": 7299,
+  "name": "HITCH -N-GO- TRAILERS",
+  "slug": "hitch-n-go-trailers",
+  "logo": "logos/hitch-n-go-trailers.svg",
+  "models": [
+    {
+      "id": 19631,
+      "name": "HITCH -N-GO- TRAILERS",
+      "slug": "hitch-n-go-trailers"
+    }
+  ]
+}

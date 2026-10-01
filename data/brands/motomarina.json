@@ -1,0 +1,18 @@
+{
+  "id": 5837,
+  "name": "MOTOMARINA",
+  "slug": "motomarina",
+  "logo": "logos/motomarina.svg",
+  "models": [
+    {
+      "id": 15249,
+      "name": "Raven",
+      "slug": "raven"
+    },
+    {
+      "id": 15250,
+      "name": "Sebring",
+      "slug": "sebring"
+    }
+  ]
+}

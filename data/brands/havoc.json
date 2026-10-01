@@ -1,0 +1,13 @@
+{
+  "id": 13945,
+  "name": "HAVOC",
+  "slug": "havoc",
+  "logo": "logos/havoc.svg",
+  "models": [
+    {
+      "id": 37347,
+      "name": "Havoc",
+      "slug": "havoc"
+    }
+  ]
+}

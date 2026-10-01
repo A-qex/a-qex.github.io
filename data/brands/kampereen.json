@@ -1,0 +1,13 @@
+{
+  "id": 10471,
+  "name": "KAMPEREEN",
+  "slug": "kampereen",
+  "logo": "logos/kampereen.svg",
+  "models": [
+    {
+      "id": 27582,
+      "name": "Kampereen",
+      "slug": "kampereen"
+    }
+  ]
+}

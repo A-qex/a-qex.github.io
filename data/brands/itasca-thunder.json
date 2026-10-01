@@ -1,0 +1,13 @@
+{
+  "id": 4186,
+  "name": "ITASCA THUNDER",
+  "slug": "itasca-thunder",
+  "logo": "logos/itasca-thunder.svg",
+  "models": [
+    {
+      "id": 8944,
+      "name": "Itasca Thunder Inc.",
+      "slug": "itasca-thunder-inc"
+    }
+  ]
+}

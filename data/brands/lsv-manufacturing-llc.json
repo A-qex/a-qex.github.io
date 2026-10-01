@@ -1,0 +1,53 @@
+{
+  "id": 11650,
+  "name": "LSV MANUFACTURING LLC",
+  "slug": "lsv-manufacturing-llc",
+  "logo": "logos/lsv-manufacturing-llc.svg",
+  "models": [
+    {
+      "id": 30166,
+      "name": "LA4",
+      "slug": "la4"
+    },
+    {
+      "id": 30167,
+      "name": "LA6",
+      "slug": "la6"
+    },
+    {
+      "id": 30168,
+      "name": "LA8",
+      "slug": "la8"
+    },
+    {
+      "id": 30169,
+      "name": "Li4-48",
+      "slug": "li4-48"
+    },
+    {
+      "id": 30170,
+      "name": "Li6-48",
+      "slug": "li6-48"
+    },
+    {
+      "id": 30171,
+      "name": "Li8-4",
+      "slug": "li8-4"
+    },
+    {
+      "id": 30172,
+      "name": "Li4-72",
+      "slug": "li4-72"
+    },
+    {
+      "id": 30173,
+      "name": "Li6-72",
+      "slug": "li6-72"
+    },
+    {
+      "id": 30174,
+      "name": "Li-72",
+      "slug": "li-72"
+    }
+  ]
+}

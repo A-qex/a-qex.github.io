@@ -1,0 +1,18 @@
+{
+  "id": 9701,
+  "name": "MUDSLIDE CHOPPS",
+  "slug": "mudslide-chopps",
+  "logo": "logos/mudslide-chopps.svg",
+  "models": [
+    {
+      "id": 24785,
+      "name": "Mudslide Chopps",
+      "slug": "mudslide-chopps"
+    },
+    {
+      "id": 29517,
+      "name": "Mudslide Chopps LLC",
+      "slug": "mudslide-chopps-llc"
+    }
+  ]
+}

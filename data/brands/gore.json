@@ -1,0 +1,13 @@
+{
+  "id": 5571,
+  "name": "GORE",
+  "slug": "gore",
+  "logo": "logos/gore.svg",
+  "models": [
+    {
+      "id": 14392,
+      "name": "Gore's Trailer",
+      "slug": "gore-s-trailer"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": 5596,
+  "name": "HART",
+  "slug": "hart",
+  "logo": "logos/hart.svg",
+  "models": [
+    {
+      "id": 5794,
+      "name": "Chart, Inc.",
+      "slug": "chart-inc"
+    },
+    {
+      "id": 8894,
+      "name": "Hart Designs",
+      "slug": "hart-designs"
+    },
+    {
+      "id": 13635,
+      "name": "Hart Manufacturing",
+      "slug": "hart-manufacturing"
+    },
+    {
+      "id": 14509,
+      "name": "Hart Trailers",
+      "slug": "hart-trailers"
+    },
+    {
+      "id": 17604,
+      "name": "Hart Steel Company",
+      "slug": "hart-steel-company"
+    },
+    {
+      "id": 20475,
+      "name": "Hartstra",
+      "slug": "hartstra"
+    },
+    {
+      "id": 21467,
+      "name": "Enclosed",
+      "slug": "enclosed"
+    },
+    {
+      "id": 21577,
+      "name": "Refrigerated Liquefied Gas Cargo Tank",
+      "slug": "refrigerated-liquefied-gas-cargo-tank"
+    },
+    {
+      "id": 22010,
+      "name": "Canoe Trailer",
+      "slug": "canoe-trailer"
+    },
+    {
+      "id": 22011,
+      "name": "Kayak Trailer",
+      "slug": "kayak-trailer"
+    },
+    {
+      "id": 25414,
+      "name": "Taylor-Wharton",
+      "slug": "taylor-wharton"
+    },
+    {
+      "id": 25864,
+      "name": "San Jose Conservation Corps + Charter School",
+      "slug": "san-jose-conservation-corps-charter-school"
+    },
+    {
+      "id": 31848,
+      "name": "Mansion",
+      "slug": "mansion"
+    },
+    {
+      "id": 33238,
+      "name": "ELKHART TRAILER",
+      "slug": "elkhart-trailer"
+    },
+    {
+      "id": 35481,
+      "name": "Liftco",
+      "slug": "liftco"
+    }
+  ]
+}

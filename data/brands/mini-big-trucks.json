@@ -1,0 +1,28 @@
+{
+  "id": 5850,
+  "name": "MINI BIG TRUCKS",
+  "slug": "mini-big-trucks",
+  "logo": "logos/mini-big-trucks.svg",
+  "models": [
+    {
+      "id": 15274,
+      "name": "Pete",
+      "slug": "pete"
+    },
+    {
+      "id": 15275,
+      "name": "KW",
+      "slug": "kw"
+    },
+    {
+      "id": 15278,
+      "name": "FL",
+      "slug": "fl"
+    },
+    {
+      "id": 15279,
+      "name": "Mack",
+      "slug": "mack"
+    }
+  ]
+}

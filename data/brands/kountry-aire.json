@@ -1,0 +1,13 @@
+{
+  "id": 5794,
+  "name": "KOUNTRY AIRE",
+  "slug": "kountry-aire",
+  "logo": "logos/kountry-aire.svg",
+  "models": [
+    {
+      "id": 15171,
+      "name": "Kountry Aire Trailer",
+      "slug": "kountry-aire-trailer"
+    }
+  ]
+}

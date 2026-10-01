@@ -1,0 +1,13 @@
+{
+  "id": 1974,
+  "name": "JV METAL BUILDINGS & TRAILERS",
+  "slug": "jv-metal-buildings-trailers",
+  "logo": "logos/jv-metal-buildings-trailers.svg",
+  "models": [
+    {
+      "id": 5520,
+      "name": "JV Metal Buildings & Trailers",
+      "slug": "jv-metal-buildings-trailers"
+    }
+  ]
+}

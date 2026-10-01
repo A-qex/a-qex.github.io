@@ -1,0 +1,13 @@
+{
+  "id": 988,
+  "name": "FAT GUINEA CUSTOMS",
+  "slug": "fat-guinea-customs",
+  "logo": "logos/fat-guinea-customs.svg",
+  "models": [
+    {
+      "id": 4210,
+      "name": "Fat Guinea Customs",
+      "slug": "fat-guinea-customs"
+    }
+  ]
+}

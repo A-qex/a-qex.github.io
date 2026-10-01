@@ -1,0 +1,43 @@
+{
+  "id": 13475,
+  "name": "MILESTONE",
+  "slug": "milestone",
+  "logo": "logos/milestone.svg",
+  "models": [
+    {
+      "id": 13362,
+      "name": "Milestone",
+      "slug": "milestone"
+    },
+    {
+      "id": 29856,
+      "name": "Gateway & Milestone",
+      "slug": "gateway-milestone"
+    },
+    {
+      "id": 37533,
+      "name": "31 RL",
+      "slug": "31-rl"
+    },
+    {
+      "id": 37534,
+      "name": "39 TB",
+      "slug": "39-tb"
+    },
+    {
+      "id": 37535,
+      "name": "38 BH",
+      "slug": "38-bh"
+    },
+    {
+      "id": 37536,
+      "name": "37 MB",
+      "slug": "37-mb"
+    },
+    {
+      "id": 37537,
+      "name": "36 RK",
+      "slug": "36-rk"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8935,
+  "name": "FRP TRAILERS",
+  "slug": "frp-trailers",
+  "logo": "logos/frp-trailers.svg",
+  "models": [
+    {
+      "id": 23051,
+      "name": "FRP Trailers",
+      "slug": "frp-trailers"
+    }
+  ]
+}

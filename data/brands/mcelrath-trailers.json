@@ -1,0 +1,13 @@
+{
+  "id": 11550,
+  "name": "MCELRATH TRAILERS",
+  "slug": "mcelrath-trailers",
+  "logo": "logos/mcelrath-trailers.svg",
+  "models": [
+    {
+      "id": 29839,
+      "name": "McElrath Trailers",
+      "slug": "mcelrath-trailers"
+    }
+  ]
+}

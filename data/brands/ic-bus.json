@@ -1,0 +1,198 @@
+{
+  "id": 524,
+  "name": "IC BUS",
+  "slug": "ic-bus",
+  "logo": "logos/ic-bus.svg",
+  "models": [
+    {
+      "id": 2248,
+      "name": "PC105",
+      "slug": "pc105"
+    },
+    {
+      "id": 2249,
+      "name": "PC205",
+      "slug": "pc205"
+    },
+    {
+      "id": 2250,
+      "name": "PB405",
+      "slug": "pb405"
+    },
+    {
+      "id": 2251,
+      "name": "PC405",
+      "slug": "pc405"
+    },
+    {
+      "id": 2252,
+      "name": "PC505",
+      "slug": "pc505"
+    },
+    {
+      "id": 2253,
+      "name": "PC605",
+      "slug": "pc605"
+    },
+    {
+      "id": 2254,
+      "name": "PC705",
+      "slug": "pc705"
+    },
+    {
+      "id": 2255,
+      "name": "PC045",
+      "slug": "pc045"
+    },
+    {
+      "id": 2256,
+      "name": "PC055",
+      "slug": "pc055"
+    },
+    {
+      "id": 2257,
+      "name": "PC035",
+      "slug": "pc035"
+    },
+    {
+      "id": 2258,
+      "name": "RE300",
+      "slug": "re300"
+    },
+    {
+      "id": 2259,
+      "name": "PC015",
+      "slug": "pc015"
+    },
+    {
+      "id": 2260,
+      "name": "PB105",
+      "slug": "pb105"
+    },
+    {
+      "id": 2261,
+      "name": "PB205",
+      "slug": "pb205"
+    },
+    {
+      "id": 2262,
+      "name": "PB305",
+      "slug": "pb305"
+    },
+    {
+      "id": 2263,
+      "name": "PC305",
+      "slug": "pc305"
+    },
+    {
+      "id": 2265,
+      "name": "PC025",
+      "slug": "pc025"
+    },
+    {
+      "id": 2266,
+      "name": "PC625",
+      "slug": "pc625"
+    },
+    {
+      "id": 2267,
+      "name": "PC065",
+      "slug": "pc065"
+    },
+    {
+      "id": 2268,
+      "name": "PC075",
+      "slug": "pc075"
+    },
+    {
+      "id": 2269,
+      "name": "PB905",
+      "slug": "pb905"
+    },
+    {
+      "id": 2270,
+      "name": "PC805",
+      "slug": "pc805"
+    },
+    {
+      "id": 3056,
+      "name": "PB215",
+      "slug": "pb215"
+    },
+    {
+      "id": 3057,
+      "name": "PC215",
+      "slug": "pc215"
+    },
+    {
+      "id": 3058,
+      "name": "PC615",
+      "slug": "pc615"
+    },
+    {
+      "id": 3059,
+      "name": "MR015",
+      "slug": "mr015"
+    },
+    {
+      "id": 3060,
+      "name": "XH015",
+      "slug": "xh015"
+    },
+    {
+      "id": 3061,
+      "name": "XR025",
+      "slug": "xr025"
+    },
+    {
+      "id": 3062,
+      "name": "XR015",
+      "slug": "xr015"
+    },
+    {
+      "id": 27121,
+      "name": "PC815",
+      "slug": "pc815"
+    },
+    {
+      "id": 27282,
+      "name": "PC085",
+      "slug": "pc085"
+    },
+    {
+      "id": 27283,
+      "name": "PC515",
+      "slug": "pc515"
+    },
+    {
+      "id": 28650,
+      "name": "PB10E",
+      "slug": "pb10e"
+    },
+    {
+      "id": 28828,
+      "name": "PB110",
+      "slug": "pb110"
+    },
+    {
+      "id": 28829,
+      "name": "PC110",
+      "slug": "pc110"
+    },
+    {
+      "id": 30280,
+      "name": "PB11E",
+      "slug": "pb11e"
+    },
+    {
+      "id": 32259,
+      "name": "PC11E",
+      "slug": "pc11e"
+    },
+    {
+      "id": 32260,
+      "name": "PC51E",
+      "slug": "pc51e"
+    }
+  ]
+}

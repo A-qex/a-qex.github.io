@@ -1,0 +1,63 @@
+{
+  "id": 6802,
+  "name": "FLYER",
+  "slug": "flyer",
+  "logo": "logos/flyer.svg",
+  "models": [
+    {
+      "id": 2154,
+      "name": "Xcelsior",
+      "slug": "xcelsior"
+    },
+    {
+      "id": 2155,
+      "name": "MiDi",
+      "slug": "midi"
+    },
+    {
+      "id": 2156,
+      "name": "Transit Bus",
+      "slug": "transit-bus"
+    },
+    {
+      "id": 2157,
+      "name": "Invero",
+      "slug": "invero"
+    },
+    {
+      "id": 2158,
+      "name": "Low Floor",
+      "slug": "low-floor"
+    },
+    {
+      "id": 2159,
+      "name": "Low Floor Re-styled",
+      "slug": "low-floor-re-styled"
+    },
+    {
+      "id": 2160,
+      "name": "High Floor",
+      "slug": "high-floor"
+    },
+    {
+      "id": 2161,
+      "name": "Low Floor - Advanced Style",
+      "slug": "low-floor-advanced-style"
+    },
+    {
+      "id": 13724,
+      "name": "Low Floor Bus",
+      "slug": "low-floor-bus"
+    },
+    {
+      "id": 13725,
+      "name": "Streetcar",
+      "slug": "streetcar"
+    },
+    {
+      "id": 18246,
+      "name": "Flyer Body Manufacturing",
+      "slug": "flyer-body-manufacturing"
+    }
+  ]
+}

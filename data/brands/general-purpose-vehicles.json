@@ -1,0 +1,103 @@
+{
+  "id": 7525,
+  "name": "GENERAL PURPOSE VEHICLES",
+  "slug": "general-purpose-vehicles",
+  "logo": "logos/general-purpose-vehicles.svg",
+  "models": [
+    {
+      "id": 20399,
+      "name": "Ambulance(Medical Transport)",
+      "slug": "ambulance-medical-transport"
+    },
+    {
+      "id": 20400,
+      "name": "NBC Response",
+      "slug": "nbc-response"
+    },
+    {
+      "id": 20401,
+      "name": "Command & Communication",
+      "slug": "command-communication"
+    },
+    {
+      "id": 20402,
+      "name": "Disaster Assessment",
+      "slug": "disaster-assessment"
+    },
+    {
+      "id": 20403,
+      "name": "High Mobility Evacuation Bus Vehicle",
+      "slug": "high-mobility-evacuation-bus-vehicle"
+    },
+    {
+      "id": 20404,
+      "name": "High Mobility Fire/Rescue",
+      "slug": "high-mobility-fire-rescue"
+    },
+    {
+      "id": 20405,
+      "name": "Generator Vehicle",
+      "slug": "generator-vehicle"
+    },
+    {
+      "id": 20406,
+      "name": "Homeland Security",
+      "slug": "homeland-security"
+    },
+    {
+      "id": 20407,
+      "name": "Logistics",
+      "slug": "logistics"
+    },
+    {
+      "id": 20408,
+      "name": "Medical Treatment",
+      "slug": "medical-treatment"
+    },
+    {
+      "id": 20409,
+      "name": "Transport Vehicle",
+      "slug": "transport-vehicle"
+    },
+    {
+      "id": 20410,
+      "name": "Patrol & Security",
+      "slug": "patrol-security"
+    },
+    {
+      "id": 20411,
+      "name": "Reconnaissance",
+      "slug": "reconnaissance"
+    },
+    {
+      "id": 20412,
+      "name": "Search & Rescue",
+      "slug": "search-rescue"
+    },
+    {
+      "id": 20413,
+      "name": "Special Response Vehicle",
+      "slug": "special-response-vehicle"
+    },
+    {
+      "id": 20414,
+      "name": "Tanker Vehicle (Water or Fuel)",
+      "slug": "tanker-vehicle-water-or-fuel"
+    },
+    {
+      "id": 20415,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 20416,
+      "name": "General Purpose Vehicles",
+      "slug": "general-purpose-vehicles"
+    },
+    {
+      "id": 20417,
+      "name": "Hazmat",
+      "slug": "hazmat"
+    }
+  ]
+}

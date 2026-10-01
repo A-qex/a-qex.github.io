@@ -1,0 +1,13 @@
+{
+  "id": 2374,
+  "name": "MVL ENTERPRISES",
+  "slug": "mvl-enterprises",
+  "logo": "logos/mvl-enterprises.svg",
+  "models": [
+    {
+      "id": 6152,
+      "name": "MVL Enterprises",
+      "slug": "mvl-enterprises"
+    }
+  ]
+}

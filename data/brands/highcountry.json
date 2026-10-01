@@ -1,0 +1,13 @@
+{
+  "id": 12198,
+  "name": "HIGHCOUNTRY",
+  "slug": "highcountry",
+  "logo": "logos/highcountry.svg",
+  "models": [
+    {
+      "id": 31776,
+      "name": "HighCountry",
+      "slug": "highcountry"
+    }
+  ]
+}

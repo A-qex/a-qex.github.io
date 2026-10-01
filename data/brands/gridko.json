@@ -1,0 +1,13 @@
+{
+  "id": 13997,
+  "name": "GRIDKO",
+  "slug": "gridko",
+  "logo": "logos/gridko.svg",
+  "models": [
+    {
+      "id": 37540,
+      "name": "Gridko",
+      "slug": "gridko"
+    }
+  ]
+}

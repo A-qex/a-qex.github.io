@@ -1,0 +1,203 @@
+{
+  "id": 4858,
+  "name": "JONWAY",
+  "slug": "jonway",
+  "logo": "logos/jonway.svg",
+  "models": [
+    {
+      "id": 11080,
+      "name": "YY150T",
+      "slug": "yy150t"
+    },
+    {
+      "id": 11081,
+      "name": "YY250T",
+      "slug": "yy250t"
+    },
+    {
+      "id": 11082,
+      "name": "YY50QT-28",
+      "slug": "yy50qt-28"
+    },
+    {
+      "id": 11083,
+      "name": "YY150T-28",
+      "slug": "yy150t-28"
+    },
+    {
+      "id": 11088,
+      "name": "YY150T-2",
+      "slug": "yy150t-2"
+    },
+    {
+      "id": 11089,
+      "name": "YY250T-2",
+      "slug": "yy250t-2"
+    },
+    {
+      "id": 11090,
+      "name": "YY50QT-3",
+      "slug": "yy50qt-3"
+    },
+    {
+      "id": 11091,
+      "name": "YY150T-3",
+      "slug": "yy150t-3"
+    },
+    {
+      "id": 11092,
+      "name": "YY150T-4",
+      "slug": "yy150t-4"
+    },
+    {
+      "id": 11093,
+      "name": "YY150T-5",
+      "slug": "yy150t-5"
+    },
+    {
+      "id": 11094,
+      "name": "YY150T-7",
+      "slug": "yy150t-7"
+    },
+    {
+      "id": 11095,
+      "name": "YY150T-8",
+      "slug": "yy150t-8"
+    },
+    {
+      "id": 11096,
+      "name": "YY150T-10",
+      "slug": "yy150t-10"
+    },
+    {
+      "id": 11097,
+      "name": "YY150T-12",
+      "slug": "yy150t-12"
+    },
+    {
+      "id": 11098,
+      "name": "YY250T-3",
+      "slug": "yy250t-3"
+    },
+    {
+      "id": 11099,
+      "name": "YY250T-4",
+      "slug": "yy250t-4"
+    },
+    {
+      "id": 11100,
+      "name": "YY250T-5",
+      "slug": "yy250t-5"
+    },
+    {
+      "id": 11101,
+      "name": "YY250T-6",
+      "slug": "yy250t-6"
+    },
+    {
+      "id": 11102,
+      "name": "YY250T-7",
+      "slug": "yy250t-7"
+    },
+    {
+      "id": 11103,
+      "name": "YY250T-8",
+      "slug": "yy250t-8"
+    },
+    {
+      "id": 11104,
+      "name": "YY250T-12",
+      "slug": "yy250t-12"
+    },
+    {
+      "id": 11105,
+      "name": "YY250T-19",
+      "slug": "yy250t-19"
+    },
+    {
+      "id": 11106,
+      "name": "YY50QT-4",
+      "slug": "yy50qt-4"
+    },
+    {
+      "id": 11107,
+      "name": "YY50QT-5",
+      "slug": "yy50qt-5"
+    },
+    {
+      "id": 11108,
+      "name": "YY50QT-6",
+      "slug": "yy50qt-6"
+    },
+    {
+      "id": 11109,
+      "name": "YY50QT-7",
+      "slug": "yy50qt-7"
+    },
+    {
+      "id": 11110,
+      "name": "YY50QT-8",
+      "slug": "yy50qt-8"
+    },
+    {
+      "id": 11111,
+      "name": "YY50QT-10",
+      "slug": "yy50qt-10"
+    },
+    {
+      "id": 11112,
+      "name": "YY50QT-12",
+      "slug": "yy50qt-12"
+    },
+    {
+      "id": 11113,
+      "name": "YY50QT-16",
+      "slug": "yy50qt-16"
+    },
+    {
+      "id": 11115,
+      "name": "YY50QT-29",
+      "slug": "yy50qt-29"
+    },
+    {
+      "id": 11116,
+      "name": "YY50QT-30",
+      "slug": "yy50qt-30"
+    },
+    {
+      "id": 11129,
+      "name": "YY150T-19",
+      "slug": "yy150t-19"
+    },
+    {
+      "id": 11132,
+      "name": "YY150T-21",
+      "slug": "yy150t-21"
+    },
+    {
+      "id": 11133,
+      "name": "YY150T-29",
+      "slug": "yy150t-29"
+    },
+    {
+      "id": 11134,
+      "name": "YY150T-30",
+      "slug": "yy150t-30"
+    },
+    {
+      "id": 11135,
+      "name": "YY50QT-21",
+      "slug": "yy50qt-21"
+    },
+    {
+      "id": 11140,
+      "name": "YY250T-2A",
+      "slug": "yy250t-2a"
+    },
+    {
+      "id": 29266,
+      "name": "Urbee Maxx",
+      "slug": "urbee-maxx"
+    }
+  ]
+}

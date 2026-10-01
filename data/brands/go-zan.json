@@ -1,0 +1,13 @@
+{
+  "id": 3546,
+  "name": "GO-ZAN",
+  "slug": "go-zan",
+  "logo": "logos/go-zan.svg",
+  "models": [
+    {
+      "id": 7894,
+      "name": "GO-ZAN",
+      "slug": "go-zan"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": 8141,
+  "name": "MCNEILUS",
+  "slug": "mcneilus",
+  "logo": "logos/mcneilus.svg",
+  "models": [
+    {
+      "id": 21708,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 21709,
+      "name": "Rescue",
+      "slug": "rescue"
+    },
+    {
+      "id": 21710,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 21711,
+      "name": "Airport",
+      "slug": "airport"
+    },
+    {
+      "id": 21712,
+      "name": "Ambulance",
+      "slug": "ambulance"
+    },
+    {
+      "id": 21713,
+      "name": "Concrete",
+      "slug": "concrete"
+    },
+    {
+      "id": 21715,
+      "name": "H-Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 21716,
+      "name": "Tractor",
+      "slug": "tractor"
+    },
+    {
+      "id": 21717,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 21718,
+      "name": "Recovery",
+      "slug": "recovery"
+    },
+    {
+      "id": 21719,
+      "name": "Defense - Light",
+      "slug": "defense-light"
+    },
+    {
+      "id": 21720,
+      "name": "Defense - Medium",
+      "slug": "defense-medium"
+    },
+    {
+      "id": 21721,
+      "name": "Defense - Heavy",
+      "slug": "defense-heavy"
+    },
+    {
+      "id": 21857,
+      "name": "McNeilus",
+      "slug": "mcneilus"
+    },
+    {
+      "id": 35161,
+      "name": "Volterra ZSL",
+      "slug": "volterra-zsl"
+    }
+  ]
+}

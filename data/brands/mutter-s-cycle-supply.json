@@ -1,0 +1,13 @@
+{
+  "id": 2367,
+  "name": "MUTTER'S CYCLE SUPPLY",
+  "slug": "mutter-s-cycle-supply",
+  "logo": "logos/mutter-s-cycle-supply.svg",
+  "models": [
+    {
+      "id": 6145,
+      "name": "Mutter's Cycle Supple",
+      "slug": "mutter-s-cycle-supple"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 970,
+  "name": "FRONTIER INDUSTRIAL",
+  "slug": "frontier-industrial",
+  "logo": "logos/frontier-industrial.svg",
+  "models": [
+    {
+      "id": 4178,
+      "name": "Frontier Industrial",
+      "slug": "frontier-industrial"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8387,
+  "name": "HOOVER TRAILERS",
+  "slug": "hoover-trailers",
+  "logo": "logos/hoover-trailers.svg",
+  "models": [
+    {
+      "id": 22263,
+      "name": "Hoover Trailers",
+      "slug": "hoover-trailers"
+    }
+  ]
+}

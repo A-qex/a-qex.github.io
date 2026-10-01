@@ -1,0 +1,13 @@
+{
+  "id": 6021,
+  "name": "MONON",
+  "slug": "monon",
+  "logo": "logos/monon.svg",
+  "models": [
+    {
+      "id": 29523,
+      "name": "Monon",
+      "slug": "monon"
+    }
+  ]
+}

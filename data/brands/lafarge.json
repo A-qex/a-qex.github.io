@@ -1,0 +1,13 @@
+{
+  "id": 5605,
+  "name": "LAFARGE",
+  "slug": "lafarge",
+  "logo": "logos/lafarge.svg",
+  "models": [
+    {
+      "id": 14521,
+      "name": "LaFarge Trailer",
+      "slug": "lafarge-trailer"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": 5801,
+  "name": "GRUMMAN",
+  "slug": "grumman",
+  "logo": "logos/grumman.svg",
+  "models": [
+    {
+      "id": 12495,
+      "name": "AJ",
+      "slug": "aj"
+    },
+    {
+      "id": 15175,
+      "name": "AA",
+      "slug": "aa"
+    },
+    {
+      "id": 15176,
+      "name": "AB",
+      "slug": "ab"
+    },
+    {
+      "id": 15177,
+      "name": "AC",
+      "slug": "ac"
+    },
+    {
+      "id": 15178,
+      "name": "AD",
+      "slug": "ad"
+    },
+    {
+      "id": 15179,
+      "name": "AE",
+      "slug": "ae"
+    },
+    {
+      "id": 15180,
+      "name": "AF",
+      "slug": "af"
+    },
+    {
+      "id": 15181,
+      "name": "AG",
+      "slug": "ag"
+    },
+    {
+      "id": 15182,
+      "name": "AH",
+      "slug": "ah"
+    },
+    {
+      "id": 15183,
+      "name": "AK",
+      "slug": "ak"
+    },
+    {
+      "id": 15184,
+      "name": "AL",
+      "slug": "al"
+    },
+    {
+      "id": 15185,
+      "name": "AM",
+      "slug": "am"
+    },
+    {
+      "id": 15186,
+      "name": "AN",
+      "slug": "an"
+    },
+    {
+      "id": 18933,
+      "name": "AP",
+      "slug": "ap"
+    },
+    {
+      "id": 18949,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 18950,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 18951,
+      "name": "Tanker",
+      "slug": "tanker"
+    },
+    {
+      "id": 18953,
+      "name": "Snorkel",
+      "slug": "snorkel"
+    }
+  ]
+}

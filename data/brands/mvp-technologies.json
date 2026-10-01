@@ -1,0 +1,13 @@
+{
+  "id": 2372,
+  "name": "MVP TECHNOLOGIES",
+  "slug": "mvp-technologies",
+  "logo": "logos/mvp-technologies.svg",
+  "models": [
+    {
+      "id": 6150,
+      "name": "MVP Technologies",
+      "slug": "mvp-technologies"
+    }
+  ]
+}

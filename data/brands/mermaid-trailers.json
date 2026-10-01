@@ -1,0 +1,13 @@
+{
+  "id": 13519,
+  "name": "MERMAID TRAILERS",
+  "slug": "mermaid-trailers",
+  "logo": "logos/mermaid-trailers.svg",
+  "models": [
+    {
+      "id": 36034,
+      "name": "Mermaid Trailers",
+      "slug": "mermaid-trailers"
+    }
+  ]
+}

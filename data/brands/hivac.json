@@ -1,0 +1,13 @@
+{
+  "id": 7857,
+  "name": "HIVAC",
+  "slug": "hivac",
+  "logo": "logos/hivac.svg",
+  "models": [
+    {
+      "id": 21050,
+      "name": "HiVAC",
+      "slug": "hivac"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9902,
+  "name": "LEGEND OUTDOORS TRAILERS",
+  "slug": "legend-outdoors-trailers",
+  "logo": "logos/legend-outdoors-trailers.svg",
+  "models": [
+    {
+      "id": 25528,
+      "name": "Legend Outdoors Trailers",
+      "slug": "legend-outdoors-trailers"
+    }
+  ]
+}

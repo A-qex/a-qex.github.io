@@ -1,0 +1,13 @@
+{
+  "id": 11138,
+  "name": "LINES IN FABWORX",
+  "slug": "lines-in-fabworx",
+  "logo": "logos/lines-in-fabworx.svg",
+  "models": [
+    {
+      "id": 29072,
+      "name": "LINES IN FABWORX",
+      "slug": "lines-in-fabworx"
+    }
+  ]
+}

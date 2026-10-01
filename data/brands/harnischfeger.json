@@ -1,0 +1,13 @@
+{
+  "id": 5720,
+  "name": "HARNISCHFEGER",
+  "slug": "harnischfeger",
+  "logo": "logos/harnischfeger.svg",
+  "models": [
+    {
+      "id": 14942,
+      "name": "Harnischfeger Trailer",
+      "slug": "harnischfeger-trailer"
+    }
+  ]
+}

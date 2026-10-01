@@ -1,0 +1,13 @@
+{
+  "id": 6845,
+  "name": "MIKE'S CUSTOM CARS",
+  "slug": "mike-s-custom-cars",
+  "logo": "logos/mike-s-custom-cars.svg",
+  "models": [
+    {
+      "id": 18337,
+      "name": "MIKE'S CUSTOM CARS",
+      "slug": "mike-s-custom-cars"
+    }
+  ]
+}

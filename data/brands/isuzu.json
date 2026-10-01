@@ -1,0 +1,238 @@
+{
+  "id": 542,
+  "name": "ISUZU",
+  "slug": "isuzu",
+  "logo": "logos/isuzu.svg",
+  "models": [
+    {
+      "id": 2817,
+      "name": "Trooper",
+      "slug": "trooper"
+    },
+    {
+      "id": 2818,
+      "name": "Rodeo",
+      "slug": "rodeo"
+    },
+    {
+      "id": 2819,
+      "name": "VehiCross",
+      "slug": "vehicross"
+    },
+    {
+      "id": 3641,
+      "name": "NPR/NPR-HD",
+      "slug": "npr-npr-hd"
+    },
+    {
+      "id": 3642,
+      "name": "NQR/NRR",
+      "slug": "nqr-nrr"
+    },
+    {
+      "id": 4601,
+      "name": "Ascender",
+      "slug": "ascender"
+    },
+    {
+      "id": 5351,
+      "name": "Oasis",
+      "slug": "oasis"
+    },
+    {
+      "id": 5950,
+      "name": "Pickup",
+      "slug": "pickup"
+    },
+    {
+      "id": 6009,
+      "name": "Axiom",
+      "slug": "axiom"
+    },
+    {
+      "id": 9429,
+      "name": "Rodeo/Amigo",
+      "slug": "rodeo-amigo"
+    },
+    {
+      "id": 11474,
+      "name": "i-280",
+      "slug": "i-280"
+    },
+    {
+      "id": 11484,
+      "name": "Hombre",
+      "slug": "hombre"
+    },
+    {
+      "id": 14041,
+      "name": "T6F",
+      "slug": "t6f"
+    },
+    {
+      "id": 14042,
+      "name": "T7F",
+      "slug": "t7f"
+    },
+    {
+      "id": 14043,
+      "name": "T8F",
+      "slug": "t8f"
+    },
+    {
+      "id": 14132,
+      "name": "FRR",
+      "slug": "frr"
+    },
+    {
+      "id": 14133,
+      "name": "NQR",
+      "slug": "nqr"
+    },
+    {
+      "id": 14137,
+      "name": "6000 Series Medium Duty",
+      "slug": "6000-series-medium-duty"
+    },
+    {
+      "id": 14138,
+      "name": "7000 Series Medium Duty",
+      "slug": "7000-series-medium-duty"
+    },
+    {
+      "id": 14203,
+      "name": "NPR",
+      "slug": "npr"
+    },
+    {
+      "id": 14204,
+      "name": "H-Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 14291,
+      "name": "F6",
+      "slug": "f6"
+    },
+    {
+      "id": 14292,
+      "name": "F7",
+      "slug": "f7"
+    },
+    {
+      "id": 14354,
+      "name": "IMPULSE",
+      "slug": "impulse"
+    },
+    {
+      "id": 14355,
+      "name": "I-Mark",
+      "slug": "i-mark"
+    },
+    {
+      "id": 14437,
+      "name": "FSR",
+      "slug": "fsr"
+    },
+    {
+      "id": 14438,
+      "name": "FTR/FVR",
+      "slug": "ftr-fvr"
+    },
+    {
+      "id": 14453,
+      "name": "FTR/FVR/EVR",
+      "slug": "ftr-fvr-evr"
+    },
+    {
+      "id": 14459,
+      "name": "Stylus",
+      "slug": "stylus"
+    },
+    {
+      "id": 14508,
+      "name": "Trooper II",
+      "slug": "trooper-ii"
+    },
+    {
+      "id": 14576,
+      "name": "Amigo",
+      "slug": "amigo"
+    },
+    {
+      "id": 14582,
+      "name": "NRR",
+      "slug": "nrr"
+    },
+    {
+      "id": 14627,
+      "name": "Forward Control",
+      "slug": "forward-control"
+    },
+    {
+      "id": 14628,
+      "name": "Forward Control (for walk-in van)",
+      "slug": "forward-control-for-walk-in-van"
+    },
+    {
+      "id": 14635,
+      "name": "5000 Series Medium Duty",
+      "slug": "5000-series-medium-duty"
+    },
+    {
+      "id": 14636,
+      "name": "4000 Series Medium Duty",
+      "slug": "4000-series-medium-duty"
+    },
+    {
+      "id": 14730,
+      "name": "Medium Front Engine Bus",
+      "slug": "medium-front-engine-bus"
+    },
+    {
+      "id": 14731,
+      "name": "Medium Rear Engine Bus",
+      "slug": "medium-rear-engine-bus"
+    },
+    {
+      "id": 15961,
+      "name": "FTR",
+      "slug": "ftr"
+    },
+    {
+      "id": 22513,
+      "name": "NPR-HD",
+      "slug": "npr-hd"
+    },
+    {
+      "id": 22514,
+      "name": "NPR-XD",
+      "slug": "npr-xd"
+    },
+    {
+      "id": 25610,
+      "name": "FVR",
+      "slug": "fvr"
+    },
+    {
+      "id": 25826,
+      "name": "i-350",
+      "slug": "i-350"
+    },
+    {
+      "id": 25827,
+      "name": "i-290",
+      "slug": "i-290"
+    },
+    {
+      "id": 25828,
+      "name": "i-370",
+      "slug": "i-370"
+    },
+    {
+      "id": 30819,
+      "name": "REACH",
+      "slug": "reach"
+    }
+  ]
+}

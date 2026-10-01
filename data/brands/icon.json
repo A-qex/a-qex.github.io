@@ -1,0 +1,318 @@
+{
+  "id": 10237,
+  "name": "ICON",
+  "slug": "icon",
+  "logo": "logos/icon.svg",
+  "models": [
+    {
+      "id": 5716,
+      "name": "Icon Manufacturing",
+      "slug": "icon-manufacturing"
+    },
+    {
+      "id": 7921,
+      "name": "SICON",
+      "slug": "sicon"
+    },
+    {
+      "id": 9628,
+      "name": "Gicon Pumps and Equipment Inc.",
+      "slug": "gicon-pumps-and-equipment-inc"
+    },
+    {
+      "id": 20500,
+      "name": "I20",
+      "slug": "i20"
+    },
+    {
+      "id": 20501,
+      "name": "i20L",
+      "slug": "i20l"
+    },
+    {
+      "id": 20502,
+      "name": "i20U",
+      "slug": "i20u"
+    },
+    {
+      "id": 20503,
+      "name": "I40",
+      "slug": "i40"
+    },
+    {
+      "id": 20504,
+      "name": "i40L",
+      "slug": "i40l"
+    },
+    {
+      "id": 20505,
+      "name": "i40F",
+      "slug": "i40f"
+    },
+    {
+      "id": 20506,
+      "name": "I60",
+      "slug": "i60"
+    },
+    {
+      "id": 20507,
+      "name": "i60L",
+      "slug": "i60l"
+    },
+    {
+      "id": 20508,
+      "name": "i60F",
+      "slug": "i60f"
+    },
+    {
+      "id": 20509,
+      "name": "I80",
+      "slug": "i80"
+    },
+    {
+      "id": 20510,
+      "name": "i80C",
+      "slug": "i80c"
+    },
+    {
+      "id": 20511,
+      "name": "m20",
+      "slug": "m20"
+    },
+    {
+      "id": 20512,
+      "name": "m40",
+      "slug": "m40"
+    },
+    {
+      "id": 26904,
+      "name": "Icon",
+      "slug": "icon"
+    },
+    {
+      "id": 28369,
+      "name": "iCon Trailers",
+      "slug": "icon-trailers"
+    },
+    {
+      "id": 28773,
+      "name": "i20UL",
+      "slug": "i20ul"
+    },
+    {
+      "id": 28801,
+      "name": "ICON",
+      "slug": "icon"
+    },
+    {
+      "id": 29719,
+      "name": "E20",
+      "slug": "e20"
+    },
+    {
+      "id": 29720,
+      "name": "E40",
+      "slug": "e40"
+    },
+    {
+      "id": 29721,
+      "name": "E60",
+      "slug": "e60"
+    },
+    {
+      "id": 29722,
+      "name": "E80",
+      "slug": "e80"
+    },
+    {
+      "id": 30797,
+      "name": "C20",
+      "slug": "c20"
+    },
+    {
+      "id": 30798,
+      "name": "C40",
+      "slug": "c40"
+    },
+    {
+      "id": 30799,
+      "name": "C60",
+      "slug": "c60"
+    },
+    {
+      "id": 30800,
+      "name": "C80",
+      "slug": "c80"
+    },
+    {
+      "id": 35530,
+      "name": "G20",
+      "slug": "g20"
+    },
+    {
+      "id": 35531,
+      "name": "G40",
+      "slug": "g40"
+    },
+    {
+      "id": 35532,
+      "name": "G60",
+      "slug": "g60"
+    },
+    {
+      "id": 35533,
+      "name": "C70W",
+      "slug": "c70w"
+    },
+    {
+      "id": 35534,
+      "name": "I20-HD",
+      "slug": "i20-hd"
+    },
+    {
+      "id": 35535,
+      "name": "I40-HD",
+      "slug": "i40-hd"
+    },
+    {
+      "id": 35536,
+      "name": "I60-HD",
+      "slug": "i60-hd"
+    },
+    {
+      "id": 35537,
+      "name": "I80-HD",
+      "slug": "i80-hd"
+    },
+    {
+      "id": 35538,
+      "name": "C20-L",
+      "slug": "c20-l"
+    },
+    {
+      "id": 35539,
+      "name": "C40-L",
+      "slug": "c40-l"
+    },
+    {
+      "id": 35540,
+      "name": "C60-L",
+      "slug": "c60-l"
+    },
+    {
+      "id": 35541,
+      "name": "I20-HD-L",
+      "slug": "i20-hd-l"
+    },
+    {
+      "id": 35542,
+      "name": "I40-HD-L",
+      "slug": "i40-hd-l"
+    },
+    {
+      "id": 35543,
+      "name": "I60-HD-L",
+      "slug": "i60-hd-l"
+    },
+    {
+      "id": 35865,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 35872,
+      "name": "EM02",
+      "slug": "em02"
+    },
+    {
+      "id": 35879,
+      "name": "EM03",
+      "slug": "em03"
+    },
+    {
+      "id": 35886,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 35893,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 35900,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 35907,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 35914,
+      "name": "EM08",
+      "slug": "em08"
+    },
+    {
+      "id": 35921,
+      "name": "EM09",
+      "slug": "em09"
+    },
+    {
+      "id": 35928,
+      "name": "EM10",
+      "slug": "em10"
+    },
+    {
+      "id": 35935,
+      "name": "EM11",
+      "slug": "em11"
+    },
+    {
+      "id": 35942,
+      "name": "EM12",
+      "slug": "em12"
+    },
+    {
+      "id": 35949,
+      "name": "EM13",
+      "slug": "em13"
+    },
+    {
+      "id": 35956,
+      "name": "EM14",
+      "slug": "em14"
+    },
+    {
+      "id": 35963,
+      "name": "EM15",
+      "slug": "em15"
+    },
+    {
+      "id": 35970,
+      "name": "EM16",
+      "slug": "em16"
+    },
+    {
+      "id": 35977,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 35984,
+      "name": "EM18",
+      "slug": "em18"
+    },
+    {
+      "id": 35991,
+      "name": "EM19",
+      "slug": "em19"
+    },
+    {
+      "id": 35998,
+      "name": "EM20",
+      "slug": "em20"
+    }
+  ]
+}

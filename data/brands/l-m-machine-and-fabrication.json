@@ -1,0 +1,28 @@
+{
+  "id": 7983,
+  "name": "L & M MACHINE AND FABRICATION",
+  "slug": "l-m-machine-and-fabrication",
+  "logo": "logos/l-m-machine-and-fabrication.svg",
+  "models": [
+    {
+      "id": 21369,
+      "name": "Single Bike Trailer",
+      "slug": "single-bike-trailer"
+    },
+    {
+      "id": 21372,
+      "name": "Single Trailer",
+      "slug": "single-trailer"
+    },
+    {
+      "id": 21373,
+      "name": "Custom Made",
+      "slug": "custom-made"
+    },
+    {
+      "id": 21374,
+      "name": "Double Motorcycle Trailer",
+      "slug": "double-motorcycle-trailer"
+    }
+  ]
+}

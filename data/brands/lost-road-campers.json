@@ -1,0 +1,13 @@
+{
+  "id": 13696,
+  "name": "LOST ROAD CAMPERS",
+  "slug": "lost-road-campers",
+  "logo": "logos/lost-road-campers.svg",
+  "models": [
+    {
+      "id": 36575,
+      "name": "Lost Road Campers",
+      "slug": "lost-road-campers"
+    }
+  ]
+}

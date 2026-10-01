@@ -1,0 +1,13 @@
+{
+  "id": 2096,
+  "name": "KIOBA INDUSTRIES",
+  "slug": "kioba-industries",
+  "logo": "logos/kioba-industries.svg",
+  "models": [
+    {
+      "id": 5858,
+      "name": "Kioba Industries",
+      "slug": "kioba-industries"
+    }
+  ]
+}

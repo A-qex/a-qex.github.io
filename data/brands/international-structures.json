@@ -1,0 +1,13 @@
+{
+  "id": 4205,
+  "name": "INTERNATIONAL STRUCTURES",
+  "slug": "international-structures",
+  "logo": "logos/international-structures.svg",
+  "models": [
+    {
+      "id": 8965,
+      "name": "International Structures",
+      "slug": "international-structures"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8192,
+  "name": "LARSON CABLE TRAILERS",
+  "slug": "larson-cable-trailers",
+  "logo": "logos/larson-cable-trailers.svg",
+  "models": [
+    {
+      "id": 21848,
+      "name": "Larson Cable Trailers",
+      "slug": "larson-cable-trailers"
+    }
+  ]
+}

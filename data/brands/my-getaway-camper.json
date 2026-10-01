@@ -1,0 +1,13 @@
+{
+  "id": 10303,
+  "name": "MY GETAWAY CAMPER",
+  "slug": "my-getaway-camper",
+  "logo": "logos/my-getaway-camper.svg",
+  "models": [
+    {
+      "id": 27232,
+      "name": "My Getaway Camper",
+      "slug": "my-getaway-camper"
+    }
+  ]
+}

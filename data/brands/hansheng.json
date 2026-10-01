@@ -1,0 +1,23 @@
+{
+  "id": 12548,
+  "name": "HANSHENG",
+  "slug": "hansheng",
+  "logo": "logos/hansheng.svg",
+  "models": [
+    {
+      "id": 32840,
+      "name": "HY-VL777",
+      "slug": "hy-vl777"
+    },
+    {
+      "id": 32991,
+      "name": "HY-VL888",
+      "slug": "hy-vl888"
+    },
+    {
+      "id": 32992,
+      "name": "HY-VL886",
+      "slug": "hy-vl886"
+    }
+  ]
+}

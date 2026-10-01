@@ -1,0 +1,13 @@
+{
+  "id": 5811,
+  "name": "KINGS WAY TRAILER MFG",
+  "slug": "kings-way-trailer-mfg",
+  "logo": "logos/kings-way-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 15213,
+      "name": "Kings Way Trailer Mfg Trailer",
+      "slug": "kings-way-trailer-mfg-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8840,
+  "name": "HONGDOU GROUP CHITUMA MOTORCYCLE COMPANY",
+  "slug": "hongdou-group-chituma-motorcycle-company",
+  "logo": "logos/hongdou-group-chituma-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 22942,
+      "name": "Moto Aupa",
+      "slug": "moto-aupa"
+    }
+  ]
+}

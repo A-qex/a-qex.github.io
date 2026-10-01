@@ -1,0 +1,58 @@
+{
+  "id": 1336,
+  "name": "GRAND DESIGN RECREATIONAL",
+  "slug": "grand-design-recreational",
+  "logo": "logos/grand-design-recreational.svg",
+  "models": [
+    {
+      "id": 4690,
+      "name": "GRAND DESIGN RECREATIONAL",
+      "slug": "grand-design-recreational"
+    },
+    {
+      "id": 18129,
+      "name": "Solitude",
+      "slug": "solitude"
+    },
+    {
+      "id": 18130,
+      "name": "Reflection",
+      "slug": "reflection"
+    },
+    {
+      "id": 18131,
+      "name": "Momentum",
+      "slug": "momentum"
+    },
+    {
+      "id": 18132,
+      "name": "Imagine",
+      "slug": "imagine"
+    },
+    {
+      "id": 18133,
+      "name": "Transcend",
+      "slug": "transcend"
+    },
+    {
+      "id": 18182,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    },
+    {
+      "id": 32279,
+      "name": "Silhouette",
+      "slug": "silhouette"
+    },
+    {
+      "id": 32280,
+      "name": "Influence",
+      "slug": "influence"
+    },
+    {
+      "id": 36624,
+      "name": "Foundation",
+      "slug": "foundation"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13265,
+  "name": "MANDA",
+  "slug": "manda",
+  "logo": "logos/manda.svg",
+  "models": [
+    {
+      "id": 35211,
+      "name": "MANDA",
+      "slug": "manda"
+    }
+  ]
+}

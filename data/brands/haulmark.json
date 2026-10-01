@@ -1,0 +1,13 @@
+{
+  "id": 6061,
+  "name": "HAULMARK",
+  "slug": "haulmark",
+  "logo": "logos/haulmark.svg",
+  "models": [
+    {
+      "id": 15856,
+      "name": "Haulmark Trailer",
+      "slug": "haulmark-trailer"
+    }
+  ]
+}

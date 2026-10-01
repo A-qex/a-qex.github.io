@@ -1,0 +1,13 @@
+{
+  "id": 2509,
+  "name": "MIRSBERGER MANUFACTURING",
+  "slug": "mirsberger-manufacturing",
+  "logo": "logos/mirsberger-manufacturing.svg",
+  "models": [
+    {
+      "id": 6346,
+      "name": "Mirsberger Manufacturing, LLC",
+      "slug": "mirsberger-manufacturing-llc"
+    }
+  ]
+}

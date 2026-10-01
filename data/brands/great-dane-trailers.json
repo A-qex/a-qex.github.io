@@ -1,0 +1,13 @@
+{
+  "id": 520,
+  "name": "GREAT DANE TRAILERS",
+  "slug": "great-dane-trailers",
+  "logo": "logos/great-dane-trailers.svg",
+  "models": [
+    {
+      "id": 13436,
+      "name": "Great Dane Trailers",
+      "slug": "great-dane-trailers"
+    }
+  ]
+}

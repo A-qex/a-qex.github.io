@@ -1,0 +1,13 @@
+{
+  "id": 4532,
+  "name": "GICON PUMPS AND EQUIPMENT",
+  "slug": "gicon-pumps-and-equipment",
+  "logo": "logos/gicon-pumps-and-equipment.svg",
+  "models": [
+    {
+      "id": 9628,
+      "name": "Gicon Pumps and Equipment Inc.",
+      "slug": "gicon-pumps-and-equipment-inc"
+    }
+  ]
+}

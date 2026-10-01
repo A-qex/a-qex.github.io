@@ -1,0 +1,13 @@
+{
+  "id": 5450,
+  "name": "GLOBAL POWER COMPONENTS",
+  "slug": "global-power-components",
+  "logo": "logos/global-power-components.svg",
+  "models": [
+    {
+      "id": 14177,
+      "name": "Global Power Components",
+      "slug": "global-power-components"
+    }
+  ]
+}

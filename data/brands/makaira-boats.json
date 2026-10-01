@@ -1,0 +1,13 @@
+{
+  "id": 13994,
+  "name": "MAKAIRA BOATS",
+  "slug": "makaira-boats",
+  "logo": "logos/makaira-boats.svg",
+  "models": [
+    {
+      "id": 37486,
+      "name": "Makaira Boats",
+      "slug": "makaira-boats"
+    }
+  ]
+}

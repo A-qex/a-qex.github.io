@@ -1,0 +1,323 @@
+{
+  "id": 6176,
+  "name": "MITCHELL INDUSTRIES INC",
+  "slug": "mitchell-industries-inc",
+  "logo": "logos/mitchell-industries-inc.svg",
+  "models": [
+    {
+      "id": 16330,
+      "name": "M144",
+      "slug": "m144"
+    },
+    {
+      "id": 16332,
+      "name": "MT1720",
+      "slug": "mt1720"
+    },
+    {
+      "id": 16333,
+      "name": "M147",
+      "slug": "m147"
+    },
+    {
+      "id": 16334,
+      "name": "MT158",
+      "slug": "mt158"
+    },
+    {
+      "id": 16335,
+      "name": "MTV1720",
+      "slug": "mtv1720"
+    },
+    {
+      "id": 16336,
+      "name": "MT1728",
+      "slug": "mt1728"
+    },
+    {
+      "id": 16337,
+      "name": "MT1512",
+      "slug": "mt1512"
+    },
+    {
+      "id": 16338,
+      "name": "MTV1728",
+      "slug": "mtv1728"
+    },
+    {
+      "id": 16339,
+      "name": "MT169",
+      "slug": "mt169"
+    },
+    {
+      "id": 16340,
+      "name": "MT1612",
+      "slug": "mt1612"
+    },
+    {
+      "id": 16341,
+      "name": "MTV1733T",
+      "slug": "mtv1733t"
+    },
+    {
+      "id": 16342,
+      "name": "MT1920",
+      "slug": "mt1920"
+    },
+    {
+      "id": 16343,
+      "name": "MTV1612",
+      "slug": "mtv1612"
+    },
+    {
+      "id": 16344,
+      "name": "MT1616",
+      "slug": "mt1616"
+    },
+    {
+      "id": 16346,
+      "name": "MT1712",
+      "slug": "mt1712"
+    },
+    {
+      "id": 16347,
+      "name": "MTV1712",
+      "slug": "mtv1712"
+    },
+    {
+      "id": 16348,
+      "name": "MT1716",
+      "slug": "mt1716"
+    },
+    {
+      "id": 16349,
+      "name": "MTV1716",
+      "slug": "mtv1716"
+    },
+    {
+      "id": 16350,
+      "name": "MTV1920",
+      "slug": "mtv1920"
+    },
+    {
+      "id": 16351,
+      "name": "MT1928",
+      "slug": "mt1928"
+    },
+    {
+      "id": 16352,
+      "name": "MTV1928",
+      "slug": "mtv1928"
+    },
+    {
+      "id": 16353,
+      "name": "MT2028",
+      "slug": "mt2028"
+    },
+    {
+      "id": 16354,
+      "name": "MTV2028",
+      "slug": "mtv2028"
+    },
+    {
+      "id": 16355,
+      "name": "MT2042T",
+      "slug": "mt2042t"
+    },
+    {
+      "id": 16357,
+      "name": "MTV2042T",
+      "slug": "mtv2042t"
+    },
+    {
+      "id": 16359,
+      "name": "MTV2245T",
+      "slug": "mtv2245t"
+    },
+    {
+      "id": 16360,
+      "name": "MTV2455T",
+      "slug": "mtv2455t"
+    },
+    {
+      "id": 16361,
+      "name": "MTV2555T",
+      "slug": "mtv2555t"
+    },
+    {
+      "id": 16362,
+      "name": "MTV2665T",
+      "slug": "mtv2665t"
+    },
+    {
+      "id": 16363,
+      "name": "MTV2890TA",
+      "slug": "mtv2890ta"
+    },
+    {
+      "id": 16364,
+      "name": "MTV3090TA",
+      "slug": "mtv3090ta"
+    },
+    {
+      "id": 16365,
+      "name": "152061DO",
+      "slug": "152061do"
+    },
+    {
+      "id": 16366,
+      "name": "152761DO",
+      "slug": "152761do"
+    },
+    {
+      "id": 16367,
+      "name": "152066DO",
+      "slug": "152066do"
+    },
+    {
+      "id": 16368,
+      "name": "152766DO",
+      "slug": "152766do"
+    },
+    {
+      "id": 16369,
+      "name": "152071DO",
+      "slug": "152071do"
+    },
+    {
+      "id": 16370,
+      "name": "152776DO",
+      "slug": "152776do"
+    },
+    {
+      "id": 16371,
+      "name": "152076DO",
+      "slug": "152076do"
+    },
+    {
+      "id": 16372,
+      "name": "172071DO",
+      "slug": "172071do"
+    },
+    {
+      "id": 16373,
+      "name": "172771DO",
+      "slug": "172771do"
+    },
+    {
+      "id": 16374,
+      "name": "174276TDO",
+      "slug": "174276tdo"
+    },
+    {
+      "id": 16375,
+      "name": "202776DO",
+      "slug": "202776do"
+    },
+    {
+      "id": 16376,
+      "name": "204276TDO",
+      "slug": "204276tdo"
+    },
+    {
+      "id": 16377,
+      "name": "224276TDO",
+      "slug": "224276tdo"
+    },
+    {
+      "id": 16378,
+      "name": "E161246DO",
+      "slug": "e161246do"
+    },
+    {
+      "id": 16379,
+      "name": "E161546DO",
+      "slug": "e161546do"
+    },
+    {
+      "id": 16380,
+      "name": "E161254DO",
+      "slug": "e161254do"
+    },
+    {
+      "id": 16381,
+      "name": "E161554DO",
+      "slug": "e161554do"
+    },
+    {
+      "id": 16382,
+      "name": "E161262DO",
+      "slug": "e161262do"
+    },
+    {
+      "id": 16383,
+      "name": "E161562DO",
+      "slug": "e161562do"
+    },
+    {
+      "id": 16384,
+      "name": "E161266DO",
+      "slug": "e161266do"
+    },
+    {
+      "id": 16385,
+      "name": "E161566DO",
+      "slug": "e161566do"
+    },
+    {
+      "id": 16386,
+      "name": "EV161262DO",
+      "slug": "ev161262do"
+    },
+    {
+      "id": 16387,
+      "name": "EV161562DO",
+      "slug": "ev161562do"
+    },
+    {
+      "id": 16388,
+      "name": "EV161266DO",
+      "slug": "ev161266do"
+    },
+    {
+      "id": 16389,
+      "name": "EV161666DO",
+      "slug": "ev161666do"
+    },
+    {
+      "id": 16390,
+      "name": "SC-187",
+      "slug": "sc-187"
+    },
+    {
+      "id": 16391,
+      "name": "SC-1810",
+      "slug": "sc-1810"
+    },
+    {
+      "id": 16392,
+      "name": "PT-20",
+      "slug": "pt-20"
+    },
+    {
+      "id": 16393,
+      "name": "PTT-24",
+      "slug": "ptt-24"
+    },
+    {
+      "id": 16394,
+      "name": "PTT-28",
+      "slug": "ptt-28"
+    },
+    {
+      "id": 16395,
+      "name": "172076DO",
+      "slug": "172076do"
+    },
+    {
+      "id": 16396,
+      "name": "172776DO",
+      "slug": "172776do"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4635,
+  "name": "KUSTOM KARZ",
+  "slug": "kustom-karz",
+  "logo": "logos/kustom-karz.svg",
+  "models": [
+    {
+      "id": 37859,
+      "name": "Kustom Karz",
+      "slug": "kustom-karz"
+    }
+  ]
+}

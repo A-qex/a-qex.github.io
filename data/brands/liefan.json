@@ -1,0 +1,143 @@
+{
+  "id": 10903,
+  "name": "LIEFAN",
+  "slug": "liefan",
+  "logo": "logos/liefan.svg",
+  "models": [
+    {
+      "id": 28517,
+      "name": "LF",
+      "slug": "lf"
+    },
+    {
+      "id": 28543,
+      "name": "JIGGER",
+      "slug": "jigger"
+    },
+    {
+      "id": 28544,
+      "name": "COCO",
+      "slug": "coco"
+    },
+    {
+      "id": 28545,
+      "name": "ROSSI",
+      "slug": "rossi"
+    },
+    {
+      "id": 28546,
+      "name": "DELIVERY",
+      "slug": "delivery"
+    },
+    {
+      "id": 28547,
+      "name": "YESTERDAY",
+      "slug": "yesterday"
+    },
+    {
+      "id": 28548,
+      "name": "ROMA",
+      "slug": "roma"
+    },
+    {
+      "id": 28549,
+      "name": "G1",
+      "slug": "g1"
+    },
+    {
+      "id": 28550,
+      "name": "CROSS",
+      "slug": "cross"
+    },
+    {
+      "id": 28551,
+      "name": "F1",
+      "slug": "f1"
+    },
+    {
+      "id": 28552,
+      "name": "H2",
+      "slug": "h2"
+    },
+    {
+      "id": 28553,
+      "name": "WARRIOR",
+      "slug": "warrior"
+    },
+    {
+      "id": 28554,
+      "name": "FLASH",
+      "slug": "flash"
+    },
+    {
+      "id": 28555,
+      "name": "SUNNY",
+      "slug": "sunny"
+    },
+    {
+      "id": 28556,
+      "name": "CLASSIC",
+      "slug": "classic"
+    },
+    {
+      "id": 28557,
+      "name": "RCT",
+      "slug": "rct"
+    },
+    {
+      "id": 28558,
+      "name": "AL",
+      "slug": "al"
+    },
+    {
+      "id": 28559,
+      "name": "GTR1",
+      "slug": "gtr1"
+    },
+    {
+      "id": 28560,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 28561,
+      "name": "HORIC",
+      "slug": "horic"
+    },
+    {
+      "id": 28562,
+      "name": "GT1",
+      "slug": "gt1"
+    },
+    {
+      "id": 28563,
+      "name": "EFSANE",
+      "slug": "efsane"
+    },
+    {
+      "id": 28564,
+      "name": "M16",
+      "slug": "m16"
+    },
+    {
+      "id": 28565,
+      "name": "ADVENTURE",
+      "slug": "adventure"
+    },
+    {
+      "id": 28566,
+      "name": "SABER",
+      "slug": "saber"
+    },
+    {
+      "id": 28567,
+      "name": "GT2",
+      "slug": "gt2"
+    },
+    {
+      "id": 28568,
+      "name": "T9",
+      "slug": "t9"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2355,
+  "name": "METAL CRAFT MANUFACTURING",
+  "slug": "metal-craft-manufacturing",
+  "logo": "logos/metal-craft-manufacturing.svg",
+  "models": [
+    {
+      "id": 6131,
+      "name": "Metal Craft Manufacturing LLC",
+      "slug": "metal-craft-manufacturing-llc"
+    }
+  ]
+}

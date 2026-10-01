@@ -1,0 +1,78 @@
+{
+  "id": 11971,
+  "name": "GSL",
+  "slug": "gsl",
+  "logo": "logos/gsl.svg",
+  "models": [
+    {
+      "id": 30924,
+      "name": "275RLS",
+      "slug": "275rls"
+    },
+    {
+      "id": 30925,
+      "name": "290RLS",
+      "slug": "290rls"
+    },
+    {
+      "id": 30926,
+      "name": "296BHS",
+      "slug": "296bhs"
+    },
+    {
+      "id": 30927,
+      "name": "321BHS",
+      "slug": "321bhs"
+    },
+    {
+      "id": 30953,
+      "name": "264RLS",
+      "slug": "264rls"
+    },
+    {
+      "id": 30954,
+      "name": "354MBH",
+      "slug": "354mbh"
+    },
+    {
+      "id": 30955,
+      "name": "364BHS",
+      "slug": "364bhs"
+    },
+    {
+      "id": 30956,
+      "name": "234RLS",
+      "slug": "234rls"
+    },
+    {
+      "id": 30957,
+      "name": "304BHS",
+      "slug": "304bhs"
+    },
+    {
+      "id": 30958,
+      "name": "274BHS",
+      "slug": "274bhs"
+    },
+    {
+      "id": 30959,
+      "name": "244BHS",
+      "slug": "244bhs"
+    },
+    {
+      "id": 33991,
+      "name": "396BHS",
+      "slug": "396bhs"
+    },
+    {
+      "id": 33992,
+      "name": "377FBH",
+      "slug": "377fbh"
+    },
+    {
+      "id": 33993,
+      "name": "255RLK",
+      "slug": "255rlk"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4736,
+  "name": "MODERN METALWORX",
+  "slug": "modern-metalworx",
+  "logo": "logos/modern-metalworx.svg",
+  "models": [
+    {
+      "id": 9994,
+      "name": "Modern Metalworx, LLC",
+      "slug": "modern-metalworx-llc"
+    }
+  ]
+}

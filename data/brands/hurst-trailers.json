@@ -1,0 +1,13 @@
+{
+  "id": 8837,
+  "name": "HURST TRAILERS",
+  "slug": "hurst-trailers",
+  "logo": "logos/hurst-trailers.svg",
+  "models": [
+    {
+      "id": 22939,
+      "name": "Hurst Trailers",
+      "slug": "hurst-trailers"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 6491,
+  "name": "H&H",
+  "slug": "h-h",
+  "logo": "logos/h-h.svg",
+  "models": [
+    {
+      "id": 14304,
+      "name": "H&H Custom Solutlons",
+      "slug": "h-h-custom-solutlons"
+    },
+    {
+      "id": 17237,
+      "name": "H&H Trailer Co",
+      "slug": "h-h-trailer-co"
+    },
+    {
+      "id": 17805,
+      "name": "H&H",
+      "slug": "h-h"
+    },
+    {
+      "id": 23549,
+      "name": "H&H Manufacturing",
+      "slug": "h-h-manufacturing"
+    },
+    {
+      "id": 24152,
+      "name": "H&H Farm Machine Co., Inc.",
+      "slug": "h-h-farm-machine-co-inc"
+    }
+  ]
+}

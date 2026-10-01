@@ -1,0 +1,13 @@
+{
+  "id": 11882,
+  "name": "HUNTER TRAILERS",
+  "slug": "hunter-trailers",
+  "logo": "logos/hunter-trailers.svg",
+  "models": [
+    {
+      "id": 30652,
+      "name": "HUNTER TRAILERS",
+      "slug": "hunter-trailers"
+    }
+  ]
+}

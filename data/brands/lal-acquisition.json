@@ -1,0 +1,13 @@
+{
+  "id": 4707,
+  "name": "LAL ACQUISITION",
+  "slug": "lal-acquisition",
+  "logo": "logos/lal-acquisition.svg",
+  "models": [
+    {
+      "id": 9966,
+      "name": "LAL Acquisition, Inc.",
+      "slug": "lal-acquisition-inc"
+    }
+  ]
+}

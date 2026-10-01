@@ -1,0 +1,13 @@
+{
+  "id": 4040,
+  "name": "GATEWAY MATERIALS",
+  "slug": "gateway-materials",
+  "logo": "logos/gateway-materials.svg",
+  "models": [
+    {
+      "id": 8710,
+      "name": "Gateway Materials, Inc.",
+      "slug": "gateway-materials-inc"
+    }
+  ]
+}

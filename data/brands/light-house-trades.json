@@ -1,0 +1,13 @@
+{
+  "id": 9480,
+  "name": "LIGHT HOUSE TRADES",
+  "slug": "light-house-trades",
+  "logo": "logos/light-house-trades.svg",
+  "models": [
+    {
+      "id": 23744,
+      "name": "Light House Trades",
+      "slug": "light-house-trades"
+    }
+  ]
+}

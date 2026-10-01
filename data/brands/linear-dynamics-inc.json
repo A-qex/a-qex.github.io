@@ -1,0 +1,13 @@
+{
+  "id": 6234,
+  "name": "LINEAR DYNAMICS INC",
+  "slug": "linear-dynamics-inc",
+  "logo": "logos/linear-dynamics-inc.svg",
+  "models": [
+    {
+      "id": 17301,
+      "name": "LINEAR DYNAMICS",
+      "slug": "linear-dynamics"
+    }
+  ]
+}

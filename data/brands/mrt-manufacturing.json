@@ -1,0 +1,13 @@
+{
+  "id": 2915,
+  "name": "MRT MANUFACTURING",
+  "slug": "mrt-manufacturing",
+  "logo": "logos/mrt-manufacturing.svg",
+  "models": [
+    {
+      "id": 6868,
+      "name": "MRT Manufacturing",
+      "slug": "mrt-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 12195,
+  "name": "GEELY GROUP ZHEJIANG MOTORCYCLE CO LTD",
+  "slug": "geely-group-zhejiang-motorcycle-co-ltd",
+  "logo": "logos/geely-group-zhejiang-motorcycle-co-ltd.svg",
+  "models": [
+    {
+      "id": 31751,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31756,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31761,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31766,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    },
+    {
+      "id": 31771,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    }
+  ]
+}

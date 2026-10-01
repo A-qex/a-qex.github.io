@@ -1,0 +1,13 @@
+{
+  "id": 12243,
+  "name": "LOX",
+  "slug": "lox",
+  "logo": "logos/lox.svg",
+  "models": [
+    {
+      "id": 31924,
+      "name": "Lox",
+      "slug": "lox"
+    }
+  ]
+}

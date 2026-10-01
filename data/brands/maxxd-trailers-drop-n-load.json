@@ -1,0 +1,13 @@
+{
+  "id": 6400,
+  "name": "MAXXD TRAILERS DROP-N-LOAD",
+  "slug": "maxxd-trailers-drop-n-load",
+  "logo": "logos/maxxd-trailers-drop-n-load.svg",
+  "models": [
+    {
+      "id": 17648,
+      "name": "MAXXD Trailers DROP-N-LOAD",
+      "slug": "maxxd-trailers-drop-n-load"
+    }
+  ]
+}

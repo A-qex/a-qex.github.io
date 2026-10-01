@@ -1,0 +1,18 @@
+{
+  "id": 9896,
+  "name": "MIRAGE",
+  "slug": "mirage",
+  "logo": "logos/mirage.svg",
+  "models": [
+    {
+      "id": 9049,
+      "name": "Mirage Trailers",
+      "slug": "mirage-trailers"
+    },
+    {
+      "id": 25448,
+      "name": "Mirage",
+      "slug": "mirage"
+    }
+  ]
+}

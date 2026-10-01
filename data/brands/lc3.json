@@ -1,0 +1,13 @@
+{
+  "id": 2275,
+  "name": "LC3",
+  "slug": "lc3",
+  "logo": "logos/lc3.svg",
+  "models": [
+    {
+      "id": 6087,
+      "name": "LC3",
+      "slug": "lc3"
+    }
+  ]
+}

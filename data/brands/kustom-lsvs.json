@@ -1,0 +1,13 @@
+{
+  "id": 5565,
+  "name": "KUSTOM LSVS",
+  "slug": "kustom-lsvs",
+  "logo": "logos/kustom-lsvs.svg",
+  "models": [
+    {
+      "id": 14370,
+      "name": "Kustom LSVs",
+      "slug": "kustom-lsvs"
+    }
+  ]
+}

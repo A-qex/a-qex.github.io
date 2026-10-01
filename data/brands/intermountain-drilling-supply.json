@@ -1,0 +1,13 @@
+{
+  "id": 9722,
+  "name": "INTERMOUNTAIN DRILLING SUPPLY",
+  "slug": "intermountain-drilling-supply",
+  "logo": "logos/intermountain-drilling-supply.svg",
+  "models": [
+    {
+      "id": 24893,
+      "name": "Intermountain Drilling Supply",
+      "slug": "intermountain-drilling-supply"
+    }
+  ]
+}

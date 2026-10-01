@@ -1,0 +1,13 @@
+{
+  "id": 2957,
+  "name": "MULTIQUIP",
+  "slug": "multiquip",
+  "logo": "logos/multiquip.svg",
+  "models": [
+    {
+      "id": 6921,
+      "name": "Multiquip",
+      "slug": "multiquip"
+    }
+  ]
+}

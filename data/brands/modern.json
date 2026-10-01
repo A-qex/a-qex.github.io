@@ -1,0 +1,188 @@
+{
+  "id": 5853,
+  "name": "MODERN",
+  "slug": "modern",
+  "logo": "logos/modern.svg",
+  "models": [
+    {
+      "id": 9994,
+      "name": "Modern Metalworx, LLC",
+      "slug": "modern-metalworx-llc"
+    },
+    {
+      "id": 15284,
+      "name": "Modern, Inc Trailer",
+      "slug": "modern-inc-trailer"
+    },
+    {
+      "id": 30474,
+      "name": "MODERN BUGGY",
+      "slug": "modern-buggy"
+    },
+    {
+      "id": 34347,
+      "name": "RZ",
+      "slug": "rz"
+    },
+    {
+      "id": 34354,
+      "name": "JL",
+      "slug": "jl"
+    },
+    {
+      "id": 34361,
+      "name": "HY",
+      "slug": "hy"
+    },
+    {
+      "id": 34368,
+      "name": "R1M",
+      "slug": "r1m"
+    },
+    {
+      "id": 34375,
+      "name": "BM",
+      "slug": "bm"
+    },
+    {
+      "id": 34382,
+      "name": "V8",
+      "slug": "v8"
+    },
+    {
+      "id": 34389,
+      "name": "SJ",
+      "slug": "sj"
+    },
+    {
+      "id": 34396,
+      "name": "MY",
+      "slug": "my"
+    },
+    {
+      "id": 34403,
+      "name": "JF",
+      "slug": "jf"
+    },
+    {
+      "id": 34410,
+      "name": "N19",
+      "slug": "n19"
+    },
+    {
+      "id": 34417,
+      "name": "T5",
+      "slug": "t5"
+    },
+    {
+      "id": 34424,
+      "name": "T8",
+      "slug": "t8"
+    },
+    {
+      "id": 34431,
+      "name": "T9",
+      "slug": "t9"
+    },
+    {
+      "id": 34438,
+      "name": "TG",
+      "slug": "tg"
+    },
+    {
+      "id": 34445,
+      "name": "ZP",
+      "slug": "zp"
+    },
+    {
+      "id": 34452,
+      "name": "GH",
+      "slug": "gh"
+    },
+    {
+      "id": 34459,
+      "name": "SD",
+      "slug": "sd"
+    },
+    {
+      "id": 34466,
+      "name": "QG",
+      "slug": "qg"
+    },
+    {
+      "id": 34473,
+      "name": "YN",
+      "slug": "yn"
+    },
+    {
+      "id": 34480,
+      "name": "CG",
+      "slug": "cg"
+    },
+    {
+      "id": 34487,
+      "name": "LX",
+      "slug": "lx"
+    },
+    {
+      "id": 34494,
+      "name": "RSZ",
+      "slug": "rsz"
+    },
+    {
+      "id": 34501,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 34508,
+      "name": "ADV",
+      "slug": "adv"
+    },
+    {
+      "id": 34515,
+      "name": "TZ",
+      "slug": "tz"
+    },
+    {
+      "id": 34522,
+      "name": "LH",
+      "slug": "lh"
+    },
+    {
+      "id": 34529,
+      "name": "TTX",
+      "slug": "ttx"
+    },
+    {
+      "id": 34536,
+      "name": "TK",
+      "slug": "tk"
+    },
+    {
+      "id": 34543,
+      "name": "JCH",
+      "slug": "jch"
+    },
+    {
+      "id": 34550,
+      "name": "V11",
+      "slug": "v11"
+    },
+    {
+      "id": 34557,
+      "name": "WLA",
+      "slug": "wla"
+    },
+    {
+      "id": 34564,
+      "name": "SH",
+      "slug": "sh"
+    },
+    {
+      "id": 34571,
+      "name": "M1",
+      "slug": "m1"
+    }
+  ]
+}

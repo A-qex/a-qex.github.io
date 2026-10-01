@@ -1,0 +1,13 @@
+{
+  "id": 2614,
+  "name": "MOHAWK VALLEY WELDING & STAINLESS STEEL",
+  "slug": "mohawk-valley-welding-stainless-steel",
+  "logo": "logos/mohawk-valley-welding-stainless-steel.svg",
+  "models": [
+    {
+      "id": 6587,
+      "name": "Mohawk Valley Welding & Stainless Steel",
+      "slug": "mohawk-valley-welding-stainless-steel"
+    }
+  ]
+}

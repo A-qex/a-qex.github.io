@@ -1,0 +1,13 @@
+{
+  "id": 4729,
+  "name": "J BOND & SONS",
+  "slug": "j-bond-sons",
+  "logo": "logos/j-bond-sons.svg",
+  "models": [
+    {
+      "id": 9988,
+      "name": "J Bond & Sons",
+      "slug": "j-bond-sons"
+    }
+  ]
+}

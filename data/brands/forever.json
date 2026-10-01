@@ -1,0 +1,18 @@
+{
+  "id": 10092,
+  "name": "FOREVER",
+  "slug": "forever",
+  "logo": "logos/forever.svg",
+  "models": [
+    {
+      "id": 10575,
+      "name": "Forever Concession Trailers LLC",
+      "slug": "forever-concession-trailers-llc"
+    },
+    {
+      "id": 26046,
+      "name": "Forever",
+      "slug": "forever"
+    }
+  ]
+}

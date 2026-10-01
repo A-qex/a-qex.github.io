@@ -1,0 +1,58 @@
+{
+  "id": 2245,
+  "name": "LUOYANG NORTHERN",
+  "slug": "luoyang-northern",
+  "logo": "logos/luoyang-northern.svg",
+  "models": [
+    {
+      "id": 6041,
+      "name": "Luoyang Northern",
+      "slug": "luoyang-northern"
+    },
+    {
+      "id": 17307,
+      "name": "EE01",
+      "slug": "ee01"
+    },
+    {
+      "id": 17308,
+      "name": "EE02",
+      "slug": "ee02"
+    },
+    {
+      "id": 17309,
+      "name": "EE03",
+      "slug": "ee03"
+    },
+    {
+      "id": 17310,
+      "name": "EE04",
+      "slug": "ee04"
+    },
+    {
+      "id": 17311,
+      "name": "EE05",
+      "slug": "ee05"
+    },
+    {
+      "id": 17312,
+      "name": "EE06",
+      "slug": "ee06"
+    },
+    {
+      "id": 17313,
+      "name": "EE07",
+      "slug": "ee07"
+    },
+    {
+      "id": 17314,
+      "name": "EE08",
+      "slug": "ee08"
+    },
+    {
+      "id": 17315,
+      "name": "EE09",
+      "slug": "ee09"
+    }
+  ]
+}

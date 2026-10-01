@@ -1,0 +1,13 @@
+{
+  "id": 8085,
+  "name": "GRIZZLY CYCLE WORKS",
+  "slug": "grizzly-cycle-works",
+  "logo": "logos/grizzly-cycle-works.svg",
+  "models": [
+    {
+      "id": 21562,
+      "name": "Grizzly Cycle Works",
+      "slug": "grizzly-cycle-works"
+    }
+  ]
+}

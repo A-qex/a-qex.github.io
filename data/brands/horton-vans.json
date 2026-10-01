@@ -1,0 +1,13 @@
+{
+  "id": 4166,
+  "name": "HORTON VANS",
+  "slug": "horton-vans",
+  "logo": "logos/horton-vans.svg",
+  "models": [
+    {
+      "id": 8925,
+      "name": "Horton Vans",
+      "slug": "horton-vans"
+    }
+  ]
+}

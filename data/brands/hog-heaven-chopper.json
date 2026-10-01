@@ -1,0 +1,13 @@
+{
+  "id": 5586,
+  "name": "HOG HEAVEN CHOPPER",
+  "slug": "hog-heaven-chopper",
+  "logo": "logos/hog-heaven-chopper.svg",
+  "models": [
+    {
+      "id": 14478,
+      "name": "Hog Heaven",
+      "slug": "hog-heaven"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2246,
+  "name": "LUTTRELL WELDING",
+  "slug": "luttrell-welding",
+  "logo": "logos/luttrell-welding.svg",
+  "models": [
+    {
+      "id": 6042,
+      "name": "Luttrell Welding",
+      "slug": "luttrell-welding"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2333,
+  "name": "HEAT'S ON WELDING & FABRICATION",
+  "slug": "heat-s-on-welding-fabrication",
+  "logo": "logos/heat-s-on-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 6099,
+      "name": "Heat's on Welding & Fabrication",
+      "slug": "heat-s-on-welding-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 10331,
+  "name": "GLOBAL ENVIRONMENTAL PRODUCTS INC",
+  "slug": "global-environmental-products-inc",
+  "logo": "logos/global-environmental-products-inc.svg",
+  "models": [
+    {
+      "id": 27313,
+      "name": "Global M3",
+      "slug": "global-m3"
+    },
+    {
+      "id": 27314,
+      "name": "Global M4",
+      "slug": "global-m4"
+    },
+    {
+      "id": 27315,
+      "name": "Global HSD",
+      "slug": "global-hsd"
+    },
+    {
+      "id": 27316,
+      "name": "Global R4",
+      "slug": "global-r4"
+    },
+    {
+      "id": 27317,
+      "name": "Global R3",
+      "slug": "global-r3"
+    },
+    {
+      "id": 27318,
+      "name": "Global M4 NYC",
+      "slug": "global-m4-nyc"
+    },
+    {
+      "id": 27343,
+      "name": "Global",
+      "slug": "global"
+    }
+  ]
+}

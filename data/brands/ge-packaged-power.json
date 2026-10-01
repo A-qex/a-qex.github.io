@@ -1,0 +1,23 @@
+{
+  "id": 1226,
+  "name": "GE PACKAGED POWER",
+  "slug": "ge-packaged-power",
+  "logo": "logos/ge-packaged-power.svg",
+  "models": [
+    {
+      "id": 4545,
+      "name": "Gen VI",
+      "slug": "gen-vi"
+    },
+    {
+      "id": 4546,
+      "name": "Gen VII",
+      "slug": "gen-vii"
+    },
+    {
+      "id": 4547,
+      "name": "Gen VIII",
+      "slug": "gen-viii"
+    }
+  ]
+}

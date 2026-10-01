@@ -1,0 +1,13 @@
+{
+  "id": 9252,
+  "name": "LOEFFLER FILTRATION GROUP",
+  "slug": "loeffler-filtration-group",
+  "logo": "logos/loeffler-filtration-group.svg",
+  "models": [
+    {
+      "id": 23488,
+      "name": "Loeffler Filtration Group",
+      "slug": "loeffler-filtration-group"
+    }
+  ]
+}

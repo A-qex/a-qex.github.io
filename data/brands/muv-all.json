@@ -1,0 +1,13 @@
+{
+  "id": 4795,
+  "name": "MUV-ALL",
+  "slug": "muv-all",
+  "logo": "logos/muv-all.svg",
+  "models": [
+    {
+      "id": 10576,
+      "name": "Muv-All",
+      "slug": "muv-all"
+    }
+  ]
+}

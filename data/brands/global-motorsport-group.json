@@ -1,0 +1,68 @@
+{
+  "id": 2906,
+  "name": "GLOBAL MOTORSPORT GROUP",
+  "slug": "global-motorsport-group",
+  "logo": "logos/global-motorsport-group.svg",
+  "models": [
+    {
+      "id": 6858,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 19878,
+      "name": "El Dorado Classic",
+      "slug": "el-dorado-classic"
+    },
+    {
+      "id": 19879,
+      "name": "Doss Rocket",
+      "slug": "doss-rocket"
+    },
+    {
+      "id": 19880,
+      "name": "El Dorado",
+      "slug": "el-dorado"
+    },
+    {
+      "id": 19881,
+      "name": "Goliath",
+      "slug": "goliath"
+    },
+    {
+      "id": 19882,
+      "name": "Hard Core II",
+      "slug": "hard-core-ii"
+    },
+    {
+      "id": 19883,
+      "name": "Nemesis",
+      "slug": "nemesis"
+    },
+    {
+      "id": 19884,
+      "name": "Outlaw",
+      "slug": "outlaw"
+    },
+    {
+      "id": 19885,
+      "name": "Venom ProStreet",
+      "slug": "venom-prostreet"
+    },
+    {
+      "id": 19886,
+      "name": "300 Right Side Drive",
+      "slug": "300-right-side-drive"
+    },
+    {
+      "id": 19887,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 19888,
+      "name": "Venom Chopper",
+      "slug": "venom-chopper"
+    }
+  ]
+}

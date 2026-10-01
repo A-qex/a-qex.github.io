@@ -1,0 +1,28 @@
+{
+  "id": 5791,
+  "name": "HIGHLAND",
+  "slug": "highland",
+  "logo": "logos/highland.svg",
+  "models": [
+    {
+      "id": 6316,
+      "name": "Highland Manufacturing, LLC.",
+      "slug": "highland-manufacturing-llc"
+    },
+    {
+      "id": 15169,
+      "name": "Highland Long Haul Trailer",
+      "slug": "highland-long-haul-trailer"
+    },
+    {
+      "id": 22264,
+      "name": "Highlander Park Homes",
+      "slug": "highlander-park-homes"
+    },
+    {
+      "id": 29042,
+      "name": "Highland Ridge",
+      "slug": "highland-ridge"
+    }
+  ]
+}

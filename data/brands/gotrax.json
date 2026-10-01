@@ -1,0 +1,18 @@
+{
+  "id": 12768,
+  "name": "GOTRAX",
+  "slug": "gotrax",
+  "logo": "logos/gotrax.svg",
+  "models": [
+    {
+      "id": 32505,
+      "name": "RIFT",
+      "slug": "rift"
+    },
+    {
+      "id": 33608,
+      "name": "DX1",
+      "slug": "dx1"
+    }
+  ]
+}

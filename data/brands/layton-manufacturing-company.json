@@ -1,0 +1,13 @@
+{
+  "id": 8975,
+  "name": "LAYTON MANUFACTURING COMPANY",
+  "slug": "layton-manufacturing-company",
+  "logo": "logos/layton-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 23102,
+      "name": "Layton Manufacturing Company",
+      "slug": "layton-manufacturing-company"
+    }
+  ]
+}

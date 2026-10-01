@@ -1,0 +1,13 @@
+{
+  "id": 1702,
+  "name": "HYPER PRODUCTS",
+  "slug": "hyper-products",
+  "logo": "logos/hyper-products.svg",
+  "models": [
+    {
+      "id": 5714,
+      "name": "Hyper Products",
+      "slug": "hyper-products"
+    }
+  ]
+}

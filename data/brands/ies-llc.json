@@ -1,0 +1,78 @@
+{
+  "id": 11299,
+  "name": "IES, LLC",
+  "slug": "ies-llc",
+  "logo": "logos/ies-llc.svg",
+  "models": [
+    {
+      "id": 6707,
+      "name": "SANTIAGO CHOPPER SPECIALTIES, LLC",
+      "slug": "santiago-chopper-specialties-llc"
+    },
+    {
+      "id": 6796,
+      "name": "South East Industries, LLC",
+      "slug": "south-east-industries-llc"
+    },
+    {
+      "id": 9188,
+      "name": "Sharp Companies, LLC dba Stumphouse Scoots",
+      "slug": "sharp-companies-llc-dba-stumphouse-scoots"
+    },
+    {
+      "id": 12907,
+      "name": "Coachcraft Technologies, LLC",
+      "slug": "coachcraft-technologies-llc"
+    },
+    {
+      "id": 17896,
+      "name": "BERLON INDUSTRIES, LLC",
+      "slug": "berlon-industries-llc"
+    },
+    {
+      "id": 20283,
+      "name": "TM Industries, LLC",
+      "slug": "tm-industries-llc"
+    },
+    {
+      "id": 20756,
+      "name": "Bentley Industries, LLC",
+      "slug": "bentley-industries-llc"
+    },
+    {
+      "id": 21921,
+      "name": "Kendon Industries, LLC",
+      "slug": "kendon-industries-llc"
+    },
+    {
+      "id": 21948,
+      "name": "P C Industries, LLC",
+      "slug": "p-c-industries-llc"
+    },
+    {
+      "id": 26250,
+      "name": "Fabbro Industries, LLC",
+      "slug": "fabbro-industries-llc"
+    },
+    {
+      "id": 28323,
+      "name": "HIKER INDUSTRIES, LLC",
+      "slug": "hiker-industries-llc"
+    },
+    {
+      "id": 29348,
+      "name": "IES, LLC",
+      "slug": "ies-llc"
+    },
+    {
+      "id": 30705,
+      "name": "OPTIMUS INDUSTRIES, LLC",
+      "slug": "optimus-industries-llc"
+    },
+    {
+      "id": 35666,
+      "name": "Windstrong",
+      "slug": "windstrong"
+    }
+  ]
+}

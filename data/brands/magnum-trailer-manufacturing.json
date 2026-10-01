@@ -1,0 +1,13 @@
+{
+  "id": 5600,
+  "name": "MAGNUM TRAILER MANUFACTURING",
+  "slug": "magnum-trailer-manufacturing",
+  "logo": "logos/magnum-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 14516,
+      "name": "Magnum Trailer Manufacturing",
+      "slug": "magnum-trailer-manufacturing"
+    }
+  ]
+}

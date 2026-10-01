@@ -1,0 +1,13 @@
+{
+  "id": 7614,
+  "name": "GEORGIA WHOLESALE TRAILERS",
+  "slug": "georgia-wholesale-trailers",
+  "logo": "logos/georgia-wholesale-trailers.svg",
+  "models": [
+    {
+      "id": 20554,
+      "name": "Georgia Wholesale Trailers",
+      "slug": "georgia-wholesale-trailers"
+    }
+  ]
+}

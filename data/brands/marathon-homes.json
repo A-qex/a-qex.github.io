@@ -1,0 +1,13 @@
+{
+  "id": 13535,
+  "name": "MARATHON HOMES",
+  "slug": "marathon-homes",
+  "logo": "logos/marathon-homes.svg",
+  "models": [
+    {
+      "id": 36058,
+      "name": "Park Model",
+      "slug": "park-model"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4003,
+  "name": "ITI TRAILERS AND TRUCK BODIES",
+  "slug": "iti-trailers-and-truck-bodies",
+  "logo": "logos/iti-trailers-and-truck-bodies.svg",
+  "models": [
+    {
+      "id": 8660,
+      "name": "ITI TRAILERS AND TRUCK BODIES",
+      "slug": "iti-trailers-and-truck-bodies"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5062,
+  "name": "KENT TRAILERS",
+  "slug": "kent-trailers",
+  "logo": "logos/kent-trailers.svg",
+  "models": [
+    {
+      "id": 12454,
+      "name": "Kent Trailers",
+      "slug": "kent-trailers"
+    }
+  ]
+}

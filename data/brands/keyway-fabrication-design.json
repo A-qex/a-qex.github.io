@@ -1,0 +1,13 @@
+{
+  "id": 7104,
+  "name": "KEYWAY FABRICATION & DESIGN",
+  "slug": "keyway-fabrication-design",
+  "logo": "logos/keyway-fabrication-design.svg",
+  "models": [
+    {
+      "id": 18935,
+      "name": "Keyway Fabrication & Design",
+      "slug": "keyway-fabrication-design"
+    }
+  ]
+}

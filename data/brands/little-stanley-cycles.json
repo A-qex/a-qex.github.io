@@ -1,0 +1,13 @@
+{
+  "id": 5025,
+  "name": "LITTLE STANLEY CYCLES",
+  "slug": "little-stanley-cycles",
+  "logo": "logos/little-stanley-cycles.svg",
+  "models": [
+    {
+      "id": 12303,
+      "name": "Little Stanley Cycles",
+      "slug": "little-stanley-cycles"
+    }
+  ]
+}

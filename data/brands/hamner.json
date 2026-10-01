@@ -1,0 +1,13 @@
+{
+  "id": 5718,
+  "name": "HAMNER",
+  "slug": "hamner",
+  "logo": "logos/hamner.svg",
+  "models": [
+    {
+      "id": 14940,
+      "name": "Hamner Trailer",
+      "slug": "hamner-trailer"
+    }
+  ]
+}

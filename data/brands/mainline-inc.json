@@ -1,0 +1,13 @@
+{
+  "id": 7483,
+  "name": "MAINLINE, INC",
+  "slug": "mainline-inc",
+  "logo": "logos/mainline-inc.svg",
+  "models": [
+    {
+      "id": 20315,
+      "name": "Mainline, Inc Trailer",
+      "slug": "mainline-inc-trailer"
+    }
+  ]
+}

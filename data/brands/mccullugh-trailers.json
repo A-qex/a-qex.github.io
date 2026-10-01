@@ -1,0 +1,13 @@
+{
+  "id": 9339,
+  "name": "MCCULLUGH TRAILERS",
+  "slug": "mccullugh-trailers",
+  "logo": "logos/mccullugh-trailers.svg",
+  "models": [
+    {
+      "id": 23576,
+      "name": "McCullugh Trailers",
+      "slug": "mccullugh-trailers"
+    }
+  ]
+}

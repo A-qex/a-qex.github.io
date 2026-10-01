@@ -1,0 +1,213 @@
+{
+  "id": 597,
+  "name": "HUSQVARNA",
+  "slug": "husqvarna",
+  "logo": "logos/husqvarna.svg",
+  "models": [
+    {
+      "id": 3545,
+      "name": "Closed Course Competition",
+      "slug": "closed-course-competition"
+    },
+    {
+      "id": 3546,
+      "name": "Two-stroke",
+      "slug": "two-stroke"
+    },
+    {
+      "id": 3547,
+      "name": "Four-stroke",
+      "slug": "four-stroke"
+    },
+    {
+      "id": 5225,
+      "name": "TE 250",
+      "slug": "te-250"
+    },
+    {
+      "id": 5226,
+      "name": "TE 310",
+      "slug": "te-310"
+    },
+    {
+      "id": 5227,
+      "name": "TE 450",
+      "slug": "te-450"
+    },
+    {
+      "id": 5228,
+      "name": "SM 450 R",
+      "slug": "sm-450-r"
+    },
+    {
+      "id": 5229,
+      "name": "SM 510 R",
+      "slug": "sm-510-r"
+    },
+    {
+      "id": 5233,
+      "name": "TE 510",
+      "slug": "te-510"
+    },
+    {
+      "id": 5234,
+      "name": "TE 610",
+      "slug": "te-610"
+    },
+    {
+      "id": 5236,
+      "name": "SM 610 R",
+      "slug": "sm-610-r"
+    },
+    {
+      "id": 5241,
+      "name": "TE 630",
+      "slug": "te-630"
+    },
+    {
+      "id": 5242,
+      "name": "SM 630",
+      "slug": "sm-630"
+    },
+    {
+      "id": 10191,
+      "name": "SM",
+      "slug": "sm"
+    },
+    {
+      "id": 10192,
+      "name": "TE",
+      "slug": "te"
+    },
+    {
+      "id": 10193,
+      "name": "A1",
+      "slug": "a1"
+    },
+    {
+      "id": 10194,
+      "name": "A2",
+      "slug": "a2"
+    },
+    {
+      "id": 10420,
+      "name": "TE 449",
+      "slug": "te-449"
+    },
+    {
+      "id": 10421,
+      "name": "TE 511",
+      "slug": "te-511"
+    },
+    {
+      "id": 10422,
+      "name": "SMR 449",
+      "slug": "smr-449"
+    },
+    {
+      "id": 10423,
+      "name": "SMR 511",
+      "slug": "smr-511"
+    },
+    {
+      "id": 18889,
+      "name": "LC4 Supermoto",
+      "slug": "lc4-supermoto"
+    },
+    {
+      "id": 26533,
+      "name": "701 Supermoto",
+      "slug": "701-supermoto"
+    },
+    {
+      "id": 26534,
+      "name": "Svartpilen 401",
+      "slug": "svartpilen-401"
+    },
+    {
+      "id": 26535,
+      "name": "Vitpilen 401",
+      "slug": "vitpilen-401"
+    },
+    {
+      "id": 26536,
+      "name": "Vitpilen 701",
+      "slug": "vitpilen-701"
+    },
+    {
+      "id": 26537,
+      "name": "Svartpilen 701",
+      "slug": "svartpilen-701"
+    },
+    {
+      "id": 28278,
+      "name": "Husqvarna",
+      "slug": "husqvarna"
+    },
+    {
+      "id": 29324,
+      "name": "Svartpilen",
+      "slug": "svartpilen"
+    },
+    {
+      "id": 29325,
+      "name": "Vitpilen",
+      "slug": "vitpilen"
+    },
+    {
+      "id": 29360,
+      "name": "701 Enduro",
+      "slug": "701-enduro"
+    },
+    {
+      "id": 29411,
+      "name": "Street Legal Enduro",
+      "slug": "street-legal-enduro"
+    },
+    {
+      "id": 29412,
+      "name": "701 Enduro, LR",
+      "slug": "701-enduro-lr"
+    },
+    {
+      "id": 30291,
+      "name": "Svartpilen/Vitpilen",
+      "slug": "svartpilen-vitpilen"
+    },
+    {
+      "id": 30292,
+      "name": "Enduro",
+      "slug": "enduro"
+    },
+    {
+      "id": 33721,
+      "name": "Svartpilen 801",
+      "slug": "svartpilen-801"
+    },
+    {
+      "id": 33722,
+      "name": "Norden 901",
+      "slug": "norden-901"
+    },
+    {
+      "id": 34754,
+      "name": "Pioneer",
+      "slug": "pioneer"
+    },
+    {
+      "id": 35321,
+      "name": "WR 300",
+      "slug": "wr-300"
+    },
+    {
+      "id": 35406,
+      "name": "Vektorr",
+      "slug": "vektorr"
+    },
+    {
+      "id": 35662,
+      "name": "TX 300",
+      "slug": "tx-300"
+    }
+  ]
+}

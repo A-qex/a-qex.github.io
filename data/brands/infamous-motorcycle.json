@@ -1,0 +1,13 @@
+{
+  "id": 7768,
+  "name": "INFAMOUS MOTORCYCLE",
+  "slug": "infamous-motorcycle",
+  "logo": "logos/infamous-motorcycle.svg",
+  "models": [
+    {
+      "id": 20828,
+      "name": "Infamous Motorcycle",
+      "slug": "infamous-motorcycle"
+    }
+  ]
+}

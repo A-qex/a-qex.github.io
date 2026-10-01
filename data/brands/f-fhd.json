@@ -1,0 +1,13 @@
+{
+  "id": 12841,
+  "name": "F&FHD",
+  "slug": "f-fhd",
+  "logo": "logos/f-fhd.svg",
+  "models": [
+    {
+      "id": 33772,
+      "name": "F&FHD",
+      "slug": "f-fhd"
+    }
+  ]
+}

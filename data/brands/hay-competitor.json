@@ -1,0 +1,13 @@
+{
+  "id": 8080,
+  "name": "HAY COMPETITOR",
+  "slug": "hay-competitor",
+  "logo": "logos/hay-competitor.svg",
+  "models": [
+    {
+      "id": 21555,
+      "name": "Hay Competitor",
+      "slug": "hay-competitor"
+    }
+  ]
+}

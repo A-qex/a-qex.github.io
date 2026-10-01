@@ -1,0 +1,13 @@
+{
+  "id": 10143,
+  "name": "METBOX",
+  "slug": "metbox",
+  "logo": "logos/metbox.svg",
+  "models": [
+    {
+      "id": 26240,
+      "name": "Metbox",
+      "slug": "metbox"
+    }
+  ]
+}

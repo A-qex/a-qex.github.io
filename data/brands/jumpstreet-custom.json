@@ -1,0 +1,13 @@
+{
+  "id": 10322,
+  "name": "JUMPSTREET CUSTOM",
+  "slug": "jumpstreet-custom",
+  "logo": "logos/jumpstreet-custom.svg",
+  "models": [
+    {
+      "id": 27319,
+      "name": "JumpStreet Custom",
+      "slug": "jumpstreet-custom"
+    }
+  ]
+}

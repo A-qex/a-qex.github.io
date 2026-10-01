@@ -1,0 +1,13 @@
+{
+  "id": 5740,
+  "name": "KARI-KOOL",
+  "slug": "kari-kool",
+  "logo": "logos/kari-kool.svg",
+  "models": [
+    {
+      "id": 14985,
+      "name": "KARI-KOOL TRANSPORTS",
+      "slug": "kari-kool-transports"
+    }
+  ]
+}

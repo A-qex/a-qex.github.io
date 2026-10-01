@@ -1,0 +1,13 @@
+{
+  "id": 12986,
+  "name": "KAYLAVON",
+  "slug": "kaylavon",
+  "logo": "logos/kaylavon.svg",
+  "models": [
+    {
+      "id": 34100,
+      "name": "KAYLAVON",
+      "slug": "kaylavon"
+    }
+  ]
+}

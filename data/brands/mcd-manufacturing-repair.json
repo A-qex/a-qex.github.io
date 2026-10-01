@@ -1,0 +1,13 @@
+{
+  "id": 4838,
+  "name": "MCD MANUFACTURING & REPAIR",
+  "slug": "mcd-manufacturing-repair",
+  "logo": "logos/mcd-manufacturing-repair.svg",
+  "models": [
+    {
+      "id": 10789,
+      "name": "MCD Manufacturing & Repair",
+      "slug": "mcd-manufacturing-repair"
+    }
+  ]
+}

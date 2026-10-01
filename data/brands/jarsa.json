@@ -1,0 +1,13 @@
+{
+  "id": 11654,
+  "name": "JARSA",
+  "slug": "jarsa",
+  "logo": "logos/jarsa.svg",
+  "models": [
+    {
+      "id": 30185,
+      "name": "JARSA",
+      "slug": "jarsa"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5857,
+  "name": "MOBILE PRODUCTS INC",
+  "slug": "mobile-products-inc",
+  "logo": "logos/mobile-products-inc.svg",
+  "models": [
+    {
+      "id": 15295,
+      "name": "Mobile Products Inc",
+      "slug": "mobile-products-inc"
+    }
+  ]
+}

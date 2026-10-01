@@ -1,0 +1,13 @@
+{
+  "id": 12875,
+  "name": "MECHCLESOL",
+  "slug": "mechclesol",
+  "logo": "logos/mechclesol.svg",
+  "models": [
+    {
+      "id": 33849,
+      "name": "MechCleSol",
+      "slug": "mechclesol"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2141,
+  "name": "MARTINO MOTOR COMPANY",
+  "slug": "martino-motor-company",
+  "logo": "logos/martino-motor-company.svg",
+  "models": [
+    {
+      "id": 5907,
+      "name": "Martino Motor Company",
+      "slug": "martino-motor-company"
+    }
+  ]
+}

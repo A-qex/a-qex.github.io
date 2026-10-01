@@ -1,0 +1,13 @@
+{
+  "id": 8211,
+  "name": "INTECH TRAILERS",
+  "slug": "intech-trailers",
+  "logo": "logos/intech-trailers.svg",
+  "models": [
+    {
+      "id": 21891,
+      "name": "inTech Trailers",
+      "slug": "intech-trailers"
+    }
+  ]
+}

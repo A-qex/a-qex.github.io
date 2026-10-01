@@ -78,6 +78,11 @@
       "id": 33600,
       "name": "TEAM",
       "slug": "team"
+    },
+    {
+      "id": 38559,
+      "name": "BF Teams",
+      "slug": "bf-teams"
     }
   ]
 }

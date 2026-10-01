@@ -1,0 +1,13 @@
+{
+  "id": 6789,
+  "name": "INNOVATOR MOTORCYCLES",
+  "slug": "innovator-motorcycles",
+  "logo": "logos/innovator-motorcycles.svg",
+  "models": [
+    {
+      "id": 18227,
+      "name": "INNOVATOR MOTORCYCLES",
+      "slug": "innovator-motorcycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1956,
+  "name": "JONES COUNTY CHOPPERS",
+  "slug": "jones-county-choppers",
+  "logo": "logos/jones-county-choppers.svg",
+  "models": [
+    {
+      "id": 5502,
+      "name": "Jones County Choppers, Inc.",
+      "slug": "jones-county-choppers-inc"
+    }
+  ]
+}

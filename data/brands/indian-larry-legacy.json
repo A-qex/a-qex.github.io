@@ -1,0 +1,13 @@
+{
+  "id": 1763,
+  "name": "INDIAN LARRY LEGACY",
+  "slug": "indian-larry-legacy",
+  "logo": "logos/indian-larry-legacy.svg",
+  "models": [
+    {
+      "id": 6044,
+      "name": "Indian Larry Legacy",
+      "slug": "indian-larry-legacy"
+    }
+  ]
+}

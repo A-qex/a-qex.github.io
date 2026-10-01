@@ -1,0 +1,323 @@
+{
+  "id": 9839,
+  "name": "MOTIV",
+  "slug": "motiv",
+  "logo": "logos/motiv.svg",
+  "models": [
+    {
+      "id": 4127,
+      "name": "Capital Automotive",
+      "slug": "capital-automotive"
+    },
+    {
+      "id": 4623,
+      "name": "Equus Passenger Car",
+      "slug": "equus-passenger-car"
+    },
+    {
+      "id": 4922,
+      "name": "MyCar",
+      "slug": "mycar"
+    },
+    {
+      "id": 5688,
+      "name": "Brewer Automotive Equipment",
+      "slug": "brewer-automotive-equipment"
+    },
+    {
+      "id": 5733,
+      "name": "J. Patton Automotive Inc.",
+      "slug": "j-patton-automotive-inc"
+    },
+    {
+      "id": 6550,
+      "name": "R32",
+      "slug": "r32"
+    },
+    {
+      "id": 7716,
+      "name": "SHANGHAI HUIZHONG AUTOMOTIVE MANUFACTURING",
+      "slug": "shanghai-huizhong-automotive-manufacturing"
+    },
+    {
+      "id": 13056,
+      "name": "Motorhome Chassis",
+      "slug": "motorhome-chassis"
+    },
+    {
+      "id": 17596,
+      "name": "Jacksonville Tire & Automotive",
+      "slug": "jacksonville-tire-automotive"
+    },
+    {
+      "id": 21163,
+      "name": "Automotive Transformation Inc.",
+      "slug": "automotive-transformation-inc"
+    },
+    {
+      "id": 21836,
+      "name": "ShadeTree Automotive Equipment",
+      "slug": "shadetree-automotive-equipment"
+    },
+    {
+      "id": 22257,
+      "name": "Hunter",
+      "slug": "hunter"
+    },
+    {
+      "id": 23356,
+      "name": "Borek Brothers Automotive",
+      "slug": "borek-brothers-automotive"
+    },
+    {
+      "id": 23486,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 23721,
+      "name": "CX Automotive",
+      "slug": "cx-automotive"
+    },
+    {
+      "id": 23796,
+      "name": "Nicks Automotive, Inc.",
+      "slug": "nicks-automotive-inc"
+    },
+    {
+      "id": 25254,
+      "name": "Commercial Chassis",
+      "slug": "commercial-chassis"
+    },
+    {
+      "id": 25350,
+      "name": "RC3",
+      "slug": "rc3"
+    },
+    {
+      "id": 25352,
+      "name": "RX3 Cyclone",
+      "slug": "rx3-cyclone"
+    },
+    {
+      "id": 25353,
+      "name": "TT 250",
+      "slug": "tt-250"
+    },
+    {
+      "id": 25357,
+      "name": "City Slicker",
+      "slug": "city-slicker"
+    },
+    {
+      "id": 25561,
+      "name": "EcomAutomotive",
+      "slug": "ecomautomotive"
+    },
+    {
+      "id": 25575,
+      "name": "RX4",
+      "slug": "rx4"
+    },
+    {
+      "id": 26052,
+      "name": "T3 Wiz",
+      "slug": "t3-wiz"
+    },
+    {
+      "id": 26279,
+      "name": "SK50QT-A/SK125-A/SK125T-A/SK150-A/SK150T-A",
+      "slug": "sk50qt-a-sk125-a-sk125t-a-sk150-a-sk150t-a"
+    },
+    {
+      "id": 26280,
+      "name": "SK50QT-B/SK125-B/SK125T-B/SK150-B/SK150T-B",
+      "slug": "sk50qt-b-sk125-b-sk125t-b-sk150-b-sk150t-b"
+    },
+    {
+      "id": 26281,
+      "name": "SK50QT-C/SK125-C/SK125T-C/SK150-C/SK150T-C",
+      "slug": "sk50qt-c-sk125-c-sk125t-c-sk150-c-sk150t-c"
+    },
+    {
+      "id": 26282,
+      "name": "SK50QT-D/SK125-D/SK125T-D/SK150-D/SK150T-D",
+      "slug": "sk50qt-d-sk125-d-sk125t-d-sk150-d-sk150t-d"
+    },
+    {
+      "id": 26283,
+      "name": "SK50QT-E/SK125-E/SK125T-E/SK150-E/SK150T-E",
+      "slug": "sk50qt-e-sk125-e-sk125t-e-sk150-e-sk150t-e"
+    },
+    {
+      "id": 26284,
+      "name": "SK50QT-F/SK125-F/SK125T-F/SK150-F/SK150T-F",
+      "slug": "sk50qt-f-sk125-f-sk125t-f-sk150-f-sk150t-f"
+    },
+    {
+      "id": 26285,
+      "name": "SK50QT-G/SK125-G/SK125T-G/SK150-G/SK150T-G",
+      "slug": "sk50qt-g-sk125-g-sk125t-g-sk150-g-sk150t-g"
+    },
+    {
+      "id": 26286,
+      "name": "SK50QT-H/SK125-H/SK125T-H/SK150-H/SK150T-H",
+      "slug": "sk50qt-h-sk125-h-sk125t-h-sk150-h-sk150t-h"
+    },
+    {
+      "id": 26287,
+      "name": "SK50QT-J/SK125-J/SK125T-J/SK150-J/SK150T-J",
+      "slug": "sk50qt-j-sk125-j-sk125t-j-sk150-j-sk150t-j"
+    },
+    {
+      "id": 26288,
+      "name": "SK250-A/SK350-A/SK650-A/SK700-A/SK800-A",
+      "slug": "sk250-a-sk350-a-sk650-a-sk700-a-sk800-a"
+    },
+    {
+      "id": 26289,
+      "name": "SK250-B/SK350-B/SK650-B/SK700-B/SK800-B",
+      "slug": "sk250-b-sk350-b-sk650-b-sk700-b-sk800-b"
+    },
+    {
+      "id": 26290,
+      "name": "SK250-C/SK350-C/SK650-C/SK700-C/SK800-C",
+      "slug": "sk250-c-sk350-c-sk650-c-sk700-c-sk800-c"
+    },
+    {
+      "id": 26291,
+      "name": "SK250-D/SK350-D/SK650-D/SK700-D/SK800-D",
+      "slug": "sk250-d-sk350-d-sk650-d-sk700-d-sk800-d"
+    },
+    {
+      "id": 26292,
+      "name": "SK250-E/SK350-E/SK650-E/SK700-E/SK800-E",
+      "slug": "sk250-e-sk350-e-sk650-e-sk700-e-sk800-e"
+    },
+    {
+      "id": 26293,
+      "name": "SK250-F/SK350-F/SK650-F/SK700-F/SK800-F",
+      "slug": "sk250-f-sk350-f-sk650-f-sk700-f-sk800-f"
+    },
+    {
+      "id": 26294,
+      "name": "SK250-J/SK350-J/SK650-J/SK700-J/SK800-J",
+      "slug": "sk250-j-sk350-j-sk650-j-sk700-j-sk800-j"
+    },
+    {
+      "id": 26295,
+      "name": "JK50QT-A/JK125-A/JK125T-A/JK150-A/JK150T-A",
+      "slug": "jk50qt-a-jk125-a-jk125t-a-jk150-a-jk150t-a"
+    },
+    {
+      "id": 26296,
+      "name": "JK50QT-B/JK125-B/JK125T-B/JK150-B/JK150T-B",
+      "slug": "jk50qt-b-jk125-b-jk125t-b-jk150-b-jk150t-b"
+    },
+    {
+      "id": 26297,
+      "name": "SK50QT-2/SK125-2/SK125T-2/SK150-2/SK150T-2",
+      "slug": "sk50qt-2-sk125-2-sk125t-2-sk150-2-sk150t-2"
+    },
+    {
+      "id": 26298,
+      "name": "SK50QT-3/SK125-3/SK125T-3/SK150-3/SK150T-3",
+      "slug": "sk50qt-3-sk125-3-sk125t-3-sk150-3-sk150t-3"
+    },
+    {
+      "id": 26299,
+      "name": "SK50QT-4/SK125-4/SK125T-4/SK150-4/SK150T-4",
+      "slug": "sk50qt-4-sk125-4-sk125t-4-sk150-4-sk150t-4"
+    },
+    {
+      "id": 26600,
+      "name": "Delavan Automotive, LLC",
+      "slug": "delavan-automotive-llc"
+    },
+    {
+      "id": 26709,
+      "name": "C100",
+      "slug": "c100"
+    },
+    {
+      "id": 26710,
+      "name": "C200",
+      "slug": "c200"
+    },
+    {
+      "id": 26711,
+      "name": "C600",
+      "slug": "c600"
+    },
+    {
+      "id": 27118,
+      "name": "Van Chassis",
+      "slug": "van-chassis"
+    },
+    {
+      "id": 27788,
+      "name": "Terry's Southern Automotive",
+      "slug": "terry-s-southern-automotive"
+    },
+    {
+      "id": 29291,
+      "name": "RZ3S",
+      "slug": "rz3s"
+    },
+    {
+      "id": 29292,
+      "name": "RE3",
+      "slug": "re3"
+    },
+    {
+      "id": 29294,
+      "name": "Monterey",
+      "slug": "monterey"
+    },
+    {
+      "id": 29295,
+      "name": "SG250",
+      "slug": "sg250"
+    },
+    {
+      "id": 31578,
+      "name": "ONE",
+      "slug": "one"
+    },
+    {
+      "id": 31585,
+      "name": "THREE",
+      "slug": "three"
+    },
+    {
+      "id": 32432,
+      "name": "ERT3",
+      "slug": "ert3"
+    },
+    {
+      "id": 32433,
+      "name": "ES5",
+      "slug": "es5"
+    },
+    {
+      "id": 32637,
+      "name": "IPSE LOCOMOTIVE",
+      "slug": "ipse-locomotive"
+    },
+    {
+      "id": 34044,
+      "name": "Wolf",
+      "slug": "wolf"
+    },
+    {
+      "id": 35283,
+      "name": "Neumann's Automotive",
+      "slug": "neumann-s-automotive"
+    },
+    {
+      "id": 36629,
+      "name": "TECAM MAKINA OTOMOTIV TEKSTIL CADIR INSAAT ENERJI DIS TICARET",
+      "slug": "tecam-makina-otomotiv-tekstil-cadir-insaat-enerji-dis-ticaret"
+    }
+  ]
+}

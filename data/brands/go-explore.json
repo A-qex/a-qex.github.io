@@ -1,0 +1,13 @@
+{
+  "id": 13158,
+  "name": "GO EXPLORE",
+  "slug": "go-explore",
+  "logo": "logos/go-explore.svg",
+  "models": [
+    {
+      "id": 34873,
+      "name": "Go Explore",
+      "slug": "go-explore"
+    }
+  ]
+}

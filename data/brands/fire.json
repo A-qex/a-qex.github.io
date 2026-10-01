@@ -1,0 +1,283 @@
+{
+  "id": 10462,
+  "name": "FIRE",
+  "slug": "fire",
+  "logo": "logos/fire.svg",
+  "models": [
+    {
+      "id": 3724,
+      "name": "Custom Fire Apparatus",
+      "slug": "custom-fire-apparatus"
+    },
+    {
+      "id": 3986,
+      "name": "Wildfire",
+      "slug": "wildfire"
+    },
+    {
+      "id": 4269,
+      "name": "Firebird Custom Choppers",
+      "slug": "firebird-custom-choppers"
+    },
+    {
+      "id": 4270,
+      "name": "Fireblast 451",
+      "slug": "fireblast-451"
+    },
+    {
+      "id": 4368,
+      "name": "Buckeye Fire",
+      "slug": "buckeye-fire"
+    },
+    {
+      "id": 6780,
+      "name": "Placer Fire Equipment",
+      "slug": "placer-fire-equipment"
+    },
+    {
+      "id": 7755,
+      "name": "Starfire Trailer Systems",
+      "slug": "starfire-trailer-systems"
+    },
+    {
+      "id": 7925,
+      "name": "Tyco Fire Protection Products",
+      "slug": "tyco-fire-protection-products"
+    },
+    {
+      "id": 7992,
+      "name": "Magnum Fire and Safety Systems",
+      "slug": "magnum-fire-and-safety-systems"
+    },
+    {
+      "id": 9495,
+      "name": "Z Fabrication Wildfire Pits and Smokers",
+      "slug": "z-fabrication-wildfire-pits-and-smokers"
+    },
+    {
+      "id": 10034,
+      "name": "Fire Plus, LLC.",
+      "slug": "fire-plus-llc"
+    },
+    {
+      "id": 11278,
+      "name": "78",
+      "slug": "78"
+    },
+    {
+      "id": 11279,
+      "name": "87",
+      "slug": "87"
+    },
+    {
+      "id": 11280,
+      "name": "97",
+      "slug": "97"
+    },
+    {
+      "id": 14368,
+      "name": "Firely ESV",
+      "slug": "firely-esv"
+    },
+    {
+      "id": 15811,
+      "name": "Firepower Trailer",
+      "slug": "firepower-trailer"
+    },
+    {
+      "id": 18393,
+      "name": "FIRETAC SYSTEMS, INC.",
+      "slug": "firetac-systems-inc"
+    },
+    {
+      "id": 19630,
+      "name": "Fireside Recreational Vehicles",
+      "slug": "fireside-recreational-vehicles"
+    },
+    {
+      "id": 20486,
+      "name": "Boost Pump",
+      "slug": "boost-pump"
+    },
+    {
+      "id": 20487,
+      "name": "Foam Trailer",
+      "slug": "foam-trailer"
+    },
+    {
+      "id": 20488,
+      "name": "General",
+      "slug": "general"
+    },
+    {
+      "id": 20489,
+      "name": "Hybrid Trailer",
+      "slug": "hybrid-trailer"
+    },
+    {
+      "id": 20490,
+      "name": "Monitor Trailer",
+      "slug": "monitor-trailer"
+    },
+    {
+      "id": 20491,
+      "name": "Submersible Trailer",
+      "slug": "submersible-trailer"
+    },
+    {
+      "id": 20552,
+      "name": "Firedancer Manufacturing Inc Trailer",
+      "slug": "firedancer-manufacturing-inc-trailer"
+    },
+    {
+      "id": 22584,
+      "name": "Williams Fire and Hazard Control, Inc.",
+      "slug": "williams-fire-and-hazard-control-inc"
+    },
+    {
+      "id": 25397,
+      "name": "Spitfire Vintage Caravans",
+      "slug": "spitfire-vintage-caravans"
+    },
+    {
+      "id": 27492,
+      "name": "US FIRE PUMP COMPANY, LLC",
+      "slug": "us-fire-pump-company-llc"
+    },
+    {
+      "id": 27573,
+      "name": "Fire",
+      "slug": "fire"
+    },
+    {
+      "id": 27576,
+      "name": "Campfire Homes",
+      "slug": "campfire-homes"
+    },
+    {
+      "id": 27762,
+      "name": "Gladiator",
+      "slug": "gladiator"
+    },
+    {
+      "id": 27763,
+      "name": "Metro Star",
+      "slug": "metro-star"
+    },
+    {
+      "id": 27764,
+      "name": "Specialty Vehicle",
+      "slug": "specialty-vehicle"
+    },
+    {
+      "id": 27765,
+      "name": "Furion-RT",
+      "slug": "furion-rt"
+    },
+    {
+      "id": 27766,
+      "name": "Metro Star-RT",
+      "slug": "metro-star-rt"
+    },
+    {
+      "id": 27767,
+      "name": "Furion",
+      "slug": "furion"
+    },
+    {
+      "id": 27768,
+      "name": "Metro Star X",
+      "slug": "metro-star-x"
+    },
+    {
+      "id": 27769,
+      "name": "METROSTAR",
+      "slug": "metrostar"
+    },
+    {
+      "id": 28735,
+      "name": "FC-94",
+      "slug": "fc-94"
+    },
+    {
+      "id": 28736,
+      "name": "Panther",
+      "slug": "panther"
+    },
+    {
+      "id": 28737,
+      "name": "Predator",
+      "slug": "predator"
+    },
+    {
+      "id": 28740,
+      "name": "Single, Right Drive",
+      "slug": "single-right-drive"
+    },
+    {
+      "id": 28741,
+      "name": "Dual, Right Drive",
+      "slug": "dual-right-drive"
+    },
+    {
+      "id": 28762,
+      "name": "Single, Left Drive",
+      "slug": "single-left-drive"
+    },
+    {
+      "id": 28764,
+      "name": "Single, Center Drive",
+      "slug": "single-center-drive"
+    },
+    {
+      "id": 28766,
+      "name": "Dual, Left Drive",
+      "slug": "dual-left-drive"
+    },
+    {
+      "id": 28768,
+      "name": "Dual, Center Drive",
+      "slug": "dual-center-drive"
+    },
+    {
+      "id": 30610,
+      "name": "Firefly, LLC",
+      "slug": "firefly-llc"
+    },
+    {
+      "id": 30747,
+      "name": "Prairie Fire",
+      "slug": "prairie-fire"
+    },
+    {
+      "id": 33270,
+      "name": "FireVent",
+      "slug": "firevent"
+    },
+    {
+      "id": 33802,
+      "name": "Starfire",
+      "slug": "starfire"
+    },
+    {
+      "id": 34874,
+      "name": "Metro Star PL",
+      "slug": "metro-star-pl"
+    },
+    {
+      "id": 35110,
+      "name": "Starfire",
+      "slug": "starfire"
+    },
+    {
+      "id": 36699,
+      "name": "Blue Fire Motorsports",
+      "slug": "blue-fire-motorsports"
+    },
+    {
+      "id": 36951,
+      "name": "Firebolt Equipment",
+      "slug": "firebolt-equipment"
+    }
+  ]
+}

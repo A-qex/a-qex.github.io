@@ -1,0 +1,103 @@
+{
+  "id": 7852,
+  "name": "HME",
+  "slug": "hme",
+  "logo": "logos/hme.svg",
+  "models": [
+    {
+      "id": 5608,
+      "name": "Dutchmen Manufacturing",
+      "slug": "dutchmen-manufacturing"
+    },
+    {
+      "id": 7025,
+      "name": "Rehme Manufacturing",
+      "slug": "rehme-manufacturing"
+    },
+    {
+      "id": 9261,
+      "name": "Warren Power Attachments, LLC.",
+      "slug": "warren-power-attachments-llc"
+    },
+    {
+      "id": 13666,
+      "name": "Coachmen",
+      "slug": "coachmen"
+    },
+    {
+      "id": 14491,
+      "name": "HME, Inc Trailer",
+      "slug": "hme-inc-trailer"
+    },
+    {
+      "id": 20566,
+      "name": "Brehmer",
+      "slug": "brehmer"
+    },
+    {
+      "id": 21036,
+      "name": "FC Bus",
+      "slug": "fc-bus"
+    },
+    {
+      "id": 21037,
+      "name": "RE Bus",
+      "slug": "re-bus"
+    },
+    {
+      "id": 21038,
+      "name": "VT-100",
+      "slug": "vt-100"
+    },
+    {
+      "id": 21039,
+      "name": "Bullet",
+      "slug": "bullet"
+    },
+    {
+      "id": 21040,
+      "name": "VT-100 Glider",
+      "slug": "vt-100-glider"
+    },
+    {
+      "id": 21041,
+      "name": "Bullet Glider",
+      "slug": "bullet-glider"
+    },
+    {
+      "id": 21042,
+      "name": "Crane/Drill",
+      "slug": "crane-drill"
+    },
+    {
+      "id": 21043,
+      "name": "Dockmaster",
+      "slug": "dockmaster"
+    },
+    {
+      "id": 21044,
+      "name": "Custom Truck",
+      "slug": "custom-truck"
+    },
+    {
+      "id": 21045,
+      "name": "Fire Truck",
+      "slug": "fire-truck"
+    },
+    {
+      "id": 23348,
+      "name": "Dutchmen Mfg., Inc.",
+      "slug": "dutchmen-mfg-inc"
+    },
+    {
+      "id": 25398,
+      "name": "Heavy Equipment & Attachment",
+      "slug": "heavy-equipment-attachment"
+    },
+    {
+      "id": 35134,
+      "name": "ABI ATTACHMENTS, INC",
+      "slug": "abi-attachments-inc"
+    }
+  ]
+}

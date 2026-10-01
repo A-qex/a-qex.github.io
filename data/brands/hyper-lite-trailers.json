@@ -1,0 +1,13 @@
+{
+  "id": 1701,
+  "name": "HYPER LITE TRAILERS",
+  "slug": "hyper-lite-trailers",
+  "logo": "logos/hyper-lite-trailers.svg",
+  "models": [
+    {
+      "id": 5713,
+      "name": "Hyper Lite Trailers",
+      "slug": "hyper-lite-trailers"
+    }
+  ]
+}

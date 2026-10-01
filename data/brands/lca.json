@@ -1,0 +1,68 @@
+{
+  "id": 12343,
+  "name": "LCA",
+  "slug": "lca",
+  "logo": "logos/lca.svg",
+  "models": [
+    {
+      "id": 4625,
+      "name": "Alcan Trailers, LLC",
+      "slug": "alcan-trailers-llc"
+    },
+    {
+      "id": 18413,
+      "name": "Vulcan Works, Inc.",
+      "slug": "vulcan-works-inc"
+    },
+    {
+      "id": 19169,
+      "name": "Tent/Sleeper",
+      "slug": "tent-sleeper"
+    },
+    {
+      "id": 19615,
+      "name": "Van/Cargo",
+      "slug": "van-cargo"
+    },
+    {
+      "id": 22994,
+      "name": "Alcan Traveler Inc.",
+      "slug": "alcan-traveler-inc"
+    },
+    {
+      "id": 31664,
+      "name": "VULCAN TRAILERS",
+      "slug": "vulcan-trailers"
+    },
+    {
+      "id": 32227,
+      "name": "LCA",
+      "slug": "lca"
+    },
+    {
+      "id": 33703,
+      "name": "Vulcan",
+      "slug": "vulcan"
+    },
+    {
+      "id": 34097,
+      "name": "ALCANTAR CUSTOM TRAILERS",
+      "slug": "alcantar-custom-trailers"
+    },
+    {
+      "id": 35853,
+      "name": "990",
+      "slug": "990"
+    },
+    {
+      "id": 36004,
+      "name": "9900",
+      "slug": "9900"
+    },
+    {
+      "id": 37304,
+      "name": "American Vulcan Manufacturing, LLC",
+      "slug": "american-vulcan-manufacturing-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8646,
+  "name": "GIVCO CUSTOM TRAILERS",
+  "slug": "givco-custom-trailers",
+  "logo": "logos/givco-custom-trailers.svg",
+  "models": [
+    {
+      "id": 22697,
+      "name": "GIVCO CUSTOM TRAILERS",
+      "slug": "givco-custom-trailers"
+    }
+  ]
+}

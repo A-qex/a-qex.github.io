@@ -1,0 +1,38 @@
+{
+  "id": 2692,
+  "name": "KIMBLE",
+  "slug": "kimble",
+  "logo": "logos/kimble.svg",
+  "models": [
+    {
+      "id": 5864,
+      "name": "Kimble Chassis",
+      "slug": "kimble-chassis"
+    },
+    {
+      "id": 6598,
+      "name": "Kimble",
+      "slug": "kimble"
+    },
+    {
+      "id": 6615,
+      "name": "C3100",
+      "slug": "c3100"
+    },
+    {
+      "id": 6616,
+      "name": "KF3200C",
+      "slug": "kf3200c"
+    },
+    {
+      "id": 6617,
+      "name": "C3300",
+      "slug": "c3300"
+    },
+    {
+      "id": 6618,
+      "name": "C6000",
+      "slug": "c6000"
+    }
+  ]
+}

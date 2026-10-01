@@ -1,0 +1,13 @@
+{
+  "id": 8507,
+  "name": "LYNN WELDING SHOP",
+  "slug": "lynn-welding-shop",
+  "logo": "logos/lynn-welding-shop.svg",
+  "models": [
+    {
+      "id": 22449,
+      "name": "Lynn Welding Shop",
+      "slug": "lynn-welding-shop"
+    }
+  ]
+}

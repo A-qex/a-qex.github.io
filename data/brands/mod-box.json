@@ -1,0 +1,13 @@
+{
+  "id": 10429,
+  "name": "MOD BOX",
+  "slug": "mod-box",
+  "logo": "logos/mod-box.svg",
+  "models": [
+    {
+      "id": 27532,
+      "name": "Mod Box",
+      "slug": "mod-box"
+    }
+  ]
+}

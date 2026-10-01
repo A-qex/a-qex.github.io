@@ -1,0 +1,108 @@
+{
+  "id": 2955,
+  "name": "GLASTRON",
+  "slug": "glastron",
+  "logo": "logos/glastron.svg",
+  "models": [
+    {
+      "id": 6933,
+      "name": "DOG160S",
+      "slug": "dog160s"
+    },
+    {
+      "id": 6934,
+      "name": "DOG200205S",
+      "slug": "dog200205s"
+    },
+    {
+      "id": 6935,
+      "name": "DOG200205T",
+      "slug": "dog200205t"
+    },
+    {
+      "id": 6936,
+      "name": "DOG200205DT",
+      "slug": "dog200205dt"
+    },
+    {
+      "id": 6937,
+      "name": "DOG215DT",
+      "slug": "dog215dt"
+    },
+    {
+      "id": 6938,
+      "name": "DOG180SMS",
+      "slug": "dog180sms"
+    },
+    {
+      "id": 6939,
+      "name": "DOG180LRS",
+      "slug": "dog180lrs"
+    },
+    {
+      "id": 6940,
+      "name": "DOG225229T",
+      "slug": "dog225229t"
+    },
+    {
+      "id": 6941,
+      "name": "DOG245T",
+      "slug": "dog245t"
+    },
+    {
+      "id": 6942,
+      "name": "DOG187S",
+      "slug": "dog187s"
+    },
+    {
+      "id": 6943,
+      "name": "DOG207S",
+      "slug": "dog207s"
+    },
+    {
+      "id": 26183,
+      "name": "DOG200DSS",
+      "slug": "dog200dss"
+    },
+    {
+      "id": 26184,
+      "name": "DOG200DST",
+      "slug": "dog200dst"
+    },
+    {
+      "id": 26185,
+      "name": "DOG220HYT",
+      "slug": "dog220hyt"
+    },
+    {
+      "id": 26186,
+      "name": "DOG180KCS",
+      "slug": "dog180kcs"
+    },
+    {
+      "id": 27755,
+      "name": "DOG240HWT",
+      "slug": "dog240hwt"
+    },
+    {
+      "id": 27756,
+      "name": "DOG210KDS",
+      "slug": "dog210kds"
+    },
+    {
+      "id": 27757,
+      "name": "DOG210KDT",
+      "slug": "dog210kdt"
+    },
+    {
+      "id": 29189,
+      "name": "DOG19OKFS",
+      "slug": "dog19okfs"
+    },
+    {
+      "id": 29190,
+      "name": "DOG225HYT",
+      "slug": "dog225hyt"
+    }
+  ]
+}

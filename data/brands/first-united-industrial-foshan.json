@@ -1,0 +1,18 @@
+{
+  "id": 1030,
+  "name": "FIRST UNITED INDUSTRIAL FOSHAN",
+  "slug": "first-united-industrial-foshan",
+  "logo": "logos/first-united-industrial-foshan.svg",
+  "models": [
+    {
+      "id": 4273,
+      "name": "E-MAX",
+      "slug": "e-max"
+    },
+    {
+      "id": 20917,
+      "name": "KASEA",
+      "slug": "kasea"
+    }
+  ]
+}

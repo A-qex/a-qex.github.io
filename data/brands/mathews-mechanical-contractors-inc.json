@@ -1,0 +1,13 @@
+{
+  "id": 7856,
+  "name": "MATHEWS MECHANICAL CONTRACTORS INC",
+  "slug": "mathews-mechanical-contractors-inc",
+  "logo": "logos/mathews-mechanical-contractors-inc.svg",
+  "models": [
+    {
+      "id": 21048,
+      "name": "Mathews Mechanical Contractors Inc Trailer",
+      "slug": "mathews-mechanical-contractors-inc-trailer"
+    }
+  ]
+}

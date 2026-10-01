@@ -1,0 +1,13 @@
+{
+  "id": 13116,
+  "name": "IRON STAR(IVAN NEUFELD TEICHROEB)",
+  "slug": "iron-star-ivan-neufeld-teichroeb",
+  "logo": "logos/iron-star-ivan-neufeld-teichroeb.svg",
+  "models": [
+    {
+      "id": 34765,
+      "name": "Iron Star",
+      "slug": "iron-star"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2257,
+  "name": "M CHEIN EQUIPMENT AND LOGISTICS",
+  "slug": "m-chein-equipment-and-logistics",
+  "logo": "logos/m-chein-equipment-and-logistics.svg",
+  "models": [
+    {
+      "id": 6055,
+      "name": "M Chein Equipment and Logistics",
+      "slug": "m-chein-equipment-and-logistics"
+    }
+  ]
+}

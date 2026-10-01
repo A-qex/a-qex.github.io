@@ -1,0 +1,13 @@
+{
+  "id": 8469,
+  "name": "J&W MANUFACTURING",
+  "slug": "j-w-manufacturing",
+  "logo": "logos/j-w-manufacturing.svg",
+  "models": [
+    {
+      "id": 22402,
+      "name": "J&W Manufacturing",
+      "slug": "j-w-manufacturing"
+    }
+  ]
+}

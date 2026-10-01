@@ -1,0 +1,13 @@
+{
+  "id": 7325,
+  "name": "FORAL COMPANY",
+  "slug": "foral-company",
+  "logo": "logos/foral-company.svg",
+  "models": [
+    {
+      "id": 19661,
+      "name": "Foral Company",
+      "slug": "foral-company"
+    }
+  ]
+}

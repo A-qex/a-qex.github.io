@@ -1,0 +1,18 @@
+{
+  "id": 10093,
+  "name": "MCCORMIC",
+  "slug": "mccormic",
+  "logo": "logos/mccormic.svg",
+  "models": [
+    {
+      "id": 22012,
+      "name": "McCormick Machine Trailer",
+      "slug": "mccormick-machine-trailer"
+    },
+    {
+      "id": 26047,
+      "name": "McCormic",
+      "slug": "mccormic"
+    }
+  ]
+}

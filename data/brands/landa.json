@@ -1,0 +1,23 @@
+{
+  "id": 10271,
+  "name": "LANDA",
+  "slug": "landa",
+  "logo": "logos/landa.svg",
+  "models": [
+    {
+      "id": 12813,
+      "name": "Landa Trailer",
+      "slug": "landa-trailer"
+    },
+    {
+      "id": 22393,
+      "name": "Landau",
+      "slug": "landau"
+    },
+    {
+      "id": 27080,
+      "name": "Landa",
+      "slug": "landa"
+    }
+  ]
+}

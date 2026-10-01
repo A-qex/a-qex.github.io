@@ -1,0 +1,13 @@
+{
+  "id": 2197,
+  "name": "LLR TRAILERS",
+  "slug": "llr-trailers",
+  "logo": "logos/llr-trailers.svg",
+  "models": [
+    {
+      "id": 5984,
+      "name": "Large Lift Rentals",
+      "slug": "large-lift-rentals"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12899,
+  "name": "MYSA",
+  "slug": "mysa",
+  "logo": "logos/mysa.svg",
+  "models": [
+    {
+      "id": 33874,
+      "name": "Mysa",
+      "slug": "mysa"
+    }
+  ]
+}

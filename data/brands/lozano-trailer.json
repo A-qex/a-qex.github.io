@@ -1,0 +1,13 @@
+{
+  "id": 9988,
+  "name": "LOZANO TRAILER",
+  "slug": "lozano-trailer",
+  "logo": "logos/lozano-trailer.svg",
+  "models": [
+    {
+      "id": 25840,
+      "name": "Lozano Trailer",
+      "slug": "lozano-trailer"
+    }
+  ]
+}

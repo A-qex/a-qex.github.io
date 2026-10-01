@@ -1,0 +1,13 @@
+{
+  "id": 4206,
+  "name": "JOHNSON TRUCK BODIES",
+  "slug": "johnson-truck-bodies",
+  "logo": "logos/johnson-truck-bodies.svg",
+  "models": [
+    {
+      "id": 8972,
+      "name": "Johnson Truck Bodies",
+      "slug": "johnson-truck-bodies"
+    }
+  ]
+}

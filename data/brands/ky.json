@@ -1,0 +1,983 @@
+{
+  "id": 9677,
+  "name": "KY",
+  "slug": "ky",
+  "logo": "logos/ky.svg",
+  "models": [
+    {
+      "id": 4872,
+      "name": "People 50 2T",
+      "slug": "people-50-2t"
+    },
+    {
+      "id": 4875,
+      "name": "People S 50 4T",
+      "slug": "people-s-50-4t"
+    },
+    {
+      "id": 4877,
+      "name": "Vitality 50 4T",
+      "slug": "vitality-50-4t"
+    },
+    {
+      "id": 4879,
+      "name": "Super 8 50",
+      "slug": "super-8-50"
+    },
+    {
+      "id": 4880,
+      "name": "Super 8 150",
+      "slug": "super-8-150"
+    },
+    {
+      "id": 5025,
+      "name": "Backyard Choppers",
+      "slug": "backyard-choppers"
+    },
+    {
+      "id": 5548,
+      "name": "People",
+      "slug": "people"
+    },
+    {
+      "id": 5549,
+      "name": "Venox",
+      "slug": "venox"
+    },
+    {
+      "id": 5550,
+      "name": "Quannon",
+      "slug": "quannon"
+    },
+    {
+      "id": 5551,
+      "name": "Super 9",
+      "slug": "super-9"
+    },
+    {
+      "id": 5552,
+      "name": "B&W",
+      "slug": "b-w"
+    },
+    {
+      "id": 5553,
+      "name": "Grandvista",
+      "slug": "grandvista"
+    },
+    {
+      "id": 5554,
+      "name": "Sting",
+      "slug": "sting"
+    },
+    {
+      "id": 5555,
+      "name": "Xciting",
+      "slug": "xciting"
+    },
+    {
+      "id": 5556,
+      "name": "Yager",
+      "slug": "yager"
+    },
+    {
+      "id": 5557,
+      "name": "Vitality",
+      "slug": "vitality"
+    },
+    {
+      "id": 5558,
+      "name": "Agility City",
+      "slug": "agility-city"
+    },
+    {
+      "id": 5559,
+      "name": "Sento",
+      "slug": "sento"
+    },
+    {
+      "id": 5560,
+      "name": "Downtown",
+      "slug": "downtown"
+    },
+    {
+      "id": 5561,
+      "name": "Compagno",
+      "slug": "compagno"
+    },
+    {
+      "id": 5562,
+      "name": "Myroad",
+      "slug": "myroad"
+    },
+    {
+      "id": 5563,
+      "name": "Movie",
+      "slug": "movie"
+    },
+    {
+      "id": 5571,
+      "name": "Like 50 / Compagno 50",
+      "slug": "like-50-compagno-50"
+    },
+    {
+      "id": 5574,
+      "name": "Like 200 / Compagno 200",
+      "slug": "like-200-compagno-200"
+    },
+    {
+      "id": 5576,
+      "name": "Agility",
+      "slug": "agility"
+    },
+    {
+      "id": 5577,
+      "name": "Super 8-50 2T",
+      "slug": "super-8-50-2t"
+    },
+    {
+      "id": 5803,
+      "name": "Dry Freight Trailer",
+      "slug": "dry-freight-trailer"
+    },
+    {
+      "id": 5986,
+      "name": "Lucky MFG",
+      "slug": "lucky-mfg"
+    },
+    {
+      "id": 6896,
+      "name": "Porkys Chopper",
+      "slug": "porkys-chopper"
+    },
+    {
+      "id": 7279,
+      "name": "Rocky Mountain Choppers",
+      "slug": "rocky-mountain-choppers"
+    },
+    {
+      "id": 7280,
+      "name": "Rocky Mountain Manufacturing",
+      "slug": "rocky-mountain-manufacturing"
+    },
+    {
+      "id": 7281,
+      "name": "Rocky Mountain Trailer Company",
+      "slug": "rocky-mountain-trailer-company"
+    },
+    {
+      "id": 7282,
+      "name": "Rocky Mountain Trailers",
+      "slug": "rocky-mountain-trailers"
+    },
+    {
+      "id": 7283,
+      "name": "Rocky Mountain Welding & Fabricating Inc.",
+      "slug": "rocky-mountain-welding-fabricating-inc"
+    },
+    {
+      "id": 7320,
+      "name": "Skyline Corporation",
+      "slug": "skyline-corporation"
+    },
+    {
+      "id": 7540,
+      "name": "TEBCO of KY, Inc",
+      "slug": "tebco-of-ky-inc"
+    },
+    {
+      "id": 8378,
+      "name": "Zacky's Custom Rods",
+      "slug": "zacky-s-custom-rods"
+    },
+    {
+      "id": 9781,
+      "name": "Kyfab",
+      "slug": "kyfab"
+    },
+    {
+      "id": 10584,
+      "name": "16\" Flat Bed Scooter",
+      "slug": "16-flat-bed-scooter"
+    },
+    {
+      "id": 10585,
+      "name": "Step Over Frame",
+      "slug": "step-over-frame"
+    },
+    {
+      "id": 10586,
+      "name": "Flat Bed Scooter",
+      "slug": "flat-bed-scooter"
+    },
+    {
+      "id": 11321,
+      "name": "Super 8",
+      "slug": "super-8"
+    },
+    {
+      "id": 11322,
+      "name": "K-Pipe",
+      "slug": "k-pipe"
+    },
+    {
+      "id": 11439,
+      "name": "Kyzer Aluminum Inc.",
+      "slug": "kyzer-aluminum-inc"
+    },
+    {
+      "id": 12196,
+      "name": "Valkyrie Trailers",
+      "slug": "valkyrie-trailers"
+    },
+    {
+      "id": 12274,
+      "name": "Skyline",
+      "slug": "skyline"
+    },
+    {
+      "id": 12917,
+      "name": "PEOPLE 50 2T,PEOPLE 50",
+      "slug": "people-50-2t-people-50"
+    },
+    {
+      "id": 15384,
+      "name": "Skycoach International Inc",
+      "slug": "skycoach-international-inc"
+    },
+    {
+      "id": 18013,
+      "name": "Lucky Devil Metal Works",
+      "slug": "lucky-devil-metal-works"
+    },
+    {
+      "id": 18066,
+      "name": "Key Largo",
+      "slug": "key-largo"
+    },
+    {
+      "id": 18067,
+      "name": "Funtime",
+      "slug": "funtime"
+    },
+    {
+      "id": 18068,
+      "name": "Golden Falcon",
+      "slug": "golden-falcon"
+    },
+    {
+      "id": 18069,
+      "name": "Weekender",
+      "slug": "weekender"
+    },
+    {
+      "id": 18070,
+      "name": "Layton",
+      "slug": "layton"
+    },
+    {
+      "id": 18071,
+      "name": "Nomad",
+      "slug": "nomad"
+    },
+    {
+      "id": 18072,
+      "name": "Skyline Park",
+      "slug": "skyline-park"
+    },
+    {
+      "id": 18073,
+      "name": "Aljo Aly",
+      "slug": "aljo-aly"
+    },
+    {
+      "id": 18074,
+      "name": "Seaview",
+      "slug": "seaview"
+    },
+    {
+      "id": 18075,
+      "name": "Crestwood Lite",
+      "slug": "crestwood-lite"
+    },
+    {
+      "id": 18076,
+      "name": "Outland",
+      "slug": "outland"
+    },
+    {
+      "id": 18077,
+      "name": "Mountain View",
+      "slug": "mountain-view"
+    },
+    {
+      "id": 18078,
+      "name": "Boomer",
+      "slug": "boomer"
+    },
+    {
+      "id": 18361,
+      "name": "SKYTOP BREWSTER CO.",
+      "slug": "skytop-brewster-co"
+    },
+    {
+      "id": 18769,
+      "name": "East Kentucky Trailers Mfg Co",
+      "slug": "east-kentucky-trailers-mfg-co"
+    },
+    {
+      "id": 20301,
+      "name": "Rocky ATV Trailers Inc",
+      "slug": "rocky-atv-trailers-inc"
+    },
+    {
+      "id": 20836,
+      "name": "BACKYARD TRAILERS, LLC",
+      "slug": "backyard-trailers-llc"
+    },
+    {
+      "id": 21138,
+      "name": "Rocky Top Trailers",
+      "slug": "rocky-top-trailers"
+    },
+    {
+      "id": 21846,
+      "name": "Tomos/Kymco Products",
+      "slug": "tomos-kymco-products"
+    },
+    {
+      "id": 22267,
+      "name": "Chipper",
+      "slug": "chipper"
+    },
+    {
+      "id": 22268,
+      "name": "Debarker",
+      "slug": "debarker"
+    },
+    {
+      "id": 22269,
+      "name": "Tub Grinder",
+      "slug": "tub-grinder"
+    },
+    {
+      "id": 22271,
+      "name": "Horizontal Grinder",
+      "slug": "horizontal-grinder"
+    },
+    {
+      "id": 22272,
+      "name": "Logging Trailer",
+      "slug": "logging-trailer"
+    },
+    {
+      "id": 22403,
+      "name": "Skylift",
+      "slug": "skylift"
+    },
+    {
+      "id": 23571,
+      "name": "Husky Trailer Manufacturing Co",
+      "slug": "husky-trailer-manufacturing-co"
+    },
+    {
+      "id": 24656,
+      "name": "E100",
+      "slug": "e100"
+    },
+    {
+      "id": 24657,
+      "name": "E200",
+      "slug": "e200"
+    },
+    {
+      "id": 24658,
+      "name": "E300",
+      "slug": "e300"
+    },
+    {
+      "id": 24659,
+      "name": "E400",
+      "slug": "e400"
+    },
+    {
+      "id": 24660,
+      "name": "E500",
+      "slug": "e500"
+    },
+    {
+      "id": 24661,
+      "name": "E600",
+      "slug": "e600"
+    },
+    {
+      "id": 24662,
+      "name": "E700",
+      "slug": "e700"
+    },
+    {
+      "id": 24663,
+      "name": "E800",
+      "slug": "e800"
+    },
+    {
+      "id": 24664,
+      "name": "E900",
+      "slug": "e900"
+    },
+    {
+      "id": 24665,
+      "name": "H100",
+      "slug": "h100"
+    },
+    {
+      "id": 24666,
+      "name": "H200",
+      "slug": "h200"
+    },
+    {
+      "id": 24667,
+      "name": "H300",
+      "slug": "h300"
+    },
+    {
+      "id": 24668,
+      "name": "H400",
+      "slug": "h400"
+    },
+    {
+      "id": 24669,
+      "name": "H500",
+      "slug": "h500"
+    },
+    {
+      "id": 24670,
+      "name": "H600",
+      "slug": "h600"
+    },
+    {
+      "id": 24753,
+      "name": "EV100",
+      "slug": "ev100"
+    },
+    {
+      "id": 24754,
+      "name": "EV200",
+      "slug": "ev200"
+    },
+    {
+      "id": 25405,
+      "name": "Spade",
+      "slug": "spade"
+    },
+    {
+      "id": 25406,
+      "name": "Like 50 (4T) / Like 150",
+      "slug": "like-50-4t-like-150"
+    },
+    {
+      "id": 27685,
+      "name": "Like 50 / M50 / A-Town 50",
+      "slug": "like-50-m50-a-town-50"
+    },
+    {
+      "id": 27719,
+      "name": "ST50-11/ST125-11",
+      "slug": "st50-11-st125-11"
+    },
+    {
+      "id": 27731,
+      "name": "ST50-6/ST50-6B/ST125-6/ST125-6B",
+      "slug": "st50-6-st50-6b-st125-6-st125-6b"
+    },
+    {
+      "id": 27977,
+      "name": "Like 200i / Like 200i LX",
+      "slug": "like-200i-like-200i-lx"
+    },
+    {
+      "id": 28106,
+      "name": "RMC 3A",
+      "slug": "rmc-3a"
+    },
+    {
+      "id": 28107,
+      "name": "RMC 4A",
+      "slug": "rmc-4a"
+    },
+    {
+      "id": 28108,
+      "name": "RMC 5A",
+      "slug": "rmc-5a"
+    },
+    {
+      "id": 28109,
+      "name": "RMC 6A",
+      "slug": "rmc-6a"
+    },
+    {
+      "id": 28295,
+      "name": "AK 550",
+      "slug": "ak-550"
+    },
+    {
+      "id": 28423,
+      "name": "ST50-8/ST50-8A/ST125-8/ST125-8A",
+      "slug": "st50-8-st50-8a-st125-8-st125-8a"
+    },
+    {
+      "id": 28431,
+      "name": "ST50-1/ST125-1",
+      "slug": "st50-1-st125-1"
+    },
+    {
+      "id": 28432,
+      "name": "ST50-15/ST125-15",
+      "slug": "st50-15-st125-15"
+    },
+    {
+      "id": 28433,
+      "name": "ST50-18/ST125-18",
+      "slug": "st50-18-st125-18"
+    },
+    {
+      "id": 28434,
+      "name": "ST50-19/ST125-19",
+      "slug": "st50-19-st125-19"
+    },
+    {
+      "id": 28435,
+      "name": "ST50-A/ST125-A",
+      "slug": "st50-a-st125-a"
+    },
+    {
+      "id": 28823,
+      "name": "X-Town",
+      "slug": "x-town"
+    },
+    {
+      "id": 28824,
+      "name": "Like",
+      "slug": "like"
+    },
+    {
+      "id": 29335,
+      "name": "AKY",
+      "slug": "aky"
+    },
+    {
+      "id": 29402,
+      "name": "M7",
+      "slug": "m7"
+    },
+    {
+      "id": 29405,
+      "name": "H10",
+      "slug": "h10"
+    },
+    {
+      "id": 30557,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30558,
+      "name": "SMD",
+      "slug": "smd"
+    },
+    {
+      "id": 30564,
+      "name": "H1",
+      "slug": "h1"
+    },
+    {
+      "id": 30820,
+      "name": "City Delivery Trailer",
+      "slug": "city-delivery-trailer"
+    },
+    {
+      "id": 30821,
+      "name": "Drop Trailer",
+      "slug": "drop-trailer"
+    },
+    {
+      "id": 30822,
+      "name": "Electronics Trailer",
+      "slug": "electronics-trailer"
+    },
+    {
+      "id": 30823,
+      "name": "Furniture Trailer",
+      "slug": "furniture-trailer"
+    },
+    {
+      "id": 30824,
+      "name": "Grain Trailer",
+      "slug": "grain-trailer"
+    },
+    {
+      "id": 30825,
+      "name": "Open Top Trailer",
+      "slug": "open-top-trailer"
+    },
+    {
+      "id": 30826,
+      "name": "Livestock Trailer",
+      "slug": "livestock-trailer"
+    },
+    {
+      "id": 30827,
+      "name": "Pole Trailer",
+      "slug": "pole-trailer"
+    },
+    {
+      "id": 30828,
+      "name": "Refrigerated Trailer",
+      "slug": "refrigerated-trailer"
+    },
+    {
+      "id": 30829,
+      "name": "Special Trailer",
+      "slug": "special-trailer"
+    },
+    {
+      "id": 30830,
+      "name": "Trailer Chassis",
+      "slug": "trailer-chassis"
+    },
+    {
+      "id": 31387,
+      "name": "M1",
+      "slug": "m1"
+    },
+    {
+      "id": 31390,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 31393,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 31396,
+      "name": "M6",
+      "slug": "m6"
+    },
+    {
+      "id": 31399,
+      "name": "M4",
+      "slug": "m4"
+    },
+    {
+      "id": 31402,
+      "name": "M5",
+      "slug": "m5"
+    },
+    {
+      "id": 31405,
+      "name": "M8",
+      "slug": "m8"
+    },
+    {
+      "id": 31408,
+      "name": "M11",
+      "slug": "m11"
+    },
+    {
+      "id": 31411,
+      "name": "M9",
+      "slug": "m9"
+    },
+    {
+      "id": 31414,
+      "name": "H8",
+      "slug": "h8"
+    },
+    {
+      "id": 31478,
+      "name": "Backyard Structures",
+      "slug": "backyard-structures"
+    },
+    {
+      "id": 31480,
+      "name": "Proto",
+      "slug": "proto"
+    },
+    {
+      "id": 31977,
+      "name": "EA",
+      "slug": "ea"
+    },
+    {
+      "id": 31979,
+      "name": "EB",
+      "slug": "eb"
+    },
+    {
+      "id": 31981,
+      "name": "EC",
+      "slug": "ec"
+    },
+    {
+      "id": 31983,
+      "name": "ED",
+      "slug": "ed"
+    },
+    {
+      "id": 31985,
+      "name": "EE",
+      "slug": "ee"
+    },
+    {
+      "id": 31987,
+      "name": "EF",
+      "slug": "ef"
+    },
+    {
+      "id": 31989,
+      "name": "EG",
+      "slug": "eg"
+    },
+    {
+      "id": 31991,
+      "name": "EH",
+      "slug": "eh"
+    },
+    {
+      "id": 31993,
+      "name": "EP",
+      "slug": "ep"
+    },
+    {
+      "id": 31995,
+      "name": "EM",
+      "slug": "em"
+    },
+    {
+      "id": 31997,
+      "name": "EL",
+      "slug": "el"
+    },
+    {
+      "id": 31999,
+      "name": "ET",
+      "slug": "et"
+    },
+    {
+      "id": 32679,
+      "name": "HB1",
+      "slug": "hb1"
+    },
+    {
+      "id": 32686,
+      "name": "B01",
+      "slug": "b01"
+    },
+    {
+      "id": 32692,
+      "name": "C06",
+      "slug": "c06"
+    },
+    {
+      "id": 32699,
+      "name": "NC05",
+      "slug": "nc05"
+    },
+    {
+      "id": 32706,
+      "name": "NC09",
+      "slug": "nc09"
+    },
+    {
+      "id": 32713,
+      "name": "HR7",
+      "slug": "hr7"
+    },
+    {
+      "id": 32720,
+      "name": "HS1",
+      "slug": "hs1"
+    },
+    {
+      "id": 32727,
+      "name": "Q01",
+      "slug": "q01"
+    },
+    {
+      "id": 32734,
+      "name": "Q05",
+      "slug": "q05"
+    },
+    {
+      "id": 32741,
+      "name": "KH01",
+      "slug": "kh01"
+    },
+    {
+      "id": 32748,
+      "name": "HS6",
+      "slug": "hs6"
+    },
+    {
+      "id": 32755,
+      "name": "MH3",
+      "slug": "mh3"
+    },
+    {
+      "id": 32762,
+      "name": "HR4",
+      "slug": "hr4"
+    },
+    {
+      "id": 32769,
+      "name": "HR2",
+      "slug": "hr2"
+    },
+    {
+      "id": 32776,
+      "name": "HR9",
+      "slug": "hr9"
+    },
+    {
+      "id": 32783,
+      "name": "HS2",
+      "slug": "hs2"
+    },
+    {
+      "id": 32790,
+      "name": "HT5",
+      "slug": "ht5"
+    },
+    {
+      "id": 32797,
+      "name": "HR8",
+      "slug": "hr8"
+    },
+    {
+      "id": 32804,
+      "name": "HR10",
+      "slug": "hr10"
+    },
+    {
+      "id": 32811,
+      "name": "MH6",
+      "slug": "mh6"
+    },
+    {
+      "id": 32818,
+      "name": "MX06",
+      "slug": "mx06"
+    },
+    {
+      "id": 32825,
+      "name": "MX09",
+      "slug": "mx09"
+    },
+    {
+      "id": 32832,
+      "name": "MX10",
+      "slug": "mx10"
+    },
+    {
+      "id": 33121,
+      "name": "Mosky Trailers",
+      "slug": "mosky-trailers"
+    },
+    {
+      "id": 35104,
+      "name": "Duck",
+      "slug": "duck"
+    },
+    {
+      "id": 35268,
+      "name": "AK 550i",
+      "slug": "ak-550i"
+    },
+    {
+      "id": 35269,
+      "name": "CV3",
+      "slug": "cv3"
+    },
+    {
+      "id": 36059,
+      "name": "Backyard TRS",
+      "slug": "backyard-trs"
+    },
+    {
+      "id": 36123,
+      "name": "Southern Sky",
+      "slug": "southern-sky"
+    },
+    {
+      "id": 37246,
+      "name": "AK 575",
+      "slug": "ak-575"
+    },
+    {
+      "id": 37625,
+      "name": "Sky Plate",
+      "slug": "sky-plate"
+    },
+    {
+      "id": 37627,
+      "name": "ZF3000DGY",
+      "slug": "zf3000dgy"
+    },
+    {
+      "id": 37628,
+      "name": "ZF4000DGY",
+      "slug": "zf4000dgy"
+    },
+    {
+      "id": 37874,
+      "name": "Skyline Metal Work",
+      "slug": "skyline-metal-work"
+    },
+    {
+      "id": 37983,
+      "name": "TUSKY",
+      "slug": "tusky"
+    },
+    {
+      "id": 38424,
+      "name": "HT-X",
+      "slug": "ht-x"
+    },
+    {
+      "id": 38425,
+      "name": "HT-S",
+      "slug": "ht-s"
+    },
+    {
+      "id": 38426,
+      "name": "HT-C",
+      "slug": "ht-c"
+    },
+    {
+      "id": 38427,
+      "name": "HT-A",
+      "slug": "ht-a"
+    },
+    {
+      "id": 38428,
+      "name": "HT-F",
+      "slug": "ht-f"
+    },
+    {
+      "id": 38429,
+      "name": "HT-R",
+      "slug": "ht-r"
+    },
+    {
+      "id": 38430,
+      "name": "HT-U",
+      "slug": "ht-u"
+    },
+    {
+      "id": 38431,
+      "name": "HT-9",
+      "slug": "ht-9"
+    }
+  ]
+}

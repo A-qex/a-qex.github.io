@@ -1,0 +1,13 @@
+{
+  "id": 4258,
+  "name": "LAWTON TRAILERS",
+  "slug": "lawton-trailers",
+  "logo": "logos/lawton-trailers.svg",
+  "models": [
+    {
+      "id": 9035,
+      "name": "Lawton Trailers, Inc.",
+      "slug": "lawton-trailers-inc"
+    }
+  ]
+}

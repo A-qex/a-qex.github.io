@@ -1,0 +1,28 @@
+{
+  "id": 11100,
+  "name": "LONGHORN",
+  "slug": "longhorn",
+  "logo": "logos/longhorn.svg",
+  "models": [
+    {
+      "id": 6028,
+      "name": "Mckinley Enterprises dba Longhorn Trailers",
+      "slug": "mckinley-enterprises-dba-longhorn-trailers"
+    },
+    {
+      "id": 22833,
+      "name": "East Texas Longhorn Trailers, LLC",
+      "slug": "east-texas-longhorn-trailers-llc"
+    },
+    {
+      "id": 22987,
+      "name": "Longhorn Trailer Company",
+      "slug": "longhorn-trailer-company"
+    },
+    {
+      "id": 28934,
+      "name": "Longhorn",
+      "slug": "longhorn"
+    }
+  ]
+}

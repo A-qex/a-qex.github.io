@@ -1,0 +1,13 @@
+{
+  "id": 5203,
+  "name": "KNIGHT'S DRAGON SERVICE",
+  "slug": "knight-s-dragon-service",
+  "logo": "logos/knight-s-dragon-service.svg",
+  "models": [
+    {
+      "id": 13111,
+      "name": "Knight's Dragon Service",
+      "slug": "knight-s-dragon-service"
+    }
+  ]
+}

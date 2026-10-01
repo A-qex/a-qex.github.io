@@ -1,0 +1,13 @@
+{
+  "id": 1903,
+  "name": "JMD MOTOR COMPANY",
+  "slug": "jmd-motor-company",
+  "logo": "logos/jmd-motor-company.svg",
+  "models": [
+    {
+      "id": 5434,
+      "name": "JMD Motor Company",
+      "slug": "jmd-motor-company"
+    }
+  ]
+}

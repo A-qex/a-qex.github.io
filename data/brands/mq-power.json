@@ -1,0 +1,13 @@
+{
+  "id": 2910,
+  "name": "MQ POWER",
+  "slug": "mq-power",
+  "logo": "logos/mq-power.svg",
+  "models": [
+    {
+      "id": 6862,
+      "name": "MQ Power (Multiquip)",
+      "slug": "mq-power-multiquip"
+    }
+  ]
+}

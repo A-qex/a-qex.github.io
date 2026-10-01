@@ -1,0 +1,13 @@
+{
+  "id": 14074,
+  "name": "GEN 3",
+  "slug": "gen-3",
+  "logo": "logos/gen-3.svg",
+  "models": [
+    {
+      "id": 37924,
+      "name": "Gen 3",
+      "slug": "gen-3"
+    }
+  ]
+}

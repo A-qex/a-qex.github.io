@@ -1,0 +1,13 @@
+{
+  "id": 12139,
+  "name": "JELIN",
+  "slug": "jelin",
+  "logo": "logos/jelin.svg",
+  "models": [
+    {
+      "id": 31550,
+      "name": "JELIN",
+      "slug": "jelin"
+    }
+  ]
+}

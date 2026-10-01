@@ -1,0 +1,18 @@
+{
+  "id": 6643,
+  "name": "JM TRAILERS",
+  "slug": "jm-trailers",
+  "logo": "logos/jm-trailers.svg",
+  "models": [
+    {
+      "id": 18009,
+      "name": "JM TRAILERS",
+      "slug": "jm-trailers"
+    },
+    {
+      "id": 30627,
+      "name": "JJM TRAILERS LLC",
+      "slug": "jjm-trailers-llc"
+    }
+  ]
+}

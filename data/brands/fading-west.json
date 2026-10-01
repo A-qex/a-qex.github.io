@@ -1,0 +1,13 @@
+{
+  "id": 12871,
+  "name": "FADING WEST",
+  "slug": "fading-west",
+  "logo": "logos/fading-west.svg",
+  "models": [
+    {
+      "id": 33841,
+      "name": "FADING WEST",
+      "slug": "fading-west"
+    }
+  ]
+}

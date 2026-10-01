@@ -1,0 +1,13 @@
+{
+  "id": 2084,
+  "name": "KIMBEL MANUFACTURING",
+  "slug": "kimbel-manufacturing",
+  "logo": "logos/kimbel-manufacturing.svg",
+  "models": [
+    {
+      "id": 5839,
+      "name": "Kimbel Manufacturing, LLC",
+      "slug": "kimbel-manufacturing-llc"
+    }
+  ]
+}

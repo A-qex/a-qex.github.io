@@ -1,0 +1,13 @@
+{
+  "id": 2348,
+  "name": "MEDICAL COACHES",
+  "slug": "medical-coaches",
+  "logo": "logos/medical-coaches.svg",
+  "models": [
+    {
+      "id": 6124,
+      "name": "Medical Coaches, Inc.",
+      "slug": "medical-coaches-inc"
+    }
+  ]
+}

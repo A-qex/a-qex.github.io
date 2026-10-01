@@ -1,0 +1,88 @@
+{
+  "id": 10743,
+  "name": "FORT",
+  "slug": "fort",
+  "logo": "logos/fort.svg",
+  "models": [
+    {
+      "id": 4457,
+      "name": "Fortitude Manufacturing",
+      "slug": "fortitude-manufacturing"
+    },
+    {
+      "id": 4460,
+      "name": "Rt.C",
+      "slug": "rt-c"
+    },
+    {
+      "id": 4461,
+      "name": "Rk.S",
+      "slug": "rk-s"
+    },
+    {
+      "id": 4462,
+      "name": "Rt.S",
+      "slug": "rt-s"
+    },
+    {
+      "id": 4463,
+      "name": "Rt.V",
+      "slug": "rt-v"
+    },
+    {
+      "id": 4464,
+      "name": "Rt.X",
+      "slug": "rt-x"
+    },
+    {
+      "id": 5268,
+      "name": "COMFORT CAMPER",
+      "slug": "comfort-camper"
+    },
+    {
+      "id": 5274,
+      "name": "COMFORTS OF HOME SERVICES",
+      "slug": "comforts-of-home-services"
+    },
+    {
+      "id": 5428,
+      "name": "Komfort/KarryAll",
+      "slug": "komfort-karryall"
+    },
+    {
+      "id": 12078,
+      "name": "Lefort",
+      "slug": "lefort"
+    },
+    {
+      "id": 14248,
+      "name": "MonDak Portables LLC",
+      "slug": "mondak-portables-llc"
+    },
+    {
+      "id": 28188,
+      "name": "Fort",
+      "slug": "fort"
+    },
+    {
+      "id": 31449,
+      "name": "FORTE BIMETAL",
+      "slug": "forte-bimetal"
+    },
+    {
+      "id": 34891,
+      "name": "Forte",
+      "slug": "forte"
+    },
+    {
+      "id": 35176,
+      "name": "Hitch and Trailers of Fort Myers",
+      "slug": "hitch-and-trailers-of-fort-myers"
+    },
+    {
+      "id": 35441,
+      "name": "Comfort Hoof Care",
+      "slug": "comfort-hoof-care"
+    }
+  ]
+}

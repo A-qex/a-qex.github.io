@@ -1,0 +1,13 @@
+{
+  "id": 14097,
+  "name": "KRK TRAILERS",
+  "slug": "krk-trailers",
+  "logo": "logos/krk-trailers.svg",
+  "models": [
+    {
+      "id": 37969,
+      "name": "KRK Trailers",
+      "slug": "krk-trailers"
+    }
+  ]
+}

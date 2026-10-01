@@ -1,0 +1,13 @@
+{
+  "id": 12943,
+  "name": "HUNT FAB (HF)",
+  "slug": "hunt-fab-hf",
+  "logo": "logos/hunt-fab-hf.svg",
+  "models": [
+    {
+      "id": 34014,
+      "name": "HUNT FAB (HF)",
+      "slug": "hunt-fab-hf"
+    }
+  ]
+}

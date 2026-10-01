@@ -1,0 +1,13 @@
+{
+  "id": 1848,
+  "name": "GENERAL TRUCK BODY",
+  "slug": "general-truck-body",
+  "logo": "logos/general-truck-body.svg",
+  "models": [
+    {
+      "id": 5337,
+      "name": "GENERAL TRUCK BODY",
+      "slug": "general-truck-body"
+    }
+  ]
+}

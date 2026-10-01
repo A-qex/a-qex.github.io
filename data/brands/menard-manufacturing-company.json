@@ -1,0 +1,13 @@
+{
+  "id": 2349,
+  "name": "MENARD MANUFACTURING COMPANY",
+  "slug": "menard-manufacturing-company",
+  "logo": "logos/menard-manufacturing-company.svg",
+  "models": [
+    {
+      "id": 6125,
+      "name": "Menard Manufacturing Company, Inc.",
+      "slug": "menard-manufacturing-company-inc"
+    }
+  ]
+}

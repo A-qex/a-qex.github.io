@@ -1,0 +1,13 @@
+{
+  "id": 4080,
+  "name": "FISCHER THARP",
+  "slug": "fischer-tharp",
+  "logo": "logos/fischer-tharp.svg",
+  "models": [
+    {
+      "id": 8788,
+      "name": "Fischer Tharp LLC",
+      "slug": "fischer-tharp-llc"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 12628,
+  "name": "LUQI",
+  "slug": "luqi",
+  "logo": "logos/luqi.svg",
+  "models": [
+    {
+      "id": 33137,
+      "name": "HL",
+      "slug": "hl"
+    },
+    {
+      "id": 33139,
+      "name": "LUQI",
+      "slug": "luqi"
+    }
+  ]
+}

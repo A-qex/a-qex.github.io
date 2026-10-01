@@ -1,0 +1,18 @@
+{
+  "id": 7985,
+  "name": "INTEGRA MANUFACTURING INC",
+  "slug": "integra-manufacturing-inc",
+  "logo": "logos/integra-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 21376,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 21377,
+      "name": "Special",
+      "slug": "special"
+    }
+  ]
+}

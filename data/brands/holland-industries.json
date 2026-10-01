@@ -1,0 +1,13 @@
+{
+  "id": 5558,
+  "name": "HOLLAND INDUSTRIES",
+  "slug": "holland-industries",
+  "logo": "logos/holland-industries.svg",
+  "models": [
+    {
+      "id": 14360,
+      "name": "Holland Trailers",
+      "slug": "holland-trailers"
+    }
+  ]
+}

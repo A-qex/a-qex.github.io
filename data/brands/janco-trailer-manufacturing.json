@@ -1,0 +1,13 @@
+{
+  "id": 8820,
+  "name": "JANCO TRAILER MANUFACTURING",
+  "slug": "janco-trailer-manufacturing",
+  "logo": "logos/janco-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 22919,
+      "name": "Janco Trailer Manufacturing",
+      "slug": "janco-trailer-manufacturing"
+    }
+  ]
+}

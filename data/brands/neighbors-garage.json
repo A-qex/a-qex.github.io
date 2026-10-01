@@ -1,0 +1,13 @@
+{
+  "id": 2851,
+  "name": "NEIGHBORS GARAGE",
+  "slug": "neighbors-garage",
+  "logo": "logos/neighbors-garage.svg",
+  "models": [
+    {
+      "id": 6795,
+      "name": "Neighbors Garage",
+      "slug": "neighbors-garage"
+    }
+  ]
+}

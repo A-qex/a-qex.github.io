@@ -1,0 +1,13 @@
+{
+  "id": 6495,
+  "name": "MTX",
+  "slug": "mtx",
+  "logo": "logos/mtx.svg",
+  "models": [
+    {
+      "id": 17814,
+      "name": "MTX",
+      "slug": "mtx"
+    }
+  ]
+}

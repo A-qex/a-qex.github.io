@@ -1,0 +1,13 @@
+{
+  "id": 5174,
+  "name": "LVTRL",
+  "slug": "lvtrl",
+  "logo": "logos/lvtrl.svg",
+  "models": [
+    {
+      "id": 13015,
+      "name": "LVTRL",
+      "slug": "lvtrl"
+    }
+  ]
+}

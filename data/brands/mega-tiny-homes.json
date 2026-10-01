@@ -1,0 +1,53 @@
+{
+  "id": 9950,
+  "name": "MEGA TINY HOMES",
+  "slug": "mega-tiny-homes",
+  "logo": "logos/mega-tiny-homes.svg",
+  "models": [
+    {
+      "id": 25728,
+      "name": "Tollgate",
+      "slug": "tollgate"
+    },
+    {
+      "id": 25729,
+      "name": "Tollgate Summit",
+      "slug": "tollgate-summit"
+    },
+    {
+      "id": 25730,
+      "name": "Eagle Cap",
+      "slug": "eagle-cap"
+    },
+    {
+      "id": 25731,
+      "name": "Eagle Cap Summit",
+      "slug": "eagle-cap-summit"
+    },
+    {
+      "id": 25732,
+      "name": "Blue Mountain",
+      "slug": "blue-mountain"
+    },
+    {
+      "id": 25733,
+      "name": "Blue Mountain Summit",
+      "slug": "blue-mountain-summit"
+    },
+    {
+      "id": 28071,
+      "name": "Bridgeview",
+      "slug": "bridgeview"
+    },
+    {
+      "id": 28072,
+      "name": "Bear",
+      "slug": "bear"
+    },
+    {
+      "id": 30388,
+      "name": "Mega Tiny Homes",
+      "slug": "mega-tiny-homes"
+    }
+  ]
+}

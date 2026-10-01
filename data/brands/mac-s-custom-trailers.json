@@ -1,0 +1,13 @@
+{
+  "id": 7843,
+  "name": "MAC'S CUSTOM TRAILERS",
+  "slug": "mac-s-custom-trailers",
+  "logo": "logos/mac-s-custom-trailers.svg",
+  "models": [
+    {
+      "id": 21027,
+      "name": "Mac's Custom Trailers",
+      "slug": "mac-s-custom-trailers"
+    }
+  ]
+}

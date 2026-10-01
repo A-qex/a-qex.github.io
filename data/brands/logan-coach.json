@@ -1,0 +1,83 @@
+{
+  "id": 2113,
+  "name": "LOGAN COACH",
+  "slug": "logan-coach",
+  "logo": "logos/logan-coach.svg",
+  "models": [
+    {
+      "id": 5882,
+      "name": "Logan Coach",
+      "slug": "logan-coach"
+    },
+    {
+      "id": 26226,
+      "name": "XT/XTR",
+      "slug": "xt-xtr"
+    },
+    {
+      "id": 26227,
+      "name": "Razor",
+      "slug": "razor"
+    },
+    {
+      "id": 26228,
+      "name": "Edge",
+      "slug": "edge"
+    },
+    {
+      "id": 26229,
+      "name": "Riot",
+      "slug": "riot"
+    },
+    {
+      "id": 26230,
+      "name": "Rampage",
+      "slug": "rampage"
+    },
+    {
+      "id": 26231,
+      "name": "Warmblood",
+      "slug": "warmblood"
+    },
+    {
+      "id": 26232,
+      "name": "Stockman/Stock Combo",
+      "slug": "stockman-stock-combo"
+    },
+    {
+      "id": 26233,
+      "name": "Silver Eagle",
+      "slug": "silver-eagle"
+    },
+    {
+      "id": 26234,
+      "name": "Contractor",
+      "slug": "contractor"
+    },
+    {
+      "id": 26235,
+      "name": "Horsepower",
+      "slug": "horsepower"
+    },
+    {
+      "id": 26236,
+      "name": "Bullseye",
+      "slug": "bullseye"
+    },
+    {
+      "id": 26237,
+      "name": "Crossfire",
+      "slug": "crossfire"
+    },
+    {
+      "id": 26238,
+      "name": "Limited/Select",
+      "slug": "limited-select"
+    },
+    {
+      "id": 26239,
+      "name": "Sports Hauler",
+      "slug": "sports-hauler"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7649,
+  "name": "JOE'S MOTORCYCLES",
+  "slug": "joe-s-motorcycles",
+  "logo": "logos/joe-s-motorcycles.svg",
+  "models": [
+    {
+      "id": 20592,
+      "name": "Joe's Motorcycles",
+      "slug": "joe-s-motorcycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2430,
+  "name": "MILL STREET CUSTOMS",
+  "slug": "mill-street-customs",
+  "logo": "logos/mill-street-customs.svg",
+  "models": [
+    {
+      "id": 6244,
+      "name": "Mill Street Customs Inc.",
+      "slug": "mill-street-customs-inc"
+    }
+  ]
+}

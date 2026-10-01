@@ -1,0 +1,588 @@
+{
+  "id": 13281,
+  "name": "GM",
+  "slug": "gm",
+  "logo": "logos/gm.svg",
+  "models": [
+    {
+      "id": 1855,
+      "name": "Acadia",
+      "slug": "acadia"
+    },
+    {
+      "id": 1856,
+      "name": "Savana",
+      "slug": "savana"
+    },
+    {
+      "id": 1857,
+      "name": "Sierra",
+      "slug": "sierra"
+    },
+    {
+      "id": 1858,
+      "name": "Terrain",
+      "slug": "terrain"
+    },
+    {
+      "id": 1859,
+      "name": "Yukon",
+      "slug": "yukon"
+    },
+    {
+      "id": 4093,
+      "name": "Canyon",
+      "slug": "canyon"
+    },
+    {
+      "id": 4507,
+      "name": "Envoy",
+      "slug": "envoy"
+    },
+    {
+      "id": 4579,
+      "name": "Yukon XL",
+      "slug": "yukon-xl"
+    },
+    {
+      "id": 4622,
+      "name": "Albert Böcker GmbH & Co. KG",
+      "slug": "albert-b-cker-gmbh-co-kg"
+    },
+    {
+      "id": 5738,
+      "name": "Zhongmao",
+      "slug": "zhongmao"
+    },
+    {
+      "id": 5968,
+      "name": "W4",
+      "slug": "w4"
+    },
+    {
+      "id": 6745,
+      "name": "Rewaco Spezialfahrzeuge GMBH dba Rewaco",
+      "slug": "rewaco-spezialfahrzeuge-gmbh-dba-rewaco"
+    },
+    {
+      "id": 7092,
+      "name": "Jiangmen City Huari Group Co. LTD",
+      "slug": "jiangmen-city-huari-group-co-ltd"
+    },
+    {
+      "id": 7124,
+      "name": "JIANGMEN SINO-HONGKONG BAOTIAN MOTORCYCLE INDUSTRIAL CO., LTD.",
+      "slug": "jiangmen-sino-hongkong-baotian-motorcycle-industrial-co-ltd"
+    },
+    {
+      "id": 7475,
+      "name": "TGMI INC",
+      "slug": "tgmi-inc"
+    },
+    {
+      "id": 7779,
+      "name": "Twike Fine Motor GmbH",
+      "slug": "twike-fine-motor-gmbh"
+    },
+    {
+      "id": 8879,
+      "name": "Safari",
+      "slug": "safari"
+    },
+    {
+      "id": 9044,
+      "name": "Electric Vehicle",
+      "slug": "electric-vehicle"
+    },
+    {
+      "id": 10985,
+      "name": "GMT-400",
+      "slug": "gmt-400"
+    },
+    {
+      "id": 11073,
+      "name": "Sonoma",
+      "slug": "sonoma"
+    },
+    {
+      "id": 11488,
+      "name": "Suburban",
+      "slug": "suburban"
+    },
+    {
+      "id": 11490,
+      "name": "C/K Pickup",
+      "slug": "c-k-pickup"
+    },
+    {
+      "id": 11503,
+      "name": "Jimmy Utility",
+      "slug": "jimmy-utility"
+    },
+    {
+      "id": 12294,
+      "name": "First Classic Trike Series of Rewaco",
+      "slug": "first-classic-trike-series-of-rewaco"
+    },
+    {
+      "id": 12380,
+      "name": "Sigma Metals, Inc.",
+      "slug": "sigma-metals-inc"
+    },
+    {
+      "id": 13865,
+      "name": "T-Series",
+      "slug": "t-series"
+    },
+    {
+      "id": 14018,
+      "name": "C4",
+      "slug": "c4"
+    },
+    {
+      "id": 14019,
+      "name": "C5",
+      "slug": "c5"
+    },
+    {
+      "id": 14021,
+      "name": "C6",
+      "slug": "c6"
+    },
+    {
+      "id": 14022,
+      "name": "C7",
+      "slug": "c7"
+    },
+    {
+      "id": 14023,
+      "name": "C8",
+      "slug": "c8"
+    },
+    {
+      "id": 14029,
+      "name": "W5",
+      "slug": "w5"
+    },
+    {
+      "id": 14030,
+      "name": "W7",
+      "slug": "w7"
+    },
+    {
+      "id": 14061,
+      "name": "WCS",
+      "slug": "wcs"
+    },
+    {
+      "id": 14062,
+      "name": "WCM",
+      "slug": "wcm"
+    },
+    {
+      "id": 14063,
+      "name": "WCL",
+      "slug": "wcl"
+    },
+    {
+      "id": 14065,
+      "name": "WHS",
+      "slug": "whs"
+    },
+    {
+      "id": 14066,
+      "name": "WHM",
+      "slug": "whm"
+    },
+    {
+      "id": 14068,
+      "name": "WHL",
+      "slug": "whl"
+    },
+    {
+      "id": 14069,
+      "name": "WB",
+      "slug": "wb"
+    },
+    {
+      "id": 14070,
+      "name": "DS",
+      "slug": "ds"
+    },
+    {
+      "id": 14071,
+      "name": "ACM",
+      "slug": "acm"
+    },
+    {
+      "id": 14072,
+      "name": "ACL",
+      "slug": "acl"
+    },
+    {
+      "id": 14073,
+      "name": "AT",
+      "slug": "at"
+    },
+    {
+      "id": 14074,
+      "name": "DK",
+      "slug": "dk"
+    },
+    {
+      "id": 14075,
+      "name": "WCA",
+      "slug": "wca"
+    },
+    {
+      "id": 14076,
+      "name": "WIA",
+      "slug": "wia"
+    },
+    {
+      "id": 14077,
+      "name": "WIS",
+      "slug": "wis"
+    },
+    {
+      "id": 14078,
+      "name": "WIM",
+      "slug": "wim"
+    },
+    {
+      "id": 14079,
+      "name": "WIL",
+      "slug": "wil"
+    },
+    {
+      "id": 14094,
+      "name": "WHR",
+      "slug": "whr"
+    },
+    {
+      "id": 14095,
+      "name": "WHLB",
+      "slug": "whlb"
+    },
+    {
+      "id": 14096,
+      "name": "CACL",
+      "slug": "cacl"
+    },
+    {
+      "id": 14097,
+      "name": "FE",
+      "slug": "fe"
+    },
+    {
+      "id": 14098,
+      "name": "CWG",
+      "slug": "cwg"
+    },
+    {
+      "id": 14099,
+      "name": "NE",
+      "slug": "ne"
+    },
+    {
+      "id": 14100,
+      "name": "NR",
+      "slug": "nr"
+    },
+    {
+      "id": 14101,
+      "name": "CNR",
+      "slug": "cnr"
+    },
+    {
+      "id": 14102,
+      "name": "WHEB",
+      "slug": "wheb"
+    },
+    {
+      "id": 14205,
+      "name": "W3",
+      "slug": "w3"
+    },
+    {
+      "id": 14297,
+      "name": "B7",
+      "slug": "b7"
+    },
+    {
+      "id": 14440,
+      "name": "W6",
+      "slug": "w6"
+    },
+    {
+      "id": 14444,
+      "name": "P6S",
+      "slug": "p6s"
+    },
+    {
+      "id": 14447,
+      "name": "D7",
+      "slug": "d7"
+    },
+    {
+      "id": 14469,
+      "name": "P Truck Forward",
+      "slug": "p-truck-forward"
+    },
+    {
+      "id": 14470,
+      "name": "Motorhome Chassis",
+      "slug": "motorhome-chassis"
+    },
+    {
+      "id": 14472,
+      "name": "Cutaway Chassis",
+      "slug": "cutaway-chassis"
+    },
+    {
+      "id": 14476,
+      "name": "S15 Utility",
+      "slug": "s15-utility"
+    },
+    {
+      "id": 14479,
+      "name": "Vandura",
+      "slug": "vandura"
+    },
+    {
+      "id": 14480,
+      "name": "Cutaway Van",
+      "slug": "cutaway-van"
+    },
+    {
+      "id": 14481,
+      "name": "Rally",
+      "slug": "rally"
+    },
+    {
+      "id": 14497,
+      "name": "Magna Van",
+      "slug": "magna-van"
+    },
+    {
+      "id": 14498,
+      "name": "Typhoon",
+      "slug": "typhoon"
+    },
+    {
+      "id": 14499,
+      "name": "Value Van",
+      "slug": "value-van"
+    },
+    {
+      "id": 14500,
+      "name": "Hi-Cube",
+      "slug": "hi-cube"
+    },
+    {
+      "id": 14507,
+      "name": "S7",
+      "slug": "s7"
+    },
+    {
+      "id": 14533,
+      "name": "Geo Tracker",
+      "slug": "geo-tracker"
+    },
+    {
+      "id": 14535,
+      "name": "S6",
+      "slug": "s6"
+    },
+    {
+      "id": 14536,
+      "name": "Jimmy",
+      "slug": "jimmy"
+    },
+    {
+      "id": 14538,
+      "name": "R Conventional",
+      "slug": "r-conventional"
+    },
+    {
+      "id": 14539,
+      "name": "V Conventional",
+      "slug": "v-conventional"
+    },
+    {
+      "id": 14554,
+      "name": "S15 Pickup",
+      "slug": "s15-pickup"
+    },
+    {
+      "id": 14555,
+      "name": "Forward Control",
+      "slug": "forward-control"
+    },
+    {
+      "id": 14571,
+      "name": "Aluminum Tilt",
+      "slug": "aluminum-tilt"
+    },
+    {
+      "id": 14596,
+      "name": "Heavy Conventional",
+      "slug": "heavy-conventional"
+    },
+    {
+      "id": 14602,
+      "name": "Bus Chassis",
+      "slug": "bus-chassis"
+    },
+    {
+      "id": 14626,
+      "name": "Caballero",
+      "slug": "caballero"
+    },
+    {
+      "id": 14629,
+      "name": "Transit Coach",
+      "slug": "transit-coach"
+    },
+    {
+      "id": 14630,
+      "name": "Articulated Coach",
+      "slug": "articulated-coach"
+    },
+    {
+      "id": 16264,
+      "name": "GM515",
+      "slug": "gm515"
+    },
+    {
+      "id": 17799,
+      "name": "JIANGMEN ZHONGYU MOTOR (GROUP) CO., LTD.",
+      "slug": "jiangmen-zhongyu-motor-group-co-ltd"
+    },
+    {
+      "id": 21250,
+      "name": "Aluminum Construction",
+      "slug": "aluminum-construction"
+    },
+    {
+      "id": 21251,
+      "name": "Steel Construction",
+      "slug": "steel-construction"
+    },
+    {
+      "id": 21784,
+      "name": "CGM Fabrications Trailer",
+      "slug": "cgm-fabrications-trailer"
+    },
+    {
+      "id": 22384,
+      "name": "GME",
+      "slug": "gme"
+    },
+    {
+      "id": 22500,
+      "name": "Bockmann Fahrzeugwerke GmbH",
+      "slug": "bockmann-fahrzeugwerke-gmbh"
+    },
+    {
+      "id": 23369,
+      "name": "A. Bergman",
+      "slug": "a-bergman"
+    },
+    {
+      "id": 24909,
+      "name": "Sierra HD",
+      "slug": "sierra-hd"
+    },
+    {
+      "id": 24910,
+      "name": "Sierra Limited",
+      "slug": "sierra-limited"
+    },
+    {
+      "id": 26327,
+      "name": "GM51P",
+      "slug": "gm51p"
+    },
+    {
+      "id": 27020,
+      "name": "W3500/W4500",
+      "slug": "w3500-w4500"
+    },
+    {
+      "id": 27021,
+      "name": "W5500/W5500 HD",
+      "slug": "w5500-w5500-hd"
+    },
+    {
+      "id": 27943,
+      "name": "ZECK GMBH",
+      "slug": "zeck-gmbh"
+    },
+    {
+      "id": 29077,
+      "name": "Hummer EV SUV",
+      "slug": "hummer-ev-suv"
+    },
+    {
+      "id": 29177,
+      "name": "AUWAERTER-ANHAENGER UND AUFBAUTEN GMBH & CO. KG",
+      "slug": "auwaerter-anhaenger-und-aufbauten-gmbh-co-kg"
+    },
+    {
+      "id": 30922,
+      "name": "Moped",
+      "slug": "moped"
+    },
+    {
+      "id": 30923,
+      "name": "Motorcycle",
+      "slug": "motorcycle"
+    },
+    {
+      "id": 32043,
+      "name": "Cruise Origin AV",
+      "slug": "cruise-origin-av"
+    },
+    {
+      "id": 32046,
+      "name": "Hummer EV Pickup",
+      "slug": "hummer-ev-pickup"
+    },
+    {
+      "id": 34721,
+      "name": "GMS Powersports",
+      "slug": "gms-powersports"
+    },
+    {
+      "id": 35160,
+      "name": "GM Trailers",
+      "slug": "gm-trailers"
+    },
+    {
+      "id": 37153,
+      "name": "MGM Trailers",
+      "slug": "mgm-trailers"
+    },
+    {
+      "id": 37464,
+      "name": "First Design",
+      "slug": "first-design"
+    },
+    {
+      "id": 37468,
+      "name": "Second Design",
+      "slug": "second-design"
+    },
+    {
+      "id": 37471,
+      "name": "Third Design",
+      "slug": "third-design"
+    },
+    {
+      "id": 37549,
+      "name": "RGM",
+      "slug": "rgm"
+    }
+  ]
+}

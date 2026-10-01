@@ -1,0 +1,13 @@
+{
+  "id": 10557,
+  "name": "J & C SUPPLIERS",
+  "slug": "j-c-suppliers",
+  "logo": "logos/j-c-suppliers.svg",
+  "models": [
+    {
+      "id": 27743,
+      "name": "J & C SUPPLIERS",
+      "slug": "j-c-suppliers"
+    }
+  ]
+}

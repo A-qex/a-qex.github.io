@@ -1,0 +1,13 @@
+{
+  "id": 9089,
+  "name": "JAX ENTERPRISES",
+  "slug": "jax-enterprises",
+  "logo": "logos/jax-enterprises.svg",
+  "models": [
+    {
+      "id": 23322,
+      "name": "Jax Enterprises",
+      "slug": "jax-enterprises"
+    }
+  ]
+}

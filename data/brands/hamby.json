@@ -1,0 +1,13 @@
+{
+  "id": 4388,
+  "name": "HAMBY",
+  "slug": "hamby",
+  "logo": "logos/hamby.svg",
+  "models": [
+    {
+      "id": 9192,
+      "name": "Hamby",
+      "slug": "hamby"
+    }
+  ]
+}

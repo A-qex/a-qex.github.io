@@ -1,0 +1,13 @@
+{
+  "id": 2268,
+  "name": "HDK PLASTIC LTD USA",
+  "slug": "hdk-plastic-ltd-usa",
+  "logo": "logos/hdk-plastic-ltd-usa.svg",
+  "models": [
+    {
+      "id": 6066,
+      "name": "HDK Plastic LTD USA",
+      "slug": "hdk-plastic-ltd-usa"
+    }
+  ]
+}

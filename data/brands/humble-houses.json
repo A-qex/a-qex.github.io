@@ -1,0 +1,13 @@
+{
+  "id": 7418,
+  "name": "HUMBLE HOUSES",
+  "slug": "humble-houses",
+  "logo": "logos/humble-houses.svg",
+  "models": [
+    {
+      "id": 19799,
+      "name": "Humble Houses",
+      "slug": "humble-houses"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2507,
+  "name": "MINITEARS COMPANY",
+  "slug": "minitears-company",
+  "logo": "logos/minitears-company.svg",
+  "models": [
+    {
+      "id": 6348,
+      "name": "Minitears Company",
+      "slug": "minitears-company"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10385,
+  "name": "GURP",
+  "slug": "gurp",
+  "logo": "logos/gurp.svg",
+  "models": [
+    {
+      "id": 27417,
+      "name": "Gurp",
+      "slug": "gurp"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9685,
+  "name": "LOCAL MOTORS",
+  "slug": "local-motors",
+  "logo": "logos/local-motors.svg",
+  "models": [
+    {
+      "id": 24721,
+      "name": "Local Motors",
+      "slug": "local-motors"
+    }
+  ]
+}

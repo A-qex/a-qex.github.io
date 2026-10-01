@@ -1,0 +1,63 @@
+{
+  "id": 2252,
+  "name": "LUYUAN",
+  "slug": "luyuan",
+  "logo": "logos/luyuan.svg",
+  "models": [
+    {
+      "id": 6050,
+      "name": "Luyuan",
+      "slug": "luyuan"
+    },
+    {
+      "id": 33045,
+      "name": "MKK",
+      "slug": "mkk"
+    },
+    {
+      "id": 33049,
+      "name": "MYY",
+      "slug": "myy"
+    },
+    {
+      "id": 33053,
+      "name": "MTB",
+      "slug": "mtb"
+    },
+    {
+      "id": 33057,
+      "name": "MTC",
+      "slug": "mtc"
+    },
+    {
+      "id": 33061,
+      "name": "MTD",
+      "slug": "mtd"
+    },
+    {
+      "id": 33065,
+      "name": "MTE",
+      "slug": "mte"
+    },
+    {
+      "id": 33069,
+      "name": "HTX",
+      "slug": "htx"
+    },
+    {
+      "id": 33073,
+      "name": "INNOX",
+      "slug": "innox"
+    },
+    {
+      "id": 33077,
+      "name": "MB5",
+      "slug": "mb5"
+    },
+    {
+      "id": 33081,
+      "name": "MVV",
+      "slug": "mvv"
+    }
+  ]
+}

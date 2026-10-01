@@ -1,0 +1,13 @@
+{
+  "id": 4254,
+  "name": "KUNTRY KUSTOM RV",
+  "slug": "kuntry-kustom-rv",
+  "logo": "logos/kuntry-kustom-rv.svg",
+  "models": [
+    {
+      "id": 9039,
+      "name": "Kuntry Kustom RV LLC",
+      "slug": "kuntry-kustom-rv-llc"
+    }
+  ]
+}

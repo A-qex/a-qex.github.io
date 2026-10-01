@@ -1,0 +1,13 @@
+{
+  "id": 12360,
+  "name": "INEOS",
+  "slug": "ineos",
+  "logo": "logos/ineos.svg",
+  "models": [
+    {
+      "id": 32257,
+      "name": "Grenadier",
+      "slug": "grenadier"
+    }
+  ]
+}

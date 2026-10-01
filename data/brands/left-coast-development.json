@@ -1,0 +1,13 @@
+{
+  "id": 2334,
+  "name": "LEFT COAST DEVELOPMENT",
+  "slug": "left-coast-development",
+  "logo": "logos/left-coast-development.svg",
+  "models": [
+    {
+      "id": 6100,
+      "name": "Left Coast Development",
+      "slug": "left-coast-development"
+    }
+  ]
+}

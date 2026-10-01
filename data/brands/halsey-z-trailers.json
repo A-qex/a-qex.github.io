@@ -1,0 +1,13 @@
+{
+  "id": 2172,
+  "name": "HALSEY Z TRAILERS",
+  "slug": "halsey-z-trailers",
+  "logo": "logos/halsey-z-trailers.svg",
+  "models": [
+    {
+      "id": 5951,
+      "name": "Halsey Z Trailers",
+      "slug": "halsey-z-trailers"
+    }
+  ]
+}

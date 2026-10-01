@@ -1,0 +1,13 @@
+{
+  "id": 12725,
+  "name": "MOUNTAINSIDE",
+  "slug": "mountainside",
+  "logo": "logos/mountainside.svg",
+  "models": [
+    {
+      "id": 33496,
+      "name": "Mountainside",
+      "slug": "mountainside"
+    }
+  ]
+}

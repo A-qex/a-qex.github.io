@@ -1,0 +1,13 @@
+{
+  "id": 14203,
+  "name": "MOBILE TREE SPA",
+  "slug": "mobile-tree-spa",
+  "logo": "logos/mobile-tree-spa.svg",
+  "models": [
+    {
+      "id": 38438,
+      "name": "Mobile Tree Spa",
+      "slug": "mobile-tree-spa"
+    }
+  ]
+}

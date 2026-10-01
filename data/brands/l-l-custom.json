@@ -1,0 +1,13 @@
+{
+  "id": 5813,
+  "name": "L & L CUSTOM",
+  "slug": "l-l-custom",
+  "logo": "logos/l-l-custom.svg",
+  "models": [
+    {
+      "id": 15215,
+      "name": "L & L Custom Trailers",
+      "slug": "l-l-custom-trailers"
+    }
+  ]
+}

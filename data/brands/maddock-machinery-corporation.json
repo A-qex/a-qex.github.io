@@ -1,0 +1,13 @@
+{
+  "id": 5412,
+  "name": "MADDOCK MACHINERY CORPORATION",
+  "slug": "maddock-machinery-corporation",
+  "logo": "logos/maddock-machinery-corporation.svg",
+  "models": [
+    {
+      "id": 13971,
+      "name": "Maddock",
+      "slug": "maddock"
+    }
+  ]
+}

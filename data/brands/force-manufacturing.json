@@ -1,0 +1,18 @@
+{
+  "id": 7048,
+  "name": "FORCE MANUFACTURING",
+  "slug": "force-manufacturing",
+  "logo": "logos/force-manufacturing.svg",
+  "models": [
+    {
+      "id": 18792,
+      "name": "FORCE MANUFACTURING",
+      "slug": "force-manufacturing"
+    },
+    {
+      "id": 35417,
+      "name": "Ground Force Manufacturing",
+      "slug": "ground-force-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5179,
+  "name": "LOMAR INDUSTRY",
+  "slug": "lomar-industry",
+  "logo": "logos/lomar-industry.svg",
+  "models": [
+    {
+      "id": 13039,
+      "name": "Lomar Industry",
+      "slug": "lomar-industry"
+    }
+  ]
+}

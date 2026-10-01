@@ -1,0 +1,13 @@
+{
+  "id": 11167,
+  "name": "FLY BY TRAILERS",
+  "slug": "fly-by-trailers",
+  "logo": "logos/fly-by-trailers.svg",
+  "models": [
+    {
+      "id": 29158,
+      "name": "Fly By Trailers",
+      "slug": "fly-by-trailers"
+    }
+  ]
+}

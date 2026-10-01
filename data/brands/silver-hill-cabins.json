@@ -1,0 +1,13 @@
+{
+  "id": 14163,
+  "name": "SILVER HILL CABINS",
+  "slug": "silver-hill-cabins",
+  "logo": "logos/silver-hill-cabins.svg",
+  "models": [
+    {
+      "id": 38253,
+      "name": "Juniper",
+      "slug": "juniper"
+    }
+  ]
+}

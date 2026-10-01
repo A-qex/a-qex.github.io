@@ -1,0 +1,13 @@
+{
+  "id": 975,
+  "name": "FARMER FABRICATIONS",
+  "slug": "farmer-fabrications",
+  "logo": "logos/farmer-fabrications.svg",
+  "models": [
+    {
+      "id": 4183,
+      "name": "Farmer Fabrications",
+      "slug": "farmer-fabrications"
+    }
+  ]
+}

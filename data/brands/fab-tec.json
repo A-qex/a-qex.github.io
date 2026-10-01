@@ -1,0 +1,13 @@
+{
+  "id": 4070,
+  "name": "FAB TEC",
+  "slug": "fab-tec",
+  "logo": "logos/fab-tec.svg",
+  "models": [
+    {
+      "id": 8729,
+      "name": "Fab Tec Inc.",
+      "slug": "fab-tec-inc"
+    }
+  ]
+}

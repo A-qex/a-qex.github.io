@@ -1,0 +1,13 @@
+{
+  "id": 13752,
+  "name": "HAULER TRAILERS",
+  "slug": "hauler-trailers",
+  "logo": "logos/hauler-trailers.svg",
+  "models": [
+    {
+      "id": 36833,
+      "name": "Hauler Trailers",
+      "slug": "hauler-trailers"
+    }
+  ]
+}

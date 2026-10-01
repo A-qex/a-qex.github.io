@@ -1,0 +1,153 @@
+{
+  "id": 1146,
+  "name": "GEO",
+  "slug": "geo",
+  "logo": "logos/geo.svg",
+  "models": [
+    {
+      "id": 7123,
+      "name": "Superior Trailers of Georgia",
+      "slug": "superior-trailers-of-georgia"
+    },
+    {
+      "id": 12102,
+      "name": "Middle Georgia Trailers",
+      "slug": "middle-georgia-trailers"
+    },
+    {
+      "id": 13905,
+      "name": "Metro",
+      "slug": "metro"
+    },
+    {
+      "id": 14167,
+      "name": "Storm",
+      "slug": "storm"
+    },
+    {
+      "id": 14168,
+      "name": "Prizm",
+      "slug": "prizm"
+    },
+    {
+      "id": 14339,
+      "name": "505",
+      "slug": "505"
+    },
+    {
+      "id": 14340,
+      "name": "405",
+      "slug": "405"
+    },
+    {
+      "id": 14483,
+      "name": "Tracker",
+      "slug": "tracker"
+    },
+    {
+      "id": 14624,
+      "name": "604",
+      "slug": "604"
+    },
+    {
+      "id": 14625,
+      "name": "504",
+      "slug": "504"
+    },
+    {
+      "id": 17581,
+      "name": "Southwest Georgia Wholesale Builders Supply, Inc.",
+      "slug": "southwest-georgia-wholesale-builders-supply-inc"
+    },
+    {
+      "id": 18363,
+      "name": "West Georgia Mobile Hydraulic, Inc.",
+      "slug": "west-georgia-mobile-hydraulic-inc"
+    },
+    {
+      "id": 20554,
+      "name": "Georgia Wholesale Trailers",
+      "slug": "georgia-wholesale-trailers"
+    },
+    {
+      "id": 21535,
+      "name": "Sprint",
+      "slug": "sprint"
+    },
+    {
+      "id": 22098,
+      "name": "Spectrum",
+      "slug": "spectrum"
+    },
+    {
+      "id": 22458,
+      "name": "Speedfight2",
+      "slug": "speedfight2"
+    },
+    {
+      "id": 22459,
+      "name": "Vivacity",
+      "slug": "vivacity"
+    },
+    {
+      "id": 22460,
+      "name": "Looxor",
+      "slug": "looxor"
+    },
+    {
+      "id": 22461,
+      "name": "Trekker",
+      "slug": "trekker"
+    },
+    {
+      "id": 26023,
+      "name": "Simmons",
+      "slug": "simmons"
+    },
+    {
+      "id": 26024,
+      "name": "Chateau",
+      "slug": "chateau"
+    },
+    {
+      "id": 27824,
+      "name": "Haley20",
+      "slug": "haley20"
+    },
+    {
+      "id": 29256,
+      "name": "Ellis",
+      "slug": "ellis"
+    },
+    {
+      "id": 30042,
+      "name": "George P. Johnson Travel Trailer",
+      "slug": "george-p-johnson-travel-trailer"
+    },
+    {
+      "id": 33651,
+      "name": "Cargo",
+      "slug": "cargo"
+    },
+    {
+      "id": 33652,
+      "name": "Open",
+      "slug": "open"
+    },
+    {
+      "id": 33653,
+      "name": "Round Front",
+      "slug": "round-front"
+    },
+    {
+      "id": 33654,
+      "name": "V Nose",
+      "slug": "v-nose"
+    },
+    {
+      "id": 35781,
+      "name": "Georgia LSV",
+      "slug": "georgia-lsv"
+    }
+  ]
+}

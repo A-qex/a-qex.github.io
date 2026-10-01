@@ -1,0 +1,13 @@
+{
+  "id": 11068,
+  "name": "LIPERT COMPONENTS",
+  "slug": "lipert-components",
+  "logo": "logos/lipert-components.svg",
+  "models": [
+    {
+      "id": 28963,
+      "name": "Lipert Components",
+      "slug": "lipert-components"
+    }
+  ]
+}

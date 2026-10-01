@@ -1,0 +1,13 @@
+{
+  "id": 10795,
+  "name": "HON-TECH",
+  "slug": "hon-tech",
+  "logo": "logos/hon-tech.svg",
+  "models": [
+    {
+      "id": 28316,
+      "name": "Hon-Tech",
+      "slug": "hon-tech"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4888,
+  "name": "GALFAB",
+  "slug": "galfab",
+  "logo": "logos/galfab.svg",
+  "models": [
+    {
+      "id": 11893,
+      "name": "Galfab",
+      "slug": "galfab"
+    }
+  ]
+}

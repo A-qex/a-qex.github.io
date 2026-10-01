@@ -1,0 +1,13 @@
+{
+  "id": 2950,
+  "name": "MULTI-FAB",
+  "slug": "multi-fab",
+  "logo": "logos/multi-fab.svg",
+  "models": [
+    {
+      "id": 6898,
+      "name": "Multi-Fab",
+      "slug": "multi-fab"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 1408,
+  "name": "GREAT LAKES TRAILER",
+  "slug": "great-lakes-trailer",
+  "logo": "logos/great-lakes-trailer.svg",
+  "models": [
+    {
+      "id": 4755,
+      "name": "GREAT LAKES TRAILER",
+      "slug": "great-lakes-trailer"
+    },
+    {
+      "id": 23684,
+      "name": "Great Lakes Trailers",
+      "slug": "great-lakes-trailers"
+    }
+  ]
+}

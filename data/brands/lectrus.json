@@ -1,0 +1,13 @@
+{
+  "id": 2330,
+  "name": "LECTRUS",
+  "slug": "lectrus",
+  "logo": "logos/lectrus.svg",
+  "models": [
+    {
+      "id": 6096,
+      "name": "Lectrus",
+      "slug": "lectrus"
+    }
+  ]
+}

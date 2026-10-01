@@ -1,0 +1,13 @@
+{
+  "id": 4092,
+  "name": "FLOE INTERNATIONAL",
+  "slug": "floe-international",
+  "logo": "logos/floe-international.svg",
+  "models": [
+    {
+      "id": 8804,
+      "name": "Floe International",
+      "slug": "floe-international"
+    }
+  ]
+}

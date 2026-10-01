@@ -1,0 +1,13 @@
+{
+  "id": 6233,
+  "name": "LIL JOHN",
+  "slug": "lil-john",
+  "logo": "logos/lil-john.svg",
+  "models": [
+    {
+      "id": 17300,
+      "name": "Speedster",
+      "slug": "speedster"
+    }
+  ]
+}

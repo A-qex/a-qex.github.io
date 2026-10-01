@@ -1,0 +1,18 @@
+{
+  "id": 11612,
+  "name": "IMPACT TRAILERS",
+  "slug": "impact-trailers",
+  "logo": "logos/impact-trailers.svg",
+  "models": [
+    {
+      "id": 22887,
+      "name": "3&1 Enterprises, LLC dba Impact Trailers",
+      "slug": "3-1-enterprises-llc-dba-impact-trailers"
+    },
+    {
+      "id": 30034,
+      "name": "Impact Trailers",
+      "slug": "impact-trailers"
+    }
+  ]
+}

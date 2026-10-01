@@ -1,0 +1,28 @@
+{
+  "id": 12396,
+  "name": "MADJAX",
+  "slug": "madjax",
+  "logo": "logos/madjax.svg",
+  "models": [
+    {
+      "id": 32333,
+      "name": "Xseries",
+      "slug": "xseries"
+    },
+    {
+      "id": 35214,
+      "name": "Eseries",
+      "slug": "eseries"
+    },
+    {
+      "id": 37988,
+      "name": "Ascent",
+      "slug": "ascent"
+    },
+    {
+      "id": 37989,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

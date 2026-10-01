@@ -1,0 +1,13 @@
+{
+  "id": 10316,
+  "name": "MVT-MOBILEVISION",
+  "slug": "mvt-mobilevision",
+  "logo": "logos/mvt-mobilevision.svg",
+  "models": [
+    {
+      "id": 27306,
+      "name": "MVT-MOBILEVISION",
+      "slug": "mvt-mobilevision"
+    }
+  ]
+}

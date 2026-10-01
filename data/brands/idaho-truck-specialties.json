@@ -1,0 +1,13 @@
+{
+  "id": 6731,
+  "name": "IDAHO TRUCK SPECIALTIES",
+  "slug": "idaho-truck-specialties",
+  "logo": "logos/idaho-truck-specialties.svg",
+  "models": [
+    {
+      "id": 18149,
+      "name": "Idaho Truck Specialties",
+      "slug": "idaho-truck-specialties"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 14109,
+  "name": "MUSTARD SEED TINY HOMES",
+  "slug": "mustard-seed-tiny-homes",
+  "logo": "logos/mustard-seed-tiny-homes.svg",
+  "models": [
+    {
+      "id": 28018,
+      "name": "Willow",
+      "slug": "willow"
+    },
+    {
+      "id": 29500,
+      "name": "Harvest",
+      "slug": "harvest"
+    },
+    {
+      "id": 29501,
+      "name": "Everest",
+      "slug": "everest"
+    },
+    {
+      "id": 29502,
+      "name": "Sycamore",
+      "slug": "sycamore"
+    },
+    {
+      "id": 37993,
+      "name": "Arbor",
+      "slug": "arbor"
+    },
+    {
+      "id": 37994,
+      "name": "Haven",
+      "slug": "haven"
+    },
+    {
+      "id": 37995,
+      "name": "Pod",
+      "slug": "pod"
+    }
+  ]
+}

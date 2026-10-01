@@ -1,0 +1,23 @@
+{
+  "id": 12788,
+  "name": "MASON",
+  "slug": "mason",
+  "logo": "logos/mason.svg",
+  "models": [
+    {
+      "id": 5906,
+      "name": "Mason Dynamics Inc.",
+      "slug": "mason-dynamics-inc"
+    },
+    {
+      "id": 8396,
+      "name": "William N. Mason Inc. t/a Mason Drawn Equipment",
+      "slug": "william-n-mason-inc-t-a-mason-drawn-equipment"
+    },
+    {
+      "id": 33663,
+      "name": "MASON",
+      "slug": "mason"
+    }
+  ]
+}

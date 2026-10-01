@@ -1,0 +1,13 @@
+{
+  "id": 2932,
+  "name": "MUDDY RIVER MFG",
+  "slug": "muddy-river-mfg",
+  "logo": "logos/muddy-river-mfg.svg",
+  "models": [
+    {
+      "id": 6888,
+      "name": "Muddy River MFG",
+      "slug": "muddy-river-mfg"
+    }
+  ]
+}

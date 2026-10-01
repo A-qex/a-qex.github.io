@@ -1,0 +1,13 @@
+{
+  "id": 2042,
+  "name": "LAKE CITY CHOPPERS",
+  "slug": "lake-city-choppers",
+  "logo": "logos/lake-city-choppers.svg",
+  "models": [
+    {
+      "id": 5793,
+      "name": "Lake City Choppers",
+      "slug": "lake-city-choppers"
+    }
+  ]
+}

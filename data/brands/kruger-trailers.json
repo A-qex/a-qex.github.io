@@ -1,0 +1,13 @@
+{
+  "id": 7613,
+  "name": "KRUGER TRAILERS",
+  "slug": "kruger-trailers",
+  "logo": "logos/kruger-trailers.svg",
+  "models": [
+    {
+      "id": 20553,
+      "name": "Kruger Trailers",
+      "slug": "kruger-trailers"
+    }
+  ]
+}

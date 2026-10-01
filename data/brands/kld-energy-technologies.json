@@ -1,0 +1,18 @@
+{
+  "id": 2101,
+  "name": "KLD ENERGY TECHNOLOGIES",
+  "slug": "kld-energy-technologies",
+  "logo": "logos/kld-energy-technologies.svg",
+  "models": [
+    {
+      "id": 5853,
+      "name": "2W Scooter",
+      "slug": "2w-scooter"
+    },
+    {
+      "id": 15636,
+      "name": "eVee",
+      "slug": "evee"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5825,
+  "name": "LUEDTKE",
+  "slug": "luedtke",
+  "logo": "logos/luedtke.svg",
+  "models": [
+    {
+      "id": 15229,
+      "name": "Luedtke Trailer",
+      "slug": "luedtke-trailer"
+    }
+  ]
+}

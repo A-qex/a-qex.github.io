@@ -1,0 +1,13 @@
+{
+  "id": 2187,
+  "name": "HARBORVIEW CHOPPERS",
+  "slug": "harborview-choppers",
+  "logo": "logos/harborview-choppers.svg",
+  "models": [
+    {
+      "id": 5974,
+      "name": "Harborview Choppers",
+      "slug": "harborview-choppers"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 976,
+  "name": "FARWEST GOLF",
+  "slug": "farwest-golf",
+  "logo": "logos/farwest-golf.svg",
+  "models": [
+    {
+      "id": 4184,
+      "name": "Street and Golf",
+      "slug": "street-and-golf"
+    },
+    {
+      "id": 4185,
+      "name": "4 Pass",
+      "slug": "4-pass"
+    },
+    {
+      "id": 4186,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

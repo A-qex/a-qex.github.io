@@ -1,0 +1,13 @@
+{
+  "id": 5471,
+  "name": "IPT, INC",
+  "slug": "ipt-inc",
+  "logo": "logos/ipt-inc.svg",
+  "models": [
+    {
+      "id": 14209,
+      "name": "Iron Panther",
+      "slug": "iron-panther"
+    }
+  ]
+}

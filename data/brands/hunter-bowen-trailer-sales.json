@@ -1,0 +1,13 @@
+{
+  "id": 9781,
+  "name": "HUNTER BOWEN TRAILER SALES",
+  "slug": "hunter-bowen-trailer-sales",
+  "logo": "logos/hunter-bowen-trailer-sales.svg",
+  "models": [
+    {
+      "id": 25120,
+      "name": "Hunter Bowen Trailer Sales",
+      "slug": "hunter-bowen-trailer-sales"
+    }
+  ]
+}

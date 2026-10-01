@@ -1,0 +1,13 @@
+{
+  "id": 2587,
+  "name": "JAMCO USA",
+  "slug": "jamco-usa",
+  "logo": "logos/jamco-usa.svg",
+  "models": [
+    {
+      "id": 6416,
+      "name": "JAMCO USA",
+      "slug": "jamco-usa"
+    }
+  ]
+}

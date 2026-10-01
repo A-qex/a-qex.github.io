@@ -1,0 +1,13 @@
+{
+  "id": 9136,
+  "name": "LELAND TRUCK EQUIPMENT",
+  "slug": "leland-truck-equipment",
+  "logo": "logos/leland-truck-equipment.svg",
+  "models": [
+    {
+      "id": 23370,
+      "name": "Leland Truck Equipment",
+      "slug": "leland-truck-equipment"
+    }
+  ]
+}

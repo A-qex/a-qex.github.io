@@ -1,0 +1,13 @@
+{
+  "id": 997,
+  "name": "FEATHERLITE TRAILERS",
+  "slug": "featherlite-trailers",
+  "logo": "logos/featherlite-trailers.svg",
+  "models": [
+    {
+      "id": 4226,
+      "name": "Featherlite Trailers",
+      "slug": "featherlite-trailers"
+    }
+  ]
+}

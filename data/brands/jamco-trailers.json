@@ -1,0 +1,13 @@
+{
+  "id": 13102,
+  "name": "JAMCO TRAILERS",
+  "slug": "jamco-trailers",
+  "logo": "logos/jamco-trailers.svg",
+  "models": [
+    {
+      "id": 34745,
+      "name": "Jamco Trailers",
+      "slug": "jamco-trailers"
+    }
+  ]
+}

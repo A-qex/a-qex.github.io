@@ -1,0 +1,13 @@
+{
+  "id": 10677,
+  "name": "IRON FAMOUS",
+  "slug": "iron-famous",
+  "logo": "logos/iron-famous.svg",
+  "models": [
+    {
+      "id": 28091,
+      "name": "Iron Famous",
+      "slug": "iron-famous"
+    }
+  ]
+}

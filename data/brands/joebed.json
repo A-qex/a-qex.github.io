@@ -1,0 +1,13 @@
+{
+  "id": 11613,
+  "name": "JOEBED",
+  "slug": "joebed",
+  "logo": "logos/joebed.svg",
+  "models": [
+    {
+      "id": 30035,
+      "name": "JoeBed",
+      "slug": "joebed"
+    }
+  ]
+}

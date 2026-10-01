@@ -1,0 +1,13 @@
+{
+  "id": 2626,
+  "name": "NASH CAR TRAILERS",
+  "slug": "nash-car-trailers",
+  "logo": "logos/nash-car-trailers.svg",
+  "models": [
+    {
+      "id": 6466,
+      "name": "Nash Car Trailers",
+      "slug": "nash-car-trailers"
+    }
+  ]
+}

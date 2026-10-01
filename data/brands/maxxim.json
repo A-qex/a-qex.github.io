@@ -1,0 +1,13 @@
+{
+  "id": 9593,
+  "name": "MAXXIM",
+  "slug": "maxxim",
+  "logo": "logos/maxxim.svg",
+  "models": [
+    {
+      "id": 23998,
+      "name": "Maxxim",
+      "slug": "maxxim"
+    }
+  ]
+}

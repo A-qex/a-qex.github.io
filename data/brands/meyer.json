@@ -1,0 +1,33 @@
+{
+  "id": 13308,
+  "name": "MEYER",
+  "slug": "meyer",
+  "logo": "logos/meyer.svg",
+  "models": [
+    {
+      "id": 6989,
+      "name": "SCHRUDER LLC",
+      "slug": "schruder-llc"
+    },
+    {
+      "id": 33870,
+      "name": "Manx 2.0",
+      "slug": "manx-2-0"
+    },
+    {
+      "id": 35279,
+      "name": "Meyer",
+      "slug": "meyer"
+    },
+    {
+      "id": 35432,
+      "name": "Resorter",
+      "slug": "resorter"
+    },
+    {
+      "id": 35668,
+      "name": "Meyers Manx",
+      "slug": "meyers-manx"
+    }
+  ]
+}

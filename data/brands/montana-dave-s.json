@@ -1,0 +1,13 @@
+{
+  "id": 9998,
+  "name": "MONTANA DAVE'S",
+  "slug": "montana-dave-s",
+  "logo": "logos/montana-dave-s.svg",
+  "models": [
+    {
+      "id": 25851,
+      "name": "Montana Dave's",
+      "slug": "montana-dave-s"
+    }
+  ]
+}

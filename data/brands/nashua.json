@@ -1,0 +1,13 @@
+{
+  "id": 4883,
+  "name": "NASHUA",
+  "slug": "nashua",
+  "logo": "logos/nashua.svg",
+  "models": [
+    {
+      "id": 11873,
+      "name": "Nashua",
+      "slug": "nashua"
+    }
+  ]
+}

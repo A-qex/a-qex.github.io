@@ -1,0 +1,13 @@
+{
+  "id": 13171,
+  "name": "INOX INDIA LIMITED",
+  "slug": "inox-india-limited",
+  "logo": "logos/inox-india-limited.svg",
+  "models": [
+    {
+      "id": 34890,
+      "name": "INOXCVA",
+      "slug": "inoxcva"
+    }
+  ]
+}

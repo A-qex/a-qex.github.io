@@ -1,0 +1,13 @@
+{
+  "id": 8410,
+  "name": "JAMCO SOUTH TRAILERS INC",
+  "slug": "jamco-south-trailers-inc",
+  "logo": "logos/jamco-south-trailers-inc.svg",
+  "models": [
+    {
+      "id": 22294,
+      "name": "Jamco South Trailers Inc",
+      "slug": "jamco-south-trailers-inc"
+    }
+  ]
+}

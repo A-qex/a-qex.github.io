@@ -1,0 +1,13 @@
+{
+  "id": 2635,
+  "name": "FABRICATION TECHNOLOGIES",
+  "slug": "fabrication-technologies",
+  "logo": "logos/fabrication-technologies.svg",
+  "models": [
+    {
+      "id": 6478,
+      "name": "Fabrication Technologies",
+      "slug": "fabrication-technologies"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": 5341,
+  "name": "EZ LOADER CUSTOM BOAT TRAILERS",
+  "slug": "ez-loader-custom-boat-trailers",
+  "logo": "logos/ez-loader-custom-boat-trailers.svg",
+  "models": [
+    {
+      "id": 13643,
+      "name": "SC",
+      "slug": "sc"
+    },
+    {
+      "id": 13644,
+      "name": "CD-TI",
+      "slug": "cd-ti"
+    },
+    {
+      "id": 13645,
+      "name": "FPS",
+      "slug": "fps"
+    },
+    {
+      "id": 13646,
+      "name": "EZS",
+      "slug": "ezs"
+    },
+    {
+      "id": 13647,
+      "name": "ALM",
+      "slug": "alm"
+    },
+    {
+      "id": 13648,
+      "name": "R",
+      "slug": "r"
+    },
+    {
+      "id": 13649,
+      "name": "ECON",
+      "slug": "econ"
+    },
+    {
+      "id": 13650,
+      "name": "FPT",
+      "slug": "fpt"
+    },
+    {
+      "id": 13651,
+      "name": "M1",
+      "slug": "m1"
+    },
+    {
+      "id": 13652,
+      "name": "ACT",
+      "slug": "act"
+    },
+    {
+      "id": 13653,
+      "name": "IL",
+      "slug": "il"
+    },
+    {
+      "id": 13654,
+      "name": "S",
+      "slug": "s"
+    },
+    {
+      "id": 13655,
+      "name": "KK",
+      "slug": "kk"
+    },
+    {
+      "id": 13656,
+      "name": "EXL",
+      "slug": "exl"
+    },
+    {
+      "id": 13657,
+      "name": "APS",
+      "slug": "aps"
+    },
+    {
+      "id": 13658,
+      "name": "APT",
+      "slug": "apt"
+    },
+    {
+      "id": 13660,
+      "name": "MIR",
+      "slug": "mir"
+    },
+    {
+      "id": 13661,
+      "name": "WV",
+      "slug": "wv"
+    },
+    {
+      "id": 13662,
+      "name": "UT",
+      "slug": "ut"
+    },
+    {
+      "id": 13663,
+      "name": "UMC",
+      "slug": "umc"
+    },
+    {
+      "id": 13664,
+      "name": "EZX",
+      "slug": "ezx"
+    },
+    {
+      "id": 13665,
+      "name": "EURO",
+      "slug": "euro"
+    }
+  ]
+}

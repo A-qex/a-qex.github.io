@@ -1,0 +1,13 @@
+{
+  "id": 14178,
+  "name": "FAITH BUILT",
+  "slug": "faith-built",
+  "logo": "logos/faith-built.svg",
+  "models": [
+    {
+      "id": 38353,
+      "name": "Faith Built",
+      "slug": "faith-built"
+    }
+  ]
+}

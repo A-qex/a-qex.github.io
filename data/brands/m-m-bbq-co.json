@@ -1,0 +1,13 @@
+{
+  "id": 14191,
+  "name": "M&M BBQ CO",
+  "slug": "m-m-bbq-co",
+  "logo": "logos/m-m-bbq-co.svg",
+  "models": [
+    {
+      "id": 38381,
+      "name": "M&M BBQ Co",
+      "slug": "m-m-bbq-co"
+    }
+  ]
+}

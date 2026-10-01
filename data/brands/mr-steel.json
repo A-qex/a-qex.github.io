@@ -1,0 +1,13 @@
+{
+  "id": 10437,
+  "name": "MR STEEL",
+  "slug": "mr-steel",
+  "logo": "logos/mr-steel.svg",
+  "models": [
+    {
+      "id": 27544,
+      "name": "MR Steel",
+      "slug": "mr-steel"
+    }
+  ]
+}

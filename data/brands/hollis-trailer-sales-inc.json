@@ -1,0 +1,13 @@
+{
+  "id": 7462,
+  "name": "HOLLIS TRAILER SALES INC",
+  "slug": "hollis-trailer-sales-inc",
+  "logo": "logos/hollis-trailer-sales-inc.svg",
+  "models": [
+    {
+      "id": 19892,
+      "name": "Hollis Trailer",
+      "slug": "hollis-trailer"
+    }
+  ]
+}

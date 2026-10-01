@@ -1,0 +1,13 @@
+{
+  "id": 2883,
+  "name": "GLOBAL GENERATION CULT",
+  "slug": "global-generation-cult",
+  "logo": "logos/global-generation-cult.svg",
+  "models": [
+    {
+      "id": 6833,
+      "name": "Global Generation Cult",
+      "slug": "global-generation-cult"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14197,
+  "name": "FOCALPOINTFX",
+  "slug": "focalpointfx",
+  "logo": "logos/focalpointfx.svg",
+  "models": [
+    {
+      "id": 38415,
+      "name": "FocalPointFX",
+      "slug": "focalpointfx"
+    }
+  ]
+}

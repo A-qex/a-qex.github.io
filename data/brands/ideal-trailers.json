@@ -1,0 +1,13 @@
+{
+  "id": 7466,
+  "name": "IDEAL TRAILERS",
+  "slug": "ideal-trailers",
+  "logo": "logos/ideal-trailers.svg",
+  "models": [
+    {
+      "id": 20270,
+      "name": "Ideal Trailers",
+      "slug": "ideal-trailers"
+    }
+  ]
+}

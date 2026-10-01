@@ -1,0 +1,13 @@
+{
+  "id": 4828,
+  "name": "IRON CRAFT",
+  "slug": "iron-craft",
+  "logo": "logos/iron-craft.svg",
+  "models": [
+    {
+      "id": 10715,
+      "name": "Iron Craft",
+      "slug": "iron-craft"
+    }
+  ]
+}

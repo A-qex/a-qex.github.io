@@ -1,0 +1,13 @@
+{
+  "id": 6306,
+  "name": "K-N MANUFACTURING",
+  "slug": "k-n-manufacturing",
+  "logo": "logos/k-n-manufacturing.svg",
+  "models": [
+    {
+      "id": 17427,
+      "name": "K-N Manufacturing",
+      "slug": "k-n-manufacturing"
+    }
+  ]
+}

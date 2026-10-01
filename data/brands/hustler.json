@@ -1,0 +1,13 @@
+{
+  "id": 7004,
+  "name": "HUSTLER",
+  "slug": "hustler",
+  "logo": "logos/hustler.svg",
+  "models": [
+    {
+      "id": 18626,
+      "name": "Hustler Trailer",
+      "slug": "hustler-trailer"
+    }
+  ]
+}

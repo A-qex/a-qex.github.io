@@ -1,0 +1,143 @@
+{
+  "id": 499,
+  "name": "KIA",
+  "slug": "kia",
+  "logo": "logos/kia.svg",
+  "models": [
+    {
+      "id": 2299,
+      "name": "Rio",
+      "slug": "rio"
+    },
+    {
+      "id": 2460,
+      "name": "Soul",
+      "slug": "soul"
+    },
+    {
+      "id": 2461,
+      "name": "Borrego",
+      "slug": "borrego"
+    },
+    {
+      "id": 2462,
+      "name": "Forte",
+      "slug": "forte"
+    },
+    {
+      "id": 2738,
+      "name": "Rondo",
+      "slug": "rondo"
+    },
+    {
+      "id": 2739,
+      "name": "Optima",
+      "slug": "optima"
+    },
+    {
+      "id": 2740,
+      "name": "Sedona",
+      "slug": "sedona"
+    },
+    {
+      "id": 2769,
+      "name": "Sorento",
+      "slug": "sorento"
+    },
+    {
+      "id": 2770,
+      "name": "Sportage",
+      "slug": "sportage"
+    },
+    {
+      "id": 3071,
+      "name": "Cadenza",
+      "slug": "cadenza"
+    },
+    {
+      "id": 3184,
+      "name": "K900",
+      "slug": "k900"
+    },
+    {
+      "id": 5498,
+      "name": "Sephia",
+      "slug": "sephia"
+    },
+    {
+      "id": 5499,
+      "name": "Spectra",
+      "slug": "spectra"
+    },
+    {
+      "id": 5500,
+      "name": "Amanti",
+      "slug": "amanti"
+    },
+    {
+      "id": 12815,
+      "name": "Forte Koup",
+      "slug": "forte-koup"
+    },
+    {
+      "id": 15271,
+      "name": "Miami",
+      "slug": "miami"
+    },
+    {
+      "id": 15705,
+      "name": "Niro",
+      "slug": "niro"
+    },
+    {
+      "id": 21370,
+      "name": "Stinger",
+      "slug": "stinger"
+    },
+    {
+      "id": 25756,
+      "name": "Telluride",
+      "slug": "telluride"
+    },
+    {
+      "id": 26900,
+      "name": "Seltos",
+      "slug": "seltos"
+    },
+    {
+      "id": 27527,
+      "name": "K5",
+      "slug": "k5"
+    },
+    {
+      "id": 28294,
+      "name": "Carnival",
+      "slug": "carnival"
+    },
+    {
+      "id": 29462,
+      "name": "EV6",
+      "slug": "ev6"
+    },
+    {
+      "id": 32587,
+      "name": "EV9",
+      "slug": "ev9"
+    },
+    {
+      "id": 33008,
+      "name": "Tekiar",
+      "slug": "tekiar"
+    },
+    {
+      "id": 34783,
+      "name": "K4",
+      "slug": "k4"
+    },
+    {
+      "id": 38038,
+      "name": "EV3",
+      "slug": "ev3"
+    }
+  ]
+}

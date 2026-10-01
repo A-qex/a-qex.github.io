@@ -1,0 +1,23 @@
+{
+  "id": 11856,
+  "name": "FISKER",
+  "slug": "fisker",
+  "logo": "logos/fisker.svg",
+  "models": [
+    {
+      "id": 4277,
+      "name": "Karma",
+      "slug": "karma"
+    },
+    {
+      "id": 30613,
+      "name": "Ocean",
+      "slug": "ocean"
+    },
+    {
+      "id": 30788,
+      "name": "Nina",
+      "slug": "nina"
+    }
+  ]
+}

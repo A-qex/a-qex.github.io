@@ -1,0 +1,23 @@
+{
+  "id": 10124,
+  "name": "HOIRO",
+  "slug": "hoiro",
+  "logo": "logos/hoiro.svg",
+  "models": [
+    {
+      "id": 26166,
+      "name": "HRBT0608, HRBT0810, HRBT1012...HRBT3840",
+      "slug": "hrbt0608-hrbt0810-hrbt1012-hrbt3840"
+    },
+    {
+      "id": 26167,
+      "name": "HRAT0608, HRAT0810, HRAT1012...HRAT3840",
+      "slug": "hrat0608-hrat0810-hrat1012-hrat3840"
+    },
+    {
+      "id": 26168,
+      "name": "HRUT0608, HRUT0810, HRUT1012...HRUT340",
+      "slug": "hrut0608-hrut0810-hrut1012-hrut340"
+    }
+  ]
+}

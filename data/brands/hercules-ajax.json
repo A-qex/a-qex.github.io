@@ -1,0 +1,13 @@
+{
+  "id": 6800,
+  "name": "HERCULES AJAX",
+  "slug": "hercules-ajax",
+  "logo": "logos/hercules-ajax.svg",
+  "models": [
+    {
+      "id": 18244,
+      "name": "HERCULES AJAX",
+      "slug": "hercules-ajax"
+    }
+  ]
+}

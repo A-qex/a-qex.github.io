@@ -1,0 +1,13 @@
+{
+  "id": 7555,
+  "name": "GORILLA VEHICLES",
+  "slug": "gorilla-vehicles",
+  "logo": "logos/gorilla-vehicles.svg",
+  "models": [
+    {
+      "id": 20466,
+      "name": "Gorilla PUV",
+      "slug": "gorilla-puv"
+    }
+  ]
+}

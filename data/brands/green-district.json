@@ -1,0 +1,13 @@
+{
+  "id": 1444,
+  "name": "GREEN DISTRICT",
+  "slug": "green-district",
+  "logo": "logos/green-district.svg",
+  "models": [
+    {
+      "id": 4793,
+      "name": "GREEN DISTRICT",
+      "slug": "green-district"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1571,
+  "name": "HOPPEL FABRICATION SPECIALTIES",
+  "slug": "hoppel-fabrication-specialties",
+  "logo": "logos/hoppel-fabrication-specialties.svg",
+  "models": [
+    {
+      "id": 5677,
+      "name": "Hoppel Fabrication Specialties",
+      "slug": "hoppel-fabrication-specialties"
+    }
+  ]
+}

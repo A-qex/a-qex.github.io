@@ -1,0 +1,278 @@
+{
+  "id": 11054,
+  "name": "HUDSON BROTHERS",
+  "slug": "hudson-brothers",
+  "logo": "logos/hudson-brothers.svg",
+  "models": [
+    {
+      "id": 28847,
+      "name": "HSE16",
+      "slug": "hse16"
+    },
+    {
+      "id": 28851,
+      "name": "HA16",
+      "slug": "ha16"
+    },
+    {
+      "id": 28852,
+      "name": "HBC10",
+      "slug": "hbc10"
+    },
+    {
+      "id": 28854,
+      "name": "HD10",
+      "slug": "hd10"
+    },
+    {
+      "id": 28855,
+      "name": "HD12",
+      "slug": "hd12"
+    },
+    {
+      "id": 28856,
+      "name": "HD14",
+      "slug": "hd14"
+    },
+    {
+      "id": 28857,
+      "name": "HDC2L",
+      "slug": "hdc2l"
+    },
+    {
+      "id": 28858,
+      "name": "HDC2N",
+      "slug": "hdc2n"
+    },
+    {
+      "id": 28859,
+      "name": "HDDFZ",
+      "slug": "hddfz"
+    },
+    {
+      "id": 28860,
+      "name": "HDS4H",
+      "slug": "hds4h"
+    },
+    {
+      "id": 28861,
+      "name": "HLA25",
+      "slug": "hla25"
+    },
+    {
+      "id": 28862,
+      "name": "HS8",
+      "slug": "hs8"
+    },
+    {
+      "id": 28863,
+      "name": "HS10",
+      "slug": "hs10"
+    },
+    {
+      "id": 28865,
+      "name": "HS16",
+      "slug": "hs16"
+    },
+    {
+      "id": 28868,
+      "name": "HSE18",
+      "slug": "hse18"
+    },
+    {
+      "id": 28869,
+      "name": "HSL16",
+      "slug": "hsl16"
+    },
+    {
+      "id": 28870,
+      "name": "HSLG12",
+      "slug": "hslg12"
+    },
+    {
+      "id": 28871,
+      "name": "HSLT18",
+      "slug": "hslt18"
+    },
+    {
+      "id": 28872,
+      "name": "HTD18A",
+      "slug": "htd18a"
+    },
+    {
+      "id": 28873,
+      "name": "HTD18B",
+      "slug": "htd18b"
+    },
+    {
+      "id": 28874,
+      "name": "HTD18C",
+      "slug": "htd18c"
+    },
+    {
+      "id": 28875,
+      "name": "HTD18D",
+      "slug": "htd18d"
+    },
+    {
+      "id": 28876,
+      "name": "HTD18E",
+      "slug": "htd18e"
+    },
+    {
+      "id": 28877,
+      "name": "HTD20A",
+      "slug": "htd20a"
+    },
+    {
+      "id": 28878,
+      "name": "HTD20B",
+      "slug": "htd20b"
+    },
+    {
+      "id": 28879,
+      "name": "HTD20C",
+      "slug": "htd20c"
+    },
+    {
+      "id": 28880,
+      "name": "HTD20D",
+      "slug": "htd20d"
+    },
+    {
+      "id": 28881,
+      "name": "HTD20E",
+      "slug": "htd20e"
+    },
+    {
+      "id": 28882,
+      "name": "HTDGD",
+      "slug": "htdgd"
+    },
+    {
+      "id": 28883,
+      "name": "HTDGE",
+      "slug": "htdge"
+    },
+    {
+      "id": 28884,
+      "name": "HTHBG",
+      "slug": "hthbg"
+    },
+    {
+      "id": 28885,
+      "name": "HTHBH",
+      "slug": "hthbh"
+    },
+    {
+      "id": 28886,
+      "name": "HTLG16",
+      "slug": "htlg16"
+    },
+    {
+      "id": 28887,
+      "name": "HTMBG",
+      "slug": "htmbg"
+    },
+    {
+      "id": 28888,
+      "name": "HTMBH",
+      "slug": "htmbh"
+    },
+    {
+      "id": 28889,
+      "name": "HTMBK",
+      "slug": "htmbk"
+    },
+    {
+      "id": 28890,
+      "name": "HTMGG",
+      "slug": "htmgg"
+    },
+    {
+      "id": 28891,
+      "name": "HTMGH",
+      "slug": "htmgh"
+    },
+    {
+      "id": 28892,
+      "name": "HTR18",
+      "slug": "htr18"
+    },
+    {
+      "id": 28893,
+      "name": "VBCBH",
+      "slug": "vbcbh"
+    },
+    {
+      "id": 28894,
+      "name": "VBCB1",
+      "slug": "vbcb1"
+    },
+    {
+      "id": 28895,
+      "name": "VLGBN",
+      "slug": "vlgbn"
+    },
+    {
+      "id": 28896,
+      "name": "VLGBO",
+      "slug": "vlgbo"
+    },
+    {
+      "id": 28897,
+      "name": "VSEBM",
+      "slug": "vsebm"
+    },
+    {
+      "id": 28898,
+      "name": "VSLBG",
+      "slug": "vslbg"
+    },
+    {
+      "id": 28899,
+      "name": "VSLBH",
+      "slug": "vslbh"
+    },
+    {
+      "id": 28900,
+      "name": "VTDBD",
+      "slug": "vtdbd"
+    },
+    {
+      "id": 28901,
+      "name": "VTDGD",
+      "slug": "vtdgd"
+    },
+    {
+      "id": 28902,
+      "name": "VTMBG",
+      "slug": "vtmbg"
+    },
+    {
+      "id": 28903,
+      "name": "VTMBH",
+      "slug": "vtmbh"
+    },
+    {
+      "id": 28904,
+      "name": "VTMGG",
+      "slug": "vtmgg"
+    },
+    {
+      "id": 28905,
+      "name": "VTMGH",
+      "slug": "vtmgh"
+    },
+    {
+      "id": 28906,
+      "name": "HSE14",
+      "slug": "hse14"
+    },
+    {
+      "id": 28908,
+      "name": "HC00",
+      "slug": "hc00"
+    }
+  ]
+}

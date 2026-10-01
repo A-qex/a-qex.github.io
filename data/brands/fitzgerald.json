@@ -1,0 +1,23 @@
+{
+  "id": 13869,
+  "name": "FITZGERALD",
+  "slug": "fitzgerald",
+  "logo": "logos/fitzgerald.svg",
+  "models": [
+    {
+      "id": 13055,
+      "name": "Fitzgerald Kit Trucks & Sales, LLC",
+      "slug": "fitzgerald-kit-trucks-sales-llc"
+    },
+    {
+      "id": 23865,
+      "name": "Fitzgerald Industries Inc",
+      "slug": "fitzgerald-industries-inc"
+    },
+    {
+      "id": 37239,
+      "name": "Fitzgerald",
+      "slug": "fitzgerald"
+    }
+  ]
+}

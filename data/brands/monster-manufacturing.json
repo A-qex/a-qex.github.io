@@ -1,0 +1,13 @@
+{
+  "id": 2573,
+  "name": "MONSTER MANUFACTURING",
+  "slug": "monster-manufacturing",
+  "logo": "logos/monster-manufacturing.svg",
+  "models": [
+    {
+      "id": 6402,
+      "name": "Monster Manufacturing",
+      "slug": "monster-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2282,
+  "name": "HEATEC",
+  "slug": "heatec",
+  "logo": "logos/heatec.svg",
+  "models": [
+    {
+      "id": 35476,
+      "name": "Heatec",
+      "slug": "heatec"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5735,
+  "name": "ILAUG",
+  "slug": "ilaug",
+  "logo": "logos/ilaug.svg",
+  "models": [
+    {
+      "id": 14980,
+      "name": "ILAUG PRODUCTS",
+      "slug": "ilaug-products"
+    }
+  ]
+}

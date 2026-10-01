@@ -1,0 +1,13 @@
+{
+  "id": 2524,
+  "name": "MOBILE SPECIALTIES",
+  "slug": "mobile-specialties",
+  "logo": "logos/mobile-specialties.svg",
+  "models": [
+    {
+      "id": 6331,
+      "name": "Mobile Specialties Inc.",
+      "slug": "mobile-specialties-inc"
+    }
+  ]
+}

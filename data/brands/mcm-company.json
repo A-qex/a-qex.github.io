@@ -1,0 +1,13 @@
+{
+  "id": 8335,
+  "name": "MCM COMPANY",
+  "slug": "mcm-company",
+  "logo": "logos/mcm-company.svg",
+  "models": [
+    {
+      "id": 22159,
+      "name": "MCM Company",
+      "slug": "mcm-company"
+    }
+  ]
+}

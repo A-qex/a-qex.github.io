@@ -1,0 +1,13 @@
+{
+  "id": 7326,
+  "name": "MJT MANUFACTURING",
+  "slug": "mjt-manufacturing",
+  "logo": "logos/mjt-manufacturing.svg",
+  "models": [
+    {
+      "id": 19662,
+      "name": "MJT Manufacturing",
+      "slug": "mjt-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11249,
+  "name": "HITCH HOTELS",
+  "slug": "hitch-hotels",
+  "logo": "logos/hitch-hotels.svg",
+  "models": [
+    {
+      "id": 29272,
+      "name": "HITCH HOTELS",
+      "slug": "hitch-hotels"
+    }
+  ]
+}

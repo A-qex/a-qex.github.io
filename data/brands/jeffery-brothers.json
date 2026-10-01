@@ -1,0 +1,13 @@
+{
+  "id": 7372,
+  "name": "JEFFERY BROTHERS",
+  "slug": "jeffery-brothers",
+  "logo": "logos/jeffery-brothers.svg",
+  "models": [
+    {
+      "id": 19735,
+      "name": "Jeffery Brothers",
+      "slug": "jeffery-brothers"
+    }
+  ]
+}

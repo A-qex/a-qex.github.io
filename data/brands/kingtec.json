@@ -1,0 +1,13 @@
+{
+  "id": 10725,
+  "name": "KINGTEC",
+  "slug": "kingtec",
+  "logo": "logos/kingtec.svg",
+  "models": [
+    {
+      "id": 28169,
+      "name": "KINGTEC",
+      "slug": "kingtec"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2886,
+  "name": "GLENDALE RV",
+  "slug": "glendale-rv",
+  "logo": "logos/glendale-rv.svg",
+  "models": [
+    {
+      "id": 6835,
+      "name": "Glendale RV",
+      "slug": "glendale-rv"
+    }
+  ]
+}

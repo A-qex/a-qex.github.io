@@ -1,0 +1,18 @@
+{
+  "id": 4552,
+  "name": "KWIK EQUIPMENT SALES",
+  "slug": "kwik-equipment-sales",
+  "logo": "logos/kwik-equipment-sales.svg",
+  "models": [
+    {
+      "id": 9653,
+      "name": "Kwik Equipment Sales LLC",
+      "slug": "kwik-equipment-sales-llc"
+    },
+    {
+      "id": 19164,
+      "name": "Semitrailer",
+      "slug": "semitrailer"
+    }
+  ]
+}

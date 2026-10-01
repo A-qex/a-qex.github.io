@@ -1,0 +1,13 @@
+{
+  "id": 1618,
+  "name": "GAMBLER",
+  "slug": "gambler",
+  "logo": "logos/gambler.svg",
+  "models": [
+    {
+      "id": 5036,
+      "name": "Gambler",
+      "slug": "gambler"
+    }
+  ]
+}

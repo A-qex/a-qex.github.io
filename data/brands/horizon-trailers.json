@@ -1,0 +1,13 @@
+{
+  "id": 11128,
+  "name": "HORIZON TRAILERS",
+  "slug": "horizon-trailers",
+  "logo": "logos/horizon-trailers.svg",
+  "models": [
+    {
+      "id": 29044,
+      "name": "Horizon Trailers",
+      "slug": "horizon-trailers"
+    }
+  ]
+}

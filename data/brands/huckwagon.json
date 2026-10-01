@@ -1,0 +1,13 @@
+{
+  "id": 10125,
+  "name": "HUCKWAGON",
+  "slug": "huckwagon",
+  "logo": "logos/huckwagon.svg",
+  "models": [
+    {
+      "id": 26169,
+      "name": "Huckwagon",
+      "slug": "huckwagon"
+    }
+  ]
+}

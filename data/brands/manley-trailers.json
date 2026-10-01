@@ -1,0 +1,13 @@
+{
+  "id": 8617,
+  "name": "MANLEY TRAILERS",
+  "slug": "manley-trailers",
+  "logo": "logos/manley-trailers.svg",
+  "models": [
+    {
+      "id": 22624,
+      "name": "Manley Trailers",
+      "slug": "manley-trailers"
+    }
+  ]
+}

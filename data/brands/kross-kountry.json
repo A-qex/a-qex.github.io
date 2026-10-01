@@ -1,0 +1,13 @@
+{
+  "id": 5812,
+  "name": "KROSS KOUNTRY",
+  "slug": "kross-kountry",
+  "logo": "logos/kross-kountry.svg",
+  "models": [
+    {
+      "id": 15214,
+      "name": "Kross Kountry Trailers",
+      "slug": "kross-kountry-trailers"
+    }
+  ]
+}

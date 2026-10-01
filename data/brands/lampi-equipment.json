@@ -1,0 +1,13 @@
+{
+  "id": 2093,
+  "name": "LAMPI EQUIPMENT",
+  "slug": "lampi-equipment",
+  "logo": "logos/lampi-equipment.svg",
+  "models": [
+    {
+      "id": 5850,
+      "name": "Lampi Equipment",
+      "slug": "lampi-equipment"
+    }
+  ]
+}

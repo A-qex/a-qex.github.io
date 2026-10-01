@@ -1,0 +1,13 @@
+{
+  "id": 8111,
+  "name": "IRONHORSE MANUFACTURING INC",
+  "slug": "ironhorse-manufacturing-inc",
+  "logo": "logos/ironhorse-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 21646,
+      "name": "Ironhorse Manufacturing Trailer",
+      "slug": "ironhorse-manufacturing-trailer"
+    }
+  ]
+}

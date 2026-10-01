@@ -1,0 +1,13 @@
+{
+  "id": 12851,
+  "name": "GAF",
+  "slug": "gaf",
+  "logo": "logos/gaf.svg",
+  "models": [
+    {
+      "id": 33790,
+      "name": "GAF",
+      "slug": "gaf"
+    }
+  ]
+}

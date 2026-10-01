@@ -1,0 +1,13 @@
+{
+  "id": 2453,
+  "name": "HOLIDAY RAMBLER",
+  "slug": "holiday-rambler",
+  "logo": "logos/holiday-rambler.svg",
+  "models": [
+    {
+      "id": 6265,
+      "name": "Holiday Rambler",
+      "slug": "holiday-rambler"
+    }
+  ]
+}

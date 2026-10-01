@@ -1,0 +1,13 @@
+{
+  "id": 8481,
+  "name": "LONE STAR ROASTER",
+  "slug": "lone-star-roaster",
+  "logo": "logos/lone-star-roaster.svg",
+  "models": [
+    {
+      "id": 22414,
+      "name": "Lone Star Roaster Trailer",
+      "slug": "lone-star-roaster-trailer"
+    }
+  ]
+}

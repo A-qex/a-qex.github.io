@@ -1,0 +1,13 @@
+{
+  "id": 7938,
+  "name": "KING'S TRAVELER, INC",
+  "slug": "king-s-traveler-inc",
+  "logo": "logos/king-s-traveler-inc.svg",
+  "models": [
+    {
+      "id": 21223,
+      "name": "King's Traveler Trailer",
+      "slug": "king-s-traveler-trailer"
+    }
+  ]
+}

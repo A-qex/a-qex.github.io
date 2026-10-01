@@ -1,0 +1,13 @@
+{
+  "id": 2638,
+  "name": "NAKUTIS CUSTOM CHOPPERS",
+  "slug": "nakutis-custom-choppers",
+  "logo": "logos/nakutis-custom-choppers.svg",
+  "models": [
+    {
+      "id": 6482,
+      "name": "Nakutis Custom Choppers",
+      "slug": "nakutis-custom-choppers"
+    }
+  ]
+}

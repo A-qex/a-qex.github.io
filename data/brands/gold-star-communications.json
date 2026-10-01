@@ -1,0 +1,13 @@
+{
+  "id": 2898,
+  "name": "GOLD STAR COMMUNICATIONS",
+  "slug": "gold-star-communications",
+  "logo": "logos/gold-star-communications.svg",
+  "models": [
+    {
+      "id": 6853,
+      "name": "Gold Star Communications",
+      "slug": "gold-star-communications"
+    }
+  ]
+}

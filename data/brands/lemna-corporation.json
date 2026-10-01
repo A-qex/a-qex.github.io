@@ -1,0 +1,18 @@
+{
+  "id": 7898,
+  "name": "LEMNA CORPORATION",
+  "slug": "lemna-corporation",
+  "logo": "logos/lemna-corporation.svg",
+  "models": [
+    {
+      "id": 21156,
+      "name": "8000 Series",
+      "slug": "8000-series"
+    },
+    {
+      "id": 21157,
+      "name": "200 Series",
+      "slug": "200-series"
+    }
+  ]
+}

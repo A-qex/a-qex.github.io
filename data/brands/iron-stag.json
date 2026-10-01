@@ -1,0 +1,13 @@
+{
+  "id": 11982,
+  "name": "IRON STAG",
+  "slug": "iron-stag",
+  "logo": "logos/iron-stag.svg",
+  "models": [
+    {
+      "id": 31078,
+      "name": "Iron Stag",
+      "slug": "iron-stag"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2119,
+  "name": "LONE STAR GRILLZ",
+  "slug": "lone-star-grillz",
+  "logo": "logos/lone-star-grillz.svg",
+  "models": [
+    {
+      "id": 5890,
+      "name": "Lone Star Grillz",
+      "slug": "lone-star-grillz"
+    }
+  ]
+}

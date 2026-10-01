@@ -1,0 +1,13 @@
+{
+  "id": 5831,
+  "name": "KAR-KARRIAGE",
+  "slug": "kar-karriage",
+  "logo": "logos/kar-karriage.svg",
+  "models": [
+    {
+      "id": 15235,
+      "name": "Mamer's  Kar-Karriage Trailer",
+      "slug": "mamer-s-kar-karriage-trailer"
+    }
+  ]
+}

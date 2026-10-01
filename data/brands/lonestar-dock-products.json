@@ -1,0 +1,13 @@
+{
+  "id": 4731,
+  "name": "LONESTAR DOCK PRODUCTS",
+  "slug": "lonestar-dock-products",
+  "logo": "logos/lonestar-dock-products.svg",
+  "models": [
+    {
+      "id": 9999,
+      "name": "Lonestar Dock Products, LLC",
+      "slug": "lonestar-dock-products-llc"
+    }
+  ]
+}

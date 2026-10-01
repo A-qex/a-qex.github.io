@@ -1,0 +1,13 @@
+{
+  "id": 7747,
+  "name": "LEDBETTER WELDING COMPANY",
+  "slug": "ledbetter-welding-company",
+  "logo": "logos/ledbetter-welding-company.svg",
+  "models": [
+    {
+      "id": 20798,
+      "name": "Ledbetter Welding Company Trailer",
+      "slug": "ledbetter-welding-company-trailer"
+    }
+  ]
+}

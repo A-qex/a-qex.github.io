@@ -1,0 +1,13 @@
+{
+  "id": 10356,
+  "name": "JOE MARSHALL CUSTOMS",
+  "slug": "joe-marshall-customs",
+  "logo": "logos/joe-marshall-customs.svg",
+  "models": [
+    {
+      "id": 27361,
+      "name": "Joe Marshall Customs",
+      "slug": "joe-marshall-customs"
+    }
+  ]
+}

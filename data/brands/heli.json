@@ -1,0 +1,58 @@
+{
+  "id": 12192,
+  "name": "HELI",
+  "slug": "heli",
+  "logo": "logos/heli.svg",
+  "models": [
+    {
+      "id": 7316,
+      "name": "Electric Low-Speed Vehicle",
+      "slug": "electric-low-speed-vehicle"
+    },
+    {
+      "id": 26151,
+      "name": "HELIO",
+      "slug": "helio"
+    },
+    {
+      "id": 27239,
+      "name": "Electric Motor-Driven Cycle",
+      "slug": "electric-motor-driven-cycle"
+    },
+    {
+      "id": 31736,
+      "name": "DY",
+      "slug": "dy"
+    },
+    {
+      "id": 31738,
+      "name": "K50",
+      "slug": "k50"
+    },
+    {
+      "id": 31740,
+      "name": "K60",
+      "slug": "k60"
+    },
+    {
+      "id": 31742,
+      "name": "K80",
+      "slug": "k80"
+    },
+    {
+      "id": 31744,
+      "name": "JIAOLONG",
+      "slug": "jiaolong"
+    },
+    {
+      "id": 31746,
+      "name": "K70",
+      "slug": "k70"
+    },
+    {
+      "id": 31748,
+      "name": "BOM",
+      "slug": "bom"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10939,
+  "name": "LSV ST",
+  "slug": "lsv-st",
+  "logo": "logos/lsv-st.svg",
+  "models": [
+    {
+      "id": 28635,
+      "name": "LSV ST",
+      "slug": "lsv-st"
+    }
+  ]
+}

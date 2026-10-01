@@ -1,0 +1,13 @@
+{
+  "id": 5208,
+  "name": "MATRIX MOTOR COMPANY",
+  "slug": "matrix-motor-company",
+  "logo": "logos/matrix-motor-company.svg",
+  "models": [
+    {
+      "id": 13135,
+      "name": "Matrix Motor Company",
+      "slug": "matrix-motor-company"
+    }
+  ]
+}

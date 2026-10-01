@@ -143,6 +143,16 @@
       "id": 36627,
       "name": "Solar Rig",
       "slug": "solar-rig"
+    },
+    {
+      "id": 38621,
+      "name": "Solara EV",
+      "slug": "solara-ev"
+    },
+    {
+      "id": 38625,
+      "name": "Surveillance Trailer",
+      "slug": "surveillance-trailer"
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "id": 10752,
+  "name": "NEEDMORE TRAILERS",
+  "slug": "needmore-trailers",
+  "logo": "logos/needmore-trailers.svg",
+  "models": [
+    {
+      "id": 28198,
+      "name": "Needmore Trailers",
+      "slug": "needmore-trailers"
+    }
+  ]
+}

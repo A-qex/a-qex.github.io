@@ -1,0 +1,13 @@
+{
+  "id": 4650,
+  "name": "GBA SALES CONSIGNMENT & RENTAL",
+  "slug": "gba-sales-consignment-rental",
+  "logo": "logos/gba-sales-consignment-rental.svg",
+  "models": [
+    {
+      "id": 9861,
+      "name": "GBA Sales Consignment & Rental LLC",
+      "slug": "gba-sales-consignment-rental-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13123,
+  "name": "FERBEL",
+  "slug": "ferbel",
+  "logo": "logos/ferbel.svg",
+  "models": [
+    {
+      "id": 34787,
+      "name": "Ferbel",
+      "slug": "ferbel"
+    }
+  ]
+}

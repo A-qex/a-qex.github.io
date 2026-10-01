@@ -1,0 +1,53 @@
+{
+  "id": 13976,
+  "name": "KEPLER",
+  "slug": "kepler",
+  "logo": "logos/kepler.svg",
+  "models": [
+    {
+      "id": 5802,
+      "name": "Motion",
+      "slug": "motion"
+    },
+    {
+      "id": 37419,
+      "name": "KA",
+      "slug": "ka"
+    },
+    {
+      "id": 37420,
+      "name": "KB",
+      "slug": "kb"
+    },
+    {
+      "id": 37421,
+      "name": "KC",
+      "slug": "kc"
+    },
+    {
+      "id": 37422,
+      "name": "KD",
+      "slug": "kd"
+    },
+    {
+      "id": 37423,
+      "name": "KE",
+      "slug": "ke"
+    },
+    {
+      "id": 37424,
+      "name": "KF",
+      "slug": "kf"
+    },
+    {
+      "id": 37425,
+      "name": "KG",
+      "slug": "kg"
+    },
+    {
+      "id": 37426,
+      "name": "KH",
+      "slug": "kh"
+    }
+  ]
+}

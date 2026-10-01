@@ -1,0 +1,13 @@
+{
+  "id": 5309,
+  "name": "GO RV",
+  "slug": "go-rv",
+  "logo": "logos/go-rv.svg",
+  "models": [
+    {
+      "id": 13564,
+      "name": "Go RV",
+      "slug": "go-rv"
+    }
+  ]
+}

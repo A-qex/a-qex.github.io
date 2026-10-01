@@ -1,0 +1,13 @@
+{
+  "id": 13883,
+  "name": "GUARDDAWG",
+  "slug": "guarddawg",
+  "logo": "logos/guarddawg.svg",
+  "models": [
+    {
+      "id": 37263,
+      "name": "Guarddawg",
+      "slug": "guarddawg"
+    }
+  ]
+}

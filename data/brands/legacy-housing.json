@@ -1,0 +1,13 @@
+{
+  "id": 2380,
+  "name": "LEGACY HOUSING",
+  "slug": "legacy-housing",
+  "logo": "logos/legacy-housing.svg",
+  "models": [
+    {
+      "id": 6158,
+      "name": "Legacy Housing",
+      "slug": "legacy-housing"
+    }
+  ]
+}

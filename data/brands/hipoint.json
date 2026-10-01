@@ -1,0 +1,13 @@
+{
+  "id": 5523,
+  "name": "HIPOINT",
+  "slug": "hipoint",
+  "logo": "logos/hipoint.svg",
+  "models": [
+    {
+      "id": 14293,
+      "name": "HiPoint Trailers",
+      "slug": "hipoint-trailers"
+    }
+  ]
+}

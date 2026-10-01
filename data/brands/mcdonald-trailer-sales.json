@@ -1,0 +1,13 @@
+{
+  "id": 7283,
+  "name": "MCDONALD TRAILER SALES",
+  "slug": "mcdonald-trailer-sales",
+  "logo": "logos/mcdonald-trailer-sales.svg",
+  "models": [
+    {
+      "id": 19611,
+      "name": "MCDONALD TRAILER SALES",
+      "slug": "mcdonald-trailer-sales"
+    }
+  ]
+}

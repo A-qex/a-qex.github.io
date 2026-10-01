@@ -1,0 +1,13 @@
+{
+  "id": 6753,
+  "name": "MONACO TOWABLE",
+  "slug": "monaco-towable",
+  "logo": "logos/monaco-towable.svg",
+  "models": [
+    {
+      "id": 18171,
+      "name": "Monaco Towable",
+      "slug": "monaco-towable"
+    }
+  ]
+}

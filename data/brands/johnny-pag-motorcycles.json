@@ -1,0 +1,13 @@
+{
+  "id": 1912,
+  "name": "JOHNNY PAG MOTORCYCLES",
+  "slug": "johnny-pag-motorcycles",
+  "logo": "logos/johnny-pag-motorcycles.svg",
+  "models": [
+    {
+      "id": 5442,
+      "name": "Johnny Pag Motorcycles",
+      "slug": "johnny-pag-motorcycles"
+    }
+  ]
+}

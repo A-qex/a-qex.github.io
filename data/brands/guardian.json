@@ -1,0 +1,13 @@
+{
+  "id": 6974,
+  "name": "GUARDIAN",
+  "slug": "guardian",
+  "logo": "logos/guardian.svg",
+  "models": [
+    {
+      "id": 18545,
+      "name": "Guardian",
+      "slug": "guardian"
+    }
+  ]
+}

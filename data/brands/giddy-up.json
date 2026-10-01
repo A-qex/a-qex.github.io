@@ -1,0 +1,13 @@
+{
+  "id": 11532,
+  "name": "GIDDY UP",
+  "slug": "giddy-up",
+  "logo": "logos/giddy-up.svg",
+  "models": [
+    {
+      "id": 29789,
+      "name": "GIDDY UP",
+      "slug": "giddy-up"
+    }
+  ]
+}

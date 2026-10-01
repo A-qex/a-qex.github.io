@@ -1,0 +1,13 @@
+{
+  "id": 12877,
+  "name": "MIDWEST WELDING LLC",
+  "slug": "midwest-welding-llc",
+  "logo": "logos/midwest-welding-llc.svg",
+  "models": [
+    {
+      "id": 33850,
+      "name": "MWM",
+      "slug": "mwm"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11490,
+  "name": "JELMAX TRAILERS",
+  "slug": "jelmax-trailers",
+  "logo": "logos/jelmax-trailers.svg",
+  "models": [
+    {
+      "id": 29710,
+      "name": "JELMAX TRAILERS",
+      "slug": "jelmax-trailers"
+    }
+  ]
+}

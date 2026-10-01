@@ -1,0 +1,18 @@
+{
+  "id": 12295,
+  "name": "JRL",
+  "slug": "jrl",
+  "logo": "logos/jrl.svg",
+  "models": [
+    {
+      "id": 5509,
+      "name": "JRL Cycles",
+      "slug": "jrl-cycles"
+    },
+    {
+      "id": 32034,
+      "name": "JRL",
+      "slug": "jrl"
+    }
+  ]
+}

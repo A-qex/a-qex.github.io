@@ -1,0 +1,48 @@
+{
+  "id": 1709,
+  "name": "IMAGINATIVE MANUFACTURING",
+  "slug": "imaginative-manufacturing",
+  "logo": "logos/imaginative-manufacturing.svg",
+  "models": [
+    {
+      "id": 5118,
+      "name": "Road Ranger",
+      "slug": "road-ranger"
+    },
+    {
+      "id": 5119,
+      "name": "Lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 5120,
+      "name": "Fireball",
+      "slug": "fireball"
+    },
+    {
+      "id": 5121,
+      "name": "Wildfire",
+      "slug": "wildfire"
+    },
+    {
+      "id": 5122,
+      "name": "Road Ranger II",
+      "slug": "road-ranger-ii"
+    },
+    {
+      "id": 5123,
+      "name": "Lightning II",
+      "slug": "lightning-ii"
+    },
+    {
+      "id": 5124,
+      "name": "Fireball II",
+      "slug": "fireball-ii"
+    },
+    {
+      "id": 5125,
+      "name": "Wildfire II",
+      "slug": "wildfire-ii"
+    }
+  ]
+}

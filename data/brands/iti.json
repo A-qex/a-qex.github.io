@@ -1,0 +1,318 @@
+{
+  "id": 14104,
+  "name": "ITI",
+  "slug": "iti",
+  "logo": "logos/iti.svg",
+  "models": [
+    {
+      "id": 1899,
+      "name": "QX50",
+      "slug": "qx50"
+    },
+    {
+      "id": 1900,
+      "name": "Q40",
+      "slug": "q40"
+    },
+    {
+      "id": 1901,
+      "name": "Q50",
+      "slug": "q50"
+    },
+    {
+      "id": 1902,
+      "name": "Q60",
+      "slug": "q60"
+    },
+    {
+      "id": 1903,
+      "name": "Q70",
+      "slug": "q70"
+    },
+    {
+      "id": 1908,
+      "name": "QX70",
+      "slug": "qx70"
+    },
+    {
+      "id": 1909,
+      "name": "QX80",
+      "slug": "qx80"
+    },
+    {
+      "id": 1910,
+      "name": "QX60",
+      "slug": "qx60"
+    },
+    {
+      "id": 2038,
+      "name": "Q70L",
+      "slug": "q70l"
+    },
+    {
+      "id": 2304,
+      "name": "Q45",
+      "slug": "q45"
+    },
+    {
+      "id": 2305,
+      "name": "G35",
+      "slug": "g35"
+    },
+    {
+      "id": 2306,
+      "name": "M35",
+      "slug": "m35"
+    },
+    {
+      "id": 2307,
+      "name": "M45",
+      "slug": "m45"
+    },
+    {
+      "id": 2324,
+      "name": "FX35",
+      "slug": "fx35"
+    },
+    {
+      "id": 2325,
+      "name": "FX45",
+      "slug": "fx45"
+    },
+    {
+      "id": 2326,
+      "name": "QX56",
+      "slug": "qx56"
+    },
+    {
+      "id": 2337,
+      "name": "G37",
+      "slug": "g37"
+    },
+    {
+      "id": 2338,
+      "name": "EX35",
+      "slug": "ex35"
+    },
+    {
+      "id": 2343,
+      "name": "FX50",
+      "slug": "fx50"
+    },
+    {
+      "id": 2356,
+      "name": "M56",
+      "slug": "m56"
+    },
+    {
+      "id": 2357,
+      "name": "M37",
+      "slug": "m37"
+    },
+    {
+      "id": 2358,
+      "name": "G25",
+      "slug": "g25"
+    },
+    {
+      "id": 2368,
+      "name": "M35h",
+      "slug": "m35h"
+    },
+    {
+      "id": 2373,
+      "name": "FX37",
+      "slug": "fx37"
+    },
+    {
+      "id": 2374,
+      "name": "JX35",
+      "slug": "jx35"
+    },
+    {
+      "id": 4232,
+      "name": "Evaco Acquisition",
+      "slug": "evaco-acquisition"
+    },
+    {
+      "id": 5310,
+      "name": "Intuitive Control Systems, LLC dba All Traffic Solutions",
+      "slug": "intuitive-control-systems-llc-dba-all-traffic-solutions"
+    },
+    {
+      "id": 5327,
+      "name": "COMPETITION BODYWORKS",
+      "slug": "competition-bodyworks"
+    },
+    {
+      "id": 5572,
+      "name": "J30",
+      "slug": "j30"
+    },
+    {
+      "id": 5573,
+      "name": "G20",
+      "slug": "g20"
+    },
+    {
+      "id": 5648,
+      "name": "Driving Ambitions",
+      "slug": "driving-ambitions"
+    },
+    {
+      "id": 5813,
+      "name": "I35",
+      "slug": "i35"
+    },
+    {
+      "id": 6584,
+      "name": "Moby1 Expedition Trailers LLC",
+      "slug": "moby1-expedition-trailers-llc"
+    },
+    {
+      "id": 8660,
+      "name": "ITI TRAILERS AND TRUCK BODIES",
+      "slug": "iti-trailers-and-truck-bodies"
+    },
+    {
+      "id": 8702,
+      "name": "I30",
+      "slug": "i30"
+    },
+    {
+      "id": 8717,
+      "name": "QX4",
+      "slug": "qx4"
+    },
+    {
+      "id": 9182,
+      "name": "Shanghai Meitian Motorcycle Company., LTD.",
+      "slug": "shanghai-meitian-motorcycle-company-ltd"
+    },
+    {
+      "id": 9966,
+      "name": "LAL Acquisition, Inc.",
+      "slug": "lal-acquisition-inc"
+    },
+    {
+      "id": 10787,
+      "name": "Tradition",
+      "slug": "tradition"
+    },
+    {
+      "id": 11510,
+      "name": "M30",
+      "slug": "m30"
+    },
+    {
+      "id": 12087,
+      "name": "Game Day Traditions",
+      "slug": "game-day-traditions"
+    },
+    {
+      "id": 13820,
+      "name": "QX30",
+      "slug": "qx30"
+    },
+    {
+      "id": 16206,
+      "name": "MT800GK/GK-1/GK-2/GK-3",
+      "slug": "mt800gk-gk-1-gk-2-gk-3"
+    },
+    {
+      "id": 16207,
+      "name": "MT150(T-A/T-2/T-8D/T-3E/T-26/T-27/T-18B/T-29/T-21)(GK/GK-2/GK-3)/125(T-15/T-24/T-21)",
+      "slug": "mt150-t-a-t-2-t-8d-t-3e-t-26-t-27-t-18b-t-29-t-21-gk-gk-2-gk-3-125-t-15-t-24-t-21"
+    },
+    {
+      "id": 17671,
+      "name": "CRUX EXPEDITION TRAILERS",
+      "slug": "crux-expedition-trailers"
+    },
+    {
+      "id": 19769,
+      "name": "Ultra Acquisition Corporation Motorcycle",
+      "slug": "ultra-acquisition-corporation-motorcycle"
+    },
+    {
+      "id": 21270,
+      "name": "U.S. Abilities, Inc.",
+      "slug": "u-s-abilities-inc"
+    },
+    {
+      "id": 21914,
+      "name": "Classic Acquisitions LLC",
+      "slug": "classic-acquisitions-llc"
+    },
+    {
+      "id": 23345,
+      "name": "Competition Trailers",
+      "slug": "competition-trailers"
+    },
+    {
+      "id": 24313,
+      "name": "Summit Expedition Trailers LLC",
+      "slug": "summit-expedition-trailers-llc"
+    },
+    {
+      "id": 24722,
+      "name": "Bruder Expedition",
+      "slug": "bruder-expedition"
+    },
+    {
+      "id": 24741,
+      "name": "Blue Ridge Expedition Trailers, LLC",
+      "slug": "blue-ridge-expedition-trailers-llc"
+    },
+    {
+      "id": 25399,
+      "name": "Valiant Expedition Trailers, LLC",
+      "slug": "valiant-expedition-trailers-llc"
+    },
+    {
+      "id": 27322,
+      "name": "ITI Cargo Trailers",
+      "slug": "iti-cargo-trailers"
+    },
+    {
+      "id": 27373,
+      "name": "Xpedition Trailers",
+      "slug": "xpedition-trailers"
+    },
+    {
+      "id": 28424,
+      "name": "QX55",
+      "slug": "qx55"
+    },
+    {
+      "id": 29691,
+      "name": "All American Utilities LLC",
+      "slug": "all-american-utilities-llc"
+    },
+    {
+      "id": 34617,
+      "name": "CST650A",
+      "slug": "cst650a"
+    },
+    {
+      "id": 34618,
+      "name": "CST1200A",
+      "slug": "cst1200a"
+    },
+    {
+      "id": 34619,
+      "name": "CST650B",
+      "slug": "cst650b"
+    },
+    {
+      "id": 37657,
+      "name": "QX65",
+      "slug": "qx65"
+    },
+    {
+      "id": 37979,
+      "name": "ITI",
+      "slug": "iti"
+    }
+  ]
+}

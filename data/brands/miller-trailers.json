@@ -1,0 +1,43 @@
+{
+  "id": 11728,
+  "name": "MILLER TRAILERS",
+  "slug": "miller-trailers",
+  "logo": "logos/miller-trailers.svg",
+  "models": [
+    {
+      "id": 21235,
+      "name": "Van Trailer",
+      "slug": "van-trailer"
+    },
+    {
+      "id": 21236,
+      "name": "TOFC Van",
+      "slug": "tofc-van"
+    },
+    {
+      "id": 21237,
+      "name": "Platform",
+      "slug": "platform"
+    },
+    {
+      "id": 21238,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 21239,
+      "name": "Chassis",
+      "slug": "chassis"
+    },
+    {
+      "id": 21240,
+      "name": "Softside",
+      "slug": "softside"
+    },
+    {
+      "id": 30323,
+      "name": "Miller Trailers",
+      "slug": "miller-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9948,
+  "name": "M8-TECH",
+  "slug": "m8-tech",
+  "logo": "logos/m8-tech.svg",
+  "models": [
+    {
+      "id": 25667,
+      "name": "M8-Tech",
+      "slug": "m8-tech"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2097,
+  "name": "KIWI AIR",
+  "slug": "kiwi-air",
+  "logo": "logos/kiwi-air.svg",
+  "models": [
+    {
+      "id": 5857,
+      "name": "Kiwi Air LLC",
+      "slug": "kiwi-air-llc"
+    }
+  ]
+}

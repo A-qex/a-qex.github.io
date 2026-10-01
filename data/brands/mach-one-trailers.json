@@ -1,0 +1,13 @@
+{
+  "id": 6587,
+  "name": "MACH ONE TRAILERS",
+  "slug": "mach-one-trailers",
+  "logo": "logos/mach-one-trailers.svg",
+  "models": [
+    {
+      "id": 17918,
+      "name": "MACH ONE TRAILERS",
+      "slug": "mach-one-trailers"
+    }
+  ]
+}

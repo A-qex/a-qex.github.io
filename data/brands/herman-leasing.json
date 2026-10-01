@@ -1,0 +1,13 @@
+{
+  "id": 4156,
+  "name": "HERMAN LEASING",
+  "slug": "herman-leasing",
+  "logo": "logos/herman-leasing.svg",
+  "models": [
+    {
+      "id": 8914,
+      "name": "Herman Leasing",
+      "slug": "herman-leasing"
+    }
+  ]
+}

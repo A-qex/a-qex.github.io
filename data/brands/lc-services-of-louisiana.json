@@ -1,0 +1,13 @@
+{
+  "id": 4660,
+  "name": "LC SERVICES OF LOUISIANA",
+  "slug": "lc-services-of-louisiana",
+  "logo": "logos/lc-services-of-louisiana.svg",
+  "models": [
+    {
+      "id": 9915,
+      "name": "LC Services of Louisiana, LLC",
+      "slug": "lc-services-of-louisiana-llc"
+    }
+  ]
+}

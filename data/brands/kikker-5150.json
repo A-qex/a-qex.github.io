@@ -1,0 +1,13 @@
+{
+  "id": 3939,
+  "name": "KIKKER 5150",
+  "slug": "kikker-5150",
+  "logo": "logos/kikker-5150.svg",
+  "models": [
+    {
+      "id": 8570,
+      "name": "Frisco Bobber",
+      "slug": "frisco-bobber"
+    }
+  ]
+}

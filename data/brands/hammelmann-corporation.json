@@ -1,0 +1,13 @@
+{
+  "id": 2176,
+  "name": "HAMMELMANN CORPORATION",
+  "slug": "hammelmann-corporation",
+  "logo": "logos/hammelmann-corporation.svg",
+  "models": [
+    {
+      "id": 5957,
+      "name": "Hammelmann Corporation",
+      "slug": "hammelmann-corporation"
+    }
+  ]
+}

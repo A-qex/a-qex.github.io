@@ -1,0 +1,13 @@
+{
+  "id": 5855,
+  "name": "MOEX",
+  "slug": "moex",
+  "logo": "logos/moex.svg",
+  "models": [
+    {
+      "id": 15292,
+      "name": "Moex Trailer",
+      "slug": "moex-trailer"
+    }
+  ]
+}

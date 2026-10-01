@@ -1,0 +1,13 @@
+{
+  "id": 2122,
+  "name": "LONE WOLF CUSTOMS",
+  "slug": "lone-wolf-customs",
+  "logo": "logos/lone-wolf-customs.svg",
+  "models": [
+    {
+      "id": 5893,
+      "name": "Lone Wolf Customs",
+      "slug": "lone-wolf-customs"
+    }
+  ]
+}

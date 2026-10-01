@@ -1,0 +1,13 @@
+{
+  "id": 11704,
+  "name": "HAMFG",
+  "slug": "hamfg",
+  "logo": "logos/hamfg.svg",
+  "models": [
+    {
+      "id": 30268,
+      "name": "Hamfg",
+      "slug": "hamfg"
+    }
+  ]
+}

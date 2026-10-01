@@ -1,0 +1,38 @@
+{
+  "id": 4123,
+  "name": "GS MOTOR COMPANY",
+  "slug": "gs-motor-company",
+  "logo": "logos/gs-motor-company.svg",
+  "models": [
+    {
+      "id": 8855,
+      "name": "Model No. 59",
+      "slug": "model-no-59"
+    },
+    {
+      "id": 8856,
+      "name": "Model No. 61",
+      "slug": "model-no-61"
+    },
+    {
+      "id": 8857,
+      "name": "Model No. 63",
+      "slug": "model-no-63"
+    },
+    {
+      "id": 8858,
+      "name": "Model No. 65",
+      "slug": "model-no-65"
+    },
+    {
+      "id": 8859,
+      "name": "Model No. 67",
+      "slug": "model-no-67"
+    },
+    {
+      "id": 8860,
+      "name": "Model No. 69",
+      "slug": "model-no-69"
+    }
+  ]
+}

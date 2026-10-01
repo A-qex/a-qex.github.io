@@ -1,0 +1,23 @@
+{
+  "id": 5349,
+  "name": "GLOBAL FABRICATORS",
+  "slug": "global-fabricators",
+  "logo": "logos/global-fabricators.svg",
+  "models": [
+    {
+      "id": 13726,
+      "name": "Global Fabricators",
+      "slug": "global-fabricators"
+    },
+    {
+      "id": 26540,
+      "name": "Singles Mast carrier",
+      "slug": "singles-mast-carrier"
+    },
+    {
+      "id": 26541,
+      "name": "Doubles Mast carrier",
+      "slug": "doubles-mast-carrier"
+    }
+  ]
+}

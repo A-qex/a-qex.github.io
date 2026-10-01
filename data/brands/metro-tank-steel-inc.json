@@ -1,0 +1,13 @@
+{
+  "id": 7845,
+  "name": "METRO TANK & STEEL, INC",
+  "slug": "metro-tank-steel-inc",
+  "logo": "logos/metro-tank-steel-inc.svg",
+  "models": [
+    {
+      "id": 21029,
+      "name": "Metro Tank & Steel, Inc",
+      "slug": "metro-tank-steel-inc"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2729,
+  "name": "MOPED WORLD",
+  "slug": "moped-world",
+  "logo": "logos/moped-world.svg",
+  "models": [
+    {
+      "id": 6646,
+      "name": "Arriva",
+      "slug": "arriva"
+    },
+    {
+      "id": 6647,
+      "name": "Eco-Boost",
+      "slug": "eco-boost"
+    }
+  ]
+}

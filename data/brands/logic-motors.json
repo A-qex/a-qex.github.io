@@ -1,0 +1,13 @@
+{
+  "id": 4297,
+  "name": "LOGIC MOTORS",
+  "slug": "logic-motors",
+  "logo": "logos/logic-motors.svg",
+  "models": [
+    {
+      "id": 27191,
+      "name": "Logic Motors",
+      "slug": "logic-motors"
+    }
+  ]
+}

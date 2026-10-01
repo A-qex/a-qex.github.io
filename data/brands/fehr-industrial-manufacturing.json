@@ -1,0 +1,13 @@
+{
+  "id": 1001,
+  "name": "FEHR INDUSTRIAL MANUFACTURING",
+  "slug": "fehr-industrial-manufacturing",
+  "logo": "logos/fehr-industrial-manufacturing.svg",
+  "models": [
+    {
+      "id": 4230,
+      "name": "Fehr Industrial Manufacturing",
+      "slug": "fehr-industrial-manufacturing"
+    }
+  ]
+}

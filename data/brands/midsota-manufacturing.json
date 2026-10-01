@@ -1,0 +1,13 @@
+{
+  "id": 7075,
+  "name": "MIDSOTA MANUFACTURING",
+  "slug": "midsota-manufacturing",
+  "logo": "logos/midsota-manufacturing.svg",
+  "models": [
+    {
+      "id": 18858,
+      "name": "Midsota Manufacturing",
+      "slug": "midsota-manufacturing"
+    }
+  ]
+}

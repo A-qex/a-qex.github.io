@@ -1,0 +1,18 @@
+{
+  "id": 1987,
+  "name": "MOBILE ARMOURED VEHICLE",
+  "slug": "mobile-armoured-vehicle",
+  "logo": "logos/mobile-armoured-vehicle.svg",
+  "models": [
+    {
+      "id": 5567,
+      "name": "Protector II",
+      "slug": "protector-ii"
+    },
+    {
+      "id": 5568,
+      "name": "HPTC",
+      "slug": "hptc"
+    }
+  ]
+}

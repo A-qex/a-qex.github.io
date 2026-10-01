@@ -1,0 +1,13 @@
+{
+  "id": 2513,
+  "name": "MISSION UTILITY TRAILERS",
+  "slug": "mission-utility-trailers",
+  "logo": "logos/mission-utility-trailers.svg",
+  "models": [
+    {
+      "id": 6342,
+      "name": "Mission Utility Trailers",
+      "slug": "mission-utility-trailers"
+    }
+  ]
+}

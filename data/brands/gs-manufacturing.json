@@ -1,0 +1,18 @@
+{
+  "id": 1545,
+  "name": "GS MANUFACTURING",
+  "slug": "gs-manufacturing",
+  "logo": "logos/gs-manufacturing.svg",
+  "models": [
+    {
+      "id": 17778,
+      "name": "Paradise RV",
+      "slug": "paradise-rv"
+    },
+    {
+      "id": 18817,
+      "name": "SUGGS MANUFACTURING COMPANY",
+      "slug": "suggs-manufacturing-company"
+    }
+  ]
+}

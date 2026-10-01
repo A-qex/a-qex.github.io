@@ -1,0 +1,13 @@
+{
+  "id": 5818,
+  "name": "LADNER",
+  "slug": "ladner",
+  "logo": "logos/ladner.svg",
+  "models": [
+    {
+      "id": 15220,
+      "name": "Ladner Manufacturing Trailer",
+      "slug": "ladner-manufacturing-trailer"
+    }
+  ]
+}

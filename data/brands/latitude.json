@@ -1,0 +1,13 @@
+{
+  "id": 461,
+  "name": "LATITUDE",
+  "slug": "latitude",
+  "logo": "logos/latitude.svg",
+  "models": [
+    {
+      "id": 1777,
+      "name": "Latitude",
+      "slug": "latitude"
+    }
+  ]
+}

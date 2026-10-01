@@ -1,0 +1,13 @@
+{
+  "id": 8501,
+  "name": "HAPPY TRAILERS",
+  "slug": "happy-trailers",
+  "logo": "logos/happy-trailers.svg",
+  "models": [
+    {
+      "id": 22443,
+      "name": "Happy Trailers",
+      "slug": "happy-trailers"
+    }
+  ]
+}

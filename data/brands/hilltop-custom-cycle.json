@@ -1,0 +1,13 @@
+{
+  "id": 2690,
+  "name": "HILLTOP CUSTOM CYCLE",
+  "slug": "hilltop-custom-cycle",
+  "logo": "logos/hilltop-custom-cycle.svg",
+  "models": [
+    {
+      "id": 6596,
+      "name": "Hilltop Custom Cycle",
+      "slug": "hilltop-custom-cycle"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7431,
+  "name": "JD HANDLING SYSTEMS, INC",
+  "slug": "jd-handling-systems-inc",
+  "logo": "logos/jd-handling-systems-inc.svg",
+  "models": [
+    {
+      "id": 19821,
+      "name": "Heavy Hauler",
+      "slug": "heavy-hauler"
+    }
+  ]
+}

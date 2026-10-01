@@ -1,0 +1,13 @@
+{
+  "id": 7309,
+  "name": "INNOVATIVE ENTERPRISES",
+  "slug": "innovative-enterprises",
+  "logo": "logos/innovative-enterprises.svg",
+  "models": [
+    {
+      "id": 19645,
+      "name": "Innovative Enterprises Trailer",
+      "slug": "innovative-enterprises-trailer"
+    }
+  ]
+}

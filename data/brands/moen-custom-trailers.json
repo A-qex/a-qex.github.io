@@ -1,0 +1,13 @@
+{
+  "id": 9435,
+  "name": "MOEN CUSTOM TRAILERS",
+  "slug": "moen-custom-trailers",
+  "logo": "logos/moen-custom-trailers.svg",
+  "models": [
+    {
+      "id": 23696,
+      "name": "Moen Custom Trailers",
+      "slug": "moen-custom-trailers"
+    }
+  ]
+}

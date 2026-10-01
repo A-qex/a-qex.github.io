@@ -1,0 +1,13 @@
+{
+  "id": 4081,
+  "name": "FIFTIES TRAILERS",
+  "slug": "fifties-trailers",
+  "logo": "logos/fifties-trailers.svg",
+  "models": [
+    {
+      "id": 8787,
+      "name": "Fifties Trailers Inc.",
+      "slug": "fifties-trailers-inc"
+    }
+  ]
+}

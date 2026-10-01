@@ -1,0 +1,58 @@
+{
+  "id": 13769,
+  "name": "KANGJIE",
+  "slug": "kangjie",
+  "logo": "logos/kangjie.svg",
+  "models": [
+    {
+      "id": 36883,
+      "name": "KJR",
+      "slug": "kjr"
+    },
+    {
+      "id": 36884,
+      "name": "KJS",
+      "slug": "kjs"
+    },
+    {
+      "id": 36885,
+      "name": "KJA",
+      "slug": "kja"
+    },
+    {
+      "id": 36886,
+      "name": "KJV",
+      "slug": "kjv"
+    },
+    {
+      "id": 36887,
+      "name": "KJC",
+      "slug": "kjc"
+    },
+    {
+      "id": 36888,
+      "name": "KJO",
+      "slug": "kjo"
+    },
+    {
+      "id": 36889,
+      "name": "KJT1",
+      "slug": "kjt1"
+    },
+    {
+      "id": 36890,
+      "name": "KJX",
+      "slug": "kjx"
+    },
+    {
+      "id": 36891,
+      "name": "KJH",
+      "slug": "kjh"
+    },
+    {
+      "id": 36892,
+      "name": "KJT",
+      "slug": "kjt"
+    }
+  ]
+}

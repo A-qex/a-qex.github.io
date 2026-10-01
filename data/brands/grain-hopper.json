@@ -1,0 +1,13 @@
+{
+  "id": 10609,
+  "name": "GRAIN HOPPER",
+  "slug": "grain-hopper",
+  "logo": "logos/grain-hopper.svg",
+  "models": [
+    {
+      "id": 27936,
+      "name": "Grain hopper",
+      "slug": "grain-hopper"
+    }
+  ]
+}

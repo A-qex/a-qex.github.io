@@ -1,0 +1,13 @@
+{
+  "id": 4157,
+  "name": "HIGH GEAR REPAIR",
+  "slug": "high-gear-repair",
+  "logo": "logos/high-gear-repair.svg",
+  "models": [
+    {
+      "id": 8915,
+      "name": "High Gear Repair",
+      "slug": "high-gear-repair"
+    }
+  ]
+}

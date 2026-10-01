@@ -1,0 +1,13 @@
+{
+  "id": 13892,
+  "name": "HONSHINE",
+  "slug": "honshine",
+  "logo": "logos/honshine.svg",
+  "models": [
+    {
+      "id": 37284,
+      "name": "300BCT, 400BCT, 500BCT, 600BCT",
+      "slug": "300bct-400bct-500bct-600bct"
+    }
+  ]
+}

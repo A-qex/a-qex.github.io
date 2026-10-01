@@ -1,0 +1,13 @@
+{
+  "id": 13753,
+  "name": "HMDE",
+  "slug": "hmde",
+  "logo": "logos/hmde.svg",
+  "models": [
+    {
+      "id": 36834,
+      "name": "HMDE",
+      "slug": "hmde"
+    }
+  ]
+}

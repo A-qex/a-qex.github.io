@@ -1,0 +1,13 @@
+{
+  "id": 14240,
+  "name": "LAKE REGION TRAILER",
+  "slug": "lake-region-trailer",
+  "logo": "logos/lake-region-trailer.svg",
+  "models": [
+    {
+      "id": 38606,
+      "name": "Lake Region Trailer",
+      "slug": "lake-region-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5935,
+  "name": "HYDROGLIDE",
+  "slug": "hydroglide",
+  "logo": "logos/hydroglide.svg",
+  "models": [
+    {
+      "id": 15605,
+      "name": "Hydroglide Trailer",
+      "slug": "hydroglide-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8003,
+  "name": "KOEBRICK WELDING",
+  "slug": "koebrick-welding",
+  "logo": "logos/koebrick-welding.svg",
+  "models": [
+    {
+      "id": 21404,
+      "name": "Water Tank Trailer",
+      "slug": "water-tank-trailer"
+    }
+  ]
+}

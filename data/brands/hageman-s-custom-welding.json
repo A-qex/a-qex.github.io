@@ -1,0 +1,13 @@
+{
+  "id": 4141,
+  "name": "HAGEMAN'S CUSTOM WELDING",
+  "slug": "hageman-s-custom-welding",
+  "logo": "logos/hageman-s-custom-welding.svg",
+  "models": [
+    {
+      "id": 8889,
+      "name": "Hageman's Custom Welding",
+      "slug": "hageman-s-custom-welding"
+    }
+  ]
+}

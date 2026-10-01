@@ -1,0 +1,43 @@
+{
+  "id": 11252,
+  "name": "GAIA",
+  "slug": "gaia",
+  "logo": "logos/gaia.svg",
+  "models": [
+    {
+      "id": 29275,
+      "name": "EEC",
+      "slug": "eec"
+    },
+    {
+      "id": 29276,
+      "name": "PICKUP",
+      "slug": "pickup"
+    },
+    {
+      "id": 29277,
+      "name": "VANS",
+      "slug": "vans"
+    },
+    {
+      "id": 29278,
+      "name": "GOLF",
+      "slug": "golf"
+    },
+    {
+      "id": 29279,
+      "name": "FOOD",
+      "slug": "food"
+    },
+    {
+      "id": 29280,
+      "name": "MG",
+      "slug": "mg"
+    },
+    {
+      "id": 29281,
+      "name": "FT",
+      "slug": "ft"
+    }
+  ]
+}

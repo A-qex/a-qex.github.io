@@ -1,0 +1,13 @@
+{
+  "id": 13305,
+  "name": "GEAUX PULL",
+  "slug": "geaux-pull",
+  "logo": "logos/geaux-pull.svg",
+  "models": [
+    {
+      "id": 35273,
+      "name": "Geaux Pull",
+      "slug": "geaux-pull"
+    }
+  ]
+}

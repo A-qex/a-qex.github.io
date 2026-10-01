@@ -1,0 +1,13 @@
+{
+  "id": 8502,
+  "name": "MENSCH MANUFACTURING MARINE DIVISION INC",
+  "slug": "mensch-manufacturing-marine-division-inc",
+  "logo": "logos/mensch-manufacturing-marine-division-inc.svg",
+  "models": [
+    {
+      "id": 22445,
+      "name": "Mensch Manufacturing Marine Division Inc Trailer",
+      "slug": "mensch-manufacturing-marine-division-inc-trailer"
+    }
+  ]
+}

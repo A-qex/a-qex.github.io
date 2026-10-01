@@ -1,0 +1,13 @@
+{
+  "id": 6581,
+  "name": "MUSKOKA",
+  "slug": "muskoka",
+  "logo": "logos/muskoka.svg",
+  "models": [
+    {
+      "id": 17912,
+      "name": "MUSKOKA",
+      "slug": "muskoka"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8109,
+  "name": "KNIGHTS KARGO INC",
+  "slug": "knights-kargo-inc",
+  "logo": "logos/knights-kargo-inc.svg",
+  "models": [
+    {
+      "id": 21644,
+      "name": "Knights Kargo Inc Trailer",
+      "slug": "knights-kargo-inc-trailer"
+    }
+  ]
+}

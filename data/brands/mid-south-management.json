@@ -1,0 +1,13 @@
+{
+  "id": 8463,
+  "name": "MID-SOUTH MANAGEMENT",
+  "slug": "mid-south-management",
+  "logo": "logos/mid-south-management.svg",
+  "models": [
+    {
+      "id": 22396,
+      "name": "Mid-South Management",
+      "slug": "mid-south-management"
+    }
+  ]
+}

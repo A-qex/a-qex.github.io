@@ -1,0 +1,743 @@
+{
+  "id": 6073,
+  "name": "LONG TRAILER COMPANY",
+  "slug": "long-trailer-company",
+  "logo": "logos/long-trailer-company.svg",
+  "models": [
+    {
+      "id": 15951,
+      "name": "500WC S",
+      "slug": "500wc-s"
+    },
+    {
+      "id": 15952,
+      "name": "600WC S",
+      "slug": "600wc-s"
+    },
+    {
+      "id": 15953,
+      "name": "600WC SS",
+      "slug": "600wc-ss"
+    },
+    {
+      "id": 15954,
+      "name": "600HC",
+      "slug": "600hc"
+    },
+    {
+      "id": 15955,
+      "name": "600WC SD",
+      "slug": "600wc-sd"
+    },
+    {
+      "id": 15956,
+      "name": "600JBG",
+      "slug": "600jbg"
+    },
+    {
+      "id": 15957,
+      "name": "600RC SG",
+      "slug": "600rc-sg"
+    },
+    {
+      "id": 15958,
+      "name": "600G",
+      "slug": "600g"
+    },
+    {
+      "id": 15959,
+      "name": "750WCS",
+      "slug": "750wcs"
+    },
+    {
+      "id": 15960,
+      "name": "750WC SD",
+      "slug": "750wc-sd"
+    },
+    {
+      "id": 15962,
+      "name": "750WC SS",
+      "slug": "750wc-ss"
+    },
+    {
+      "id": 15963,
+      "name": "750WC SGS",
+      "slug": "750wc-sgs"
+    },
+    {
+      "id": 15964,
+      "name": "1000WCSG",
+      "slug": "1000wcsg"
+    },
+    {
+      "id": 15965,
+      "name": "1000RCSG",
+      "slug": "1000rcsg"
+    },
+    {
+      "id": 15966,
+      "name": "1100WCSG",
+      "slug": "1100wcsg"
+    },
+    {
+      "id": 15967,
+      "name": "1100RCSG",
+      "slug": "1100rcsg"
+    },
+    {
+      "id": 15969,
+      "name": "1300WCS",
+      "slug": "1300wcs"
+    },
+    {
+      "id": 15970,
+      "name": "1300RCS",
+      "slug": "1300rcs"
+    },
+    {
+      "id": 15971,
+      "name": "1300RDF",
+      "slug": "1300rdf"
+    },
+    {
+      "id": 15972,
+      "name": "500WCSG",
+      "slug": "500wcsg"
+    },
+    {
+      "id": 15973,
+      "name": "600WCSG",
+      "slug": "600wcsg"
+    },
+    {
+      "id": 15974,
+      "name": "600WCSGS",
+      "slug": "600wcsgs"
+    },
+    {
+      "id": 15975,
+      "name": "600HCG",
+      "slug": "600hcg"
+    },
+    {
+      "id": 15976,
+      "name": "600JB",
+      "slug": "600jb"
+    },
+    {
+      "id": 15978,
+      "name": "600",
+      "slug": "600"
+    },
+    {
+      "id": 15979,
+      "name": "600RCS",
+      "slug": "600rcs"
+    },
+    {
+      "id": 15980,
+      "name": "600WCSGD",
+      "slug": "600wcsgd"
+    },
+    {
+      "id": 15981,
+      "name": "750WCSGD",
+      "slug": "750wcsgd"
+    },
+    {
+      "id": 15982,
+      "name": "750RCSG",
+      "slug": "750rcsg"
+    },
+    {
+      "id": 15983,
+      "name": "1000WCS",
+      "slug": "1000wcs"
+    },
+    {
+      "id": 15984,
+      "name": "1000RCS",
+      "slug": "1000rcs"
+    },
+    {
+      "id": 15986,
+      "name": "1100RCS",
+      "slug": "1100rcs"
+    },
+    {
+      "id": 15987,
+      "name": "1100WCSD",
+      "slug": "1100wcsd"
+    },
+    {
+      "id": 15988,
+      "name": "1100WCSS",
+      "slug": "1100wcss"
+    },
+    {
+      "id": 15989,
+      "name": "1300WCSG",
+      "slug": "1300wcsg"
+    },
+    {
+      "id": 15990,
+      "name": "1300RCSG",
+      "slug": "1300rcsg"
+    },
+    {
+      "id": 15991,
+      "name": "1300RDFG",
+      "slug": "1300rdfg"
+    },
+    {
+      "id": 15992,
+      "name": "1800RCS",
+      "slug": "1800rcs"
+    },
+    {
+      "id": 15993,
+      "name": "1800RDF",
+      "slug": "1800rdf"
+    },
+    {
+      "id": 15994,
+      "name": "2000RCS",
+      "slug": "2000rcs"
+    },
+    {
+      "id": 15995,
+      "name": "2000RDF",
+      "slug": "2000rdf"
+    },
+    {
+      "id": 15996,
+      "name": "2600RCSG",
+      "slug": "2600rcsg"
+    },
+    {
+      "id": 15997,
+      "name": "2600RCS",
+      "slug": "2600rcs"
+    },
+    {
+      "id": 15999,
+      "name": "2700RDF",
+      "slug": "2700rdf"
+    },
+    {
+      "id": 16004,
+      "name": "5000RDF",
+      "slug": "5000rdf"
+    },
+    {
+      "id": 16005,
+      "name": "SA1400G",
+      "slug": "sa1400g"
+    },
+    {
+      "id": 16006,
+      "name": "SA1420G",
+      "slug": "sa1420g"
+    },
+    {
+      "id": 16007,
+      "name": "SA1800",
+      "slug": "sa1800"
+    },
+    {
+      "id": 16008,
+      "name": "SA2000",
+      "slug": "sa2000"
+    },
+    {
+      "id": 16009,
+      "name": "SA2600",
+      "slug": "sa2600"
+    },
+    {
+      "id": 16010,
+      "name": "SA2600GS",
+      "slug": "sa2600gs"
+    },
+    {
+      "id": 16011,
+      "name": "SA2700GS",
+      "slug": "sa2700gs"
+    },
+    {
+      "id": 16012,
+      "name": "SA3000",
+      "slug": "sa3000"
+    },
+    {
+      "id": 16013,
+      "name": "SA3500G",
+      "slug": "sa3500g"
+    },
+    {
+      "id": 16014,
+      "name": "SA4500G",
+      "slug": "sa4500g"
+    },
+    {
+      "id": 16015,
+      "name": "SA6500G",
+      "slug": "sa6500g"
+    },
+    {
+      "id": 16016,
+      "name": "LU600",
+      "slug": "lu600"
+    },
+    {
+      "id": 16017,
+      "name": "LU4X8",
+      "slug": "lu4x8"
+    },
+    {
+      "id": 16018,
+      "name": "LU6X10",
+      "slug": "lu6x10"
+    },
+    {
+      "id": 16019,
+      "name": "LU6X12T",
+      "slug": "lu6x12t"
+    },
+    {
+      "id": 16020,
+      "name": "LU8X12T",
+      "slug": "lu8x12t"
+    },
+    {
+      "id": 16021,
+      "name": "LU6X14",
+      "slug": "lu6x14"
+    },
+    {
+      "id": 16022,
+      "name": "D33",
+      "slug": "d33"
+    },
+    {
+      "id": 16024,
+      "name": "2600SDKG",
+      "slug": "2600sdkg"
+    },
+    {
+      "id": 16025,
+      "name": "1500RCST",
+      "slug": "1500rcst"
+    },
+    {
+      "id": 16026,
+      "name": "3000RCS",
+      "slug": "3000rcs"
+    },
+    {
+      "id": 16027,
+      "name": "4500RDFG",
+      "slug": "4500rdfg"
+    },
+    {
+      "id": 16028,
+      "name": "SA1500",
+      "slug": "sa1500"
+    },
+    {
+      "id": 16029,
+      "name": "SA2700",
+      "slug": "sa2700"
+    },
+    {
+      "id": 16030,
+      "name": "SA3500",
+      "slug": "sa3500"
+    },
+    {
+      "id": 16031,
+      "name": "SA3000DG",
+      "slug": "sa3000dg"
+    },
+    {
+      "id": 16032,
+      "name": "SA4500SG",
+      "slug": "sa4500sg"
+    },
+    {
+      "id": 16034,
+      "name": "SA4500GD",
+      "slug": "sa4500gd"
+    },
+    {
+      "id": 16035,
+      "name": "SA3500GDK",
+      "slug": "sa3500gdk"
+    },
+    {
+      "id": 16109,
+      "name": "LU4X4",
+      "slug": "lu4x4"
+    },
+    {
+      "id": 16110,
+      "name": "1800RCSG",
+      "slug": "1800rcsg"
+    },
+    {
+      "id": 16111,
+      "name": "1800RDFG",
+      "slug": "1800rdfg"
+    },
+    {
+      "id": 16112,
+      "name": "2000RCSG",
+      "slug": "2000rcsg"
+    },
+    {
+      "id": 16113,
+      "name": "2000RDFG",
+      "slug": "2000rdfg"
+    },
+    {
+      "id": 16114,
+      "name": "2600RDF",
+      "slug": "2600rdf"
+    },
+    {
+      "id": 16115,
+      "name": "2600RDFG",
+      "slug": "2600rdfg"
+    },
+    {
+      "id": 16116,
+      "name": "2700RCSG",
+      "slug": "2700rcsg"
+    },
+    {
+      "id": 16121,
+      "name": "4500RDF",
+      "slug": "4500rdf"
+    },
+    {
+      "id": 16122,
+      "name": "SA1400",
+      "slug": "sa1400"
+    },
+    {
+      "id": 16124,
+      "name": "SA1420",
+      "slug": "sa1420"
+    },
+    {
+      "id": 16126,
+      "name": "SA1800G",
+      "slug": "sa1800g"
+    },
+    {
+      "id": 16127,
+      "name": "SA2000G",
+      "slug": "sa2000g"
+    },
+    {
+      "id": 16128,
+      "name": "SA2600G",
+      "slug": "sa2600g"
+    },
+    {
+      "id": 16129,
+      "name": "SA2700G",
+      "slug": "sa2700g"
+    },
+    {
+      "id": 16130,
+      "name": "SA2200G",
+      "slug": "sa2200g"
+    },
+    {
+      "id": 16131,
+      "name": "SA3000G",
+      "slug": "sa3000g"
+    },
+    {
+      "id": 16132,
+      "name": "SA3500GS",
+      "slug": "sa3500gs"
+    },
+    {
+      "id": 16133,
+      "name": "SA5500",
+      "slug": "sa5500"
+    },
+    {
+      "id": 16134,
+      "name": "SA6500",
+      "slug": "sa6500"
+    },
+    {
+      "id": 16135,
+      "name": "LU6X8",
+      "slug": "lu6x8"
+    },
+    {
+      "id": 16136,
+      "name": "LU5X18",
+      "slug": "lu5x18"
+    },
+    {
+      "id": 16137,
+      "name": "LU6X10T",
+      "slug": "lu6x10t"
+    },
+    {
+      "id": 16138,
+      "name": "LU7X10T",
+      "slug": "lu7x10t"
+    },
+    {
+      "id": 16139,
+      "name": "LU6X16",
+      "slug": "lu6x16"
+    },
+    {
+      "id": 16140,
+      "name": "750HCG",
+      "slug": "750hcg"
+    },
+    {
+      "id": 16141,
+      "name": "2200RDF",
+      "slug": "2200rdf"
+    },
+    {
+      "id": 16143,
+      "name": "1500RDFT",
+      "slug": "1500rdft"
+    },
+    {
+      "id": 16144,
+      "name": "3500RDF",
+      "slug": "3500rdf"
+    },
+    {
+      "id": 16145,
+      "name": "5000RDFG",
+      "slug": "5000rdfg"
+    },
+    {
+      "id": 16146,
+      "name": "SA2200",
+      "slug": "sa2200"
+    },
+    {
+      "id": 16147,
+      "name": "SA3000D",
+      "slug": "sa3000d"
+    },
+    {
+      "id": 16148,
+      "name": "3000RDFG",
+      "slug": "3000rdfg"
+    },
+    {
+      "id": 16149,
+      "name": "SA5500G",
+      "slug": "sa5500g"
+    },
+    {
+      "id": 16150,
+      "name": "SA2600GD",
+      "slug": "sa2600gd"
+    },
+    {
+      "id": 16152,
+      "name": "SA1800GS",
+      "slug": "sa1800gs"
+    },
+    {
+      "id": 16153,
+      "name": "SA3000GS",
+      "slug": "sa3000gs"
+    },
+    {
+      "id": 16154,
+      "name": "SA5500GDK",
+      "slug": "sa5500gdk"
+    },
+    {
+      "id": 16155,
+      "name": "SA9500G",
+      "slug": "sa9500g"
+    },
+    {
+      "id": 16156,
+      "name": "SA9500",
+      "slug": "sa9500"
+    },
+    {
+      "id": 16157,
+      "name": "LU6X12",
+      "slug": "lu6x12"
+    },
+    {
+      "id": 16158,
+      "name": "1500RCS",
+      "slug": "1500rcs"
+    },
+    {
+      "id": 16159,
+      "name": "1500RDF",
+      "slug": "1500rdf"
+    },
+    {
+      "id": 16160,
+      "name": "SA3100",
+      "slug": "sa3100"
+    },
+    {
+      "id": 16161,
+      "name": "SA3200",
+      "slug": "sa3200"
+    },
+    {
+      "id": 16162,
+      "name": "SA3200G",
+      "slug": "sa3200g"
+    },
+    {
+      "id": 16163,
+      "name": "LDO 1762",
+      "slug": "ldo-1762"
+    },
+    {
+      "id": 16164,
+      "name": "LD0 1972",
+      "slug": "ld0-1972"
+    },
+    {
+      "id": 16166,
+      "name": "LU5X10T",
+      "slug": "lu5x10t"
+    },
+    {
+      "id": 16167,
+      "name": "LDO1562",
+      "slug": "ldo1562"
+    },
+    {
+      "id": 16168,
+      "name": "PT2700T",
+      "slug": "pt2700t"
+    },
+    {
+      "id": 16169,
+      "name": "SA 3300G",
+      "slug": "sa-3300g"
+    },
+    {
+      "id": 16170,
+      "name": "SA 4300 G",
+      "slug": "sa-4300-g"
+    },
+    {
+      "id": 16171,
+      "name": "LDO 1860 G",
+      "slug": "ldo-1860-g"
+    },
+    {
+      "id": 16172,
+      "name": "LDO 1772",
+      "slug": "ldo-1772"
+    },
+    {
+      "id": 16173,
+      "name": "SA 1926",
+      "slug": "sa-1926"
+    },
+    {
+      "id": 16174,
+      "name": "LU5X10",
+      "slug": "lu5x10"
+    },
+    {
+      "id": 16175,
+      "name": "LDO1660",
+      "slug": "ldo1660"
+    },
+    {
+      "id": 16176,
+      "name": "SA1612",
+      "slug": "sa1612"
+    },
+    {
+      "id": 16177,
+      "name": "LDO1660G",
+      "slug": "ldo1660g"
+    },
+    {
+      "id": 16178,
+      "name": "SA3400 G",
+      "slug": "sa3400-g"
+    },
+    {
+      "id": 16179,
+      "name": "SA 4400 G",
+      "slug": "sa-4400-g"
+    },
+    {
+      "id": 16205,
+      "name": "750WCSG",
+      "slug": "750wcsg"
+    },
+    {
+      "id": 16208,
+      "name": "2700RCS",
+      "slug": "2700rcs"
+    },
+    {
+      "id": 16314,
+      "name": "1300WCSS",
+      "slug": "1300wcss"
+    },
+    {
+      "id": 16315,
+      "name": "SA1800S",
+      "slug": "sa1800s"
+    },
+    {
+      "id": 16317,
+      "name": "SA2700S",
+      "slug": "sa2700s"
+    },
+    {
+      "id": 16318,
+      "name": "SA3000S",
+      "slug": "sa3000s"
+    },
+    {
+      "id": 16319,
+      "name": "SA3500S",
+      "slug": "sa3500s"
+    },
+    {
+      "id": 16320,
+      "name": "SA4500S",
+      "slug": "sa4500s"
+    },
+    {
+      "id": 16321,
+      "name": "1500RCSG",
+      "slug": "1500rcsg"
+    },
+    {
+      "id": 16322,
+      "name": "1500RDFG",
+      "slug": "1500rdfg"
+    },
+    {
+      "id": 16323,
+      "name": "SA3100G",
+      "slug": "sa3100g"
+    }
+  ]
+}

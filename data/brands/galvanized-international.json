@@ -1,0 +1,13 @@
+{
+  "id": 7304,
+  "name": "GALVANIZED INTERNATIONAL",
+  "slug": "galvanized-international",
+  "logo": "logos/galvanized-international.svg",
+  "models": [
+    {
+      "id": 19639,
+      "name": "Galvanized International",
+      "slug": "galvanized-international"
+    }
+  ]
+}

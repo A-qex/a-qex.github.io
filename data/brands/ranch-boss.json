@@ -1,0 +1,13 @@
+{
+  "id": 14244,
+  "name": "RANCH BOSS",
+  "slug": "ranch-boss",
+  "logo": "logos/ranch-boss.svg",
+  "models": [
+    {
+      "id": 38610,
+      "name": "Ranch Boss",
+      "slug": "ranch-boss"
+    }
+  ]
+}

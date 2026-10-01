@@ -1,0 +1,13 @@
+{
+  "id": 4665,
+  "name": "FTG EQUIPMENT SOLUTIONS",
+  "slug": "ftg-equipment-solutions",
+  "logo": "logos/ftg-equipment-solutions.svg",
+  "models": [
+    {
+      "id": 9910,
+      "name": "FTG Equipment Solutions, Inc.",
+      "slug": "ftg-equipment-solutions-inc"
+    }
+  ]
+}

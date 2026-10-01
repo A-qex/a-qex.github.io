@@ -1,0 +1,13 @@
+{
+  "id": 8032,
+  "name": "FARMBILT",
+  "slug": "farmbilt",
+  "logo": "logos/farmbilt.svg",
+  "models": [
+    {
+      "id": 35311,
+      "name": "Farmbilt",
+      "slug": "farmbilt"
+    }
+  ]
+}

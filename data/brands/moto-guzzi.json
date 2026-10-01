@@ -1,0 +1,358 @@
+{
+  "id": 574,
+  "name": "MOTO GUZZI",
+  "slug": "moto-guzzi",
+  "logo": "logos/moto-guzzi.svg",
+  "models": [
+    {
+      "id": 2994,
+      "name": "California 1100 Vintage",
+      "slug": "california-1100-vintage"
+    },
+    {
+      "id": 2995,
+      "name": "Breva 750",
+      "slug": "breva-750"
+    },
+    {
+      "id": 2996,
+      "name": "Nevada 750",
+      "slug": "nevada-750"
+    },
+    {
+      "id": 2997,
+      "name": "Norge 1200",
+      "slug": "norge-1200"
+    },
+    {
+      "id": 2998,
+      "name": "Griso 1200 8V",
+      "slug": "griso-1200-8v"
+    },
+    {
+      "id": 2999,
+      "name": "V7 750",
+      "slug": "v7-750"
+    },
+    {
+      "id": 3000,
+      "name": "Stelvio 1200",
+      "slug": "stelvio-1200"
+    },
+    {
+      "id": 3600,
+      "name": "Breva 1200",
+      "slug": "breva-1200"
+    },
+    {
+      "id": 3634,
+      "name": "V11",
+      "slug": "v11"
+    },
+    {
+      "id": 3636,
+      "name": "Breva 1100",
+      "slug": "breva-1100"
+    },
+    {
+      "id": 3671,
+      "name": "Griso 1100",
+      "slug": "griso-1100"
+    },
+    {
+      "id": 10425,
+      "name": "California 1100 Black Eagle",
+      "slug": "california-1100-black-eagle"
+    },
+    {
+      "id": 10426,
+      "name": "V7",
+      "slug": "v7"
+    },
+    {
+      "id": 10427,
+      "name": "Norge",
+      "slug": "norge"
+    },
+    {
+      "id": 10430,
+      "name": "Audace",
+      "slug": "audace"
+    },
+    {
+      "id": 10431,
+      "name": "Eldorado",
+      "slug": "eldorado"
+    },
+    {
+      "id": 13411,
+      "name": "Norge GT 8V",
+      "slug": "norge-gt-8v"
+    },
+    {
+      "id": 13412,
+      "name": "California 1400 Touring SE",
+      "slug": "california-1400-touring-se"
+    },
+    {
+      "id": 13413,
+      "name": "V7 II Stone",
+      "slug": "v7-ii-stone"
+    },
+    {
+      "id": 13414,
+      "name": "V7 II Special",
+      "slug": "v7-ii-special"
+    },
+    {
+      "id": 13415,
+      "name": "V7 II Racer",
+      "slug": "v7-ii-racer"
+    },
+    {
+      "id": 13416,
+      "name": "Stelvio 1200 8V NTX",
+      "slug": "stelvio-1200-8v-ntx"
+    },
+    {
+      "id": 13417,
+      "name": "California 1400 Touring",
+      "slug": "california-1400-touring"
+    },
+    {
+      "id": 13418,
+      "name": "California 1400 Custom",
+      "slug": "california-1400-custom"
+    },
+    {
+      "id": 13419,
+      "name": "V7 Stone",
+      "slug": "v7-stone"
+    },
+    {
+      "id": 13420,
+      "name": "V7 Racer",
+      "slug": "v7-racer"
+    },
+    {
+      "id": 13421,
+      "name": "V7 Special",
+      "slug": "v7-special"
+    },
+    {
+      "id": 13422,
+      "name": "V7 Classic",
+      "slug": "v7-classic"
+    },
+    {
+      "id": 13423,
+      "name": "V7 Cafe Classic",
+      "slug": "v7-cafe-classic"
+    },
+    {
+      "id": 13424,
+      "name": "Stelvio 1200 4V",
+      "slug": "stelvio-1200-4v"
+    },
+    {
+      "id": 13428,
+      "name": "California 1100",
+      "slug": "california-1100"
+    },
+    {
+      "id": 24156,
+      "name": "V50 Monza",
+      "slug": "v50-monza"
+    },
+    {
+      "id": 24157,
+      "name": "V50 III",
+      "slug": "v50-iii"
+    },
+    {
+      "id": 24158,
+      "name": "V65, V65 SP",
+      "slug": "v65-v65-sp"
+    },
+    {
+      "id": 24159,
+      "name": "V65 Custom",
+      "slug": "v65-custom"
+    },
+    {
+      "id": 24160,
+      "name": "V65 Lario",
+      "slug": "v65-lario"
+    },
+    {
+      "id": 24161,
+      "name": "V65 TT",
+      "slug": "v65-tt"
+    },
+    {
+      "id": 24162,
+      "name": "850 T3",
+      "slug": "850-t3"
+    },
+    {
+      "id": 24163,
+      "name": "850 Le Mans III",
+      "slug": "850-le-mans-iii"
+    },
+    {
+      "id": 24164,
+      "name": "V1000 Convert, V1000 G5, V1000 SP",
+      "slug": "v1000-convert-v1000-g5-v1000-sp"
+    },
+    {
+      "id": 24165,
+      "name": "1000 SP II, Mille GT",
+      "slug": "1000-sp-ii-mille-gt"
+    },
+    {
+      "id": 24166,
+      "name": "850 T5",
+      "slug": "850-t5"
+    },
+    {
+      "id": 24167,
+      "name": "California II",
+      "slug": "california-ii"
+    },
+    {
+      "id": 24168,
+      "name": "CX 100 (Le Mans)",
+      "slug": "cx-100-le-mans"
+    },
+    {
+      "id": 24169,
+      "name": "Le Mans 1000, Le Mans SE",
+      "slug": "le-mans-1000-le-mans-se"
+    },
+    {
+      "id": 24170,
+      "name": "California III",
+      "slug": "california-iii"
+    },
+    {
+      "id": 26861,
+      "name": "V7 III",
+      "slug": "v7-iii"
+    },
+    {
+      "id": 27910,
+      "name": "MGX-21",
+      "slug": "mgx-21"
+    },
+    {
+      "id": 27911,
+      "name": "V7 III Stone",
+      "slug": "v7-iii-stone"
+    },
+    {
+      "id": 27912,
+      "name": "V7 III Special",
+      "slug": "v7-iii-special"
+    },
+    {
+      "id": 27913,
+      "name": "V7 III Anniversario",
+      "slug": "v7-iii-anniversario"
+    },
+    {
+      "id": 27914,
+      "name": "V7 III Racer",
+      "slug": "v7-iii-racer"
+    },
+    {
+      "id": 27915,
+      "name": "V9 Roamer",
+      "slug": "v9-roamer"
+    },
+    {
+      "id": 27916,
+      "name": "V9 Bobber",
+      "slug": "v9-bobber"
+    },
+    {
+      "id": 27917,
+      "name": "Griso 1200 8V SE",
+      "slug": "griso-1200-8v-se"
+    },
+    {
+      "id": 27918,
+      "name": "Stelvio 1200 8V NTX ABS",
+      "slug": "stelvio-1200-8v-ntx-abs"
+    },
+    {
+      "id": 27919,
+      "name": "V7 III Special SE",
+      "slug": "v7-iii-special-se"
+    },
+    {
+      "id": 27920,
+      "name": "V7 III Rough",
+      "slug": "v7-iii-rough"
+    },
+    {
+      "id": 27921,
+      "name": "V7 III Carbon (Dark colored)",
+      "slug": "v7-iii-carbon-dark-colored"
+    },
+    {
+      "id": 27922,
+      "name": "V7 III Carbon (Shine colored)",
+      "slug": "v7-iii-carbon-shine-colored"
+    },
+    {
+      "id": 27923,
+      "name": "V7 III Stone (Night Pack)",
+      "slug": "v7-iii-stone-night-pack"
+    },
+    {
+      "id": 27924,
+      "name": "V7 III Milano",
+      "slug": "v7-iii-milano"
+    },
+    {
+      "id": 27925,
+      "name": "V9 Bobber Sport",
+      "slug": "v9-bobber-sport"
+    },
+    {
+      "id": 27926,
+      "name": "V7 III Racer (10th Anniversary)",
+      "slug": "v7-iii-racer-10th-anniversary"
+    },
+    {
+      "id": 27933,
+      "name": "V7 III Stone SE",
+      "slug": "v7-iii-stone-se"
+    },
+    {
+      "id": 33249,
+      "name": "V85 TT",
+      "slug": "v85-tt"
+    },
+    {
+      "id": 33250,
+      "name": "V100",
+      "slug": "v100"
+    },
+    {
+      "id": 34099,
+      "name": "Stelvio",
+      "slug": "stelvio"
+    },
+    {
+      "id": 38417,
+      "name": "V85 Strada",
+      "slug": "v85-strada"
+    },
+    {
+      "id": 38443,
+      "name": "V7 III Carbon",
+      "slug": "v7-iii-carbon"
+    }
+  ]
+}

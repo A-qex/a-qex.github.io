@@ -1,0 +1,28 @@
+{
+  "id": 12413,
+  "name": "LONESTAR SPECIALTY VEHICLES",
+  "slug": "lonestar-specialty-vehicles",
+  "logo": "logos/lonestar-specialty-vehicles.svg",
+  "models": [
+    {
+      "id": 32355,
+      "name": "S12",
+      "slug": "s12"
+    },
+    {
+      "id": 32361,
+      "name": "S22",
+      "slug": "s22"
+    },
+    {
+      "id": 32452,
+      "name": "TX12",
+      "slug": "tx12"
+    },
+    {
+      "id": 32453,
+      "name": "TX22",
+      "slug": "tx22"
+    }
+  ]
+}

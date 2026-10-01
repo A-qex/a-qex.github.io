@@ -1,0 +1,38 @@
+{
+  "id": 5846,
+  "name": "MEDIC",
+  "slug": "medic",
+  "logo": "logos/medic.svg",
+  "models": [
+    {
+      "id": 6124,
+      "name": "Medical Coaches, Inc.",
+      "slug": "medical-coaches-inc"
+    },
+    {
+      "id": 6333,
+      "name": "Mobile Medical International Corporation Trailer",
+      "slug": "mobile-medical-international-corporation-trailer"
+    },
+    {
+      "id": 15266,
+      "name": "Medic Equipment Co Inc",
+      "slug": "medic-equipment-co-inc"
+    },
+    {
+      "id": 18102,
+      "name": "MOBILE MEDICAL INNOVATIONS",
+      "slug": "mobile-medical-innovations"
+    },
+    {
+      "id": 26507,
+      "name": "Medical Structures",
+      "slug": "medical-structures"
+    },
+    {
+      "id": 37905,
+      "name": "B2 Medical",
+      "slug": "b2-medical"
+    }
+  ]
+}

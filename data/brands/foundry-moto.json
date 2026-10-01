@@ -1,0 +1,13 @@
+{
+  "id": 1175,
+  "name": "FOUNDRY MOTO",
+  "slug": "foundry-moto",
+  "logo": "logos/foundry-moto.svg",
+  "models": [
+    {
+      "id": 4483,
+      "name": "Foundry Moto",
+      "slug": "foundry-moto"
+    }
+  ]
+}

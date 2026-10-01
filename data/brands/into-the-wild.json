@@ -1,0 +1,13 @@
+{
+  "id": 7835,
+  "name": "INTO THE WILD",
+  "slug": "into-the-wild",
+  "logo": "logos/into-the-wild.svg",
+  "models": [
+    {
+      "id": 21013,
+      "name": "INTO THE WILD",
+      "slug": "into-the-wild"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 5122,
+  "name": "KARMA",
+  "slug": "karma",
+  "logo": "logos/karma.svg",
+  "models": [
+    {
+      "id": 12822,
+      "name": "Karma",
+      "slug": "karma"
+    },
+    {
+      "id": 12823,
+      "name": "Atlantic",
+      "slug": "atlantic"
+    },
+    {
+      "id": 13577,
+      "name": "Revero",
+      "slug": "revero"
+    },
+    {
+      "id": 27981,
+      "name": "Revero GT",
+      "slug": "revero-gt"
+    },
+    {
+      "id": 29210,
+      "name": "GS-6",
+      "slug": "gs-6"
+    },
+    {
+      "id": 34580,
+      "name": "Kaveya",
+      "slug": "kaveya"
+    },
+    {
+      "id": 34581,
+      "name": "Gyesera",
+      "slug": "gyesera"
+    }
+  ]
+}

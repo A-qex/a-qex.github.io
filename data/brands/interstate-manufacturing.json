@@ -1,0 +1,68 @@
+{
+  "id": 5060,
+  "name": "INTERSTATE MANUFACTURING",
+  "slug": "interstate-manufacturing",
+  "logo": "logos/interstate-manufacturing.svg",
+  "models": [
+    {
+      "id": 12452,
+      "name": "Interstate Manufacturing",
+      "slug": "interstate-manufacturing"
+    },
+    {
+      "id": 19666,
+      "name": "Shuffle Floor Trailer",
+      "slug": "shuffle-floor-trailer"
+    },
+    {
+      "id": 19667,
+      "name": "V Bottom Trailer",
+      "slug": "v-bottom-trailer"
+    },
+    {
+      "id": 19668,
+      "name": "Possum Belly Trailer",
+      "slug": "possum-belly-trailer"
+    },
+    {
+      "id": 19669,
+      "name": "Waste Trailer",
+      "slug": "waste-trailer"
+    },
+    {
+      "id": 19670,
+      "name": "Nursery Trailer",
+      "slug": "nursery-trailer"
+    },
+    {
+      "id": 19671,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 19672,
+      "name": "Chain Floor Trailer",
+      "slug": "chain-floor-trailer"
+    },
+    {
+      "id": 21009,
+      "name": "Interstate Manufacturing, Inc.",
+      "slug": "interstate-manufacturing-inc"
+    },
+    {
+      "id": 23772,
+      "name": "Manure Spreader",
+      "slug": "manure-spreader"
+    },
+    {
+      "id": 23773,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    },
+    {
+      "id": 23774,
+      "name": "Dump Bed",
+      "slug": "dump-bed"
+    }
+  ]
+}

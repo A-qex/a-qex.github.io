@@ -1,0 +1,13 @@
+{
+  "id": 989,
+  "name": "FAT SOCKS MOTORSPORTS",
+  "slug": "fat-socks-motorsports",
+  "logo": "logos/fat-socks-motorsports.svg",
+  "models": [
+    {
+      "id": 4211,
+      "name": "Fat Socks Motorsports",
+      "slug": "fat-socks-motorsports"
+    }
+  ]
+}

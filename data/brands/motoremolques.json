@@ -1,0 +1,13 @@
+{
+  "id": 12072,
+  "name": "MOTOREMOLQUES",
+  "slug": "motoremolques",
+  "logo": "logos/motoremolques.svg",
+  "models": [
+    {
+      "id": 31415,
+      "name": "MOTOREMOLQUES",
+      "slug": "motoremolques"
+    }
+  ]
+}

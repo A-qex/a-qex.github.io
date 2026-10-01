@@ -1,0 +1,13 @@
+{
+  "id": 12885,
+  "name": "MARINECOASTALGROUP",
+  "slug": "marinecoastalgroup",
+  "logo": "logos/marinecoastalgroup.svg",
+  "models": [
+    {
+      "id": 33860,
+      "name": "MARINECOASTALGROUP",
+      "slug": "marinecoastalgroup"
+    }
+  ]
+}

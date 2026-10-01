@@ -1,0 +1,18 @@
+{
+  "id": 12331,
+  "name": "LAMER STREET KREATIONS CORP",
+  "slug": "lamer-street-kreations-corp",
+  "logo": "logos/lamer-street-kreations-corp.svg",
+  "models": [
+    {
+      "id": 32131,
+      "name": "LAMER STREET KREATIONS CORP",
+      "slug": "lamer-street-kreations-corp"
+    },
+    {
+      "id": 34054,
+      "name": "Trailer",
+      "slug": "trailer"
+    }
+  ]
+}

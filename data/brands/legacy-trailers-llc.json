@@ -1,0 +1,13 @@
+{
+  "id": 8701,
+  "name": "LEGACY TRAILERS LLC",
+  "slug": "legacy-trailers-llc",
+  "logo": "logos/legacy-trailers-llc.svg",
+  "models": [
+    {
+      "id": 22759,
+      "name": "Legacy Trailers LLC",
+      "slug": "legacy-trailers-llc"
+    }
+  ]
+}

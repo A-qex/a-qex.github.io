@@ -1,0 +1,33 @@
+{
+  "id": 13299,
+  "name": "LIGHTSHIP",
+  "slug": "lightship",
+  "logo": "logos/lightship.svg",
+  "models": [
+    {
+      "id": 35262,
+      "name": "AE.1 Cosmos Edition",
+      "slug": "ae-1-cosmos-edition"
+    },
+    {
+      "id": 35263,
+      "name": "AE.1 Atmos",
+      "slug": "ae-1-atmos"
+    },
+    {
+      "id": 35264,
+      "name": "AE.1 Panos",
+      "slug": "ae-1-panos"
+    },
+    {
+      "id": 35265,
+      "name": "AE.1 Terros",
+      "slug": "ae-1-terros"
+    },
+    {
+      "id": 37460,
+      "name": "AE.1 PowerSled",
+      "slug": "ae-1-powersled"
+    }
+  ]
+}

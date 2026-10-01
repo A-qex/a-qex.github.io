@@ -1,0 +1,13 @@
+{
+  "id": 5181,
+  "name": "FAT ATTACK CUSTOM BIKES",
+  "slug": "fat-attack-custom-bikes",
+  "logo": "logos/fat-attack-custom-bikes.svg",
+  "models": [
+    {
+      "id": 13050,
+      "name": "Fat Attack Custom Bikes",
+      "slug": "fat-attack-custom-bikes"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 4759,
+  "name": "NEOPLAN",
+  "slug": "neoplan",
+  "logo": "logos/neoplan.svg",
+  "models": [
+    {
+      "id": 5600,
+      "name": "Beijing North Huade Neoplan Bus",
+      "slug": "beijing-north-huade-neoplan-bus"
+    },
+    {
+      "id": 10089,
+      "name": "Transit Bus",
+      "slug": "transit-bus"
+    },
+    {
+      "id": 10090,
+      "name": "Highway Bus",
+      "slug": "highway-bus"
+    },
+    {
+      "id": 10373,
+      "name": "Shells",
+      "slug": "shells"
+    }
+  ]
+}

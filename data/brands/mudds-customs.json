@@ -1,0 +1,13 @@
+{
+  "id": 4575,
+  "name": "MUDDS CUSTOMS",
+  "slug": "mudds-customs",
+  "logo": "logos/mudds-customs.svg",
+  "models": [
+    {
+      "id": 9728,
+      "name": "Mudds Customs",
+      "slug": "mudds-customs"
+    }
+  ]
+}

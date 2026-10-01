@@ -1,0 +1,13 @@
+{
+  "id": 11097,
+  "name": "HIDEOUT",
+  "slug": "hideout",
+  "logo": "logos/hideout.svg",
+  "models": [
+    {
+      "id": 28931,
+      "name": "Hideout",
+      "slug": "hideout"
+    }
+  ]
+}

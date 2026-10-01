@@ -1,0 +1,13 @@
+{
+  "id": 9860,
+  "name": "JUAN PABLO JIMENEZ MORALES",
+  "slug": "juan-pablo-jimenez-morales",
+  "logo": "logos/juan-pablo-jimenez-morales.svg",
+  "models": [
+    {
+      "id": 25374,
+      "name": "Honda CRF",
+      "slug": "honda-crf"
+    }
+  ]
+}

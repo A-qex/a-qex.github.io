@@ -1,0 +1,18 @@
+{
+  "id": 5711,
+  "name": "GRIFFIN TRAILER",
+  "slug": "griffin-trailer",
+  "logo": "logos/griffin-trailer.svg",
+  "models": [
+    {
+      "id": 4934,
+      "name": "Griffin Trailer (Chubbs)",
+      "slug": "griffin-trailer-chubbs"
+    },
+    {
+      "id": 14931,
+      "name": "GRIFFIN TRAILER",
+      "slug": "griffin-trailer"
+    }
+  ]
+}

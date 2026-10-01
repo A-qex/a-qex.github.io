@@ -1,0 +1,13 @@
+{
+  "id": 12349,
+  "name": "FIVE HUNDRED",
+  "slug": "five-hundred",
+  "logo": "logos/five-hundred.svg",
+  "models": [
+    {
+      "id": 32233,
+      "name": "FIVE HUNDRED",
+      "slug": "five-hundred"
+    }
+  ]
+}

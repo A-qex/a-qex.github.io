@@ -1,0 +1,13 @@
+{
+  "id": 2983,
+  "name": "MEYERS TRAILERS",
+  "slug": "meyers-trailers",
+  "logo": "logos/meyers-trailers.svg",
+  "models": [
+    {
+      "id": 6989,
+      "name": "SCHRUDER LLC",
+      "slug": "schruder-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6228,
+  "name": "NABORS TRAILERS OF AMERICA",
+  "slug": "nabors-trailers-of-america",
+  "logo": "logos/nabors-trailers-of-america.svg",
+  "models": [
+    {
+      "id": 17245,
+      "name": "Nabors Trailers of America",
+      "slug": "nabors-trailers-of-america"
+    }
+  ]
+}

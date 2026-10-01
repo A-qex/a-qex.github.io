@@ -1,0 +1,28 @@
+{
+  "id": 4226,
+  "name": "HYOSUNG",
+  "slug": "hyosung",
+  "logo": "logos/hyosung.svg",
+  "models": [
+    {
+      "id": 14960,
+      "name": "HYOSUNG",
+      "slug": "hyosung"
+    },
+    {
+      "id": 16296,
+      "name": "On Road Motorcycle",
+      "slug": "on-road-motorcycle"
+    },
+    {
+      "id": 16297,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 16302,
+      "name": "All Terrain Vehicle",
+      "slug": "all-terrain-vehicle"
+    }
+  ]
+}

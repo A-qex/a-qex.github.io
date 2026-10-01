@@ -1,0 +1,13 @@
+{
+  "id": 1062,
+  "name": "FLOW-BOY BY HI-WAY",
+  "slug": "flow-boy-by-hi-way",
+  "logo": "logos/flow-boy-by-hi-way.svg",
+  "models": [
+    {
+      "id": 4346,
+      "name": "Flow-Boy by Hi-Way",
+      "slug": "flow-boy-by-hi-way"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13087,
+  "name": "HARBINGER(HARBINGER EQUIPMENT LLC)",
+  "slug": "harbinger-harbinger-equipment-llc",
+  "logo": "logos/harbinger-harbinger-equipment-llc.svg",
+  "models": [
+    {
+      "id": 34720,
+      "name": "Harbinger",
+      "slug": "harbinger"
+    }
+  ]
+}

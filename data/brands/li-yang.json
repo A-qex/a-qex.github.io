@@ -1,0 +1,28 @@
+{
+  "id": 9784,
+  "name": "LI YANG",
+  "slug": "li-yang",
+  "logo": "logos/li-yang.svg",
+  "models": [
+    {
+      "id": 25125,
+      "name": "Chongqing Liyang Jiayu Motorcycle",
+      "slug": "chongqing-liyang-jiayu-motorcycle"
+    },
+    {
+      "id": 28704,
+      "name": "LY150",
+      "slug": "ly150"
+    },
+    {
+      "id": 28705,
+      "name": "LY250",
+      "slug": "ly250"
+    },
+    {
+      "id": 30269,
+      "name": "LY300",
+      "slug": "ly300"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 13231,
+  "name": "LUYING",
+  "slug": "luying",
+  "logo": "logos/luying.svg",
+  "models": [
+    {
+      "id": 35120,
+      "name": "XY",
+      "slug": "xy"
+    },
+    {
+      "id": 35125,
+      "name": "XYGL",
+      "slug": "xygl"
+    },
+    {
+      "id": 35130,
+      "name": "4M",
+      "slug": "4m"
+    }
+  ]
+}

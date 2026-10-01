@@ -1,0 +1,13 @@
+{
+  "id": 13623,
+  "name": "MROVI TRAILERS",
+  "slug": "mrovi-trailers",
+  "logo": "logos/mrovi-trailers.svg",
+  "models": [
+    {
+      "id": 36350,
+      "name": "Mrovi Trailers",
+      "slug": "mrovi-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8788,
+  "name": "JAYZEE MFG",
+  "slug": "jayzee-mfg",
+  "logo": "logos/jayzee-mfg.svg",
+  "models": [
+    {
+      "id": 22883,
+      "name": "JayZee mfg",
+      "slug": "jayzee-mfg"
+    }
+  ]
+}

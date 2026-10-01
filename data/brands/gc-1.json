@@ -1,0 +1,13 @@
+{
+  "id": 5943,
+  "name": "GC-1",
+  "slug": "gc-1",
+  "logo": "logos/gc-1.svg",
+  "models": [
+    {
+      "id": 15638,
+      "name": "GC-1",
+      "slug": "gc-1"
+    }
+  ]
+}

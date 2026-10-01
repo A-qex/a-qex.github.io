@@ -1,0 +1,13 @@
+{
+  "id": 7366,
+  "name": "KIEPE",
+  "slug": "kiepe",
+  "logo": "logos/kiepe.svg",
+  "models": [
+    {
+      "id": 19726,
+      "name": "Trolley",
+      "slug": "trolley"
+    }
+  ]
+}

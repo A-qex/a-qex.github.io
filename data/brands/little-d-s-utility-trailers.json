@@ -1,0 +1,13 @@
+{
+  "id": 2032,
+  "name": "LITTLE D'S UTILITY TRAILERS",
+  "slug": "little-d-s-utility-trailers",
+  "logo": "logos/little-d-s-utility-trailers.svg",
+  "models": [
+    {
+      "id": 5781,
+      "name": "Little D's Utility Trailers",
+      "slug": "little-d-s-utility-trailers"
+    }
+  ]
+}

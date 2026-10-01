@@ -1,0 +1,13 @@
+{
+  "id": 7528,
+  "name": "JINHUA SHIWEI",
+  "slug": "jinhua-shiwei",
+  "logo": "logos/jinhua-shiwei.svg",
+  "models": [
+    {
+      "id": 20420,
+      "name": "G3000sx",
+      "slug": "g3000sx"
+    }
+  ]
+}

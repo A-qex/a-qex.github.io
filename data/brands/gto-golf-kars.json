@@ -1,0 +1,13 @@
+{
+  "id": 14059,
+  "name": "GTO GOLF KARS",
+  "slug": "gto-golf-kars",
+  "logo": "logos/gto-golf-kars.svg",
+  "models": [
+    {
+      "id": 37862,
+      "name": "GTO Golf Kars",
+      "slug": "gto-golf-kars"
+    }
+  ]
+}

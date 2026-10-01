@@ -1,0 +1,13 @@
+{
+  "id": 8182,
+  "name": "FOX VALLEY METAL TECH, INC",
+  "slug": "fox-valley-metal-tech-inc",
+  "logo": "logos/fox-valley-metal-tech-inc.svg",
+  "models": [
+    {
+      "id": 21833,
+      "name": "Fox Valley Metal Tech, Inc  Trailer",
+      "slug": "fox-valley-metal-tech-inc-trailer"
+    }
+  ]
+}

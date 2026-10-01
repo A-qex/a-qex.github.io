@@ -1,0 +1,13 @@
+{
+  "id": 4209,
+  "name": "JUDGEMENT CUSTOM DESIGN",
+  "slug": "judgement-custom-design",
+  "logo": "logos/judgement-custom-design.svg",
+  "models": [
+    {
+      "id": 8970,
+      "name": "Judgement Custom Design",
+      "slug": "judgement-custom-design"
+    }
+  ]
+}

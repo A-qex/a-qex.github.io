@@ -1,0 +1,13 @@
+{
+  "id": 11537,
+  "name": "HIGHLINER TRAILER",
+  "slug": "highliner-trailer",
+  "logo": "logos/highliner-trailer.svg",
+  "models": [
+    {
+      "id": 29811,
+      "name": "Highliner Trailer",
+      "slug": "highliner-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1662,
+  "name": "HORIZON PRODUCTS",
+  "slug": "horizon-products",
+  "logo": "logos/horizon-products.svg",
+  "models": [
+    {
+      "id": 5697,
+      "name": "Horizon Products",
+      "slug": "horizon-products"
+    }
+  ]
+}

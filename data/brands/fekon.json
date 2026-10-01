@@ -1,0 +1,13 @@
+{
+  "id": 4224,
+  "name": "FEKON",
+  "slug": "fekon",
+  "logo": "logos/fekon.svg",
+  "models": [
+    {
+      "id": 14958,
+      "name": "FEKON",
+      "slug": "fekon"
+    }
+  ]
+}

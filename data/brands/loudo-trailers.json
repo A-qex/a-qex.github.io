@@ -1,0 +1,13 @@
+{
+  "id": 2164,
+  "name": "LOUDO TRAILERS",
+  "slug": "loudo-trailers",
+  "logo": "logos/loudo-trailers.svg",
+  "models": [
+    {
+      "id": 5941,
+      "name": "Loudo Trailers",
+      "slug": "loudo-trailers"
+    }
+  ]
+}

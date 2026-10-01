@@ -1,0 +1,13 @@
+{
+  "id": 13000,
+  "name": "HAYS",
+  "slug": "hays",
+  "logo": "logos/hays.svg",
+  "models": [
+    {
+      "id": 34269,
+      "name": "HAYS",
+      "slug": "hays"
+    }
+  ]
+}

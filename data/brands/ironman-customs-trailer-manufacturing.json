@@ -1,0 +1,13 @@
+{
+  "id": 4001,
+  "name": "IRONMAN CUSTOMS TRAILER MANUFACTURING",
+  "slug": "ironman-customs-trailer-manufacturing",
+  "logo": "logos/ironman-customs-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 8658,
+      "name": "IRONMAN CUSTOMS TRAILER MANUFACTURING",
+      "slug": "ironman-customs-trailer-manufacturing"
+    }
+  ]
+}

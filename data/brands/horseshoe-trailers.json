@@ -1,0 +1,13 @@
+{
+  "id": 7651,
+  "name": "HORSESHOE TRAILERS",
+  "slug": "horseshoe-trailers",
+  "logo": "logos/horseshoe-trailers.svg",
+  "models": [
+    {
+      "id": 20616,
+      "name": "Horseshoe Trailers",
+      "slug": "horseshoe-trailers"
+    }
+  ]
+}

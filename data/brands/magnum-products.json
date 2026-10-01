@@ -1,0 +1,13 @@
+{
+  "id": 4229,
+  "name": "MAGNUM PRODUCTS",
+  "slug": "magnum-products",
+  "logo": "logos/magnum-products.svg",
+  "models": [
+    {
+      "id": 9006,
+      "name": "Magnum Products",
+      "slug": "magnum-products"
+    }
+  ]
+}

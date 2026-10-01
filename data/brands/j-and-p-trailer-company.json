@@ -1,0 +1,13 @@
+{
+  "id": 6337,
+  "name": "J AND P TRAILER COMPANY",
+  "slug": "j-and-p-trailer-company",
+  "logo": "logos/j-and-p-trailer-company.svg",
+  "models": [
+    {
+      "id": 17566,
+      "name": "J and P Trailer Company",
+      "slug": "j-and-p-trailer-company"
+    }
+  ]
+}

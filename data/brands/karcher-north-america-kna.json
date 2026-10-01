@@ -1,0 +1,13 @@
+{
+  "id": 2020,
+  "name": "KARCHER NORTH AMERICA (KNA)",
+  "slug": "karcher-north-america-kna",
+  "logo": "logos/karcher-north-america-kna.svg",
+  "models": [
+    {
+      "id": 5765,
+      "name": "Karcher North America (KNA)",
+      "slug": "karcher-north-america-kna"
+    }
+  ]
+}

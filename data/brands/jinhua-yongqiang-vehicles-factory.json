@@ -1,0 +1,13 @@
+{
+  "id": 8401,
+  "name": "JINHUA YONGQIANG VEHICLES FACTORY",
+  "slug": "jinhua-yongqiang-vehicles-factory",
+  "logo": "logos/jinhua-yongqiang-vehicles-factory.svg",
+  "models": [
+    {
+      "id": 22285,
+      "name": "Jinhua Yongqiang Vehicles Factory",
+      "slug": "jinhua-yongqiang-vehicles-factory"
+    }
+  ]
+}

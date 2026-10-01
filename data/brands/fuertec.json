@@ -1,0 +1,13 @@
+{
+  "id": 12397,
+  "name": "FUERTEC",
+  "slug": "fuertec",
+  "logo": "logos/fuertec.svg",
+  "models": [
+    {
+      "id": 32334,
+      "name": "Fuertec",
+      "slug": "fuertec"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6632,
+  "name": "FIRST CLASS TRAILERS",
+  "slug": "first-class-trailers",
+  "logo": "logos/first-class-trailers.svg",
+  "models": [
+    {
+      "id": 17995,
+      "name": "FIRST CLASS TRAILERS",
+      "slug": "first-class-trailers"
+    }
+  ]
+}

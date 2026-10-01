@@ -1,0 +1,13 @@
+{
+  "id": 1421,
+  "name": "GAP HILL ALUMINUM SHOP",
+  "slug": "gap-hill-aluminum-shop",
+  "logo": "logos/gap-hill-aluminum-shop.svg",
+  "models": [
+    {
+      "id": 4769,
+      "name": "Gap Hill Aluminum Shop",
+      "slug": "gap-hill-aluminum-shop"
+    }
+  ]
+}

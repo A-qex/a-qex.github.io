@@ -1,0 +1,13 @@
+{
+  "id": 5640,
+  "name": "FLEETWOOD ENTERPRISES (PROWLER)",
+  "slug": "fleetwood-enterprises-prowler",
+  "logo": "logos/fleetwood-enterprises-prowler.svg",
+  "models": [
+    {
+      "id": 24472,
+      "name": "Fleetwood Enterprises, Inc. (Prowler)",
+      "slug": "fleetwood-enterprises-inc-prowler"
+    }
+  ]
+}

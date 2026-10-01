@@ -1,0 +1,13 @@
+{
+  "id": 13282,
+  "name": "GO EASY CARTS",
+  "slug": "go-easy-carts",
+  "logo": "logos/go-easy-carts.svg",
+  "models": [
+    {
+      "id": 35239,
+      "name": "Go Easy Carts",
+      "slug": "go-easy-carts"
+    }
+  ]
+}

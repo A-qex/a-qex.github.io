@@ -1,0 +1,13 @@
+{
+  "id": 8217,
+  "name": "GT MFG",
+  "slug": "gt-mfg",
+  "logo": "logos/gt-mfg.svg",
+  "models": [
+    {
+      "id": 21896,
+      "name": "GT Mfg",
+      "slug": "gt-mfg"
+    }
+  ]
+}

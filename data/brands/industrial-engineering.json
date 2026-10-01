@@ -1,0 +1,13 @@
+{
+  "id": 1764,
+  "name": "INDUSTRIAL ENGINEERING",
+  "slug": "industrial-engineering",
+  "logo": "logos/industrial-engineering.svg",
+  "models": [
+    {
+      "id": 5723,
+      "name": "Industrial Engineering",
+      "slug": "industrial-engineering"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1617,
+  "name": "GEISTWERKS",
+  "slug": "geistwerks",
+  "logo": "logos/geistwerks.svg",
+  "models": [
+    {
+      "id": 5034,
+      "name": "GEISTWERKS",
+      "slug": "geistwerks"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9540,
+  "name": "MAX-PAK",
+  "slug": "max-pak",
+  "logo": "logos/max-pak.svg",
+  "models": [
+    {
+      "id": 23848,
+      "name": "Max-Pak",
+      "slug": "max-pak"
+    }
+  ]
+}

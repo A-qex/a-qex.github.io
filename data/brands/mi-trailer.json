@@ -1,0 +1,18 @@
+{
+  "id": 13336,
+  "name": "MI TRAILER",
+  "slug": "mi-trailer",
+  "logo": "logos/mi-trailer.svg",
+  "models": [
+    {
+      "id": 29331,
+      "name": "MI TRAILER SALES INC",
+      "slug": "mi-trailer-sales-inc"
+    },
+    {
+      "id": 35362,
+      "name": "MI Trailer",
+      "slug": "mi-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8636,
+  "name": "GRAHAM LSV",
+  "slug": "graham-lsv",
+  "logo": "logos/graham-lsv.svg",
+  "models": [
+    {
+      "id": 22667,
+      "name": "Graham LSV",
+      "slug": "graham-lsv"
+    }
+  ]
+}

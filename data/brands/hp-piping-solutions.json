@@ -1,0 +1,13 @@
+{
+  "id": 1681,
+  "name": "HP PIPING SOLUTIONS",
+  "slug": "hp-piping-solutions",
+  "logo": "logos/hp-piping-solutions.svg",
+  "models": [
+    {
+      "id": 5702,
+      "name": "HP Piping Solutions",
+      "slug": "hp-piping-solutions"
+    }
+  ]
+}

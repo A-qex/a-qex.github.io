@@ -1,0 +1,58 @@
+{
+  "id": 12595,
+  "name": "LYVA",
+  "slug": "lyva",
+  "logo": "logos/lyva.svg",
+  "models": [
+    {
+      "id": 33046,
+      "name": "MKK",
+      "slug": "mkk"
+    },
+    {
+      "id": 33050,
+      "name": "MYY",
+      "slug": "myy"
+    },
+    {
+      "id": 33054,
+      "name": "MTB",
+      "slug": "mtb"
+    },
+    {
+      "id": 33058,
+      "name": "MTC",
+      "slug": "mtc"
+    },
+    {
+      "id": 33062,
+      "name": "MTD",
+      "slug": "mtd"
+    },
+    {
+      "id": 33066,
+      "name": "MTE",
+      "slug": "mte"
+    },
+    {
+      "id": 33070,
+      "name": "HTX",
+      "slug": "htx"
+    },
+    {
+      "id": 33074,
+      "name": "INNOX",
+      "slug": "innox"
+    },
+    {
+      "id": 33078,
+      "name": "MB5",
+      "slug": "mb5"
+    },
+    {
+      "id": 33082,
+      "name": "MVV",
+      "slug": "mvv"
+    }
+  ]
+}

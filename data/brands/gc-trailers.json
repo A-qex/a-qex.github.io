@@ -1,0 +1,13 @@
+{
+  "id": 11074,
+  "name": "GC TRAILERS",
+  "slug": "gc-trailers",
+  "logo": "logos/gc-trailers.svg",
+  "models": [
+    {
+      "id": 28985,
+      "name": "GC Trailers",
+      "slug": "gc-trailers"
+    }
+  ]
+}

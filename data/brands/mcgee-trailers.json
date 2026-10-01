@@ -1,0 +1,13 @@
+{
+  "id": 6536,
+  "name": "MCGEE TRAILERS",
+  "slug": "mcgee-trailers",
+  "logo": "logos/mcgee-trailers.svg",
+  "models": [
+    {
+      "id": 17860,
+      "name": "MCGEE TRAILERS",
+      "slug": "mcgee-trailers"
+    }
+  ]
+}

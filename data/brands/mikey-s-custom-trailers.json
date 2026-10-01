@@ -1,0 +1,13 @@
+{
+  "id": 7229,
+  "name": "MIKEY'S CUSTOM TRAILERS",
+  "slug": "mikey-s-custom-trailers",
+  "logo": "logos/mikey-s-custom-trailers.svg",
+  "models": [
+    {
+      "id": 19549,
+      "name": "Mikey's Custom Trailers",
+      "slug": "mikey-s-custom-trailers"
+    }
+  ]
+}

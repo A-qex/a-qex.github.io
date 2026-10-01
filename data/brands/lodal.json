@@ -1,0 +1,33 @@
+{
+  "id": 7026,
+  "name": "LODAL",
+  "slug": "lodal",
+  "logo": "logos/lodal.svg",
+  "models": [
+    {
+      "id": 18662,
+      "name": "EVO",
+      "slug": "evo"
+    },
+    {
+      "id": 18663,
+      "name": "EVO II",
+      "slug": "evo-ii"
+    },
+    {
+      "id": 18664,
+      "name": "EVO -D",
+      "slug": "evo-d"
+    },
+    {
+      "id": 18665,
+      "name": "EVO-DS",
+      "slug": "evo-ds"
+    },
+    {
+      "id": 18666,
+      "name": "ECO",
+      "slug": "eco"
+    }
+  ]
+}

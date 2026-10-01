@@ -1,0 +1,13 @@
+{
+  "id": 4169,
+  "name": "IDAHO TOTE DOLLY",
+  "slug": "idaho-tote-dolly",
+  "logo": "logos/idaho-tote-dolly.svg",
+  "models": [
+    {
+      "id": 8928,
+      "name": "Idaho Tote Dolly",
+      "slug": "idaho-tote-dolly"
+    }
+  ]
+}

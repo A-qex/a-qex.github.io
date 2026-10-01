@@ -1,0 +1,13 @@
+{
+  "id": 4208,
+  "name": "JONES MOTORSPORTS",
+  "slug": "jones-motorsports",
+  "logo": "logos/jones-motorsports.svg",
+  "models": [
+    {
+      "id": 8971,
+      "name": "Jones Motorsports",
+      "slug": "jones-motorsports"
+    }
+  ]
+}

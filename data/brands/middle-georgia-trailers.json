@@ -1,0 +1,13 @@
+{
+  "id": 4960,
+  "name": "MIDDLE GEORGIA TRAILERS",
+  "slug": "middle-georgia-trailers",
+  "logo": "logos/middle-georgia-trailers.svg",
+  "models": [
+    {
+      "id": 12102,
+      "name": "Middle Georgia Trailers",
+      "slug": "middle-georgia-trailers"
+    }
+  ]
+}

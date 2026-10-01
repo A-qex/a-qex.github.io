@@ -1,0 +1,13 @@
+{
+  "id": 1040,
+  "name": "FLAMING HACKSAW FABRICATION LLC",
+  "slug": "flaming-hacksaw-fabrication-llc",
+  "logo": "logos/flaming-hacksaw-fabrication-llc.svg",
+  "models": [
+    {
+      "id": 4283,
+      "name": "Flaming Hacksaw Fabrication LLC",
+      "slug": "flaming-hacksaw-fabrication-llc"
+    }
+  ]
+}

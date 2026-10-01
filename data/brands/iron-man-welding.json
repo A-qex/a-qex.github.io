@@ -1,0 +1,23 @@
+{
+  "id": 8000,
+  "name": "IRON MAN WELDING",
+  "slug": "iron-man-welding",
+  "logo": "logos/iron-man-welding.svg",
+  "models": [
+    {
+      "id": 21400,
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "id": 21401,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 21402,
+      "name": "Special Duty",
+      "slug": "special-duty"
+    }
+  ]
+}

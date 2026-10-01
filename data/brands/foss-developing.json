@@ -1,0 +1,13 @@
+{
+  "id": 1173,
+  "name": "FOSS DEVELOPING",
+  "slug": "foss-developing",
+  "logo": "logos/foss-developing.svg",
+  "models": [
+    {
+      "id": 4481,
+      "name": "Foss Developing",
+      "slug": "foss-developing"
+    }
+  ]
+}

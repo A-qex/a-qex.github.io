@@ -1,0 +1,13 @@
+{
+  "id": 11489,
+  "name": "IKLCO",
+  "slug": "iklco",
+  "logo": "logos/iklco.svg",
+  "models": [
+    {
+      "id": 29709,
+      "name": "IKLCO",
+      "slug": "iklco"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 2566,
+  "name": "MONACO",
+  "slug": "monaco",
+  "logo": "logos/monaco.svg",
+  "models": [
+    {
+      "id": 6149,
+      "name": "MWE Monaco MFG",
+      "slug": "mwe-monaco-mfg"
+    },
+    {
+      "id": 6392,
+      "name": "Monaco RV",
+      "slug": "monaco-rv"
+    },
+    {
+      "id": 6395,
+      "name": "Monaco",
+      "slug": "monaco"
+    },
+    {
+      "id": 18171,
+      "name": "Monaco Towable",
+      "slug": "monaco-towable"
+    }
+  ]
+}

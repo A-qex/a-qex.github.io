@@ -1,0 +1,163 @@
+{
+  "id": 456,
+  "name": "MINI",
+  "slug": "mini",
+  "logo": "logos/mini.svg",
+  "models": [
+    {
+      "id": 1761,
+      "name": "Cooper",
+      "slug": "cooper"
+    },
+    {
+      "id": 1765,
+      "name": "Clubman",
+      "slug": "clubman"
+    },
+    {
+      "id": 1767,
+      "name": "Cooper Convertible",
+      "slug": "cooper-convertible"
+    },
+    {
+      "id": 1862,
+      "name": "Hardtop",
+      "slug": "hardtop"
+    },
+    {
+      "id": 1880,
+      "name": "Countryman",
+      "slug": "countryman"
+    },
+    {
+      "id": 1886,
+      "name": "Cooper Coupe",
+      "slug": "cooper-coupe"
+    },
+    {
+      "id": 1925,
+      "name": "Cooper Roadster",
+      "slug": "cooper-roadster"
+    },
+    {
+      "id": 1928,
+      "name": "Paceman",
+      "slug": "paceman"
+    },
+    {
+      "id": 3929,
+      "name": "Delta Waseca Mini",
+      "slug": "delta-waseca-mini"
+    },
+    {
+      "id": 4239,
+      "name": "Carolina Trikes & Minis",
+      "slug": "carolina-trikes-minis"
+    },
+    {
+      "id": 5301,
+      "name": "Mobile Frac Storage Tank",
+      "slug": "mobile-frac-storage-tank"
+    },
+    {
+      "id": 6282,
+      "name": "ODB Trailer",
+      "slug": "odb-trailer"
+    },
+    {
+      "id": 6332,
+      "name": "Mobile Mini Inc.",
+      "slug": "mobile-mini-inc"
+    },
+    {
+      "id": 6348,
+      "name": "Minitears Company",
+      "slug": "minitears-company"
+    },
+    {
+      "id": 9816,
+      "name": "Dominight LLC",
+      "slug": "dominight-llc"
+    },
+    {
+      "id": 15264,
+      "name": "Miller",
+      "slug": "miller"
+    },
+    {
+      "id": 15265,
+      "name": "Santa Barbara",
+      "slug": "santa-barbara"
+    },
+    {
+      "id": 15274,
+      "name": "Pete",
+      "slug": "pete"
+    },
+    {
+      "id": 15275,
+      "name": "KW",
+      "slug": "kw"
+    },
+    {
+      "id": 15278,
+      "name": "FL",
+      "slug": "fl"
+    },
+    {
+      "id": 15279,
+      "name": "Mack",
+      "slug": "mack"
+    },
+    {
+      "id": 15324,
+      "name": "Pony",
+      "slug": "pony"
+    },
+    {
+      "id": 16309,
+      "name": "MiniMixx",
+      "slug": "minimixx"
+    },
+    {
+      "id": 20529,
+      "name": "GEMINI AUTO & TRAILER INC",
+      "slug": "gemini-auto-trailer-inc"
+    },
+    {
+      "id": 20586,
+      "name": "Dominion Motorcycle",
+      "slug": "dominion-motorcycle"
+    },
+    {
+      "id": 21540,
+      "name": "My Mini Trailer LLC.",
+      "slug": "my-mini-trailer-llc"
+    },
+    {
+      "id": 22920,
+      "name": "Los Lobos Mini Choppers, LLC",
+      "slug": "los-lobos-mini-choppers-llc"
+    },
+    {
+      "id": 23097,
+      "name": "MiniKamp",
+      "slug": "minikamp"
+    },
+    {
+      "id": 23537,
+      "name": "R.V. Mini Mart, Inc.",
+      "slug": "r-v-mini-mart-inc"
+    },
+    {
+      "id": 29581,
+      "name": "MINI MONSOON",
+      "slug": "mini-monsoon"
+    },
+    {
+      "id": 35436,
+      "name": "Brockway Mini Homes",
+      "slug": "brockway-mini-homes"
+    }
+  ]
+}

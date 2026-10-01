@@ -1,0 +1,13 @@
+{
+  "id": 9337,
+  "name": "MARLIN TRAILERS",
+  "slug": "marlin-trailers",
+  "logo": "logos/marlin-trailers.svg",
+  "models": [
+    {
+      "id": 23573,
+      "name": "Marlin Trailers",
+      "slug": "marlin-trailers"
+    }
+  ]
+}

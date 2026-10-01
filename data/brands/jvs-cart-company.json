@@ -1,0 +1,13 @@
+{
+  "id": 12223,
+  "name": "JVS CART COMPANY",
+  "slug": "jvs-cart-company",
+  "logo": "logos/jvs-cart-company.svg",
+  "models": [
+    {
+      "id": 31860,
+      "name": "JVS Cart Company",
+      "slug": "jvs-cart-company"
+    }
+  ]
+}

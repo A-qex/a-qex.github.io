@@ -1,0 +1,13 @@
+{
+  "id": 4248,
+  "name": "MARTIN RV",
+  "slug": "martin-rv",
+  "logo": "logos/martin-rv.svg",
+  "models": [
+    {
+      "id": 9029,
+      "name": "Martin RV",
+      "slug": "martin-rv"
+    }
+  ]
+}

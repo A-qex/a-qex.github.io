@@ -1,0 +1,13 @@
+{
+  "id": 12897,
+  "name": "LEGENDARY TRAILERS",
+  "slug": "legendary-trailers",
+  "logo": "logos/legendary-trailers.svg",
+  "models": [
+    {
+      "id": 33873,
+      "name": "LEGENDARY TRAILERS",
+      "slug": "legendary-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13469,
+  "name": "FUN FINDER",
+  "slug": "fun-finder",
+  "logo": "logos/fun-finder.svg",
+  "models": [
+    {
+      "id": 2831,
+      "name": "Fun Finder",
+      "slug": "fun-finder"
+    }
+  ]
+}

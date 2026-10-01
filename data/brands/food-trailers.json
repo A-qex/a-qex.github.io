@@ -1,0 +1,13 @@
+{
+  "id": 1135,
+  "name": "FOOD-TRAILERS",
+  "slug": "food-trailers",
+  "logo": "logos/food-trailers.svg",
+  "models": [
+    {
+      "id": 4424,
+      "name": "Food-Trailers",
+      "slug": "food-trailers"
+    }
+  ]
+}

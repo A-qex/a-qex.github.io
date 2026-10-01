@@ -1,0 +1,13 @@
+{
+  "id": 2687,
+  "name": "HILLBILLY TRAILORS",
+  "slug": "hillbilly-trailors",
+  "logo": "logos/hillbilly-trailors.svg",
+  "models": [
+    {
+      "id": 6593,
+      "name": "Hillbilly Trailors",
+      "slug": "hillbilly-trailors"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4150,
+  "name": "HEISLER BOATS",
+  "slug": "heisler-boats",
+  "logo": "logos/heisler-boats.svg",
+  "models": [
+    {
+      "id": 8897,
+      "name": "Heisler Boats",
+      "slug": "heisler-boats"
+    }
+  ]
+}

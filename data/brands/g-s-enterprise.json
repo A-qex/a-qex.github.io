@@ -1,0 +1,13 @@
+{
+  "id": 9205,
+  "name": "G&S ENTERPRISE",
+  "slug": "g-s-enterprise",
+  "logo": "logos/g-s-enterprise.svg",
+  "models": [
+    {
+      "id": 23440,
+      "name": "G&S Enterprise",
+      "slug": "g-s-enterprise"
+    }
+  ]
+}

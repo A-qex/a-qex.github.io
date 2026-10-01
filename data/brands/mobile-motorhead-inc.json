@@ -1,0 +1,18 @@
+{
+  "id": 7422,
+  "name": "MOBILE MOTORHEAD INC",
+  "slug": "mobile-motorhead-inc",
+  "logo": "logos/mobile-motorhead-inc.svg",
+  "models": [
+    {
+      "id": 19803,
+      "name": "Big Twin Cruiser (BTC)",
+      "slug": "big-twin-cruiser-btc"
+    },
+    {
+      "id": 19804,
+      "name": "Big Twin Cafe Racer (BTR)",
+      "slug": "big-twin-cafe-racer-btr"
+    }
+  ]
+}

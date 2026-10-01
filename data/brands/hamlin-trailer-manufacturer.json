@@ -1,0 +1,13 @@
+{
+  "id": 2173,
+  "name": "HAMLIN TRAILER MANUFACTURER",
+  "slug": "hamlin-trailer-manufacturer",
+  "logo": "logos/hamlin-trailer-manufacturer.svg",
+  "models": [
+    {
+      "id": 5954,
+      "name": "Hamlin Trailer Manufacturer",
+      "slug": "hamlin-trailer-manufacturer"
+    }
+  ]
+}

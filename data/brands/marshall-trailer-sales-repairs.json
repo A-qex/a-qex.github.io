@@ -1,0 +1,13 @@
+{
+  "id": 8588,
+  "name": "MARSHALL TRAILER SALES & REPAIRS",
+  "slug": "marshall-trailer-sales-repairs",
+  "logo": "logos/marshall-trailer-sales-repairs.svg",
+  "models": [
+    {
+      "id": 22578,
+      "name": "Marshall Trailer Sales & Repairs",
+      "slug": "marshall-trailer-sales-repairs"
+    }
+  ]
+}

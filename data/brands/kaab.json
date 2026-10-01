@@ -1,0 +1,13 @@
+{
+  "id": 10707,
+  "name": "KAAB",
+  "slug": "kaab",
+  "logo": "logos/kaab.svg",
+  "models": [
+    {
+      "id": 28143,
+      "name": "KAAB",
+      "slug": "kaab"
+    }
+  ]
+}

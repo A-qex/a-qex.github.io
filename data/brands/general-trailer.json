@@ -1,0 +1,18 @@
+{
+  "id": 8978,
+  "name": "GENERAL TRAILER",
+  "slug": "general-trailer",
+  "logo": "logos/general-trailer.svg",
+  "models": [
+    {
+      "id": 23105,
+      "name": "General Trailer",
+      "slug": "general-trailer"
+    },
+    {
+      "id": 23668,
+      "name": "General Trailer Mfg, Inc.",
+      "slug": "general-trailer-mfg-inc"
+    }
+  ]
+}

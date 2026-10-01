@@ -1,0 +1,13 @@
+{
+  "id": 14065,
+  "name": "MAGIC MIRROR",
+  "slug": "magic-mirror",
+  "logo": "logos/magic-mirror.svg",
+  "models": [
+    {
+      "id": 37882,
+      "name": "Magic Mirror",
+      "slug": "magic-mirror"
+    }
+  ]
+}

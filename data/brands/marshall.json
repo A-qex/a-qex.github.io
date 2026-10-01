@@ -1,0 +1,38 @@
+{
+  "id": 13481,
+  "name": "MARSHALL",
+  "slug": "marshall",
+  "logo": "logos/marshall.svg",
+  "models": [
+    {
+      "id": 18580,
+      "name": "MARSHALL WELDING INC",
+      "slug": "marshall-welding-inc"
+    },
+    {
+      "id": 21499,
+      "name": "Marshall Austin Productions, Inc.",
+      "slug": "marshall-austin-productions-inc"
+    },
+    {
+      "id": 22578,
+      "name": "Marshall Trailer Sales & Repairs",
+      "slug": "marshall-trailer-sales-repairs"
+    },
+    {
+      "id": 27361,
+      "name": "Joe Marshall Customs",
+      "slug": "joe-marshall-customs"
+    },
+    {
+      "id": 30363,
+      "name": "DG Marshall",
+      "slug": "dg-marshall"
+    },
+    {
+      "id": 35798,
+      "name": "Marshall",
+      "slug": "marshall"
+    }
+  ]
+}

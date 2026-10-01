@@ -1,0 +1,23 @@
+{
+  "id": 2120,
+  "name": "LONE STAR TRAILER",
+  "slug": "lone-star-trailer",
+  "logo": "logos/lone-star-trailer.svg",
+  "models": [
+    {
+      "id": 5891,
+      "name": "Lone Star Trailer",
+      "slug": "lone-star-trailer"
+    },
+    {
+      "id": 5892,
+      "name": "Lone Star Trailer Services",
+      "slug": "lone-star-trailer-services"
+    },
+    {
+      "id": 33003,
+      "name": "LONE STAR TRAILERS LLC",
+      "slug": "lone-star-trailers-llc"
+    }
+  ]
+}

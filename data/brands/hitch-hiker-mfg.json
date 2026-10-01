@@ -1,0 +1,13 @@
+{
+  "id": 7637,
+  "name": "HITCH-HIKER MFG",
+  "slug": "hitch-hiker-mfg",
+  "logo": "logos/hitch-hiker-mfg.svg",
+  "models": [
+    {
+      "id": 20577,
+      "name": "Hitch-Hiker",
+      "slug": "hitch-hiker"
+    }
+  ]
+}

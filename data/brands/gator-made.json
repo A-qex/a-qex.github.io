@@ -1,0 +1,13 @@
+{
+  "id": 4039,
+  "name": "GATOR MADE",
+  "slug": "gator-made",
+  "logo": "logos/gator-made.svg",
+  "models": [
+    {
+      "id": 8711,
+      "name": "Gator Made Inc.",
+      "slug": "gator-made-inc"
+    }
+  ]
+}

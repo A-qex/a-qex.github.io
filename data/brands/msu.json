@@ -1,0 +1,13 @@
+{
+  "id": 10379,
+  "name": "MSU",
+  "slug": "msu",
+  "logo": "logos/msu.svg",
+  "models": [
+    {
+      "id": 27399,
+      "name": "MSU",
+      "slug": "msu"
+    }
+  ]
+}

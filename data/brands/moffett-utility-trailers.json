@@ -1,0 +1,13 @@
+{
+  "id": 8860,
+  "name": "MOFFETT UTILITY TRAILERS",
+  "slug": "moffett-utility-trailers",
+  "logo": "logos/moffett-utility-trailers.svg",
+  "models": [
+    {
+      "id": 22964,
+      "name": "Moffett Utility Trailers",
+      "slug": "moffett-utility-trailers"
+    }
+  ]
+}

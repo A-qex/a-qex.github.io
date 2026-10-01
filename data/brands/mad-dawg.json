@@ -1,0 +1,33 @@
+{
+  "id": 500,
+  "name": "MAD DAWG",
+  "slug": "mad-dawg",
+  "logo": "logos/mad-dawg.svg",
+  "models": [
+    {
+      "id": 2059,
+      "name": "Dump Trailer",
+      "slug": "dump-trailer"
+    },
+    {
+      "id": 2060,
+      "name": "Enclosed Trailer",
+      "slug": "enclosed-trailer"
+    },
+    {
+      "id": 2061,
+      "name": "Flat Bed Trailer",
+      "slug": "flat-bed-trailer"
+    },
+    {
+      "id": 2062,
+      "name": "Side Dump Trailer",
+      "slug": "side-dump-trailer"
+    },
+    {
+      "id": 2070,
+      "name": "Mad Dawg",
+      "slug": "mad-dawg"
+    }
+  ]
+}

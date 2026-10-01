@@ -1,0 +1,63 @@
+{
+  "id": 10928,
+  "name": "FWD",
+  "slug": "fwd",
+  "logo": "logos/fwd.svg",
+  "models": [
+    {
+      "id": 28600,
+      "name": "Highway Maintenance",
+      "slug": "highway-maintenance"
+    },
+    {
+      "id": 28602,
+      "name": "Construction",
+      "slug": "construction"
+    },
+    {
+      "id": 28604,
+      "name": "Crane Carrier",
+      "slug": "crane-carrier"
+    },
+    {
+      "id": 28606,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 28608,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 28610,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 28612,
+      "name": "Truck Tractor",
+      "slug": "truck-tractor"
+    },
+    {
+      "id": 28614,
+      "name": "Chassis Only",
+      "slug": "chassis-only"
+    },
+    {
+      "id": 28616,
+      "name": "Refuse",
+      "slug": "refuse"
+    },
+    {
+      "id": 31890,
+      "name": "Ladder",
+      "slug": "ladder"
+    },
+    {
+      "id": 31893,
+      "name": "Glider",
+      "slug": "glider"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 2088,
+  "name": "KNIEVEL MOTORCYCLE MANUFACTURING",
+  "slug": "knievel-motorcycle-manufacturing",
+  "logo": "logos/knievel-motorcycle-manufacturing.svg",
+  "models": [
+    {
+      "id": 11246,
+      "name": "150",
+      "slug": "150"
+    },
+    {
+      "id": 11247,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 11248,
+      "name": "250",
+      "slug": "250"
+    },
+    {
+      "id": 11249,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 11250,
+      "name": "330",
+      "slug": "330"
+    }
+  ]
+}

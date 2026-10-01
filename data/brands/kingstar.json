@@ -1,0 +1,13 @@
+{
+  "id": 10095,
+  "name": "KINGSTAR",
+  "slug": "kingstar",
+  "logo": "logos/kingstar.svg",
+  "models": [
+    {
+      "id": 26071,
+      "name": "Kingstar",
+      "slug": "kingstar"
+    }
+  ]
+}

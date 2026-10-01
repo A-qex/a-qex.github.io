@@ -1,0 +1,13 @@
+{
+  "id": 534,
+  "name": "JOHN THOMAS",
+  "slug": "john-thomas",
+  "logo": "logos/john-thomas.svg",
+  "models": [
+    {
+      "id": 2786,
+      "name": "John Thomas",
+      "slug": "john-thomas"
+    }
+  ]
+}

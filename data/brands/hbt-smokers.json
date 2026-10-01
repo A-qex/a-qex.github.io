@@ -1,0 +1,13 @@
+{
+  "id": 9290,
+  "name": "HBT SMOKERS",
+  "slug": "hbt-smokers",
+  "logo": "logos/hbt-smokers.svg",
+  "models": [
+    {
+      "id": 23524,
+      "name": "HBT Smokers",
+      "slug": "hbt-smokers"
+    }
+  ]
+}

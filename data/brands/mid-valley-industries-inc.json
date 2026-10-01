@@ -1,0 +1,13 @@
+{
+  "id": 8218,
+  "name": "MID VALLEY INDUSTRIES INC",
+  "slug": "mid-valley-industries-inc",
+  "logo": "logos/mid-valley-industries-inc.svg",
+  "models": [
+    {
+      "id": 21897,
+      "name": "Hunting Stand",
+      "slug": "hunting-stand"
+    }
+  ]
+}

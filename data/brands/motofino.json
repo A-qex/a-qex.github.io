@@ -1,0 +1,48 @@
+{
+  "id": 5897,
+  "name": "MOTOFINO",
+  "slug": "motofino",
+  "logo": "logos/motofino.svg",
+  "models": [
+    {
+      "id": 6845,
+      "name": "W. Brand",
+      "slug": "w-brand"
+    },
+    {
+      "id": 15363,
+      "name": "City",
+      "slug": "city"
+    },
+    {
+      "id": 15364,
+      "name": "Easy Rider",
+      "slug": "easy-rider"
+    },
+    {
+      "id": 15365,
+      "name": "4U",
+      "slug": "4u"
+    },
+    {
+      "id": 15366,
+      "name": "Rough Rider",
+      "slug": "rough-rider"
+    },
+    {
+      "id": 15367,
+      "name": "Street Rider",
+      "slug": "street-rider"
+    },
+    {
+      "id": 15368,
+      "name": "Wild West",
+      "slug": "wild-west"
+    },
+    {
+      "id": 15369,
+      "name": "4UEV",
+      "slug": "4uev"
+    }
+  ]
+}

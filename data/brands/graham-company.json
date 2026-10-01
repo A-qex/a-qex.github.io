@@ -1,0 +1,13 @@
+{
+  "id": 9548,
+  "name": "GRAHAM COMPANY",
+  "slug": "graham-company",
+  "logo": "logos/graham-company.svg",
+  "models": [
+    {
+      "id": 23856,
+      "name": "Graham Company",
+      "slug": "graham-company"
+    }
+  ]
+}

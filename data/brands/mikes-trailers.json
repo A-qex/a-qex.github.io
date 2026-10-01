@@ -1,0 +1,13 @@
+{
+  "id": 5315,
+  "name": "MIKES TRAILERS",
+  "slug": "mikes-trailers",
+  "logo": "logos/mikes-trailers.svg",
+  "models": [
+    {
+      "id": 13581,
+      "name": "Mikes Trailers Inc",
+      "slug": "mikes-trailers-inc"
+    }
+  ]
+}

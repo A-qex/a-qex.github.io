@@ -1,0 +1,13 @@
+{
+  "id": 6036,
+  "name": "FIREPOWER",
+  "slug": "firepower",
+  "logo": "logos/firepower.svg",
+  "models": [
+    {
+      "id": 15811,
+      "name": "Firepower Trailer",
+      "slug": "firepower-trailer"
+    }
+  ]
+}

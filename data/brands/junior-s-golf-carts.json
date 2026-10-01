@@ -1,0 +1,23 @@
+{
+  "id": 1971,
+  "name": "JUNIOR'S GOLF CARTS",
+  "slug": "junior-s-golf-carts",
+  "logo": "logos/junior-s-golf-carts.svg",
+  "models": [
+    {
+      "id": 5517,
+      "name": "Electric Golf Cart",
+      "slug": "electric-golf-cart"
+    },
+    {
+      "id": 26644,
+      "name": "Gas Golf Cart",
+      "slug": "gas-golf-cart"
+    },
+    {
+      "id": 37853,
+      "name": "Junior's Golf Carts",
+      "slug": "junior-s-golf-carts"
+    }
+  ]
+}

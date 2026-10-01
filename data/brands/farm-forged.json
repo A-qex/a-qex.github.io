@@ -1,0 +1,13 @@
+{
+  "id": 13853,
+  "name": "FARM FORGED",
+  "slug": "farm-forged",
+  "logo": "logos/farm-forged.svg",
+  "models": [
+    {
+      "id": 37196,
+      "name": "Farm Forged",
+      "slug": "farm-forged"
+    }
+  ]
+}

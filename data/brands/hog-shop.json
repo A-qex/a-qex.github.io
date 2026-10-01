@@ -1,0 +1,13 @@
+{
+  "id": 4164,
+  "name": "HOG SHOP",
+  "slug": "hog-shop",
+  "logo": "logos/hog-shop.svg",
+  "models": [
+    {
+      "id": 8923,
+      "name": "Hog Shop",
+      "slug": "hog-shop"
+    }
+  ]
+}

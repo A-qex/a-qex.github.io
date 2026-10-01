@@ -1,0 +1,13 @@
+{
+  "id": 1953,
+  "name": "GENE'S GOLF CARTS",
+  "slug": "gene-s-golf-carts",
+  "logo": "logos/gene-s-golf-carts.svg",
+  "models": [
+    {
+      "id": 5491,
+      "name": "Signature Street",
+      "slug": "signature-street"
+    }
+  ]
+}

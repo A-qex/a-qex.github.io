@@ -1,0 +1,118 @@
+{
+  "id": 12987,
+  "name": "FWMOTO",
+  "slug": "fwmoto",
+  "logo": "logos/fwmoto.svg",
+  "models": [
+    {
+      "id": 34109,
+      "name": "DY VENOM SL",
+      "slug": "dy-venom-sl"
+    },
+    {
+      "id": 34110,
+      "name": "FALCON",
+      "slug": "falcon"
+    },
+    {
+      "id": 34111,
+      "name": "FALCON PRO",
+      "slug": "falcon-pro"
+    },
+    {
+      "id": 34112,
+      "name": "TC MAX",
+      "slug": "tc-max"
+    },
+    {
+      "id": 34113,
+      "name": "CPX",
+      "slug": "cpx"
+    },
+    {
+      "id": 34114,
+      "name": "Q1",
+      "slug": "q1"
+    },
+    {
+      "id": 34115,
+      "name": "TSX",
+      "slug": "tsx"
+    },
+    {
+      "id": 34116,
+      "name": "FLY 10",
+      "slug": "fly-10"
+    },
+    {
+      "id": 34117,
+      "name": "FLY 7",
+      "slug": "fly-7"
+    },
+    {
+      "id": 34118,
+      "name": "FLY 8",
+      "slug": "fly-8"
+    },
+    {
+      "id": 34119,
+      "name": "FLY 9",
+      "slug": "fly-9"
+    },
+    {
+      "id": 34120,
+      "name": "FLY PRO",
+      "slug": "fly-pro"
+    },
+    {
+      "id": 34121,
+      "name": "EK-1",
+      "slug": "ek-1"
+    },
+    {
+      "id": 34122,
+      "name": "Q2",
+      "slug": "q2"
+    },
+    {
+      "id": 34123,
+      "name": "EK PRO",
+      "slug": "ek-pro"
+    },
+    {
+      "id": 34124,
+      "name": "RZ",
+      "slug": "rz"
+    },
+    {
+      "id": 34125,
+      "name": "Z6",
+      "slug": "z6"
+    },
+    {
+      "id": 34717,
+      "name": "GO PLUS",
+      "slug": "go-plus"
+    },
+    {
+      "id": 34718,
+      "name": "DP-01",
+      "slug": "dp-01"
+    },
+    {
+      "id": 34719,
+      "name": "DP-03",
+      "slug": "dp-03"
+    },
+    {
+      "id": 34814,
+      "name": "R3",
+      "slug": "r3"
+    },
+    {
+      "id": 34816,
+      "name": "Q3",
+      "slug": "q3"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4705,
+  "name": "NAUSE",
+  "slug": "nause",
+  "logo": "logos/nause.svg",
+  "models": [
+    {
+      "id": 9968,
+      "name": "Nause",
+      "slug": "nause"
+    }
+  ]
+}

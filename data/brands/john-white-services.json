@@ -1,0 +1,13 @@
+{
+  "id": 6853,
+  "name": "JOHN WHITE SERVICES",
+  "slug": "john-white-services",
+  "logo": "logos/john-white-services.svg",
+  "models": [
+    {
+      "id": 18350,
+      "name": "JOHN WHITE SERVICES",
+      "slug": "john-white-services"
+    }
+  ]
+}

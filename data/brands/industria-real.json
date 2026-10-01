@@ -1,0 +1,13 @@
+{
+  "id": 10041,
+  "name": "INDUSTRIA REAL",
+  "slug": "industria-real",
+  "logo": "logos/industria-real.svg",
+  "models": [
+    {
+      "id": 25930,
+      "name": "Industria Real",
+      "slug": "industria-real"
+    }
+  ]
+}

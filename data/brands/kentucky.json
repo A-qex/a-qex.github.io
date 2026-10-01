@@ -1,0 +1,73 @@
+{
+  "id": 2048,
+  "name": "KENTUCKY",
+  "slug": "kentucky",
+  "logo": "logos/kentucky.svg",
+  "models": [
+    {
+      "id": 5803,
+      "name": "Dry Freight Trailer",
+      "slug": "dry-freight-trailer"
+    },
+    {
+      "id": 18769,
+      "name": "East Kentucky Trailers Mfg Co",
+      "slug": "east-kentucky-trailers-mfg-co"
+    },
+    {
+      "id": 30820,
+      "name": "City Delivery Trailer",
+      "slug": "city-delivery-trailer"
+    },
+    {
+      "id": 30821,
+      "name": "Drop Trailer",
+      "slug": "drop-trailer"
+    },
+    {
+      "id": 30822,
+      "name": "Electronics Trailer",
+      "slug": "electronics-trailer"
+    },
+    {
+      "id": 30823,
+      "name": "Furniture Trailer",
+      "slug": "furniture-trailer"
+    },
+    {
+      "id": 30824,
+      "name": "Grain Trailer",
+      "slug": "grain-trailer"
+    },
+    {
+      "id": 30825,
+      "name": "Open Top Trailer",
+      "slug": "open-top-trailer"
+    },
+    {
+      "id": 30826,
+      "name": "Livestock Trailer",
+      "slug": "livestock-trailer"
+    },
+    {
+      "id": 30827,
+      "name": "Pole Trailer",
+      "slug": "pole-trailer"
+    },
+    {
+      "id": 30828,
+      "name": "Refrigerated Trailer",
+      "slug": "refrigerated-trailer"
+    },
+    {
+      "id": 30829,
+      "name": "Special Trailer",
+      "slug": "special-trailer"
+    },
+    {
+      "id": 30830,
+      "name": "Trailer Chassis",
+      "slug": "trailer-chassis"
+    }
+  ]
+}

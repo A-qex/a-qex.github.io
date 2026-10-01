@@ -1,0 +1,13 @@
+{
+  "id": 4115,
+  "name": "FOXWORTH ENTERPRISES",
+  "slug": "foxworth-enterprises",
+  "logo": "logos/foxworth-enterprises.svg",
+  "models": [
+    {
+      "id": 8850,
+      "name": "Foxworth Enterprises Inc.",
+      "slug": "foxworth-enterprises-inc"
+    }
+  ]
+}

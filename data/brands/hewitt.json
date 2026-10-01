@@ -1,0 +1,13 @@
+{
+  "id": 5724,
+  "name": "HEWITT",
+  "slug": "hewitt",
+  "logo": "logos/hewitt.svg",
+  "models": [
+    {
+      "id": 14950,
+      "name": "Hewitt Trailer",
+      "slug": "hewitt-trailer"
+    }
+  ]
+}

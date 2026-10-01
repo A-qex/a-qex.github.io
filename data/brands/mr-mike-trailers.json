@@ -1,0 +1,13 @@
+{
+  "id": 9061,
+  "name": "MR MIKE TRAILERS",
+  "slug": "mr-mike-trailers",
+  "logo": "logos/mr-mike-trailers.svg",
+  "models": [
+    {
+      "id": 23290,
+      "name": "Mr Mike Trailers",
+      "slug": "mr-mike-trailers"
+    }
+  ]
+}

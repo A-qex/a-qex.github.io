@@ -1,0 +1,13 @@
+{
+  "id": 5721,
+  "name": "HAUL-RITE",
+  "slug": "haul-rite",
+  "logo": "logos/haul-rite.svg",
+  "models": [
+    {
+      "id": 14943,
+      "name": "Haul-Rite Trailers",
+      "slug": "haul-rite-trailers"
+    }
+  ]
+}

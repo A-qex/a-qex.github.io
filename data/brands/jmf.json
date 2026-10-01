@@ -1,0 +1,13 @@
+{
+  "id": 11454,
+  "name": "JMF",
+  "slug": "jmf",
+  "logo": "logos/jmf.svg",
+  "models": [
+    {
+      "id": 29630,
+      "name": "JMF",
+      "slug": "jmf"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4000,
+  "name": "IRONHORSE TRAILERS",
+  "slug": "ironhorse-trailers",
+  "logo": "logos/ironhorse-trailers.svg",
+  "models": [
+    {
+      "id": 8657,
+      "name": "IRONHORSE TRAILERS",
+      "slug": "ironhorse-trailers"
+    }
+  ]
+}

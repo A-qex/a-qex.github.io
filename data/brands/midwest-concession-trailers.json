@@ -1,0 +1,13 @@
+{
+  "id": 13050,
+  "name": "MIDWEST CONCESSION TRAILERS",
+  "slug": "midwest-concession-trailers",
+  "logo": "logos/midwest-concession-trailers.svg",
+  "models": [
+    {
+      "id": 34572,
+      "name": "Midwest Concession Trailers",
+      "slug": "midwest-concession-trailers"
+    }
+  ]
+}

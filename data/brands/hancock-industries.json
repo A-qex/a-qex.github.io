@@ -1,0 +1,13 @@
+{
+  "id": 4143,
+  "name": "HANCOCK INDUSTRIES",
+  "slug": "hancock-industries",
+  "logo": "logos/hancock-industries.svg",
+  "models": [
+    {
+      "id": 8891,
+      "name": "Hancock Industries",
+      "slug": "hancock-industries"
+    }
+  ]
+}

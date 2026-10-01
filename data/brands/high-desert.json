@@ -1,0 +1,28 @@
+{
+  "id": 14121,
+  "name": "HIGH DESERT",
+  "slug": "high-desert",
+  "logo": "logos/high-desert.svg",
+  "models": [
+    {
+      "id": 6321,
+      "name": "Street and Golf",
+      "slug": "street-and-golf"
+    },
+    {
+      "id": 6322,
+      "name": "4 Pass",
+      "slug": "4-pass"
+    },
+    {
+      "id": 6323,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 38035,
+      "name": "High Desert",
+      "slug": "high-desert"
+    }
+  ]
+}

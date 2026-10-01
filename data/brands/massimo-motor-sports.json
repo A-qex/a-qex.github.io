@@ -1,0 +1,58 @@
+{
+  "id": 6148,
+  "name": "MASSIMO MOTOR SPORTS",
+  "slug": "massimo-motor-sports",
+  "logo": "logos/massimo-motor-sports.svg",
+  "models": [
+    {
+      "id": 29031,
+      "name": "NAJA250",
+      "slug": "naja250"
+    },
+    {
+      "id": 29032,
+      "name": "VOGER250",
+      "slug": "voger250"
+    },
+    {
+      "id": 29033,
+      "name": "JM500",
+      "slug": "jm500"
+    },
+    {
+      "id": 30221,
+      "name": "Alli",
+      "slug": "alli"
+    },
+    {
+      "id": 30222,
+      "name": "Gunner",
+      "slug": "gunner"
+    },
+    {
+      "id": 30223,
+      "name": "Knight",
+      "slug": "knight"
+    },
+    {
+      "id": 30224,
+      "name": "Militia",
+      "slug": "militia"
+    },
+    {
+      "id": 30225,
+      "name": "MSA",
+      "slug": "msa"
+    },
+    {
+      "id": 30226,
+      "name": "MSU",
+      "slug": "msu"
+    },
+    {
+      "id": 30227,
+      "name": "MB Mini Bike",
+      "slug": "mb-mini-bike"
+    }
+  ]
+}

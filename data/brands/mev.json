@@ -1,0 +1,18 @@
+{
+  "id": 12115,
+  "name": "MEV",
+  "slug": "mev",
+  "logo": "logos/mev.svg",
+  "models": [
+    {
+      "id": 27735,
+      "name": "SomEV",
+      "slug": "somev"
+    },
+    {
+      "id": 31497,
+      "name": "MEV",
+      "slug": "mev"
+    }
+  ]
+}

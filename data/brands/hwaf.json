@@ -1,0 +1,13 @@
+{
+  "id": 12055,
+  "name": "HWAF",
+  "slug": "hwaf",
+  "logo": "logos/hwaf.svg",
+  "models": [
+    {
+      "id": 31351,
+      "name": "HWAF",
+      "slug": "hwaf"
+    }
+  ]
+}

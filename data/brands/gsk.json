@@ -1,0 +1,13 @@
+{
+  "id": 9978,
+  "name": "GSK",
+  "slug": "gsk",
+  "logo": "logos/gsk.svg",
+  "models": [
+    {
+      "id": 25830,
+      "name": "GSK",
+      "slug": "gsk"
+    }
+  ]
+}

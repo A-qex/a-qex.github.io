@@ -1,0 +1,13 @@
+{
+  "id": 6158,
+  "name": "MORSE MANUFACTURING INC",
+  "slug": "morse-manufacturing-inc",
+  "logo": "logos/morse-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 16291,
+      "name": "Morse Manufacturing Inc",
+      "slug": "morse-manufacturing-inc"
+    }
+  ]
+}

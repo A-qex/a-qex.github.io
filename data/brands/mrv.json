@@ -1,0 +1,23 @@
+{
+  "id": 5340,
+  "name": "MRV",
+  "slug": "mrv",
+  "logo": "logos/mrv.svg",
+  "models": [
+    {
+      "id": 25118,
+      "name": "MRV101",
+      "slug": "mrv101"
+    },
+    {
+      "id": 25819,
+      "name": "Coachmen",
+      "slug": "coachmen"
+    },
+    {
+      "id": 33871,
+      "name": "PMRV",
+      "slug": "pmrv"
+    }
+  ]
+}

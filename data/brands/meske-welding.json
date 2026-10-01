@@ -1,0 +1,13 @@
+{
+  "id": 4252,
+  "name": "MESKE WELDING",
+  "slug": "meske-welding",
+  "logo": "logos/meske-welding.svg",
+  "models": [
+    {
+      "id": 9033,
+      "name": "Meske Welding",
+      "slug": "meske-welding"
+    }
+  ]
+}

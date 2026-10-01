@@ -1,0 +1,13 @@
+{
+  "id": 3904,
+  "name": "MASTER FABRICATING & WELDING",
+  "slug": "master-fabricating-welding",
+  "logo": "logos/master-fabricating-welding.svg",
+  "models": [
+    {
+      "id": 8535,
+      "name": "Master Fabricating & Welding, Inc",
+      "slug": "master-fabricating-welding-inc"
+    }
+  ]
+}

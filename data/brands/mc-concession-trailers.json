@@ -1,0 +1,13 @@
+{
+  "id": 9495,
+  "name": "MC CONCESSION TRAILERS",
+  "slug": "mc-concession-trailers",
+  "logo": "logos/mc-concession-trailers.svg",
+  "models": [
+    {
+      "id": 23759,
+      "name": "MC Concession Trailers",
+      "slug": "mc-concession-trailers"
+    }
+  ]
+}

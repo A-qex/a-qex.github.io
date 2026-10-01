@@ -1,0 +1,13 @@
+{
+  "id": 12138,
+  "name": "INSPIRE",
+  "slug": "inspire",
+  "logo": "logos/inspire.svg",
+  "models": [
+    {
+      "id": 31549,
+      "name": "Inspire",
+      "slug": "inspire"
+    }
+  ]
+}

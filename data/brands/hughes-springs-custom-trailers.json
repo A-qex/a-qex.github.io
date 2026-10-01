@@ -1,0 +1,13 @@
+{
+  "id": 5604,
+  "name": "HUGHES SPRINGS CUSTOM TRAILERS",
+  "slug": "hughes-springs-custom-trailers",
+  "logo": "logos/hughes-springs-custom-trailers.svg",
+  "models": [
+    {
+      "id": 14520,
+      "name": "Hughes Springs Custom Trailers",
+      "slug": "hughes-springs-custom-trailers"
+    }
+  ]
+}

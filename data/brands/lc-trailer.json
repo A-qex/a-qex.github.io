@@ -1,0 +1,28 @@
+{
+  "id": 13509,
+  "name": "LC TRAILER",
+  "slug": "lc-trailer",
+  "logo": "logos/lc-trailer.svg",
+  "models": [
+    {
+      "id": 3864,
+      "name": "Coyote MFG LLC Trailers",
+      "slug": "coyote-mfg-llc-trailers"
+    },
+    {
+      "id": 22431,
+      "name": "Equibuilt LLC Trailer",
+      "slug": "equibuilt-llc-trailer"
+    },
+    {
+      "id": 27993,
+      "name": "VLC Trailers",
+      "slug": "vlc-trailers"
+    },
+    {
+      "id": 36014,
+      "name": "LC Trailer",
+      "slug": "lc-trailer"
+    }
+  ]
+}

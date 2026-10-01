@@ -1,0 +1,13 @@
+{
+  "id": 4198,
+  "name": "HEAT INNOVATION",
+  "slug": "heat-innovation",
+  "logo": "logos/heat-innovation.svg",
+  "models": [
+    {
+      "id": 8959,
+      "name": "Heat Innovation",
+      "slug": "heat-innovation"
+    }
+  ]
+}

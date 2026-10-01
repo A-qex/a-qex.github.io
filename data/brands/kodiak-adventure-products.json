@@ -1,0 +1,13 @@
+{
+  "id": 1891,
+  "name": "KODIAK ADVENTURE PRODUCTS",
+  "slug": "kodiak-adventure-products",
+  "logo": "logos/kodiak-adventure-products.svg",
+  "models": [
+    {
+      "id": 5400,
+      "name": "Kodiak Adventure Products",
+      "slug": "kodiak-adventure-products"
+    }
+  ]
+}

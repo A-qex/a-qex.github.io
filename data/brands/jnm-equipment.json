@@ -1,0 +1,13 @@
+{
+  "id": 1905,
+  "name": "JNM EQUIPMENT",
+  "slug": "jnm-equipment",
+  "logo": "logos/jnm-equipment.svg",
+  "models": [
+    {
+      "id": 5436,
+      "name": "JNM Equipment, Inc.",
+      "slug": "jnm-equipment-inc"
+    }
+  ]
+}

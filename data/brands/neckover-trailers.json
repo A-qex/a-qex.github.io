@@ -1,0 +1,13 @@
+{
+  "id": 4288,
+  "name": "NECKOVER TRAILERS",
+  "slug": "neckover-trailers",
+  "logo": "logos/neckover-trailers.svg",
+  "models": [
+    {
+      "id": 9078,
+      "name": "Neckover Trailers",
+      "slug": "neckover-trailers"
+    }
+  ]
+}

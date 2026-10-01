@@ -1,0 +1,58 @@
+{
+  "id": 6986,
+  "name": "HERITAGE",
+  "slug": "heritage",
+  "logo": "logos/heritage.svg",
+  "models": [
+    {
+      "id": 4492,
+      "name": "Mustang",
+      "slug": "mustang"
+    },
+    {
+      "id": 4493,
+      "name": "Camaro",
+      "slug": "camaro"
+    },
+    {
+      "id": 4500,
+      "name": "Chevelle",
+      "slug": "chevelle"
+    },
+    {
+      "id": 6278,
+      "name": "Heritage Manufacturing, Inc.",
+      "slug": "heritage-manufacturing-inc"
+    },
+    {
+      "id": 6279,
+      "name": "Heritage One RV, Inc.",
+      "slug": "heritage-one-rv-inc"
+    },
+    {
+      "id": 8901,
+      "name": "Heritage Manufacturing",
+      "slug": "heritage-manufacturing"
+    },
+    {
+      "id": 18578,
+      "name": "500K",
+      "slug": "500k"
+    },
+    {
+      "id": 23032,
+      "name": "Southern Heritage Trailers LLC",
+      "slug": "southern-heritage-trailers-llc"
+    },
+    {
+      "id": 27362,
+      "name": "Heritage Park Models",
+      "slug": "heritage-park-models"
+    },
+    {
+      "id": 33859,
+      "name": "Heritage Custom Trailers",
+      "slug": "heritage-custom-trailers"
+    }
+  ]
+}

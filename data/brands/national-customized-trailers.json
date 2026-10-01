@@ -1,0 +1,13 @@
+{
+  "id": 2630,
+  "name": "NATIONAL CUSTOMIZED TRAILERS",
+  "slug": "national-customized-trailers",
+  "logo": "logos/national-customized-trailers.svg",
+  "models": [
+    {
+      "id": 6471,
+      "name": "National Customized Trailers",
+      "slug": "national-customized-trailers"
+    }
+  ]
+}

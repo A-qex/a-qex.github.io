@@ -1,0 +1,28 @@
+{
+  "id": 8451,
+  "name": "GME",
+  "slug": "gme",
+  "logo": "logos/gme.svg",
+  "models": [
+    {
+      "id": 7092,
+      "name": "Jiangmen City Huari Group Co. LTD",
+      "slug": "jiangmen-city-huari-group-co-ltd"
+    },
+    {
+      "id": 7124,
+      "name": "JIANGMEN SINO-HONGKONG BAOTIAN MOTORCYCLE INDUSTRIAL CO., LTD.",
+      "slug": "jiangmen-sino-hongkong-baotian-motorcycle-industrial-co-ltd"
+    },
+    {
+      "id": 17799,
+      "name": "JIANGMEN ZHONGYU MOTOR (GROUP) CO., LTD.",
+      "slug": "jiangmen-zhongyu-motor-group-co-ltd"
+    },
+    {
+      "id": 22384,
+      "name": "GME",
+      "slug": "gme"
+    }
+  ]
+}

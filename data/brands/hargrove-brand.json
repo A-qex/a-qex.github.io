@@ -1,0 +1,13 @@
+{
+  "id": 8001,
+  "name": "HARGROVE BRAND",
+  "slug": "hargrove-brand",
+  "logo": "logos/hargrove-brand.svg",
+  "models": [
+    {
+      "id": 21403,
+      "name": "Pole",
+      "slug": "pole"
+    }
+  ]
+}

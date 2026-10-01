@@ -1,0 +1,13 @@
+{
+  "id": 9409,
+  "name": "HESPERIA'S SHELL CITY",
+  "slug": "hesperia-s-shell-city",
+  "logo": "logos/hesperia-s-shell-city.svg",
+  "models": [
+    {
+      "id": 23670,
+      "name": "Hesperia's Shell City",
+      "slug": "hesperia-s-shell-city"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 898,
+  "name": "EZ HUNT & HAUL",
+  "slug": "ez-hunt-haul",
+  "logo": "logos/ez-hunt-haul.svg",
+  "models": [
+    {
+      "id": 4072,
+      "name": "EZ Hunt & Haul",
+      "slug": "ez-hunt-haul"
+    }
+  ]
+}

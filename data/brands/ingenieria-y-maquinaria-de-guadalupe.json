@@ -1,0 +1,13 @@
+{
+  "id": 1697,
+  "name": "INGENIERIA Y MAQUINARIA DE GUADALUPE",
+  "slug": "ingenieria-y-maquinaria-de-guadalupe",
+  "logo": "logos/ingenieria-y-maquinaria-de-guadalupe.svg",
+  "models": [
+    {
+      "id": 5709,
+      "name": "Ingenieria y Maquinaria de Guadalupe",
+      "slug": "ingenieria-y-maquinaria-de-guadalupe"
+    }
+  ]
+}

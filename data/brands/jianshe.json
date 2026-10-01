@@ -1,0 +1,273 @@
+{
+  "id": 9793,
+  "name": "JIANSHE",
+  "slug": "jianshe",
+  "logo": "logos/jianshe.svg",
+  "models": [
+    {
+      "id": 25152,
+      "name": "2.0 normal",
+      "slug": "2-0-normal"
+    },
+    {
+      "id": 25153,
+      "name": "2.0 Plus",
+      "slug": "2-0-plus"
+    },
+    {
+      "id": 25154,
+      "name": "2.0 Speed",
+      "slug": "2-0-speed"
+    },
+    {
+      "id": 25155,
+      "name": "3.0 normal",
+      "slug": "3-0-normal"
+    },
+    {
+      "id": 25156,
+      "name": "3.0 Speed",
+      "slug": "3-0-speed"
+    },
+    {
+      "id": 25157,
+      "name": "3.0 Plus",
+      "slug": "3-0-plus"
+    },
+    {
+      "id": 25158,
+      "name": "4.0 normal",
+      "slug": "4-0-normal"
+    },
+    {
+      "id": 25159,
+      "name": "4.0 Plus",
+      "slug": "4-0-plus"
+    },
+    {
+      "id": 25160,
+      "name": "4.0 Speed",
+      "slug": "4-0-speed"
+    },
+    {
+      "id": 25161,
+      "name": "5.0 normal",
+      "slug": "5-0-normal"
+    },
+    {
+      "id": 25162,
+      "name": "5.0 Plus",
+      "slug": "5-0-plus"
+    },
+    {
+      "id": 25163,
+      "name": "5.0 Speed",
+      "slug": "5-0-speed"
+    },
+    {
+      "id": 25164,
+      "name": "6.0 normal",
+      "slug": "6-0-normal"
+    },
+    {
+      "id": 25165,
+      "name": "6.0 Plus",
+      "slug": "6-0-plus"
+    },
+    {
+      "id": 25166,
+      "name": "6.0 Speed",
+      "slug": "6-0-speed"
+    },
+    {
+      "id": 34621,
+      "name": "50QT, 150T, 168T",
+      "slug": "50qt-150t-168t"
+    },
+    {
+      "id": 37013,
+      "name": "Falcon",
+      "slug": "falcon"
+    },
+    {
+      "id": 37016,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 37019,
+      "name": "Qiaoge",
+      "slug": "qiaoge"
+    },
+    {
+      "id": 37022,
+      "name": "Jog",
+      "slug": "jog"
+    },
+    {
+      "id": 37025,
+      "name": "ADV2",
+      "slug": "adv2"
+    },
+    {
+      "id": 37028,
+      "name": "Angle",
+      "slug": "angle"
+    },
+    {
+      "id": 37031,
+      "name": "CRV",
+      "slug": "crv"
+    },
+    {
+      "id": 37034,
+      "name": "FS2",
+      "slug": "fs2"
+    },
+    {
+      "id": 37037,
+      "name": "LBO",
+      "slug": "lbo"
+    },
+    {
+      "id": 37040,
+      "name": "Zuma",
+      "slug": "zuma"
+    },
+    {
+      "id": 37043,
+      "name": "DRV",
+      "slug": "drv"
+    },
+    {
+      "id": 37046,
+      "name": "XGY",
+      "slug": "xgy"
+    },
+    {
+      "id": 37049,
+      "name": "LAKe",
+      "slug": "lake"
+    },
+    {
+      "id": 37052,
+      "name": "Guangyang",
+      "slug": "guangyang"
+    },
+    {
+      "id": 37055,
+      "name": "TSL",
+      "slug": "tsl"
+    },
+    {
+      "id": 37058,
+      "name": "R6",
+      "slug": "r6"
+    },
+    {
+      "id": 37061,
+      "name": "Rover",
+      "slug": "rover"
+    },
+    {
+      "id": 37064,
+      "name": "ADV",
+      "slug": "adv"
+    },
+    {
+      "id": 37067,
+      "name": "BWS3",
+      "slug": "bws3"
+    },
+    {
+      "id": 37070,
+      "name": "Wyan",
+      "slug": "wyan"
+    },
+    {
+      "id": 37073,
+      "name": "Flash",
+      "slug": "flash"
+    },
+    {
+      "id": 37076,
+      "name": "NVX",
+      "slug": "nvx"
+    },
+    {
+      "id": 37079,
+      "name": "F9",
+      "slug": "f9"
+    },
+    {
+      "id": 37082,
+      "name": "Kala",
+      "slug": "kala"
+    },
+    {
+      "id": 37085,
+      "name": "UY",
+      "slug": "uy"
+    },
+    {
+      "id": 37088,
+      "name": "Abol",
+      "slug": "abol"
+    },
+    {
+      "id": 37091,
+      "name": "Navy",
+      "slug": "navy"
+    },
+    {
+      "id": 37094,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 37097,
+      "name": "Tiger",
+      "slug": "tiger"
+    },
+    {
+      "id": 37100,
+      "name": "Feidu, UY",
+      "slug": "feidu-uy"
+    },
+    {
+      "id": 37103,
+      "name": "A9",
+      "slug": "a9"
+    },
+    {
+      "id": 37106,
+      "name": "XQiaoge",
+      "slug": "xqiaoge"
+    },
+    {
+      "id": 37109,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 37112,
+      "name": "F17",
+      "slug": "f17"
+    },
+    {
+      "id": 37115,
+      "name": "BWSR2",
+      "slug": "bwsr2"
+    },
+    {
+      "id": 38536,
+      "name": "Qiaoge, Orion",
+      "slug": "qiaoge-orion"
+    },
+    {
+      "id": 38560,
+      "name": "JY200T",
+      "slug": "jy200t"
+    }
+  ]
+}

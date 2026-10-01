@@ -1,0 +1,13 @@
+{
+  "id": 13681,
+  "name": "HI-TECH MARINE",
+  "slug": "hi-tech-marine",
+  "logo": "logos/hi-tech-marine.svg",
+  "models": [
+    {
+      "id": 36517,
+      "name": "Hi-Tech Marine",
+      "slug": "hi-tech-marine"
+    }
+  ]
+}

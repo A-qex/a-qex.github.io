@@ -1,0 +1,13 @@
+{
+  "id": 6367,
+  "name": "HART STEEL COMPANY",
+  "slug": "hart-steel-company",
+  "logo": "logos/hart-steel-company.svg",
+  "models": [
+    {
+      "id": 17604,
+      "name": "Hart Steel Company",
+      "slug": "hart-steel-company"
+    }
+  ]
+}

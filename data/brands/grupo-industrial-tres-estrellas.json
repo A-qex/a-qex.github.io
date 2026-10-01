@@ -1,0 +1,13 @@
+{
+  "id": 9952,
+  "name": "GRUPO INDUSTRIAL TRES ESTRELLAS",
+  "slug": "grupo-industrial-tres-estrellas",
+  "logo": "logos/grupo-industrial-tres-estrellas.svg",
+  "models": [
+    {
+      "id": 25735,
+      "name": "Grupo Industrial Tres Estrellas",
+      "slug": "grupo-industrial-tres-estrellas"
+    }
+  ]
+}

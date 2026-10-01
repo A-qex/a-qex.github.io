@@ -1,0 +1,83 @@
+{
+  "id": 4948,
+  "name": "GREENPOWER",
+  "slug": "greenpower",
+  "logo": "logos/greenpower.svg",
+  "models": [
+    {
+      "id": 12080,
+      "name": "Transit Bus",
+      "slug": "transit-bus"
+    },
+    {
+      "id": 12081,
+      "name": "School Bus",
+      "slug": "school-bus"
+    },
+    {
+      "id": 12082,
+      "name": "Commercial / Shuttle Bus / Coach",
+      "slug": "commercial-shuttle-bus-coach"
+    },
+    {
+      "id": 27405,
+      "name": "Incomplete Vehicle",
+      "slug": "incomplete-vehicle"
+    },
+    {
+      "id": 31479,
+      "name": "EV STAR",
+      "slug": "ev-star"
+    },
+    {
+      "id": 33950,
+      "name": "NANO BEAST",
+      "slug": "nano-beast"
+    },
+    {
+      "id": 33951,
+      "name": "BEAST",
+      "slug": "beast"
+    },
+    {
+      "id": 33952,
+      "name": "EV/AV Star",
+      "slug": "ev-av-star"
+    },
+    {
+      "id": 33953,
+      "name": "MFSAB",
+      "slug": "mfsab"
+    },
+    {
+      "id": 34038,
+      "name": "EV Star Cargo",
+      "slug": "ev-star-cargo"
+    },
+    {
+      "id": 34039,
+      "name": "EV Star Cargo Plus",
+      "slug": "ev-star-cargo-plus"
+    },
+    {
+      "id": 34040,
+      "name": "EV Star Utility Plus",
+      "slug": "ev-star-utility-plus"
+    },
+    {
+      "id": 34041,
+      "name": "EV Star Conventional Truck",
+      "slug": "ev-star-conventional-truck"
+    },
+    {
+      "id": 34042,
+      "name": "EV Star Cab Chassis / Cutaway",
+      "slug": "ev-star-cab-chassis-cutaway"
+    },
+    {
+      "id": 34043,
+      "name": "EV Star Plus",
+      "slug": "ev-star-plus"
+    }
+  ]
+}

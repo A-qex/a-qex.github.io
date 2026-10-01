@@ -1,0 +1,23 @@
+{
+  "id": 12953,
+  "name": "KOVE",
+  "slug": "kove",
+  "logo": "logos/kove.svg",
+  "models": [
+    {
+      "id": 9078,
+      "name": "Neckover Trailers",
+      "slug": "neckover-trailers"
+    },
+    {
+      "id": 34033,
+      "name": "450 Rally",
+      "slug": "450-rally"
+    },
+    {
+      "id": 34034,
+      "name": "800X",
+      "slug": "800x"
+    }
+  ]
+}

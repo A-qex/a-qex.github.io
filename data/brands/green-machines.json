@@ -1,0 +1,13 @@
+{
+  "id": 14027,
+  "name": "GREEN MACHINES",
+  "slug": "green-machines",
+  "logo": "logos/green-machines.svg",
+  "models": [
+    {
+      "id": 37635,
+      "name": "GM955",
+      "slug": "gm955"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2863,
+  "name": "GR TRAILERS",
+  "slug": "gr-trailers",
+  "logo": "logos/gr-trailers.svg",
+  "models": [
+    {
+      "id": 6807,
+      "name": "GR Trailers",
+      "slug": "gr-trailers"
+    },
+    {
+      "id": 29489,
+      "name": "RGR Trailers",
+      "slug": "rgr-trailers"
+    }
+  ]
+}

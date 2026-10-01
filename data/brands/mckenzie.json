@@ -1,0 +1,13 @@
+{
+  "id": 2454,
+  "name": "MCKENZIE",
+  "slug": "mckenzie",
+  "logo": "logos/mckenzie.svg",
+  "models": [
+    {
+      "id": 6266,
+      "name": "McKenzie",
+      "slug": "mckenzie"
+    }
+  ]
+}

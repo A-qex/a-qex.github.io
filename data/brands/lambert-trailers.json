@@ -1,0 +1,13 @@
+{
+  "id": 10117,
+  "name": "LAMBERT TRAILERS",
+  "slug": "lambert-trailers",
+  "logo": "logos/lambert-trailers.svg",
+  "models": [
+    {
+      "id": 26152,
+      "name": "Lambert Trailers",
+      "slug": "lambert-trailers"
+    }
+  ]
+}

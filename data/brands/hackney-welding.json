@@ -1,0 +1,13 @@
+{
+  "id": 5453,
+  "name": "HACKNEY WELDING",
+  "slug": "hackney-welding",
+  "logo": "logos/hackney-welding.svg",
+  "models": [
+    {
+      "id": 14180,
+      "name": "Hackney",
+      "slug": "hackney"
+    }
+  ]
+}

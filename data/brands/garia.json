@@ -1,0 +1,28 @@
+{
+  "id": 1469,
+  "name": "GARIA",
+  "slug": "garia",
+  "logo": "logos/garia.svg",
+  "models": [
+    {
+      "id": 4806,
+      "name": "Garia",
+      "slug": "garia"
+    },
+    {
+      "id": 31575,
+      "name": "Via",
+      "slug": "via"
+    },
+    {
+      "id": 31576,
+      "name": "Supersport",
+      "slug": "supersport"
+    },
+    {
+      "id": 31577,
+      "name": "Club Car Urban",
+      "slug": "club-car-urban"
+    }
+  ]
+}

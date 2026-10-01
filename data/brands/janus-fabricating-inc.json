@@ -1,0 +1,13 @@
+{
+  "id": 7986,
+  "name": "JANUS FABRICATING INC",
+  "slug": "janus-fabricating-inc",
+  "logo": "logos/janus-fabricating-inc.svg",
+  "models": [
+    {
+      "id": 21380,
+      "name": "CAR",
+      "slug": "car"
+    }
+  ]
+}

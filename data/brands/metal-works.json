@@ -1,0 +1,148 @@
+{
+  "id": 7375,
+  "name": "METAL WORKS",
+  "slug": "metal-works",
+  "logo": "logos/metal-works.svg",
+  "models": [
+    {
+      "id": 3877,
+      "name": "Davis Metal Works",
+      "slug": "davis-metal-works"
+    },
+    {
+      "id": 5681,
+      "name": "Boydstun Metal Works",
+      "slug": "boydstun-metal-works"
+    },
+    {
+      "id": 7539,
+      "name": "The Factory Metal Works Trailer",
+      "slug": "the-factory-metal-works-trailer"
+    },
+    {
+      "id": 7541,
+      "name": "Tour",
+      "slug": "tour"
+    },
+    {
+      "id": 7545,
+      "name": "Base",
+      "slug": "base"
+    },
+    {
+      "id": 9086,
+      "name": "M.S. Metal Works LLC",
+      "slug": "m-s-metal-works-llc"
+    },
+    {
+      "id": 9168,
+      "name": "REDWOOD METAL WORKS",
+      "slug": "redwood-metal-works"
+    },
+    {
+      "id": 17577,
+      "name": "CALIFORNIA METAL WORKS",
+      "slug": "california-metal-works"
+    },
+    {
+      "id": 18013,
+      "name": "Lucky Devil Metal Works",
+      "slug": "lucky-devil-metal-works"
+    },
+    {
+      "id": 18226,
+      "name": "EASTERN METAL WORKS",
+      "slug": "eastern-metal-works"
+    },
+    {
+      "id": 19590,
+      "name": "PIONEER METAL WORKS, INC",
+      "slug": "pioneer-metal-works-inc"
+    },
+    {
+      "id": 19805,
+      "name": "Precision Metal Works & Fabrication",
+      "slug": "precision-metal-works-fabrication"
+    },
+    {
+      "id": 20386,
+      "name": "Superior Metal Works",
+      "slug": "superior-metal-works"
+    },
+    {
+      "id": 22454,
+      "name": "Swink Metal Works, LLC",
+      "slug": "swink-metal-works-llc"
+    },
+    {
+      "id": 22718,
+      "name": "Bray's Metal Works",
+      "slug": "bray-s-metal-works"
+    },
+    {
+      "id": 23311,
+      "name": "Eagle Iron Metal Works",
+      "slug": "eagle-iron-metal-works"
+    },
+    {
+      "id": 23323,
+      "name": "Cactus Metal Works",
+      "slug": "cactus-metal-works"
+    },
+    {
+      "id": 23354,
+      "name": "Pomona Sheet Metal Works, Inc.",
+      "slug": "pomona-sheet-metal-works-inc"
+    },
+    {
+      "id": 23435,
+      "name": "John's Woodwork & Metal Works",
+      "slug": "john-s-woodwork-metal-works"
+    },
+    {
+      "id": 23756,
+      "name": "August Metal Works",
+      "slug": "august-metal-works"
+    },
+    {
+      "id": 27326,
+      "name": "A TO Z METAL WORKS Co.",
+      "slug": "a-to-z-metal-works-co"
+    },
+    {
+      "id": 31854,
+      "name": "TEXAS METAL WORKS",
+      "slug": "texas-metal-works"
+    },
+    {
+      "id": 33205,
+      "name": "RIDDLE METAL WORKS",
+      "slug": "riddle-metal-works"
+    },
+    {
+      "id": 33629,
+      "name": "BOBBER",
+      "slug": "bobber"
+    },
+    {
+      "id": 33630,
+      "name": "CHOPPER",
+      "slug": "chopper"
+    },
+    {
+      "id": 33631,
+      "name": "BOARD AND TRACK",
+      "slug": "board-and-track"
+    },
+    {
+      "id": 34877,
+      "name": "T&M METAL WORKS",
+      "slug": "t-m-metal-works"
+    },
+    {
+      "id": 35418,
+      "name": "Taylor Made Metal Works",
+      "slug": "taylor-made-metal-works"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 1954,
+  "name": "LIFESTYLE LUXURY",
+  "slug": "lifestyle-luxury",
+  "logo": "logos/lifestyle-luxury.svg",
+  "models": [
+    {
+      "id": 5492,
+      "name": "Lifestyle",
+      "slug": "lifestyle"
+    },
+    {
+      "id": 5493,
+      "name": "Alfa Gold",
+      "slug": "alfa-gold"
+    }
+  ]
+}

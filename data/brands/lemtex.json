@@ -1,0 +1,13 @@
+{
+  "id": 14181,
+  "name": "LEMTEX",
+  "slug": "lemtex",
+  "logo": "logos/lemtex.svg",
+  "models": [
+    {
+      "id": 38359,
+      "name": "Lemtex",
+      "slug": "lemtex"
+    }
+  ]
+}

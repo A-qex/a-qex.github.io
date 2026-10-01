@@ -1,0 +1,13 @@
+{
+  "id": 2255,
+  "name": "M & M TRAILER & SUPPLY",
+  "slug": "m-m-trailer-supply",
+  "logo": "logos/m-m-trailer-supply.svg",
+  "models": [
+    {
+      "id": 6053,
+      "name": "M & M Trailer & Supply",
+      "slug": "m-m-trailer-supply"
+    }
+  ]
+}

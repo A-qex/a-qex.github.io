@@ -1,0 +1,13 @@
+{
+  "id": 2613,
+  "name": "MODISETTE WELDING & SUPPLY",
+  "slug": "modisette-welding-supply",
+  "logo": "logos/modisette-welding-supply.svg",
+  "models": [
+    {
+      "id": 6586,
+      "name": "Modisette Welding & Supply, Corp.",
+      "slug": "modisette-welding-supply-corp"
+    }
+  ]
+}

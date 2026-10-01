@@ -1,0 +1,63 @@
+{
+  "id": 6907,
+  "name": "MASTERCRAFT BOAT COMPANY",
+  "slug": "mastercraft-boat-company",
+  "logo": "logos/mastercraft-boat-company.svg",
+  "models": [
+    {
+      "id": 18429,
+      "name": "ProStar 190 S",
+      "slug": "prostar-190-s"
+    },
+    {
+      "id": 18430,
+      "name": "ProStar 190 T",
+      "slug": "prostar-190-t"
+    },
+    {
+      "id": 18431,
+      "name": "Barefoot 200 S",
+      "slug": "barefoot-200-s"
+    },
+    {
+      "id": 18432,
+      "name": "ProStar 205 S",
+      "slug": "prostar-205-s"
+    },
+    {
+      "id": 18433,
+      "name": "ProStar 205 T",
+      "slug": "prostar-205-t"
+    },
+    {
+      "id": 18434,
+      "name": "Mari Star 225V T",
+      "slug": "mari-star-225v-t"
+    },
+    {
+      "id": 18435,
+      "name": "Mari Star 200V T",
+      "slug": "mari-star-200v-t"
+    },
+    {
+      "id": 18436,
+      "name": "Mari Star 200V S",
+      "slug": "mari-star-200v-s"
+    },
+    {
+      "id": 21390,
+      "name": "Mari Star 225 T",
+      "slug": "mari-star-225-t"
+    },
+    {
+      "id": 21391,
+      "name": "Mari Star 200 S",
+      "slug": "mari-star-200-s"
+    },
+    {
+      "id": 23844,
+      "name": "MasterCraft Boat Company",
+      "slug": "mastercraft-boat-company"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 10250,
+  "name": "LAMBRETTA",
+  "slug": "lambretta",
+  "logo": "logos/lambretta.svg",
+  "models": [
+    {
+      "id": 6252,
+      "name": "UNO",
+      "slug": "uno"
+    },
+    {
+      "id": 6253,
+      "name": "Due",
+      "slug": "due"
+    }
+  ]
+}

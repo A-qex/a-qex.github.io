@@ -1,0 +1,13 @@
+{
+  "id": 1150,
+  "name": "FORTITUDE MANUFACTURING",
+  "slug": "fortitude-manufacturing",
+  "logo": "logos/fortitude-manufacturing.svg",
+  "models": [
+    {
+      "id": 4457,
+      "name": "Fortitude Manufacturing",
+      "slug": "fortitude-manufacturing"
+    }
+  ]
+}

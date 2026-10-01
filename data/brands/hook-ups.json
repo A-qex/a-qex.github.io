@@ -1,0 +1,13 @@
+{
+  "id": 11566,
+  "name": "HOOK-UPS",
+  "slug": "hook-ups",
+  "logo": "logos/hook-ups.svg",
+  "models": [
+    {
+      "id": 29861,
+      "name": "Hook-Ups",
+      "slug": "hook-ups"
+    }
+  ]
+}

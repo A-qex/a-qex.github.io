@@ -1,0 +1,23 @@
+{
+  "id": 4881,
+  "name": "FORETRAVEL",
+  "slug": "foretravel",
+  "logo": "logos/foretravel.svg",
+  "models": [
+    {
+      "id": 11867,
+      "name": "Nimbus, Phenix, ih",
+      "slug": "nimbus-phenix-ih"
+    },
+    {
+      "id": 19676,
+      "name": "Biltmore",
+      "slug": "biltmore"
+    },
+    {
+      "id": 23554,
+      "name": "Foretravel, Inc.",
+      "slug": "foretravel-inc"
+    }
+  ]
+}

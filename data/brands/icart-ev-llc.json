@@ -1,0 +1,13 @@
+{
+  "id": 10257,
+  "name": "ICART EV LLC",
+  "slug": "icart-ev-llc",
+  "logo": "logos/icart-ev-llc.svg",
+  "models": [
+    {
+      "id": 27054,
+      "name": "ICART EV LLC",
+      "slug": "icart-ev-llc"
+    }
+  ]
+}

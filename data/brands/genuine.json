@@ -1,0 +1,198 @@
+{
+  "id": 9775,
+  "name": "GENUINE",
+  "slug": "genuine",
+  "logo": "logos/genuine.svg",
+  "models": [
+    {
+      "id": 2931,
+      "name": "BLUR 150",
+      "slug": "blur-150"
+    },
+    {
+      "id": 3532,
+      "name": "Genuine Jacks",
+      "slug": "genuine-jacks"
+    },
+    {
+      "id": 6664,
+      "name": "Buddy (50, 125, 170i)",
+      "slug": "buddy-50-125-170i"
+    },
+    {
+      "id": 6666,
+      "name": "Blur SS220i",
+      "slug": "blur-ss220i"
+    },
+    {
+      "id": 6667,
+      "name": "Roughhouse 50",
+      "slug": "roughhouse-50"
+    },
+    {
+      "id": 6668,
+      "name": "Hooligan 170i",
+      "slug": "hooligan-170i"
+    },
+    {
+      "id": 11895,
+      "name": "Venture 50, Trevis 50",
+      "slug": "venture-50-trevis-50"
+    },
+    {
+      "id": 11896,
+      "name": "Venture 150",
+      "slug": "venture-150"
+    },
+    {
+      "id": 11897,
+      "name": "H361D",
+      "slug": "h361d"
+    },
+    {
+      "id": 24894,
+      "name": "Buddy Kick",
+      "slug": "buddy-kick"
+    },
+    {
+      "id": 25078,
+      "name": "XY400-C",
+      "slug": "xy400-c"
+    },
+    {
+      "id": 25079,
+      "name": "XY400GY-C",
+      "slug": "xy400gy-c"
+    },
+    {
+      "id": 25080,
+      "name": "G400C",
+      "slug": "g400c"
+    },
+    {
+      "id": 25081,
+      "name": "G400S",
+      "slug": "g400s"
+    },
+    {
+      "id": 25082,
+      "name": "G400CR",
+      "slug": "g400cr"
+    },
+    {
+      "id": 25084,
+      "name": "G400R",
+      "slug": "g400r"
+    },
+    {
+      "id": 25085,
+      "name": "G400SC",
+      "slug": "g400sc"
+    },
+    {
+      "id": 25086,
+      "name": "G650A",
+      "slug": "g650a"
+    },
+    {
+      "id": 25088,
+      "name": "G650CR",
+      "slug": "g650cr"
+    },
+    {
+      "id": 25089,
+      "name": "G650R",
+      "slug": "g650r"
+    },
+    {
+      "id": 25090,
+      "name": "G650S",
+      "slug": "g650s"
+    },
+    {
+      "id": 25091,
+      "name": "G650SC",
+      "slug": "g650sc"
+    },
+    {
+      "id": 25092,
+      "name": "G650T",
+      "slug": "g650t"
+    },
+    {
+      "id": 25097,
+      "name": "G650C",
+      "slug": "g650c"
+    },
+    {
+      "id": 25278,
+      "name": "G400M",
+      "slug": "g400m"
+    },
+    {
+      "id": 26715,
+      "name": "Reserved",
+      "slug": "reserved"
+    },
+    {
+      "id": 26716,
+      "name": "Urbano",
+      "slug": "urbano"
+    },
+    {
+      "id": 26896,
+      "name": "Brio",
+      "slug": "brio"
+    },
+    {
+      "id": 26907,
+      "name": "Formula T, Blur",
+      "slug": "formula-t-blur"
+    },
+    {
+      "id": 27070,
+      "name": "Venture",
+      "slug": "venture"
+    },
+    {
+      "id": 27071,
+      "name": "Rattler",
+      "slug": "rattler"
+    },
+    {
+      "id": 27072,
+      "name": "Riot",
+      "slug": "riot"
+    },
+    {
+      "id": 28129,
+      "name": "Buddy 125",
+      "slug": "buddy-125"
+    },
+    {
+      "id": 28130,
+      "name": "Buddy 50",
+      "slug": "buddy-50"
+    },
+    {
+      "id": 28131,
+      "name": "Roughhouse 50 / Rattler 50 / Black Cat",
+      "slug": "roughhouse-50-rattler-50-black-cat"
+    },
+    {
+      "id": 28132,
+      "name": "Rattler 110",
+      "slug": "rattler-110"
+    },
+    {
+      "id": 28133,
+      "name": "Buddy 150",
+      "slug": "buddy-150"
+    },
+    {
+      "id": 28134,
+      "name": "Buddy 170i",
+      "slug": "buddy-170i"
+    }
+  ]
+}

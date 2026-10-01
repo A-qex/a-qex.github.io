@@ -1,0 +1,13 @@
+{
+  "id": 11553,
+  "name": "FROLIK CARGO CAMPERS",
+  "slug": "frolik-cargo-campers",
+  "logo": "logos/frolik-cargo-campers.svg",
+  "models": [
+    {
+      "id": 29850,
+      "name": "Frolik Cargo Campers",
+      "slug": "frolik-cargo-campers"
+    }
+  ]
+}

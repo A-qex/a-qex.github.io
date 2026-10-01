@@ -1,0 +1,13 @@
+{
+  "id": 3902,
+  "name": "MASTIFF TRAILERS",
+  "slug": "mastiff-trailers",
+  "logo": "logos/mastiff-trailers.svg",
+  "models": [
+    {
+      "id": 8533,
+      "name": "Mastiff Trailers",
+      "slug": "mastiff-trailers"
+    }
+  ]
+}

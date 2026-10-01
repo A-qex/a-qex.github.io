@@ -1,0 +1,58 @@
+{
+  "id": 5011,
+  "name": "HUNTER",
+  "slug": "hunter",
+  "logo": "logos/hunter.svg",
+  "models": [
+    {
+      "id": 7449,
+      "name": "Texas Underground aka Pipehunter",
+      "slug": "texas-underground-aka-pipehunter"
+    },
+    {
+      "id": 12277,
+      "name": "Hunter",
+      "slug": "hunter"
+    },
+    {
+      "id": 17661,
+      "name": "HUNTER DESIGN GROUP, LLC",
+      "slug": "hunter-design-group-llc"
+    },
+    {
+      "id": 18978,
+      "name": "HUNTER",
+      "slug": "hunter"
+    },
+    {
+      "id": 20362,
+      "name": "Hunter Outdoor Products Trailer",
+      "slug": "hunter-outdoor-products-trailer"
+    },
+    {
+      "id": 21829,
+      "name": "Kit Trailer",
+      "slug": "kit-trailer"
+    },
+    {
+      "id": 22257,
+      "name": "Hunter",
+      "slug": "hunter"
+    },
+    {
+      "id": 25120,
+      "name": "Hunter Bowen Trailer Sales",
+      "slug": "hunter-bowen-trailer-sales"
+    },
+    {
+      "id": 30000,
+      "name": "PAJCO Drop Axle Hunter",
+      "slug": "pajco-drop-axle-hunter"
+    },
+    {
+      "id": 30652,
+      "name": "HUNTER TRAILERS",
+      "slug": "hunter-trailers"
+    }
+  ]
+}

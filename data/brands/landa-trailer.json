@@ -1,0 +1,13 @@
+{
+  "id": 5120,
+  "name": "LANDA TRAILER",
+  "slug": "landa-trailer",
+  "logo": "logos/landa-trailer.svg",
+  "models": [
+    {
+      "id": 12813,
+      "name": "Landa Trailer",
+      "slug": "landa-trailer"
+    }
+  ]
+}

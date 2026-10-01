@@ -1,0 +1,13 @@
+{
+  "id": 13887,
+  "name": "HEDLEY STUDIOS",
+  "slug": "hedley-studios",
+  "logo": "logos/hedley-studios.svg",
+  "models": [
+    {
+      "id": 37279,
+      "name": "Bentley Blower Jnr",
+      "slug": "bentley-blower-jnr"
+    }
+  ]
+}

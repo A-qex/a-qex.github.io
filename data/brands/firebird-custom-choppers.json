@@ -1,0 +1,13 @@
+{
+  "id": 1026,
+  "name": "FIREBIRD CUSTOM CHOPPERS",
+  "slug": "firebird-custom-choppers",
+  "logo": "logos/firebird-custom-choppers.svg",
+  "models": [
+    {
+      "id": 4269,
+      "name": "Firebird Custom Choppers",
+      "slug": "firebird-custom-choppers"
+    }
+  ]
+}

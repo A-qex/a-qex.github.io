@@ -1,0 +1,13 @@
+{
+  "id": 7894,
+  "name": "FLOURNOY TRAILER SALES",
+  "slug": "flournoy-trailer-sales",
+  "logo": "logos/flournoy-trailer-sales.svg",
+  "models": [
+    {
+      "id": 21147,
+      "name": "Flournoy Trailer Sales",
+      "slug": "flournoy-trailer-sales"
+    }
+  ]
+}

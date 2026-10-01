@@ -1,0 +1,13 @@
+{
+  "id": 8011,
+  "name": "EXTREME WELDING",
+  "slug": "extreme-welding",
+  "logo": "logos/extreme-welding.svg",
+  "models": [
+    {
+      "id": 21443,
+      "name": "Extreme Welding",
+      "slug": "extreme-welding"
+    }
+  ]
+}

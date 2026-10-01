@@ -1,0 +1,13 @@
+{
+  "id": 4295,
+  "name": "LONESTAR MANUFACTURING",
+  "slug": "lonestar-manufacturing",
+  "logo": "logos/lonestar-manufacturing.svg",
+  "models": [
+    {
+      "id": 9084,
+      "name": "Lonestar Manufacturing",
+      "slug": "lonestar-manufacturing"
+    }
+  ]
+}

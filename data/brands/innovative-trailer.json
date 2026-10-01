@@ -1,0 +1,23 @@
+{
+  "id": 4204,
+  "name": "INNOVATIVE TRAILER",
+  "slug": "innovative-trailer",
+  "logo": "logos/innovative-trailer.svg",
+  "models": [
+    {
+      "id": 5706,
+      "name": "Innovative Trailer Design Industries",
+      "slug": "innovative-trailer-design-industries"
+    },
+    {
+      "id": 8964,
+      "name": "Innovative Trailer",
+      "slug": "innovative-trailer"
+    },
+    {
+      "id": 22366,
+      "name": "Innovative Trailer Mfg.",
+      "slug": "innovative-trailer-mfg"
+    }
+  ]
+}

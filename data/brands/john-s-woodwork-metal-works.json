@@ -1,0 +1,13 @@
+{
+  "id": 9200,
+  "name": "JOHN'S WOODWORK & METAL WORKS",
+  "slug": "john-s-woodwork-metal-works",
+  "logo": "logos/john-s-woodwork-metal-works.svg",
+  "models": [
+    {
+      "id": 23435,
+      "name": "John's Woodwork & Metal Works",
+      "slug": "john-s-woodwork-metal-works"
+    }
+  ]
+}

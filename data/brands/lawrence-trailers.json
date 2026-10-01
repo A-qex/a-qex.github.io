@@ -1,0 +1,13 @@
+{
+  "id": 13243,
+  "name": "LAWRENCE TRAILERS",
+  "slug": "lawrence-trailers",
+  "logo": "logos/lawrence-trailers.svg",
+  "models": [
+    {
+      "id": 35145,
+      "name": "Lawrence Trailers",
+      "slug": "lawrence-trailers"
+    }
+  ]
+}

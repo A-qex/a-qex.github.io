@@ -1,0 +1,153 @@
+{
+  "id": 12941,
+  "name": "HEM",
+  "slug": "hem",
+  "logo": "logos/hem.svg",
+  "models": [
+    {
+      "id": 6033,
+      "name": "Mechanical Mayhem",
+      "slug": "mechanical-mayhem"
+    },
+    {
+      "id": 6181,
+      "name": "Hemphill, LLC",
+      "slug": "hemphill-llc"
+    },
+    {
+      "id": 10568,
+      "name": "Hemisfear Cycles",
+      "slug": "hemisfear-cycles"
+    },
+    {
+      "id": 17771,
+      "name": "CHEMGUARD",
+      "slug": "chemguard"
+    },
+    {
+      "id": 19626,
+      "name": "FLATBED TRAILER",
+      "slug": "flatbed-trailer"
+    },
+    {
+      "id": 21188,
+      "name": "Hemco Trailer",
+      "slug": "hemco-trailer"
+    },
+    {
+      "id": 22622,
+      "name": "Texas NovaChem Corp",
+      "slug": "texas-novachem-corp"
+    },
+    {
+      "id": 32438,
+      "name": "ROGUE",
+      "slug": "rogue"
+    },
+    {
+      "id": 32439,
+      "name": "ZEPHYR",
+      "slug": "zephyr"
+    },
+    {
+      "id": 32440,
+      "name": "ALTER EGO",
+      "slug": "alter-ego"
+    },
+    {
+      "id": 32441,
+      "name": "MEDALLION",
+      "slug": "medallion"
+    },
+    {
+      "id": 32442,
+      "name": "CHAOS",
+      "slug": "chaos"
+    },
+    {
+      "id": 32443,
+      "name": "HOLIDAY",
+      "slug": "holiday"
+    },
+    {
+      "id": 32444,
+      "name": "RUSHMORE",
+      "slug": "rushmore"
+    },
+    {
+      "id": 32445,
+      "name": "BULLET",
+      "slug": "bullet"
+    },
+    {
+      "id": 34012,
+      "name": "HEM",
+      "slug": "hem"
+    },
+    {
+      "id": 36131,
+      "name": "Rogue",
+      "slug": "rogue"
+    },
+    {
+      "id": 36132,
+      "name": "Wraith",
+      "slug": "wraith"
+    },
+    {
+      "id": 36133,
+      "name": "Prowler",
+      "slug": "prowler"
+    },
+    {
+      "id": 36134,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 36135,
+      "name": "Chaos",
+      "slug": "chaos"
+    },
+    {
+      "id": 36136,
+      "name": "Fury",
+      "slug": "fury"
+    },
+    {
+      "id": 36137,
+      "name": "Lynx",
+      "slug": "lynx"
+    },
+    {
+      "id": 36138,
+      "name": "Bullet",
+      "slug": "bullet"
+    },
+    {
+      "id": 36139,
+      "name": "Comet",
+      "slug": "comet"
+    },
+    {
+      "id": 36140,
+      "name": "Pegasus",
+      "slug": "pegasus"
+    },
+    {
+      "id": 36141,
+      "name": "Stallion",
+      "slug": "stallion"
+    },
+    {
+      "id": 36254,
+      "name": "Alter-C",
+      "slug": "alter-c"
+    },
+    {
+      "id": 36255,
+      "name": "Alter-S",
+      "slug": "alter-s"
+    }
+  ]
+}

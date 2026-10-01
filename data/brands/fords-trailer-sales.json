@@ -1,0 +1,13 @@
+{
+  "id": 4533,
+  "name": "FORDS TRAILER SALES",
+  "slug": "fords-trailer-sales",
+  "logo": "logos/fords-trailer-sales.svg",
+  "models": [
+    {
+      "id": 9637,
+      "name": "Fords Trailer Sales",
+      "slug": "fords-trailer-sales"
+    }
+  ]
+}

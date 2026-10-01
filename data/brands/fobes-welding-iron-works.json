@@ -1,0 +1,13 @@
+{
+  "id": 9273,
+  "name": "FOBES WELDING & IRON WORKS",
+  "slug": "fobes-welding-iron-works",
+  "logo": "logos/fobes-welding-iron-works.svg",
+  "models": [
+    {
+      "id": 23506,
+      "name": "Fobes Welding & Iron Works",
+      "slug": "fobes-welding-iron-works"
+    }
+  ]
+}

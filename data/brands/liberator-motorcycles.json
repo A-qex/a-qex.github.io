@@ -1,0 +1,13 @@
+{
+  "id": 4276,
+  "name": "LIBERATOR MOTORCYCLES",
+  "slug": "liberator-motorcycles",
+  "logo": "logos/liberator-motorcycles.svg",
+  "models": [
+    {
+      "id": 9058,
+      "name": "Liberator Motorcycles, Inc.",
+      "slug": "liberator-motorcycles-inc"
+    }
+  ]
+}

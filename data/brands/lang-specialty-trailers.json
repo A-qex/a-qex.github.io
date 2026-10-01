@@ -1,0 +1,13 @@
+{
+  "id": 9212,
+  "name": "LANG SPECIALTY TRAILERS",
+  "slug": "lang-specialty-trailers",
+  "logo": "logos/lang-specialty-trailers.svg",
+  "models": [
+    {
+      "id": 23447,
+      "name": "Lang Specialty Trailers",
+      "slug": "lang-specialty-trailers"
+    }
+  ]
+}

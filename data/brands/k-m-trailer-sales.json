@@ -1,0 +1,13 @@
+{
+  "id": 8336,
+  "name": "K & M TRAILER SALES",
+  "slug": "k-m-trailer-sales",
+  "logo": "logos/k-m-trailer-sales.svg",
+  "models": [
+    {
+      "id": 22160,
+      "name": "K & M Trailer Sales",
+      "slug": "k-m-trailer-sales"
+    }
+  ]
+}

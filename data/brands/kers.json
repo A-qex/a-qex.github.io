@@ -1,0 +1,203 @@
+{
+  "id": 12232,
+  "name": "KERS",
+  "slug": "kers",
+  "logo": "logos/kers.svg",
+  "models": [
+    {
+      "id": 4246,
+      "name": "YODER SMOKERS, INC.",
+      "slug": "yoder-smokers-inc"
+    },
+    {
+      "id": 5089,
+      "name": "Bakers Trailer",
+      "slug": "bakers-trailer"
+    },
+    {
+      "id": 6620,
+      "name": "Peoria Custom Cookers",
+      "slug": "peoria-custom-cookers"
+    },
+    {
+      "id": 7058,
+      "name": "Stump Smokers",
+      "slug": "stump-smokers"
+    },
+    {
+      "id": 7533,
+      "name": "TRAILERMAKERS, LLC",
+      "slug": "trailermakers-llc"
+    },
+    {
+      "id": 9495,
+      "name": "Z Fabrication Wildfire Pits and Smokers",
+      "slug": "z-fabrication-wildfire-pits-and-smokers"
+    },
+    {
+      "id": 17538,
+      "name": "Midwest Tack & Trailer Brokers",
+      "slug": "midwest-tack-trailer-brokers"
+    },
+    {
+      "id": 17631,
+      "name": "Triple G Smokers",
+      "slug": "triple-g-smokers"
+    },
+    {
+      "id": 17803,
+      "name": "BIGASS GRILLS AND SMOKERS",
+      "slug": "bigass-grills-and-smokers"
+    },
+    {
+      "id": 18485,
+      "name": "WIDOWMAKERS",
+      "slug": "widowmakers"
+    },
+    {
+      "id": 21421,
+      "name": "Dry Bulk",
+      "slug": "dry-bulk"
+    },
+    {
+      "id": 21422,
+      "name": "Liquid(Non-Code)",
+      "slug": "liquid-non-code"
+    },
+    {
+      "id": 21423,
+      "name": "Liquid MC-306",
+      "slug": "liquid-mc-306"
+    },
+    {
+      "id": 21424,
+      "name": "Liquid MC-306M",
+      "slug": "liquid-mc-306m"
+    },
+    {
+      "id": 21425,
+      "name": "Liquid MC-307",
+      "slug": "liquid-mc-307"
+    },
+    {
+      "id": 21426,
+      "name": "Liquid MC-312",
+      "slug": "liquid-mc-312"
+    },
+    {
+      "id": 21428,
+      "name": "Tube Trailer",
+      "slug": "tube-trailer"
+    },
+    {
+      "id": 21429,
+      "name": "Bottom Dump",
+      "slug": "bottom-dump"
+    },
+    {
+      "id": 21430,
+      "name": "Rear Dump",
+      "slug": "rear-dump"
+    },
+    {
+      "id": 21431,
+      "name": "Side Dump",
+      "slug": "side-dump"
+    },
+    {
+      "id": 21432,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    },
+    {
+      "id": 21433,
+      "name": "Float",
+      "slug": "float"
+    },
+    {
+      "id": 21434,
+      "name": "Frame",
+      "slug": "frame"
+    },
+    {
+      "id": 21435,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 22379,
+      "name": "Strokers Manufacturing Motorcycle",
+      "slug": "strokers-manufacturing-motorcycle"
+    },
+    {
+      "id": 23524,
+      "name": "HBT Smokers",
+      "slug": "hbt-smokers"
+    },
+    {
+      "id": 25174,
+      "name": "Built Rite Cookers LLC",
+      "slug": "built-rite-cookers-llc"
+    },
+    {
+      "id": 25177,
+      "name": "Piggyback Smokers",
+      "slug": "piggyback-smokers"
+    },
+    {
+      "id": 28834,
+      "name": "Elkriver Smokers",
+      "slug": "elkriver-smokers"
+    },
+    {
+      "id": 29180,
+      "name": "CenTex",
+      "slug": "centex"
+    },
+    {
+      "id": 29661,
+      "name": "A & L Smokers",
+      "slug": "a-l-smokers"
+    },
+    {
+      "id": 31875,
+      "name": "Kers",
+      "slug": "kers"
+    },
+    {
+      "id": 31876,
+      "name": "Kers Wee",
+      "slug": "kers-wee"
+    },
+    {
+      "id": 31878,
+      "name": "RT",
+      "slug": "rt"
+    },
+    {
+      "id": 31879,
+      "name": "RT",
+      "slug": "rt"
+    },
+    {
+      "id": 31881,
+      "name": "LT",
+      "slug": "lt"
+    },
+    {
+      "id": 31882,
+      "name": "LT",
+      "slug": "lt"
+    },
+    {
+      "id": 32345,
+      "name": "TRUCKERS OF AMERICA",
+      "slug": "truckers-of-america"
+    },
+    {
+      "id": 38273,
+      "name": "Cotton Gin Smokers",
+      "slug": "cotton-gin-smokers"
+    }
+  ]
+}

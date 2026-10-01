@@ -1,0 +1,18 @@
+{
+  "id": 13736,
+  "name": "KCP",
+  "slug": "kcp",
+  "logo": "logos/kcp.svg",
+  "models": [
+    {
+      "id": 29735,
+      "name": "KCP Concrete Pumps",
+      "slug": "kcp-concrete-pumps"
+    },
+    {
+      "id": 36702,
+      "name": "KCP",
+      "slug": "kcp"
+    }
+  ]
+}

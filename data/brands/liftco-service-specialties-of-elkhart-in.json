@@ -1,0 +1,13 @@
+{
+  "id": 13398,
+  "name": "LIFTCO(SERVICE SPECIALTIES OF ELKHART IN)",
+  "slug": "liftco-service-specialties-of-elkhart-in",
+  "logo": "logos/liftco-service-specialties-of-elkhart-in.svg",
+  "models": [
+    {
+      "id": 35481,
+      "name": "Liftco",
+      "slug": "liftco"
+    }
+  ]
+}

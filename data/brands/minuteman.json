@@ -1,0 +1,13 @@
+{
+  "id": 8466,
+  "name": "MINUTEMAN",
+  "slug": "minuteman",
+  "logo": "logos/minuteman.svg",
+  "models": [
+    {
+      "id": 22399,
+      "name": "Minuteman",
+      "slug": "minuteman"
+    }
+  ]
+}

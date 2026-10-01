@@ -1,0 +1,13 @@
+{
+  "id": 11458,
+  "name": "GOATHEAD",
+  "slug": "goathead",
+  "logo": "logos/goathead.svg",
+  "models": [
+    {
+      "id": 29643,
+      "name": "Goathead",
+      "slug": "goathead"
+    }
+  ]
+}

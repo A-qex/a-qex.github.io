@@ -1,0 +1,13 @@
+{
+  "id": 4573,
+  "name": "GULF SOUTH TRAILER WORKS",
+  "slug": "gulf-south-trailer-works",
+  "logo": "logos/gulf-south-trailer-works.svg",
+  "models": [
+    {
+      "id": 35014,
+      "name": "Gulf South Trailer Works",
+      "slug": "gulf-south-trailer-works"
+    }
+  ]
+}

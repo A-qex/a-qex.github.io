@@ -1,0 +1,188 @@
+{
+  "id": 9850,
+  "name": "LION",
+  "slug": "lion",
+  "logo": "logos/lion.svg",
+  "models": [
+    {
+      "id": 5823,
+      "name": "Lionhead Haulers",
+      "slug": "lionhead-haulers"
+    },
+    {
+      "id": 7069,
+      "name": "SEALION METAL FABRICATORS",
+      "slug": "sealion-metal-fabricators"
+    },
+    {
+      "id": 7708,
+      "name": "Stallion Trailers, Inc.",
+      "slug": "stallion-trailers-inc"
+    },
+    {
+      "id": 8846,
+      "name": "Galion Manufacturing Co.",
+      "slug": "galion-manufacturing-co"
+    },
+    {
+      "id": 9012,
+      "name": "Killion Enterprises, LLC",
+      "slug": "killion-enterprises-llc"
+    },
+    {
+      "id": 10502,
+      "name": "Grizzly Trail",
+      "slug": "grizzly-trail"
+    },
+    {
+      "id": 10503,
+      "name": "Horse Trailer",
+      "slug": "horse-trailer"
+    },
+    {
+      "id": 21384,
+      "name": "Flatbed/Utility",
+      "slug": "flatbed-utility"
+    },
+    {
+      "id": 25359,
+      "name": "LIONC (V2)",
+      "slug": "lionc-v2"
+    },
+    {
+      "id": 25360,
+      "name": "LIONM",
+      "slug": "lionm"
+    },
+    {
+      "id": 25361,
+      "name": "LIONA",
+      "slug": "liona"
+    },
+    {
+      "id": 25375,
+      "name": "LIONC (V1)",
+      "slug": "lionc-v1"
+    },
+    {
+      "id": 25376,
+      "name": "Lion8",
+      "slug": "lion8"
+    },
+    {
+      "id": 27344,
+      "name": "Lion",
+      "slug": "lion"
+    },
+    {
+      "id": 28039,
+      "name": "LIOND",
+      "slug": "liond"
+    },
+    {
+      "id": 28040,
+      "name": "LIONT",
+      "slug": "liont"
+    },
+    {
+      "id": 28041,
+      "name": "Lion5",
+      "slug": "lion5"
+    },
+    {
+      "id": 28042,
+      "name": "Lion6",
+      "slug": "lion6"
+    },
+    {
+      "id": 28043,
+      "name": "Lion7",
+      "slug": "lion7"
+    },
+    {
+      "id": 28193,
+      "name": "Lion",
+      "slug": "lion"
+    },
+    {
+      "id": 29219,
+      "name": "STALLION OILFIELD SERVICES LTD",
+      "slug": "stallion-oilfield-services-ltd"
+    },
+    {
+      "id": 29651,
+      "name": "TMH Standard",
+      "slug": "tmh-standard"
+    },
+    {
+      "id": 29652,
+      "name": "TMH Oversize",
+      "slug": "tmh-oversize"
+    },
+    {
+      "id": 29653,
+      "name": "TMH Park Model",
+      "slug": "tmh-park-model"
+    },
+    {
+      "id": 29654,
+      "name": "Duchess",
+      "slug": "duchess"
+    },
+    {
+      "id": 29655,
+      "name": "Empress",
+      "slug": "empress"
+    },
+    {
+      "id": 29656,
+      "name": "Contessa",
+      "slug": "contessa"
+    },
+    {
+      "id": 29657,
+      "name": "Huntress",
+      "slug": "huntress"
+    },
+    {
+      "id": 29658,
+      "name": "Valkyrie",
+      "slug": "valkyrie"
+    },
+    {
+      "id": 29659,
+      "name": "Bugout",
+      "slug": "bugout"
+    },
+    {
+      "id": 29689,
+      "name": "Stallion Manufacturing LLC",
+      "slug": "stallion-manufacturing-llc"
+    },
+    {
+      "id": 30016,
+      "name": "LIONC",
+      "slug": "lionc"
+    },
+    {
+      "id": 30017,
+      "name": "LIONM",
+      "slug": "lionm"
+    },
+    {
+      "id": 30018,
+      "name": "LIONA",
+      "slug": "liona"
+    },
+    {
+      "id": 30019,
+      "name": "LIOND",
+      "slug": "liond"
+    },
+    {
+      "id": 30020,
+      "name": "Lion8T",
+      "slug": "lion8t"
+    }
+  ]
+}

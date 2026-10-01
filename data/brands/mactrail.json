@@ -1,0 +1,13 @@
+{
+  "id": 11133,
+  "name": "MACTRAIL",
+  "slug": "mactrail",
+  "logo": "logos/mactrail.svg",
+  "models": [
+    {
+      "id": 29054,
+      "name": "Mactrail",
+      "slug": "mactrail"
+    }
+  ]
+}

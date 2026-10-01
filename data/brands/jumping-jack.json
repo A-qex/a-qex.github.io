@@ -1,0 +1,13 @@
+{
+  "id": 4210,
+  "name": "JUMPING JACK",
+  "slug": "jumping-jack",
+  "logo": "logos/jumping-jack.svg",
+  "models": [
+    {
+      "id": 8969,
+      "name": "Jumping Jack, Inc.",
+      "slug": "jumping-jack-inc"
+    }
+  ]
+}

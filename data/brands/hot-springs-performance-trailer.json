@@ -1,0 +1,13 @@
+{
+  "id": 8764,
+  "name": "HOT SPRINGS PERFORMANCE TRAILER",
+  "slug": "hot-springs-performance-trailer",
+  "logo": "logos/hot-springs-performance-trailer.svg",
+  "models": [
+    {
+      "id": 22858,
+      "name": "Hot Springs Performance Trailer",
+      "slug": "hot-springs-performance-trailer"
+    }
+  ]
+}

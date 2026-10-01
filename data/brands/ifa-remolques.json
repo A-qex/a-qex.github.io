@@ -1,0 +1,13 @@
+{
+  "id": 12402,
+  "name": "IFA REMOLQUES",
+  "slug": "ifa-remolques",
+  "logo": "logos/ifa-remolques.svg",
+  "models": [
+    {
+      "id": 32344,
+      "name": "IFA Remolques",
+      "slug": "ifa-remolques"
+    }
+  ]
+}

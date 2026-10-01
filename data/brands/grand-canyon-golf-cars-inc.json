@@ -1,0 +1,23 @@
+{
+  "id": 8289,
+  "name": "GRAND CANYON GOLF CARS INC",
+  "slug": "grand-canyon-golf-cars-inc",
+  "logo": "logos/grand-canyon-golf-cars-inc.svg",
+  "models": [
+    {
+      "id": 22056,
+      "name": "Standard Club Car",
+      "slug": "standard-club-car"
+    },
+    {
+      "id": 22057,
+      "name": "Custom Club Car",
+      "slug": "custom-club-car"
+    },
+    {
+      "id": 22058,
+      "name": "Utility Club Car",
+      "slug": "utility-club-car"
+    }
+  ]
+}

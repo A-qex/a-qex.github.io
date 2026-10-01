@@ -1,0 +1,13 @@
+{
+  "id": 3907,
+  "name": "MCCARTNEY TRAILERS",
+  "slug": "mccartney-trailers",
+  "logo": "logos/mccartney-trailers.svg",
+  "models": [
+    {
+      "id": 8538,
+      "name": "McCartney Trailers",
+      "slug": "mccartney-trailers"
+    }
+  ]
+}

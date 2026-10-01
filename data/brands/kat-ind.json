@@ -1,0 +1,13 @@
+{
+  "id": 8271,
+  "name": "KAT IND",
+  "slug": "kat-ind",
+  "logo": "logos/kat-ind.svg",
+  "models": [
+    {
+      "id": 22015,
+      "name": "KAT Ind",
+      "slug": "kat-ind"
+    }
+  ]
+}

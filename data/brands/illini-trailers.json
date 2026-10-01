@@ -1,0 +1,13 @@
+{
+  "id": 13574,
+  "name": "ILLINI TRAILERS",
+  "slug": "illini-trailers",
+  "logo": "logos/illini-trailers.svg",
+  "models": [
+    {
+      "id": 36119,
+      "name": "Illini Trailers",
+      "slug": "illini-trailers"
+    }
+  ]
+}

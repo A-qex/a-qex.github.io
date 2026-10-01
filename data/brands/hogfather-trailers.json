@@ -1,0 +1,13 @@
+{
+  "id": 5189,
+  "name": "HOGFATHER TRAILERS",
+  "slug": "hogfather-trailers",
+  "logo": "logos/hogfather-trailers.svg",
+  "models": [
+    {
+      "id": 13073,
+      "name": "Hogfather Trailers",
+      "slug": "hogfather-trailers"
+    }
+  ]
+}

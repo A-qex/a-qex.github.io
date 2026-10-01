@@ -1,0 +1,13 @@
+{
+  "id": 2653,
+  "name": "ISLAND CHOPPERS",
+  "slug": "island-choppers",
+  "logo": "logos/island-choppers.svg",
+  "models": [
+    {
+      "id": 6516,
+      "name": "Island Choppers",
+      "slug": "island-choppers"
+    }
+  ]
+}

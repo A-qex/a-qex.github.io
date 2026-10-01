@@ -1,0 +1,23 @@
+{
+  "id": 12894,
+  "name": "MEYERS MANX",
+  "slug": "meyers-manx",
+  "logo": "logos/meyers-manx.svg",
+  "models": [
+    {
+      "id": 33870,
+      "name": "Manx 2.0",
+      "slug": "manx-2-0"
+    },
+    {
+      "id": 35432,
+      "name": "Resorter",
+      "slug": "resorter"
+    },
+    {
+      "id": 35668,
+      "name": "Meyers Manx",
+      "slug": "meyers-manx"
+    }
+  ]
+}

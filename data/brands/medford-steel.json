@@ -1,0 +1,13 @@
+{
+  "id": 9569,
+  "name": "MEDFORD STEEL",
+  "slug": "medford-steel",
+  "logo": "logos/medford-steel.svg",
+  "models": [
+    {
+      "id": 23878,
+      "name": "Medford Steel",
+      "slug": "medford-steel"
+    }
+  ]
+}

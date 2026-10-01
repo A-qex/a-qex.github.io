@@ -1,0 +1,13 @@
+{
+  "id": 1887,
+  "name": "J & E CUSTOM TRAILERS",
+  "slug": "j-e-custom-trailers",
+  "logo": "logos/j-e-custom-trailers.svg",
+  "models": [
+    {
+      "id": 5727,
+      "name": "J & E Custom Trailers",
+      "slug": "j-e-custom-trailers"
+    }
+  ]
+}

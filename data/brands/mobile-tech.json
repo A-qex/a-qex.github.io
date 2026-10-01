@@ -1,0 +1,38 @@
+{
+  "id": 9134,
+  "name": "MOBILE TECH",
+  "slug": "mobile-tech",
+  "logo": "logos/mobile-tech.svg",
+  "models": [
+    {
+      "id": 6448,
+      "name": "Mobile Tech Trailers, Inc.",
+      "slug": "mobile-tech-trailers-inc"
+    },
+    {
+      "id": 6581,
+      "name": "Mobile Technologies Group Inc.",
+      "slug": "mobile-technologies-group-inc"
+    },
+    {
+      "id": 20883,
+      "name": "Mobile Technical Systems, Inc Trailer",
+      "slug": "mobile-technical-systems-inc-trailer"
+    },
+    {
+      "id": 22790,
+      "name": "Shook Mobile Technology",
+      "slug": "shook-mobile-technology"
+    },
+    {
+      "id": 22825,
+      "name": "Midwest Mobile Technologies, Inc.",
+      "slug": "midwest-mobile-technologies-inc"
+    },
+    {
+      "id": 23368,
+      "name": "Mobile Tech",
+      "slug": "mobile-tech"
+    }
+  ]
+}

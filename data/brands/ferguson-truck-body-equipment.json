@@ -1,0 +1,13 @@
+{
+  "id": 1730,
+  "name": "FERGUSON TRUCK BODY & EQUIPMENT",
+  "slug": "ferguson-truck-body-equipment",
+  "logo": "logos/ferguson-truck-body-equipment.svg",
+  "models": [
+    {
+      "id": 5134,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    }
+  ]
+}

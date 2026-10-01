@@ -1,0 +1,13 @@
+{
+  "id": 4278,
+  "name": "LINDSAY MANUFACTURING",
+  "slug": "lindsay-manufacturing",
+  "logo": "logos/lindsay-manufacturing.svg",
+  "models": [
+    {
+      "id": 9060,
+      "name": "Lindsay Manufacturing",
+      "slug": "lindsay-manufacturing"
+    }
+  ]
+}

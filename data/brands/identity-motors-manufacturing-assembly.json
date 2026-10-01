@@ -1,0 +1,13 @@
+{
+  "id": 1706,
+  "name": "IDENTITY MOTORS MANUFACTURING & ASSEMBLY",
+  "slug": "identity-motors-manufacturing-assembly",
+  "logo": "logos/identity-motors-manufacturing-assembly.svg",
+  "models": [
+    {
+      "id": 5352,
+      "name": "Identity Motors Manufacturing & Assembly",
+      "slug": "identity-motors-manufacturing-assembly"
+    }
+  ]
+}

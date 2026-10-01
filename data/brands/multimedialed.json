@@ -1,0 +1,13 @@
+{
+  "id": 13637,
+  "name": "MULTIMEDIALED",
+  "slug": "multimedialed",
+  "logo": "logos/multimedialed.svg",
+  "models": [
+    {
+      "id": 36388,
+      "name": "MultimediaLed",
+      "slug": "multimedialed"
+    }
+  ]
+}

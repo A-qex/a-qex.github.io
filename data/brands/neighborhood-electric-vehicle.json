@@ -1,0 +1,13 @@
+{
+  "id": 4307,
+  "name": "NEIGHBORHOOD ELECTRIC VEHICLE",
+  "slug": "neighborhood-electric-vehicle",
+  "logo": "logos/neighborhood-electric-vehicle.svg",
+  "models": [
+    {
+      "id": 9102,
+      "name": "Neighborhood Electric Vehicle",
+      "slug": "neighborhood-electric-vehicle"
+    }
+  ]
+}

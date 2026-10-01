@@ -1,0 +1,13 @@
+{
+  "id": 5019,
+  "name": "FLEX TRAILERS LLC",
+  "slug": "flex-trailers-llc",
+  "logo": "logos/flex-trailers-llc.svg",
+  "models": [
+    {
+      "id": 12296,
+      "name": "Flex Trailers LLC",
+      "slug": "flex-trailers-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7872,
+  "name": "LEBER COACH MANUFACTURING",
+  "slug": "leber-coach-manufacturing",
+  "logo": "logos/leber-coach-manufacturing.svg",
+  "models": [
+    {
+      "id": 21099,
+      "name": "Motorhome",
+      "slug": "motorhome"
+    }
+  ]
+}

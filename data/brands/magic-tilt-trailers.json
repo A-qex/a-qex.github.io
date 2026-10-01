@@ -1,0 +1,13 @@
+{
+  "id": 4228,
+  "name": "MAGIC TILT TRAILERS",
+  "slug": "magic-tilt-trailers",
+  "logo": "logos/magic-tilt-trailers.svg",
+  "models": [
+    {
+      "id": 9005,
+      "name": "Magic Tilt Trailers",
+      "slug": "magic-tilt-trailers"
+    }
+  ]
+}

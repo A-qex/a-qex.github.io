@@ -1,0 +1,13 @@
+{
+  "id": 13225,
+  "name": "LIMITLESS TRAILERS",
+  "slug": "limitless-trailers",
+  "logo": "logos/limitless-trailers.svg",
+  "models": [
+    {
+      "id": 35112,
+      "name": "Limitless Trailers",
+      "slug": "limitless-trailers"
+    }
+  ]
+}

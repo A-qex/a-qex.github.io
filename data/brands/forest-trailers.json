@@ -1,0 +1,13 @@
+{
+  "id": 11547,
+  "name": "FOREST TRAILERS",
+  "slug": "forest-trailers",
+  "logo": "logos/forest-trailers.svg",
+  "models": [
+    {
+      "id": 29821,
+      "name": "Forest Trailers",
+      "slug": "forest-trailers"
+    }
+  ]
+}

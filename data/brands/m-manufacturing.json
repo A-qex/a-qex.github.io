@@ -1,0 +1,103 @@
+{
+  "id": 7731,
+  "name": "M MANUFACTURING",
+  "slug": "m-manufacturing",
+  "logo": "logos/m-manufacturing.svg",
+  "models": [
+    {
+      "id": 4956,
+      "name": "B & M Manufacturing",
+      "slug": "b-m-manufacturing"
+    },
+    {
+      "id": 5592,
+      "name": "K & M Manufacturing Co., Inc.",
+      "slug": "k-m-manufacturing-co-inc"
+    },
+    {
+      "id": 7422,
+      "name": "TRAILER FX CUSTOM MANUFACTURING",
+      "slug": "trailer-fx-custom-manufacturing"
+    },
+    {
+      "id": 8678,
+      "name": "Creative Custom Manufacturing",
+      "slug": "creative-custom-manufacturing"
+    },
+    {
+      "id": 9802,
+      "name": "Chapman Custom Manufacturing, LLC",
+      "slug": "chapman-custom-manufacturing-llc"
+    },
+    {
+      "id": 12475,
+      "name": "H & M Manufacturing, Inc.",
+      "slug": "h-m-manufacturing-inc"
+    },
+    {
+      "id": 12893,
+      "name": "Cascade Custom Manufacturing Inc.",
+      "slug": "cascade-custom-manufacturing-inc"
+    },
+    {
+      "id": 17405,
+      "name": "L & M MANUFACTURING INC",
+      "slug": "l-m-manufacturing-inc"
+    },
+    {
+      "id": 19562,
+      "name": "M & M MANUFACTURING",
+      "slug": "m-m-manufacturing"
+    },
+    {
+      "id": 20716,
+      "name": "Platinum Manufacturing LLC",
+      "slug": "platinum-manufacturing-llc"
+    },
+    {
+      "id": 20773,
+      "name": "M Manufacturing",
+      "slug": "m-manufacturing"
+    },
+    {
+      "id": 21656,
+      "name": "Millennium Manufacturing",
+      "slug": "millennium-manufacturing"
+    },
+    {
+      "id": 22297,
+      "name": "Triple M Manufacturing",
+      "slug": "triple-m-manufacturing"
+    },
+    {
+      "id": 22986,
+      "name": "Pilgrim Manufacturing Co., Inc.",
+      "slug": "pilgrim-manufacturing-co-inc"
+    },
+    {
+      "id": 23560,
+      "name": "Putnam Manufacturing",
+      "slug": "putnam-manufacturing"
+    },
+    {
+      "id": 23633,
+      "name": "Palm Manufacturing and Sales",
+      "slug": "palm-manufacturing-and-sales"
+    },
+    {
+      "id": 29075,
+      "name": "ADM MANUFACTURING",
+      "slug": "adm-manufacturing"
+    },
+    {
+      "id": 31122,
+      "name": "RCM MANUFACTURING",
+      "slug": "rcm-manufacturing"
+    },
+    {
+      "id": 37411,
+      "name": "KM Manufacturing",
+      "slug": "km-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2951,
+  "name": "MULTIPHIBIOUS",
+  "slug": "multiphibious",
+  "logo": "logos/multiphibious.svg",
+  "models": [
+    {
+      "id": 6905,
+      "name": "Multiphibious Bike",
+      "slug": "multiphibious-bike"
+    },
+    {
+      "id": 27208,
+      "name": "Multiphibious Trike",
+      "slug": "multiphibious-trike"
+    }
+  ]
+}

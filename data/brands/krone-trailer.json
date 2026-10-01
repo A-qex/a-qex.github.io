@@ -1,0 +1,13 @@
+{
+  "id": 9989,
+  "name": "KRONE TRAILER",
+  "slug": "krone-trailer",
+  "logo": "logos/krone-trailer.svg",
+  "models": [
+    {
+      "id": 25841,
+      "name": "Krone Trailer",
+      "slug": "krone-trailer"
+    }
+  ]
+}

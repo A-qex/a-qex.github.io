@@ -1,0 +1,23 @@
+{
+  "id": 9760,
+  "name": "HUMVEE",
+  "slug": "humvee",
+  "logo": "logos/humvee.svg",
+  "models": [
+    {
+      "id": 24979,
+      "name": "Humvee C",
+      "slug": "humvee-c"
+    },
+    {
+      "id": 26551,
+      "name": "C-Series Carry All",
+      "slug": "c-series-carry-all"
+    },
+    {
+      "id": 26552,
+      "name": "C-Series Station Wagon",
+      "slug": "c-series-station-wagon"
+    }
+  ]
+}

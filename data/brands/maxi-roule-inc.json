@@ -1,0 +1,13 @@
+{
+  "id": 7792,
+  "name": "MAXI ROULE INC",
+  "slug": "maxi-roule-inc",
+  "logo": "logos/maxi-roule-inc.svg",
+  "models": [
+    {
+      "id": 20940,
+      "name": "Maxi Roule Inc",
+      "slug": "maxi-roule-inc"
+    }
+  ]
+}

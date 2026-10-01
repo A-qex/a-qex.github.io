@@ -1,0 +1,18 @@
+{
+  "id": 1672,
+  "name": "HOT SUMMER INDUSTRIES",
+  "slug": "hot-summer-industries",
+  "logo": "logos/hot-summer-industries.svg",
+  "models": [
+    {
+      "id": 5082,
+      "name": "Sandbar",
+      "slug": "sandbar"
+    },
+    {
+      "id": 5083,
+      "name": "Wolverine",
+      "slug": "wolverine"
+    }
+  ]
+}

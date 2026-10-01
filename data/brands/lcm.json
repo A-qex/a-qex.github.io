@@ -1,0 +1,13 @@
+{
+  "id": 10845,
+  "name": "LCM",
+  "slug": "lcm",
+  "logo": "logos/lcm.svg",
+  "models": [
+    {
+      "id": 28393,
+      "name": "LCM",
+      "slug": "lcm"
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "id": 490,
+  "name": "MACK",
+  "slug": "mack",
+  "logo": "logos/mack.svg",
+  "models": [
+    {
+      "id": 2028,
+      "name": "CHU (Pinnacle)",
+      "slug": "chu-pinnacle"
+    },
+    {
+      "id": 2029,
+      "name": "CXU (Pinnacle)",
+      "slug": "cxu-pinnacle"
+    },
+    {
+      "id": 2030,
+      "name": "GU (Granite)",
+      "slug": "gu-granite"
+    },
+    {
+      "id": 2031,
+      "name": "LEU (TerraPro)",
+      "slug": "leu-terrapro"
+    },
+    {
+      "id": 2032,
+      "name": "MRU (TerraPro)",
+      "slug": "mru-terrapro"
+    },
+    {
+      "id": 2033,
+      "name": "TD (Titan)",
+      "slug": "td-titan"
+    },
+    {
+      "id": 2034,
+      "name": "LR",
+      "slug": "lr"
+    },
+    {
+      "id": 9184,
+      "name": "Smack Trailers, LLC",
+      "slug": "smack-trailers-llc"
+    },
+    {
+      "id": 9430,
+      "name": "CHN",
+      "slug": "chn"
+    },
+    {
+      "id": 9431,
+      "name": "MR",
+      "slug": "mr"
+    },
+    {
+      "id": 9432,
+      "name": "LE",
+      "slug": "le"
+    },
+    {
+      "id": 9448,
+      "name": "CT (Granite)",
+      "slug": "ct-granite"
+    },
+    {
+      "id": 9449,
+      "name": "RD",
+      "slug": "rd"
+    },
+    {
+      "id": 9450,
+      "name": "CX (Vision)",
+      "slug": "cx-vision"
+    },
+    {
+      "id": 9451,
+      "name": "RB",
+      "slug": "rb"
+    },
+    {
+      "id": 9454,
+      "name": "CXN (Vision)",
+      "slug": "cxn-vision"
+    },
+    {
+      "id": 9455,
+      "name": "CV (Granite)",
+      "slug": "cv-granite"
+    },
+    {
+      "id": 9456,
+      "name": "CH",
+      "slug": "ch"
+    },
+    {
+      "id": 9457,
+      "name": "DMM",
+      "slug": "dmm"
+    },
+    {
+      "id": 9458,
+      "name": "CL",
+      "slug": "cl"
+    },
+    {
+      "id": 10967,
+      "name": "CTP (Granite)",
+      "slug": "ctp-granite"
+    },
+    {
+      "id": 10970,
+      "name": "DM",
+      "slug": "dm"
+    },
+    {
+      "id": 10974,
+      "name": "CXP (Pinnacle)",
+      "slug": "cxp-pinnacle"
+    },
+    {
+      "id": 15260,
+      "name": "DMC",
+      "slug": "dmc"
+    },
+    {
+      "id": 15263,
+      "name": "DML",
+      "slug": "dml"
+    },
+    {
+      "id": 15267,
+      "name": "MC",
+      "slug": "mc"
+    },
+    {
+      "id": 15277,
+      "name": "R",
+      "slug": "r"
+    },
+    {
+      "id": 15283,
+      "name": "RL",
+      "slug": "rl"
+    },
+    {
+      "id": 15285,
+      "name": "RM",
+      "slug": "rm"
+    },
+    {
+      "id": 15286,
+      "name": "RS",
+      "slug": "rs"
+    },
+    {
+      "id": 15288,
+      "name": "RWL",
+      "slug": "rwl"
+    },
+    {
+      "id": 15289,
+      "name": "RWS",
+      "slug": "rws"
+    },
+    {
+      "id": 15293,
+      "name": "MH",
+      "slug": "mh"
+    },
+    {
+      "id": 15301,
+      "name": "CF",
+      "slug": "cf"
+    },
+    {
+      "id": 15302,
+      "name": "RW",
+      "slug": "rw"
+    },
+    {
+      "id": 15303,
+      "name": "MCE",
+      "slug": "mce"
+    },
+    {
+      "id": 15304,
+      "name": "MRE",
+      "slug": "mre"
+    },
+    {
+      "id": 15317,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 15323,
+      "name": "FR1",
+      "slug": "fr1"
+    },
+    {
+      "id": 15325,
+      "name": "Cowl-Chassis",
+      "slug": "cowl-chassis"
+    },
+    {
+      "id": 15399,
+      "name": "FDM",
+      "slug": "fdm"
+    },
+    {
+      "id": 15400,
+      "name": "LC",
+      "slug": "lc"
+    },
+    {
+      "id": 20842,
+      "name": "Anthem",
+      "slug": "anthem"
+    },
+    {
+      "id": 20843,
+      "name": "Granite",
+      "slug": "granite"
+    },
+    {
+      "id": 20844,
+      "name": "Pinnacle",
+      "slug": "pinnacle"
+    },
+    {
+      "id": 20845,
+      "name": "Terrapro",
+      "slug": "terrapro"
+    },
+    {
+      "id": 21225,
+      "name": "Mackey Trailers",
+      "slug": "mackey-trailers"
+    },
+    {
+      "id": 23707,
+      "name": "Macklin Welding",
+      "slug": "macklin-welding"
+    },
+    {
+      "id": 24394,
+      "name": "CS",
+      "slug": "cs"
+    },
+    {
+      "id": 27407,
+      "name": "MD",
+      "slug": "md"
+    },
+    {
+      "id": 29047,
+      "name": "REMACKEL TRAILERS",
+      "slug": "remackel-trailers"
+    },
+    {
+      "id": 34015,
+      "name": "F",
+      "slug": "f"
+    },
+    {
+      "id": 34016,
+      "name": "FM",
+      "slug": "fm"
+    },
+    {
+      "id": 34032,
+      "name": "U",
+      "slug": "u"
+    },
+    {
+      "id": 34047,
+      "name": "WL",
+      "slug": "wl"
+    },
+    {
+      "id": 34048,
+      "name": "WS",
+      "slug": "ws"
+    },
+    {
+      "id": 34066,
+      "name": "MV (Freedom)",
+      "slug": "mv-freedom"
+    },
+    {
+      "id": 34906,
+      "name": "MACKS METAL FAB",
+      "slug": "macks-metal-fab"
+    },
+    {
+      "id": 36042,
+      "name": "Pioneer",
+      "slug": "pioneer"
+    },
+    {
+      "id": 37922,
+      "name": "Keystone",
+      "slug": "keystone"
+    }
+  ]
+}

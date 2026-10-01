@@ -1,0 +1,23 @@
+{
+  "id": 4146,
+  "name": "HART DESIGNS",
+  "slug": "hart-designs",
+  "logo": "logos/hart-designs.svg",
+  "models": [
+    {
+      "id": 8894,
+      "name": "Hart Designs",
+      "slug": "hart-designs"
+    },
+    {
+      "id": 22010,
+      "name": "Canoe Trailer",
+      "slug": "canoe-trailer"
+    },
+    {
+      "id": 22011,
+      "name": "Kayak Trailer",
+      "slug": "kayak-trailer"
+    }
+  ]
+}

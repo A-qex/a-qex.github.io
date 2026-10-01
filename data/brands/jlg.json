@@ -1,0 +1,83 @@
+{
+  "id": 3772,
+  "name": "JLG",
+  "slug": "jlg",
+  "logo": "logos/jlg.svg",
+  "models": [
+    {
+      "id": 5432,
+      "name": "JLG Industries, Inc.",
+      "slug": "jlg-industries-inc"
+    },
+    {
+      "id": 8268,
+      "name": "Airport",
+      "slug": "airport"
+    },
+    {
+      "id": 8269,
+      "name": "Concrete",
+      "slug": "concrete"
+    },
+    {
+      "id": 8270,
+      "name": "H-Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 8271,
+      "name": "Tractor",
+      "slug": "tractor"
+    },
+    {
+      "id": 8272,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 8273,
+      "name": "Defense - Light",
+      "slug": "defense-light"
+    },
+    {
+      "id": 8274,
+      "name": "Defense - Medium",
+      "slug": "defense-medium"
+    },
+    {
+      "id": 8275,
+      "name": "Defense - Heavy",
+      "slug": "defense-heavy"
+    },
+    {
+      "id": 21764,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 21765,
+      "name": "Rescue",
+      "slug": "rescue"
+    },
+    {
+      "id": 21766,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 21767,
+      "name": "Ambulance",
+      "slug": "ambulance"
+    },
+    {
+      "id": 21769,
+      "name": "Recovery",
+      "slug": "recovery"
+    },
+    {
+      "id": 26510,
+      "name": "JLG",
+      "slug": "jlg"
+    }
+  ]
+}

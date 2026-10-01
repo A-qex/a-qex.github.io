@@ -1,0 +1,13 @@
+{
+  "id": 13056,
+  "name": "KOLUMAN",
+  "slug": "koluman",
+  "logo": "logos/koluman.svg",
+  "models": [
+    {
+      "id": 34588,
+      "name": "Koluman",
+      "slug": "koluman"
+    }
+  ]
+}

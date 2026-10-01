@@ -1,0 +1,23 @@
+{
+  "id": 4181,
+  "name": "INVENTORS CLASSICAL ELECTRIC VEHICLE",
+  "slug": "inventors-classical-electric-vehicle",
+  "logo": "logos/inventors-classical-electric-vehicle.svg",
+  "models": [
+    {
+      "id": 8939,
+      "name": "Limo",
+      "slug": "limo"
+    },
+    {
+      "id": 20259,
+      "name": "Rolls Royce",
+      "slug": "rolls-royce"
+    },
+    {
+      "id": 20260,
+      "name": "Model T",
+      "slug": "model-t"
+    }
+  ]
+}

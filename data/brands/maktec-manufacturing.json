@@ -1,0 +1,13 @@
+{
+  "id": 3714,
+  "name": "MAKTEC MANUFACTURING",
+  "slug": "maktec-manufacturing",
+  "logo": "logos/maktec-manufacturing.svg",
+  "models": [
+    {
+      "id": 29037,
+      "name": "Maktec Manufacturing",
+      "slug": "maktec-manufacturing"
+    }
+  ]
+}

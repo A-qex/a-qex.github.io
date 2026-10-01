@@ -1,0 +1,13 @@
+{
+  "id": 2711,
+  "name": "MORBARK",
+  "slug": "morbark",
+  "logo": "logos/morbark.svg",
+  "models": [
+    {
+      "id": 6629,
+      "name": "Morbark",
+      "slug": "morbark"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 6742,
+  "name": "GOOD TIME",
+  "slug": "good-time",
+  "logo": "logos/good-time.svg",
+  "models": [
+    {
+      "id": 17717,
+      "name": "GOOD TIME OUTDOORS, INC.",
+      "slug": "good-time-outdoors-inc"
+    },
+    {
+      "id": 18160,
+      "name": "GOOD TIME PRODUCTIONS",
+      "slug": "good-time-productions"
+    }
+  ]
+}

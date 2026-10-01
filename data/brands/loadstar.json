@@ -1,0 +1,13 @@
+{
+  "id": 5435,
+  "name": "LOADSTAR",
+  "slug": "loadstar",
+  "logo": "logos/loadstar.svg",
+  "models": [
+    {
+      "id": 14141,
+      "name": "Loadcraft Trailers",
+      "slug": "loadcraft-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1698,
+  "name": "INFERN-O-THERM",
+  "slug": "infern-o-therm",
+  "logo": "logos/infern-o-therm.svg",
+  "models": [
+    {
+      "id": 5710,
+      "name": "Infern-O-Therm",
+      "slug": "infern-o-therm"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12059,
+  "name": "MADTEX",
+  "slug": "madtex",
+  "logo": "logos/madtex.svg",
+  "models": [
+    {
+      "id": 31358,
+      "name": "MadTex",
+      "slug": "madtex"
+    }
+  ]
+}

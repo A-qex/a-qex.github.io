@@ -1,0 +1,43 @@
+{
+  "id": 12978,
+  "name": "HORIZON",
+  "slug": "horizon",
+  "logo": "logos/horizon.svg",
+  "models": [
+    {
+      "id": 5693,
+      "name": "Horizon Manufacturing",
+      "slug": "horizon-manufacturing"
+    },
+    {
+      "id": 5697,
+      "name": "Horizon Products",
+      "slug": "horizon-products"
+    },
+    {
+      "id": 19305,
+      "name": "NEW HORIZONS OUTDOOR POST",
+      "slug": "new-horizons-outdoor-post"
+    },
+    {
+      "id": 22865,
+      "name": "Horizon Animal Health",
+      "slug": "horizon-animal-health"
+    },
+    {
+      "id": 27935,
+      "name": "FLUX HORIZON",
+      "slug": "flux-horizon"
+    },
+    {
+      "id": 29044,
+      "name": "Horizon Trailers",
+      "slug": "horizon-trailers"
+    },
+    {
+      "id": 34076,
+      "name": "Vimana",
+      "slug": "vimana"
+    }
+  ]
+}

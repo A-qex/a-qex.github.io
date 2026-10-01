@@ -1,0 +1,13 @@
+{
+  "id": 13478,
+  "name": "GEORGIA LSV",
+  "slug": "georgia-lsv",
+  "logo": "logos/georgia-lsv.svg",
+  "models": [
+    {
+      "id": 35781,
+      "name": "Georgia LSV",
+      "slug": "georgia-lsv"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2382,
+  "name": "HELL-BENT CUSTOM CYCLES",
+  "slug": "hell-bent-custom-cycles",
+  "logo": "logos/hell-bent-custom-cycles.svg",
+  "models": [
+    {
+      "id": 6161,
+      "name": "Hell-Bent Custom Cycles",
+      "slug": "hell-bent-custom-cycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7167,
+  "name": "MEMORY MAKER",
+  "slug": "memory-maker",
+  "logo": "logos/memory-maker.svg",
+  "models": [
+    {
+      "id": 19256,
+      "name": "Model 7000/3000",
+      "slug": "model-7000-3000"
+    }
+  ]
+}

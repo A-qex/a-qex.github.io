@@ -1,0 +1,13 @@
+{
+  "id": 2192,
+  "name": "HARD HAT TRAILERS",
+  "slug": "hard-hat-trailers",
+  "logo": "logos/hard-hat-trailers.svg",
+  "models": [
+    {
+      "id": 5979,
+      "name": "Hard Hat Trailers",
+      "slug": "hard-hat-trailers"
+    }
+  ]
+}

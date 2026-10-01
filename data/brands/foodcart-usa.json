@@ -1,0 +1,13 @@
+{
+  "id": 11548,
+  "name": "FOODCART USA",
+  "slug": "foodcart-usa",
+  "logo": "logos/foodcart-usa.svg",
+  "models": [
+    {
+      "id": 29823,
+      "name": "FOODCART USA",
+      "slug": "foodcart-usa"
+    }
+  ]
+}

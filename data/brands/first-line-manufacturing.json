@@ -1,0 +1,13 @@
+{
+  "id": 8177,
+  "name": "FIRST LINE MANUFACTURING",
+  "slug": "first-line-manufacturing",
+  "logo": "logos/first-line-manufacturing.svg",
+  "models": [
+    {
+      "id": 21828,
+      "name": "First Line Manufacturing Trailer",
+      "slug": "first-line-manufacturing-trailer"
+    }
+  ]
+}

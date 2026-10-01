@@ -1,0 +1,313 @@
+{
+  "id": 12572,
+  "name": "HISUN",
+  "slug": "hisun",
+  "logo": "logos/hisun.svg",
+  "models": [
+    {
+      "id": 25558,
+      "name": "Sector",
+      "slug": "sector"
+    },
+    {
+      "id": 30518,
+      "name": "Angel Wings",
+      "slug": "angel-wings"
+    },
+    {
+      "id": 30519,
+      "name": "XTL",
+      "slug": "xtl"
+    },
+    {
+      "id": 30520,
+      "name": "Transformer",
+      "slug": "transformer"
+    },
+    {
+      "id": 30521,
+      "name": "LY T1",
+      "slug": "ly-t1"
+    },
+    {
+      "id": 30522,
+      "name": "Airstream",
+      "slug": "airstream"
+    },
+    {
+      "id": 30523,
+      "name": "Big Box",
+      "slug": "big-box"
+    },
+    {
+      "id": 30524,
+      "name": "Step Van",
+      "slug": "step-van"
+    },
+    {
+      "id": 30525,
+      "name": "Roman",
+      "slug": "roman"
+    },
+    {
+      "id": 30526,
+      "name": "Jazz",
+      "slug": "jazz"
+    },
+    {
+      "id": 30527,
+      "name": "Rolls-Royce",
+      "slug": "rolls-royce"
+    },
+    {
+      "id": 32426,
+      "name": "Axis",
+      "slug": "axis"
+    },
+    {
+      "id": 32427,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 32428,
+      "name": "Bad Boy",
+      "slug": "bad-boy"
+    },
+    {
+      "id": 32429,
+      "name": "Challenger",
+      "slug": "challenger"
+    },
+    {
+      "id": 33105,
+      "name": "Strike",
+      "slug": "strike"
+    },
+    {
+      "id": 33106,
+      "name": "RK Performance",
+      "slug": "rk-performance"
+    },
+    {
+      "id": 33107,
+      "name": "Back40",
+      "slug": "back40"
+    },
+    {
+      "id": 33108,
+      "name": "Challenger",
+      "slug": "challenger"
+    },
+    {
+      "id": 33109,
+      "name": "Cub Cadet",
+      "slug": "cub-cadet"
+    },
+    {
+      "id": 33110,
+      "name": "Tactic",
+      "slug": "tactic"
+    },
+    {
+      "id": 33111,
+      "name": "Forge",
+      "slug": "forge"
+    },
+    {
+      "id": 33112,
+      "name": "Remington",
+      "slug": "remington"
+    },
+    {
+      "id": 33542,
+      "name": "MP9",
+      "slug": "mp9"
+    },
+    {
+      "id": 33655,
+      "name": "Viper",
+      "slug": "viper"
+    },
+    {
+      "id": 33797,
+      "name": "Axis",
+      "slug": "axis"
+    },
+    {
+      "id": 33798,
+      "name": "Ace",
+      "slug": "ace"
+    },
+    {
+      "id": 33799,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 34345,
+      "name": "RZ",
+      "slug": "rz"
+    },
+    {
+      "id": 34352,
+      "name": "JL",
+      "slug": "jl"
+    },
+    {
+      "id": 34359,
+      "name": "HY",
+      "slug": "hy"
+    },
+    {
+      "id": 34366,
+      "name": "R1M",
+      "slug": "r1m"
+    },
+    {
+      "id": 34373,
+      "name": "BM",
+      "slug": "bm"
+    },
+    {
+      "id": 34380,
+      "name": "V8",
+      "slug": "v8"
+    },
+    {
+      "id": 34387,
+      "name": "SJ",
+      "slug": "sj"
+    },
+    {
+      "id": 34394,
+      "name": "MY",
+      "slug": "my"
+    },
+    {
+      "id": 34401,
+      "name": "JF",
+      "slug": "jf"
+    },
+    {
+      "id": 34408,
+      "name": "N19",
+      "slug": "n19"
+    },
+    {
+      "id": 34415,
+      "name": "T5",
+      "slug": "t5"
+    },
+    {
+      "id": 34422,
+      "name": "T8",
+      "slug": "t8"
+    },
+    {
+      "id": 34429,
+      "name": "T9",
+      "slug": "t9"
+    },
+    {
+      "id": 34436,
+      "name": "TG",
+      "slug": "tg"
+    },
+    {
+      "id": 34443,
+      "name": "ZP",
+      "slug": "zp"
+    },
+    {
+      "id": 34450,
+      "name": "GH",
+      "slug": "gh"
+    },
+    {
+      "id": 34456,
+      "name": "SD",
+      "slug": "sd"
+    },
+    {
+      "id": 34464,
+      "name": "QG",
+      "slug": "qg"
+    },
+    {
+      "id": 34471,
+      "name": "YN",
+      "slug": "yn"
+    },
+    {
+      "id": 34478,
+      "name": "CG",
+      "slug": "cg"
+    },
+    {
+      "id": 34485,
+      "name": "LX",
+      "slug": "lx"
+    },
+    {
+      "id": 34492,
+      "name": "RSZ",
+      "slug": "rsz"
+    },
+    {
+      "id": 34499,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 34506,
+      "name": "ADV",
+      "slug": "adv"
+    },
+    {
+      "id": 34513,
+      "name": "TZ",
+      "slug": "tz"
+    },
+    {
+      "id": 34520,
+      "name": "LH",
+      "slug": "lh"
+    },
+    {
+      "id": 34527,
+      "name": "TTX",
+      "slug": "ttx"
+    },
+    {
+      "id": 34534,
+      "name": "TK",
+      "slug": "tk"
+    },
+    {
+      "id": 34541,
+      "name": "JCH",
+      "slug": "jch"
+    },
+    {
+      "id": 34548,
+      "name": "V11",
+      "slug": "v11"
+    },
+    {
+      "id": 34555,
+      "name": "WLA",
+      "slug": "wla"
+    },
+    {
+      "id": 34562,
+      "name": "SH",
+      "slug": "sh"
+    },
+    {
+      "id": 34569,
+      "name": "M1",
+      "slug": "m1"
+    }
+  ]
+}

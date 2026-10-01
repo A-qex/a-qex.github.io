@@ -1,0 +1,13 @@
+{
+  "id": 9494,
+  "name": "IXL MACHINE SHOP",
+  "slug": "ixl-machine-shop",
+  "logo": "logos/ixl-machine-shop.svg",
+  "models": [
+    {
+      "id": 23758,
+      "name": "IXL Machine Shop",
+      "slug": "ixl-machine-shop"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": 12555,
+  "name": "MEGA",
+  "slug": "mega",
+  "logo": "logos/mega.svg",
+  "models": [
+    {
+      "id": 6206,
+      "name": "Omega RV",
+      "slug": "omega-rv"
+    },
+    {
+      "id": 21265,
+      "name": "Transporter",
+      "slug": "transporter"
+    },
+    {
+      "id": 23501,
+      "name": "Omega Southwest Mfg., Inc.",
+      "slug": "omega-southwest-mfg-inc"
+    },
+    {
+      "id": 24908,
+      "name": "Mega Transportaciones S. de R.L. de C.V. (VANCRAFT)",
+      "slug": "mega-transportaciones-s-de-r-l-de-c-v-vancraft"
+    },
+    {
+      "id": 25728,
+      "name": "Tollgate",
+      "slug": "tollgate"
+    },
+    {
+      "id": 25729,
+      "name": "Tollgate Summit",
+      "slug": "tollgate-summit"
+    },
+    {
+      "id": 25730,
+      "name": "Eagle Cap",
+      "slug": "eagle-cap"
+    },
+    {
+      "id": 25731,
+      "name": "Eagle Cap Summit",
+      "slug": "eagle-cap-summit"
+    },
+    {
+      "id": 25732,
+      "name": "Blue Mountain",
+      "slug": "blue-mountain"
+    },
+    {
+      "id": 25733,
+      "name": "Blue Mountain Summit",
+      "slug": "blue-mountain-summit"
+    },
+    {
+      "id": 28071,
+      "name": "Bridgeview",
+      "slug": "bridgeview"
+    },
+    {
+      "id": 28072,
+      "name": "Bear",
+      "slug": "bear"
+    },
+    {
+      "id": 28965,
+      "name": "Others",
+      "slug": "others"
+    },
+    {
+      "id": 30388,
+      "name": "Mega Tiny Homes",
+      "slug": "mega-tiny-homes"
+    },
+    {
+      "id": 32863,
+      "name": "SL1",
+      "slug": "sl1"
+    },
+    {
+      "id": 32867,
+      "name": "SL2",
+      "slug": "sl2"
+    },
+    {
+      "id": 32871,
+      "name": "ZS",
+      "slug": "zs"
+    },
+    {
+      "id": 32875,
+      "name": "XY",
+      "slug": "xy"
+    },
+    {
+      "id": 32879,
+      "name": "ZL3",
+      "slug": "zl3"
+    },
+    {
+      "id": 32883,
+      "name": "TESLA",
+      "slug": "tesla"
+    },
+    {
+      "id": 32887,
+      "name": "V8-3",
+      "slug": "v8-3"
+    },
+    {
+      "id": 32891,
+      "name": "G6",
+      "slug": "g6"
+    },
+    {
+      "id": 32895,
+      "name": "JOG",
+      "slug": "jog"
+    },
+    {
+      "id": 32899,
+      "name": "JOG-2",
+      "slug": "jog-2"
+    },
+    {
+      "id": 32903,
+      "name": "JY7",
+      "slug": "jy7"
+    },
+    {
+      "id": 32907,
+      "name": "TTX",
+      "slug": "ttx"
+    },
+    {
+      "id": 32911,
+      "name": "Y2",
+      "slug": "y2"
+    },
+    {
+      "id": 32915,
+      "name": "V12",
+      "slug": "v12"
+    },
+    {
+      "id": 32919,
+      "name": "JL",
+      "slug": "jl"
+    },
+    {
+      "id": 32923,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 32927,
+      "name": "H8",
+      "slug": "h8"
+    },
+    {
+      "id": 32931,
+      "name": "CS",
+      "slug": "cs"
+    },
+    {
+      "id": 32935,
+      "name": "LMJR",
+      "slug": "lmjr"
+    },
+    {
+      "id": 32939,
+      "name": "SY",
+      "slug": "sy"
+    },
+    {
+      "id": 32943,
+      "name": "LY",
+      "slug": "ly"
+    },
+    {
+      "id": 32947,
+      "name": "H1",
+      "slug": "h1"
+    },
+    {
+      "id": 32951,
+      "name": "DELIVERY",
+      "slug": "delivery"
+    },
+    {
+      "id": 32955,
+      "name": "XGW",
+      "slug": "xgw"
+    },
+    {
+      "id": 32959,
+      "name": "LTW",
+      "slug": "ltw"
+    },
+    {
+      "id": 32963,
+      "name": "LG",
+      "slug": "lg"
+    },
+    {
+      "id": 32967,
+      "name": "XTE",
+      "slug": "xte"
+    },
+    {
+      "id": 32971,
+      "name": "XXF",
+      "slug": "xxf"
+    },
+    {
+      "id": 32975,
+      "name": "GOGO5",
+      "slug": "gogo5"
+    },
+    {
+      "id": 32979,
+      "name": "GOGO PLUS",
+      "slug": "gogo-plus"
+    },
+    {
+      "id": 32981,
+      "name": "FY",
+      "slug": "fy"
+    },
+    {
+      "id": 32987,
+      "name": "B02",
+      "slug": "b02"
+    },
+    {
+      "id": 37465,
+      "name": "First Design",
+      "slug": "first-design"
+    },
+    {
+      "id": 37467,
+      "name": "Second Design",
+      "slug": "second-design"
+    },
+    {
+      "id": 37470,
+      "name": "Third Design",
+      "slug": "third-design"
+    }
+  ]
+}

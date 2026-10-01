@@ -1,0 +1,13 @@
+{
+  "id": 7921,
+  "name": "KENN TRAILERS",
+  "slug": "kenn-trailers",
+  "logo": "logos/kenn-trailers.svg",
+  "models": [
+    {
+      "id": 21190,
+      "name": "KENN TRAILERS",
+      "slug": "kenn-trailers"
+    }
+  ]
+}

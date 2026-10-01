@@ -1,0 +1,13 @@
+{
+  "id": 2251,
+  "name": "LATCO",
+  "slug": "latco",
+  "logo": "logos/latco.svg",
+  "models": [
+    {
+      "id": 6048,
+      "name": "Latco",
+      "slug": "latco"
+    }
+  ]
+}

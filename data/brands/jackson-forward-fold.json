@@ -1,0 +1,13 @@
+{
+  "id": 10430,
+  "name": "JACKSON FORWARD FOLD",
+  "slug": "jackson-forward-fold",
+  "logo": "logos/jackson-forward-fold.svg",
+  "models": [
+    {
+      "id": 27533,
+      "name": "Jackson Forward Fold",
+      "slug": "jackson-forward-fold"
+    }
+  ]
+}

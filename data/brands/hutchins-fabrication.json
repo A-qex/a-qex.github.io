@@ -1,0 +1,13 @@
+{
+  "id": 13529,
+  "name": "HUTCHINS FABRICATION",
+  "slug": "hutchins-fabrication",
+  "logo": "logos/hutchins-fabrication.svg",
+  "models": [
+    {
+      "id": 36052,
+      "name": "Hutchins Fabrication",
+      "slug": "hutchins-fabrication"
+    }
+  ]
+}

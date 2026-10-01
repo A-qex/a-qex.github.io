@@ -1,0 +1,13 @@
+{
+  "id": 9142,
+  "name": "KARNEL ENTERPRIZES",
+  "slug": "karnel-enterprizes",
+  "logo": "logos/karnel-enterprizes.svg",
+  "models": [
+    {
+      "id": 23376,
+      "name": "Karnel Enterprizes",
+      "slug": "karnel-enterprizes"
+    }
+  ]
+}

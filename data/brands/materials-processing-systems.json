@@ -1,0 +1,13 @@
+{
+  "id": 3297,
+  "name": "MATERIALS PROCESSING SYSTEMS",
+  "slug": "materials-processing-systems",
+  "logo": "logos/materials-processing-systems.svg",
+  "models": [
+    {
+      "id": 7447,
+      "name": "Materials Processing Systems",
+      "slug": "materials-processing-systems"
+    }
+  ]
+}

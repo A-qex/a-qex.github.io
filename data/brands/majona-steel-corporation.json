@@ -1,0 +1,13 @@
+{
+  "id": 2129,
+  "name": "MAJONA STEEL CORPORATION",
+  "slug": "majona-steel-corporation",
+  "logo": "logos/majona-steel-corporation.svg",
+  "models": [
+    {
+      "id": 5919,
+      "name": "Majona Steel Corporation",
+      "slug": "majona-steel-corporation"
+    }
+  ]
+}

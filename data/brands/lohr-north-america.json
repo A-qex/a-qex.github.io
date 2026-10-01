@@ -1,0 +1,13 @@
+{
+  "id": 12260,
+  "name": "LOHR NORTH AMERICA",
+  "slug": "lohr-north-america",
+  "logo": "logos/lohr-north-america.svg",
+  "models": [
+    {
+      "id": 31959,
+      "name": "LOHR",
+      "slug": "lohr"
+    }
+  ]
+}

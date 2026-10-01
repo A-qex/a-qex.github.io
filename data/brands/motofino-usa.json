@@ -1,0 +1,13 @@
+{
+  "id": 2891,
+  "name": "MOTOFINO USA",
+  "slug": "motofino-usa",
+  "logo": "logos/motofino-usa.svg",
+  "models": [
+    {
+      "id": 6845,
+      "name": "W. Brand",
+      "slug": "w-brand"
+    }
+  ]
+}

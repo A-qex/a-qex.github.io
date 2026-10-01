@@ -1,0 +1,13 @@
+{
+  "id": 1042,
+  "name": "FLAT CREEK LODGES",
+  "slug": "flat-creek-lodges",
+  "logo": "logos/flat-creek-lodges.svg",
+  "models": [
+    {
+      "id": 4293,
+      "name": "Flat Creek Lodges",
+      "slug": "flat-creek-lodges"
+    }
+  ]
+}

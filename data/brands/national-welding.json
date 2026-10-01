@@ -1,0 +1,13 @@
+{
+  "id": 12645,
+  "name": "NATIONAL WELDING",
+  "slug": "national-welding",
+  "logo": "logos/national-welding.svg",
+  "models": [
+    {
+      "id": 33175,
+      "name": "National Welding",
+      "slug": "national-welding"
+    }
+  ]
+}

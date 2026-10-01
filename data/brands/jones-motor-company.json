@@ -1,0 +1,23 @@
+{
+  "id": 9228,
+  "name": "JONES MOTOR COMPANY",
+  "slug": "jones-motor-company",
+  "logo": "logos/jones-motor-company.svg",
+  "models": [
+    {
+      "id": 23463,
+      "name": "Model A",
+      "slug": "model-a"
+    },
+    {
+      "id": 23464,
+      "name": "Model B",
+      "slug": "model-b"
+    },
+    {
+      "id": 23465,
+      "name": "Model C",
+      "slug": "model-c"
+    }
+  ]
+}

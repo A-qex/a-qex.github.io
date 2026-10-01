@@ -1,0 +1,28 @@
+{
+  "id": 11307,
+  "name": "GASGAS",
+  "slug": "gasgas",
+  "logo": "logos/gasgas.svg",
+  "models": [
+    {
+      "id": 29359,
+      "name": "Closed Course Competition",
+      "slug": "closed-course-competition"
+    },
+    {
+      "id": 29711,
+      "name": "ES 700",
+      "slug": "es-700"
+    },
+    {
+      "id": 29712,
+      "name": "SM 700",
+      "slug": "sm-700"
+    },
+    {
+      "id": 32075,
+      "name": "Street Legal Enduro or EPA off-road / CARB Green Sticker",
+      "slug": "street-legal-enduro-or-epa-off-road-carb-green-sticker"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8460,
+  "name": "LANDAU",
+  "slug": "landau",
+  "logo": "logos/landau.svg",
+  "models": [
+    {
+      "id": 22393,
+      "name": "Landau",
+      "slug": "landau"
+    }
+  ]
+}

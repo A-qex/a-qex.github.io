@@ -1,0 +1,13 @@
+{
+  "id": 2704,
+  "name": "MONTANA DREAMS",
+  "slug": "montana-dreams",
+  "logo": "logos/montana-dreams.svg",
+  "models": [
+    {
+      "id": 6623,
+      "name": "Montana Dreams",
+      "slug": "montana-dreams"
+    }
+  ]
+}

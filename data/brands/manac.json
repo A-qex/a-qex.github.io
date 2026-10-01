@@ -1,0 +1,18 @@
+{
+  "id": 7933,
+  "name": "MANAC",
+  "slug": "manac",
+  "logo": "logos/manac.svg",
+  "models": [
+    {
+      "id": 8528,
+      "name": "Manac",
+      "slug": "manac"
+    },
+    {
+      "id": 21215,
+      "name": "Manac Trailer",
+      "slug": "manac-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4698,
+  "name": "MUDDY CREEK MANUFACTURING",
+  "slug": "muddy-creek-manufacturing",
+  "logo": "logos/muddy-creek-manufacturing.svg",
+  "models": [
+    {
+      "id": 9963,
+      "name": "Muddy Creek Manufacturing Inc.",
+      "slug": "muddy-creek-manufacturing-inc"
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "id": 3862,
+  "name": "JIAJUE",
+  "slug": "jiajue",
+  "logo": "logos/jiajue.svg",
+  "models": [
+    {
+      "id": 12446,
+      "name": "JJ49Q-5/JJ125-9/JJ250/JJ49Q-10/JJ125-10/JJ125-18/JJ250-10/JJ49Q-12/JJ125-12/JJ250-12",
+      "slug": "jj49q-5-jj125-9-jj250-jj49q-10-jj125-10-jj125-18-jj250-10-jj49q-12-jj125-12-jj250-12"
+    },
+    {
+      "id": 12447,
+      "name": "JJ50QT-11",
+      "slug": "jj50qt-11"
+    },
+    {
+      "id": 12448,
+      "name": "JJ50QT-4/JJ50QT-8/JJ50QT-13/JJ50QT-17/JJ50QT-23/JJ150T-4/JJ150T-7/JJ150T-8/JJ150T-13/JJ150T-17/JJ150T-23A/JJ150T-23B/JJ150T-28",
+      "slug": "jj50qt-4-jj50qt-8-jj50qt-13-jj50qt-17-jj50qt-23-jj150t-4-jj150t-7-jj150t-8-jj150t-13-jj150t-17-jj150t-23a-jj150t-23b-jj150t-28"
+    },
+    {
+      "id": 12449,
+      "name": "JJ50QT-15/JJ150T-15",
+      "slug": "jj50qt-15-jj150t-15"
+    },
+    {
+      "id": 12450,
+      "name": "JJ150T-16/JJ150T-16A/JJ150T-16C/JJ150T-16D",
+      "slug": "jj150t-16-jj150t-16a-jj150t-16c-jj150t-16d"
+    },
+    {
+      "id": 12451,
+      "name": "JJ50QT-22",
+      "slug": "jj50qt-22"
+    },
+    {
+      "id": 14755,
+      "name": "First series",
+      "slug": "first-series"
+    },
+    {
+      "id": 14756,
+      "name": "Third series",
+      "slug": "third-series"
+    },
+    {
+      "id": 14757,
+      "name": "Fifth series",
+      "slug": "fifth-series"
+    },
+    {
+      "id": 14758,
+      "name": "Sixth series",
+      "slug": "sixth-series"
+    },
+    {
+      "id": 14759,
+      "name": "19th series",
+      "slug": "19th-series"
+    },
+    {
+      "id": 14760,
+      "name": "22nd series",
+      "slug": "22nd-series"
+    },
+    {
+      "id": 17722,
+      "name": "JJ50QT-3",
+      "slug": "jj50qt-3"
+    },
+    {
+      "id": 17723,
+      "name": "JJ50QT-4",
+      "slug": "jj50qt-4"
+    },
+    {
+      "id": 17724,
+      "name": "JJ150T-7",
+      "slug": "jj150t-7"
+    },
+    {
+      "id": 17725,
+      "name": "JJ150T-16",
+      "slug": "jj150t-16"
+    },
+    {
+      "id": 17726,
+      "name": "JJ150T-17",
+      "slug": "jj150t-17"
+    },
+    {
+      "id": 17727,
+      "name": "JJ50Q-5",
+      "slug": "jj50q-5"
+    },
+    {
+      "id": 17728,
+      "name": "JJ150-5",
+      "slug": "jj150-5"
+    },
+    {
+      "id": 17729,
+      "name": "JJ250-5",
+      "slug": "jj250-5"
+    },
+    {
+      "id": 17730,
+      "name": "JJ300-5",
+      "slug": "jj300-5"
+    },
+    {
+      "id": 17731,
+      "name": "JJ50QT-3A",
+      "slug": "jj50qt-3a"
+    },
+    {
+      "id": 17732,
+      "name": "JJ50QT-8",
+      "slug": "jj50qt-8"
+    },
+    {
+      "id": 17733,
+      "name": "JJ150T-8",
+      "slug": "jj150t-8"
+    },
+    {
+      "id": 17734,
+      "name": "JJ150T-16A",
+      "slug": "jj150t-16a"
+    },
+    {
+      "id": 17735,
+      "name": "JJ150T-23A",
+      "slug": "jj150t-23a"
+    },
+    {
+      "id": 17736,
+      "name": "JJ50Q-10",
+      "slug": "jj50q-10"
+    },
+    {
+      "id": 17737,
+      "name": "JJ150-10",
+      "slug": "jj150-10"
+    },
+    {
+      "id": 17738,
+      "name": "JJ250-10",
+      "slug": "jj250-10"
+    },
+    {
+      "id": 17739,
+      "name": "JJ300-10",
+      "slug": "jj300-10"
+    },
+    {
+      "id": 17740,
+      "name": "JJ50QT-6",
+      "slug": "jj50qt-6"
+    },
+    {
+      "id": 17741,
+      "name": "JJ50QT-13",
+      "slug": "jj50qt-13"
+    },
+    {
+      "id": 17742,
+      "name": "JJ150T-13",
+      "slug": "jj150t-13"
+    },
+    {
+      "id": 17744,
+      "name": "JJ150T-16B",
+      "slug": "jj150t-16b"
+    },
+    {
+      "id": 17745,
+      "name": "JJ150T-23B",
+      "slug": "jj150t-23b"
+    },
+    {
+      "id": 17746,
+      "name": "JJ150-11",
+      "slug": "jj150-11"
+    },
+    {
+      "id": 17747,
+      "name": "JJ250-11",
+      "slug": "jj250-11"
+    },
+    {
+      "id": 17748,
+      "name": "JJ300-11",
+      "slug": "jj300-11"
+    },
+    {
+      "id": 17749,
+      "name": "JJ50QT-6B",
+      "slug": "jj50qt-6b"
+    },
+    {
+      "id": 17750,
+      "name": "JJ50QT-15",
+      "slug": "jj50qt-15"
+    },
+    {
+      "id": 17751,
+      "name": "JJ150T-15",
+      "slug": "jj150t-15"
+    },
+    {
+      "id": 17752,
+      "name": "JJ150T-16C",
+      "slug": "jj150t-16c"
+    },
+    {
+      "id": 17753,
+      "name": "JJ150T-28",
+      "slug": "jj150t-28"
+    },
+    {
+      "id": 17754,
+      "name": "JJ150-12",
+      "slug": "jj150-12"
+    },
+    {
+      "id": 17755,
+      "name": "JJ250-12",
+      "slug": "jj250-12"
+    },
+    {
+      "id": 17756,
+      "name": "JJ300-12",
+      "slug": "jj300-12"
+    },
+    {
+      "id": 20861,
+      "name": "JJ50QT-17",
+      "slug": "jj50qt-17"
+    },
+    {
+      "id": 20862,
+      "name": "JJ50QT-21",
+      "slug": "jj50qt-21"
+    },
+    {
+      "id": 20863,
+      "name": "JJ50QT-23",
+      "slug": "jj50qt-23"
+    },
+    {
+      "id": 20864,
+      "name": "JJ50QT-18",
+      "slug": "jj50qt-18"
+    },
+    {
+      "id": 20865,
+      "name": "JJ50QT-24",
+      "slug": "jj50qt-24"
+    },
+    {
+      "id": 20866,
+      "name": "JJ50QT-26",
+      "slug": "jj50qt-26"
+    },
+    {
+      "id": 20867,
+      "name": "JJ50QT-27",
+      "slug": "jj50qt-27"
+    },
+    {
+      "id": 20868,
+      "name": "JJ50QT-28",
+      "slug": "jj50qt-28"
+    },
+    {
+      "id": 20869,
+      "name": "JJ50QT-29",
+      "slug": "jj50qt-29"
+    },
+    {
+      "id": 20870,
+      "name": "JJ50QT-30",
+      "slug": "jj50qt-30"
+    },
+    {
+      "id": 20871,
+      "name": "JJ50QT-31",
+      "slug": "jj50qt-31"
+    },
+    {
+      "id": 20872,
+      "name": "JJ50QT-32",
+      "slug": "jj50qt-32"
+    },
+    {
+      "id": 20873,
+      "name": "JJ150T-5",
+      "slug": "jj150t-5"
+    },
+    {
+      "id": 20874,
+      "name": "JJ150T-10",
+      "slug": "jj150t-10"
+    },
+    {
+      "id": 20875,
+      "name": "JJ150T-31",
+      "slug": "jj150t-31"
+    },
+    {
+      "id": 20876,
+      "name": "JJ150T-32",
+      "slug": "jj150t-32"
+    },
+    {
+      "id": 20877,
+      "name": "JJ150T-33",
+      "slug": "jj150t-33"
+    },
+    {
+      "id": 20878,
+      "name": "JJ150T-34",
+      "slug": "jj150t-34"
+    },
+    {
+      "id": 20879,
+      "name": "JJ150T-35",
+      "slug": "jj150t-35"
+    },
+    {
+      "id": 20880,
+      "name": "JJ150T-36",
+      "slug": "jj150t-36"
+    },
+    {
+      "id": 20881,
+      "name": "JJ150T-37",
+      "slug": "jj150t-37"
+    },
+    {
+      "id": 20882,
+      "name": "JJ150T-38",
+      "slug": "jj150t-38"
+    },
+    {
+      "id": 27065,
+      "name": "JJ150T-40",
+      "slug": "jj150t-40"
+    },
+    {
+      "id": 27066,
+      "name": "JJ50QT-40",
+      "slug": "jj50qt-40"
+    },
+    {
+      "id": 27068,
+      "name": "JJ150T-8A",
+      "slug": "jj150t-8a"
+    },
+    {
+      "id": 27069,
+      "name": "JJ150T-4",
+      "slug": "jj150t-4"
+    },
+    {
+      "id": 33785,
+      "name": "JJ200T",
+      "slug": "jj200t"
+    },
+    {
+      "id": 33786,
+      "name": "JJ49QT",
+      "slug": "jj49qt"
+    }
+  ]
+}

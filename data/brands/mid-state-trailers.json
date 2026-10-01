@@ -1,0 +1,13 @@
+{
+  "id": 11491,
+  "name": "MID STATE TRAILERS",
+  "slug": "mid-state-trailers",
+  "logo": "logos/mid-state-trailers.svg",
+  "models": [
+    {
+      "id": 29713,
+      "name": "Mid State Trailers",
+      "slug": "mid-state-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9779,
+  "name": "MRV101",
+  "slug": "mrv101",
+  "logo": "logos/mrv101.svg",
+  "models": [
+    {
+      "id": 25118,
+      "name": "MRV101",
+      "slug": "mrv101"
+    }
+  ]
+}

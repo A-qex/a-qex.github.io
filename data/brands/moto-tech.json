@@ -1,0 +1,13 @@
+{
+  "id": 10183,
+  "name": "MOTO TECH",
+  "slug": "moto-tech",
+  "logo": "logos/moto-tech.svg",
+  "models": [
+    {
+      "id": 26502,
+      "name": "Moto Tech",
+      "slug": "moto-tech"
+    }
+  ]
+}

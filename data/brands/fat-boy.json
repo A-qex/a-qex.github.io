@@ -1,0 +1,18 @@
+{
+  "id": 10626,
+  "name": "FAT BOY",
+  "slug": "fat-boy",
+  "logo": "logos/fat-boy.svg",
+  "models": [
+    {
+      "id": 4196,
+      "name": "Fat Boy Trailers, LLC.",
+      "slug": "fat-boy-trailers-llc"
+    },
+    {
+      "id": 27966,
+      "name": "Fat Boy",
+      "slug": "fat-boy"
+    }
+  ]
+}

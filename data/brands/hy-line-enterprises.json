@@ -1,0 +1,13 @@
+{
+  "id": 1689,
+  "name": "HY-LINE ENTERPRISES",
+  "slug": "hy-line-enterprises",
+  "logo": "logos/hy-line-enterprises.svg",
+  "models": [
+    {
+      "id": 5340,
+      "name": "Hy-Line",
+      "slug": "hy-line"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1229,
+  "name": "FRONTIER CARGO",
+  "slug": "frontier-cargo",
+  "logo": "logos/frontier-cargo.svg",
+  "models": [
+    {
+      "id": 4554,
+      "name": "Frontier Cargo",
+      "slug": "frontier-cargo"
+    }
+  ]
+}

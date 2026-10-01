@@ -1,0 +1,928 @@
+{
+  "id": 11804,
+  "name": "HIT",
+  "slug": "hit",
+  "logo": "logos/hit.svg",
+  "models": [
+    {
+      "id": 4059,
+      "name": "Execuhitch",
+      "slug": "execuhitch"
+    },
+    {
+      "id": 4083,
+      "name": "Carolina Hitch & Truck",
+      "slug": "carolina-hitch-truck"
+    },
+    {
+      "id": 4412,
+      "name": "C & B Manufacturing",
+      "slug": "c-b-manufacturing"
+    },
+    {
+      "id": 4413,
+      "name": "ZBM",
+      "slug": "zbm"
+    },
+    {
+      "id": 4762,
+      "name": "GREAT WHITE TRAILERS",
+      "slug": "great-white-trailers"
+    },
+    {
+      "id": 4859,
+      "name": "Dixie Hitch",
+      "slug": "dixie-hitch"
+    },
+    {
+      "id": 5413,
+      "name": "LEXINGTON TRAILER & HITCH",
+      "slug": "lexington-trailer-hitch"
+    },
+    {
+      "id": 5596,
+      "name": "Cronkhite Industries",
+      "slug": "cronkhite-industries"
+    },
+    {
+      "id": 5670,
+      "name": "Bohnenkamp's Whitewater Customs",
+      "slug": "bohnenkamp-s-whitewater-customs"
+    },
+    {
+      "id": 6653,
+      "name": "Hitman Choppers",
+      "slug": "hitman-choppers"
+    },
+    {
+      "id": 7024,
+      "name": "Pratt & Whitney Power Systems",
+      "slug": "pratt-whitney-power-systems"
+    },
+    {
+      "id": 7510,
+      "name": "Hammerhead",
+      "slug": "hammerhead"
+    },
+    {
+      "id": 7675,
+      "name": "Tru-Hitch",
+      "slug": "tru-hitch"
+    },
+    {
+      "id": 8302,
+      "name": "Whit Service & Supply, Inc.",
+      "slug": "whit-service-supply-inc"
+    },
+    {
+      "id": 8304,
+      "name": "Whitetail Watersports dba Whitetail Airboats",
+      "slug": "whitetail-watersports-dba-whitetail-airboats"
+    },
+    {
+      "id": 8305,
+      "name": "Whit-Log, Inc.",
+      "slug": "whit-log-inc"
+    },
+    {
+      "id": 8918,
+      "name": "Hitong Motors",
+      "slug": "hitong-motors"
+    },
+    {
+      "id": 9582,
+      "name": "Adirondack White Pine Cabins",
+      "slug": "adirondack-white-pine-cabins"
+    },
+    {
+      "id": 13477,
+      "name": "HEAVY HITTER",
+      "slug": "heavy-hitter"
+    },
+    {
+      "id": 13900,
+      "name": "Whitewater Worthy Equipment",
+      "slug": "whitewater-worthy-equipment"
+    },
+    {
+      "id": 13931,
+      "name": "Conventional Short",
+      "slug": "conventional-short"
+    },
+    {
+      "id": 13932,
+      "name": "Conventional Medium",
+      "slug": "conventional-medium"
+    },
+    {
+      "id": 13933,
+      "name": "Conventional Long",
+      "slug": "conventional-long"
+    },
+    {
+      "id": 13934,
+      "name": "Low Cab Over",
+      "slug": "low-cab-over"
+    },
+    {
+      "id": 13935,
+      "name": "High Cab Over Short",
+      "slug": "high-cab-over-short"
+    },
+    {
+      "id": 13936,
+      "name": "High Cab Over Medium",
+      "slug": "high-cab-over-medium"
+    },
+    {
+      "id": 13937,
+      "name": "High Cab Over Long",
+      "slug": "high-cab-over-long"
+    },
+    {
+      "id": 13945,
+      "name": "Conventional Sleeper Short",
+      "slug": "conventional-sleeper-short"
+    },
+    {
+      "id": 13946,
+      "name": "Conventional Sleeper Medium",
+      "slug": "conventional-sleeper-medium"
+    },
+    {
+      "id": 13947,
+      "name": "Conventional Sleeper Long",
+      "slug": "conventional-sleeper-long"
+    },
+    {
+      "id": 14061,
+      "name": "WCS",
+      "slug": "wcs"
+    },
+    {
+      "id": 14062,
+      "name": "WCM",
+      "slug": "wcm"
+    },
+    {
+      "id": 14063,
+      "name": "WCL",
+      "slug": "wcl"
+    },
+    {
+      "id": 14065,
+      "name": "WHS",
+      "slug": "whs"
+    },
+    {
+      "id": 14066,
+      "name": "WHM",
+      "slug": "whm"
+    },
+    {
+      "id": 14068,
+      "name": "WHL",
+      "slug": "whl"
+    },
+    {
+      "id": 14069,
+      "name": "WB",
+      "slug": "wb"
+    },
+    {
+      "id": 14070,
+      "name": "DS",
+      "slug": "ds"
+    },
+    {
+      "id": 14071,
+      "name": "ACM",
+      "slug": "acm"
+    },
+    {
+      "id": 14072,
+      "name": "ACL",
+      "slug": "acl"
+    },
+    {
+      "id": 14073,
+      "name": "AT",
+      "slug": "at"
+    },
+    {
+      "id": 14074,
+      "name": "DK",
+      "slug": "dk"
+    },
+    {
+      "id": 14075,
+      "name": "WCA",
+      "slug": "wca"
+    },
+    {
+      "id": 14076,
+      "name": "WIA",
+      "slug": "wia"
+    },
+    {
+      "id": 14077,
+      "name": "WIS",
+      "slug": "wis"
+    },
+    {
+      "id": 14078,
+      "name": "WIM",
+      "slug": "wim"
+    },
+    {
+      "id": 14079,
+      "name": "WIL",
+      "slug": "wil"
+    },
+    {
+      "id": 14094,
+      "name": "WHR",
+      "slug": "whr"
+    },
+    {
+      "id": 14095,
+      "name": "WHLB",
+      "slug": "whlb"
+    },
+    {
+      "id": 14096,
+      "name": "CACL",
+      "slug": "cacl"
+    },
+    {
+      "id": 14097,
+      "name": "FE",
+      "slug": "fe"
+    },
+    {
+      "id": 14098,
+      "name": "CWG",
+      "slug": "cwg"
+    },
+    {
+      "id": 14099,
+      "name": "NE",
+      "slug": "ne"
+    },
+    {
+      "id": 14100,
+      "name": "NR",
+      "slug": "nr"
+    },
+    {
+      "id": 14101,
+      "name": "CNR",
+      "slug": "cnr"
+    },
+    {
+      "id": 14102,
+      "name": "WHEB",
+      "slug": "wheb"
+    },
+    {
+      "id": 15188,
+      "name": "A-1 Hitch & Trailer Sales, Inc.",
+      "slug": "a-1-hitch-trailer-sales-inc"
+    },
+    {
+      "id": 17547,
+      "name": "Riverside Hitch & Trailer",
+      "slug": "riverside-hitch-trailer"
+    },
+    {
+      "id": 18127,
+      "name": "HITCHCOCK, INC.",
+      "slug": "hitchcock-inc"
+    },
+    {
+      "id": 18297,
+      "name": "MAINE HITCH & TRAILER SALES",
+      "slug": "maine-hitch-trailer-sales"
+    },
+    {
+      "id": 18350,
+      "name": "JOHN WHITE SERVICES",
+      "slug": "john-white-services"
+    },
+    {
+      "id": 18494,
+      "name": "White's Welding & Body Shop",
+      "slug": "white-s-welding-body-shop"
+    },
+    {
+      "id": 18495,
+      "name": "Whitehead Welding and Trailer Sales",
+      "slug": "whitehead-welding-and-trailer-sales"
+    },
+    {
+      "id": 18498,
+      "name": "Wichita Trailer Manufacturing",
+      "slug": "wichita-trailer-manufacturing"
+    },
+    {
+      "id": 19546,
+      "name": "Hitches 'N' Welding",
+      "slug": "hitches-n-welding"
+    },
+    {
+      "id": 19631,
+      "name": "HITCH -N-GO- TRAILERS",
+      "slug": "hitch-n-go-trailers"
+    },
+    {
+      "id": 20498,
+      "name": "HITCH BUDDY",
+      "slug": "hitch-buddy"
+    },
+    {
+      "id": 20577,
+      "name": "Hitch-Hiker",
+      "slug": "hitch-hiker"
+    },
+    {
+      "id": 20816,
+      "name": "White Knuckles Performance Cycles",
+      "slug": "white-knuckles-performance-cycles"
+    },
+    {
+      "id": 21269,
+      "name": "Rail Trailer",
+      "slug": "rail-trailer"
+    },
+    {
+      "id": 22118,
+      "name": "Whites/Keene Mfg. Inc.",
+      "slug": "whites-keene-mfg-inc"
+    },
+    {
+      "id": 22696,
+      "name": "White River Marine Group",
+      "slug": "white-river-marine-group"
+    },
+    {
+      "id": 22942,
+      "name": "Moto Aupa",
+      "slug": "moto-aupa"
+    },
+    {
+      "id": 23319,
+      "name": "White's Auto Sales",
+      "slug": "white-s-auto-sales"
+    },
+    {
+      "id": 23342,
+      "name": "White's Welding & Fabrication",
+      "slug": "white-s-welding-fabrication"
+    },
+    {
+      "id": 23538,
+      "name": "Hitchco, Inc.",
+      "slug": "hitchco-inc"
+    },
+    {
+      "id": 23694,
+      "name": "Whitley Motor Company, Inc.",
+      "slug": "whitley-motor-company-inc"
+    },
+    {
+      "id": 23709,
+      "name": "Architectural Welding & Design",
+      "slug": "architectural-welding-design"
+    },
+    {
+      "id": 25875,
+      "name": "Misphit",
+      "slug": "misphit"
+    },
+    {
+      "id": 26513,
+      "name": "White label - other",
+      "slug": "white-label-other"
+    },
+    {
+      "id": 28420,
+      "name": "White's Welding, LLC",
+      "slug": "white-s-welding-llc"
+    },
+    {
+      "id": 29272,
+      "name": "HITCH HOTELS",
+      "slug": "hitch-hotels"
+    },
+    {
+      "id": 30210,
+      "name": "WHITEY FABRICATION",
+      "slug": "whitey-fabrication"
+    },
+    {
+      "id": 30511,
+      "name": "Hit",
+      "slug": "hit"
+    },
+    {
+      "id": 30609,
+      "name": "Hitch King",
+      "slug": "hitch-king"
+    },
+    {
+      "id": 30976,
+      "name": "29BH",
+      "slug": "29bh"
+    },
+    {
+      "id": 30977,
+      "name": "32BH",
+      "slug": "32bh"
+    },
+    {
+      "id": 30978,
+      "name": "24MRB",
+      "slug": "24mrb"
+    },
+    {
+      "id": 30979,
+      "name": "26FK",
+      "slug": "26fk"
+    },
+    {
+      "id": 30980,
+      "name": "27RK",
+      "slug": "27rk"
+    },
+    {
+      "id": 30981,
+      "name": "27RB",
+      "slug": "27rb"
+    },
+    {
+      "id": 30982,
+      "name": "25MBH",
+      "slug": "25mbh"
+    },
+    {
+      "id": 30983,
+      "name": "29RL",
+      "slug": "29rl"
+    },
+    {
+      "id": 30984,
+      "name": "32RL",
+      "slug": "32rl"
+    },
+    {
+      "id": 30985,
+      "name": "32QBH",
+      "slug": "32qbh"
+    },
+    {
+      "id": 32274,
+      "name": "White Knuckle Fab",
+      "slug": "white-knuckle-fab"
+    },
+    {
+      "id": 33774,
+      "name": "IRON HITCH TRAILERS",
+      "slug": "iron-hitch-trailers"
+    },
+    {
+      "id": 34875,
+      "name": "Tuffshitrailers, LLC",
+      "slug": "tuffshitrailers-llc"
+    },
+    {
+      "id": 34919,
+      "name": "JIGGER",
+      "slug": "jigger"
+    },
+    {
+      "id": 34920,
+      "name": "COCO",
+      "slug": "coco"
+    },
+    {
+      "id": 34921,
+      "name": "ROSSI",
+      "slug": "rossi"
+    },
+    {
+      "id": 34922,
+      "name": "DELIVERY",
+      "slug": "delivery"
+    },
+    {
+      "id": 34923,
+      "name": "YESTERDAY",
+      "slug": "yesterday"
+    },
+    {
+      "id": 34924,
+      "name": "RAVEN",
+      "slug": "raven"
+    },
+    {
+      "id": 34925,
+      "name": "G1",
+      "slug": "g1"
+    },
+    {
+      "id": 34926,
+      "name": "CROSS",
+      "slug": "cross"
+    },
+    {
+      "id": 34927,
+      "name": "F1",
+      "slug": "f1"
+    },
+    {
+      "id": 34928,
+      "name": "H2",
+      "slug": "h2"
+    },
+    {
+      "id": 34929,
+      "name": "WARRIOR",
+      "slug": "warrior"
+    },
+    {
+      "id": 34930,
+      "name": "GTS",
+      "slug": "gts"
+    },
+    {
+      "id": 34931,
+      "name": "GTX",
+      "slug": "gtx"
+    },
+    {
+      "id": 34932,
+      "name": "BOXER",
+      "slug": "boxer"
+    },
+    {
+      "id": 34933,
+      "name": "NEXUS",
+      "slug": "nexus"
+    },
+    {
+      "id": 34934,
+      "name": "VENZA",
+      "slug": "venza"
+    },
+    {
+      "id": 34935,
+      "name": "HUNTER",
+      "slug": "hunter"
+    },
+    {
+      "id": 34936,
+      "name": "TANK",
+      "slug": "tank"
+    },
+    {
+      "id": 34937,
+      "name": "NOVA",
+      "slug": "nova"
+    },
+    {
+      "id": 34938,
+      "name": "EXPLORE",
+      "slug": "explore"
+    },
+    {
+      "id": 34939,
+      "name": "E-G03",
+      "slug": "e-g03"
+    },
+    {
+      "id": 34940,
+      "name": "E-GRACE",
+      "slug": "e-grace"
+    },
+    {
+      "id": 34941,
+      "name": "E-B03",
+      "slug": "e-b03"
+    },
+    {
+      "id": 34942,
+      "name": "E-F9",
+      "slug": "e-f9"
+    },
+    {
+      "id": 34943,
+      "name": "E-SUNNY",
+      "slug": "e-sunny"
+    },
+    {
+      "id": 34944,
+      "name": "E-VENUS",
+      "slug": "e-venus"
+    },
+    {
+      "id": 34945,
+      "name": "E-GODDESS",
+      "slug": "e-goddess"
+    },
+    {
+      "id": 34946,
+      "name": "E-ATHENA",
+      "slug": "e-athena"
+    },
+    {
+      "id": 34947,
+      "name": "E-A9",
+      "slug": "e-a9"
+    },
+    {
+      "id": 34948,
+      "name": "E-RIDER",
+      "slug": "e-rider"
+    },
+    {
+      "id": 34949,
+      "name": "E-CRUISE",
+      "slug": "e-cruise"
+    },
+    {
+      "id": 34950,
+      "name": "E-YACHT",
+      "slug": "e-yacht"
+    },
+    {
+      "id": 34951,
+      "name": "E-BALANCE",
+      "slug": "e-balance"
+    },
+    {
+      "id": 34952,
+      "name": "FLASH",
+      "slug": "flash"
+    },
+    {
+      "id": 34953,
+      "name": "SUNNY",
+      "slug": "sunny"
+    },
+    {
+      "id": 34954,
+      "name": "CLASSIC",
+      "slug": "classic"
+    },
+    {
+      "id": 34955,
+      "name": "RCT",
+      "slug": "rct"
+    },
+    {
+      "id": 34956,
+      "name": "PENTORA",
+      "slug": "pentora"
+    },
+    {
+      "id": 34957,
+      "name": "GTR1",
+      "slug": "gtr1"
+    },
+    {
+      "id": 34958,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 34959,
+      "name": "GT1",
+      "slug": "gt1"
+    },
+    {
+      "id": 34960,
+      "name": "FIGHTER",
+      "slug": "fighter"
+    },
+    {
+      "id": 34961,
+      "name": "X-MAX",
+      "slug": "x-max"
+    },
+    {
+      "id": 34962,
+      "name": "BULL",
+      "slug": "bull"
+    },
+    {
+      "id": 34963,
+      "name": "VECTOR",
+      "slug": "vector"
+    },
+    {
+      "id": 34964,
+      "name": "CRASHER",
+      "slug": "crasher"
+    },
+    {
+      "id": 34965,
+      "name": "MUDSTAR",
+      "slug": "mudstar"
+    },
+    {
+      "id": 34966,
+      "name": "DISCOVERER",
+      "slug": "discoverer"
+    },
+    {
+      "id": 34967,
+      "name": "Z-MAX",
+      "slug": "z-max"
+    },
+    {
+      "id": 34968,
+      "name": "E-G05",
+      "slug": "e-g05"
+    },
+    {
+      "id": 34969,
+      "name": "E-B02",
+      "slug": "e-b02"
+    },
+    {
+      "id": 34970,
+      "name": "E-GOGO",
+      "slug": "e-gogo"
+    },
+    {
+      "id": 34971,
+      "name": "E-H6",
+      "slug": "e-h6"
+    },
+    {
+      "id": 34972,
+      "name": "E-DELIVERY",
+      "slug": "e-delivery"
+    },
+    {
+      "id": 34973,
+      "name": "E-GT1",
+      "slug": "e-gt1"
+    },
+    {
+      "id": 34975,
+      "name": "E-ADVENTURE",
+      "slug": "e-adventure"
+    },
+    {
+      "id": 34976,
+      "name": "E-V11",
+      "slug": "e-v11"
+    },
+    {
+      "id": 34977,
+      "name": "EFSANE",
+      "slug": "efsane"
+    },
+    {
+      "id": 34978,
+      "name": "M16",
+      "slug": "m16"
+    },
+    {
+      "id": 34979,
+      "name": "ROMA",
+      "slug": "roma"
+    },
+    {
+      "id": 34980,
+      "name": "ADVENTURE",
+      "slug": "adventure"
+    },
+    {
+      "id": 34981,
+      "name": "SABER",
+      "slug": "saber"
+    },
+    {
+      "id": 34982,
+      "name": "DRAGON",
+      "slug": "dragon"
+    },
+    {
+      "id": 34983,
+      "name": "MAX",
+      "slug": "max"
+    },
+    {
+      "id": 34984,
+      "name": "TITAN",
+      "slug": "titan"
+    },
+    {
+      "id": 34985,
+      "name": "COUGAR",
+      "slug": "cougar"
+    },
+    {
+      "id": 34986,
+      "name": "RIDER",
+      "slug": "rider"
+    },
+    {
+      "id": 34987,
+      "name": "CRUSER",
+      "slug": "cruser"
+    },
+    {
+      "id": 34988,
+      "name": "E-G02",
+      "slug": "e-g02"
+    },
+    {
+      "id": 34989,
+      "name": "E-G04",
+      "slug": "e-g04"
+    },
+    {
+      "id": 34990,
+      "name": "E-Y6",
+      "slug": "e-y6"
+    },
+    {
+      "id": 34991,
+      "name": "E-GN8",
+      "slug": "e-gn8"
+    },
+    {
+      "id": 34992,
+      "name": "E-EFSANE",
+      "slug": "e-efsane"
+    },
+    {
+      "id": 34993,
+      "name": "E-F8",
+      "slug": "e-f8"
+    },
+    {
+      "id": 34994,
+      "name": "E-JIGGER",
+      "slug": "e-jigger"
+    },
+    {
+      "id": 34995,
+      "name": "E-DEVELERY",
+      "slug": "e-develery"
+    },
+    {
+      "id": 34996,
+      "name": "E-F11",
+      "slug": "e-f11"
+    },
+    {
+      "id": 34997,
+      "name": "E-VERACRUZ",
+      "slug": "e-veracruz"
+    },
+    {
+      "id": 34998,
+      "name": "E-V15",
+      "slug": "e-v15"
+    },
+    {
+      "id": 34999,
+      "name": "DEVELERY",
+      "slug": "develery"
+    },
+    {
+      "id": 35133,
+      "name": "Hitch-Point Trailers",
+      "slug": "hitch-point-trailers"
+    },
+    {
+      "id": 35176,
+      "name": "Hitch and Trailers of Fort Myers",
+      "slug": "hitch-and-trailers-of-fort-myers"
+    },
+    {
+      "id": 35745,
+      "name": "Hitch",
+      "slug": "hitch"
+    },
+    {
+      "id": 36015,
+      "name": "Architecture Steel LLC",
+      "slug": "architecture-steel-llc"
+    },
+    {
+      "id": 37974,
+      "name": "White Mountain",
+      "slug": "white-mountain"
+    },
+    {
+      "id": 38122,
+      "name": "White Rock",
+      "slug": "white-rock"
+    }
+  ]
+}

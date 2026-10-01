@@ -1,0 +1,13 @@
+{
+  "id": 2154,
+  "name": "LONGBOW MOTORCYCLES",
+  "slug": "longbow-motorcycles",
+  "logo": "logos/longbow-motorcycles.svg",
+  "models": [
+    {
+      "id": 5929,
+      "name": "Longbow Motorcycles",
+      "slug": "longbow-motorcycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6944,
+  "name": "GRP FIBERGLASS LIMITED",
+  "slug": "grp-fiberglass-limited",
+  "logo": "logos/grp-fiberglass-limited.svg",
+  "models": [
+    {
+      "id": 18511,
+      "name": "GRP Fiberglass Limited",
+      "slug": "grp-fiberglass-limited"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 13682,
+  "name": "HEO",
+  "slug": "heo",
+  "logo": "logos/heo.svg",
+  "models": [
+    {
+      "id": 11991,
+      "name": "AY540",
+      "slug": "ay540"
+    },
+    {
+      "id": 21959,
+      "name": "PK6800BEV",
+      "slug": "pk6800bev"
+    },
+    {
+      "id": 21960,
+      "name": "PK6601BEV",
+      "slug": "pk6601bev"
+    },
+    {
+      "id": 36518,
+      "name": "trail HErO 1",
+      "slug": "trail-hero-1"
+    },
+    {
+      "id": 36519,
+      "name": "trail HErO 2",
+      "slug": "trail-hero-2"
+    },
+    {
+      "id": 36520,
+      "name": "trail HErO 3",
+      "slug": "trail-hero-3"
+    },
+    {
+      "id": 36521,
+      "name": "trail HErO 4",
+      "slug": "trail-hero-4"
+    }
+  ]
+}

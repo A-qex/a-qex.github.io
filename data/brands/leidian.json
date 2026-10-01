@@ -1,0 +1,18 @@
+{
+  "id": 13596,
+  "name": "LEIDIAN",
+  "slug": "leidian",
+  "logo": "logos/leidian.svg",
+  "models": [
+    {
+      "id": 36172,
+      "name": "LS250",
+      "slug": "ls250"
+    },
+    {
+      "id": 36173,
+      "name": "THUNDER 250",
+      "slug": "thunder-250"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7689,
+  "name": "G & B MANUFACTURING",
+  "slug": "g-b-manufacturing",
+  "logo": "logos/g-b-manufacturing.svg",
+  "models": [
+    {
+      "id": 20686,
+      "name": "G & B Manufacturing Trailer",
+      "slug": "g-b-manufacturing-trailer"
+    }
+  ]
+}

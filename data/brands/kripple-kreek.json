@@ -1,0 +1,13 @@
+{
+  "id": 1930,
+  "name": "KRIPPLE KREEK",
+  "slug": "kripple-kreek",
+  "logo": "logos/kripple-kreek.svg",
+  "models": [
+    {
+      "id": 5462,
+      "name": "Kripple Kreek",
+      "slug": "kripple-kreek"
+    }
+  ]
+}

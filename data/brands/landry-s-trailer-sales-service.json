@@ -1,0 +1,13 @@
+{
+  "id": 5547,
+  "name": "LANDRY'S TRAILER SALES & SERVICE",
+  "slug": "landry-s-trailer-sales-service",
+  "logo": "logos/landry-s-trailer-sales-service.svg",
+  "models": [
+    {
+      "id": 14316,
+      "name": "Landry's Trailer Sales & Service",
+      "slug": "landry-s-trailer-sales-service"
+    }
+  ]
+}

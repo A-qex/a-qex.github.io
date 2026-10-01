@@ -1,0 +1,13 @@
+{
+  "id": 7612,
+  "name": "FIREDANCER MANUFACTURING INC",
+  "slug": "firedancer-manufacturing-inc",
+  "logo": "logos/firedancer-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 20552,
+      "name": "Firedancer Manufacturing Inc Trailer",
+      "slug": "firedancer-manufacturing-inc-trailer"
+    }
+  ]
+}

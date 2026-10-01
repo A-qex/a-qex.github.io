@@ -1,0 +1,13 @@
+{
+  "id": 2519,
+  "name": "MOBILE BARRIERS",
+  "slug": "mobile-barriers",
+  "logo": "logos/mobile-barriers.svg",
+  "models": [
+    {
+      "id": 6336,
+      "name": "Mobile Barriers LLC",
+      "slug": "mobile-barriers-llc"
+    }
+  ]
+}

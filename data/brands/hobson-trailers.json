@@ -1,0 +1,13 @@
+{
+  "id": 2768,
+  "name": "HOBSON TRAILERS",
+  "slug": "hobson-trailers",
+  "logo": "logos/hobson-trailers.svg",
+  "models": [
+    {
+      "id": 6694,
+      "name": "Hobson Trailers",
+      "slug": "hobson-trailers"
+    }
+  ]
+}

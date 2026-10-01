@@ -1,0 +1,13 @@
+{
+  "id": 1149,
+  "name": "FORREST CITY MANUFACTURING",
+  "slug": "forrest-city-manufacturing",
+  "logo": "logos/forrest-city-manufacturing.svg",
+  "models": [
+    {
+      "id": 4456,
+      "name": "Forrest City Manufacturing",
+      "slug": "forrest-city-manufacturing"
+    }
+  ]
+}

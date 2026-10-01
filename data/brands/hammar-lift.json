@@ -1,0 +1,13 @@
+{
+  "id": 4142,
+  "name": "HAMMAR LIFT",
+  "slug": "hammar-lift",
+  "logo": "logos/hammar-lift.svg",
+  "models": [
+    {
+      "id": 8890,
+      "name": "Hammar Lift",
+      "slug": "hammar-lift"
+    }
+  ]
+}

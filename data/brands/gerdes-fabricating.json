@@ -1,0 +1,13 @@
+{
+  "id": 3162,
+  "name": "GERDES FABRICATING",
+  "slug": "gerdes-fabricating",
+  "logo": "logos/gerdes-fabricating.svg",
+  "models": [
+    {
+      "id": 7263,
+      "name": "Gerdes Fabricating",
+      "slug": "gerdes-fabricating"
+    }
+  ]
+}

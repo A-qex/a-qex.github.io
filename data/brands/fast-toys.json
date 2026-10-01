@@ -1,0 +1,13 @@
+{
+  "id": 9075,
+  "name": "FAST TOYS",
+  "slug": "fast-toys",
+  "logo": "logos/fast-toys.svg",
+  "models": [
+    {
+      "id": 23304,
+      "name": "Fast Toys",
+      "slug": "fast-toys"
+    }
+  ]
+}

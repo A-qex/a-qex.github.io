@@ -1,0 +1,38 @@
+{
+  "id": 6840,
+  "name": "GENESIS SUPREME RV, INC",
+  "slug": "genesis-supreme-rv-inc",
+  "logo": "logos/genesis-supreme-rv-inc.svg",
+  "models": [
+    {
+      "id": 18326,
+      "name": "Genesis Supreme",
+      "slug": "genesis-supreme"
+    },
+    {
+      "id": 18327,
+      "name": "Envy",
+      "slug": "envy"
+    },
+    {
+      "id": 18328,
+      "name": "Vortex",
+      "slug": "vortex"
+    },
+    {
+      "id": 18329,
+      "name": "Supreme",
+      "slug": "supreme"
+    },
+    {
+      "id": 18330,
+      "name": "Genesis",
+      "slug": "genesis"
+    },
+    {
+      "id": 18331,
+      "name": "Tahoe",
+      "slug": "tahoe"
+    }
+  ]
+}

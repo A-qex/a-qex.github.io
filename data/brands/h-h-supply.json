@@ -1,0 +1,13 @@
+{
+  "id": 2157,
+  "name": "H & H SUPPLY",
+  "slug": "h-h-supply",
+  "logo": "logos/h-h-supply.svg",
+  "models": [
+    {
+      "id": 5932,
+      "name": "H & H Supply",
+      "slug": "h-h-supply"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14225,
+  "name": "IRON PEAK",
+  "slug": "iron-peak",
+  "logo": "logos/iron-peak.svg",
+  "models": [
+    {
+      "id": 38533,
+      "name": "Iron Peak",
+      "slug": "iron-peak"
+    }
+  ]
+}

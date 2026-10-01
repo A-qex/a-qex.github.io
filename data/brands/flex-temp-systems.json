@@ -1,0 +1,13 @@
+{
+  "id": 1058,
+  "name": "FLEX TEMP SYSTEMS",
+  "slug": "flex-temp-systems",
+  "logo": "logos/flex-temp-systems.svg",
+  "models": [
+    {
+      "id": 4342,
+      "name": "Flex Temp Systems",
+      "slug": "flex-temp-systems"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7659,
+  "name": "JARVIS INDUSTRIES",
+  "slug": "jarvis-industries",
+  "logo": "logos/jarvis-industries.svg",
+  "models": [
+    {
+      "id": 20624,
+      "name": "Jarvis Industries Trailer",
+      "slug": "jarvis-industries-trailer"
+    }
+  ]
+}

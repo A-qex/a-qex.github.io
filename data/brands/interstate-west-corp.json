@@ -1,0 +1,13 @@
+{
+  "id": 7701,
+  "name": "INTERSTATE WEST CORP",
+  "slug": "interstate-west-corp",
+  "logo": "logos/interstate-west-corp.svg",
+  "models": [
+    {
+      "id": 20698,
+      "name": "Interstate West Corp",
+      "slug": "interstate-west-corp"
+    }
+  ]
+}

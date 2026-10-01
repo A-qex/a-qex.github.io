@@ -1,0 +1,13 @@
+{
+  "id": 13173,
+  "name": "KK CARTS",
+  "slug": "kk-carts",
+  "logo": "logos/kk-carts.svg",
+  "models": [
+    {
+      "id": 34892,
+      "name": "Edition",
+      "slug": "edition"
+    }
+  ]
+}

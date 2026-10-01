@@ -1,0 +1,13 @@
+{
+  "id": 9907,
+  "name": "LAWMAX",
+  "slug": "lawmax",
+  "logo": "logos/lawmax.svg",
+  "models": [
+    {
+      "id": 25531,
+      "name": "Lawmax",
+      "slug": "lawmax"
+    }
+  ]
+}

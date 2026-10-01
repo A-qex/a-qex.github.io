@@ -1,0 +1,13 @@
+{
+  "id": 7343,
+  "name": "GOLD STAR TRAILER",
+  "slug": "gold-star-trailer",
+  "logo": "logos/gold-star-trailer.svg",
+  "models": [
+    {
+      "id": 35173,
+      "name": "Gold Star Trailer",
+      "slug": "gold-star-trailer"
+    }
+  ]
+}

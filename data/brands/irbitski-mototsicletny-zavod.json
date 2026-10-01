@@ -1,0 +1,13 @@
+{
+  "id": 1981,
+  "name": "IRBITSKI MOTOTSICLETNY ZAVOD",
+  "slug": "irbitski-mototsicletny-zavod",
+  "logo": "logos/irbitski-mototsicletny-zavod.svg",
+  "models": [
+    {
+      "id": 11356,
+      "name": "Tourist, Patrol, & Gear Up",
+      "slug": "tourist-patrol-gear-up"
+    }
+  ]
+}

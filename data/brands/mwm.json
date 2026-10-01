@@ -1,0 +1,13 @@
+{
+  "id": 12438,
+  "name": "MWM",
+  "slug": "mwm",
+  "logo": "logos/mwm.svg",
+  "models": [
+    {
+      "id": 32398,
+      "name": "MWM",
+      "slug": "mwm"
+    }
+  ]
+}

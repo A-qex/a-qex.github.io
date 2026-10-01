@@ -1,0 +1,18 @@
+{
+  "id": 13557,
+  "name": "FUSION",
+  "slug": "fusion",
+  "logo": "logos/fusion.svg",
+  "models": [
+    {
+      "id": 23751,
+      "name": "Fusion Production System Inc.",
+      "slug": "fusion-production-system-inc"
+    },
+    {
+      "id": 36089,
+      "name": "Fusion",
+      "slug": "fusion"
+    }
+  ]
+}

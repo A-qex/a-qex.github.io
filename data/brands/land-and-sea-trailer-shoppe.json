@@ -1,0 +1,13 @@
+{
+  "id": 2115,
+  "name": "LAND AND SEA TRAILER SHOPPE",
+  "slug": "land-and-sea-trailer-shoppe",
+  "logo": "logos/land-and-sea-trailer-shoppe.svg",
+  "models": [
+    {
+      "id": 5884,
+      "name": "Land and Sea Trailer Shoppe",
+      "slug": "land-and-sea-trailer-shoppe"
+    }
+  ]
+}

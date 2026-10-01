@@ -1,0 +1,18 @@
+{
+  "id": 4144,
+  "name": "HANSON",
+  "slug": "hanson",
+  "logo": "logos/hanson.svg",
+  "models": [
+    {
+      "id": 8892,
+      "name": "Hanson",
+      "slug": "hanson"
+    },
+    {
+      "id": 20985,
+      "name": "Dave Hanson Trailers, Inc",
+      "slug": "dave-hanson-trailers-inc"
+    }
+  ]
+}

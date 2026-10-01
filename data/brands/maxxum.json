@@ -1,0 +1,13 @@
+{
+  "id": 2228,
+  "name": "MAXXUM",
+  "slug": "maxxum",
+  "logo": "logos/maxxum.svg",
+  "models": [
+    {
+      "id": 6021,
+      "name": "Maxxum, LLC",
+      "slug": "maxxum-llc"
+    }
+  ]
+}

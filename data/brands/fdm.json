@@ -1,0 +1,13 @@
+{
+  "id": 4966,
+  "name": "FDM",
+  "slug": "fdm",
+  "logo": "logos/fdm.svg",
+  "models": [
+    {
+      "id": 12127,
+      "name": "FDM",
+      "slug": "fdm"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1695,
+  "name": "INNOVATIVE BIKER",
+  "slug": "innovative-biker",
+  "logo": "logos/innovative-biker.svg",
+  "models": [
+    {
+      "id": 6015,
+      "name": "Innovative Biker",
+      "slug": "innovative-biker"
+    }
+  ]
+}

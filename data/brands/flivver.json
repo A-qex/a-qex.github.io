@@ -1,0 +1,13 @@
+{
+  "id": 12602,
+  "name": "FLIVVER",
+  "slug": "flivver",
+  "logo": "logos/flivver.svg",
+  "models": [
+    {
+      "id": 33098,
+      "name": "Flivver",
+      "slug": "flivver"
+    }
+  ]
+}

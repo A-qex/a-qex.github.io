@@ -1,0 +1,13 @@
+{
+  "id": 6697,
+  "name": "HOG HAULER INC",
+  "slug": "hog-hauler-inc",
+  "logo": "logos/hog-hauler-inc.svg",
+  "models": [
+    {
+      "id": 18104,
+      "name": "HOG HAULER INC",
+      "slug": "hog-hauler-inc"
+    }
+  ]
+}

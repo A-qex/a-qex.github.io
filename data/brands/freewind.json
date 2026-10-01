@@ -1,0 +1,18 @@
+{
+  "id": 13929,
+  "name": "FREEWIND",
+  "slug": "freewind",
+  "logo": "logos/freewind.svg",
+  "models": [
+    {
+      "id": 37331,
+      "name": "Zephyr S4",
+      "slug": "zephyr-s4"
+    },
+    {
+      "id": 37332,
+      "name": "Zephyr S6",
+      "slug": "zephyr-s6"
+    }
+  ]
+}

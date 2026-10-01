@@ -1,0 +1,13 @@
+{
+  "id": 4963,
+  "name": "FRUEHUAF",
+  "slug": "fruehuaf",
+  "logo": "logos/fruehuaf.svg",
+  "models": [
+    {
+      "id": 12125,
+      "name": "Fruehuaf",
+      "slug": "fruehuaf"
+    }
+  ]
+}

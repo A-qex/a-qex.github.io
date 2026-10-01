@@ -1,0 +1,13 @@
+{
+  "id": 12429,
+  "name": "JCCWE",
+  "slug": "jccwe",
+  "logo": "logos/jccwe.svg",
+  "models": [
+    {
+      "id": 32387,
+      "name": "JCCWE",
+      "slug": "jccwe"
+    }
+  ]
+}

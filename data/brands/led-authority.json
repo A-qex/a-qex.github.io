@@ -1,0 +1,13 @@
+{
+  "id": 2331,
+  "name": "LED AUTHORITY",
+  "slug": "led-authority",
+  "logo": "logos/led-authority.svg",
+  "models": [
+    {
+      "id": 6097,
+      "name": "LED Authority",
+      "slug": "led-authority"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5079,
+  "name": "MARKSMAN MANUFACTURER",
+  "slug": "marksman-manufacturer",
+  "logo": "logos/marksman-manufacturer.svg",
+  "models": [
+    {
+      "id": 12551,
+      "name": "Marksman Manufacturer",
+      "slug": "marksman-manufacturer"
+    }
+  ]
+}

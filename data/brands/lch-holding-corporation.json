@@ -1,0 +1,13 @@
+{
+  "id": 8669,
+  "name": "LCH HOLDING CORPORATION",
+  "slug": "lch-holding-corporation",
+  "logo": "logos/lch-holding-corporation.svg",
+  "models": [
+    {
+      "id": 22721,
+      "name": "LCH Holding Corporation",
+      "slug": "lch-holding-corporation"
+    }
+  ]
+}

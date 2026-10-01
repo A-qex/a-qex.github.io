@@ -1,0 +1,33 @@
+{
+  "id": 12872,
+  "name": "HT TRAILERS",
+  "slug": "ht-trailers",
+  "logo": "logos/ht-trailers.svg",
+  "models": [
+    {
+      "id": 5373,
+      "name": "Knight Trailers",
+      "slug": "knight-trailers"
+    },
+    {
+      "id": 18540,
+      "name": "ULTRA-LIGHT TRAILERS, L.L.C.",
+      "slug": "ultra-light-trailers-l-l-c"
+    },
+    {
+      "id": 19560,
+      "name": "Tote'em Trailright Trailers",
+      "slug": "tote-em-trailright-trailers"
+    },
+    {
+      "id": 33843,
+      "name": "HT Trailers",
+      "slug": "ht-trailers"
+    },
+    {
+      "id": 37238,
+      "name": "WRIGHT TRAILERS INC",
+      "slug": "wright-trailers-inc"
+    }
+  ]
+}

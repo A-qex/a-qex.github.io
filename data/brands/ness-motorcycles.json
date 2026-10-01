@@ -1,0 +1,13 @@
+{
+  "id": 2840,
+  "name": "NESS MOTORCYCLES",
+  "slug": "ness-motorcycles",
+  "logo": "logos/ness-motorcycles.svg",
+  "models": [
+    {
+      "id": 6784,
+      "name": "Ness Motorcycles",
+      "slug": "ness-motorcycles"
+    }
+  ]
+}

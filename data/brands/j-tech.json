@@ -1,0 +1,13 @@
+{
+  "id": 13811,
+  "name": "J-TECH",
+  "slug": "j-tech",
+  "logo": "logos/j-tech.svg",
+  "models": [
+    {
+      "id": 36996,
+      "name": "J-Tech",
+      "slug": "j-tech"
+    }
+  ]
+}

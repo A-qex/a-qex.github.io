@@ -1,0 +1,13 @@
+{
+  "id": 8092,
+  "name": "KRYSTAL KOACH, INC",
+  "slug": "krystal-koach-inc",
+  "logo": "logos/krystal-koach-inc.svg",
+  "models": [
+    {
+      "id": 21619,
+      "name": "Krystal Koach Bus",
+      "slug": "krystal-koach-bus"
+    }
+  ]
+}

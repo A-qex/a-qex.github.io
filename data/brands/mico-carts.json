@@ -1,0 +1,13 @@
+{
+  "id": 13133,
+  "name": "MICO CARTS",
+  "slug": "mico-carts",
+  "logo": "logos/mico-carts.svg",
+  "models": [
+    {
+      "id": 34808,
+      "name": "B+1",
+      "slug": "b-1"
+    }
+  ]
+}

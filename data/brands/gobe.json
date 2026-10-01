@@ -1,0 +1,13 @@
+{
+  "id": 10476,
+  "name": "GOBE",
+  "slug": "gobe",
+  "logo": "logos/gobe.svg",
+  "models": [
+    {
+      "id": 27590,
+      "name": "GoBE",
+      "slug": "gobe"
+    }
+  ]
+}

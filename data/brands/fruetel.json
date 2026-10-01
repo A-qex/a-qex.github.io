@@ -1,0 +1,13 @@
+{
+  "id": 5749,
+  "name": "FRUETEL",
+  "slug": "fruetel",
+  "logo": "logos/fruetel.svg",
+  "models": [
+    {
+      "id": 14998,
+      "name": "Fruetel Trailers",
+      "slug": "fruetel-trailers"
+    }
+  ]
+}

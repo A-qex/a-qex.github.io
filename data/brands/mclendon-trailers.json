@@ -1,0 +1,13 @@
+{
+  "id": 2237,
+  "name": "MCLENDON TRAILERS",
+  "slug": "mclendon-trailers",
+  "logo": "logos/mclendon-trailers.svg",
+  "models": [
+    {
+      "id": 6030,
+      "name": "Mclendon Trailers",
+      "slug": "mclendon-trailers"
+    }
+  ]
+}

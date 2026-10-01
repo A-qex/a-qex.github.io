@@ -1,0 +1,13 @@
+{
+  "id": 9095,
+  "name": "LONDON BRIDGE WELDING",
+  "slug": "london-bridge-welding",
+  "logo": "logos/london-bridge-welding.svg",
+  "models": [
+    {
+      "id": 23328,
+      "name": "London Bridge Welding",
+      "slug": "london-bridge-welding"
+    }
+  ]
+}

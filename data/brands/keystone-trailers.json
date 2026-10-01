@@ -1,0 +1,13 @@
+{
+  "id": 2082,
+  "name": "KEYSTONE TRAILERS",
+  "slug": "keystone-trailers",
+  "logo": "logos/keystone-trailers.svg",
+  "models": [
+    {
+      "id": 5841,
+      "name": "Keystone Trailers Inc.",
+      "slug": "keystone-trailers-inc"
+    }
+  ]
+}

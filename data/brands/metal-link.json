@@ -1,0 +1,13 @@
+{
+  "id": 9526,
+  "name": "METAL-LINK",
+  "slug": "metal-link",
+  "logo": "logos/metal-link.svg",
+  "models": [
+    {
+      "id": 23808,
+      "name": "Metal-Link",
+      "slug": "metal-link"
+    }
+  ]
+}

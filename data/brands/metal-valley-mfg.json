@@ -1,0 +1,13 @@
+{
+  "id": 12575,
+  "name": "METAL VALLEY MFG",
+  "slug": "metal-valley-mfg",
+  "logo": "logos/metal-valley-mfg.svg",
+  "models": [
+    {
+      "id": 33000,
+      "name": "Metal Valley MFG",
+      "slug": "metal-valley-mfg"
+    }
+  ]
+}

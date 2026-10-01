@@ -186,8 +186,13 @@
     },
     {
       "id": 38535,
-      "name": "Qiaoge, Orion, Zenlo",
-      "slug": "qiaoge-orion-zenlo"
+      "name": "Qiaoge, Orion",
+      "slug": "qiaoge-orion"
+    },
+    {
+      "id": 38561,
+      "name": "JY200T",
+      "slug": "jy200t"
     }
   ]
 }

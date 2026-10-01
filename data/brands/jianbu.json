@@ -1,0 +1,68 @@
+{
+  "id": 11718,
+  "name": "JIANBU",
+  "slug": "jianbu",
+  "logo": "logos/jianbu.svg",
+  "models": [
+    {
+      "id": 30301,
+      "name": "JB",
+      "slug": "jb"
+    },
+    {
+      "id": 30302,
+      "name": "MJ",
+      "slug": "mj"
+    },
+    {
+      "id": 30303,
+      "name": "XL",
+      "slug": "xl"
+    },
+    {
+      "id": 30304,
+      "name": "SY",
+      "slug": "sy"
+    },
+    {
+      "id": 30305,
+      "name": "FJ",
+      "slug": "fj"
+    },
+    {
+      "id": 30306,
+      "name": "LJ",
+      "slug": "lj"
+    },
+    {
+      "id": 30307,
+      "name": "CY",
+      "slug": "cy"
+    },
+    {
+      "id": 30308,
+      "name": "QS",
+      "slug": "qs"
+    },
+    {
+      "id": 30309,
+      "name": "XH",
+      "slug": "xh"
+    },
+    {
+      "id": 30310,
+      "name": "LY",
+      "slug": "ly"
+    },
+    {
+      "id": 30311,
+      "name": "DY",
+      "slug": "dy"
+    },
+    {
+      "id": 30312,
+      "name": "A3",
+      "slug": "a3"
+    }
+  ]
+}

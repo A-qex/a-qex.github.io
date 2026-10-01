@@ -1,0 +1,13 @@
+{
+  "id": 8695,
+  "name": "FRALA'S TRAILERS",
+  "slug": "frala-s-trailers",
+  "logo": "logos/frala-s-trailers.svg",
+  "models": [
+    {
+      "id": 22753,
+      "name": "Frala's Trailers",
+      "slug": "frala-s-trailers"
+    }
+  ]
+}

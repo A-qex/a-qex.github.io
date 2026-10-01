@@ -1,0 +1,13 @@
+{
+  "id": 2217,
+  "name": "GORILLA BUILT ENTERPRISES",
+  "slug": "gorilla-built-enterprises",
+  "logo": "logos/gorilla-built-enterprises.svg",
+  "models": [
+    {
+      "id": 6005,
+      "name": "Gorilla Built Enterprises",
+      "slug": "gorilla-built-enterprises"
+    }
+  ]
+}

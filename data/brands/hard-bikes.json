@@ -1,0 +1,13 @@
+{
+  "id": 2190,
+  "name": "HARD BIKES",
+  "slug": "hard-bikes",
+  "logo": "logos/hard-bikes.svg",
+  "models": [
+    {
+      "id": 5978,
+      "name": "Hard Bikes",
+      "slug": "hard-bikes"
+    }
+  ]
+}

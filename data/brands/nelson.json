@@ -1,0 +1,48 @@
+{
+  "id": 4289,
+  "name": "NELSON",
+  "slug": "nelson",
+  "logo": "logos/nelson.svg",
+  "models": [
+    {
+      "id": 9079,
+      "name": "Nelson",
+      "slug": "nelson"
+    },
+    {
+      "id": 21538,
+      "name": "Nelson Manufacturing Company",
+      "slug": "nelson-manufacturing-company"
+    },
+    {
+      "id": 22494,
+      "name": "Nelson Welding",
+      "slug": "nelson-welding"
+    },
+    {
+      "id": 26514,
+      "name": "Nelson Industries, Inc.",
+      "slug": "nelson-industries-inc"
+    },
+    {
+      "id": 35800,
+      "name": "XploreRV",
+      "slug": "xplorerv"
+    },
+    {
+      "id": 35801,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 35802,
+      "name": "Outback",
+      "slug": "outback"
+    },
+    {
+      "id": 37488,
+      "name": "NELSON RUIZ TRAILERS",
+      "slug": "nelson-ruiz-trailers"
+    }
+  ]
+}

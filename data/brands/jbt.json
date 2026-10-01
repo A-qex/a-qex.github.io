@@ -1,0 +1,18 @@
+{
+  "id": 9765,
+  "name": "JBT",
+  "slug": "jbt",
+  "logo": "logos/jbt.svg",
+  "models": [
+    {
+      "id": 25005,
+      "name": "School Bus",
+      "slug": "school-bus"
+    },
+    {
+      "id": 32399,
+      "name": "JBT",
+      "slug": "jbt"
+    }
+  ]
+}

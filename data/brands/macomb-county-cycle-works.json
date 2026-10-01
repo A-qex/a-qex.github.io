@@ -1,0 +1,13 @@
+{
+  "id": 8394,
+  "name": "MACOMB COUNTY CYCLE WORKS",
+  "slug": "macomb-county-cycle-works",
+  "logo": "logos/macomb-county-cycle-works.svg",
+  "models": [
+    {
+      "id": 22278,
+      "name": "Macomb County Cycle Works",
+      "slug": "macomb-county-cycle-works"
+    }
+  ]
+}

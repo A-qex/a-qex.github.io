@@ -1,0 +1,13 @@
+{
+  "id": 8053,
+  "name": "JLR TRAILERS & WELDING INC",
+  "slug": "jlr-trailers-welding-inc",
+  "logo": "logos/jlr-trailers-welding-inc.svg",
+  "models": [
+    {
+      "id": 21509,
+      "name": "JLR Trailers & Welding Inc",
+      "slug": "jlr-trailers-welding-inc"
+    }
+  ]
+}

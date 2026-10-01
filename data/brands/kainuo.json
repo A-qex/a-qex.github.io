@@ -1,0 +1,23 @@
+{
+  "id": 5833,
+  "name": "KAINUO",
+  "slug": "kainuo",
+  "logo": "logos/kainuo.svg",
+  "models": [
+    {
+      "id": 15237,
+      "name": "YB",
+      "slug": "yb"
+    },
+    {
+      "id": 15238,
+      "name": "BD",
+      "slug": "bd"
+    },
+    {
+      "id": 15239,
+      "name": "JH",
+      "slug": "jh"
+    }
+  ]
+}

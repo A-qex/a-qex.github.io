@@ -1,0 +1,13 @@
+{
+  "id": 2354,
+  "name": "MERTZ MANUFACTURING",
+  "slug": "mertz-manufacturing",
+  "logo": "logos/mertz-manufacturing.svg",
+  "models": [
+    {
+      "id": 6130,
+      "name": "Mertz Manufacturing, LLC",
+      "slug": "mertz-manufacturing-llc"
+    }
+  ]
+}

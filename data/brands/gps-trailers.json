@@ -1,0 +1,13 @@
+{
+  "id": 9913,
+  "name": "GPS TRAILERS",
+  "slug": "gps-trailers",
+  "logo": "logos/gps-trailers.svg",
+  "models": [
+    {
+      "id": 25537,
+      "name": "GPS Trailers",
+      "slug": "gps-trailers"
+    }
+  ]
+}

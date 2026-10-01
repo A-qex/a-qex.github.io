@@ -1,0 +1,68 @@
+{
+  "id": 4669,
+  "name": "GENZE",
+  "slug": "genze",
+  "logo": "logos/genze.svg",
+  "models": [
+    {
+      "id": 9923,
+      "name": "2.0",
+      "slug": "2-0"
+    },
+    {
+      "id": 21523,
+      "name": "Tuner",
+      "slug": "tuner"
+    },
+    {
+      "id": 21524,
+      "name": "Premium",
+      "slug": "premium"
+    },
+    {
+      "id": 21525,
+      "name": "Enterprise 1",
+      "slug": "enterprise-1"
+    },
+    {
+      "id": 21526,
+      "name": "Enterprise 2",
+      "slug": "enterprise-2"
+    },
+    {
+      "id": 21527,
+      "name": "Euro 3",
+      "slug": "euro-3"
+    },
+    {
+      "id": 21528,
+      "name": "Euro 4",
+      "slug": "euro-4"
+    },
+    {
+      "id": 21529,
+      "name": "Enterprise Mexico",
+      "slug": "enterprise-mexico"
+    },
+    {
+      "id": 21530,
+      "name": "FMVSS",
+      "slug": "fmvss"
+    },
+    {
+      "id": 21531,
+      "name": "EU3",
+      "slug": "eu3"
+    },
+    {
+      "id": 21532,
+      "name": "EU4",
+      "slug": "eu4"
+    },
+    {
+      "id": 21533,
+      "name": "Other",
+      "slug": "other"
+    }
+  ]
+}

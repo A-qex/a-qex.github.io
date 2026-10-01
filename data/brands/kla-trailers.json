@@ -1,0 +1,13 @@
+{
+  "id": 8190,
+  "name": "KLA TRAILERS",
+  "slug": "kla-trailers",
+  "logo": "logos/kla-trailers.svg",
+  "models": [
+    {
+      "id": 21842,
+      "name": "KLA TRAILERS",
+      "slug": "kla-trailers"
+    }
+  ]
+}

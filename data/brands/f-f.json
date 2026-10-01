@@ -1,0 +1,18 @@
+{
+  "id": 12840,
+  "name": "F&F",
+  "slug": "f-f",
+  "logo": "logos/f-f.svg",
+  "models": [
+    {
+      "id": 33771,
+      "name": "F&F",
+      "slug": "f-f"
+    },
+    {
+      "id": 33772,
+      "name": "F&FHD",
+      "slug": "f-fhd"
+    }
+  ]
+}

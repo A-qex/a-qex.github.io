@@ -1,0 +1,13 @@
+{
+  "id": 7585,
+  "name": "KOPAVI TRIKES INC",
+  "slug": "kopavi-trikes-inc",
+  "logo": "logos/kopavi-trikes-inc.svg",
+  "models": [
+    {
+      "id": 20526,
+      "name": "Kopavi Trikes Inc",
+      "slug": "kopavi-trikes-inc"
+    }
+  ]
+}

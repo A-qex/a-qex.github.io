@@ -1,0 +1,168 @@
+{
+  "id": 601,
+  "name": "KTMMEX",
+  "slug": "ktmmex",
+  "logo": "logos/ktmmex.svg",
+  "models": [
+    {
+      "id": 3579,
+      "name": "Urban",
+      "slug": "urban"
+    },
+    {
+      "id": 3580,
+      "name": "Econo",
+      "slug": "econo"
+    },
+    {
+      "id": 3581,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 3582,
+      "name": "Sporty",
+      "slug": "sporty"
+    },
+    {
+      "id": 3583,
+      "name": "Customs",
+      "slug": "customs"
+    },
+    {
+      "id": 3584,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 3585,
+      "name": "Mudder",
+      "slug": "mudder"
+    },
+    {
+      "id": 3586,
+      "name": "Racer",
+      "slug": "racer"
+    },
+    {
+      "id": 3587,
+      "name": "Scout",
+      "slug": "scout"
+    },
+    {
+      "id": 3588,
+      "name": "Trail",
+      "slug": "trail"
+    },
+    {
+      "id": 3589,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 3590,
+      "name": "Vision",
+      "slug": "vision"
+    },
+    {
+      "id": 3591,
+      "name": "Dune Rat",
+      "slug": "dune-rat"
+    },
+    {
+      "id": 3592,
+      "name": "Courier",
+      "slug": "courier"
+    },
+    {
+      "id": 3593,
+      "name": "Rover",
+      "slug": "rover"
+    },
+    {
+      "id": 3594,
+      "name": "Sunny",
+      "slug": "sunny"
+    },
+    {
+      "id": 3596,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 3609,
+      "name": "Viaggio",
+      "slug": "viaggio"
+    },
+    {
+      "id": 3610,
+      "name": "TTR",
+      "slug": "ttr"
+    },
+    {
+      "id": 3611,
+      "name": "TTX",
+      "slug": "ttx"
+    },
+    {
+      "id": 3612,
+      "name": "Utilitrax",
+      "slug": "utilitrax"
+    },
+    {
+      "id": 3613,
+      "name": "Lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 3614,
+      "name": "Storm",
+      "slug": "storm"
+    },
+    {
+      "id": 3615,
+      "name": "U",
+      "slug": "u"
+    },
+    {
+      "id": 3619,
+      "name": "R2",
+      "slug": "r2"
+    },
+    {
+      "id": 3620,
+      "name": "R3",
+      "slug": "r3"
+    },
+    {
+      "id": 3621,
+      "name": "Khaos",
+      "slug": "khaos"
+    },
+    {
+      "id": 3622,
+      "name": "E",
+      "slug": "e"
+    },
+    {
+      "id": 3630,
+      "name": "Redcat MPX",
+      "slug": "redcat-mpx"
+    },
+    {
+      "id": 3631,
+      "name": "E85",
+      "slug": "e85"
+    },
+    {
+      "id": 3632,
+      "name": "PG",
+      "slug": "pg"
+    },
+    {
+      "id": 3633,
+      "name": "Dazon GC",
+      "slug": "dazon-gc"
+    }
+  ]
+}

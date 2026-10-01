@@ -1,0 +1,13 @@
+{
+  "id": 5725,
+  "name": "HOEDEBECK",
+  "slug": "hoedebeck",
+  "logo": "logos/hoedebeck.svg",
+  "models": [
+    {
+      "id": 14951,
+      "name": "Hoedebeck Brothers Trailer",
+      "slug": "hoedebeck-brothers-trailer"
+    }
+  ]
+}

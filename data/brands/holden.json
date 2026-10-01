@@ -1,0 +1,28 @@
+{
+  "id": 470,
+  "name": "HOLDEN",
+  "slug": "holden",
+  "logo": "logos/holden.svg",
+  "models": [
+    {
+      "id": 1839,
+      "name": "Volt",
+      "slug": "volt"
+    },
+    {
+      "id": 15801,
+      "name": "Equinox",
+      "slug": "equinox"
+    },
+    {
+      "id": 19840,
+      "name": "Holden Trailers",
+      "slug": "holden-trailers"
+    },
+    {
+      "id": 25067,
+      "name": "Acadia",
+      "slug": "acadia"
+    }
+  ]
+}

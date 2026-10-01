@@ -1,0 +1,23 @@
+{
+  "id": 5737,
+  "name": "INTERMOUNTAIN",
+  "slug": "intermountain",
+  "logo": "logos/intermountain.svg",
+  "models": [
+    {
+      "id": 5298,
+      "name": "Intermountain Truck Rebuilders, Inc.",
+      "slug": "intermountain-truck-rebuilders-inc"
+    },
+    {
+      "id": 14982,
+      "name": "INTERMOUNTAIN  TRAILER",
+      "slug": "intermountain-trailer"
+    },
+    {
+      "id": 24893,
+      "name": "Intermountain Drilling Supply",
+      "slug": "intermountain-drilling-supply"
+    }
+  ]
+}

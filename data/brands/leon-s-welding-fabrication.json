@@ -1,0 +1,13 @@
+{
+  "id": 2401,
+  "name": "LEON'S WELDING & FABRICATION",
+  "slug": "leon-s-welding-fabrication",
+  "logo": "logos/leon-s-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 6182,
+      "name": "Leon's Welding & Fabrication",
+      "slug": "leon-s-welding-fabrication"
+    }
+  ]
+}

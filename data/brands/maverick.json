@@ -1,0 +1,18 @@
+{
+  "id": 8458,
+  "name": "MAVERICK",
+  "slug": "maverick",
+  "logo": "logos/maverick.svg",
+  "models": [
+    {
+      "id": 22391,
+      "name": "Maverick",
+      "slug": "maverick"
+    },
+    {
+      "id": 37434,
+      "name": "Maverick Trailers USA",
+      "slug": "maverick-trailers-usa"
+    }
+  ]
+}

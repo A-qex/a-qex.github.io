@@ -1,0 +1,13 @@
+{
+  "id": 4528,
+  "name": "GRANITE STATE TRAILERS",
+  "slug": "granite-state-trailers",
+  "logo": "logos/granite-state-trailers.svg",
+  "models": [
+    {
+      "id": 9617,
+      "name": "Granite State Trailers",
+      "slug": "granite-state-trailers"
+    }
+  ]
+}

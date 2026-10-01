@@ -1,0 +1,13 @@
+{
+  "id": 5357,
+  "name": "KC CREATIONS",
+  "slug": "kc-creations",
+  "logo": "logos/kc-creations.svg",
+  "models": [
+    {
+      "id": 27186,
+      "name": "KC Creations",
+      "slug": "kc-creations"
+    }
+  ]
+}

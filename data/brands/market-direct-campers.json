@@ -1,0 +1,13 @@
+{
+  "id": 9713,
+  "name": "MARKET DIRECT CAMPERS",
+  "slug": "market-direct-campers",
+  "logo": "logos/market-direct-campers.svg",
+  "models": [
+    {
+      "id": 24869,
+      "name": "Market Direct Campers",
+      "slug": "market-direct-campers"
+    }
+  ]
+}

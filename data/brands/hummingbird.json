@@ -1,0 +1,78 @@
+{
+  "id": 13197,
+  "name": "HUMMINGBIRD",
+  "slug": "hummingbird",
+  "logo": "logos/hummingbird.svg",
+  "models": [
+    {
+      "id": 34625,
+      "name": "HUMEV20",
+      "slug": "humev20"
+    },
+    {
+      "id": 34626,
+      "name": "HUM8S",
+      "slug": "hum8s"
+    },
+    {
+      "id": 34627,
+      "name": "HB3A-24",
+      "slug": "hb3a-24"
+    },
+    {
+      "id": 35054,
+      "name": "FN-210A, FN-210AS, FN-210AA, FN210AC, FN-210AM",
+      "slug": "fn-210a-fn-210as-fn-210aa-fn210ac-fn-210am"
+    },
+    {
+      "id": 35055,
+      "name": "FN-200S, FN-165SM, FN-200SA, FN200SP, FN-200SC",
+      "slug": "fn-200s-fn-165sm-fn-200sa-fn200sp-fn-200sc"
+    },
+    {
+      "id": 35056,
+      "name": "FN-190DZ, FN-190DM, FN-190DH, FN190DL",
+      "slug": "fn-190dz-fn-190dm-fn-190dh-fn190dl"
+    },
+    {
+      "id": 35059,
+      "name": "FN-190CT, FN-190CS, FN-190WH",
+      "slug": "fn-190ct-fn-190cs-fn-190wh"
+    },
+    {
+      "id": 35064,
+      "name": "FN-200DT",
+      "slug": "fn-200dt"
+    },
+    {
+      "id": 35067,
+      "name": "FN-165HT, FN-165HR, FN-180HT, FN200HT",
+      "slug": "fn-165ht-fn-165hr-fn-180ht-fn200ht"
+    },
+    {
+      "id": 35070,
+      "name": "FN-165TW, FN-400PG, FN-500PG",
+      "slug": "fn-165tw-fn-400pg-fn-500pg"
+    },
+    {
+      "id": 35071,
+      "name": "FN-160TT, FN-200TT, FN-180TT",
+      "slug": "fn-160tt-fn-200tt-fn-180tt"
+    },
+    {
+      "id": 35072,
+      "name": "FLAT",
+      "slug": "flat"
+    },
+    {
+      "id": 35073,
+      "name": "FN-RV1, FN-RV2, FN-RV10",
+      "slug": "fn-rv1-fn-rv2-fn-rv10"
+    },
+    {
+      "id": 35074,
+      "name": "FN-DD, FN-AT, FN-BT, FN-PT, FN-BOX, FNCAR, FN-HTT, FN-MT, FN-FT, FN-FTT, FN-CT",
+      "slug": "fn-dd-fn-at-fn-bt-fn-pt-fn-box-fncar-fn-htt-fn-mt-fn-ft-fn-ftt-fn-ct"
+    }
+  ]
+}

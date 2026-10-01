@@ -1,0 +1,13 @@
+{
+  "id": 11802,
+  "name": "GHEER BUILT",
+  "slug": "gheer-built",
+  "logo": "logos/gheer-built.svg",
+  "models": [
+    {
+      "id": 30500,
+      "name": "GHEER BUILT",
+      "slug": "gheer-built"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1929,
+  "name": "KRIMINAL KUSTOMS",
+  "slug": "kriminal-kustoms",
+  "logo": "logos/kriminal-kustoms.svg",
+  "models": [
+    {
+      "id": 5461,
+      "name": "Kriminal Kustoms",
+      "slug": "kriminal-kustoms"
+    }
+  ]
+}

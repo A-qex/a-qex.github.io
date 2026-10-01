@@ -1,0 +1,83 @@
+{
+  "id": 443,
+  "name": "MASERATI",
+  "slug": "maserati",
+  "logo": "logos/maserati.svg",
+  "models": [
+    {
+      "id": 1699,
+      "name": "Quattroporte",
+      "slug": "quattroporte"
+    },
+    {
+      "id": 1700,
+      "name": "Granturismo",
+      "slug": "granturismo"
+    },
+    {
+      "id": 9746,
+      "name": "Coupe",
+      "slug": "coupe"
+    },
+    {
+      "id": 9747,
+      "name": "Spyder",
+      "slug": "spyder"
+    },
+    {
+      "id": 11445,
+      "name": "Ghibli",
+      "slug": "ghibli"
+    },
+    {
+      "id": 11446,
+      "name": "Levante",
+      "slug": "levante"
+    },
+    {
+      "id": 14622,
+      "name": "Merak",
+      "slug": "merak"
+    },
+    {
+      "id": 14623,
+      "name": "Biturbo",
+      "slug": "biturbo"
+    },
+    {
+      "id": 23167,
+      "name": "TC",
+      "slug": "tc"
+    },
+    {
+      "id": 23168,
+      "name": "430",
+      "slug": "430"
+    },
+    {
+      "id": 23169,
+      "name": "228",
+      "slug": "228"
+    },
+    {
+      "id": 28982,
+      "name": "MC20",
+      "slug": "mc20"
+    },
+    {
+      "id": 30381,
+      "name": "Grecale",
+      "slug": "grecale"
+    },
+    {
+      "id": 31539,
+      "name": "Grancabrio",
+      "slug": "grancabrio"
+    },
+    {
+      "id": 38002,
+      "name": "MCPura",
+      "slug": "mcpura"
+    }
+  ]
+}

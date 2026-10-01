@@ -1,0 +1,13 @@
+{
+  "id": 9446,
+  "name": "LA PALMA AUTO BODY & REPAIR",
+  "slug": "la-palma-auto-body-repair",
+  "logo": "logos/la-palma-auto-body-repair.svg",
+  "models": [
+    {
+      "id": 23708,
+      "name": "La Palma Auto Body & Repair",
+      "slug": "la-palma-auto-body-repair"
+    }
+  ]
+}

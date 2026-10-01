@@ -1,0 +1,13 @@
+{
+  "id": 2208,
+  "name": "LARK UNITED MANUFACTURING",
+  "slug": "lark-united-manufacturing",
+  "logo": "logos/lark-united-manufacturing.svg",
+  "models": [
+    {
+      "id": 5996,
+      "name": "Lark United Manufacturing",
+      "slug": "lark-united-manufacturing"
+    }
+  ]
+}

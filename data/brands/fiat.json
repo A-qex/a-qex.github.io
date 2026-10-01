@@ -1,0 +1,63 @@
+{
+  "id": 492,
+  "name": "FIAT",
+  "slug": "fiat",
+  "logo": "logos/fiat.svg",
+  "models": [
+    {
+      "id": 2037,
+      "name": "500L",
+      "slug": "500l"
+    },
+    {
+      "id": 2055,
+      "name": "500",
+      "slug": "500"
+    },
+    {
+      "id": 3490,
+      "name": "Freemont",
+      "slug": "freemont"
+    },
+    {
+      "id": 10396,
+      "name": "500X",
+      "slug": "500x"
+    },
+    {
+      "id": 11448,
+      "name": "124 Spider",
+      "slug": "124-spider"
+    },
+    {
+      "id": 14603,
+      "name": "Spider 2000",
+      "slug": "spider-2000"
+    },
+    {
+      "id": 14604,
+      "name": "X 1/9",
+      "slug": "x-1-9"
+    },
+    {
+      "id": 14605,
+      "name": "Brava",
+      "slug": "brava"
+    },
+    {
+      "id": 14606,
+      "name": "Strada",
+      "slug": "strada"
+    },
+    {
+      "id": 25128,
+      "name": "Ducato",
+      "slug": "ducato"
+    },
+    {
+      "id": 33815,
+      "name": "500e",
+      "slug": "500e"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9065,
+  "name": "LOGISTICS SUPPORT FACILITY",
+  "slug": "logistics-support-facility",
+  "logo": "logos/logistics-support-facility.svg",
+  "models": [
+    {
+      "id": 23294,
+      "name": "Logistics Support Facility",
+      "slug": "logistics-support-facility"
+    }
+  ]
+}

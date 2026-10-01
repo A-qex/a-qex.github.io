@@ -1,0 +1,13 @@
+{
+  "id": 8927,
+  "name": "IKARUS USA",
+  "slug": "ikarus-usa",
+  "logo": "logos/ikarus-usa.svg",
+  "models": [
+    {
+      "id": 23043,
+      "name": "Ikarus USA Bus",
+      "slug": "ikarus-usa-bus"
+    }
+  ]
+}

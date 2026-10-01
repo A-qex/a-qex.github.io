@@ -1,0 +1,13 @@
+{
+  "id": 1023,
+  "name": "GABILAN WELDING",
+  "slug": "gabilan-welding",
+  "logo": "logos/gabilan-welding.svg",
+  "models": [
+    {
+      "id": 4257,
+      "name": "Enclosed Trailer",
+      "slug": "enclosed-trailer"
+    }
+  ]
+}

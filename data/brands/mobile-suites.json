@@ -1,0 +1,23 @@
+{
+  "id": 12416,
+  "name": "MOBILE SUITES",
+  "slug": "mobile-suites",
+  "logo": "logos/mobile-suites.svg",
+  "models": [
+    {
+      "id": 32366,
+      "name": "Mobile Suites",
+      "slug": "mobile-suites"
+    },
+    {
+      "id": 37538,
+      "name": "39 RKTS",
+      "slug": "39-rkts"
+    },
+    {
+      "id": 37539,
+      "name": "40 FBRL",
+      "slug": "40-fbrl"
+    }
+  ]
+}

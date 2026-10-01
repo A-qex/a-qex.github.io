@@ -1,0 +1,13 @@
+{
+  "id": 5529,
+  "name": "INTERCONTINENTAL TRUCK BODY",
+  "slug": "intercontinental-truck-body",
+  "logo": "logos/intercontinental-truck-body.svg",
+  "models": [
+    {
+      "id": 14300,
+      "name": "Intercontinental Truck Body",
+      "slug": "intercontinental-truck-body"
+    }
+  ]
+}

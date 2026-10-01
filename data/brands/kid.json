@@ -1,0 +1,18 @@
+{
+  "id": 5809,
+  "name": "KID",
+  "slug": "kid",
+  "logo": "logos/kid.svg",
+  "models": [
+    {
+      "id": 15211,
+      "name": "KID MANUFACTURING TRAILER",
+      "slug": "kid-manufacturing-trailer"
+    },
+    {
+      "id": 28259,
+      "name": "KACTUS KID",
+      "slug": "kactus-kid"
+    }
+  ]
+}

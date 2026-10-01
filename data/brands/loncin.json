@@ -1,0 +1,78 @@
+{
+  "id": 1404,
+  "name": "LONCIN",
+  "slug": "loncin",
+  "logo": "logos/loncin.svg",
+  "models": [
+    {
+      "id": 5899,
+      "name": "Loncin",
+      "slug": "loncin"
+    },
+    {
+      "id": 34021,
+      "name": "LX300AU",
+      "slug": "lx300au"
+    },
+    {
+      "id": 34022,
+      "name": "LX500AU",
+      "slug": "lx500au"
+    },
+    {
+      "id": 34023,
+      "name": "LX700AU",
+      "slug": "lx700au"
+    },
+    {
+      "id": 34024,
+      "name": "LX1000AU",
+      "slug": "lx1000au"
+    },
+    {
+      "id": 34025,
+      "name": "LX700U",
+      "slug": "lx700u"
+    },
+    {
+      "id": 34026,
+      "name": "LX1000UU",
+      "slug": "lx1000uu"
+    },
+    {
+      "id": 34027,
+      "name": "LX210DAU",
+      "slug": "lx210dau"
+    },
+    {
+      "id": 34028,
+      "name": "LX300GY",
+      "slug": "lx300gy"
+    },
+    {
+      "id": 35412,
+      "name": "LX500UU",
+      "slug": "lx500uu"
+    },
+    {
+      "id": 35413,
+      "name": "LX500UU-A",
+      "slug": "lx500uu-a"
+    },
+    {
+      "id": 35414,
+      "name": "LX1000AU-B",
+      "slug": "lx1000au-b"
+    },
+    {
+      "id": 35415,
+      "name": "LX1000AU-C",
+      "slug": "lx1000au-c"
+    },
+    {
+      "id": 35416,
+      "name": "LX1000US",
+      "slug": "lx1000us"
+    }
+  ]
+}

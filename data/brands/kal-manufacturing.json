@@ -1,0 +1,13 @@
+{
+  "id": 7867,
+  "name": "KAL MANUFACTURING",
+  "slug": "kal-manufacturing",
+  "logo": "logos/kal-manufacturing.svg",
+  "models": [
+    {
+      "id": 21079,
+      "name": "KAL MANUFACTURING TRAILER",
+      "slug": "kal-manufacturing-trailer"
+    }
+  ]
+}

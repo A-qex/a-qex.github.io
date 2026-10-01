@@ -1,0 +1,13 @@
+{
+  "id": 14038,
+  "name": "GREAT TIMBER TRAILERS",
+  "slug": "great-timber-trailers",
+  "logo": "logos/great-timber-trailers.svg",
+  "models": [
+    {
+      "id": 37654,
+      "name": "Great Timber Trailers",
+      "slug": "great-timber-trailers"
+    }
+  ]
+}

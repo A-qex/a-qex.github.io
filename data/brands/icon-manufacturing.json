@@ -1,0 +1,13 @@
+{
+  "id": 1705,
+  "name": "ICON MANUFACTURING",
+  "slug": "icon-manufacturing",
+  "logo": "logos/icon-manufacturing.svg",
+  "models": [
+    {
+      "id": 5716,
+      "name": "Icon Manufacturing",
+      "slug": "icon-manufacturing"
+    }
+  ]
+}

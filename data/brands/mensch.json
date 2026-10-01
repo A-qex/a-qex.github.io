@@ -1,0 +1,28 @@
+{
+  "id": 9671,
+  "name": "MENSCH",
+  "slug": "mensch",
+  "logo": "logos/mensch.svg",
+  "models": [
+    {
+      "id": 22445,
+      "name": "Mensch Manufacturing Marine Division Inc Trailer",
+      "slug": "mensch-manufacturing-marine-division-inc-trailer"
+    },
+    {
+      "id": 24542,
+      "name": "2VSBK",
+      "slug": "2vsbk"
+    },
+    {
+      "id": 24543,
+      "name": "4VSBK",
+      "slug": "4vsbk"
+    },
+    {
+      "id": 24544,
+      "name": "Custom",
+      "slug": "custom"
+    }
+  ]
+}

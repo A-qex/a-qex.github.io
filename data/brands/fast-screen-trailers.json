@@ -1,0 +1,13 @@
+{
+  "id": 3649,
+  "name": "FAST SCREEN TRAILERS",
+  "slug": "fast-screen-trailers",
+  "logo": "logos/fast-screen-trailers.svg",
+  "models": [
+    {
+      "id": 8035,
+      "name": "Todd's Welding inc Fast Screen",
+      "slug": "todd-s-welding-inc-fast-screen"
+    }
+  ]
+}

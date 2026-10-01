@@ -1,0 +1,13 @@
+{
+  "id": 1641,
+  "name": "HOMETOWN WELDING",
+  "slug": "hometown-welding",
+  "logo": "logos/hometown-welding.svg",
+  "models": [
+    {
+      "id": 5691,
+      "name": "Hometown Welding",
+      "slug": "hometown-welding"
+    }
+  ]
+}

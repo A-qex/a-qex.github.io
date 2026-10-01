@@ -1,0 +1,13 @@
+{
+  "id": 10105,
+  "name": "FRIESEN TRAILERS",
+  "slug": "friesen-trailers",
+  "logo": "logos/friesen-trailers.svg",
+  "models": [
+    {
+      "id": 26086,
+      "name": "Friesen Trailers",
+      "slug": "friesen-trailers"
+    }
+  ]
+}

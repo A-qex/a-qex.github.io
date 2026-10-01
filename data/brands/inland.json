@@ -1,0 +1,33 @@
+{
+  "id": 10027,
+  "name": "INLAND",
+  "slug": "inland",
+  "logo": "logos/inland.svg",
+  "models": [
+    {
+      "id": 5708,
+      "name": "Inland Venture",
+      "slug": "inland-venture"
+    },
+    {
+      "id": 14191,
+      "name": "Inland Empire Trailers",
+      "slug": "inland-empire-trailers"
+    },
+    {
+      "id": 17709,
+      "name": "INLAND EMPIRE CHOPPERS",
+      "slug": "inland-empire-choppers"
+    },
+    {
+      "id": 25896,
+      "name": "INLAND",
+      "slug": "inland"
+    },
+    {
+      "id": 31667,
+      "name": "INLAND",
+      "slug": "inland"
+    }
+  ]
+}

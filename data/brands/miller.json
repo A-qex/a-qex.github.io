@@ -1,0 +1,93 @@
+{
+  "id": 5849,
+  "name": "MILLER",
+  "slug": "miller",
+  "logo": "logos/miller.svg",
+  "models": [
+    {
+      "id": 6031,
+      "name": "McMiller's Chop Shop",
+      "slug": "mcmiller-s-chop-shop"
+    },
+    {
+      "id": 14288,
+      "name": "Miller RV MFG.",
+      "slug": "miller-rv-mfg"
+    },
+    {
+      "id": 15272,
+      "name": "Miller's Welding Trailer",
+      "slug": "miller-s-welding-trailer"
+    },
+    {
+      "id": 21182,
+      "name": "Millertime Mfg., LLC",
+      "slug": "millertime-mfg-llc"
+    },
+    {
+      "id": 21235,
+      "name": "Van Trailer",
+      "slug": "van-trailer"
+    },
+    {
+      "id": 21236,
+      "name": "TOFC Van",
+      "slug": "tofc-van"
+    },
+    {
+      "id": 21237,
+      "name": "Platform",
+      "slug": "platform"
+    },
+    {
+      "id": 21238,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 21239,
+      "name": "Chassis",
+      "slug": "chassis"
+    },
+    {
+      "id": 21240,
+      "name": "Softside",
+      "slug": "softside"
+    },
+    {
+      "id": 21468,
+      "name": "Miller Trailer and Manufacturing Company",
+      "slug": "miller-trailer-and-manufacturing-company"
+    },
+    {
+      "id": 22507,
+      "name": "Miller Manufacturing, LLC",
+      "slug": "miller-manufacturing-llc"
+    },
+    {
+      "id": 22747,
+      "name": "Miller Built Trailers",
+      "slug": "miller-built-trailers"
+    },
+    {
+      "id": 22951,
+      "name": "Wayne A. Miller",
+      "slug": "wayne-a-miller"
+    },
+    {
+      "id": 28778,
+      "name": "MILLER WELDING & FABRICATION INC.",
+      "slug": "miller-welding-fabrication-inc"
+    },
+    {
+      "id": 30323,
+      "name": "Miller Trailers",
+      "slug": "miller-trailers"
+    },
+    {
+      "id": 31484,
+      "name": "MILLER’S CABINS AND DECKS",
+      "slug": "miller-s-cabins-and-decks"
+    }
+  ]
+}

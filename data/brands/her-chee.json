@@ -1,0 +1,28 @@
+{
+  "id": 9633,
+  "name": "HER CHEE",
+  "slug": "her-chee",
+  "logo": "logos/her-chee.svg",
+  "models": [
+    {
+      "id": 24197,
+      "name": "DX100",
+      "slug": "dx100"
+    },
+    {
+      "id": 24198,
+      "name": "DX50",
+      "slug": "dx50"
+    },
+    {
+      "id": 24199,
+      "name": "AT50",
+      "slug": "at50"
+    },
+    {
+      "id": 24200,
+      "name": "AT100",
+      "slug": "at100"
+    }
+  ]
+}

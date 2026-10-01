@@ -43,6 +43,21 @@
       "id": 34330,
       "name": "Carriages",
       "slug": "carriages"
+    },
+    {
+      "id": 38622,
+      "name": "Chaleston",
+      "slug": "chaleston"
+    },
+    {
+      "id": 38623,
+      "name": "Central Park",
+      "slug": "central-park"
+    },
+    {
+      "id": 38624,
+      "name": "Valentino",
+      "slug": "valentino"
     }
   ]
 }

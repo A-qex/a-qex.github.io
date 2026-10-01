@@ -1,0 +1,18 @@
+{
+  "id": 13172,
+  "name": "FORTE",
+  "slug": "forte",
+  "logo": "logos/forte.svg",
+  "models": [
+    {
+      "id": 31449,
+      "name": "FORTE BIMETAL",
+      "slug": "forte-bimetal"
+    },
+    {
+      "id": 34891,
+      "name": "Forte",
+      "slug": "forte"
+    }
+  ]
+}

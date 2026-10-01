@@ -1,0 +1,13 @@
+{
+  "id": 11426,
+  "name": "MID FLORIDA",
+  "slug": "mid-florida",
+  "logo": "logos/mid-florida.svg",
+  "models": [
+    {
+      "id": 29561,
+      "name": "Mid Florida",
+      "slug": "mid-florida"
+    }
+  ]
+}

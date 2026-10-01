@@ -1,0 +1,13 @@
+{
+  "id": 7393,
+  "name": "KLEIN CORPORATION",
+  "slug": "klein-corporation",
+  "logo": "logos/klein-corporation.svg",
+  "models": [
+    {
+      "id": 19763,
+      "name": "Klein Trailers",
+      "slug": "klein-trailers"
+    }
+  ]
+}

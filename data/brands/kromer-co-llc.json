@@ -1,0 +1,13 @@
+{
+  "id": 8290,
+  "name": "KROMER CO LLC",
+  "slug": "kromer-co-llc",
+  "logo": "logos/kromer-co-llc.svg",
+  "models": [
+    {
+      "id": 22060,
+      "name": "Kromer Co LLC Trailer",
+      "slug": "kromer-co-llc-trailer"
+    }
+  ]
+}

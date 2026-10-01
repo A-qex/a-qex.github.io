@@ -1,0 +1,13 @@
+{
+  "id": 11312,
+  "name": "GREG'S TRAILERS",
+  "slug": "greg-s-trailers",
+  "logo": "logos/greg-s-trailers.svg",
+  "models": [
+    {
+      "id": 29372,
+      "name": "GREG'S Trailers",
+      "slug": "greg-s-trailers"
+    }
+  ]
+}

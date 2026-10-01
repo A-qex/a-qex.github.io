@@ -1,0 +1,13 @@
+{
+  "id": 1908,
+  "name": "JOHN PEPER ENTERPRISES",
+  "slug": "john-peper-enterprises",
+  "logo": "logos/john-peper-enterprises.svg",
+  "models": [
+    {
+      "id": 5439,
+      "name": "John Peper Enterprises",
+      "slug": "john-peper-enterprises"
+    }
+  ]
+}

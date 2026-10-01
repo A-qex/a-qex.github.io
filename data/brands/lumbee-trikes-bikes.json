@@ -1,0 +1,13 @@
+{
+  "id": 2242,
+  "name": "LUMBEE TRIKES & BIKES",
+  "slug": "lumbee-trikes-bikes",
+  "logo": "logos/lumbee-trikes-bikes.svg",
+  "models": [
+    {
+      "id": 6036,
+      "name": "Lumbee Trikes & Bikes",
+      "slug": "lumbee-trikes-bikes"
+    }
+  ]
+}

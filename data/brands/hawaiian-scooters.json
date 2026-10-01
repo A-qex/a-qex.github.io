@@ -1,0 +1,33 @@
+{
+  "id": 10693,
+  "name": "HAWAIIAN SCOOTERS",
+  "slug": "hawaiian-scooters",
+  "logo": "logos/hawaiian-scooters.svg",
+  "models": [
+    {
+      "id": 28204,
+      "name": "10\" Tire Series Moped",
+      "slug": "10-tire-series-moped"
+    },
+    {
+      "id": 28205,
+      "name": "12\" Tire Series Moped",
+      "slug": "12-tire-series-moped"
+    },
+    {
+      "id": 28206,
+      "name": "13\" Tire Series Moped",
+      "slug": "13-tire-series-moped"
+    },
+    {
+      "id": 28207,
+      "name": "Coastal Cruiser",
+      "slug": "coastal-cruiser"
+    },
+    {
+      "id": 30013,
+      "name": "Electric Volt Moped",
+      "slug": "electric-volt-moped"
+    }
+  ]
+}

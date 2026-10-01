@@ -1,0 +1,13 @@
+{
+  "id": 660,
+  "name": "MAGNUM CHOPPERS",
+  "slug": "magnum-choppers",
+  "logo": "logos/magnum-choppers.svg",
+  "models": [
+    {
+      "id": 3783,
+      "name": "Magnum Choppers",
+      "slug": "magnum-choppers"
+    }
+  ]
+}

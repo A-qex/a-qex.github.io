@@ -1,0 +1,13 @@
+{
+  "id": 10998,
+  "name": "HTS EQUIPMENT",
+  "slug": "hts-equipment",
+  "logo": "logos/hts-equipment.svg",
+  "models": [
+    {
+      "id": 28758,
+      "name": "HTS Equipment",
+      "slug": "hts-equipment"
+    }
+  ]
+}

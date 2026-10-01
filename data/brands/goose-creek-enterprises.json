@@ -1,0 +1,13 @@
+{
+  "id": 2868,
+  "name": "GOOSE CREEK ENTERPRISES",
+  "slug": "goose-creek-enterprises",
+  "logo": "logos/goose-creek-enterprises.svg",
+  "models": [
+    {
+      "id": 6811,
+      "name": "Goose Creek Enterprises",
+      "slug": "goose-creek-enterprises"
+    }
+  ]
+}

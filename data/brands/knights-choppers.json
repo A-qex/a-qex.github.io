@@ -1,0 +1,13 @@
+{
+  "id": 1883,
+  "name": "KNIGHTS CHOPPERS",
+  "slug": "knights-choppers",
+  "logo": "logos/knights-choppers.svg",
+  "models": [
+    {
+      "id": 5387,
+      "name": "Knights Choppers",
+      "slug": "knights-choppers"
+    }
+  ]
+}

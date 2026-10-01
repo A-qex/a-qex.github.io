@@ -1,0 +1,13 @@
+{
+  "id": 7500,
+  "name": "HUNTER OUTDOOR PRODUCTS",
+  "slug": "hunter-outdoor-products",
+  "logo": "logos/hunter-outdoor-products.svg",
+  "models": [
+    {
+      "id": 20362,
+      "name": "Hunter Outdoor Products Trailer",
+      "slug": "hunter-outdoor-products-trailer"
+    }
+  ]
+}

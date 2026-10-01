@@ -1,0 +1,13 @@
+{
+  "id": 6369,
+  "name": "INDUSTRIAL WHEEL EXCHANGE",
+  "slug": "industrial-wheel-exchange",
+  "logo": "logos/industrial-wheel-exchange.svg",
+  "models": [
+    {
+      "id": 17606,
+      "name": "Industrial Wheel Exchange",
+      "slug": "industrial-wheel-exchange"
+    }
+  ]
+}

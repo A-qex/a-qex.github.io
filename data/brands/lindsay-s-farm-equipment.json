@@ -1,0 +1,13 @@
+{
+  "id": 9187,
+  "name": "LINDSAY'S FARM EQUIPMENT",
+  "slug": "lindsay-s-farm-equipment",
+  "logo": "logos/lindsay-s-farm-equipment.svg",
+  "models": [
+    {
+      "id": 23423,
+      "name": "Lindsay's Farm Equipment",
+      "slug": "lindsay-s-farm-equipment"
+    }
+  ]
+}

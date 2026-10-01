@@ -1,0 +1,13 @@
+{
+  "id": 7999,
+  "name": "MIANO'S WELDING",
+  "slug": "miano-s-welding",
+  "logo": "logos/miano-s-welding.svg",
+  "models": [
+    {
+      "id": 21399,
+      "name": "MIANO'S WELDING TRAILER",
+      "slug": "miano-s-welding-trailer"
+    }
+  ]
+}

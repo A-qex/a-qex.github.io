@@ -1,0 +1,13 @@
+{
+  "id": 5457,
+  "name": "IRON & OAK",
+  "slug": "iron-oak",
+  "logo": "logos/iron-oak.svg",
+  "models": [
+    {
+      "id": 14188,
+      "name": "Great Northern Equipment Distributing, Inc.",
+      "slug": "great-northern-equipment-distributing-inc"
+    }
+  ]
+}

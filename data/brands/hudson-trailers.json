@@ -1,0 +1,13 @@
+{
+  "id": 10481,
+  "name": "HUDSON TRAILERS",
+  "slug": "hudson-trailers",
+  "logo": "logos/hudson-trailers.svg",
+  "models": [
+    {
+      "id": 36021,
+      "name": "Hudson Trailers",
+      "slug": "hudson-trailers"
+    }
+  ]
+}

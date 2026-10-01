@@ -1,0 +1,13 @@
+{
+  "id": 7926,
+  "name": "FALCON TRAILERWORKS",
+  "slug": "falcon-trailerworks",
+  "logo": "logos/falcon-trailerworks.svg",
+  "models": [
+    {
+      "id": 21195,
+      "name": "Falcon Trailerworks",
+      "slug": "falcon-trailerworks"
+    }
+  ]
+}

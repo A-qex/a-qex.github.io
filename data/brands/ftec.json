@@ -1,0 +1,18 @@
+{
+  "id": 1031,
+  "name": "FTEC",
+  "slug": "ftec",
+  "logo": "logos/ftec.svg",
+  "models": [
+    {
+      "id": 4274,
+      "name": "Palift",
+      "slug": "palift"
+    },
+    {
+      "id": 4275,
+      "name": "Transport",
+      "slug": "transport"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3164,
+  "name": "GLOBE TRAILER MANUFACTURING",
+  "slug": "globe-trailer-manufacturing",
+  "logo": "logos/globe-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 7265,
+      "name": "Globe Trailer Manufacturing",
+      "slug": "globe-trailer-manufacturing"
+    }
+  ]
+}

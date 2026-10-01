@@ -1,0 +1,13 @@
+{
+  "id": 8683,
+  "name": "IBS SYSTEMS",
+  "slug": "ibs-systems",
+  "logo": "logos/ibs-systems.svg",
+  "models": [
+    {
+      "id": 22742,
+      "name": "IBS Systems",
+      "slug": "ibs-systems"
+    }
+  ]
+}

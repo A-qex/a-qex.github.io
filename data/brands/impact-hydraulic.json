@@ -1,0 +1,13 @@
+{
+  "id": 1710,
+  "name": "IMPACT HYDRAULIC",
+  "slug": "impact-hydraulic",
+  "logo": "logos/impact-hydraulic.svg",
+  "models": [
+    {
+      "id": 5717,
+      "name": "Impact Hydraulic",
+      "slug": "impact-hydraulic"
+    }
+  ]
+}

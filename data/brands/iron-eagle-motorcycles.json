@@ -1,0 +1,13 @@
+{
+  "id": 4183,
+  "name": "IRON EAGLE MOTORCYCLES",
+  "slug": "iron-eagle-motorcycles",
+  "logo": "logos/iron-eagle-motorcycles.svg",
+  "models": [
+    {
+      "id": 8941,
+      "name": "Iron Eagle Motorcycles",
+      "slug": "iron-eagle-motorcycles"
+    }
+  ]
+}

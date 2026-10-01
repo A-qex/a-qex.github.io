@@ -1,0 +1,13 @@
+{
+  "id": 10911,
+  "name": "GLOBALECO",
+  "slug": "globaleco",
+  "logo": "logos/globaleco.svg",
+  "models": [
+    {
+      "id": 28569,
+      "name": "GLOBALECO",
+      "slug": "globaleco"
+    }
+  ]
+}

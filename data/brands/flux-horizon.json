@@ -1,0 +1,13 @@
+{
+  "id": 10608,
+  "name": "FLUX HORIZON",
+  "slug": "flux-horizon",
+  "logo": "logos/flux-horizon.svg",
+  "models": [
+    {
+      "id": 27935,
+      "name": "FLUX HORIZON",
+      "slug": "flux-horizon"
+    }
+  ]
+}

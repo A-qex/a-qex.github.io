@@ -1,0 +1,13 @@
+{
+  "id": 10769,
+  "name": "KACTUS KID",
+  "slug": "kactus-kid",
+  "logo": "logos/kactus-kid.svg",
+  "models": [
+    {
+      "id": 28259,
+      "name": "KACTUS KID",
+      "slug": "kactus-kid"
+    }
+  ]
+}

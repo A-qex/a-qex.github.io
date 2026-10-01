@@ -1,0 +1,13 @@
+{
+  "id": 12963,
+  "name": "GOLDEN TRAILERS",
+  "slug": "golden-trailers",
+  "logo": "logos/golden-trailers.svg",
+  "models": [
+    {
+      "id": 34056,
+      "name": "Golden Trailers",
+      "slug": "golden-trailers"
+    }
+  ]
+}

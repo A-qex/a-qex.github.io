@@ -1,0 +1,13 @@
+{
+  "id": 10463,
+  "name": "L BROTHERS",
+  "slug": "l-brothers",
+  "logo": "logos/l-brothers.svg",
+  "models": [
+    {
+      "id": 27574,
+      "name": "L Brothers",
+      "slug": "l-brothers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1826,
+  "name": "IOWA STEEL FABRICATION",
+  "slug": "iowa-steel-fabrication",
+  "logo": "logos/iowa-steel-fabrication.svg",
+  "models": [
+    {
+      "id": 5309,
+      "name": "Iowa Steel Fabrication, LLC.",
+      "slug": "iowa-steel-fabrication-llc"
+    }
+  ]
+}

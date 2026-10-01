@@ -1,0 +1,13 @@
+{
+  "id": 2009,
+  "name": "LIMOUSINE MANUFACTURING",
+  "slug": "limousine-manufacturing",
+  "logo": "logos/limousine-manufacturing.svg",
+  "models": [
+    {
+      "id": 5745,
+      "name": "Limousine Manufacturing",
+      "slug": "limousine-manufacturing"
+    }
+  ]
+}

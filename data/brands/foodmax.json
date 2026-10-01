@@ -1,0 +1,13 @@
+{
+  "id": 14082,
+  "name": "FOODMAX",
+  "slug": "foodmax",
+  "logo": "logos/foodmax.svg",
+  "models": [
+    {
+      "id": 37942,
+      "name": "YJ-Series",
+      "slug": "yj-series"
+    }
+  ]
+}

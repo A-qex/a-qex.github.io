@@ -1,0 +1,13 @@
+{
+  "id": 11202,
+  "name": "MD CARTS",
+  "slug": "md-carts",
+  "logo": "logos/md-carts.svg",
+  "models": [
+    {
+      "id": 29203,
+      "name": "MD CARTS",
+      "slug": "md-carts"
+    }
+  ]
+}

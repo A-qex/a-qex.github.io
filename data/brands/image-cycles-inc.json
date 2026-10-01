@@ -1,0 +1,38 @@
+{
+  "id": 6932,
+  "name": "IMAGE CYCLES INC",
+  "slug": "image-cycles-inc",
+  "logo": "logos/image-cycles-inc.svg",
+  "models": [
+    {
+      "id": 18487,
+      "name": "Bold Image",
+      "slug": "bold-image"
+    },
+    {
+      "id": 18488,
+      "name": "Crown Image",
+      "slug": "crown-image"
+    },
+    {
+      "id": 18489,
+      "name": "Regal Image",
+      "slug": "regal-image"
+    },
+    {
+      "id": 18490,
+      "name": "Hot Image",
+      "slug": "hot-image"
+    },
+    {
+      "id": 18491,
+      "name": "Imagemaker",
+      "slug": "imagemaker"
+    },
+    {
+      "id": 18493,
+      "name": "Burning Image",
+      "slug": "burning-image"
+    }
+  ]
+}

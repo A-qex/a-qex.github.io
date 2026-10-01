@@ -1,0 +1,13 @@
+{
+  "id": 13775,
+  "name": "HTC TRAILERS",
+  "slug": "htc-trailers",
+  "logo": "logos/htc-trailers.svg",
+  "models": [
+    {
+      "id": 36900,
+      "name": "HTC Trailers",
+      "slug": "htc-trailers"
+    }
+  ]
+}

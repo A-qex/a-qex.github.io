@@ -1,0 +1,23 @@
+{
+  "id": 1601,
+  "name": "GEAR JAMMER",
+  "slug": "gear-jammer",
+  "logo": "logos/gear-jammer.svg",
+  "models": [
+    {
+      "id": 5003,
+      "name": "Hardtail",
+      "slug": "hardtail"
+    },
+    {
+      "id": 5004,
+      "name": "Swing Arm",
+      "slug": "swing-arm"
+    },
+    {
+      "id": 5005,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

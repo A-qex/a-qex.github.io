@@ -1,0 +1,13 @@
+{
+  "id": 2035,
+  "name": "LABARGE PRODUCTS",
+  "slug": "labarge-products",
+  "logo": "logos/labarge-products.svg",
+  "models": [
+    {
+      "id": 5787,
+      "name": "LaBarge Products",
+      "slug": "labarge-products"
+    }
+  ]
+}

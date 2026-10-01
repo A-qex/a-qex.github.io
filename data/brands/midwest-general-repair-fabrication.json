@@ -1,0 +1,13 @@
+{
+  "id": 2436,
+  "name": "MIDWEST GENERAL REPAIR & FABRICATION",
+  "slug": "midwest-general-repair-fabrication",
+  "logo": "logos/midwest-general-repair-fabrication.svg",
+  "models": [
+    {
+      "id": 6238,
+      "name": "Midwest General Repair & Fabrication LLC",
+      "slug": "midwest-general-repair-fabrication-llc"
+    }
+  ]
+}

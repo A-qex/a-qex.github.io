@@ -1,0 +1,128 @@
+{
+  "id": 8549,
+  "name": "MOKE",
+  "slug": "moke",
+  "logo": "logos/moke.svg",
+  "models": [
+    {
+      "id": 4246,
+      "name": "YODER SMOKERS, INC.",
+      "slug": "yoder-smokers-inc"
+    },
+    {
+      "id": 7058,
+      "name": "Stump Smokers",
+      "slug": "stump-smokers"
+    },
+    {
+      "id": 9495,
+      "name": "Z Fabrication Wildfire Pits and Smokers",
+      "slug": "z-fabrication-wildfire-pits-and-smokers"
+    },
+    {
+      "id": 17631,
+      "name": "Triple G Smokers",
+      "slug": "triple-g-smokers"
+    },
+    {
+      "id": 17803,
+      "name": "BIGASS GRILLS AND SMOKERS",
+      "slug": "bigass-grills-and-smokers"
+    },
+    {
+      "id": 22410,
+      "name": "Smoke Dog LLC Motorcycle",
+      "slug": "smoke-dog-llc-motorcycle"
+    },
+    {
+      "id": 22510,
+      "name": "Moke",
+      "slug": "moke"
+    },
+    {
+      "id": 23237,
+      "name": "EZTSC",
+      "slug": "eztsc"
+    },
+    {
+      "id": 23238,
+      "name": "EZLSC80",
+      "slug": "ezlsc80"
+    },
+    {
+      "id": 23239,
+      "name": "EZLSC90",
+      "slug": "ezlsc90"
+    },
+    {
+      "id": 23240,
+      "name": "EZLSC96",
+      "slug": "ezlsc96"
+    },
+    {
+      "id": 23241,
+      "name": "SMK",
+      "slug": "smk"
+    },
+    {
+      "id": 23242,
+      "name": "EZSC",
+      "slug": "ezsc"
+    },
+    {
+      "id": 23243,
+      "name": "EZLSC102",
+      "slug": "ezlsc102"
+    },
+    {
+      "id": 23244,
+      "name": "TEZLSC102",
+      "slug": "tezlsc102"
+    },
+    {
+      "id": 23245,
+      "name": "TEZSC",
+      "slug": "tezsc"
+    },
+    {
+      "id": 23524,
+      "name": "HBT Smokers",
+      "slug": "hbt-smokers"
+    },
+    {
+      "id": 25177,
+      "name": "Piggyback Smokers",
+      "slug": "piggyback-smokers"
+    },
+    {
+      "id": 28834,
+      "name": "Elkriver Smokers",
+      "slug": "elkriver-smokers"
+    },
+    {
+      "id": 29180,
+      "name": "CenTex",
+      "slug": "centex"
+    },
+    {
+      "id": 29661,
+      "name": "A & L Smokers",
+      "slug": "a-l-smokers"
+    },
+    {
+      "id": 32529,
+      "name": "Gen 1 EV",
+      "slug": "gen-1-ev"
+    },
+    {
+      "id": 32846,
+      "name": "SMOKEY MT GREENWAY",
+      "slug": "smokey-mt-greenway"
+    },
+    {
+      "id": 38273,
+      "name": "Cotton Gin Smokers",
+      "slug": "cotton-gin-smokers"
+    }
+  ]
+}

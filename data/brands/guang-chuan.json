@@ -1,0 +1,43 @@
+{
+  "id": 13261,
+  "name": "GUANG CHUAN",
+  "slug": "guang-chuan",
+  "logo": "logos/guang-chuan.svg",
+  "models": [
+    {
+      "id": 35199,
+      "name": "GC250T",
+      "slug": "gc250t"
+    },
+    {
+      "id": 35200,
+      "name": "GC300T",
+      "slug": "gc300t"
+    },
+    {
+      "id": 37602,
+      "name": "GC250",
+      "slug": "gc250"
+    },
+    {
+      "id": 37603,
+      "name": "C6-FE250",
+      "slug": "c6-fe250"
+    },
+    {
+      "id": 37604,
+      "name": "C5-FE250",
+      "slug": "c5-fe250"
+    },
+    {
+      "id": 37605,
+      "name": "GP1-FE250",
+      "slug": "gp1-fe250"
+    },
+    {
+      "id": 37606,
+      "name": "GP2-FE250",
+      "slug": "gp2-fe250"
+    }
+  ]
+}

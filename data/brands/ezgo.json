@@ -1,0 +1,63 @@
+{
+  "id": 8329,
+  "name": "EZGO",
+  "slug": "ezgo",
+  "logo": "logos/ezgo.svg",
+  "models": [
+    {
+      "id": 22133,
+      "name": "Elegante I",
+      "slug": "elegante-i"
+    },
+    {
+      "id": 22134,
+      "name": "Elegante II",
+      "slug": "elegante-ii"
+    },
+    {
+      "id": 22135,
+      "name": "Elegante Limo",
+      "slug": "elegante-limo"
+    },
+    {
+      "id": 22136,
+      "name": "100 LST",
+      "slug": "100-lst"
+    },
+    {
+      "id": 22137,
+      "name": "300 LST",
+      "slug": "300-lst"
+    },
+    {
+      "id": 22138,
+      "name": "200GUAM",
+      "slug": "200guam"
+    },
+    {
+      "id": 22139,
+      "name": "100 SEBRING",
+      "slug": "100-sebring"
+    },
+    {
+      "id": 22140,
+      "name": "200 SEBRING",
+      "slug": "200-sebring"
+    },
+    {
+      "id": 22141,
+      "name": "400 MODEL",
+      "slug": "400-model"
+    },
+    {
+      "id": 22142,
+      "name": "400-4 MODEL",
+      "slug": "400-4-model"
+    },
+    {
+      "id": 22143,
+      "name": "400 FLAT",
+      "slug": "400-flat"
+    }
+  ]
+}

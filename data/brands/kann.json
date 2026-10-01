@@ -1,0 +1,13 @@
+{
+  "id": 4232,
+  "name": "KANN",
+  "slug": "kann",
+  "logo": "logos/kann.svg",
+  "models": [
+    {
+      "id": 37917,
+      "name": "Kann",
+      "slug": "kann"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13967,
+  "name": "KERFTON",
+  "slug": "kerfton",
+  "logo": "logos/kerfton.svg",
+  "models": [
+    {
+      "id": 37408,
+      "name": "Fouray",
+      "slug": "fouray"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5287,
+  "name": "HEAVY HITTER",
+  "slug": "heavy-hitter",
+  "logo": "logos/heavy-hitter.svg",
+  "models": [
+    {
+      "id": 13477,
+      "name": "HEAVY HITTER",
+      "slug": "heavy-hitter"
+    }
+  ]
+}

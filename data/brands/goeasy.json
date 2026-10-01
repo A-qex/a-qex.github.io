@@ -1,0 +1,13 @@
+{
+  "id": 13405,
+  "name": "GOEASY",
+  "slug": "goeasy",
+  "logo": "logos/goeasy.svg",
+  "models": [
+    {
+      "id": 35520,
+      "name": "Goeasy",
+      "slug": "goeasy"
+    }
+  ]
+}

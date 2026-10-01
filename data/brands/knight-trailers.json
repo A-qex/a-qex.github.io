@@ -1,0 +1,13 @@
+{
+  "id": 1879,
+  "name": "KNIGHT TRAILERS",
+  "slug": "knight-trailers",
+  "logo": "logos/knight-trailers.svg",
+  "models": [
+    {
+      "id": 5373,
+      "name": "Knight Trailers",
+      "slug": "knight-trailers"
+    }
+  ]
+}

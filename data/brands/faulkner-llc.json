@@ -1,0 +1,13 @@
+{
+  "id": 9640,
+  "name": "FAULKNER LLC",
+  "slug": "faulkner-llc",
+  "logo": "logos/faulkner-llc.svg",
+  "models": [
+    {
+      "id": 24312,
+      "name": "Faulkner LLC",
+      "slug": "faulkner-llc"
+    }
+  ]
+}

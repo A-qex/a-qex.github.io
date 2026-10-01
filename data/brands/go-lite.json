@@ -1,0 +1,13 @@
+{
+  "id": 13606,
+  "name": "GO LITE",
+  "slug": "go-lite",
+  "logo": "logos/go-lite.svg",
+  "models": [
+    {
+      "id": 36256,
+      "name": "Go Lite",
+      "slug": "go-lite"
+    }
+  ]
+}

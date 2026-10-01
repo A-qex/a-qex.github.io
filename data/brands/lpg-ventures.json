@@ -1,0 +1,13 @@
+{
+  "id": 4662,
+  "name": "LPG VENTURES",
+  "slug": "lpg-ventures",
+  "logo": "logos/lpg-ventures.svg",
+  "models": [
+    {
+      "id": 9913,
+      "name": "LPG Ventures, Inc.",
+      "slug": "lpg-ventures-inc"
+    }
+  ]
+}

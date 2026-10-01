@@ -1,0 +1,18 @@
+{
+  "id": 13246,
+  "name": "GM TRAILERS",
+  "slug": "gm-trailers",
+  "logo": "logos/gm-trailers.svg",
+  "models": [
+    {
+      "id": 35160,
+      "name": "GM Trailers",
+      "slug": "gm-trailers"
+    },
+    {
+      "id": 37153,
+      "name": "MGM Trailers",
+      "slug": "mgm-trailers"
+    }
+  ]
+}

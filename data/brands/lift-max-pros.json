@@ -1,0 +1,13 @@
+{
+  "id": 13832,
+  "name": "LIFT MAX PROS",
+  "slug": "lift-max-pros",
+  "logo": "logos/lift-max-pros.svg",
+  "models": [
+    {
+      "id": 37154,
+      "name": "Lift Max Pros",
+      "slug": "lift-max-pros"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9629,
+  "name": "MOAT TRAILERS",
+  "slug": "moat-trailers",
+  "logo": "logos/moat-trailers.svg",
+  "models": [
+    {
+      "id": 24153,
+      "name": "Moat Trailers",
+      "slug": "moat-trailers"
+    }
+  ]
+}

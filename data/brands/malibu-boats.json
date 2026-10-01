@@ -1,0 +1,13 @@
+{
+  "id": 4586,
+  "name": "MALIBU BOATS",
+  "slug": "malibu-boats",
+  "logo": "logos/malibu-boats.svg",
+  "models": [
+    {
+      "id": 9739,
+      "name": "Malibu Boats, LLC",
+      "slug": "malibu-boats-llc"
+    }
+  ]
+}

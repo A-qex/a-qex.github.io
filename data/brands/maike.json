@@ -1,0 +1,13 @@
+{
+  "id": 13894,
+  "name": "MAIKE",
+  "slug": "maike",
+  "logo": "logos/maike.svg",
+  "models": [
+    {
+      "id": 37285,
+      "name": "400DCT, 500DCT, 600DCT, 700DCT, DDCT",
+      "slug": "400dct-500dct-600dct-700dct-ddct"
+    }
+  ]
+}

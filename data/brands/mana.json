@@ -1,0 +1,73 @@
+{
+  "id": 6770,
+  "name": "MANA",
+  "slug": "mana",
+  "logo": "logos/mana.svg",
+  "models": [
+    {
+      "id": 5990,
+      "name": "Harris Waste Management Group, Inc.",
+      "slug": "harris-waste-management-group-inc"
+    },
+    {
+      "id": 8528,
+      "name": "Manac",
+      "slug": "manac"
+    },
+    {
+      "id": 18194,
+      "name": "NGDV Prototype 2WD",
+      "slug": "ngdv-prototype-2wd"
+    },
+    {
+      "id": 18195,
+      "name": "NGDV Prototype 4WD",
+      "slug": "ngdv-prototype-4wd"
+    },
+    {
+      "id": 18197,
+      "name": "NGDV Prototype 2WD(Start/Stop Engine)",
+      "slug": "ngdv-prototype-2wd-start-stop-engine"
+    },
+    {
+      "id": 18198,
+      "name": "NGDV Prototype 2WD(Mild Hybrid)",
+      "slug": "ngdv-prototype-2wd-mild-hybrid"
+    },
+    {
+      "id": 18199,
+      "name": "NGDV Prototype 4WD(Mild Hybrid)",
+      "slug": "ngdv-prototype-4wd-mild-hybrid"
+    },
+    {
+      "id": 21215,
+      "name": "Manac Trailer",
+      "slug": "manac-trailer"
+    },
+    {
+      "id": 21522,
+      "name": "Tanglewood Management LLC",
+      "slug": "tanglewood-management-llc"
+    },
+    {
+      "id": 22396,
+      "name": "Mid-South Management",
+      "slug": "mid-south-management"
+    },
+    {
+      "id": 37636,
+      "name": "T-1",
+      "slug": "t-1"
+    },
+    {
+      "id": 37637,
+      "name": "T-2",
+      "slug": "t-2"
+    },
+    {
+      "id": 37638,
+      "name": "T-X",
+      "slug": "t-x"
+    }
+  ]
+}

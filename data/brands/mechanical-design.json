@@ -1,0 +1,13 @@
+{
+  "id": 10819,
+  "name": "MECHANICAL DESIGN",
+  "slug": "mechanical-design",
+  "logo": "logos/mechanical-design.svg",
+  "models": [
+    {
+      "id": 28353,
+      "name": "Mechanical Design",
+      "slug": "mechanical-design"
+    }
+  ]
+}

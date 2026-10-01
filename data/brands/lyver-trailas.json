@@ -1,0 +1,13 @@
+{
+  "id": 11465,
+  "name": "LYVER TRAILAS",
+  "slug": "lyver-trailas",
+  "logo": "logos/lyver-trailas.svg",
+  "models": [
+    {
+      "id": 29660,
+      "name": "Lyver Trailas",
+      "slug": "lyver-trailas"
+    }
+  ]
+}

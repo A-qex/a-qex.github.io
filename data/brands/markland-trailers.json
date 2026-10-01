@@ -1,0 +1,13 @@
+{
+  "id": 3900,
+  "name": "MARKLAND TRAILERS",
+  "slug": "markland-trailers",
+  "logo": "logos/markland-trailers.svg",
+  "models": [
+    {
+      "id": 8532,
+      "name": "Markland Trailers, LLC",
+      "slug": "markland-trailers-llc"
+    }
+  ]
+}

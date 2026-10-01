@@ -1,0 +1,13 @@
+{
+  "id": 11221,
+  "name": "GREAT LAKES STAGE",
+  "slug": "great-lakes-stage",
+  "logo": "logos/great-lakes-stage.svg",
+  "models": [
+    {
+      "id": 29229,
+      "name": "GREAT LAKES STAGE",
+      "slug": "great-lakes-stage"
+    }
+  ]
+}

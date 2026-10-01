@@ -1,0 +1,13 @@
+{
+  "id": 2609,
+  "name": "MOBILIGHT",
+  "slug": "mobilight",
+  "logo": "logos/mobilight.svg",
+  "models": [
+    {
+      "id": 6582,
+      "name": "Mobilight, Inc.",
+      "slug": "mobilight-inc"
+    }
+  ]
+}

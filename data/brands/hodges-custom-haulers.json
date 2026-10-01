@@ -1,0 +1,13 @@
+{
+  "id": 7230,
+  "name": "HODGES CUSTOM HAULERS",
+  "slug": "hodges-custom-haulers",
+  "logo": "logos/hodges-custom-haulers.svg",
+  "models": [
+    {
+      "id": 19550,
+      "name": "Hodges Custom Haulers",
+      "slug": "hodges-custom-haulers"
+    }
+  ]
+}

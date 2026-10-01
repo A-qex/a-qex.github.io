@@ -1,0 +1,13 @@
+{
+  "id": 4238,
+  "name": "KNUCKLEHEAD POWER USA",
+  "slug": "knucklehead-power-usa",
+  "logo": "logos/knucklehead-power-usa.svg",
+  "models": [
+    {
+      "id": 9014,
+      "name": "Knucklehead Power USA, Inc.",
+      "slug": "knucklehead-power-usa-inc"
+    }
+  ]
+}

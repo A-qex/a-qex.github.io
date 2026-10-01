@@ -1,0 +1,13 @@
+{
+  "id": 1936,
+  "name": "LIBERATOR TRIKES",
+  "slug": "liberator-trikes",
+  "logo": "logos/liberator-trikes.svg",
+  "models": [
+    {
+      "id": 5467,
+      "name": "LIBERATOR TRIKES",
+      "slug": "liberator-trikes"
+    }
+  ]
+}

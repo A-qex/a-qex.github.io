@@ -1,0 +1,13 @@
+{
+  "id": 1007,
+  "name": "FEROCITY INDUSTRIES",
+  "slug": "ferocity-industries",
+  "logo": "logos/ferocity-industries.svg",
+  "models": [
+    {
+      "id": 4237,
+      "name": "Ferocity Industries",
+      "slug": "ferocity-industries"
+    }
+  ]
+}

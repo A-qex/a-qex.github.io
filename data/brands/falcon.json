@@ -1,0 +1,58 @@
+{
+  "id": 972,
+  "name": "FALCON",
+  "slug": "falcon",
+  "logo": "logos/falcon.svg",
+  "models": [
+    {
+      "id": 4180,
+      "name": "F-7",
+      "slug": "f-7"
+    },
+    {
+      "id": 4181,
+      "name": "Falcon Road Maintenance Equipment",
+      "slug": "falcon-road-maintenance-equipment"
+    },
+    {
+      "id": 8728,
+      "name": "Falcon Trailers",
+      "slug": "falcon-trailers"
+    },
+    {
+      "id": 21195,
+      "name": "Falcon Trailerworks",
+      "slug": "falcon-trailerworks"
+    },
+    {
+      "id": 23344,
+      "name": "Falcon Engineering & Mfg Co.",
+      "slug": "falcon-engineering-mfg-co"
+    },
+    {
+      "id": 32659,
+      "name": "Falcon Trailers LLC",
+      "slug": "falcon-trailers-llc"
+    },
+    {
+      "id": 35460,
+      "name": "Model 1",
+      "slug": "model-1"
+    },
+    {
+      "id": 35461,
+      "name": "Model 3",
+      "slug": "model-3"
+    },
+    {
+      "id": 35462,
+      "name": "Model 6",
+      "slug": "model-6"
+    },
+    {
+      "id": 35463,
+      "name": "Model 9",
+      "slug": "model-9"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 540,
+  "name": "MORGAN TRAILERS",
+  "slug": "morgan-trailers",
+  "logo": "logos/morgan-trailers.svg",
+  "models": [
+    {
+      "id": 2813,
+      "name": "Morgan Trailers",
+      "slug": "morgan-trailers"
+    },
+    {
+      "id": 22448,
+      "name": "Dave Morgan Trailers",
+      "slug": "dave-morgan-trailers"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 7157,
+  "name": "JAY'S INC",
+  "slug": "jay-s-inc",
+  "logo": "logos/jay-s-inc.svg",
+  "models": [
+    {
+      "id": 19148,
+      "name": "DUMPING PUP",
+      "slug": "dumping-pup"
+    },
+    {
+      "id": 19149,
+      "name": "NON DUMPING PUP",
+      "slug": "non-dumping-pup"
+    },
+    {
+      "id": 19150,
+      "name": "DUMPING SEMI",
+      "slug": "dumping-semi"
+    },
+    {
+      "id": 19151,
+      "name": "NON-DUMPING SEMI",
+      "slug": "non-dumping-semi"
+    }
+  ]
+}

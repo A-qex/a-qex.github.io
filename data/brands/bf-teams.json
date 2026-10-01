@@ -1,0 +1,13 @@
+{
+  "id": 14236,
+  "name": "BF TEAMS",
+  "slug": "bf-teams",
+  "logo": "logos/bf-teams.svg",
+  "models": [
+    {
+      "id": 38559,
+      "name": "BF Teams",
+      "slug": "bf-teams"
+    }
+  ]
+}

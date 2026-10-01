@@ -1,0 +1,43 @@
+{
+  "id": 7135,
+  "name": "MIROX",
+  "slug": "mirox",
+  "logo": "logos/mirox.svg",
+  "models": [
+    {
+      "id": 18988,
+      "name": "OKA City",
+      "slug": "oka-city"
+    },
+    {
+      "id": 18989,
+      "name": "OKA Box Van",
+      "slug": "oka-box-van"
+    },
+    {
+      "id": 18990,
+      "name": "OKA Cargo",
+      "slug": "oka-cargo"
+    },
+    {
+      "id": 18991,
+      "name": "MOKE",
+      "slug": "moke"
+    },
+    {
+      "id": 18992,
+      "name": "OKA Pick Up",
+      "slug": "oka-pick-up"
+    },
+    {
+      "id": 18993,
+      "name": "OKA Cabrio",
+      "slug": "oka-cabrio"
+    },
+    {
+      "id": 18994,
+      "name": "Other (Custom Vehicle Made to Customer Order)",
+      "slug": "other-custom-vehicle-made-to-customer-order"
+    }
+  ]
+}

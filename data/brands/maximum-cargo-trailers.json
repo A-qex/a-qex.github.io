@@ -1,0 +1,13 @@
+{
+  "id": 10763,
+  "name": "MAXIMUM CARGO TRAILERS",
+  "slug": "maximum-cargo-trailers",
+  "logo": "logos/maximum-cargo-trailers.svg",
+  "models": [
+    {
+      "id": 28223,
+      "name": "Maximum Cargo Trailers",
+      "slug": "maximum-cargo-trailers"
+    }
+  ]
+}

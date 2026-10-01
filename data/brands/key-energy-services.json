@@ -1,0 +1,13 @@
+{
+  "id": 2051,
+  "name": "KEY ENERGY SERVICES",
+  "slug": "key-energy-services",
+  "logo": "logos/key-energy-services.svg",
+  "models": [
+    {
+      "id": 5800,
+      "name": "Key Energy Sevices, LLC.",
+      "slug": "key-energy-sevices-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10147,
+  "name": "MISSISSIPPI TANK COMPANY",
+  "slug": "mississippi-tank-company",
+  "logo": "logos/mississippi-tank-company.svg",
+  "models": [
+    {
+      "id": 26244,
+      "name": "Mississippi Tank Company",
+      "slug": "mississippi-tank-company"
+    }
+  ]
+}

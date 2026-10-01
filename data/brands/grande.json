@@ -1,0 +1,23 @@
+{
+  "id": 2077,
+  "name": "GRANDE",
+  "slug": "grande",
+  "logo": "logos/grande.svg",
+  "models": [
+    {
+      "id": 5835,
+      "name": "Grande",
+      "slug": "grande"
+    },
+    {
+      "id": 13600,
+      "name": "Vicinity",
+      "slug": "vicinity"
+    },
+    {
+      "id": 21382,
+      "name": "Grandeur Cycles Inc",
+      "slug": "grandeur-cycles-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2033,
+  "name": "LITTLE FOX CAMPERS",
+  "slug": "little-fox-campers",
+  "logo": "logos/little-fox-campers.svg",
+  "models": [
+    {
+      "id": 5782,
+      "name": "Little Fox Campers",
+      "slug": "little-fox-campers"
+    }
+  ]
+}

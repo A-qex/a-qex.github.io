@@ -1,0 +1,28 @@
+{
+  "id": 458,
+  "name": "MOONLIGHT CHOPPERS",
+  "slug": "moonlight-choppers",
+  "logo": "logos/moonlight-choppers.svg",
+  "models": [
+    {
+      "id": 1772,
+      "name": "Sport Cruiser",
+      "slug": "sport-cruiser"
+    },
+    {
+      "id": 1773,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 1774,
+      "name": "Bagger",
+      "slug": "bagger"
+    },
+    {
+      "id": 1775,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

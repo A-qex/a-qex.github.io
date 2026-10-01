@@ -1,0 +1,13 @@
+{
+  "id": 11575,
+  "name": "LITTLE BUGGY",
+  "slug": "little-buggy",
+  "logo": "logos/little-buggy.svg",
+  "models": [
+    {
+      "id": 29875,
+      "name": "Little Buggy",
+      "slug": "little-buggy"
+    }
+  ]
+}

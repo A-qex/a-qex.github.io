@@ -1,0 +1,13 @@
+{
+  "id": 11615,
+  "name": "NEVCO TRAILERS",
+  "slug": "nevco-trailers",
+  "logo": "logos/nevco-trailers.svg",
+  "models": [
+    {
+      "id": 30037,
+      "name": "Nevco Trailers",
+      "slug": "nevco-trailers"
+    }
+  ]
+}

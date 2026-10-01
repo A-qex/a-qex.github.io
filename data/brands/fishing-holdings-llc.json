@@ -1,0 +1,23 @@
+{
+  "id": 5111,
+  "name": "FISHING HOLDINGS, LLC",
+  "slug": "fishing-holdings-llc",
+  "logo": "logos/fishing-holdings-llc.svg",
+  "models": [
+    {
+      "id": 12787,
+      "name": "Ranger Trailers",
+      "slug": "ranger-trailers"
+    },
+    {
+      "id": 12788,
+      "name": "Stratos Trailers",
+      "slug": "stratos-trailers"
+    },
+    {
+      "id": 12789,
+      "name": "Triton Trailers",
+      "slug": "triton-trailers"
+    }
+  ]
+}

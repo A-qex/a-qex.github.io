@@ -1,0 +1,13 @@
+{
+  "id": 12946,
+  "name": "IDEAL WELDING SOLUTIONS",
+  "slug": "ideal-welding-solutions",
+  "logo": "logos/ideal-welding-solutions.svg",
+  "models": [
+    {
+      "id": 34018,
+      "name": "IDEAL",
+      "slug": "ideal"
+    }
+  ]
+}

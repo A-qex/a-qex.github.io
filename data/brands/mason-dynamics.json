@@ -1,0 +1,13 @@
+{
+  "id": 2142,
+  "name": "MASON DYNAMICS",
+  "slug": "mason-dynamics",
+  "logo": "logos/mason-dynamics.svg",
+  "models": [
+    {
+      "id": 5906,
+      "name": "Mason Dynamics Inc.",
+      "slug": "mason-dynamics-inc"
+    }
+  ]
+}

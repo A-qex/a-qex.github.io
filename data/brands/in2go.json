@@ -1,0 +1,23 @@
+{
+  "id": 6724,
+  "name": "IN2GO",
+  "slug": "in2go",
+  "logo": "logos/in2go.svg",
+  "models": [
+    {
+      "id": 18140,
+      "name": "KB3",
+      "slug": "kb3"
+    },
+    {
+      "id": 18141,
+      "name": "LB3",
+      "slug": "lb3"
+    },
+    {
+      "id": 18142,
+      "name": "Custom",
+      "slug": "custom"
+    }
+  ]
+}

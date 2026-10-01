@@ -1,0 +1,13 @@
+{
+  "id": 5099,
+  "name": "FREEDOM OUTDOOR PRODUCTS",
+  "slug": "freedom-outdoor-products",
+  "logo": "logos/freedom-outdoor-products.svg",
+  "models": [
+    {
+      "id": 12670,
+      "name": "Freedom Outdoor Products",
+      "slug": "freedom-outdoor-products"
+    }
+  ]
+}

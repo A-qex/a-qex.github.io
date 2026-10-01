@@ -1,0 +1,13 @@
+{
+  "id": 9869,
+  "name": "GEA FARM TECHNOLOGIES",
+  "slug": "gea-farm-technologies",
+  "logo": "logos/gea-farm-technologies.svg",
+  "models": [
+    {
+      "id": 25394,
+      "name": "ST-48 213 gal/ft",
+      "slug": "st-48-213-gal-ft"
+    }
+  ]
+}

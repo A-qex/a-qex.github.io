@@ -1,0 +1,13 @@
+{
+  "id": 6167,
+  "name": "MITY MITE MFG",
+  "slug": "mity-mite-mfg",
+  "logo": "logos/mity-mite-mfg.svg",
+  "models": [
+    {
+      "id": 16305,
+      "name": "Mity Mite Mfg",
+      "slug": "mity-mite-mfg"
+    }
+  ]
+}

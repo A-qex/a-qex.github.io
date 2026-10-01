@@ -1,0 +1,13 @@
+{
+  "id": 4829,
+  "name": "HDE",
+  "slug": "hde",
+  "logo": "logos/hde.svg",
+  "models": [
+    {
+      "id": 10716,
+      "name": "HDE",
+      "slug": "hde"
+    }
+  ]
+}

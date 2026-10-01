@@ -1,0 +1,13 @@
+{
+  "id": 1696,
+  "name": "INLAND VENTURE",
+  "slug": "inland-venture",
+  "logo": "logos/inland-venture.svg",
+  "models": [
+    {
+      "id": 5708,
+      "name": "Inland Venture",
+      "slug": "inland-venture"
+    }
+  ]
+}

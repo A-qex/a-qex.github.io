@@ -1,0 +1,58 @@
+{
+  "id": 12599,
+  "name": "GY DEVICE",
+  "slug": "gy-device",
+  "logo": "logos/gy-device.svg",
+  "models": [
+    {
+      "id": 33086,
+      "name": "FR",
+      "slug": "fr"
+    },
+    {
+      "id": 33087,
+      "name": "FS",
+      "slug": "fs"
+    },
+    {
+      "id": 33088,
+      "name": "SS",
+      "slug": "ss"
+    },
+    {
+      "id": 33089,
+      "name": "FSR",
+      "slug": "fsr"
+    },
+    {
+      "id": 33090,
+      "name": "HS",
+      "slug": "hs"
+    },
+    {
+      "id": 33091,
+      "name": "FRWG",
+      "slug": "frwg"
+    },
+    {
+      "id": 33092,
+      "name": "FN",
+      "slug": "fn"
+    },
+    {
+      "id": 33093,
+      "name": "FM",
+      "slug": "fm"
+    },
+    {
+      "id": 33094,
+      "name": "FL",
+      "slug": "fl"
+    },
+    {
+      "id": 33095,
+      "name": "FT",
+      "slug": "ft"
+    }
+  ]
+}

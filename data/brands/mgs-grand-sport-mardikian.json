@@ -1,0 +1,13 @@
+{
+  "id": 5848,
+  "name": "MGS GRAND SPORT (MARDIKIAN)",
+  "slug": "mgs-grand-sport-mardikian",
+  "logo": "logos/mgs-grand-sport-mardikian.svg",
+  "models": [
+    {
+      "id": 15271,
+      "name": "Miami",
+      "slug": "miami"
+    }
+  ]
+}

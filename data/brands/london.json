@@ -1,0 +1,88 @@
+{
+  "id": 8143,
+  "name": "LONDON",
+  "slug": "london",
+  "logo": "logos/london.svg",
+  "models": [
+    {
+      "id": 15079,
+      "name": "London Taxi",
+      "slug": "london-taxi"
+    },
+    {
+      "id": 15170,
+      "name": "London Aire Trailer",
+      "slug": "london-aire-trailer"
+    },
+    {
+      "id": 21737,
+      "name": "Rescue",
+      "slug": "rescue"
+    },
+    {
+      "id": 21738,
+      "name": "Aerial",
+      "slug": "aerial"
+    },
+    {
+      "id": 21739,
+      "name": "Airport",
+      "slug": "airport"
+    },
+    {
+      "id": 21740,
+      "name": "Ambulance",
+      "slug": "ambulance"
+    },
+    {
+      "id": 21741,
+      "name": "Concrete",
+      "slug": "concrete"
+    },
+    {
+      "id": 21742,
+      "name": "Refuse",
+      "slug": "refuse"
+    },
+    {
+      "id": 21743,
+      "name": "H-Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 21744,
+      "name": "Tractor",
+      "slug": "tractor"
+    },
+    {
+      "id": 21745,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 21746,
+      "name": "Recovery",
+      "slug": "recovery"
+    },
+    {
+      "id": 21747,
+      "name": "Defense - Light",
+      "slug": "defense-light"
+    },
+    {
+      "id": 21748,
+      "name": "Defense - Medium",
+      "slug": "defense-medium"
+    },
+    {
+      "id": 21749,
+      "name": "Defense - Heavy",
+      "slug": "defense-heavy"
+    },
+    {
+      "id": 23328,
+      "name": "London Bridge Welding",
+      "slug": "london-bridge-welding"
+    }
+  ]
+}

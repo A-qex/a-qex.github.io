@@ -1,0 +1,13 @@
+{
+  "id": 9438,
+  "name": "MOTT'S CUSTOM TRAILERS",
+  "slug": "mott-s-custom-trailers",
+  "logo": "logos/mott-s-custom-trailers.svg",
+  "models": [
+    {
+      "id": 23699,
+      "name": "Mott's Custom Trailers",
+      "slug": "mott-s-custom-trailers"
+    }
+  ]
+}

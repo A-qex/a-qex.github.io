@@ -1,0 +1,13 @@
+{
+  "id": 2345,
+  "name": "MUSTANG HORSE TRAILERS",
+  "slug": "mustang-horse-trailers",
+  "logo": "logos/mustang-horse-trailers.svg",
+  "models": [
+    {
+      "id": 6121,
+      "name": "Mustang Horse Trailers",
+      "slug": "mustang-horse-trailers"
+    }
+  ]
+}

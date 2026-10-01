@@ -1,0 +1,13 @@
+{
+  "id": 10843,
+  "name": "INFINITTI TRAILERS",
+  "slug": "infinitti-trailers",
+  "logo": "logos/infinitti-trailers.svg",
+  "models": [
+    {
+      "id": 28391,
+      "name": "INFINITTI TRAILERS",
+      "slug": "infinitti-trailers"
+    }
+  ]
+}

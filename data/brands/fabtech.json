@@ -1,0 +1,23 @@
+{
+  "id": 953,
+  "name": "FABTECH",
+  "slug": "fabtech",
+  "logo": "logos/fabtech.svg",
+  "models": [
+    {
+      "id": 4169,
+      "name": "Fabtech",
+      "slug": "fabtech"
+    },
+    {
+      "id": 19263,
+      "name": "MARION FABTECH, INC",
+      "slug": "marion-fabtech-inc"
+    },
+    {
+      "id": 26443,
+      "name": "FABTECH, LLC",
+      "slug": "fabtech-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6475,
+  "name": "KIT HOMEBUILDERS WEST",
+  "slug": "kit-homebuilders-west",
+  "logo": "logos/kit-homebuilders-west.svg",
+  "models": [
+    {
+      "id": 17783,
+      "name": "KIT HomeBuilders West",
+      "slug": "kit-homebuilders-west"
+    }
+  ]
+}

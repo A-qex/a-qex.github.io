@@ -1,0 +1,28 @@
+{
+  "id": 12406,
+  "name": "ATLAS (VEXAS CORP)",
+  "slug": "atlas-vexas-corp",
+  "logo": "logos/atlas-vexas-corp.svg",
+  "models": [
+    {
+      "id": 32349,
+      "name": "Atlas",
+      "slug": "atlas"
+    },
+    {
+      "id": 38601,
+      "name": "Non-Lifted",
+      "slug": "non-lifted"
+    },
+    {
+      "id": 38602,
+      "name": "Lifted",
+      "slug": "lifted"
+    },
+    {
+      "id": 38603,
+      "name": "4 Forward Lifted",
+      "slug": "4-forward-lifted"
+    }
+  ]
+}

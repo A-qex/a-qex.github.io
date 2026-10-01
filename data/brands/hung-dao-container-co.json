@@ -1,0 +1,68 @@
+{
+  "id": 6626,
+  "name": "HUNG DAO CONTAINER CO",
+  "slug": "hung-dao-container-co",
+  "logo": "logos/hung-dao-container-co.svg",
+  "models": [
+    {
+      "id": 19536,
+      "name": "HDT2017GNR108",
+      "slug": "hdt2017gnr108"
+    },
+    {
+      "id": 19537,
+      "name": "HDT2017GNS108",
+      "slug": "hdt2017gns108"
+    },
+    {
+      "id": 19538,
+      "name": "HDT2017SL33R110",
+      "slug": "hdt2017sl33r110"
+    },
+    {
+      "id": 19539,
+      "name": "HDT2017SL33S110",
+      "slug": "hdt2017sl33s110"
+    },
+    {
+      "id": 19540,
+      "name": "HDT2017SL23-2R111",
+      "slug": "hdt2017sl23-2r111"
+    },
+    {
+      "id": 19541,
+      "name": "HDT2017SL23-2S111",
+      "slug": "hdt2017sl23-2s111"
+    },
+    {
+      "id": 19542,
+      "name": "HDT2017CB2/4S109",
+      "slug": "hdt2017cb2-4s109"
+    },
+    {
+      "id": 19543,
+      "name": "HDT2017CB2/4R109",
+      "slug": "hdt2017cb2-4r109"
+    },
+    {
+      "id": 19544,
+      "name": "HDT2017EX40/45-2R112",
+      "slug": "hdt2017ex40-45-2r112"
+    },
+    {
+      "id": 19545,
+      "name": "HDT201740/45-2S112",
+      "slug": "hdt201740-45-2s112"
+    },
+    {
+      "id": 21989,
+      "name": "HDT2017CB20-3R113",
+      "slug": "hdt2017cb20-3r113"
+    },
+    {
+      "id": 21990,
+      "name": "HDT2017CV20-3S113",
+      "slug": "hdt2017cv20-3s113"
+    }
+  ]
+}

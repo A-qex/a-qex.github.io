@@ -1,0 +1,13 @@
+{
+  "id": 12829,
+  "name": "JMA TRAILERS",
+  "slug": "jma-trailers",
+  "logo": "logos/jma-trailers.svg",
+  "models": [
+    {
+      "id": 33744,
+      "name": "JMA TRAILERS",
+      "slug": "jma-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4095,
+  "name": "GDM INCORPORATED",
+  "slug": "gdm-incorporated",
+  "logo": "logos/gdm-incorporated.svg",
+  "models": [
+    {
+      "id": 8808,
+      "name": "GDM Incorporated",
+      "slug": "gdm-incorporated"
+    }
+  ]
+}

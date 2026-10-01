@@ -1,0 +1,63 @@
+{
+  "id": 12037,
+  "name": "GATOR",
+  "slug": "gator",
+  "logo": "logos/gator.svg",
+  "models": [
+    {
+      "id": 6133,
+      "name": "Metal Systems, Inc. dba Gator Trailers",
+      "slug": "metal-systems-inc-dba-gator-trailers"
+    },
+    {
+      "id": 7309,
+      "name": "Tailgator Concepts",
+      "slug": "tailgator-concepts"
+    },
+    {
+      "id": 8711,
+      "name": "Gator Made Inc.",
+      "slug": "gator-made-inc"
+    },
+    {
+      "id": 12956,
+      "name": "Dan Gurney Alligator Motorcycles, Inc.",
+      "slug": "dan-gurney-alligator-motorcycles-inc"
+    },
+    {
+      "id": 17962,
+      "name": "PURGATORY TOWING INC.",
+      "slug": "purgatory-towing-inc"
+    },
+    {
+      "id": 22173,
+      "name": "TailGator Trailers",
+      "slug": "tailgator-trailers"
+    },
+    {
+      "id": 22657,
+      "name": "Insta-Gators Choppers, LLC",
+      "slug": "insta-gators-choppers-llc"
+    },
+    {
+      "id": 22931,
+      "name": "Mobility Solutions LLC dba TailGator Trailers",
+      "slug": "mobility-solutions-llc-dba-tailgator-trailers"
+    },
+    {
+      "id": 28059,
+      "name": "Gatorback Trailer",
+      "slug": "gatorback-trailer"
+    },
+    {
+      "id": 31181,
+      "name": "Gator",
+      "slug": "gator"
+    },
+    {
+      "id": 34806,
+      "name": "Gator Pit",
+      "slug": "gator-pit"
+    }
+  ]
+}

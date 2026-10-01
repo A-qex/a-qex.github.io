@@ -1,0 +1,293 @@
+{
+  "id": 12596,
+  "name": "GIO",
+  "slug": "gio",
+  "logo": "logos/gio.svg",
+  "models": [
+    {
+      "id": 6177,
+      "name": "Legion Motorcycle Company",
+      "slug": "legion-motorcycle-company"
+    },
+    {
+      "id": 6564,
+      "name": "LT 50",
+      "slug": "lt-50"
+    },
+    {
+      "id": 6565,
+      "name": "PX",
+      "slug": "px"
+    },
+    {
+      "id": 6566,
+      "name": "ET 2",
+      "slug": "et-2"
+    },
+    {
+      "id": 6567,
+      "name": "ET 4",
+      "slug": "et-4"
+    },
+    {
+      "id": 6568,
+      "name": "LT 150",
+      "slug": "lt-150"
+    },
+    {
+      "id": 6569,
+      "name": "X-9",
+      "slug": "x-9"
+    },
+    {
+      "id": 6573,
+      "name": "Typhoon 50",
+      "slug": "typhoon-50"
+    },
+    {
+      "id": 6574,
+      "name": "GT 200",
+      "slug": "gt-200"
+    },
+    {
+      "id": 6576,
+      "name": "LX 50",
+      "slug": "lx-50"
+    },
+    {
+      "id": 6577,
+      "name": "FLY 150",
+      "slug": "fly-150"
+    },
+    {
+      "id": 6578,
+      "name": "LX 150",
+      "slug": "lx-150"
+    },
+    {
+      "id": 6579,
+      "name": "GTS 250",
+      "slug": "gts-250"
+    },
+    {
+      "id": 6580,
+      "name": "FLY  50",
+      "slug": "fly-50"
+    },
+    {
+      "id": 27856,
+      "name": "FLY 150 new",
+      "slug": "fly-150-new"
+    },
+    {
+      "id": 27857,
+      "name": "LX / LXV / S 150 ie",
+      "slug": "lx-lxv-s-150-ie"
+    },
+    {
+      "id": 27861,
+      "name": "Typhoon 125",
+      "slug": "typhoon-125"
+    },
+    {
+      "id": 27871,
+      "name": "Primavera / Sprint 50 i-get",
+      "slug": "primavera-sprint-50-i-get"
+    },
+    {
+      "id": 27877,
+      "name": "Primavera / Sprint 50 30 mph i-get",
+      "slug": "primavera-sprint-50-30-mph-i-get"
+    },
+    {
+      "id": 27881,
+      "name": "Elettrica 30mph",
+      "slug": "elettrica-30mph"
+    },
+    {
+      "id": 27882,
+      "name": "Elettrica X",
+      "slug": "elettrica-x"
+    },
+    {
+      "id": 27883,
+      "name": "Elettrica 45mph",
+      "slug": "elettrica-45mph"
+    },
+    {
+      "id": 28067,
+      "name": "PIAGGIO FLY",
+      "slug": "piaggio-fly"
+    },
+    {
+      "id": 28387,
+      "name": "Liberty",
+      "slug": "liberty"
+    },
+    {
+      "id": 28496,
+      "name": "LT",
+      "slug": "lt"
+    },
+    {
+      "id": 28497,
+      "name": "ET",
+      "slug": "et"
+    },
+    {
+      "id": 28498,
+      "name": "BV",
+      "slug": "bv"
+    },
+    {
+      "id": 28500,
+      "name": "GT",
+      "slug": "gt"
+    },
+    {
+      "id": 28501,
+      "name": "LX",
+      "slug": "lx"
+    },
+    {
+      "id": 28502,
+      "name": "FLY",
+      "slug": "fly"
+    },
+    {
+      "id": 28503,
+      "name": "GTS",
+      "slug": "gts"
+    },
+    {
+      "id": 28506,
+      "name": "MP3",
+      "slug": "mp3"
+    },
+    {
+      "id": 28507,
+      "name": "LX/LXV",
+      "slug": "lx-lxv"
+    },
+    {
+      "id": 28508,
+      "name": "LX/LXV/S",
+      "slug": "lx-lxv-s"
+    },
+    {
+      "id": 28509,
+      "name": "LX / S",
+      "slug": "lx-s"
+    },
+    {
+      "id": 28510,
+      "name": "GTS/GTV",
+      "slug": "gts-gtv"
+    },
+    {
+      "id": 29692,
+      "name": "COAL REGION TRAILERS",
+      "slug": "coal-region-trailers"
+    },
+    {
+      "id": 30294,
+      "name": "LX / FLY",
+      "slug": "lx-fly"
+    },
+    {
+      "id": 30298,
+      "name": "LX / LXV / S / FLY",
+      "slug": "lx-lxv-s-fly"
+    },
+    {
+      "id": 30299,
+      "name": "GTS / GTV, VESPA GTS / GTV",
+      "slug": "gts-gtv-vespa-gts-gtv"
+    },
+    {
+      "id": 30300,
+      "name": "VESPA LX / LXV / S",
+      "slug": "vespa-lx-lxv-s"
+    },
+    {
+      "id": 31566,
+      "name": "M1",
+      "slug": "m1"
+    },
+    {
+      "id": 33047,
+      "name": "MKK",
+      "slug": "mkk"
+    },
+    {
+      "id": 33051,
+      "name": "MYY",
+      "slug": "myy"
+    },
+    {
+      "id": 33055,
+      "name": "MTB",
+      "slug": "mtb"
+    },
+    {
+      "id": 33059,
+      "name": "MTC",
+      "slug": "mtc"
+    },
+    {
+      "id": 33063,
+      "name": "MTD",
+      "slug": "mtd"
+    },
+    {
+      "id": 33067,
+      "name": "MTE",
+      "slug": "mte"
+    },
+    {
+      "id": 33071,
+      "name": "HTX",
+      "slug": "htx"
+    },
+    {
+      "id": 33075,
+      "name": "INNOX",
+      "slug": "innox"
+    },
+    {
+      "id": 33079,
+      "name": "MB5",
+      "slug": "mb5"
+    },
+    {
+      "id": 33083,
+      "name": "MVV",
+      "slug": "mvv"
+    },
+    {
+      "id": 33492,
+      "name": "Piaggio 1",
+      "slug": "piaggio-1"
+    },
+    {
+      "id": 34730,
+      "name": "LEGION",
+      "slug": "legion"
+    },
+    {
+      "id": 35663,
+      "name": "Adagio Collections LLC",
+      "slug": "adagio-collections-llc"
+    },
+    {
+      "id": 37481,
+      "name": "BV400",
+      "slug": "bv400"
+    },
+    {
+      "id": 38606,
+      "name": "Lake Region Trailer",
+      "slug": "lake-region-trailer"
+    }
+  ]
+}

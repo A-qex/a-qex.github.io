@@ -1,0 +1,13 @@
+{
+  "id": 10132,
+  "name": "MORAN WELDING",
+  "slug": "moran-welding",
+  "logo": "logos/moran-welding.svg",
+  "models": [
+    {
+      "id": 26197,
+      "name": "Moran Welding",
+      "slug": "moran-welding"
+    }
+  ]
+}

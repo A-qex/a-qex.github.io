@@ -1,0 +1,13 @@
+{
+  "id": 10885,
+  "name": "LITTLE MOUNTAIN",
+  "slug": "little-mountain",
+  "logo": "logos/little-mountain.svg",
+  "models": [
+    {
+      "id": 28465,
+      "name": "LITTLE MOUNTAIN",
+      "slug": "little-mountain"
+    }
+  ]
+}

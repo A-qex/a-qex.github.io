@@ -1,0 +1,18 @@
+{
+  "id": 10628,
+  "name": "FINELINE",
+  "slug": "fineline",
+  "logo": "logos/fineline.svg",
+  "models": [
+    {
+      "id": 4268,
+      "name": "Fineline Trailers",
+      "slug": "fineline-trailers"
+    },
+    {
+      "id": 27970,
+      "name": "FINELINE",
+      "slug": "fineline"
+    }
+  ]
+}

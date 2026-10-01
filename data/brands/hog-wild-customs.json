@@ -1,0 +1,13 @@
+{
+  "id": 2822,
+  "name": "HOG WILD CUSTOMS",
+  "slug": "hog-wild-customs",
+  "logo": "logos/hog-wild-customs.svg",
+  "models": [
+    {
+      "id": 6763,
+      "name": "Hog Wild Customs",
+      "slug": "hog-wild-customs"
+    }
+  ]
+}

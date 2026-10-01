@@ -1,0 +1,13 @@
+{
+  "id": 10732,
+  "name": "FABRINEERING",
+  "slug": "fabrineering",
+  "logo": "logos/fabrineering.svg",
+  "models": [
+    {
+      "id": 28176,
+      "name": "FABRINEERING",
+      "slug": "fabrineering"
+    }
+  ]
+}

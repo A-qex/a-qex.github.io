@@ -1,0 +1,53 @@
+{
+  "id": 8803,
+  "name": "LONE STAR",
+  "slug": "lone-star",
+  "logo": "logos/lone-star.svg",
+  "models": [
+    {
+      "id": 5889,
+      "name": "Lone Star Oryogenics",
+      "slug": "lone-star-oryogenics"
+    },
+    {
+      "id": 5890,
+      "name": "Lone Star Grillz",
+      "slug": "lone-star-grillz"
+    },
+    {
+      "id": 5891,
+      "name": "Lone Star Trailer",
+      "slug": "lone-star-trailer"
+    },
+    {
+      "id": 5892,
+      "name": "Lone Star Trailer Services",
+      "slug": "lone-star-trailer-services"
+    },
+    {
+      "id": 22414,
+      "name": "Lone Star Roaster Trailer",
+      "slug": "lone-star-roaster-trailer"
+    },
+    {
+      "id": 22901,
+      "name": "Lone Star",
+      "slug": "lone-star"
+    },
+    {
+      "id": 27975,
+      "name": "Lone Star Body Systems LLC",
+      "slug": "lone-star-body-systems-llc"
+    },
+    {
+      "id": 33003,
+      "name": "LONE STAR TRAILERS LLC",
+      "slug": "lone-star-trailers-llc"
+    },
+    {
+      "id": 34902,
+      "name": "Lone Star",
+      "slug": "lone-star"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2116,
+  "name": "LANIER MARINE TRAILERS",
+  "slug": "lanier-marine-trailers",
+  "logo": "logos/lanier-marine-trailers.svg",
+  "models": [
+    {
+      "id": 5887,
+      "name": "Lanier Marine Trailers",
+      "slug": "lanier-marine-trailers"
+    }
+  ]
+}

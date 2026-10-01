@@ -1,0 +1,13 @@
+{
+  "id": 2571,
+  "name": "MONITOR SYSTEMS",
+  "slug": "monitor-systems",
+  "logo": "logos/monitor-systems.svg",
+  "models": [
+    {
+      "id": 6400,
+      "name": "Monitor Systems",
+      "slug": "monitor-systems"
+    }
+  ]
+}

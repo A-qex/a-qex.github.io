@@ -1,0 +1,13 @@
+{
+  "id": 1513,
+  "name": "GREENKRAFT",
+  "slug": "greenkraft",
+  "logo": "logos/greenkraft.svg",
+  "models": [
+    {
+      "id": 4907,
+      "name": "GREENKRAFT",
+      "slug": "greenkraft"
+    }
+  ]
+}

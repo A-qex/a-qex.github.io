@@ -1,0 +1,13 @@
+{
+  "id": 6151,
+  "name": "MEEKS TRUCK & TRAILER",
+  "slug": "meeks-truck-trailer",
+  "logo": "logos/meeks-truck-trailer.svg",
+  "models": [
+    {
+      "id": 16284,
+      "name": "Meeks Truck & Trailer",
+      "slug": "meeks-truck-trailer"
+    }
+  ]
+}

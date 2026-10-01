@@ -1,0 +1,28 @@
+{
+  "id": 12056,
+  "name": "MKING",
+  "slug": "mking",
+  "logo": "logos/mking.svg",
+  "models": [
+    {
+      "id": 31352,
+      "name": "M80",
+      "slug": "m80"
+    },
+    {
+      "id": 31353,
+      "name": "M100",
+      "slug": "m100"
+    },
+    {
+      "id": 31354,
+      "name": "M120",
+      "slug": "m120"
+    },
+    {
+      "id": 31355,
+      "name": "EM65",
+      "slug": "em65"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12775,
+  "name": "LIVE MORE",
+  "slug": "live-more",
+  "logo": "logos/live-more.svg",
+  "models": [
+    {
+      "id": 33634,
+      "name": "LIVE MORE",
+      "slug": "live-more"
+    }
+  ]
+}

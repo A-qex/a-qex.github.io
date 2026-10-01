@@ -1,0 +1,13 @@
+{
+  "id": 4250,
+  "name": "MCCANN'S CUSTOMS",
+  "slug": "mccann-s-customs",
+  "logo": "logos/mccann-s-customs.svg",
+  "models": [
+    {
+      "id": 9031,
+      "name": "McCann's Customs",
+      "slug": "mccann-s-customs"
+    }
+  ]
+}

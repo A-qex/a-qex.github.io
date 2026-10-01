@@ -1,0 +1,93 @@
+{
+  "id": 4353,
+  "name": "MAGNUM",
+  "slug": "magnum",
+  "logo": "logos/magnum.svg",
+  "models": [
+    {
+      "id": 3783,
+      "name": "Magnum Choppers",
+      "slug": "magnum-choppers"
+    },
+    {
+      "id": 7992,
+      "name": "Magnum Fire and Safety Systems",
+      "slug": "magnum-fire-and-safety-systems"
+    },
+    {
+      "id": 8146,
+      "name": "Magnum Trailers of Austin",
+      "slug": "magnum-trailers-of-austin"
+    },
+    {
+      "id": 9006,
+      "name": "Magnum Products",
+      "slug": "magnum-products"
+    },
+    {
+      "id": 9851,
+      "name": "M Series",
+      "slug": "m-series"
+    },
+    {
+      "id": 9852,
+      "name": "S Series",
+      "slug": "s-series"
+    },
+    {
+      "id": 9853,
+      "name": "B Series",
+      "slug": "b-series"
+    },
+    {
+      "id": 9855,
+      "name": "D Series",
+      "slug": "d-series"
+    },
+    {
+      "id": 9856,
+      "name": "R Series",
+      "slug": "r-series"
+    },
+    {
+      "id": 9857,
+      "name": "Millenium",
+      "slug": "millenium"
+    },
+    {
+      "id": 14516,
+      "name": "Magnum Trailer Manufacturing",
+      "slug": "magnum-trailer-manufacturing"
+    },
+    {
+      "id": 17699,
+      "name": "22 Magnum",
+      "slug": "22-magnum"
+    },
+    {
+      "id": 17700,
+      "name": "357 Magnum",
+      "slug": "357-magnum"
+    },
+    {
+      "id": 17701,
+      "name": "44 Magnum",
+      "slug": "44-magnum"
+    },
+    {
+      "id": 17702,
+      "name": "50 Caliber Magnum",
+      "slug": "50-caliber-magnum"
+    },
+    {
+      "id": 17703,
+      "name": "Bazooka",
+      "slug": "bazooka"
+    },
+    {
+      "id": 23818,
+      "name": "Magnum Trailer & Equipment Inc.",
+      "slug": "magnum-trailer-equipment-inc"
+    }
+  ]
+}

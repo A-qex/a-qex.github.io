@@ -1,0 +1,23 @@
+{
+  "id": 12683,
+  "name": "GCP",
+  "slug": "gcp",
+  "logo": "logos/gcp.svg",
+  "models": [
+    {
+      "id": 33245,
+      "name": "X4",
+      "slug": "x4"
+    },
+    {
+      "id": 33246,
+      "name": "X6",
+      "slug": "x6"
+    },
+    {
+      "id": 37158,
+      "name": "GCP",
+      "slug": "gcp"
+    }
+  ]
+}

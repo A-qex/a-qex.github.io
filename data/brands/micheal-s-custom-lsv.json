@@ -1,0 +1,13 @@
+{
+  "id": 9995,
+  "name": "MICHEAL'S CUSTOM LSV",
+  "slug": "micheal-s-custom-lsv",
+  "logo": "logos/micheal-s-custom-lsv.svg",
+  "models": [
+    {
+      "id": 25848,
+      "name": "Michael's Custom LSV",
+      "slug": "michael-s-custom-lsv"
+    }
+  ]
+}

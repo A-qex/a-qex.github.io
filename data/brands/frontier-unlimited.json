@@ -1,0 +1,13 @@
+{
+  "id": 12962,
+  "name": "FRONTIER UNLIMITED",
+  "slug": "frontier-unlimited",
+  "logo": "logos/frontier-unlimited.svg",
+  "models": [
+    {
+      "id": 34055,
+      "name": "Frontier Unlimited",
+      "slug": "frontier-unlimited"
+    }
+  ]
+}

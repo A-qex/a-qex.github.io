@@ -1,0 +1,13 @@
+{
+  "id": 2847,
+  "name": "NEO MANUFACTURING",
+  "slug": "neo-manufacturing",
+  "logo": "logos/neo-manufacturing.svg",
+  "models": [
+    {
+      "id": 6790,
+      "name": "Neo Manufacturing",
+      "slug": "neo-manufacturing"
+    }
+  ]
+}

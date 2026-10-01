@@ -1,0 +1,13 @@
+{
+  "id": 14148,
+  "name": "HUACHEN",
+  "slug": "huachen",
+  "logo": "logos/huachen.svg",
+  "models": [
+    {
+      "id": 38163,
+      "name": "HC",
+      "slug": "hc"
+    }
+  ]
+}

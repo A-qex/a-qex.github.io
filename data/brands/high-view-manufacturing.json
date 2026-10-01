@@ -1,0 +1,13 @@
+{
+  "id": 9602,
+  "name": "HIGH VIEW MANUFACTURING",
+  "slug": "high-view-manufacturing",
+  "logo": "logos/high-view-manufacturing.svg",
+  "models": [
+    {
+      "id": 24051,
+      "name": "High View Manufacturing",
+      "slug": "high-view-manufacturing"
+    }
+  ]
+}

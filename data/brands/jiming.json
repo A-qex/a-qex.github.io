@@ -1,0 +1,33 @@
+{
+  "id": 12157,
+  "name": "JIMING",
+  "slug": "jiming",
+  "logo": "logos/jiming.svg",
+  "models": [
+    {
+      "id": 31586,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31753,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31758,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31763,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    },
+    {
+      "id": 31768,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    }
+  ]
+}

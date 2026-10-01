@@ -1,0 +1,198 @@
+{
+  "id": 9678,
+  "name": "ML",
+  "slug": "ml",
+  "logo": "logos/ml.svg",
+  "models": [
+    {
+      "id": 4354,
+      "name": "Brumley Manufacturing",
+      "slug": "brumley-manufacturing"
+    },
+    {
+      "id": 5481,
+      "name": "LIBERTY SEAMLESS ENTERPRISES",
+      "slug": "liberty-seamless-enterprises"
+    },
+    {
+      "id": 5954,
+      "name": "Hamlin Trailer Manufacturer",
+      "slug": "hamlin-trailer-manufacturer"
+    },
+    {
+      "id": 6338,
+      "name": "MMLJ, Inc.",
+      "slug": "mmlj-inc"
+    },
+    {
+      "id": 8342,
+      "name": "Streamline Designs",
+      "slug": "streamline-designs"
+    },
+    {
+      "id": 8343,
+      "name": "Streamline Precision",
+      "slug": "streamline-precision"
+    },
+    {
+      "id": 8983,
+      "name": "PAMLICO TRAILERS",
+      "slug": "pamlico-trailers"
+    },
+    {
+      "id": 9142,
+      "name": "Streamliner Motorcycles",
+      "slug": "streamliner-motorcycles"
+    },
+    {
+      "id": 10005,
+      "name": "Brumley's Welding LLC",
+      "slug": "brumley-s-welding-llc"
+    },
+    {
+      "id": 16215,
+      "name": "Dreamline",
+      "slug": "dreamline"
+    },
+    {
+      "id": 20453,
+      "name": "Hamlet Custom Haulers LLC Trailer",
+      "slug": "hamlet-custom-haulers-llc-trailer"
+    },
+    {
+      "id": 22945,
+      "name": "Ghormley Mechanical Industries Inc.",
+      "slug": "ghormley-mechanical-industries-inc"
+    },
+    {
+      "id": 22954,
+      "name": "Streamline International",
+      "slug": "streamline-international"
+    },
+    {
+      "id": 24671,
+      "name": "E100",
+      "slug": "e100"
+    },
+    {
+      "id": 24672,
+      "name": "E200",
+      "slug": "e200"
+    },
+    {
+      "id": 24673,
+      "name": "E300",
+      "slug": "e300"
+    },
+    {
+      "id": 24674,
+      "name": "E400",
+      "slug": "e400"
+    },
+    {
+      "id": 24675,
+      "name": "E500",
+      "slug": "e500"
+    },
+    {
+      "id": 24676,
+      "name": "E600",
+      "slug": "e600"
+    },
+    {
+      "id": 24677,
+      "name": "E700",
+      "slug": "e700"
+    },
+    {
+      "id": 24678,
+      "name": "E800",
+      "slug": "e800"
+    },
+    {
+      "id": 24679,
+      "name": "E900",
+      "slug": "e900"
+    },
+    {
+      "id": 24680,
+      "name": "H100",
+      "slug": "h100"
+    },
+    {
+      "id": 24681,
+      "name": "H200",
+      "slug": "h200"
+    },
+    {
+      "id": 24682,
+      "name": "H300",
+      "slug": "h300"
+    },
+    {
+      "id": 24683,
+      "name": "H400",
+      "slug": "h400"
+    },
+    {
+      "id": 24684,
+      "name": "H500",
+      "slug": "h500"
+    },
+    {
+      "id": 24685,
+      "name": "H600",
+      "slug": "h600"
+    },
+    {
+      "id": 27192,
+      "name": "DT",
+      "slug": "dt"
+    },
+    {
+      "id": 27193,
+      "name": "DS",
+      "slug": "ds"
+    },
+    {
+      "id": 27493,
+      "name": "THML",
+      "slug": "thml"
+    },
+    {
+      "id": 28355,
+      "name": "CITY Cobra",
+      "slug": "city-cobra"
+    },
+    {
+      "id": 28356,
+      "name": "CITY Cruiser",
+      "slug": "city-cruiser"
+    },
+    {
+      "id": 28357,
+      "name": "CITY Light",
+      "slug": "city-light"
+    },
+    {
+      "id": 28845,
+      "name": "Armlift",
+      "slug": "armlift"
+    },
+    {
+      "id": 30120,
+      "name": "Windcatcher",
+      "slug": "windcatcher"
+    },
+    {
+      "id": 30121,
+      "name": "Viper",
+      "slug": "viper"
+    },
+    {
+      "id": 32261,
+      "name": "Cobra Gyro",
+      "slug": "cobra-gyro"
+    }
+  ]
+}

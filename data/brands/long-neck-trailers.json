@@ -1,0 +1,13 @@
+{
+  "id": 2657,
+  "name": "LONG NECK TRAILERS",
+  "slug": "long-neck-trailers",
+  "logo": "logos/long-neck-trailers.svg",
+  "models": [
+    {
+      "id": 6526,
+      "name": "Long Neck Trailers",
+      "slug": "long-neck-trailers"
+    }
+  ]
+}

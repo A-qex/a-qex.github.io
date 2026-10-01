@@ -1,0 +1,13 @@
+{
+  "id": 13354,
+  "name": "MYERSMADE",
+  "slug": "myersmade",
+  "logo": "logos/myersmade.svg",
+  "models": [
+    {
+      "id": 35401,
+      "name": "Myersmade",
+      "slug": "myersmade"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9867,
+  "name": "FARM BOSS TRAILER",
+  "slug": "farm-boss-trailer",
+  "logo": "logos/farm-boss-trailer.svg",
+  "models": [
+    {
+      "id": 25389,
+      "name": "Farm Boss Trailer",
+      "slug": "farm-boss-trailer"
+    }
+  ]
+}

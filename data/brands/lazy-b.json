@@ -1,0 +1,13 @@
+{
+  "id": 6203,
+  "name": "LAZY B",
+  "slug": "lazy-b",
+  "logo": "logos/lazy-b.svg",
+  "models": [
+    {
+      "id": 17208,
+      "name": "Lazy B Trailer",
+      "slug": "lazy-b-trailer"
+    }
+  ]
+}

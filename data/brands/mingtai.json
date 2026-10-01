@@ -1,0 +1,58 @@
+{
+  "id": 13844,
+  "name": "MINGTAI",
+  "slug": "mingtai",
+  "logo": "logos/mingtai.svg",
+  "models": [
+    {
+      "id": 37189,
+      "name": "Mingtai",
+      "slug": "mingtai"
+    },
+    {
+      "id": 37894,
+      "name": "MTS-FTS",
+      "slug": "mts-fts"
+    },
+    {
+      "id": 37895,
+      "name": "MTA-FTA",
+      "slug": "mta-fta"
+    },
+    {
+      "id": 37896,
+      "name": "MTBK-FTB",
+      "slug": "mtbk-ftb"
+    },
+    {
+      "id": 37897,
+      "name": "MTGW-FTG",
+      "slug": "mtgw-ftg"
+    },
+    {
+      "id": 37898,
+      "name": "MTR-FTR",
+      "slug": "mtr-ftr"
+    },
+    {
+      "id": 37899,
+      "name": "MTPT-PT",
+      "slug": "mtpt-pt"
+    },
+    {
+      "id": 37900,
+      "name": "MTRVT-RV",
+      "slug": "mtrvt-rv"
+    },
+    {
+      "id": 37901,
+      "name": "MTTB",
+      "slug": "mttb"
+    },
+    {
+      "id": 37902,
+      "name": "GC",
+      "slug": "gc"
+    }
+  ]
+}

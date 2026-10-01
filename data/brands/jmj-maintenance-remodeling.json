@@ -1,0 +1,13 @@
+{
+  "id": 4195,
+  "name": "JMJ MAINTENANCE & REMODELING",
+  "slug": "jmj-maintenance-remodeling",
+  "logo": "logos/jmj-maintenance-remodeling.svg",
+  "models": [
+    {
+      "id": 8953,
+      "name": "JMJ Maintenance & Remodeling",
+      "slug": "jmj-maintenance-remodeling"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 12363,
+  "name": "I4 E-CARTS",
+  "slug": "i4-e-carts",
+  "logo": "logos/i4-e-carts.svg",
+  "models": [
+    {
+      "id": 32264,
+      "name": "Shark",
+      "slug": "shark"
+    },
+    {
+      "id": 32265,
+      "name": "Turtle",
+      "slug": "turtle"
+    }
+  ]
+}

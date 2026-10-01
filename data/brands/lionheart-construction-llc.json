@@ -1,0 +1,53 @@
+{
+  "id": 11464,
+  "name": "LIONHEART CONSTRUCTION LLC",
+  "slug": "lionheart-construction-llc",
+  "logo": "logos/lionheart-construction-llc.svg",
+  "models": [
+    {
+      "id": 29651,
+      "name": "TMH Standard",
+      "slug": "tmh-standard"
+    },
+    {
+      "id": 29652,
+      "name": "TMH Oversize",
+      "slug": "tmh-oversize"
+    },
+    {
+      "id": 29653,
+      "name": "TMH Park Model",
+      "slug": "tmh-park-model"
+    },
+    {
+      "id": 29654,
+      "name": "Duchess",
+      "slug": "duchess"
+    },
+    {
+      "id": 29655,
+      "name": "Empress",
+      "slug": "empress"
+    },
+    {
+      "id": 29656,
+      "name": "Contessa",
+      "slug": "contessa"
+    },
+    {
+      "id": 29657,
+      "name": "Huntress",
+      "slug": "huntress"
+    },
+    {
+      "id": 29658,
+      "name": "Valkyrie",
+      "slug": "valkyrie"
+    },
+    {
+      "id": 29659,
+      "name": "Bugout",
+      "slug": "bugout"
+    }
+  ]
+}

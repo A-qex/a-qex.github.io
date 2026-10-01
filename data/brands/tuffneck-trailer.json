@@ -1,0 +1,13 @@
+{
+  "id": 14255,
+  "name": "TUFFNECK TRAILER",
+  "slug": "tuffneck-trailer",
+  "logo": "logos/tuffneck-trailer.svg",
+  "models": [
+    {
+      "id": 38626,
+      "name": "Tuffneck Trailer",
+      "slug": "tuffneck-trailer"
+    }
+  ]
+}

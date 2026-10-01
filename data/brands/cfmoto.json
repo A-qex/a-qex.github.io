@@ -61,8 +61,8 @@
     },
     {
       "id": 31934,
-      "name": "IBEX800",
-      "slug": "ibex800"
+      "name": "IBEX 800",
+      "slug": "ibex-800"
     },
     {
       "id": 31936,
@@ -108,6 +108,16 @@
       "id": 36108,
       "name": "800NK",
       "slug": "800nk"
+    },
+    {
+      "id": 38556,
+      "name": "IBEX 950",
+      "slug": "ibex-950"
+    },
+    {
+      "id": 38557,
+      "name": "XFORCE",
+      "slug": "xforce"
     }
   ]
 }

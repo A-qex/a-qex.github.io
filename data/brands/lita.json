@@ -1,0 +1,33 @@
+{
+  "id": 1999,
+  "name": "LITA",
+  "slug": "lita",
+  "logo": "logos/lita.svg",
+  "models": [
+    {
+      "id": 5586,
+      "name": "2S",
+      "slug": "2s"
+    },
+    {
+      "id": 5587,
+      "name": "4S",
+      "slug": "4s"
+    },
+    {
+      "id": 5588,
+      "name": "6S",
+      "slug": "6s"
+    },
+    {
+      "id": 5589,
+      "name": "2T",
+      "slug": "2t"
+    },
+    {
+      "id": 10037,
+      "name": "Military Spec. Manufacturing",
+      "slug": "military-spec-manufacturing"
+    }
+  ]
+}

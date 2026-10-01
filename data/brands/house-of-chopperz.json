@@ -1,0 +1,13 @@
+{
+  "id": 8816,
+  "name": "HOUSE OF CHOPPERZ",
+  "slug": "house-of-chopperz",
+  "logo": "logos/house-of-chopperz.svg",
+  "models": [
+    {
+      "id": 22914,
+      "name": "House of Chopperz",
+      "slug": "house-of-chopperz"
+    }
+  ]
+}

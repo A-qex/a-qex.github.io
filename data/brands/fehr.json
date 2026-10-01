@@ -1,0 +1,33 @@
+{
+  "id": 10268,
+  "name": "FEHR",
+  "slug": "fehr",
+  "logo": "logos/fehr.svg",
+  "models": [
+    {
+      "id": 4230,
+      "name": "Fehr Industrial Manufacturing",
+      "slug": "fehr-industrial-manufacturing"
+    },
+    {
+      "id": 5766,
+      "name": "Katharina Loewwen dba Taller Fehr",
+      "slug": "katharina-loewwen-dba-taller-fehr"
+    },
+    {
+      "id": 20310,
+      "name": "Carrocerias Fehr",
+      "slug": "carrocerias-fehr"
+    },
+    {
+      "id": 27444,
+      "name": "Fehr",
+      "slug": "fehr"
+    },
+    {
+      "id": 36475,
+      "name": "Fehring",
+      "slug": "fehring"
+    }
+  ]
+}

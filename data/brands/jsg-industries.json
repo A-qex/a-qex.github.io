@@ -1,0 +1,13 @@
+{
+  "id": 1966,
+  "name": "JSG INDUSTRIES",
+  "slug": "jsg-industries",
+  "logo": "logos/jsg-industries.svg",
+  "models": [
+    {
+      "id": 5512,
+      "name": "JSG Industries Inc.",
+      "slug": "jsg-industries-inc"
+    }
+  ]
+}

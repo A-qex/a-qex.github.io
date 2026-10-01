@@ -1,0 +1,13 @@
+{
+  "id": 1668,
+  "name": "HOSS FABRICATORS",
+  "slug": "hoss-fabricators",
+  "logo": "logos/hoss-fabricators.svg",
+  "models": [
+    {
+      "id": 5700,
+      "name": "Hoss Fabricators",
+      "slug": "hoss-fabricators"
+    }
+  ]
+}

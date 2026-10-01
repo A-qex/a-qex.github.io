@@ -1,0 +1,13 @@
+{
+  "id": 1946,
+  "name": "KWIK LOAD",
+  "slug": "kwik-load",
+  "logo": "logos/kwik-load.svg",
+  "models": [
+    {
+      "id": 5480,
+      "name": "Kwik Load",
+      "slug": "kwik-load"
+    }
+  ]
+}

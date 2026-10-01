@@ -1,0 +1,848 @@
+{
+  "id": 460,
+  "name": "FORD",
+  "slug": "ford",
+  "logo": "logos/ford.svg",
+  "models": [
+    {
+      "id": 1778,
+      "name": "Crown Victoria",
+      "slug": "crown-victoria"
+    },
+    {
+      "id": 1779,
+      "name": "Focus",
+      "slug": "focus"
+    },
+    {
+      "id": 1780,
+      "name": "Fusion",
+      "slug": "fusion"
+    },
+    {
+      "id": 1781,
+      "name": "Mustang",
+      "slug": "mustang"
+    },
+    {
+      "id": 1782,
+      "name": "Taurus",
+      "slug": "taurus"
+    },
+    {
+      "id": 1796,
+      "name": "E-150",
+      "slug": "e-150"
+    },
+    {
+      "id": 1797,
+      "name": "Edge",
+      "slug": "edge"
+    },
+    {
+      "id": 1798,
+      "name": "Escape",
+      "slug": "escape"
+    },
+    {
+      "id": 1799,
+      "name": "Expedition",
+      "slug": "expedition"
+    },
+    {
+      "id": 1800,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 1801,
+      "name": "F-150",
+      "slug": "f-150"
+    },
+    {
+      "id": 1802,
+      "name": "Flex",
+      "slug": "flex"
+    },
+    {
+      "id": 1803,
+      "name": "Ranger",
+      "slug": "ranger"
+    },
+    {
+      "id": 1804,
+      "name": "Explorer Sport Trac",
+      "slug": "explorer-sport-trac"
+    },
+    {
+      "id": 1805,
+      "name": "F-250",
+      "slug": "f-250"
+    },
+    {
+      "id": 1806,
+      "name": "F-350",
+      "slug": "f-350"
+    },
+    {
+      "id": 1807,
+      "name": "F-450",
+      "slug": "f-450"
+    },
+    {
+      "id": 1808,
+      "name": "F-550",
+      "slug": "f-550"
+    },
+    {
+      "id": 1809,
+      "name": "F-650",
+      "slug": "f-650"
+    },
+    {
+      "id": 1810,
+      "name": "F-750",
+      "slug": "f-750"
+    },
+    {
+      "id": 1811,
+      "name": "Transit Connect",
+      "slug": "transit-connect"
+    },
+    {
+      "id": 1817,
+      "name": "E-250",
+      "slug": "e-250"
+    },
+    {
+      "id": 1818,
+      "name": "E-350",
+      "slug": "e-350"
+    },
+    {
+      "id": 1819,
+      "name": "E-450",
+      "slug": "e-450"
+    },
+    {
+      "id": 1820,
+      "name": "Expedition MAX",
+      "slug": "expedition-max"
+    },
+    {
+      "id": 2345,
+      "name": "Thunderbird",
+      "slug": "thunderbird"
+    },
+    {
+      "id": 2346,
+      "name": "GT",
+      "slug": "gt"
+    },
+    {
+      "id": 2347,
+      "name": "Five Hundred",
+      "slug": "five-hundred"
+    },
+    {
+      "id": 2370,
+      "name": "Excursion",
+      "slug": "excursion"
+    },
+    {
+      "id": 2379,
+      "name": "Freestyle",
+      "slug": "freestyle"
+    },
+    {
+      "id": 2384,
+      "name": "Freestar",
+      "slug": "freestar"
+    },
+    {
+      "id": 2737,
+      "name": "Motorhome Chassis",
+      "slug": "motorhome-chassis"
+    },
+    {
+      "id": 3160,
+      "name": "Taurus X",
+      "slug": "taurus-x"
+    },
+    {
+      "id": 3267,
+      "name": "Fiesta",
+      "slug": "fiesta"
+    },
+    {
+      "id": 3410,
+      "name": "Commercial Chassis",
+      "slug": "commercial-chassis"
+    },
+    {
+      "id": 3462,
+      "name": "C-Max",
+      "slug": "c-max"
+    },
+    {
+      "id": 3608,
+      "name": "Transit",
+      "slug": "transit"
+    },
+    {
+      "id": 4563,
+      "name": "Affordable Aluminum",
+      "slug": "affordable-aluminum"
+    },
+    {
+      "id": 4645,
+      "name": "Eagle Ford Tanks & Trailers LLC",
+      "slug": "eagle-ford-tanks-trailers-llc"
+    },
+    {
+      "id": 5181,
+      "name": "Escort",
+      "slug": "escort"
+    },
+    {
+      "id": 5182,
+      "name": "ZX2",
+      "slug": "zx2"
+    },
+    {
+      "id": 5264,
+      "name": "Windstar",
+      "slug": "windstar"
+    },
+    {
+      "id": 5342,
+      "name": "E-550",
+      "slug": "e-550"
+    },
+    {
+      "id": 5346,
+      "name": "B-750",
+      "slug": "b-750"
+    },
+    {
+      "id": 5361,
+      "name": "F-800",
+      "slug": "f-800"
+    },
+    {
+      "id": 5868,
+      "name": "Explorer Sport",
+      "slug": "explorer-sport"
+    },
+    {
+      "id": 6243,
+      "name": "Milford Welding & Manufacturing Inc.",
+      "slug": "milford-welding-manufacturing-inc"
+    },
+    {
+      "id": 6703,
+      "name": "Aspire",
+      "slug": "aspire"
+    },
+    {
+      "id": 6730,
+      "name": "Probe",
+      "slug": "probe"
+    },
+    {
+      "id": 6731,
+      "name": "Contour",
+      "slug": "contour"
+    },
+    {
+      "id": 6825,
+      "name": "Bronco",
+      "slug": "bronco"
+    },
+    {
+      "id": 6857,
+      "name": "Aerostar",
+      "slug": "aerostar"
+    },
+    {
+      "id": 7331,
+      "name": "F-150 Heritage",
+      "slug": "f-150-heritage"
+    },
+    {
+      "id": 7985,
+      "name": "Waterford Tank and Fabrication, LTD",
+      "slug": "waterford-tank-and-fabrication-ltd"
+    },
+    {
+      "id": 9047,
+      "name": "Milford Pipe & Supply",
+      "slug": "milford-pipe-supply"
+    },
+    {
+      "id": 9213,
+      "name": "L8501",
+      "slug": "l8501"
+    },
+    {
+      "id": 9214,
+      "name": "LT8501",
+      "slug": "lt8501"
+    },
+    {
+      "id": 9215,
+      "name": "L9501",
+      "slug": "l9501"
+    },
+    {
+      "id": 9216,
+      "name": "LT9501",
+      "slug": "lt9501"
+    },
+    {
+      "id": 9217,
+      "name": "L8511",
+      "slug": "l8511"
+    },
+    {
+      "id": 9218,
+      "name": "LT8511",
+      "slug": "lt8511"
+    },
+    {
+      "id": 9219,
+      "name": "L9511",
+      "slug": "l9511"
+    },
+    {
+      "id": 9220,
+      "name": "LT9511",
+      "slug": "lt9511"
+    },
+    {
+      "id": 9221,
+      "name": "L8513",
+      "slug": "l8513"
+    },
+    {
+      "id": 9222,
+      "name": "LT8513",
+      "slug": "lt8513"
+    },
+    {
+      "id": 9223,
+      "name": "L9513",
+      "slug": "l9513"
+    },
+    {
+      "id": 9224,
+      "name": "LT9513",
+      "slug": "lt9513"
+    },
+    {
+      "id": 9225,
+      "name": "L9522",
+      "slug": "l9522"
+    },
+    {
+      "id": 9226,
+      "name": "LT9522",
+      "slug": "lt9522"
+    },
+    {
+      "id": 9227,
+      "name": "A8513",
+      "slug": "a8513"
+    },
+    {
+      "id": 9228,
+      "name": "AT8513",
+      "slug": "at8513"
+    },
+    {
+      "id": 9229,
+      "name": "A9513",
+      "slug": "a9513"
+    },
+    {
+      "id": 9230,
+      "name": "AT9513",
+      "slug": "at9513"
+    },
+    {
+      "id": 9231,
+      "name": "A9522",
+      "slug": "a9522"
+    },
+    {
+      "id": 9232,
+      "name": "AT9522",
+      "slug": "at9522"
+    },
+    {
+      "id": 9268,
+      "name": "B800",
+      "slug": "b800"
+    },
+    {
+      "id": 9270,
+      "name": "F-Super Duty",
+      "slug": "f-super-duty"
+    },
+    {
+      "id": 9272,
+      "name": "F-700",
+      "slug": "f-700"
+    },
+    {
+      "id": 9282,
+      "name": "P700",
+      "slug": "p700"
+    },
+    {
+      "id": 9283,
+      "name": "P800",
+      "slug": "p800"
+    },
+    {
+      "id": 9284,
+      "name": "FT900",
+      "slug": "ft900"
+    },
+    {
+      "id": 9285,
+      "name": "L8000",
+      "slug": "l8000"
+    },
+    {
+      "id": 9286,
+      "name": "L9000",
+      "slug": "l9000"
+    },
+    {
+      "id": 9287,
+      "name": "LL9000",
+      "slug": "ll9000"
+    },
+    {
+      "id": 9288,
+      "name": "LLA9000",
+      "slug": "lla9000"
+    },
+    {
+      "id": 9289,
+      "name": "LLS9000",
+      "slug": "lls9000"
+    },
+    {
+      "id": 9290,
+      "name": "LS8000",
+      "slug": "ls8000"
+    },
+    {
+      "id": 9291,
+      "name": "LS9000",
+      "slug": "ls9000"
+    },
+    {
+      "id": 9292,
+      "name": "LT8000",
+      "slug": "lt8000"
+    },
+    {
+      "id": 9293,
+      "name": "LT9000",
+      "slug": "lt9000"
+    },
+    {
+      "id": 9294,
+      "name": "LTS8000",
+      "slug": "lts8000"
+    },
+    {
+      "id": 9295,
+      "name": "LTS9000",
+      "slug": "lts9000"
+    },
+    {
+      "id": 9296,
+      "name": "LTL9000",
+      "slug": "ltl9000"
+    },
+    {
+      "id": 9297,
+      "name": "LTLA9000",
+      "slug": "ltla9000"
+    },
+    {
+      "id": 9298,
+      "name": "LTLS9000",
+      "slug": "ltls9000"
+    },
+    {
+      "id": 9299,
+      "name": "LA8000",
+      "slug": "la8000"
+    },
+    {
+      "id": 9300,
+      "name": "LA9000",
+      "slug": "la9000"
+    },
+    {
+      "id": 9301,
+      "name": "LTA9000",
+      "slug": "lta9000"
+    },
+    {
+      "id": 9302,
+      "name": "LN7000",
+      "slug": "ln7000"
+    },
+    {
+      "id": 9303,
+      "name": "LN8000",
+      "slug": "ln8000"
+    },
+    {
+      "id": 9304,
+      "name": "LN9000",
+      "slug": "ln9000"
+    },
+    {
+      "id": 9305,
+      "name": "LNT8000",
+      "slug": "lnt8000"
+    },
+    {
+      "id": 9306,
+      "name": "LNT9000",
+      "slug": "lnt9000"
+    },
+    {
+      "id": 9307,
+      "name": "CF8000",
+      "slug": "cf8000"
+    },
+    {
+      "id": 9308,
+      "name": "CFT8000",
+      "slug": "cft8000"
+    },
+    {
+      "id": 9312,
+      "name": "CF7000",
+      "slug": "cf7000"
+    },
+    {
+      "id": 9637,
+      "name": "Fords Trailer Sales",
+      "slug": "fords-trailer-sales"
+    },
+    {
+      "id": 10378,
+      "name": "Festiva",
+      "slug": "festiva"
+    },
+    {
+      "id": 11942,
+      "name": "Low Cab Forward",
+      "slug": "low-cab-forward"
+    },
+    {
+      "id": 13958,
+      "name": "Tempo",
+      "slug": "tempo"
+    },
+    {
+      "id": 13977,
+      "name": "B600",
+      "slug": "b600"
+    },
+    {
+      "id": 13978,
+      "name": "B700",
+      "slug": "b700"
+    },
+    {
+      "id": 13979,
+      "name": "F-600",
+      "slug": "f-600"
+    },
+    {
+      "id": 13980,
+      "name": "Recreational Vehicle",
+      "slug": "recreational-vehicle"
+    },
+    {
+      "id": 13981,
+      "name": "F-590",
+      "slug": "f-590"
+    },
+    {
+      "id": 13983,
+      "name": "P600",
+      "slug": "p600"
+    },
+    {
+      "id": 14148,
+      "name": "CL9000",
+      "slug": "cl9000"
+    },
+    {
+      "id": 14149,
+      "name": "CLT9000",
+      "slug": "clt9000"
+    },
+    {
+      "id": 14150,
+      "name": "Bronco II",
+      "slug": "bronco-ii"
+    },
+    {
+      "id": 14152,
+      "name": "FT800",
+      "slug": "ft800"
+    },
+    {
+      "id": 14153,
+      "name": "CT8000",
+      "slug": "ct8000"
+    },
+    {
+      "id": 14154,
+      "name": "C800",
+      "slug": "c800"
+    },
+    {
+      "id": 14155,
+      "name": "C8000",
+      "slug": "c8000"
+    },
+    {
+      "id": 14196,
+      "name": "Laser",
+      "slug": "laser"
+    },
+    {
+      "id": 14199,
+      "name": "LTD",
+      "slug": "ltd"
+    },
+    {
+      "id": 14614,
+      "name": "Fairmont",
+      "slug": "fairmont"
+    },
+    {
+      "id": 14618,
+      "name": "Granada",
+      "slug": "granada"
+    },
+    {
+      "id": 14916,
+      "name": "Travel Park",
+      "slug": "travel-park"
+    },
+    {
+      "id": 14930,
+      "name": "'34",
+      "slug": "34"
+    },
+    {
+      "id": 15160,
+      "name": "CF6000",
+      "slug": "cf6000"
+    },
+    {
+      "id": 15193,
+      "name": "1500 Foldaway",
+      "slug": "1500-foldaway"
+    },
+    {
+      "id": 15194,
+      "name": "B7000",
+      "slug": "b7000"
+    },
+    {
+      "id": 15195,
+      "name": "C7000",
+      "slug": "c7000"
+    },
+    {
+      "id": 15197,
+      "name": "F7000",
+      "slug": "f7000"
+    },
+    {
+      "id": 15198,
+      "name": "F8000",
+      "slug": "f8000"
+    },
+    {
+      "id": 15203,
+      "name": "FT8000",
+      "slug": "ft8000"
+    },
+    {
+      "id": 15204,
+      "name": "Courier",
+      "slug": "courier"
+    },
+    {
+      "id": 15205,
+      "name": "B6000",
+      "slug": "b6000"
+    },
+    {
+      "id": 15206,
+      "name": "C600",
+      "slug": "c600"
+    },
+    {
+      "id": 15208,
+      "name": "C700",
+      "slug": "c700"
+    },
+    {
+      "id": 15209,
+      "name": "F6000",
+      "slug": "f6000"
+    },
+    {
+      "id": 15223,
+      "name": "LN600",
+      "slug": "ln600"
+    },
+    {
+      "id": 15225,
+      "name": "LN700",
+      "slug": "ln700"
+    },
+    {
+      "id": 15251,
+      "name": "L800",
+      "slug": "l800"
+    },
+    {
+      "id": 15252,
+      "name": "LT800",
+      "slug": "lt800"
+    },
+    {
+      "id": 15254,
+      "name": "LN800",
+      "slug": "ln800"
+    },
+    {
+      "id": 15255,
+      "name": "LNT800",
+      "slug": "lnt800"
+    },
+    {
+      "id": 15273,
+      "name": "E-100",
+      "slug": "e-100"
+    },
+    {
+      "id": 15280,
+      "name": "F-100",
+      "slug": "f-100"
+    },
+    {
+      "id": 15291,
+      "name": "CT800",
+      "slug": "ct800"
+    },
+    {
+      "id": 16298,
+      "name": "Swinford Mfg",
+      "slug": "swinford-mfg"
+    },
+    {
+      "id": 17774,
+      "name": "Ecosport",
+      "slug": "ecosport"
+    },
+    {
+      "id": 17910,
+      "name": "CRANFORD RADIATOR INC.",
+      "slug": "cranford-radiator-inc"
+    },
+    {
+      "id": 18064,
+      "name": "Bradford Built",
+      "slug": "bradford-built"
+    },
+    {
+      "id": 18235,
+      "name": "Malibu Sedan",
+      "slug": "malibu-sedan"
+    },
+    {
+      "id": 18236,
+      "name": "Cordova Sedan",
+      "slug": "cordova-sedan"
+    },
+    {
+      "id": 18237,
+      "name": "Classic Sedan",
+      "slug": "classic-sedan"
+    },
+    {
+      "id": 22551,
+      "name": "Bradford #1",
+      "slug": "bradford-1"
+    },
+    {
+      "id": 23075,
+      "name": "Stafford's Trailers",
+      "slug": "stafford-s-trailers"
+    },
+    {
+      "id": 23878,
+      "name": "Medford Steel",
+      "slug": "medford-steel"
+    },
+    {
+      "id": 25742,
+      "name": "Expedition EL",
+      "slug": "expedition-el"
+    },
+    {
+      "id": 26910,
+      "name": "Affordable Trailers",
+      "slug": "affordable-trailers"
+    },
+    {
+      "id": 27411,
+      "name": "Bronco Sport",
+      "slug": "bronco-sport"
+    },
+    {
+      "id": 27440,
+      "name": "Mustang Mach-E",
+      "slug": "mustang-mach-e"
+    },
+    {
+      "id": 28967,
+      "name": "Maverick",
+      "slug": "maverick"
+    },
+    {
+      "id": 31551,
+      "name": "GT MKII",
+      "slug": "gt-mkii"
+    },
+    {
+      "id": 35300,
+      "name": "Mustang GTD",
+      "slug": "mustang-gtd"
+    },
+    {
+      "id": 36061,
+      "name": "Lyford Overland",
+      "slug": "lyford-overland"
+    }
+  ]
+}

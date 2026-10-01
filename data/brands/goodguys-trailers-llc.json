@@ -1,0 +1,13 @@
+{
+  "id": 11656,
+  "name": "GOODGUYS TRAILERS LLC",
+  "slug": "goodguys-trailers-llc",
+  "logo": "logos/goodguys-trailers-llc.svg",
+  "models": [
+    {
+      "id": 30187,
+      "name": "GoodGuys Trailers LLC",
+      "slug": "goodguys-trailers-llc"
+    }
+  ]
+}

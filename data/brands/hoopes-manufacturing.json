@@ -1,0 +1,18 @@
+{
+  "id": 1654,
+  "name": "HOOPES MANUFACTURING",
+  "slug": "hoopes-manufacturing",
+  "logo": "logos/hoopes-manufacturing.svg",
+  "models": [
+    {
+      "id": 5073,
+      "name": "Hoopester Chopper",
+      "slug": "hoopester-chopper"
+    },
+    {
+      "id": 27167,
+      "name": "Hoopester Trike",
+      "slug": "hoopester-trike"
+    }
+  ]
+}

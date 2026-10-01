@@ -1,0 +1,18 @@
+{
+  "id": 11591,
+  "name": "JF TRAILERS",
+  "slug": "jf-trailers",
+  "logo": "logos/jf-trailers.svg",
+  "models": [
+    {
+      "id": 29998,
+      "name": "JF Trailers",
+      "slug": "jf-trailers"
+    },
+    {
+      "id": 33954,
+      "name": "JF TRAILERS",
+      "slug": "jf-trailers"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 10522,
+  "name": "LINK",
+  "slug": "link",
+  "logo": "logos/link.svg",
+  "models": [
+    {
+      "id": 23808,
+      "name": "Metal-Link",
+      "slug": "metal-link"
+    },
+    {
+      "id": 27674,
+      "name": "Link",
+      "slug": "link"
+    },
+    {
+      "id": 29765,
+      "name": "Energy Link Trailer",
+      "slug": "energy-link-trailer"
+    },
+    {
+      "id": 35402,
+      "name": "PowerLink",
+      "slug": "powerlink"
+    },
+    {
+      "id": 35403,
+      "name": "PowerLink",
+      "slug": "powerlink"
+    },
+    {
+      "id": 38004,
+      "name": "Foxlink",
+      "slug": "foxlink"
+    }
+  ]
+}

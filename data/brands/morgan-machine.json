@@ -1,0 +1,13 @@
+{
+  "id": 4283,
+  "name": "MORGAN MACHINE",
+  "slug": "morgan-machine",
+  "logo": "logos/morgan-machine.svg",
+  "models": [
+    {
+      "id": 9073,
+      "name": "Morgan Machine",
+      "slug": "morgan-machine"
+    }
+  ]
+}

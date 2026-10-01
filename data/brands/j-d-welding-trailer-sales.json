@@ -1,0 +1,13 @@
+{
+  "id": 7255,
+  "name": "J & D WELDING & TRAILER SALES",
+  "slug": "j-d-welding-trailer-sales",
+  "logo": "logos/j-d-welding-trailer-sales.svg",
+  "models": [
+    {
+      "id": 19576,
+      "name": "J & D Welding & Trailer Sales",
+      "slug": "j-d-welding-trailer-sales"
+    }
+  ]
+}

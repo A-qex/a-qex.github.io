@@ -1,0 +1,13 @@
+{
+  "id": 11372,
+  "name": "FEARLESS EAGLE TRAILERS",
+  "slug": "fearless-eagle-trailers",
+  "logo": "logos/fearless-eagle-trailers.svg",
+  "models": [
+    {
+      "id": 29477,
+      "name": "Fearless Eagle Trailers",
+      "slug": "fearless-eagle-trailers"
+    }
+  ]
+}

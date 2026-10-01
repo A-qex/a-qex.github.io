@@ -1,0 +1,128 @@
+{
+  "id": 483,
+  "name": "JEEP",
+  "slug": "jeep",
+  "logo": "logos/jeep.svg",
+  "models": [
+    {
+      "id": 1943,
+      "name": "Wrangler",
+      "slug": "wrangler"
+    },
+    {
+      "id": 1944,
+      "name": "Liberty",
+      "slug": "liberty"
+    },
+    {
+      "id": 1945,
+      "name": "Cherokee",
+      "slug": "cherokee"
+    },
+    {
+      "id": 1946,
+      "name": "Compass",
+      "slug": "compass"
+    },
+    {
+      "id": 1947,
+      "name": "Patriot",
+      "slug": "patriot"
+    },
+    {
+      "id": 1948,
+      "name": "Commander",
+      "slug": "commander"
+    },
+    {
+      "id": 1949,
+      "name": "Grand Cherokee",
+      "slug": "grand-cherokee"
+    },
+    {
+      "id": 6160,
+      "name": "Renegade",
+      "slug": "renegade"
+    },
+    {
+      "id": 14871,
+      "name": "Grand Wagoneer",
+      "slug": "grand-wagoneer"
+    },
+    {
+      "id": 14905,
+      "name": "Comanche",
+      "slug": "comanche"
+    },
+    {
+      "id": 14927,
+      "name": "Wagoneer",
+      "slug": "wagoneer"
+    },
+    {
+      "id": 14978,
+      "name": "J-10",
+      "slug": "j-10"
+    },
+    {
+      "id": 14979,
+      "name": "J-20",
+      "slug": "j-20"
+    },
+    {
+      "id": 15073,
+      "name": "CJ-7",
+      "slug": "cj-7"
+    },
+    {
+      "id": 15074,
+      "name": "CJ-8 Scrambler",
+      "slug": "cj-8-scrambler"
+    },
+    {
+      "id": 15086,
+      "name": "CJ-5",
+      "slug": "cj-5"
+    },
+    {
+      "id": 15090,
+      "name": "CJ-6",
+      "slug": "cj-6"
+    },
+    {
+      "id": 25197,
+      "name": "Wrangler JK",
+      "slug": "wrangler-jk"
+    },
+    {
+      "id": 25919,
+      "name": "Gladiator",
+      "slug": "gladiator"
+    },
+    {
+      "id": 32375,
+      "name": "Grand Cherokee L",
+      "slug": "grand-cherokee-l"
+    },
+    {
+      "id": 32377,
+      "name": "Wagoneer L",
+      "slug": "wagoneer-l"
+    },
+    {
+      "id": 32378,
+      "name": "Grand Wagoneer L",
+      "slug": "grand-wagoneer-l"
+    },
+    {
+      "id": 34270,
+      "name": "Wagoneer S",
+      "slug": "wagoneer-s"
+    },
+    {
+      "id": 37249,
+      "name": "Recon",
+      "slug": "recon"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5401,
+  "name": "LANTZ",
+  "slug": "lantz",
+  "logo": "logos/lantz.svg",
+  "models": [
+    {
+      "id": 13952,
+      "name": "Lantz's Mobile Welding",
+      "slug": "lantz-s-mobile-welding"
+    }
+  ]
+}

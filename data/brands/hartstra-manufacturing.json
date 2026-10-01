@@ -1,0 +1,13 @@
+{
+  "id": 7563,
+  "name": "HARTSTRA MANUFACTURING",
+  "slug": "hartstra-manufacturing",
+  "logo": "logos/hartstra-manufacturing.svg",
+  "models": [
+    {
+      "id": 20475,
+      "name": "Hartstra",
+      "slug": "hartstra"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 5491,
+  "name": "MONGOOSE",
+  "slug": "mongoose",
+  "logo": "logos/mongoose.svg",
+  "models": [
+    {
+      "id": 14227,
+      "name": "123",
+      "slug": "123"
+    },
+    {
+      "id": 14228,
+      "name": "184",
+      "slug": "184"
+    },
+    {
+      "id": 14229,
+      "name": "254",
+      "slug": "254"
+    },
+    {
+      "id": 14230,
+      "name": "402",
+      "slug": "402"
+    }
+  ]
+}

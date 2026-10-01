@@ -1,0 +1,13 @@
+{
+  "id": 2234,
+  "name": "MCADUS US PRODUCT DEVELOPMENT",
+  "slug": "mcadus-us-product-development",
+  "logo": "logos/mcadus-us-product-development.svg",
+  "models": [
+    {
+      "id": 6027,
+      "name": "Mcadus US Product Development, LLC",
+      "slug": "mcadus-us-product-development-llc"
+    }
+  ]
+}

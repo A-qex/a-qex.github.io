@@ -1,0 +1,33 @@
+{
+  "id": 598,
+  "name": "HUSABERG",
+  "slug": "husaberg",
+  "logo": "logos/husaberg.svg",
+  "models": [
+    {
+      "id": 3548,
+      "name": "Two-stroke",
+      "slug": "two-stroke"
+    },
+    {
+      "id": 3549,
+      "name": "Four-stroke",
+      "slug": "four-stroke"
+    },
+    {
+      "id": 26852,
+      "name": "FE550",
+      "slug": "fe550"
+    },
+    {
+      "id": 29413,
+      "name": "Closed course competition",
+      "slug": "closed-course-competition"
+    },
+    {
+      "id": 29414,
+      "name": "Street Legal Enduro or EPA off-road / CARB Green Sticker",
+      "slug": "street-legal-enduro-or-epa-off-road-carb-green-sticker"
+    }
+  ]
+}

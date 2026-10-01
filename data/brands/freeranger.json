@@ -1,0 +1,13 @@
+{
+  "id": 11369,
+  "name": "FREERANGER",
+  "slug": "freeranger",
+  "logo": "logos/freeranger.svg",
+  "models": [
+    {
+      "id": 29466,
+      "name": "FreeRanger",
+      "slug": "freeranger"
+    }
+  ]
+}

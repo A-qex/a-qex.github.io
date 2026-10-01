@@ -1,0 +1,28 @@
+{
+  "id": 4246,
+  "name": "MARATHON",
+  "slug": "marathon",
+  "logo": "logos/marathon.svg",
+  "models": [
+    {
+      "id": 5913,
+      "name": "Marathon Metalworks",
+      "slug": "marathon-metalworks"
+    },
+    {
+      "id": 9027,
+      "name": "Marathon",
+      "slug": "marathon"
+    },
+    {
+      "id": 23665,
+      "name": "Marathon Equipment Company",
+      "slug": "marathon-equipment-company"
+    },
+    {
+      "id": 36058,
+      "name": "Park Model",
+      "slug": "park-model"
+    }
+  ]
+}

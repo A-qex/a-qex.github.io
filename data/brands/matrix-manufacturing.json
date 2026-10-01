@@ -1,0 +1,18 @@
+{
+  "id": 2145,
+  "name": "MATRIX MANUFACTURING",
+  "slug": "matrix-manufacturing",
+  "logo": "logos/matrix-manufacturing.svg",
+  "models": [
+    {
+      "id": 5900,
+      "name": "Matrix Manufacturing, Inc.",
+      "slug": "matrix-manufacturing-inc"
+    },
+    {
+      "id": 5901,
+      "name": "Matrix Manufacturing Company",
+      "slug": "matrix-manufacturing-company"
+    }
+  ]
+}

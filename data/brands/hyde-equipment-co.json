@@ -1,0 +1,13 @@
+{
+  "id": 1550,
+  "name": "HYDE EQUIPMENT CO",
+  "slug": "hyde-equipment-co",
+  "logo": "logos/hyde-equipment-co.svg",
+  "models": [
+    {
+      "id": 4965,
+      "name": "Hyde Equipment Co",
+      "slug": "hyde-equipment-co"
+    }
+  ]
+}

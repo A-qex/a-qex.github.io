@@ -1,0 +1,13 @@
+{
+  "id": 5987,
+  "name": "JAWA",
+  "slug": "jawa",
+  "logo": "logos/jawa.svg",
+  "models": [
+    {
+      "id": 15714,
+      "name": "Sport 210",
+      "slug": "sport-210"
+    }
+  ]
+}

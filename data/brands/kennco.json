@@ -1,0 +1,13 @@
+{
+  "id": 13839,
+  "name": "KENNCO",
+  "slug": "kennco",
+  "logo": "logos/kennco.svg",
+  "models": [
+    {
+      "id": 37180,
+      "name": "Kennco",
+      "slug": "kennco"
+    }
+  ]
+}

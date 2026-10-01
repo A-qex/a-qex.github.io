@@ -1,0 +1,13 @@
+{
+  "id": 13605,
+  "name": "MIA GLOBAL",
+  "slug": "mia-global",
+  "logo": "logos/mia-global.svg",
+  "models": [
+    {
+      "id": 36253,
+      "name": "K-H Series",
+      "slug": "k-h-series"
+    }
+  ]
+}

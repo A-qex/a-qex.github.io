@@ -1,0 +1,13 @@
+{
+  "id": 10933,
+  "name": "METAL WORKZ",
+  "slug": "metal-workz",
+  "logo": "logos/metal-workz.svg",
+  "models": [
+    {
+      "id": 28625,
+      "name": "METAL WORKZ",
+      "slug": "metal-workz"
+    }
+  ]
+}

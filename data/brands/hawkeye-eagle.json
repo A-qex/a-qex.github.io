@@ -1,0 +1,13 @@
+{
+  "id": 5722,
+  "name": "HAWKEYE EAGLE",
+  "slug": "hawkeye-eagle",
+  "logo": "logos/hawkeye-eagle.svg",
+  "models": [
+    {
+      "id": 14944,
+      "name": "Hawkeye Eagle",
+      "slug": "hawkeye-eagle"
+    }
+  ]
+}

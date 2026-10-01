@@ -1,0 +1,13 @@
+{
+  "id": 2143,
+  "name": "MATOTT'S WELDING",
+  "slug": "matott-s-welding",
+  "logo": "logos/matott-s-welding.svg",
+  "models": [
+    {
+      "id": 5903,
+      "name": "Matott's Welding",
+      "slug": "matott-s-welding"
+    }
+  ]
+}

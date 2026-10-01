@@ -1,0 +1,13 @@
+{
+  "id": 2128,
+  "name": "MAJESTIC CORPORATION",
+  "slug": "majestic-corporation",
+  "logo": "logos/majestic-corporation.svg",
+  "models": [
+    {
+      "id": 5920,
+      "name": "Majestic Corporation",
+      "slug": "majestic-corporation"
+    }
+  ]
+}

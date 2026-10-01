@@ -1,0 +1,13 @@
+{
+  "id": 5841,
+  "name": "MARTIN MACHINE INC",
+  "slug": "martin-machine-inc",
+  "logo": "logos/martin-machine-inc.svg",
+  "models": [
+    {
+      "id": 15258,
+      "name": "Martin Machine Inc",
+      "slug": "martin-machine-inc"
+    }
+  ]
+}

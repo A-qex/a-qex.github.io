@@ -1,0 +1,13 @@
+{
+  "id": 2068,
+  "name": "LIONHEAD HAULERS",
+  "slug": "lionhead-haulers",
+  "logo": "logos/lionhead-haulers.svg",
+  "models": [
+    {
+      "id": 5823,
+      "name": "Lionhead Haulers",
+      "slug": "lionhead-haulers"
+    }
+  ]
+}

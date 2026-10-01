@@ -1,0 +1,13 @@
+{
+  "id": 2411,
+  "name": "HENSIM",
+  "slug": "hensim",
+  "logo": "logos/hensim.svg",
+  "models": [
+    {
+      "id": 6194,
+      "name": "Hensim",
+      "slug": "hensim"
+    }
+  ]
+}

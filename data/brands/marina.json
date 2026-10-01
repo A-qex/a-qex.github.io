@@ -1,0 +1,28 @@
+{
+  "id": 5728,
+  "name": "MARINA",
+  "slug": "marina",
+  "logo": "logos/marina.svg",
+  "models": [
+    {
+      "id": 14962,
+      "name": "Road",
+      "slug": "road"
+    },
+    {
+      "id": 14963,
+      "name": "Yard",
+      "slug": "yard"
+    },
+    {
+      "id": 15249,
+      "name": "Raven",
+      "slug": "raven"
+    },
+    {
+      "id": 15250,
+      "name": "Sebring",
+      "slug": "sebring"
+    }
+  ]
+}

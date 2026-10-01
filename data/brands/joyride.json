@@ -1,0 +1,13 @@
+{
+  "id": 5562,
+  "name": "JOYRIDE",
+  "slug": "joyride",
+  "logo": "logos/joyride.svg",
+  "models": [
+    {
+      "id": 14366,
+      "name": "Joyride",
+      "slug": "joyride"
+    }
+  ]
+}

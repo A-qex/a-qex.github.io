@@ -1,0 +1,93 @@
+{
+  "id": 515,
+  "name": "LEXUS",
+  "slug": "lexus",
+  "logo": "logos/lexus.svg",
+  "models": [
+    {
+      "id": 2180,
+      "name": "GS",
+      "slug": "gs"
+    },
+    {
+      "id": 2182,
+      "name": "LS",
+      "slug": "ls"
+    },
+    {
+      "id": 2183,
+      "name": "SC",
+      "slug": "sc"
+    },
+    {
+      "id": 2184,
+      "name": "IS",
+      "slug": "is"
+    },
+    {
+      "id": 2212,
+      "name": "LX",
+      "slug": "lx"
+    },
+    {
+      "id": 2214,
+      "name": "RX",
+      "slug": "rx"
+    },
+    {
+      "id": 2215,
+      "name": "GX",
+      "slug": "gx"
+    },
+    {
+      "id": 2475,
+      "name": "ES",
+      "slug": "es"
+    },
+    {
+      "id": 3154,
+      "name": "CT",
+      "slug": "ct"
+    },
+    {
+      "id": 3185,
+      "name": "HS",
+      "slug": "hs"
+    },
+    {
+      "id": 3406,
+      "name": "RC",
+      "slug": "rc"
+    },
+    {
+      "id": 3652,
+      "name": "LFA",
+      "slug": "lfa"
+    },
+    {
+      "id": 3653,
+      "name": "NX",
+      "slug": "nx"
+    },
+    {
+      "id": 24941,
+      "name": "LC",
+      "slug": "lc"
+    },
+    {
+      "id": 24984,
+      "name": "UX",
+      "slug": "ux"
+    },
+    {
+      "id": 31443,
+      "name": "RZ",
+      "slug": "rz"
+    },
+    {
+      "id": 32636,
+      "name": "TX",
+      "slug": "tx"
+    }
+  ]
+}

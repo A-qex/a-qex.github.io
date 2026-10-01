@@ -1,0 +1,13 @@
+{
+  "id": 9503,
+  "name": "KKM ENTERPRISES",
+  "slug": "kkm-enterprises",
+  "logo": "logos/kkm-enterprises.svg",
+  "models": [
+    {
+      "id": 23768,
+      "name": "KKM Enterprises",
+      "slug": "kkm-enterprises"
+    }
+  ]
+}

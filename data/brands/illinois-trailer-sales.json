@@ -1,0 +1,13 @@
+{
+  "id": 8804,
+  "name": "ILLINOIS TRAILER SALES",
+  "slug": "illinois-trailer-sales",
+  "logo": "logos/illinois-trailer-sales.svg",
+  "models": [
+    {
+      "id": 22902,
+      "name": "Illinois Trailer Sales",
+      "slug": "illinois-trailer-sales"
+    }
+  ]
+}

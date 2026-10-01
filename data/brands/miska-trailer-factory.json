@@ -1,0 +1,13 @@
+{
+  "id": 13337,
+  "name": "MISKA TRAILER FACTORY",
+  "slug": "miska-trailer-factory",
+  "logo": "logos/miska-trailer-factory.svg",
+  "models": [
+    {
+      "id": 35363,
+      "name": "Miska Trailer Factory",
+      "slug": "miska-trailer-factory"
+    }
+  ]
+}

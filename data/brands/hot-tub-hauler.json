@@ -1,0 +1,13 @@
+{
+  "id": 1675,
+  "name": "HOT TUB HAULER",
+  "slug": "hot-tub-hauler",
+  "logo": "logos/hot-tub-hauler.svg",
+  "models": [
+    {
+      "id": 5701,
+      "name": "Hot Tub Hauler",
+      "slug": "hot-tub-hauler"
+    }
+  ]
+}

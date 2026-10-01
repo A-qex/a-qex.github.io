@@ -1,0 +1,13 @@
+{
+  "id": 1934,
+  "name": "GENERAL FERTILIZER EQUIPMENT",
+  "slug": "general-fertilizer-equipment",
+  "logo": "logos/general-fertilizer-equipment.svg",
+  "models": [
+    {
+      "id": 5466,
+      "name": "Tank",
+      "slug": "tank"
+    }
+  ]
+}

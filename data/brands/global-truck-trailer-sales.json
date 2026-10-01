@@ -1,0 +1,13 @@
+{
+  "id": 2980,
+  "name": "GLOBAL TRUCK & TRAILER SALES",
+  "slug": "global-truck-trailer-sales",
+  "logo": "logos/global-truck-trailer-sales.svg",
+  "models": [
+    {
+      "id": 6986,
+      "name": "Duralite",
+      "slug": "duralite"
+    }
+  ]
+}

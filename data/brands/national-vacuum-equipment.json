@@ -1,0 +1,13 @@
+{
+  "id": 2650,
+  "name": "NATIONAL VACUUM EQUIPMENT",
+  "slug": "national-vacuum-equipment",
+  "logo": "logos/national-vacuum-equipment.svg",
+  "models": [
+    {
+      "id": 6502,
+      "name": "National Vacuum Equipment",
+      "slug": "national-vacuum-equipment"
+    }
+  ]
+}

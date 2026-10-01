@@ -1,0 +1,13 @@
+{
+  "id": 1960,
+  "name": "JR CUSTOM TRAILERS",
+  "slug": "jr-custom-trailers",
+  "logo": "logos/jr-custom-trailers.svg",
+  "models": [
+    {
+      "id": 5506,
+      "name": "JR Custom Trailers LLC",
+      "slug": "jr-custom-trailers-llc"
+    }
+  ]
+}

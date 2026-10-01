@@ -1,0 +1,13 @@
+{
+  "id": 1218,
+  "name": "FREEDOM MOTORCYCLE COMPANY",
+  "slug": "freedom-motorcycle-company",
+  "logo": "logos/freedom-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 4539,
+      "name": "Freedom Motorcycle Company",
+      "slug": "freedom-motorcycle-company"
+    }
+  ]
+}

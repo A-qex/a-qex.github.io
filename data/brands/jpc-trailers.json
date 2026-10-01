@@ -1,0 +1,13 @@
+{
+  "id": 13422,
+  "name": "JPC TRAILERS",
+  "slug": "jpc-trailers",
+  "logo": "logos/jpc-trailers.svg",
+  "models": [
+    {
+      "id": 35561,
+      "name": "JPC Trailers",
+      "slug": "jpc-trailers"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 10982,
+  "name": "FIREFLY",
+  "slug": "firefly",
+  "logo": "logos/firefly.svg",
+  "models": [
+    {
+      "id": 28740,
+      "name": "Single, Right Drive",
+      "slug": "single-right-drive"
+    },
+    {
+      "id": 28741,
+      "name": "Dual, Right Drive",
+      "slug": "dual-right-drive"
+    },
+    {
+      "id": 28762,
+      "name": "Single, Left Drive",
+      "slug": "single-left-drive"
+    },
+    {
+      "id": 28764,
+      "name": "Single, Center Drive",
+      "slug": "single-center-drive"
+    },
+    {
+      "id": 28766,
+      "name": "Dual, Left Drive",
+      "slug": "dual-left-drive"
+    },
+    {
+      "id": 28768,
+      "name": "Dual, Center Drive",
+      "slug": "dual-center-drive"
+    },
+    {
+      "id": 30610,
+      "name": "Firefly, LLC",
+      "slug": "firefly-llc"
+    }
+  ]
+}

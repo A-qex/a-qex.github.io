@@ -1,0 +1,13 @@
+{
+  "id": 1046,
+  "name": "FLEET EQUINE",
+  "slug": "fleet-equine",
+  "logo": "logos/fleet-equine.svg",
+  "models": [
+    {
+      "id": 4296,
+      "name": "Fleet Equine",
+      "slug": "fleet-equine"
+    }
+  ]
+}

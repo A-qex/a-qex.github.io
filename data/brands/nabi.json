@@ -1,0 +1,33 @@
+{
+  "id": 507,
+  "name": "NABI",
+  "slug": "nabi",
+  "logo": "logos/nabi.svg",
+  "models": [
+    {
+      "id": 13753,
+      "name": "LFW",
+      "slug": "lfw"
+    },
+    {
+      "id": 13754,
+      "name": "BRT",
+      "slug": "brt"
+    },
+    {
+      "id": 13755,
+      "name": "CLFW",
+      "slug": "clfw"
+    },
+    {
+      "id": 13756,
+      "name": "416",
+      "slug": "416"
+    },
+    {
+      "id": 28189,
+      "name": "SFW",
+      "slug": "sfw"
+    }
+  ]
+}

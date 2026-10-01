@@ -1,0 +1,48 @@
+{
+  "id": 11156,
+  "name": "FREEDOM MOTOR COMPANY",
+  "slug": "freedom-motor-company",
+  "logo": "logos/freedom-motor-company.svg",
+  "models": [
+    {
+      "id": 29093,
+      "name": "Fighter 200",
+      "slug": "fighter-200"
+    },
+    {
+      "id": 29095,
+      "name": "Cherokee 200",
+      "slug": "cherokee-200"
+    },
+    {
+      "id": 29097,
+      "name": "Back Roads 200",
+      "slug": "back-roads-200"
+    },
+    {
+      "id": 29099,
+      "name": "Justice 200",
+      "slug": "justice-200"
+    },
+    {
+      "id": 29101,
+      "name": "Eagle 200",
+      "slug": "eagle-200"
+    },
+    {
+      "id": 29103,
+      "name": "Patriot 200",
+      "slug": "patriot-200"
+    },
+    {
+      "id": 29105,
+      "name": "Allegiance 200",
+      "slug": "allegiance-200"
+    },
+    {
+      "id": 29107,
+      "name": "General 200",
+      "slug": "general-200"
+    }
+  ]
+}

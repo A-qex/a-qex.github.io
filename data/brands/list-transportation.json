@@ -1,0 +1,13 @@
+{
+  "id": 10654,
+  "name": "LIST TRANSPORTATION",
+  "slug": "list-transportation",
+  "logo": "logos/list-transportation.svg",
+  "models": [
+    {
+      "id": 28014,
+      "name": "List Transportation",
+      "slug": "list-transportation"
+    }
+  ]
+}

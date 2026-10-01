@@ -1,0 +1,13 @@
+{
+  "id": 4997,
+  "name": "INDIGAN",
+  "slug": "indigan",
+  "logo": "logos/indigan.svg",
+  "models": [
+    {
+      "id": 12254,
+      "name": "Indigan",
+      "slug": "indigan"
+    }
+  ]
+}

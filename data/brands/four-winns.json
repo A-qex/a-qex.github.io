@@ -1,0 +1,373 @@
+{
+  "id": 2954,
+  "name": "FOUR WINNS",
+  "slug": "four-winns",
+  "logo": "logos/four-winns.svg",
+  "models": [
+    {
+      "id": 6916,
+      "name": "DO180SMS",
+      "slug": "do180sms"
+    },
+    {
+      "id": 6917,
+      "name": "DO180LRS",
+      "slug": "do180lrs"
+    },
+    {
+      "id": 6918,
+      "name": "DO190MDS",
+      "slug": "do190mds"
+    },
+    {
+      "id": 6919,
+      "name": "DO190MDT",
+      "slug": "do190mdt"
+    },
+    {
+      "id": 6920,
+      "name": "DO200MWS",
+      "slug": "do200mws"
+    },
+    {
+      "id": 6922,
+      "name": "DO200MWT",
+      "slug": "do200mwt"
+    },
+    {
+      "id": 6923,
+      "name": "DO210MTS",
+      "slug": "do210mts"
+    },
+    {
+      "id": 6924,
+      "name": "DO210MTT",
+      "slug": "do210mtt"
+    },
+    {
+      "id": 6925,
+      "name": "DO230MUT",
+      "slug": "do230mut"
+    },
+    {
+      "id": 6926,
+      "name": "DO260MYT",
+      "slug": "do260myt"
+    },
+    {
+      "id": 6928,
+      "name": "DO224MT",
+      "slug": "do224mt"
+    },
+    {
+      "id": 6929,
+      "name": "DO244NT",
+      "slug": "do244nt"
+    },
+    {
+      "id": 6930,
+      "name": "DO222SLT",
+      "slug": "do222slt"
+    },
+    {
+      "id": 6931,
+      "name": "DO242SLT",
+      "slug": "do242slt"
+    },
+    {
+      "id": 6932,
+      "name": "DO262SLT",
+      "slug": "do262slt"
+    },
+    {
+      "id": 10484,
+      "name": "DO180183",
+      "slug": "do180183"
+    },
+    {
+      "id": 10485,
+      "name": "DO190CS",
+      "slug": "do190cs"
+    },
+    {
+      "id": 10486,
+      "name": "DO190CT",
+      "slug": "do190ct"
+    },
+    {
+      "id": 10487,
+      "name": "DO200VT",
+      "slug": "do200vt"
+    },
+    {
+      "id": 10488,
+      "name": "DO203GS",
+      "slug": "do203gs"
+    },
+    {
+      "id": 10489,
+      "name": "DO203GT",
+      "slug": "do203gt"
+    },
+    {
+      "id": 10490,
+      "name": "DO200VS",
+      "slug": "do200vs"
+    },
+    {
+      "id": 10491,
+      "name": "DO204KT",
+      "slug": "do204kt"
+    },
+    {
+      "id": 10492,
+      "name": "DO210WT",
+      "slug": "do210wt"
+    },
+    {
+      "id": 10493,
+      "name": "DO215RT",
+      "slug": "do215rt"
+    },
+    {
+      "id": 10494,
+      "name": "DO220AT",
+      "slug": "do220at"
+    },
+    {
+      "id": 10495,
+      "name": "DO240HT",
+      "slug": "do240ht"
+    },
+    {
+      "id": 10496,
+      "name": "DO248ST",
+      "slug": "do248st"
+    },
+    {
+      "id": 10497,
+      "name": "DO258UT",
+      "slug": "do258ut"
+    },
+    {
+      "id": 10499,
+      "name": "DO262SL",
+      "slug": "do262sl"
+    },
+    {
+      "id": 10500,
+      "name": "DO274XT",
+      "slug": "do274xt"
+    },
+    {
+      "id": 10501,
+      "name": "DO278YT",
+      "slug": "do278yt"
+    },
+    {
+      "id": 23999,
+      "name": "DO2200",
+      "slug": "do2200"
+    },
+    {
+      "id": 24000,
+      "name": "DO2900",
+      "slug": "do2900"
+    },
+    {
+      "id": 24001,
+      "name": "DO5500",
+      "slug": "do5500"
+    },
+    {
+      "id": 24002,
+      "name": "DO2700",
+      "slug": "do2700"
+    },
+    {
+      "id": 24003,
+      "name": "DO4000",
+      "slug": "do4000"
+    },
+    {
+      "id": 24004,
+      "name": "DO6800",
+      "slug": "do6800"
+    },
+    {
+      "id": 24208,
+      "name": "DO170",
+      "slug": "do170"
+    },
+    {
+      "id": 24209,
+      "name": "DO170F",
+      "slug": "do170f"
+    },
+    {
+      "id": 24210,
+      "name": "DO18190",
+      "slug": "do18190"
+    },
+    {
+      "id": 24211,
+      "name": "DO200S02",
+      "slug": "do200s02"
+    },
+    {
+      "id": 24212,
+      "name": "DO200T02",
+      "slug": "do200t02"
+    },
+    {
+      "id": 24213,
+      "name": "DO210S02",
+      "slug": "do210s02"
+    },
+    {
+      "id": 24214,
+      "name": "DO210T02",
+      "slug": "do210t02"
+    },
+    {
+      "id": 24215,
+      "name": "DO220215",
+      "slug": "do220215"
+    },
+    {
+      "id": 24216,
+      "name": "DO240235",
+      "slug": "do240235"
+    },
+    {
+      "id": 24217,
+      "name": "DO6431",
+      "slug": "do6431"
+    },
+    {
+      "id": 24218,
+      "name": "DO6432",
+      "slug": "do6432"
+    },
+    {
+      "id": 24219,
+      "name": "DO6442",
+      "slug": "do6442"
+    },
+    {
+      "id": 24220,
+      "name": "DO248",
+      "slug": "do248"
+    },
+    {
+      "id": 24221,
+      "name": "DO264",
+      "slug": "do264"
+    },
+    {
+      "id": 24222,
+      "name": "DO268",
+      "slug": "do268"
+    },
+    {
+      "id": 24223,
+      "name": "DO260265",
+      "slug": "do260265"
+    },
+    {
+      "id": 24224,
+      "name": "DO280SE",
+      "slug": "do280se"
+    },
+    {
+      "id": 24225,
+      "name": "DO285TE",
+      "slug": "do285te"
+    },
+    {
+      "id": 24226,
+      "name": "DO6542",
+      "slug": "do6542"
+    },
+    {
+      "id": 24227,
+      "name": "DO214",
+      "slug": "do214"
+    },
+    {
+      "id": 24228,
+      "name": "DO23402",
+      "slug": "do23402"
+    },
+    {
+      "id": 24229,
+      "name": "DO190T",
+      "slug": "do190t"
+    },
+    {
+      "id": 26176,
+      "name": "DO270FFT",
+      "slug": "do270fft"
+    },
+    {
+      "id": 26177,
+      "name": "DO255FCT",
+      "slug": "do255fct"
+    },
+    {
+      "id": 26178,
+      "name": "DO240FET",
+      "slug": "do240fet"
+    },
+    {
+      "id": 26179,
+      "name": "DO220FDT",
+      "slug": "do220fdt"
+    },
+    {
+      "id": 26180,
+      "name": "DO200FLS",
+      "slug": "do200fls"
+    },
+    {
+      "id": 26181,
+      "name": "DO200FLT",
+      "slug": "do200flt"
+    },
+    {
+      "id": 26182,
+      "name": "DO180FKS",
+      "slug": "do180fks"
+    },
+    {
+      "id": 29187,
+      "name": "D02311H4T",
+      "slug": "d02311h4t"
+    },
+    {
+      "id": 29188,
+      "name": "DO2311H4CT",
+      "slug": "do2311h4ct"
+    },
+    {
+      "id": 32356,
+      "name": "DO2000H2T",
+      "slug": "do2000h2t"
+    },
+    {
+      "id": 32357,
+      "name": "DO2001H1S",
+      "slug": "do2001h1s"
+    },
+    {
+      "id": 32358,
+      "name": "DO2001H1T",
+      "slug": "do2001h1t"
+    },
+    {
+      "id": 32359,
+      "name": "DO2602H6T",
+      "slug": "do2602h6t"
+    }
+  ]
+}

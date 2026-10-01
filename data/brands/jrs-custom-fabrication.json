@@ -1,0 +1,13 @@
+{
+  "id": 1964,
+  "name": "JRS CUSTOM FABRICATION",
+  "slug": "jrs-custom-fabrication",
+  "logo": "logos/jrs-custom-fabrication.svg",
+  "models": [
+    {
+      "id": 5510,
+      "name": "JRS Custom Fabrication, Inc.",
+      "slug": "jrs-custom-fabrication-inc"
+    }
+  ]
+}

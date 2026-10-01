@@ -1,0 +1,13 @@
+{
+  "id": 7411,
+  "name": "MONARCH-MCLAREN",
+  "slug": "monarch-mclaren",
+  "logo": "logos/monarch-mclaren.svg",
+  "models": [
+    {
+      "id": 19783,
+      "name": "Luggage Trailer",
+      "slug": "luggage-trailer"
+    }
+  ]
+}

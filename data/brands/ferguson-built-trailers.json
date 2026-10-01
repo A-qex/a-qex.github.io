@@ -1,0 +1,13 @@
+{
+  "id": 4995,
+  "name": "FERGUSON BUILT TRAILERS",
+  "slug": "ferguson-built-trailers",
+  "logo": "logos/ferguson-built-trailers.svg",
+  "models": [
+    {
+      "id": 12252,
+      "name": "Ferguson Built Trailers",
+      "slug": "ferguson-built-trailers"
+    }
+  ]
+}

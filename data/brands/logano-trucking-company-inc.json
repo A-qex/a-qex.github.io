@@ -1,0 +1,13 @@
+{
+  "id": 6267,
+  "name": "LOGANO TRUCKING COMPANY INC",
+  "slug": "logano-trucking-company-inc",
+  "logo": "logos/logano-trucking-company-inc.svg",
+  "models": [
+    {
+      "id": 17380,
+      "name": "LOGANO TRUCKING CO INC",
+      "slug": "logano-trucking-co-inc"
+    }
+  ]
+}

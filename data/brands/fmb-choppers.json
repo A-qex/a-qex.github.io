@@ -1,0 +1,13 @@
+{
+  "id": 1127,
+  "name": "FMB CHOPPERS",
+  "slug": "fmb-choppers",
+  "logo": "logos/fmb-choppers.svg",
+  "models": [
+    {
+      "id": 4415,
+      "name": "FMB Choppers",
+      "slug": "fmb-choppers"
+    }
+  ]
+}

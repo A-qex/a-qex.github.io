@@ -1,0 +1,33 @@
+{
+  "id": 2091,
+  "name": "KING TRAILERS",
+  "slug": "king-trailers",
+  "logo": "logos/king-trailers.svg",
+  "models": [
+    {
+      "id": 5862,
+      "name": "King Trailers, Inc.",
+      "slug": "king-trailers-inc"
+    },
+    {
+      "id": 7081,
+      "name": "Road King Trailers",
+      "slug": "road-king-trailers"
+    },
+    {
+      "id": 7367,
+      "name": "Vac King Trailers",
+      "slug": "vac-king-trailers"
+    },
+    {
+      "id": 21627,
+      "name": "Hosking Trailers Ltd",
+      "slug": "hosking-trailers-ltd"
+    },
+    {
+      "id": 35024,
+      "name": "KING TRAILERS, LLC",
+      "slug": "king-trailers-llc"
+    }
+  ]
+}

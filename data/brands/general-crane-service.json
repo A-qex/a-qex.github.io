@@ -1,0 +1,23 @@
+{
+  "id": 1851,
+  "name": "GENERAL CRANE SERVICE",
+  "slug": "general-crane-service",
+  "logo": "logos/general-crane-service.svg",
+  "models": [
+    {
+      "id": 5341,
+      "name": "Enclosed Trailer",
+      "slug": "enclosed-trailer"
+    },
+    {
+      "id": 5344,
+      "name": "Boat Trailer",
+      "slug": "boat-trailer"
+    },
+    {
+      "id": 5345,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    }
+  ]
+}

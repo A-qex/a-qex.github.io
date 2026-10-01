@@ -1,0 +1,58 @@
+{
+  "id": 14045,
+  "name": "FOOD VAN",
+  "slug": "food-van",
+  "logo": "logos/food-van.svg",
+  "models": [
+    {
+      "id": 37668,
+      "name": "FVR-S01, FVR-S02, FVR-S03, FVR-S04, FVR-S05",
+      "slug": "fvr-s01-fvr-s02-fvr-s03-fvr-s04-fvr-s05"
+    },
+    {
+      "id": 37669,
+      "name": "FVB-S01, FVB-S02, FVB-S03, FVB-S04, FVB-S05, FVBS06,FVB-S07, FVB-S08, FVB-S09, FVB-S10, FVB-S11, FVB-S12",
+      "slug": "fvb-s01-fvb-s02-fvb-s03-fvb-s04-fvb-s05-fvbs06-fvb-s07-fvb-s08-fvb-s09-fvb-s10-fvb-s11-fvb-s12"
+    },
+    {
+      "id": 37670,
+      "name": "FVB-M01, FVB-M02, FVB-M03, FVB-M04, FVB-M05, FVB-M06, FVB-M07, FVB-M08, FVB-M09, FVB-M10, FVB-M11, FVB-M12",
+      "slug": "fvb-m01-fvb-m02-fvb-m03-fvb-m04-fvb-m05-fvb-m06-fvb-m07-fvb-m08-fvb-m09-fvb-m10-fvb-m11-fvb-m12"
+    },
+    {
+      "id": 37671,
+      "name": "FVB-M01, FVB-M02,FVB-M03, FVB-M04, FVB-M05, FVB-M06, FVB-M07, FVB-M08, FVB-M09, FVB-M10, FVB-M11, FVB-M12",
+      "slug": "fvb-m01-fvb-m02-fvb-m03-fvb-m04-fvb-m05-fvb-m06-fvb-m07-fvb-m08-fvb-m09-fvb-m10-fvb-m11-fvb-m12"
+    },
+    {
+      "id": 37672,
+      "name": "FVB-L01, FVB-L02, FVB-L03, FVB-L04, FVB-L05, FVB-L06, FVB-L07, FVB-L08, FVB-L09, FVB-L10, FVB-L11/FVB-L012",
+      "slug": "fvb-l01-fvb-l02-fvb-l03-fvb-l04-fvb-l05-fvb-l06-fvb-l07-fvb-l08-fvb-l09-fvb-l10-fvb-l11-fvb-l012"
+    },
+    {
+      "id": 37673,
+      "name": "FVA-01, FVA-02, FVA-03, FVA-04, FVA-05, FVA-06, FVA-07, FVA-08",
+      "slug": "fva-01-fva-02-fva-03-fva-04-fva-05-fva-06-fva-07-fva-08"
+    },
+    {
+      "id": 37674,
+      "name": "FVC-01, FVC-02, FVC-03, FVC-04, FVC-05, FVC-06, FVC-07, FVC-08",
+      "slug": "fvc-01-fvc-02-fvc-03-fvc-04-fvc-05-fvc-06-fvc-07-fvc-08"
+    },
+    {
+      "id": 37675,
+      "name": "FVV-01, FVV-02, FVV-03, FVV-04, FVV-05, FVV-06, FVV-07, FVV-08",
+      "slug": "fvv-01-fvv-02-fvv-03-fvv-04-fvv-05-fvv-06-fvv-07-fvv-08"
+    },
+    {
+      "id": 37676,
+      "name": "FVI-01, FVI-02, FVI-03, FVI-04, FVI-05, FVI-06, FVI-07, FVI-08",
+      "slug": "fvi-01-fvi-02-fvi-03-fvi-04-fvi-05-fvi-06-fvi-07-fvi-08"
+    },
+    {
+      "id": 37677,
+      "name": "FVR-M01, FVR-M02, FVR-M03, FVR-M04, FVR-M05",
+      "slug": "fvr-m01-fvr-m02-fvr-m03-fvr-m04-fvr-m05"
+    }
+  ]
+}

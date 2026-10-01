@@ -1,0 +1,33 @@
+{
+  "id": 13103,
+  "name": "JHB",
+  "slug": "jhb",
+  "logo": "logos/jhb.svg",
+  "models": [
+    {
+      "id": 34746,
+      "name": "Badger",
+      "slug": "badger"
+    },
+    {
+      "id": 34747,
+      "name": "Fire",
+      "slug": "fire"
+    },
+    {
+      "id": 34748,
+      "name": "CORE",
+      "slug": "core"
+    },
+    {
+      "id": 34749,
+      "name": "Public Safety",
+      "slug": "public-safety"
+    },
+    {
+      "id": 34750,
+      "name": "Training",
+      "slug": "training"
+    }
+  ]
+}

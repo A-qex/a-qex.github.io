@@ -1,0 +1,18 @@
+{
+  "id": 1006,
+  "name": "FEMCO",
+  "slug": "femco",
+  "logo": "logos/femco.svg",
+  "models": [
+    {
+      "id": 4236,
+      "name": "FEMCO",
+      "slug": "femco"
+    },
+    {
+      "id": 14996,
+      "name": "Jantz-Femco Trailer",
+      "slug": "jantz-femco-trailer"
+    }
+  ]
+}

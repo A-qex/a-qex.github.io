@@ -1,0 +1,13 @@
+{
+  "id": 12217,
+  "name": "LINX",
+  "slug": "linx",
+  "logo": "logos/linx.svg",
+  "models": [
+    {
+      "id": 31853,
+      "name": "Linx",
+      "slug": "linx"
+    }
+  ]
+}

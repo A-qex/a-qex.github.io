@@ -1,0 +1,13 @@
+{
+  "id": 9173,
+  "name": "LAGASSE RIDES",
+  "slug": "lagasse-rides",
+  "logo": "logos/lagasse-rides.svg",
+  "models": [
+    {
+      "id": 23409,
+      "name": "Lagasse Rides",
+      "slug": "lagasse-rides"
+    }
+  ]
+}

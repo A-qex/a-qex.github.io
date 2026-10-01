@@ -1,0 +1,13 @@
+{
+  "id": 9442,
+  "name": "HOG WILD TRAILER COMPANY",
+  "slug": "hog-wild-trailer-company",
+  "logo": "logos/hog-wild-trailer-company.svg",
+  "models": [
+    {
+      "id": 23705,
+      "name": "Hog Wild Trailer Company",
+      "slug": "hog-wild-trailer-company"
+    }
+  ]
+}

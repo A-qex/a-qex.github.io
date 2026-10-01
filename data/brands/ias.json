@@ -1,0 +1,128 @@
+{
+  "id": 9889,
+  "name": "IAS",
+  "slug": "ias",
+  "logo": "logos/ias.svg",
+  "models": [
+    {
+      "id": 4676,
+      "name": "Alpha",
+      "slug": "alpha"
+    },
+    {
+      "id": 4677,
+      "name": "Bravo City I USA",
+      "slug": "bravo-city-i-usa"
+    },
+    {
+      "id": 4678,
+      "name": "Bravo City II USA",
+      "slug": "bravo-city-ii-usa"
+    },
+    {
+      "id": 4679,
+      "name": "Bravo City III USA",
+      "slug": "bravo-city-iii-usa"
+    },
+    {
+      "id": 5047,
+      "name": "Carrocerias de Lucio",
+      "slug": "carrocerias-de-lucio"
+    },
+    {
+      "id": 5049,
+      "name": "Carrocerias Gallegos",
+      "slug": "carrocerias-gallegos"
+    },
+    {
+      "id": 5712,
+      "name": "Industrias Met GRI SA de CV",
+      "slug": "industrias-met-gri-sa-de-cv"
+    },
+    {
+      "id": 11514,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 11515,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 11516,
+      "name": "Cub",
+      "slug": "cub"
+    },
+    {
+      "id": 19841,
+      "name": "Nacional De Carrocerias Sa De Cv",
+      "slug": "nacional-de-carrocerias-sa-de-cv"
+    },
+    {
+      "id": 20310,
+      "name": "Carrocerias Fehr",
+      "slug": "carrocerias-fehr"
+    },
+    {
+      "id": 20467,
+      "name": "Industrias Met Gri",
+      "slug": "industrias-met-gri"
+    },
+    {
+      "id": 25418,
+      "name": "IAS",
+      "slug": "ias"
+    },
+    {
+      "id": 28166,
+      "name": "INDUSTRIAS METALICAS PENNER'S",
+      "slug": "industrias-metalicas-penner-s"
+    },
+    {
+      "id": 29254,
+      "name": "TRACTOCAMIONES Y CARROCERIAS \"REMADA\"",
+      "slug": "tractocamiones-y-carrocerias-remada"
+    },
+    {
+      "id": 29580,
+      "name": "Industrias America",
+      "slug": "industrias-america"
+    },
+    {
+      "id": 29697,
+      "name": "Taquerias Mobiles",
+      "slug": "taquerias-mobiles"
+    },
+    {
+      "id": 33528,
+      "name": "KAMIXO CARROCERIAS",
+      "slug": "kamixo-carrocerias"
+    },
+    {
+      "id": 36102,
+      "name": "NORIAS AGGREGATE SUPPLY LLC",
+      "slug": "norias-aggregate-supply-llc"
+    },
+    {
+      "id": 37271,
+      "name": "IE5",
+      "slug": "ie5"
+    },
+    {
+      "id": 37272,
+      "name": "IE7",
+      "slug": "ie7"
+    },
+    {
+      "id": 37273,
+      "name": "Utilias",
+      "slug": "utilias"
+    },
+    {
+      "id": 37274,
+      "name": "XWD",
+      "slug": "xwd"
+    }
+  ]
+}

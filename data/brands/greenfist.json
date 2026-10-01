@@ -1,0 +1,58 @@
+{
+  "id": 12254,
+  "name": "GREENFIST",
+  "slug": "greenfist",
+  "logo": "logos/greenfist.svg",
+  "models": [
+    {
+      "id": 31944,
+      "name": "Square-1, Square-2",
+      "slug": "square-1-square-2"
+    },
+    {
+      "id": 31945,
+      "name": "VT-1, VT-2",
+      "slug": "vt-1-vt-2"
+    },
+    {
+      "id": 31946,
+      "name": "Round 1, Round 2",
+      "slug": "round-1-round-2"
+    },
+    {
+      "id": 31947,
+      "name": "Airstream1, Airstream2, Airstream3",
+      "slug": "airstream1-airstream2-airstream3"
+    },
+    {
+      "id": 31948,
+      "name": "Alien",
+      "slug": "alien"
+    },
+    {
+      "id": 31949,
+      "name": "Horse Trailer",
+      "slug": "horse-trailer"
+    },
+    {
+      "id": 31950,
+      "name": "CT-1, CT-2, CT-3",
+      "slug": "ct-1-ct-2-ct-3"
+    },
+    {
+      "id": 31951,
+      "name": "RV-1, RV-2, RV-3",
+      "slug": "rv-1-rv-2-rv-3"
+    },
+    {
+      "id": 31952,
+      "name": "GF-240, GF-380",
+      "slug": "gf-240-gf-380"
+    },
+    {
+      "id": 31953,
+      "name": "FT-1, FT-2, FT-3",
+      "slug": "ft-1-ft-2-ft-3"
+    }
+  ]
+}

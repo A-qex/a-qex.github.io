@@ -1,0 +1,13 @@
+{
+  "id": 7899,
+  "name": "FRONTIER TRAILER SALES",
+  "slug": "frontier-trailer-sales",
+  "logo": "logos/frontier-trailer-sales.svg",
+  "models": [
+    {
+      "id": 21158,
+      "name": "Frontier Trailer Sales",
+      "slug": "frontier-trailer-sales"
+    }
+  ]
+}

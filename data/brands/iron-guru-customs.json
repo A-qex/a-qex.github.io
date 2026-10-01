@@ -1,0 +1,18 @@
+{
+  "id": 9739,
+  "name": "IRON GURU CUSTOMS",
+  "slug": "iron-guru-customs",
+  "logo": "logos/iron-guru-customs.svg",
+  "models": [
+    {
+      "id": 24946,
+      "name": "Custom Motorcycle",
+      "slug": "custom-motorcycle"
+    },
+    {
+      "id": 24947,
+      "name": "Custom MPV",
+      "slug": "custom-mpv"
+    }
+  ]
+}

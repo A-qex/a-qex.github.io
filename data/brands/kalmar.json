@@ -1,0 +1,108 @@
+{
+  "id": 904,
+  "name": "KALMAR",
+  "slug": "kalmar",
+  "logo": "logos/kalmar.svg",
+  "models": [
+    {
+      "id": 4077,
+      "name": "CYT 30",
+      "slug": "cyt-30"
+    },
+    {
+      "id": 4078,
+      "name": "CYT 50",
+      "slug": "cyt-50"
+    },
+    {
+      "id": 4079,
+      "name": "CYT 60T",
+      "slug": "cyt-60t"
+    },
+    {
+      "id": 4080,
+      "name": "CYT 150",
+      "slug": "cyt-150"
+    },
+    {
+      "id": 4081,
+      "name": "CYT 300",
+      "slug": "cyt-300"
+    },
+    {
+      "id": 4082,
+      "name": "OTTAWA",
+      "slug": "ottawa"
+    },
+    {
+      "id": 12026,
+      "name": "OTTAWA T2",
+      "slug": "ottawa-t2"
+    },
+    {
+      "id": 19806,
+      "name": "TT100",
+      "slug": "tt100"
+    },
+    {
+      "id": 19807,
+      "name": "TT120",
+      "slug": "tt120"
+    },
+    {
+      "id": 19808,
+      "name": "TT120 RoRo",
+      "slug": "tt120-roro"
+    },
+    {
+      "id": 19809,
+      "name": "RT110",
+      "slug": "rt110"
+    },
+    {
+      "id": 19810,
+      "name": "RT120",
+      "slug": "rt120"
+    },
+    {
+      "id": 25318,
+      "name": "OTTAWA T2E",
+      "slug": "ottawa-t2e"
+    },
+    {
+      "id": 31907,
+      "name": "YT",
+      "slug": "yt"
+    },
+    {
+      "id": 31908,
+      "name": "Model 30",
+      "slug": "model-30"
+    },
+    {
+      "id": 31909,
+      "name": "Model 50",
+      "slug": "model-50"
+    },
+    {
+      "id": 31910,
+      "name": "Commando 30",
+      "slug": "commando-30"
+    },
+    {
+      "id": 31911,
+      "name": "OX",
+      "slug": "ox"
+    },
+    {
+      "id": 31912,
+      "name": "Rogue",
+      "slug": "rogue"
+    },
+    {
+      "id": 37320,
+      "name": "KALMAR T2",
+      "slug": "kalmar-t2"
+    }
+  ]
+}

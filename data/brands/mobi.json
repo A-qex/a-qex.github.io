@@ -1,0 +1,588 @@
+{
+  "id": 4282,
+  "name": "MOBI",
+  "slug": "mobi",
+  "logo": "logos/mobi.svg",
+  "models": [
+    {
+      "id": 2036,
+      "name": "Chairiot Solo",
+      "slug": "chairiot-solo"
+    },
+    {
+      "id": 3727,
+      "name": "Custom Mobile Designs",
+      "slug": "custom-mobile-designs"
+    },
+    {
+      "id": 4526,
+      "name": "Astec Mobile Screens",
+      "slug": "astec-mobile-screens"
+    },
+    {
+      "id": 4745,
+      "name": "Electric Mobile Cars",
+      "slug": "electric-mobile-cars"
+    },
+    {
+      "id": 5015,
+      "name": "Donham's Mobile Service",
+      "slug": "donham-s-mobile-service"
+    },
+    {
+      "id": 5091,
+      "name": "Bakkura Mobility",
+      "slug": "bakkura-mobility"
+    },
+    {
+      "id": 5141,
+      "name": "CDK Mobile Systems, Inc.",
+      "slug": "cdk-mobile-systems-inc"
+    },
+    {
+      "id": 5567,
+      "name": "Protector II",
+      "slug": "protector-ii"
+    },
+    {
+      "id": 5568,
+      "name": "HPTC",
+      "slug": "hptc"
+    },
+    {
+      "id": 5735,
+      "name": "JAG Mobile Solutions",
+      "slug": "jag-mobile-solutions"
+    },
+    {
+      "id": 5917,
+      "name": "Mizer G4",
+      "slug": "mizer-g4"
+    },
+    {
+      "id": 5973,
+      "name": "Loyalty Mobile Innovations",
+      "slug": "loyalty-mobile-innovations"
+    },
+    {
+      "id": 6331,
+      "name": "Mobile Specialties Inc.",
+      "slug": "mobile-specialties-inc"
+    },
+    {
+      "id": 6332,
+      "name": "Mobile Mini Inc.",
+      "slug": "mobile-mini-inc"
+    },
+    {
+      "id": 6333,
+      "name": "Mobile Medical International Corporation Trailer",
+      "slug": "mobile-medical-international-corporation-trailer"
+    },
+    {
+      "id": 6335,
+      "name": "Mobile Drilling Co. Inc.",
+      "slug": "mobile-drilling-co-inc"
+    },
+    {
+      "id": 6336,
+      "name": "Mobile Barriers LLC",
+      "slug": "mobile-barriers-llc"
+    },
+    {
+      "id": 6448,
+      "name": "Mobile Tech Trailers, Inc.",
+      "slug": "mobile-tech-trailers-inc"
+    },
+    {
+      "id": 6581,
+      "name": "Mobile Technologies Group Inc.",
+      "slug": "mobile-technologies-group-inc"
+    },
+    {
+      "id": 6582,
+      "name": "Mobilight, Inc.",
+      "slug": "mobilight-inc"
+    },
+    {
+      "id": 6998,
+      "name": "Power Up Mobile",
+      "slug": "power-up-mobile"
+    },
+    {
+      "id": 7021,
+      "name": "Regal Mobile Solutions, LLC",
+      "slug": "regal-mobile-solutions-llc"
+    },
+    {
+      "id": 7507,
+      "name": "Shandong Zhongtong Feiyan Automobile",
+      "slug": "shandong-zhongtong-feiyan-automobile"
+    },
+    {
+      "id": 8680,
+      "name": "Creative Mobile Systems",
+      "slug": "creative-mobile-systems"
+    },
+    {
+      "id": 8920,
+      "name": "Bravada",
+      "slug": "bravada"
+    },
+    {
+      "id": 8921,
+      "name": "Silhouette",
+      "slug": "silhouette"
+    },
+    {
+      "id": 8955,
+      "name": "Alero",
+      "slug": "alero"
+    },
+    {
+      "id": 8957,
+      "name": "Aurora",
+      "slug": "aurora"
+    },
+    {
+      "id": 8988,
+      "name": "Intrigue",
+      "slug": "intrigue"
+    },
+    {
+      "id": 9022,
+      "name": "PI MOBILITY",
+      "slug": "pi-mobility"
+    },
+    {
+      "id": 9065,
+      "name": "Regency",
+      "slug": "regency"
+    },
+    {
+      "id": 9066,
+      "name": "Eighty Eight (88)",
+      "slug": "eighty-eight-88"
+    },
+    {
+      "id": 9067,
+      "name": "LSS",
+      "slug": "lss"
+    },
+    {
+      "id": 9068,
+      "name": "Cutlass",
+      "slug": "cutlass"
+    },
+    {
+      "id": 9072,
+      "name": "MOBI",
+      "slug": "mobi"
+    },
+    {
+      "id": 9089,
+      "name": "Achieva",
+      "slug": "achieva"
+    },
+    {
+      "id": 9096,
+      "name": "Cutlass Supreme",
+      "slug": "cutlass-supreme"
+    },
+    {
+      "id": 12351,
+      "name": "Mobile Traveler, Inc.",
+      "slug": "mobile-traveler-inc"
+    },
+    {
+      "id": 13575,
+      "name": "Dragon Mobile Rigs",
+      "slug": "dragon-mobile-rigs"
+    },
+    {
+      "id": 13750,
+      "name": "Kovatch Mobile Equipment",
+      "slug": "kovatch-mobile-equipment"
+    },
+    {
+      "id": 14175,
+      "name": "Ninety Eight (98)",
+      "slug": "ninety-eight-98"
+    },
+    {
+      "id": 14176,
+      "name": "Custom Cruiser",
+      "slug": "custom-cruiser"
+    },
+    {
+      "id": 14181,
+      "name": "Toronado",
+      "slug": "toronado"
+    },
+    {
+      "id": 14221,
+      "name": "GENERAC MOBILE PRODUCTS, LLC",
+      "slug": "generac-mobile-products-llc"
+    },
+    {
+      "id": 14341,
+      "name": "Cutlass Calais",
+      "slug": "cutlass-calais"
+    },
+    {
+      "id": 14473,
+      "name": "Firenza",
+      "slug": "firenza"
+    },
+    {
+      "id": 14550,
+      "name": "Omega",
+      "slug": "omega"
+    },
+    {
+      "id": 14552,
+      "name": "Cutlass Ciera",
+      "slug": "cutlass-ciera"
+    },
+    {
+      "id": 14553,
+      "name": "Delta 88",
+      "slug": "delta-88"
+    },
+    {
+      "id": 14561,
+      "name": "Cutlass Cruiser",
+      "slug": "cutlass-cruiser"
+    },
+    {
+      "id": 15295,
+      "name": "Mobile Products Inc",
+      "slug": "mobile-products-inc"
+    },
+    {
+      "id": 15904,
+      "name": "Trailmobile Trailer",
+      "slug": "trailmobile-trailer"
+    },
+    {
+      "id": 17419,
+      "name": "Johnson's Mobile Solutions",
+      "slug": "johnson-s-mobile-solutions"
+    },
+    {
+      "id": 17578,
+      "name": "MOBILIFT INC",
+      "slug": "mobilift-inc"
+    },
+    {
+      "id": 17867,
+      "name": "MOBILE RESTROOM RENTALS, INC",
+      "slug": "mobile-restroom-rentals-inc"
+    },
+    {
+      "id": 18102,
+      "name": "MOBILE MEDICAL INNOVATIONS",
+      "slug": "mobile-medical-innovations"
+    },
+    {
+      "id": 18363,
+      "name": "West Georgia Mobile Hydraulic, Inc.",
+      "slug": "west-georgia-mobile-hydraulic-inc"
+    },
+    {
+      "id": 18630,
+      "name": "Commercial Office",
+      "slug": "commercial-office"
+    },
+    {
+      "id": 19004,
+      "name": "510",
+      "slug": "510"
+    },
+    {
+      "id": 19005,
+      "name": "525",
+      "slug": "525"
+    },
+    {
+      "id": 19006,
+      "name": "550",
+      "slug": "550"
+    },
+    {
+      "id": 19007,
+      "name": "650",
+      "slug": "650"
+    },
+    {
+      "id": 19008,
+      "name": "100",
+      "slug": "100"
+    },
+    {
+      "id": 19009,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 19010,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 19011,
+      "name": "800",
+      "slug": "800"
+    },
+    {
+      "id": 19553,
+      "name": "Beck's Mobile Home and RV Center",
+      "slug": "beck-s-mobile-home-and-rv-center"
+    },
+    {
+      "id": 19803,
+      "name": "Big Twin Cruiser (BTC)",
+      "slug": "big-twin-cruiser-btc"
+    },
+    {
+      "id": 19804,
+      "name": "Big Twin Cafe Racer (BTR)",
+      "slug": "big-twin-cafe-racer-btr"
+    },
+    {
+      "id": 19848,
+      "name": "Bunkhouse",
+      "slug": "bunkhouse"
+    },
+    {
+      "id": 19849,
+      "name": "Cargo",
+      "slug": "cargo"
+    },
+    {
+      "id": 20308,
+      "name": "Excalibur Automobile Corporation Trailer",
+      "slug": "excalibur-automobile-corporation-trailer"
+    },
+    {
+      "id": 20330,
+      "name": "Bullmobile Trailers Inc",
+      "slug": "bullmobile-trailers-inc"
+    },
+    {
+      "id": 20791,
+      "name": "Mobile Systems, LLC Trailer",
+      "slug": "mobile-systems-llc-trailer"
+    },
+    {
+      "id": 20883,
+      "name": "Mobile Technical Systems, Inc Trailer",
+      "slug": "mobile-technical-systems-inc-trailer"
+    },
+    {
+      "id": 21187,
+      "name": "CMC",
+      "slug": "cmc"
+    },
+    {
+      "id": 21688,
+      "name": "Mobile Trailers, Inc",
+      "slug": "mobile-trailers-inc"
+    },
+    {
+      "id": 21937,
+      "name": "Mobility Cubed, Inc.",
+      "slug": "mobility-cubed-inc"
+    },
+    {
+      "id": 22085,
+      "name": "Mobile Conversions, Inc Trailer",
+      "slug": "mobile-conversions-inc-trailer"
+    },
+    {
+      "id": 22444,
+      "name": "Cutlass Salon",
+      "slug": "cutlass-salon"
+    },
+    {
+      "id": 22707,
+      "name": "Mobile Command Center, Inc.",
+      "slug": "mobile-command-center-inc"
+    },
+    {
+      "id": 22790,
+      "name": "Shook Mobile Technology",
+      "slug": "shook-mobile-technology"
+    },
+    {
+      "id": 22825,
+      "name": "Midwest Mobile Technologies, Inc.",
+      "slug": "midwest-mobile-technologies-inc"
+    },
+    {
+      "id": 22931,
+      "name": "Mobility Solutions LLC dba TailGator Trailers",
+      "slug": "mobility-solutions-llc-dba-tailgator-trailers"
+    },
+    {
+      "id": 23116,
+      "name": "Mobile International",
+      "slug": "mobile-international"
+    },
+    {
+      "id": 23368,
+      "name": "Mobile Tech",
+      "slug": "mobile-tech"
+    },
+    {
+      "id": 23446,
+      "name": "American Mobile Vending",
+      "slug": "american-mobile-vending"
+    },
+    {
+      "id": 23487,
+      "name": "Technical Mobile Structures, Inc.",
+      "slug": "technical-mobile-structures-inc"
+    },
+    {
+      "id": 23907,
+      "name": "Sedan",
+      "slug": "sedan"
+    },
+    {
+      "id": 23908,
+      "name": "Phaeton",
+      "slug": "phaeton"
+    },
+    {
+      "id": 23909,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 23946,
+      "name": "Limousine",
+      "slug": "limousine"
+    },
+    {
+      "id": 25941,
+      "name": "UFT Mobile Solutions",
+      "slug": "uft-mobile-solutions"
+    },
+    {
+      "id": 27306,
+      "name": "MVT-MOBILEVISION",
+      "slug": "mvt-mobilevision"
+    },
+    {
+      "id": 27530,
+      "name": "Padgett Mobile Equipment",
+      "slug": "padgett-mobile-equipment"
+    },
+    {
+      "id": 27555,
+      "name": "Three wheel ATV",
+      "slug": "three-wheel-atv"
+    },
+    {
+      "id": 27556,
+      "name": "Four wheel ATV",
+      "slug": "four-wheel-atv"
+    },
+    {
+      "id": 27557,
+      "name": "Snow Automobile",
+      "slug": "snow-automobile"
+    },
+    {
+      "id": 28703,
+      "name": "Mobile Solar Pro",
+      "slug": "mobile-solar-pro"
+    },
+    {
+      "id": 29433,
+      "name": "Battista",
+      "slug": "battista"
+    },
+    {
+      "id": 29697,
+      "name": "Taquerias Mobiles",
+      "slug": "taquerias-mobiles"
+    },
+    {
+      "id": 30380,
+      "name": "MOBILE PROCESSING TRAILERS AND SUPPLY",
+      "slug": "mobile-processing-trailers-and-supply"
+    },
+    {
+      "id": 30881,
+      "name": "CUSTOM MOBILE SAUNA",
+      "slug": "custom-mobile-sauna"
+    },
+    {
+      "id": 31364,
+      "name": "RX1E",
+      "slug": "rx1e"
+    },
+    {
+      "id": 31422,
+      "name": "Mobile Business Solutions",
+      "slug": "mobile-business-solutions"
+    },
+    {
+      "id": 32366,
+      "name": "Mobile Suites",
+      "slug": "mobile-suites"
+    },
+    {
+      "id": 33813,
+      "name": "JAY'S MOBILE CARTS & TRAILERS",
+      "slug": "jay-s-mobile-carts-trailers"
+    },
+    {
+      "id": 34715,
+      "name": "HARVEST MOBILE BOTTLING",
+      "slug": "harvest-mobile-bottling"
+    },
+    {
+      "id": 35104,
+      "name": "Duck",
+      "slug": "duck"
+    },
+    {
+      "id": 35438,
+      "name": "Mobile Cold Solutions",
+      "slug": "mobile-cold-solutions"
+    },
+    {
+      "id": 37346,
+      "name": "Eagle Mobile Offices",
+      "slug": "eagle-mobile-offices"
+    },
+    {
+      "id": 37538,
+      "name": "39 RKTS",
+      "slug": "39-rkts"
+    },
+    {
+      "id": 37539,
+      "name": "40 FBRL",
+      "slug": "40-fbrl"
+    },
+    {
+      "id": 38438,
+      "name": "Mobile Tree Spa",
+      "slug": "mobile-tree-spa"
+    },
+    {
+      "id": 38500,
+      "name": "C1",
+      "slug": "c1"
+    },
+    {
+      "id": 38501,
+      "name": "P1",
+      "slug": "p1"
+    }
+  ]
+}

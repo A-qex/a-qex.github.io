@@ -1,0 +1,13 @@
+{
+  "id": 6122,
+  "name": "MSA TRAILERS",
+  "slug": "msa-trailers",
+  "logo": "logos/msa-trailers.svg",
+  "models": [
+    {
+      "id": 16236,
+      "name": "MSA Trailers",
+      "slug": "msa-trailers"
+    }
+  ]
+}

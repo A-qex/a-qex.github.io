@@ -1,0 +1,13 @@
+{
+  "id": 1028,
+  "name": "FIRST CALL FLAGGING",
+  "slug": "first-call-flagging",
+  "logo": "logos/first-call-flagging.svg",
+  "models": [
+    {
+      "id": 4271,
+      "name": "First Call Flagging",
+      "slug": "first-call-flagging"
+    }
+  ]
+}

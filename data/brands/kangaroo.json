@@ -1,0 +1,18 @@
+{
+  "id": 5416,
+  "name": "KANGAROO",
+  "slug": "kangaroo",
+  "logo": "logos/kangaroo.svg",
+  "models": [
+    {
+      "id": 13984,
+      "name": "Kangaroo",
+      "slug": "kangaroo"
+    },
+    {
+      "id": 29355,
+      "name": "KSAD INC. O/A KANGAROO TRAILERS",
+      "slug": "ksad-inc-o-a-kangaroo-trailers"
+    }
+  ]
+}

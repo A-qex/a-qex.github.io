@@ -1,0 +1,13 @@
+{
+  "id": 8120,
+  "name": "MILLENNIUM MANUFACTURING",
+  "slug": "millennium-manufacturing",
+  "logo": "logos/millennium-manufacturing.svg",
+  "models": [
+    {
+      "id": 21656,
+      "name": "Millennium Manufacturing",
+      "slug": "millennium-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2902,
+  "name": "GLOBAL PUMP COMPANY",
+  "slug": "global-pump-company",
+  "logo": "logos/global-pump-company.svg",
+  "models": [
+    {
+      "id": 6855,
+      "name": "Global Pump Company",
+      "slug": "global-pump-company"
+    }
+  ]
+}

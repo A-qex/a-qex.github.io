@@ -1,0 +1,13 @@
+{
+  "id": 8174,
+  "name": "INDUSTRIAL PROCESS SERVICES INC",
+  "slug": "industrial-process-services-inc",
+  "logo": "logos/industrial-process-services-inc.svg",
+  "models": [
+    {
+      "id": 21824,
+      "name": "Industrial Process Services Inc Trailer",
+      "slug": "industrial-process-services-inc-trailer"
+    }
+  ]
+}

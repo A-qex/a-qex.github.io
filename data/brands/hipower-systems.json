@@ -1,0 +1,13 @@
+{
+  "id": 11962,
+  "name": "HIPOWER SYSTEMS",
+  "slug": "hipower-systems",
+  "logo": "logos/hipower-systems.svg",
+  "models": [
+    {
+      "id": 30899,
+      "name": "Hipower Systems",
+      "slug": "hipower-systems"
+    }
+  ]
+}

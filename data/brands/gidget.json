@@ -1,0 +1,13 @@
+{
+  "id": 5384,
+  "name": "GIDGET",
+  "slug": "gidget",
+  "logo": "logos/gidget.svg",
+  "models": [
+    {
+      "id": 13898,
+      "name": "Brumby",
+      "slug": "brumby"
+    }
+  ]
+}

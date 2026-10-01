@@ -1,0 +1,13 @@
+{
+  "id": 6362,
+  "name": "MAX-ATLAS",
+  "slug": "max-atlas",
+  "logo": "logos/max-atlas.svg",
+  "models": [
+    {
+      "id": 27442,
+      "name": "MAX-ATLAS",
+      "slug": "max-atlas"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5840,
+  "name": "MARQUEZ MFG LTD",
+  "slug": "marquez-mfg-ltd",
+  "logo": "logos/marquez-mfg-ltd.svg",
+  "models": [
+    {
+      "id": 35328,
+      "name": "Marquez Mfg",
+      "slug": "marquez-mfg"
+    }
+  ]
+}

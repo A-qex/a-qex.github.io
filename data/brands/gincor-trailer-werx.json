@@ -1,0 +1,13 @@
+{
+  "id": 13311,
+  "name": "GINCOR TRAILER WERX",
+  "slug": "gincor-trailer-werx",
+  "logo": "logos/gincor-trailer-werx.svg",
+  "models": [
+    {
+      "id": 35287,
+      "name": "Gincor Trailer Werx",
+      "slug": "gincor-trailer-werx"
+    }
+  ]
+}

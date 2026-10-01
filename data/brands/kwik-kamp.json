@@ -1,0 +1,13 @@
+{
+  "id": 6287,
+  "name": "KWIK KAMP",
+  "slug": "kwik-kamp",
+  "logo": "logos/kwik-kamp.svg",
+  "models": [
+    {
+      "id": 17402,
+      "name": "Brougham/Bel-Aire",
+      "slug": "brougham-bel-aire"
+    }
+  ]
+}

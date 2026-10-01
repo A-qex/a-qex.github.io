@@ -1,0 +1,48 @@
+{
+  "id": 12490,
+  "name": "KNIGHT",
+  "slug": "knight",
+  "logo": "logos/knight.svg",
+  "models": [
+    {
+      "id": 5373,
+      "name": "Knight Trailers",
+      "slug": "knight-trailers"
+    },
+    {
+      "id": 5386,
+      "name": "KnightHaulers",
+      "slug": "knighthaulers"
+    },
+    {
+      "id": 5387,
+      "name": "Knights Choppers",
+      "slug": "knights-choppers"
+    },
+    {
+      "id": 5390,
+      "name": "Knights Fabrication",
+      "slug": "knights-fabrication"
+    },
+    {
+      "id": 13111,
+      "name": "Knight's Dragon Service",
+      "slug": "knight-s-dragon-service"
+    },
+    {
+      "id": 17637,
+      "name": "KNIGHT FABRICATING",
+      "slug": "knight-fabricating"
+    },
+    {
+      "id": 21644,
+      "name": "Knights Kargo Inc Trailer",
+      "slug": "knights-kargo-inc-trailer"
+    },
+    {
+      "id": 32586,
+      "name": "Knight",
+      "slug": "knight"
+    }
+  ]
+}

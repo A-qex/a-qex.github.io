@@ -1,0 +1,13 @@
+{
+  "id": 5575,
+  "name": "HULK",
+  "slug": "hulk",
+  "logo": "logos/hulk.svg",
+  "models": [
+    {
+      "id": 14403,
+      "name": "Hulk Trailer",
+      "slug": "hulk-trailer"
+    }
+  ]
+}

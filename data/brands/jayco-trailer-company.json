@@ -1,0 +1,13 @@
+{
+  "id": 12995,
+  "name": "JAYCO TRAILER COMPANY",
+  "slug": "jayco-trailer-company",
+  "logo": "logos/jayco-trailer-company.svg",
+  "models": [
+    {
+      "id": 34230,
+      "name": "JAYCO TRAILER COMPANY",
+      "slug": "jayco-trailer-company"
+    }
+  ]
+}

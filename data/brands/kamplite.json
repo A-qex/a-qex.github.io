@@ -1,0 +1,13 @@
+{
+  "id": 9323,
+  "name": "KAMPLITE",
+  "slug": "kamplite",
+  "logo": "logos/kamplite.svg",
+  "models": [
+    {
+      "id": 23559,
+      "name": "Kamplite",
+      "slug": "kamplite"
+    }
+  ]
+}

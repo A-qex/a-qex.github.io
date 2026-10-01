@@ -1,0 +1,13 @@
+{
+  "id": 9074,
+  "name": "JACKSON'S TRAILERS",
+  "slug": "jackson-s-trailers",
+  "logo": "logos/jackson-s-trailers.svg",
+  "models": [
+    {
+      "id": 23303,
+      "name": "Jackson's Trailers",
+      "slug": "jackson-s-trailers"
+    }
+  ]
+}

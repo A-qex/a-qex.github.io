@@ -1,0 +1,13 @@
+{
+  "id": 6058,
+  "name": "MARTIN CAMPER",
+  "slug": "martin-camper",
+  "logo": "logos/martin-camper.svg",
+  "models": [
+    {
+      "id": 15846,
+      "name": "Martin Camper",
+      "slug": "martin-camper"
+    }
+  ]
+}

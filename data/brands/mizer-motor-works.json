@@ -1,0 +1,43 @@
+{
+  "id": 2514,
+  "name": "MIZER MOTOR WORKS",
+  "slug": "mizer-motor-works",
+  "logo": "logos/mizer-motor-works.svg",
+  "models": [
+    {
+      "id": 11238,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 11239,
+      "name": "Covered",
+      "slug": "covered"
+    },
+    {
+      "id": 11240,
+      "name": "Enclosed",
+      "slug": "enclosed"
+    },
+    {
+      "id": 34840,
+      "name": "Electric",
+      "slug": "electric"
+    },
+    {
+      "id": 34841,
+      "name": "E2GO",
+      "slug": "e2go"
+    },
+    {
+      "id": 34842,
+      "name": "GOPLUS",
+      "slug": "goplus"
+    },
+    {
+      "id": 34843,
+      "name": "MMW TRIFECTA UCV",
+      "slug": "mmw-trifecta-ucv"
+    }
+  ]
+}

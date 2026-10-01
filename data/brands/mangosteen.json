@@ -1,0 +1,68 @@
+{
+  "id": 11336,
+  "name": "MANGOSTEEN",
+  "slug": "mangosteen",
+  "logo": "logos/mangosteen.svg",
+  "models": [
+    {
+      "id": 29400,
+      "name": "M7",
+      "slug": "m7"
+    },
+    {
+      "id": 29403,
+      "name": "H10",
+      "slug": "h10"
+    },
+    {
+      "id": 31385,
+      "name": "M1",
+      "slug": "m1"
+    },
+    {
+      "id": 31388,
+      "name": "M2",
+      "slug": "m2"
+    },
+    {
+      "id": 31391,
+      "name": "M3",
+      "slug": "m3"
+    },
+    {
+      "id": 31394,
+      "name": "M6",
+      "slug": "m6"
+    },
+    {
+      "id": 31397,
+      "name": "M4",
+      "slug": "m4"
+    },
+    {
+      "id": 31400,
+      "name": "M5",
+      "slug": "m5"
+    },
+    {
+      "id": 31403,
+      "name": "M8",
+      "slug": "m8"
+    },
+    {
+      "id": 31406,
+      "name": "M11",
+      "slug": "m11"
+    },
+    {
+      "id": 31409,
+      "name": "M9",
+      "slug": "m9"
+    },
+    {
+      "id": 31412,
+      "name": "H8",
+      "slug": "h8"
+    }
+  ]
+}

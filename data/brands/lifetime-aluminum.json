@@ -1,0 +1,13 @@
+{
+  "id": 5822,
+  "name": "LIFETIME ALUMINUM",
+  "slug": "lifetime-aluminum",
+  "logo": "logos/lifetime-aluminum.svg",
+  "models": [
+    {
+      "id": 15226,
+      "name": "Lifetime Aluminum Trailer Co Inc",
+      "slug": "lifetime-aluminum-trailer-co-inc"
+    }
+  ]
+}

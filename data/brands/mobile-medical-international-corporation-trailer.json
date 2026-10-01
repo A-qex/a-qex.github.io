@@ -1,0 +1,13 @@
+{
+  "id": 2522,
+  "name": "MOBILE MEDICAL INTERNATIONAL CORPORATION TRAILER",
+  "slug": "mobile-medical-international-corporation-trailer",
+  "logo": "logos/mobile-medical-international-corporation-trailer.svg",
+  "models": [
+    {
+      "id": 6333,
+      "name": "Mobile Medical International Corporation Trailer",
+      "slug": "mobile-medical-international-corporation-trailer"
+    }
+  ]
+}

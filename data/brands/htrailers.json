@@ -1,0 +1,13 @@
+{
+  "id": 10468,
+  "name": "HTRAILERS",
+  "slug": "htrailers",
+  "logo": "logos/htrailers.svg",
+  "models": [
+    {
+      "id": 27579,
+      "name": "HTrailers",
+      "slug": "htrailers"
+    }
+  ]
+}

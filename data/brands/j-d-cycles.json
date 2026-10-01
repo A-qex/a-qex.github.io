@@ -1,0 +1,13 @@
+{
+  "id": 690,
+  "name": "J&D CYCLES",
+  "slug": "j-d-cycles",
+  "logo": "logos/j-d-cycles.svg",
+  "models": [
+    {
+      "id": 3820,
+      "name": "J&D Cycles",
+      "slug": "j-d-cycles"
+    }
+  ]
+}

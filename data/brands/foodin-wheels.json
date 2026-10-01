@@ -1,0 +1,13 @@
+{
+  "id": 12208,
+  "name": "FOODIN WHEELS",
+  "slug": "foodin-wheels",
+  "logo": "logos/foodin-wheels.svg",
+  "models": [
+    {
+      "id": 31838,
+      "name": "FOODIN WHEELS",
+      "slug": "foodin-wheels"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4771,
+  "name": "FELLING TRAILERS",
+  "slug": "felling-trailers",
+  "logo": "logos/felling-trailers.svg",
+  "models": [
+    {
+      "id": 10467,
+      "name": "Felling Trailers",
+      "slug": "felling-trailers"
+    }
+  ]
+}

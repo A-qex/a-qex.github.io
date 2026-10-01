@@ -1,0 +1,13 @@
+{
+  "id": 2014,
+  "name": "LINAMAR CONSUMER PRODUCTS",
+  "slug": "linamar-consumer-products",
+  "logo": "logos/linamar-consumer-products.svg",
+  "models": [
+    {
+      "id": 5750,
+      "name": "Linamar Consumer Products",
+      "slug": "linamar-consumer-products"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7020,
+  "name": "HAWKINS WESTERN WORLD",
+  "slug": "hawkins-western-world",
+  "logo": "logos/hawkins-western-world.svg",
+  "models": [
+    {
+      "id": 18652,
+      "name": "HAWKINS WESTERN WORLD",
+      "slug": "hawkins-western-world"
+    }
+  ]
+}

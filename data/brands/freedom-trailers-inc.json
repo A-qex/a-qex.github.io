@@ -1,0 +1,13 @@
+{
+  "id": 10858,
+  "name": "FREEDOM TRAILERS INC",
+  "slug": "freedom-trailers-inc",
+  "logo": "logos/freedom-trailers-inc.svg",
+  "models": [
+    {
+      "id": 28406,
+      "name": "Freedom Trailer Inc",
+      "slug": "freedom-trailer-inc"
+    }
+  ]
+}

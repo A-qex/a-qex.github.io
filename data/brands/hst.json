@@ -1,0 +1,28 @@
+{
+  "id": 11320,
+  "name": "HST",
+  "slug": "hst",
+  "logo": "logos/hst.svg",
+  "models": [
+    {
+      "id": 9123,
+      "name": "NorthStar Fabrication & Machine",
+      "slug": "northstar-fabrication-machine"
+    },
+    {
+      "id": 23108,
+      "name": "Northstar Mfg., Inc. of Aitkin, MN.",
+      "slug": "northstar-mfg-inc-of-aitkin-mn"
+    },
+    {
+      "id": 29380,
+      "name": "HST",
+      "slug": "hst"
+    },
+    {
+      "id": 32014,
+      "name": "Ural",
+      "slug": "ural"
+    }
+  ]
+}

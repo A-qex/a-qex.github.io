@@ -1,0 +1,13 @@
+{
+  "id": 1799,
+  "name": "IOWA TRAILER MANUFACTURING",
+  "slug": "iowa-trailer-manufacturing",
+  "logo": "logos/iowa-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 5270,
+      "name": "Iowa Trailer",
+      "slug": "iowa-trailer"
+    }
+  ]
+}

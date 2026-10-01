@@ -1,0 +1,13 @@
+{
+  "id": 5743,
+  "name": "IRBY",
+  "slug": "irby",
+  "logo": "logos/irby.svg",
+  "models": [
+    {
+      "id": 14988,
+      "name": "Irby Trailer",
+      "slug": "irby-trailer"
+    }
+  ]
+}

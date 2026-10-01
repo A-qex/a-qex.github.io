@@ -1,0 +1,13 @@
+{
+  "id": 9403,
+  "name": "MARATHON EQUIPMENT COMPANY",
+  "slug": "marathon-equipment-company",
+  "logo": "logos/marathon-equipment-company.svg",
+  "models": [
+    {
+      "id": 23665,
+      "name": "Marathon Equipment Company",
+      "slug": "marathon-equipment-company"
+    }
+  ]
+}

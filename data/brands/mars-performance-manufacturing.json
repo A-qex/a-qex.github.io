@@ -1,0 +1,13 @@
+{
+  "id": 8054,
+  "name": "MARS PERFORMANCE MANUFACTURING",
+  "slug": "mars-performance-manufacturing",
+  "logo": "logos/mars-performance-manufacturing.svg",
+  "models": [
+    {
+      "id": 21510,
+      "name": "MARS / FAST FRAME",
+      "slug": "mars-fast-frame"
+    }
+  ]
+}

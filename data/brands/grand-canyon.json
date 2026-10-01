@@ -1,0 +1,28 @@
+{
+  "id": 12802,
+  "name": "GRAND CANYON",
+  "slug": "grand-canyon",
+  "logo": "logos/grand-canyon.svg",
+  "models": [
+    {
+      "id": 22056,
+      "name": "Standard Club Car",
+      "slug": "standard-club-car"
+    },
+    {
+      "id": 22057,
+      "name": "Custom Club Car",
+      "slug": "custom-club-car"
+    },
+    {
+      "id": 22058,
+      "name": "Utility Club Car",
+      "slug": "utility-club-car"
+    },
+    {
+      "id": 33676,
+      "name": "Grand Canyon",
+      "slug": "grand-canyon"
+    }
+  ]
+}

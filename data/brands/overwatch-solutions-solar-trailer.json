@@ -1,0 +1,13 @@
+{
+  "id": 14254,
+  "name": "OVERWATCH SOLUTIONS SOLAR TRAILER",
+  "slug": "overwatch-solutions-solar-trailer",
+  "logo": "logos/overwatch-solutions-solar-trailer.svg",
+  "models": [
+    {
+      "id": 38625,
+      "name": "Surveillance Trailer",
+      "slug": "surveillance-trailer"
+    }
+  ]
+}

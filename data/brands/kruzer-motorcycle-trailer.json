@@ -1,0 +1,13 @@
+{
+  "id": 8222,
+  "name": "KRUZER MOTORCYCLE TRAILER",
+  "slug": "kruzer-motorcycle-trailer",
+  "logo": "logos/kruzer-motorcycle-trailer.svg",
+  "models": [
+    {
+      "id": 21901,
+      "name": "Kruzer Motorcycle Trailer",
+      "slug": "kruzer-motorcycle-trailer"
+    }
+  ]
+}

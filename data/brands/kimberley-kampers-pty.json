@@ -1,0 +1,13 @@
+{
+  "id": 2085,
+  "name": "KIMBERLEY KAMPERS PTY",
+  "slug": "kimberley-kampers-pty",
+  "logo": "logos/kimberley-kampers-pty.svg",
+  "models": [
+    {
+      "id": 5838,
+      "name": "Kimberley Kampers PTY LTD",
+      "slug": "kimberley-kampers-pty-ltd"
+    }
+  ]
+}

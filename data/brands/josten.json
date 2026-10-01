@@ -1,0 +1,13 @@
+{
+  "id": 5440,
+  "name": "JOSTEN",
+  "slug": "josten",
+  "logo": "logos/josten.svg",
+  "models": [
+    {
+      "id": 14156,
+      "name": "SBI MFG",
+      "slug": "sbi-mfg"
+    }
+  ]
+}

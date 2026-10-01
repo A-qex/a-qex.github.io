@@ -1,0 +1,13 @@
+{
+  "id": 5211,
+  "name": "MTP TRAILERS",
+  "slug": "mtp-trailers",
+  "logo": "logos/mtp-trailers.svg",
+  "models": [
+    {
+      "id": 13138,
+      "name": "MTP Trailers",
+      "slug": "mtp-trailers"
+    }
+  ]
+}

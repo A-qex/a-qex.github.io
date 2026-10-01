@@ -1,0 +1,13 @@
+{
+  "id": 13936,
+  "name": "GOLDHOFER",
+  "slug": "goldhofer",
+  "logo": "logos/goldhofer.svg",
+  "models": [
+    {
+      "id": 37338,
+      "name": "Goldhofer",
+      "slug": "goldhofer"
+    }
+  ]
+}

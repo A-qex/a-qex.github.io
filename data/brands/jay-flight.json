@@ -1,0 +1,613 @@
+{
+  "id": 11668,
+  "name": "JAY FLIGHT",
+  "slug": "jay-flight",
+  "logo": "logos/jay-flight.svg",
+  "models": [
+    {
+      "id": 31029,
+      "name": "195RB",
+      "slug": "195rb"
+    },
+    {
+      "id": 31030,
+      "name": "184BS",
+      "slug": "184bs"
+    },
+    {
+      "id": 31031,
+      "name": "154BH",
+      "slug": "154bh"
+    },
+    {
+      "id": 31032,
+      "name": "183RB",
+      "slug": "183rb"
+    },
+    {
+      "id": 31033,
+      "name": "174BH",
+      "slug": "174bh"
+    },
+    {
+      "id": 31034,
+      "name": "286 BHSW",
+      "slug": "286-bhsw"
+    },
+    {
+      "id": 31035,
+      "name": "265RLSW",
+      "slug": "265rlsw"
+    },
+    {
+      "id": 31036,
+      "name": "224BHW",
+      "slug": "224bhw"
+    },
+    {
+      "id": 31037,
+      "name": "242BHSW",
+      "slug": "242bhsw"
+    },
+    {
+      "id": 31038,
+      "name": "264BHW",
+      "slug": "264bhw"
+    },
+    {
+      "id": 31039,
+      "name": "267BHSW",
+      "slug": "267bhsw"
+    },
+    {
+      "id": 31040,
+      "name": "212QBW",
+      "slug": "212qbw"
+    },
+    {
+      "id": 31041,
+      "name": "240RBSW",
+      "slug": "240rbsw"
+    },
+    {
+      "id": 31042,
+      "name": "295BHSW",
+      "slug": "295bhsw"
+    },
+    {
+      "id": 31043,
+      "name": "380 DQS",
+      "slug": "380-dqs"
+    },
+    {
+      "id": 31044,
+      "name": "280RKS",
+      "slug": "280rks"
+    },
+    {
+      "id": 31045,
+      "name": "285BHS",
+      "slug": "285bhs"
+    },
+    {
+      "id": 31046,
+      "name": "294QBS",
+      "slug": "294qbs"
+    },
+    {
+      "id": 31047,
+      "name": "224BH",
+      "slug": "224bh"
+    },
+    {
+      "id": 31048,
+      "name": "274BH",
+      "slug": "274bh"
+    },
+    {
+      "id": 31049,
+      "name": "242BHS",
+      "slug": "242bhs"
+    },
+    {
+      "id": 31050,
+      "name": "284 BHS",
+      "slug": "284-bhs"
+    },
+    {
+      "id": 31051,
+      "name": "324BDS",
+      "slug": "324bds"
+    },
+    {
+      "id": 31052,
+      "name": "247RBS",
+      "slug": "247rbs"
+    },
+    {
+      "id": 31053,
+      "name": "264BH",
+      "slug": "264bh"
+    },
+    {
+      "id": 31054,
+      "name": "267BHS",
+      "slug": "267bhs"
+    },
+    {
+      "id": 31055,
+      "name": "340RLK",
+      "slug": "340rlk"
+    },
+    {
+      "id": 31056,
+      "name": "265RLS",
+      "slug": "265rls"
+    },
+    {
+      "id": 31057,
+      "name": "212QB",
+      "slug": "212qb"
+    },
+    {
+      "id": 31058,
+      "name": "280BHK",
+      "slug": "280bhk"
+    },
+    {
+      "id": 31059,
+      "name": "240RBS",
+      "slug": "240rbs"
+    },
+    {
+      "id": 31060,
+      "name": "334 RTS",
+      "slug": "334-rts"
+    },
+    {
+      "id": 31061,
+      "name": "263RBS",
+      "slug": "263rbs"
+    },
+    {
+      "id": 31062,
+      "name": "295BHS",
+      "slug": "295bhs"
+    },
+    {
+      "id": 31063,
+      "name": "331BTS",
+      "slug": "331bts"
+    },
+    {
+      "id": 31064,
+      "name": "255TH SURV",
+      "slug": "255th-surv"
+    },
+    {
+      "id": 31065,
+      "name": "265TH surv",
+      "slug": "265th-surv"
+    },
+    {
+      "id": 31066,
+      "name": "236TH surv",
+      "slug": "236th-surv"
+    },
+    {
+      "id": 31067,
+      "name": "34RLOK",
+      "slug": "34rlok"
+    },
+    {
+      "id": 31068,
+      "name": "34RSBS",
+      "slug": "34rsbs"
+    },
+    {
+      "id": 31069,
+      "name": "38BHDS",
+      "slug": "38bhds"
+    },
+    {
+      "id": 31070,
+      "name": "33RBTS",
+      "slug": "33rbts"
+    },
+    {
+      "id": 31071,
+      "name": "40RLTS",
+      "slug": "40rlts"
+    },
+    {
+      "id": 31072,
+      "name": "40FKDS",
+      "slug": "40fkds"
+    },
+    {
+      "id": 31073,
+      "name": "40LOFT",
+      "slug": "40loft"
+    },
+    {
+      "id": 31074,
+      "name": "40DLFT",
+      "slug": "40dlft"
+    },
+    {
+      "id": 32096,
+      "name": "235MBHW",
+      "slug": "235mbhw"
+    },
+    {
+      "id": 32097,
+      "name": "225 MLSW",
+      "slug": "225-mlsw"
+    },
+    {
+      "id": 32098,
+      "name": "255THW",
+      "slug": "255thw"
+    },
+    {
+      "id": 32099,
+      "name": "265THW",
+      "slug": "265thw"
+    },
+    {
+      "id": 32100,
+      "name": "236THW",
+      "slug": "236thw"
+    },
+    {
+      "id": 32101,
+      "name": "195RBW",
+      "slug": "195rbw"
+    },
+    {
+      "id": 32102,
+      "name": "184BSW",
+      "slug": "184bsw"
+    },
+    {
+      "id": 32103,
+      "name": "154BHW",
+      "slug": "154bhw"
+    },
+    {
+      "id": 32104,
+      "name": "183RBW",
+      "slug": "183rbw"
+    },
+    {
+      "id": 32105,
+      "name": "174BHW",
+      "slug": "174bhw"
+    },
+    {
+      "id": 32106,
+      "name": "235MBH",
+      "slug": "235mbh"
+    },
+    {
+      "id": 32107,
+      "name": "225 MLS",
+      "slug": "225-mls"
+    },
+    {
+      "id": 34151,
+      "name": "40 FKTS",
+      "slug": "40-fkts"
+    },
+    {
+      "id": 34152,
+      "name": "40 LSDL",
+      "slug": "40-lsdl"
+    },
+    {
+      "id": 34153,
+      "name": "175 BHW",
+      "slug": "175-bhw"
+    },
+    {
+      "id": 34154,
+      "name": "197 MBW",
+      "slug": "197-mbw"
+    },
+    {
+      "id": 34155,
+      "name": "175 FQW",
+      "slug": "175-fqw"
+    },
+    {
+      "id": 34156,
+      "name": "160 LKW",
+      "slug": "160-lkw"
+    },
+    {
+      "id": 34157,
+      "name": "265 BHSW",
+      "slug": "265-bhsw"
+    },
+    {
+      "id": 34158,
+      "name": "287 BHSW",
+      "slug": "287-bhsw"
+    },
+    {
+      "id": 34159,
+      "name": "200 MKSW",
+      "slug": "200-mksw"
+    },
+    {
+      "id": 34160,
+      "name": "260 BHW",
+      "slug": "260-bhw"
+    },
+    {
+      "id": 34161,
+      "name": "261 BHSW",
+      "slug": "261-bhsw"
+    },
+    {
+      "id": 34162,
+      "name": "210 QBW",
+      "slug": "210-qbw"
+    },
+    {
+      "id": 34163,
+      "name": "211 MBW",
+      "slug": "211-mbw"
+    },
+    {
+      "id": 34164,
+      "name": "263 BHSW",
+      "slug": "263-bhsw"
+    },
+    {
+      "id": 34165,
+      "name": "280 FKS",
+      "slug": "280-fks"
+    },
+    {
+      "id": 34166,
+      "name": "330 TBS",
+      "slug": "330-tbs"
+    },
+    {
+      "id": 34167,
+      "name": "290 RKS",
+      "slug": "290-rks"
+    },
+    {
+      "id": 34168,
+      "name": "175 BH",
+      "slug": "175-bh"
+    },
+    {
+      "id": 34169,
+      "name": "197 MB",
+      "slug": "197-mb"
+    },
+    {
+      "id": 34170,
+      "name": "175 FQ",
+      "slug": "175-fq"
+    },
+    {
+      "id": 34171,
+      "name": "160 LK",
+      "slug": "160-lk"
+    },
+    {
+      "id": 34172,
+      "name": "265 BHS",
+      "slug": "265-bhs"
+    },
+    {
+      "id": 34173,
+      "name": "287 BHS",
+      "slug": "287-bhs"
+    },
+    {
+      "id": 34174,
+      "name": "200 MKS",
+      "slug": "200-mks"
+    },
+    {
+      "id": 34175,
+      "name": "321 BDS",
+      "slug": "321-bds"
+    },
+    {
+      "id": 34176,
+      "name": "260 BH",
+      "slug": "260-bh"
+    },
+    {
+      "id": 34177,
+      "name": "261 BHS",
+      "slug": "261-bhs"
+    },
+    {
+      "id": 34178,
+      "name": "210 QB",
+      "slug": "210-qb"
+    },
+    {
+      "id": 34179,
+      "name": "211 MB",
+      "slug": "211-mb"
+    },
+    {
+      "id": 34180,
+      "name": "263 BHS",
+      "slug": "263-bhs"
+    },
+    {
+      "id": 36203,
+      "name": "Jayloft",
+      "slug": "jayloft"
+    },
+    {
+      "id": 36204,
+      "name": "401 Loft",
+      "slug": "401-loft"
+    },
+    {
+      "id": 36205,
+      "name": "401 FLTS",
+      "slug": "401-flts"
+    },
+    {
+      "id": 36206,
+      "name": "404 Loft",
+      "slug": "404-loft"
+    },
+    {
+      "id": 36207,
+      "name": "250 BHW",
+      "slug": "250-bhw"
+    },
+    {
+      "id": 36208,
+      "name": "245 BHSW",
+      "slug": "245-bhsw"
+    },
+    {
+      "id": 36209,
+      "name": "265 MWSW",
+      "slug": "265-mwsw"
+    },
+    {
+      "id": 36210,
+      "name": "262 RLSW",
+      "slug": "262-rlsw"
+    },
+    {
+      "id": 36211,
+      "name": "170 FQ",
+      "slug": "170-fq"
+    },
+    {
+      "id": 36212,
+      "name": "170 BH",
+      "slug": "170-bh"
+    },
+    {
+      "id": 36213,
+      "name": "250 BH",
+      "slug": "250-bh"
+    },
+    {
+      "id": 36214,
+      "name": "33 BTS",
+      "slug": "33-bts"
+    },
+    {
+      "id": 36215,
+      "name": "245 BHS",
+      "slug": "245-bhs"
+    },
+    {
+      "id": 36216,
+      "name": "264 MWS",
+      "slug": "264-mws"
+    },
+    {
+      "id": 36217,
+      "name": "295 TBS",
+      "slug": "295-tbs"
+    },
+    {
+      "id": 36908,
+      "name": "325 BHT",
+      "slug": "325-bht"
+    },
+    {
+      "id": 36909,
+      "name": "284 BHSW",
+      "slug": "284-bhsw"
+    },
+    {
+      "id": 36910,
+      "name": "172 DB",
+      "slug": "172-db"
+    },
+    {
+      "id": 36911,
+      "name": "178 DBS",
+      "slug": "178-dbs"
+    },
+    {
+      "id": 36912,
+      "name": "130 BH",
+      "slug": "130-bh"
+    },
+    {
+      "id": 36913,
+      "name": "130 RD",
+      "slug": "130-rd"
+    },
+    {
+      "id": 36914,
+      "name": "140 TB",
+      "slug": "140-tb"
+    },
+    {
+      "id": 36915,
+      "name": "172 DBW",
+      "slug": "172-dbw"
+    },
+    {
+      "id": 36916,
+      "name": "178 DBSW",
+      "slug": "178-dbsw"
+    },
+    {
+      "id": 36917,
+      "name": "130 BHW",
+      "slug": "130-bhw"
+    },
+    {
+      "id": 36918,
+      "name": "130 RDW",
+      "slug": "130-rdw"
+    },
+    {
+      "id": 36919,
+      "name": "140 TBW",
+      "slug": "140-tbw"
+    },
+    {
+      "id": 37495,
+      "name": "280 BHSW",
+      "slug": "280-bhsw"
+    },
+    {
+      "id": 37496,
+      "name": "280 MKS",
+      "slug": "280-mks"
+    },
+    {
+      "id": 37497,
+      "name": "270 MKS",
+      "slug": "270-mks"
+    },
+    {
+      "id": 37498,
+      "name": "290 RLS",
+      "slug": "290-rls"
+    },
+    {
+      "id": 37499,
+      "name": "180 LK",
+      "slug": "180-lk"
+    },
+    {
+      "id": 37500,
+      "name": "180 LKW",
+      "slug": "180-lkw"
+    }
+  ]
+}

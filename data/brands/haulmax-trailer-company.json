@@ -1,0 +1,13 @@
+{
+  "id": 2212,
+  "name": "HAULMAX TRAILER COMPANY",
+  "slug": "haulmax-trailer-company",
+  "logo": "logos/haulmax-trailer-company.svg",
+  "models": [
+    {
+      "id": 5999,
+      "name": "Haulmax Trailer Company",
+      "slug": "haulmax-trailer-company"
+    }
+  ]
+}

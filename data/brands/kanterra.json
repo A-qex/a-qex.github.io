@@ -1,0 +1,13 @@
+{
+  "id": 10492,
+  "name": "KANTERRA",
+  "slug": "kanterra",
+  "logo": "logos/kanterra.svg",
+  "models": [
+    {
+      "id": 27615,
+      "name": "KanTerra",
+      "slug": "kanterra"
+    }
+  ]
+}

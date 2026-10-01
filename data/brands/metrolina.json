@@ -1,0 +1,23 @@
+{
+  "id": 1053,
+  "name": "METROLINA",
+  "slug": "metrolina",
+  "logo": "logos/metrolina.svg",
+  "models": [
+    {
+      "id": 25814,
+      "name": "ECOCoach",
+      "slug": "ecocoach"
+    },
+    {
+      "id": 25815,
+      "name": "ECOSaver",
+      "slug": "ecosaver"
+    },
+    {
+      "id": 25818,
+      "name": "ECOSmart",
+      "slug": "ecosmart"
+    }
+  ]
+}

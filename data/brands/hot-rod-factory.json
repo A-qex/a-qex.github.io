@@ -1,0 +1,13 @@
+{
+  "id": 4548,
+  "name": "HOT ROD FACTORY",
+  "slug": "hot-rod-factory",
+  "logo": "logos/hot-rod-factory.svg",
+  "models": [
+    {
+      "id": 9649,
+      "name": "Hot Rod factory Inc.",
+      "slug": "hot-rod-factory-inc"
+    }
+  ]
+}

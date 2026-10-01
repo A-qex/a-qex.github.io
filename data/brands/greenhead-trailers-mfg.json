@@ -1,0 +1,13 @@
+{
+  "id": 8074,
+  "name": "GREENHEAD TRAILERS MFG",
+  "slug": "greenhead-trailers-mfg",
+  "logo": "logos/greenhead-trailers-mfg.svg",
+  "models": [
+    {
+      "id": 21549,
+      "name": "Greenhead Trailers MFG",
+      "slug": "greenhead-trailers-mfg"
+    }
+  ]
+}

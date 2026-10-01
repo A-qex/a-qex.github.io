@@ -1,0 +1,13 @@
+{
+  "id": 4121,
+  "name": "GREAT LAKES CARGO",
+  "slug": "great-lakes-cargo",
+  "logo": "logos/great-lakes-cargo.svg",
+  "models": [
+    {
+      "id": 8853,
+      "name": "Great Lakes Cargo",
+      "slug": "great-lakes-cargo"
+    }
+  ]
+}

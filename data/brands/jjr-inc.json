@@ -1,0 +1,13 @@
+{
+  "id": 6197,
+  "name": "JJR, INC",
+  "slug": "jjr-inc",
+  "logo": "logos/jjr-inc.svg",
+  "models": [
+    {
+      "id": 17195,
+      "name": "JJR Trailer",
+      "slug": "jjr-trailer"
+    }
+  ]
+}

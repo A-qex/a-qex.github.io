@@ -1,0 +1,13 @@
+{
+  "id": 9863,
+  "name": "MESALE FAB",
+  "slug": "mesale-fab",
+  "logo": "logos/mesale-fab.svg",
+  "models": [
+    {
+      "id": 25380,
+      "name": "Mesale Fab",
+      "slug": "mesale-fab"
+    }
+  ]
+}

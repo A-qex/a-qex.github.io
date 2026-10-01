@@ -1,0 +1,13 @@
+{
+  "id": 5363,
+  "name": "KOVATCH MOBILE EQUIPMENT",
+  "slug": "kovatch-mobile-equipment",
+  "logo": "logos/kovatch-mobile-equipment.svg",
+  "models": [
+    {
+      "id": 13750,
+      "name": "Kovatch Mobile Equipment",
+      "slug": "kovatch-mobile-equipment"
+    }
+  ]
+}

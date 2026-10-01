@@ -63,6 +63,16 @@
       "id": 37871,
       "name": "Surge Spark",
       "slug": "surge-spark"
+    },
+    {
+      "id": 38604,
+      "name": "Ghost",
+      "slug": "ghost"
+    },
+    {
+      "id": 38605,
+      "name": "Ghost X",
+      "slug": "ghost-x"
     }
   ]
 }

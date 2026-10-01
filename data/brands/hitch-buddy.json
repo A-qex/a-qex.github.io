@@ -1,0 +1,13 @@
+{
+  "id": 7575,
+  "name": "HITCH BUDDY",
+  "slug": "hitch-buddy",
+  "logo": "logos/hitch-buddy.svg",
+  "models": [
+    {
+      "id": 20498,
+      "name": "HITCH BUDDY",
+      "slug": "hitch-buddy"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9535,
+  "name": "HOSS CUSTOM TRAILERS",
+  "slug": "hoss-custom-trailers",
+  "logo": "logos/hoss-custom-trailers.svg",
+  "models": [
+    {
+      "id": 23832,
+      "name": "Hoss Custom Trailers",
+      "slug": "hoss-custom-trailers"
+    }
+  ]
+}

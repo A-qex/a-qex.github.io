@@ -1,0 +1,13 @@
+{
+  "id": 2214,
+  "name": "HAUL'N ASS CUSTOMS, LLC",
+  "slug": "haul-n-ass-customs-llc",
+  "logo": "logos/haul-n-ass-customs-llc.svg",
+  "models": [
+    {
+      "id": 6001,
+      "name": "Haul'n Ass Customs, LLC",
+      "slug": "haul-n-ass-customs-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2225,
+  "name": "MAXEY COMPANIES",
+  "slug": "maxey-companies",
+  "logo": "logos/maxey-companies.svg",
+  "models": [
+    {
+      "id": 6018,
+      "name": "Maxey Companies Inc.",
+      "slug": "maxey-companies-inc"
+    }
+  ]
+}

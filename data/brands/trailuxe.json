@@ -1,0 +1,23 @@
+{
+  "id": 14250,
+  "name": "TRAILUXE",
+  "slug": "trailuxe",
+  "logo": "logos/trailuxe.svg",
+  "models": [
+    {
+      "id": 38615,
+      "name": "TRAILUXE Specialty",
+      "slug": "trailuxe-specialty"
+    },
+    {
+      "id": 38616,
+      "name": "Heavy Duty",
+      "slug": "heavy-duty"
+    },
+    {
+      "id": 38617,
+      "name": "Reserve",
+      "slug": "reserve"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7746,
+  "name": "GRA-TER INDUSTRIES INC",
+  "slug": "gra-ter-industries-inc",
+  "logo": "logos/gra-ter-industries-inc.svg",
+  "models": [
+    {
+      "id": 20797,
+      "name": "GRA-TER INDUSTRIES INC TRAILER",
+      "slug": "gra-ter-industries-inc-trailer"
+    }
+  ]
+}

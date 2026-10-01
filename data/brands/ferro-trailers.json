@@ -1,0 +1,13 @@
+{
+  "id": 4082,
+  "name": "FERRO TRAILERS",
+  "slug": "ferro-trailers",
+  "logo": "logos/ferro-trailers.svg",
+  "models": [
+    {
+      "id": 8786,
+      "name": "Ferro Trailers Inc.",
+      "slug": "ferro-trailers-inc"
+    }
+  ]
+}

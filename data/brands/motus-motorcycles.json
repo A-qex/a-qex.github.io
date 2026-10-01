@@ -1,0 +1,23 @@
+{
+  "id": 1217,
+  "name": "MOTUS MOTORCYCLES",
+  "slug": "motus-motorcycles",
+  "logo": "logos/motus-motorcycles.svg",
+  "models": [
+    {
+      "id": 13604,
+      "name": "MST",
+      "slug": "mst"
+    },
+    {
+      "id": 13605,
+      "name": "MST-R",
+      "slug": "mst-r"
+    },
+    {
+      "id": 24985,
+      "name": "NKD",
+      "slug": "nkd"
+    }
+  ]
+}

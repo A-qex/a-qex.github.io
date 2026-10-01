@@ -1,0 +1,13 @@
+{
+  "id": 7625,
+  "name": "LEMCO TOOL",
+  "slug": "lemco-tool",
+  "logo": "logos/lemco-tool.svg",
+  "models": [
+    {
+      "id": 20565,
+      "name": "Lemco Tool",
+      "slug": "lemco-tool"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": 12869,
+  "name": "MOTA",
+  "slug": "mota",
+  "logo": "logos/mota.svg",
+  "models": [
+    {
+      "id": 31491,
+      "name": "Tesi",
+      "slug": "tesi"
+    },
+    {
+      "id": 31492,
+      "name": "DB Model",
+      "slug": "db-model"
+    },
+    {
+      "id": 33827,
+      "name": "Z1",
+      "slug": "z1"
+    },
+    {
+      "id": 33828,
+      "name": "Z3",
+      "slug": "z3"
+    },
+    {
+      "id": 33829,
+      "name": "Z5",
+      "slug": "z5"
+    },
+    {
+      "id": 33830,
+      "name": "Y1",
+      "slug": "y1"
+    },
+    {
+      "id": 33831,
+      "name": "Y3",
+      "slug": "y3"
+    },
+    {
+      "id": 33832,
+      "name": "Y5",
+      "slug": "y5"
+    },
+    {
+      "id": 33833,
+      "name": "X1",
+      "slug": "x1"
+    },
+    {
+      "id": 33834,
+      "name": "X3",
+      "slug": "x3"
+    },
+    {
+      "id": 33835,
+      "name": "X5",
+      "slug": "x5"
+    },
+    {
+      "id": 33836,
+      "name": "TB01",
+      "slug": "tb01"
+    },
+    {
+      "id": 33837,
+      "name": "TB03",
+      "slug": "tb03"
+    },
+    {
+      "id": 33838,
+      "name": "TB05",
+      "slug": "tb05"
+    },
+    {
+      "id": 37181,
+      "name": "Tesi H2",
+      "slug": "tesi-h2"
+    },
+    {
+      "id": 37182,
+      "name": "KB4",
+      "slug": "kb4"
+    },
+    {
+      "id": 37183,
+      "name": "KB4RC",
+      "slug": "kb4rc"
+    },
+    {
+      "id": 37184,
+      "name": "KB998",
+      "slug": "kb998"
+    }
+  ]
+}

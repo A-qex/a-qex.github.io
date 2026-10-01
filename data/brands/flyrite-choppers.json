@@ -1,0 +1,53 @@
+{
+  "id": 1065,
+  "name": "FLYRITE CHOPPERS",
+  "slug": "flyrite-choppers",
+  "logo": "logos/flyrite-choppers.svg",
+  "models": [
+    {
+      "id": 11304,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 11305,
+      "name": "Reach for the Sky",
+      "slug": "reach-for-the-sky"
+    },
+    {
+      "id": 11306,
+      "name": "Outlaws Ruin",
+      "slug": "outlaws-ruin"
+    },
+    {
+      "id": 11307,
+      "name": "High Noon",
+      "slug": "high-noon"
+    },
+    {
+      "id": 11308,
+      "name": "Prospector",
+      "slug": "prospector"
+    },
+    {
+      "id": 11309,
+      "name": "Scorcher",
+      "slug": "scorcher"
+    },
+    {
+      "id": 11310,
+      "name": "Shocker",
+      "slug": "shocker"
+    },
+    {
+      "id": 11311,
+      "name": "The Drifter",
+      "slug": "the-drifter"
+    },
+    {
+      "id": 11314,
+      "name": "Derringer",
+      "slug": "derringer"
+    }
+  ]
+}

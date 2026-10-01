@@ -1,0 +1,13 @@
+{
+  "id": 12175,
+  "name": "INLAND TRAILER",
+  "slug": "inland-trailer",
+  "logo": "logos/inland-trailer.svg",
+  "models": [
+    {
+      "id": 31667,
+      "name": "INLAND",
+      "slug": "inland"
+    }
+  ]
+}

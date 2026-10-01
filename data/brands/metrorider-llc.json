@@ -1,0 +1,53 @@
+{
+  "id": 8627,
+  "name": "METRORIDER LLC",
+  "slug": "metrorider-llc",
+  "logo": "logos/metrorider-llc.svg",
+  "models": [
+    {
+      "id": 22634,
+      "name": "HL50 series",
+      "slug": "hl50-series"
+    },
+    {
+      "id": 22635,
+      "name": "HL100 series",
+      "slug": "hl100-series"
+    },
+    {
+      "id": 22636,
+      "name": "HL125 series",
+      "slug": "hl125-series"
+    },
+    {
+      "id": 22637,
+      "name": "HL150 series",
+      "slug": "hl150-series"
+    },
+    {
+      "id": 22638,
+      "name": "HL250 series",
+      "slug": "hl250-series"
+    },
+    {
+      "id": 22639,
+      "name": "HL80 series",
+      "slug": "hl80-series"
+    },
+    {
+      "id": 22640,
+      "name": "HL90 series",
+      "slug": "hl90-series"
+    },
+    {
+      "id": 22641,
+      "name": "HL110 series",
+      "slug": "hl110-series"
+    },
+    {
+      "id": 22642,
+      "name": "HL200 series",
+      "slug": "hl200-series"
+    }
+  ]
+}

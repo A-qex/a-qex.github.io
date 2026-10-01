@@ -1,0 +1,13 @@
+{
+  "id": 7103,
+  "name": "FISHER WELDING COMPANY",
+  "slug": "fisher-welding-company",
+  "logo": "logos/fisher-welding-company.svg",
+  "models": [
+    {
+      "id": 18934,
+      "name": "FISHER WELDING COMPANY",
+      "slug": "fisher-welding-company"
+    }
+  ]
+}

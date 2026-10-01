@@ -1,0 +1,53 @@
+{
+  "id": 1919,
+  "name": "LGS INDUSTRIES",
+  "slug": "lgs-industries",
+  "logo": "logos/lgs-industries.svg",
+  "models": [
+    {
+      "id": 5445,
+      "name": "LGS INDUSTRIES",
+      "slug": "lgs-industries"
+    },
+    {
+      "id": 5447,
+      "name": "LOOK",
+      "slug": "look"
+    },
+    {
+      "id": 5448,
+      "name": "Pace",
+      "slug": "pace"
+    },
+    {
+      "id": 5449,
+      "name": "Cargo Express",
+      "slug": "cargo-express"
+    },
+    {
+      "id": 17582,
+      "name": "Everlite",
+      "slug": "everlite"
+    },
+    {
+      "id": 26089,
+      "name": "Compass",
+      "slug": "compass"
+    },
+    {
+      "id": 26090,
+      "name": "Impact",
+      "slug": "impact"
+    },
+    {
+      "id": 26091,
+      "name": "Formula",
+      "slug": "formula"
+    },
+    {
+      "id": 26092,
+      "name": "Commander",
+      "slug": "commander"
+    }
+  ]
+}

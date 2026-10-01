@@ -1,0 +1,13 @@
+{
+  "id": 1212,
+  "name": "FREEDOM FABRICATION",
+  "slug": "freedom-fabrication",
+  "logo": "logos/freedom-fabrication.svg",
+  "models": [
+    {
+      "id": 4537,
+      "name": "Freedom Fabrication",
+      "slug": "freedom-fabrication"
+    }
+  ]
+}

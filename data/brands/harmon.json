@@ -1,0 +1,18 @@
+{
+  "id": 2196,
+  "name": "HARMON",
+  "slug": "harmon",
+  "logo": "logos/harmon.svg",
+  "models": [
+    {
+      "id": 5983,
+      "name": "Harmon",
+      "slug": "harmon"
+    },
+    {
+      "id": 31424,
+      "name": "HARMONY",
+      "slug": "harmony"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12746,
+  "name": "MIDWESTERN",
+  "slug": "midwestern",
+  "logo": "logos/midwestern.svg",
+  "models": [
+    {
+      "id": 33557,
+      "name": "MIDWESTERN",
+      "slug": "midwestern"
+    }
+  ]
+}

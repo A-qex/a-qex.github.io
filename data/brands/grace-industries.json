@@ -1,0 +1,13 @@
+{
+  "id": 2858,
+  "name": "GRACE INDUSTRIES",
+  "slug": "grace-industries",
+  "logo": "logos/grace-industries.svg",
+  "models": [
+    {
+      "id": 6802,
+      "name": "Grace Industries",
+      "slug": "grace-industries"
+    }
+  ]
+}

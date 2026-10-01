@@ -1,0 +1,13 @@
+{
+  "id": 11724,
+  "name": "LIPPERT COMPONENTS",
+  "slug": "lippert-components",
+  "logo": "logos/lippert-components.svg",
+  "models": [
+    {
+      "id": 30320,
+      "name": "Lippert Components",
+      "slug": "lippert-components"
+    }
+  ]
+}

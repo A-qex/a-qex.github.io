@@ -1,0 +1,13 @@
+{
+  "id": 11394,
+  "name": "LIVING WATER",
+  "slug": "living-water",
+  "logo": "logos/living-water.svg",
+  "models": [
+    {
+      "id": 29512,
+      "name": "Living Water",
+      "slug": "living-water"
+    }
+  ]
+}

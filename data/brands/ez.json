@@ -1,0 +1,783 @@
+{
+  "id": 5814,
+  "name": "EZ",
+  "slug": "ez",
+  "logo": "logos/ez.svg",
+  "models": [
+    {
+      "id": 3829,
+      "name": "Dakota Manufacturing Co.",
+      "slug": "dakota-manufacturing-co"
+    },
+    {
+      "id": 3895,
+      "name": "Detachable Gooseneck",
+      "slug": "detachable-gooseneck"
+    },
+    {
+      "id": 3896,
+      "name": "Folding Gooseneck",
+      "slug": "folding-gooseneck"
+    },
+    {
+      "id": 3897,
+      "name": "Rigid Gooseneck",
+      "slug": "rigid-gooseneck"
+    },
+    {
+      "id": 3898,
+      "name": "Hydraulic Trail",
+      "slug": "hydraulic-trail"
+    },
+    {
+      "id": 3899,
+      "name": "Ramp",
+      "slug": "ramp"
+    },
+    {
+      "id": 3900,
+      "name": "Slide Axle",
+      "slug": "slide-axle"
+    },
+    {
+      "id": 3901,
+      "name": "Tilt",
+      "slug": "tilt"
+    },
+    {
+      "id": 3902,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 3916,
+      "name": "Jeep",
+      "slug": "jeep"
+    },
+    {
+      "id": 3917,
+      "name": "Arch Neck Hitch",
+      "slug": "arch-neck-hitch"
+    },
+    {
+      "id": 3918,
+      "name": "Tag Dolly",
+      "slug": "tag-dolly"
+    },
+    {
+      "id": 3919,
+      "name": "Tag Hitch",
+      "slug": "tag-hitch"
+    },
+    {
+      "id": 4069,
+      "name": "EZ Deploy Systems",
+      "slug": "ez-deploy-systems"
+    },
+    {
+      "id": 4072,
+      "name": "EZ Hunt & Haul",
+      "slug": "ez-hunt-haul"
+    },
+    {
+      "id": 4075,
+      "name": "EZ Pull Trailers",
+      "slug": "ez-pull-trailers"
+    },
+    {
+      "id": 4076,
+      "name": "EZ Trailers",
+      "slug": "ez-trailers"
+    },
+    {
+      "id": 6691,
+      "name": "SANCHEZ TRAILERS",
+      "slug": "sanchez-trailers"
+    },
+    {
+      "id": 6745,
+      "name": "Rewaco Spezialfahrzeuge GMBH dba Rewaco",
+      "slug": "rewaco-spezialfahrzeuge-gmbh-dba-rewaco"
+    },
+    {
+      "id": 7733,
+      "name": "Vogel Traffic Services, Inc. dba EZ-Liner Industries",
+      "slug": "vogel-traffic-services-inc-dba-ez-liner-industries"
+    },
+    {
+      "id": 7803,
+      "name": "Twisted Ridez",
+      "slug": "twisted-ridez"
+    },
+    {
+      "id": 7977,
+      "name": "SILOS Y TANQUES GONZALEZ",
+      "slug": "silos-y-tanques-gonzalez"
+    },
+    {
+      "id": 9780,
+      "name": "Sanchez Brothers Enterprises Inc.",
+      "slug": "sanchez-brothers-enterprises-inc"
+    },
+    {
+      "id": 9931,
+      "name": "EZ Life Campers LLC",
+      "slug": "ez-life-campers-llc"
+    },
+    {
+      "id": 10794,
+      "name": "EZ Go",
+      "slug": "ez-go"
+    },
+    {
+      "id": 11487,
+      "name": "Pezzaioli",
+      "slug": "pezzaioli"
+    },
+    {
+      "id": 12294,
+      "name": "First Classic Trike Series of Rewaco",
+      "slug": "first-classic-trike-series-of-rewaco"
+    },
+    {
+      "id": 13643,
+      "name": "SC",
+      "slug": "sc"
+    },
+    {
+      "id": 13644,
+      "name": "CD-TI",
+      "slug": "cd-ti"
+    },
+    {
+      "id": 13645,
+      "name": "FPS",
+      "slug": "fps"
+    },
+    {
+      "id": 13646,
+      "name": "EZS",
+      "slug": "ezs"
+    },
+    {
+      "id": 13647,
+      "name": "ALM",
+      "slug": "alm"
+    },
+    {
+      "id": 13648,
+      "name": "R",
+      "slug": "r"
+    },
+    {
+      "id": 13649,
+      "name": "ECON",
+      "slug": "econ"
+    },
+    {
+      "id": 13650,
+      "name": "FPT",
+      "slug": "fpt"
+    },
+    {
+      "id": 13651,
+      "name": "M1",
+      "slug": "m1"
+    },
+    {
+      "id": 13652,
+      "name": "ACT",
+      "slug": "act"
+    },
+    {
+      "id": 13653,
+      "name": "IL",
+      "slug": "il"
+    },
+    {
+      "id": 13654,
+      "name": "S",
+      "slug": "s"
+    },
+    {
+      "id": 13655,
+      "name": "KK",
+      "slug": "kk"
+    },
+    {
+      "id": 13656,
+      "name": "EXL",
+      "slug": "exl"
+    },
+    {
+      "id": 13657,
+      "name": "APS",
+      "slug": "aps"
+    },
+    {
+      "id": 13658,
+      "name": "APT",
+      "slug": "apt"
+    },
+    {
+      "id": 13660,
+      "name": "MIR",
+      "slug": "mir"
+    },
+    {
+      "id": 13661,
+      "name": "WV",
+      "slug": "wv"
+    },
+    {
+      "id": 13662,
+      "name": "UT",
+      "slug": "ut"
+    },
+    {
+      "id": 13663,
+      "name": "UMC",
+      "slug": "umc"
+    },
+    {
+      "id": 13664,
+      "name": "EZX",
+      "slug": "ezx"
+    },
+    {
+      "id": 13665,
+      "name": "EURO",
+      "slug": "euro"
+    },
+    {
+      "id": 14010,
+      "name": "EZGO Utility Vehicle",
+      "slug": "ezgo-utility-vehicle"
+    },
+    {
+      "id": 14252,
+      "name": "EZ Trac Trailers",
+      "slug": "ez-trac-trailers"
+    },
+    {
+      "id": 14302,
+      "name": "EZ Draw Trailers",
+      "slug": "ez-draw-trailers"
+    },
+    {
+      "id": 15216,
+      "name": "EZ",
+      "slug": "ez"
+    },
+    {
+      "id": 15334,
+      "name": "Rezner Trailer",
+      "slug": "rezner-trailer"
+    },
+    {
+      "id": 18224,
+      "name": "FREDY RUIZ MARTINEZ",
+      "slug": "fredy-ruiz-martinez"
+    },
+    {
+      "id": 18625,
+      "name": "EZ-2-LOAD Trailer",
+      "slug": "ez-2-load-trailer"
+    },
+    {
+      "id": 19079,
+      "name": "ALVAREZ  REMOLQUE (TRAILER)",
+      "slug": "alvarez-remolque-trailer"
+    },
+    {
+      "id": 19592,
+      "name": "EZ-HAUL, INC",
+      "slug": "ez-haul-inc"
+    },
+    {
+      "id": 19779,
+      "name": "Ramirez Trailer",
+      "slug": "ramirez-trailer"
+    },
+    {
+      "id": 20372,
+      "name": "Lopez Welding Shop",
+      "slug": "lopez-welding-shop"
+    },
+    {
+      "id": 20595,
+      "name": "Two Passenger",
+      "slug": "two-passenger"
+    },
+    {
+      "id": 20598,
+      "name": "Four Passenger",
+      "slug": "four-passenger"
+    },
+    {
+      "id": 20600,
+      "name": "Six Passenger",
+      "slug": "six-passenger"
+    },
+    {
+      "id": 20604,
+      "name": "Eight Passenger",
+      "slug": "eight-passenger"
+    },
+    {
+      "id": 20714,
+      "name": "Sanchez and Son Manufacturing",
+      "slug": "sanchez-and-son-manufacturing"
+    },
+    {
+      "id": 21026,
+      "name": "MARTINEZ WELDING, INC. TRAILER",
+      "slug": "martinez-welding-inc-trailer"
+    },
+    {
+      "id": 21919,
+      "name": "Martinez & Turek, Inc.",
+      "slug": "martinez-turek-inc"
+    },
+    {
+      "id": 22133,
+      "name": "Elegante I",
+      "slug": "elegante-i"
+    },
+    {
+      "id": 22134,
+      "name": "Elegante II",
+      "slug": "elegante-ii"
+    },
+    {
+      "id": 22135,
+      "name": "Elegante Limo",
+      "slug": "elegante-limo"
+    },
+    {
+      "id": 22136,
+      "name": "100 LST",
+      "slug": "100-lst"
+    },
+    {
+      "id": 22137,
+      "name": "300 LST",
+      "slug": "300-lst"
+    },
+    {
+      "id": 22138,
+      "name": "200GUAM",
+      "slug": "200guam"
+    },
+    {
+      "id": 22139,
+      "name": "100 SEBRING",
+      "slug": "100-sebring"
+    },
+    {
+      "id": 22140,
+      "name": "200 SEBRING",
+      "slug": "200-sebring"
+    },
+    {
+      "id": 22141,
+      "name": "400 MODEL",
+      "slug": "400-model"
+    },
+    {
+      "id": 22142,
+      "name": "400-4 MODEL",
+      "slug": "400-4-model"
+    },
+    {
+      "id": 22143,
+      "name": "400 FLAT",
+      "slug": "400-flat"
+    },
+    {
+      "id": 22621,
+      "name": "Reel EZ Trailers",
+      "slug": "reel-ez-trailers"
+    },
+    {
+      "id": 23187,
+      "name": "EZEWV",
+      "slug": "ezewv"
+    },
+    {
+      "id": 23188,
+      "name": "EZJS",
+      "slug": "ezjs"
+    },
+    {
+      "id": 23189,
+      "name": "EZL80/EZL*80",
+      "slug": "ezl80-ezl-80"
+    },
+    {
+      "id": 23190,
+      "name": "EZL90/EZ90",
+      "slug": "ezl90-ez90"
+    },
+    {
+      "id": 23191,
+      "name": "EZN/TEZN",
+      "slug": "ezn-tezn"
+    },
+    {
+      "id": 23192,
+      "name": "EZP/AP",
+      "slug": "ezp-ap"
+    },
+    {
+      "id": 23193,
+      "name": "EZT",
+      "slug": "ezt"
+    },
+    {
+      "id": 23194,
+      "name": "EZTWV",
+      "slug": "eztwv"
+    },
+    {
+      "id": 23195,
+      "name": "EZW",
+      "slug": "ezw"
+    },
+    {
+      "id": 23196,
+      "name": "EZWV/AWV",
+      "slug": "ezwv-awv"
+    },
+    {
+      "id": 23197,
+      "name": "TEZ/TEZ102",
+      "slug": "tez-tez102"
+    },
+    {
+      "id": 23198,
+      "name": "TEZB",
+      "slug": "tezb"
+    },
+    {
+      "id": 23199,
+      "name": "TEZP/TAP/TIEZP",
+      "slug": "tezp-tap-tiezp"
+    },
+    {
+      "id": 23200,
+      "name": "TEZR/TEZ102R",
+      "slug": "tezr-tez102r"
+    },
+    {
+      "id": 23201,
+      "name": "TEZWV",
+      "slug": "tezwv"
+    },
+    {
+      "id": 23202,
+      "name": "TIEZB/TIEZ102B",
+      "slug": "tiezb-tiez102b"
+    },
+    {
+      "id": 23203,
+      "name": "EZL96",
+      "slug": "ezl96"
+    },
+    {
+      "id": 23204,
+      "name": "TIEZR/TQEZR",
+      "slug": "tiezr-tqezr"
+    },
+    {
+      "id": 23205,
+      "name": "TEZL96",
+      "slug": "tezl96"
+    },
+    {
+      "id": 23206,
+      "name": "EZVB",
+      "slug": "ezvb"
+    },
+    {
+      "id": 23207,
+      "name": "EZL*\\EZWL",
+      "slug": "ezl-ezwl"
+    },
+    {
+      "id": 23208,
+      "name": "TEZL*",
+      "slug": "tezl"
+    },
+    {
+      "id": 23218,
+      "name": "UPS",
+      "slug": "ups"
+    },
+    {
+      "id": 23219,
+      "name": "UPSSD",
+      "slug": "upssd"
+    },
+    {
+      "id": 23220,
+      "name": "UPSWV",
+      "slug": "upswv"
+    },
+    {
+      "id": 23221,
+      "name": "UPST",
+      "slug": "upst"
+    },
+    {
+      "id": 23222,
+      "name": "EZLIV",
+      "slug": "ezliv"
+    },
+    {
+      "id": 23223,
+      "name": "TEZSP",
+      "slug": "tezsp"
+    },
+    {
+      "id": 23224,
+      "name": "EZDB",
+      "slug": "ezdb"
+    },
+    {
+      "id": 23264,
+      "name": "EZN",
+      "slug": "ezn"
+    },
+    {
+      "id": 23265,
+      "name": "TEZ",
+      "slug": "tez"
+    },
+    {
+      "id": 23266,
+      "name": "TEZP/TAP",
+      "slug": "tezp-tap"
+    },
+    {
+      "id": 23267,
+      "name": "TEZR",
+      "slug": "tezr"
+    },
+    {
+      "id": 23268,
+      "name": "TIEZD",
+      "slug": "tiezd"
+    },
+    {
+      "id": 23845,
+      "name": "EZ Loader",
+      "slug": "ez-loader"
+    },
+    {
+      "id": 24837,
+      "name": "58*S/58*T",
+      "slug": "58-s-58-t"
+    },
+    {
+      "id": 24838,
+      "name": "64*S",
+      "slug": "64-s"
+    },
+    {
+      "id": 24839,
+      "name": "67*S/67*T",
+      "slug": "67-s-67-t"
+    },
+    {
+      "id": 24840,
+      "name": "68*T",
+      "slug": "68-t"
+    },
+    {
+      "id": 24841,
+      "name": "73*S",
+      "slug": "73-s"
+    },
+    {
+      "id": 24842,
+      "name": "80*S/80*T",
+      "slug": "80-s-80-t"
+    },
+    {
+      "id": 24843,
+      "name": "90*S/90*T",
+      "slug": "90-s-90-t"
+    },
+    {
+      "id": 24844,
+      "name": "96*S/96*T",
+      "slug": "96-s-96-t"
+    },
+    {
+      "id": 24845,
+      "name": "100*T",
+      "slug": "100-t"
+    },
+    {
+      "id": 24846,
+      "name": "102*S/102*T",
+      "slug": "102-s-102-t"
+    },
+    {
+      "id": 24847,
+      "name": "T90*T",
+      "slug": "t90-t"
+    },
+    {
+      "id": 24848,
+      "name": "T96*S/T96/T",
+      "slug": "t96-s-t96-t"
+    },
+    {
+      "id": 24849,
+      "name": "T102*S/T102*T",
+      "slug": "t102-s-t102-t"
+    },
+    {
+      "id": 24850,
+      "name": "TI96*T",
+      "slug": "ti96-t"
+    },
+    {
+      "id": 24851,
+      "name": "TI102BT",
+      "slug": "ti102bt"
+    },
+    {
+      "id": 24852,
+      "name": "A67*S",
+      "slug": "a67-s"
+    },
+    {
+      "id": 24853,
+      "name": "A80*S/A90*S",
+      "slug": "a80-s-a90-s"
+    },
+    {
+      "id": 24854,
+      "name": "A96*S/A96*T",
+      "slug": "a96-s-a96-t"
+    },
+    {
+      "id": 24855,
+      "name": "A100*S/A100*T",
+      "slug": "a100-s-a100-t"
+    },
+    {
+      "id": 24856,
+      "name": "A102*S/A102*T",
+      "slug": "a102-s-a102-t"
+    },
+    {
+      "id": 24857,
+      "name": "TA96*S/TA96*T",
+      "slug": "ta96-s-ta96-t"
+    },
+    {
+      "id": 24858,
+      "name": "TA100*S/TA102*S/TA102*T",
+      "slug": "ta100-s-ta102-s-ta102-t"
+    },
+    {
+      "id": 24859,
+      "name": "TIA96*T/TI102*T",
+      "slug": "tia96-t-ti102-t"
+    },
+    {
+      "id": 25259,
+      "name": "Martinez",
+      "slug": "martinez"
+    },
+    {
+      "id": 25374,
+      "name": "Honda CRF",
+      "slug": "honda-crf"
+    },
+    {
+      "id": 25542,
+      "name": "Vazquez Industries",
+      "slug": "vazquez-industries"
+    },
+    {
+      "id": 28135,
+      "name": "CHAVEZ",
+      "slug": "chavez"
+    },
+    {
+      "id": 29843,
+      "name": "S2",
+      "slug": "s2"
+    },
+    {
+      "id": 29844,
+      "name": "S4",
+      "slug": "s4"
+    },
+    {
+      "id": 29845,
+      "name": "E4",
+      "slug": "e4"
+    },
+    {
+      "id": 29846,
+      "name": "E6",
+      "slug": "e6"
+    },
+    {
+      "id": 33126,
+      "name": "Venom",
+      "slug": "venom"
+    },
+    {
+      "id": 33127,
+      "name": "Vector",
+      "slug": "vector"
+    },
+    {
+      "id": 33128,
+      "name": "Raptor",
+      "slug": "raptor"
+    },
+    {
+      "id": 33129,
+      "name": "MARQUEZ BROTHERS INC.",
+      "slug": "marquez-brothers-inc"
+    },
+    {
+      "id": 34281,
+      "name": "BREEZY",
+      "slug": "breezy"
+    },
+    {
+      "id": 34624,
+      "name": "CINCO ESTRELLAS MARQUEZ TRAILERS",
+      "slug": "cinco-estrellas-marquez-trailers"
+    },
+    {
+      "id": 34732,
+      "name": "Shelby",
+      "slug": "shelby"
+    },
+    {
+      "id": 35328,
+      "name": "Marquez Mfg",
+      "slug": "marquez-mfg"
+    },
+    {
+      "id": 37429,
+      "name": "Breeze",
+      "slug": "breeze"
+    },
+    {
+      "id": 37480,
+      "name": "EZAN",
+      "slug": "ezan"
+    }
+  ]
+}

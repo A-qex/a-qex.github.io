@@ -1,0 +1,13 @@
+{
+  "id": 8425,
+  "name": "LES REMORQUES LAROCHE",
+  "slug": "les-remorques-laroche",
+  "logo": "logos/les-remorques-laroche.svg",
+  "models": [
+    {
+      "id": 22346,
+      "name": "Les Remorques Laroche",
+      "slug": "les-remorques-laroche"
+    }
+  ]
+}

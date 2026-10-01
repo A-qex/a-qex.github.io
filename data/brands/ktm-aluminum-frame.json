@@ -1,0 +1,13 @@
+{
+  "id": 6318,
+  "name": "KTM ALUMINUM FRAME",
+  "slug": "ktm-aluminum-frame",
+  "logo": "logos/ktm-aluminum-frame.svg",
+  "models": [
+    {
+      "id": 17536,
+      "name": "KTM Aluminum Frame",
+      "slug": "ktm-aluminum-frame"
+    }
+  ]
+}

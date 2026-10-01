@@ -1,0 +1,13 @@
+{
+  "id": 14039,
+  "name": "MOSS CREEK TRAILERS",
+  "slug": "moss-creek-trailers",
+  "logo": "logos/moss-creek-trailers.svg",
+  "models": [
+    {
+      "id": 37655,
+      "name": "Moss Creek Trailers",
+      "slug": "moss-creek-trailers"
+    }
+  ]
+}

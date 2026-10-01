@@ -1,0 +1,13 @@
+{
+  "id": 2135,
+  "name": "MARATHON METALWORKS",
+  "slug": "marathon-metalworks",
+  "logo": "logos/marathon-metalworks.svg",
+  "models": [
+    {
+      "id": 5913,
+      "name": "Marathon Metalworks",
+      "slug": "marathon-metalworks"
+    }
+  ]
+}

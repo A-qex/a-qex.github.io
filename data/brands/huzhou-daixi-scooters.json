@@ -1,0 +1,23 @@
+{
+  "id": 1807,
+  "name": "HUZHOU DAIXI SCOOTERS",
+  "slug": "huzhou-daixi-scooters",
+  "logo": "logos/huzhou-daixi-scooters.svg",
+  "models": [
+    {
+      "id": 27041,
+      "name": "1st Generation",
+      "slug": "1st-generation"
+    },
+    {
+      "id": 27042,
+      "name": "2nd Generation",
+      "slug": "2nd-generation"
+    },
+    {
+      "id": 27043,
+      "name": "3rd Generation",
+      "slug": "3rd-generation"
+    }
+  ]
+}

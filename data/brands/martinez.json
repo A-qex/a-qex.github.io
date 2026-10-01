@@ -1,0 +1,28 @@
+{
+  "id": 9843,
+  "name": "MARTINEZ",
+  "slug": "martinez",
+  "logo": "logos/martinez.svg",
+  "models": [
+    {
+      "id": 18224,
+      "name": "FREDY RUIZ MARTINEZ",
+      "slug": "fredy-ruiz-martinez"
+    },
+    {
+      "id": 21026,
+      "name": "MARTINEZ WELDING, INC. TRAILER",
+      "slug": "martinez-welding-inc-trailer"
+    },
+    {
+      "id": 21919,
+      "name": "Martinez & Turek, Inc.",
+      "slug": "martinez-turek-inc"
+    },
+    {
+      "id": 25259,
+      "name": "Martinez",
+      "slug": "martinez"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7029,
+  "name": "HARCO TRAILERS",
+  "slug": "harco-trailers",
+  "logo": "logos/harco-trailers.svg",
+  "models": [
+    {
+      "id": 18670,
+      "name": "HARCO TRAILERS",
+      "slug": "harco-trailers"
+    }
+  ]
+}

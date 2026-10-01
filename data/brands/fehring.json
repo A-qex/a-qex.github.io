@@ -1,0 +1,13 @@
+{
+  "id": 13665,
+  "name": "FEHRING",
+  "slug": "fehring",
+  "logo": "logos/fehring.svg",
+  "models": [
+    {
+      "id": 36475,
+      "name": "Fehring",
+      "slug": "fehring"
+    }
+  ]
+}

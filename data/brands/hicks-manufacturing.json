@@ -1,0 +1,13 @@
+{
+  "id": 4733,
+  "name": "HICKS MANUFACTURING",
+  "slug": "hicks-manufacturing",
+  "logo": "logos/hicks-manufacturing.svg",
+  "models": [
+    {
+      "id": 9997,
+      "name": "Hicks Manufacturing, LLC",
+      "slug": "hicks-manufacturing-llc"
+    }
+  ]
+}

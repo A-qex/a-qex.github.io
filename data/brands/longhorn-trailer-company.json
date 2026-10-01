@@ -1,0 +1,13 @@
+{
+  "id": 8881,
+  "name": "LONGHORN TRAILER COMPANY",
+  "slug": "longhorn-trailer-company",
+  "logo": "logos/longhorn-trailer-company.svg",
+  "models": [
+    {
+      "id": 22987,
+      "name": "Longhorn Trailer Company",
+      "slug": "longhorn-trailer-company"
+    }
+  ]
+}

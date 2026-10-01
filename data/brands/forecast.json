@@ -1,0 +1,13 @@
+{
+  "id": 11646,
+  "name": "FORECAST",
+  "slug": "forecast",
+  "logo": "logos/forecast.svg",
+  "models": [
+    {
+      "id": 30161,
+      "name": "Forecast",
+      "slug": "forecast"
+    }
+  ]
+}

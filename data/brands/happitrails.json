@@ -1,0 +1,13 @@
+{
+  "id": 2181,
+  "name": "HAPPITRAILS",
+  "slug": "happitrails",
+  "logo": "logos/happitrails.svg",
+  "models": [
+    {
+      "id": 5965,
+      "name": "HappiTrails Trailers LLC",
+      "slug": "happitrails-trailers-llc"
+    }
+  ]
+}

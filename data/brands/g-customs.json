@@ -1,0 +1,13 @@
+{
+  "id": 11195,
+  "name": "G-CUSTOMS",
+  "slug": "g-customs",
+  "logo": "logos/g-customs.svg",
+  "models": [
+    {
+      "id": 29196,
+      "name": "G-CUSTOMS",
+      "slug": "g-customs"
+    }
+  ]
+}

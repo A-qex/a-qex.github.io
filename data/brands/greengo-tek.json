@@ -1,0 +1,13 @@
+{
+  "id": 1499,
+  "name": "GREENGO TEK",
+  "slug": "greengo-tek",
+  "logo": "logos/greengo-tek.svg",
+  "models": [
+    {
+      "id": 4882,
+      "name": "GREENGO TEK",
+      "slug": "greengo-tek"
+    }
+  ]
+}

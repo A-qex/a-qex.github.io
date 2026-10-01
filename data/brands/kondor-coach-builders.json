@@ -1,0 +1,13 @@
+{
+  "id": 5810,
+  "name": "KONDOR COACH BUILDERS",
+  "slug": "kondor-coach-builders",
+  "logo": "logos/kondor-coach-builders.svg",
+  "models": [
+    {
+      "id": 15212,
+      "name": "BOVA-Futura",
+      "slug": "bova-futura"
+    }
+  ]
+}

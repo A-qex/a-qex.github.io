@@ -1,0 +1,13 @@
+{
+  "id": 2174,
+  "name": "LOW-TOW TRAILERS",
+  "slug": "low-tow-trailers",
+  "logo": "logos/low-tow-trailers.svg",
+  "models": [
+    {
+      "id": 5956,
+      "name": "Low-Tow Trailers",
+      "slug": "low-tow-trailers"
+    }
+  ]
+}

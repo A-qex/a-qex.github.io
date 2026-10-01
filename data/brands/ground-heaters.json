@@ -1,0 +1,23 @@
+{
+  "id": 6127,
+  "name": "GROUND HEATERS",
+  "slug": "ground-heaters",
+  "logo": "logos/ground-heaters.svg",
+  "models": [
+    {
+      "id": 16241,
+      "name": "E1500",
+      "slug": "e1500"
+    },
+    {
+      "id": 16242,
+      "name": "E3000",
+      "slug": "e3000"
+    },
+    {
+      "id": 16243,
+      "name": "V60",
+      "slug": "v60"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2019,
+  "name": "KAPELS ENG & BLD",
+  "slug": "kapels-eng-bld",
+  "logo": "logos/kapels-eng-bld.svg",
+  "models": [
+    {
+      "id": 5764,
+      "name": "Kapels Eng & Bld, Inc.",
+      "slug": "kapels-eng-bld-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4556,
+  "name": "MARK WIENER WELDING",
+  "slug": "mark-wiener-welding",
+  "logo": "logos/mark-wiener-welding.svg",
+  "models": [
+    {
+      "id": 9661,
+      "name": "Mark Wiener Welding",
+      "slug": "mark-wiener-welding"
+    }
+  ]
+}

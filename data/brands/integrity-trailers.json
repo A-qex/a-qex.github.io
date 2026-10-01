@@ -1,0 +1,18 @@
+{
+  "id": 5192,
+  "name": "INTEGRITY TRAILERS",
+  "slug": "integrity-trailers",
+  "logo": "logos/integrity-trailers.svg",
+  "models": [
+    {
+      "id": 5296,
+      "name": "Integrity Trailers Inc.",
+      "slug": "integrity-trailers-inc"
+    },
+    {
+      "id": 13080,
+      "name": "Integrity Trailers",
+      "slug": "integrity-trailers"
+    }
+  ]
+}

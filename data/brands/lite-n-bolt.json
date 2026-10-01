@@ -1,0 +1,13 @@
+{
+  "id": 7716,
+  "name": "LITE-N-BOLT",
+  "slug": "lite-n-bolt",
+  "logo": "logos/lite-n-bolt.svg",
+  "models": [
+    {
+      "id": 20740,
+      "name": "Lite-N-Bolt Trailer",
+      "slug": "lite-n-bolt-trailer"
+    }
+  ]
+}

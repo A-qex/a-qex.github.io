@@ -1,0 +1,18 @@
+{
+  "id": 12893,
+  "name": "HIDDEN VALLEY",
+  "slug": "hidden-valley",
+  "logo": "logos/hidden-valley.svg",
+  "models": [
+    {
+      "id": 6291,
+      "name": "HIDDEN VALLEY MFG, LLC",
+      "slug": "hidden-valley-mfg-llc"
+    },
+    {
+      "id": 33869,
+      "name": "Hidden Valley",
+      "slug": "hidden-valley"
+    }
+  ]
+}

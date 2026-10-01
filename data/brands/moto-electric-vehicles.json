@@ -1,0 +1,13 @@
+{
+  "id": 4038,
+  "name": "MOTO ELECTRIC VEHICLES",
+  "slug": "moto-electric-vehicles",
+  "logo": "logos/moto-electric-vehicles.svg",
+  "models": [
+    {
+      "id": 8712,
+      "name": "Moto Electric Vehicles",
+      "slug": "moto-electric-vehicles"
+    }
+  ]
+}

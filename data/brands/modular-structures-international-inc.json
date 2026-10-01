@@ -1,0 +1,13 @@
+{
+  "id": 7482,
+  "name": "MODULAR STRUCTURES INTERNATIONAL INC",
+  "slug": "modular-structures-international-inc",
+  "logo": "logos/modular-structures-international-inc.svg",
+  "models": [
+    {
+      "id": 20313,
+      "name": "Commercial Office Trailer",
+      "slug": "commercial-office-trailer"
+    }
+  ]
+}

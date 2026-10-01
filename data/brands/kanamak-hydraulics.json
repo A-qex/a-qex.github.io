@@ -1,0 +1,13 @@
+{
+  "id": 7085,
+  "name": "KANAMAK HYDRAULICS",
+  "slug": "kanamak-hydraulics",
+  "logo": "logos/kanamak-hydraulics.svg",
+  "models": [
+    {
+      "id": 18875,
+      "name": "Kanamak Hydraulics",
+      "slug": "kanamak-hydraulics"
+    }
+  ]
+}

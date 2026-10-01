@@ -1,0 +1,18 @@
+{
+  "id": 14239,
+  "name": "E-VOLTAGE",
+  "slug": "e-voltage",
+  "logo": "logos/e-voltage.svg",
+  "models": [
+    {
+      "id": 38604,
+      "name": "Ghost",
+      "slug": "ghost"
+    },
+    {
+      "id": 38605,
+      "name": "Ghost X",
+      "slug": "ghost-x"
+    }
+  ]
+}

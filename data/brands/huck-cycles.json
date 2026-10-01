@@ -1,0 +1,38 @@
+{
+  "id": 10619,
+  "name": "HUCK CYCLES",
+  "slug": "huck-cycles",
+  "logo": "logos/huck-cycles.svg",
+  "models": [
+    {
+      "id": 27953,
+      "name": "Karma",
+      "slug": "karma"
+    },
+    {
+      "id": 27954,
+      "name": "Rebel",
+      "slug": "rebel"
+    },
+    {
+      "id": 27955,
+      "name": "Stinger",
+      "slug": "stinger"
+    },
+    {
+      "id": 27956,
+      "name": "Tracker",
+      "slug": "tracker"
+    },
+    {
+      "id": 28781,
+      "name": "Overland",
+      "slug": "overland"
+    },
+    {
+      "id": 28782,
+      "name": "Fury",
+      "slug": "fury"
+    }
+  ]
+}

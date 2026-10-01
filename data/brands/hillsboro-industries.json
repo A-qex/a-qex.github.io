@@ -1,0 +1,13 @@
+{
+  "id": 5808,
+  "name": "HILLSBORO INDUSTRIES",
+  "slug": "hillsboro-industries",
+  "logo": "logos/hillsboro-industries.svg",
+  "models": [
+    {
+      "id": 15196,
+      "name": "Hillsboro Industries",
+      "slug": "hillsboro-industries"
+    }
+  ]
+}

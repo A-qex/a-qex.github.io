@@ -1,0 +1,13 @@
+{
+  "id": 11746,
+  "name": "MOBILE PROCESSING TRAILERS AND SUPPLY",
+  "slug": "mobile-processing-trailers-and-supply",
+  "logo": "logos/mobile-processing-trailers-and-supply.svg",
+  "models": [
+    {
+      "id": 30380,
+      "name": "MOBILE PROCESSING TRAILERS AND SUPPLY",
+      "slug": "mobile-processing-trailers-and-supply"
+    }
+  ]
+}

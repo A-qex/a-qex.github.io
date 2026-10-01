@@ -1,0 +1,218 @@
+{
+  "id": 1496,
+  "name": "KYMCO",
+  "slug": "kymco",
+  "logo": "logos/kymco.svg",
+  "models": [
+    {
+      "id": 4872,
+      "name": "People 50 2T",
+      "slug": "people-50-2t"
+    },
+    {
+      "id": 4875,
+      "name": "People S 50 4T",
+      "slug": "people-s-50-4t"
+    },
+    {
+      "id": 4877,
+      "name": "Vitality 50 4T",
+      "slug": "vitality-50-4t"
+    },
+    {
+      "id": 4879,
+      "name": "Super 8 50",
+      "slug": "super-8-50"
+    },
+    {
+      "id": 4880,
+      "name": "Super 8 150",
+      "slug": "super-8-150"
+    },
+    {
+      "id": 5548,
+      "name": "People",
+      "slug": "people"
+    },
+    {
+      "id": 5549,
+      "name": "Venox",
+      "slug": "venox"
+    },
+    {
+      "id": 5550,
+      "name": "Quannon",
+      "slug": "quannon"
+    },
+    {
+      "id": 5551,
+      "name": "Super 9",
+      "slug": "super-9"
+    },
+    {
+      "id": 5552,
+      "name": "B&W",
+      "slug": "b-w"
+    },
+    {
+      "id": 5553,
+      "name": "Grandvista",
+      "slug": "grandvista"
+    },
+    {
+      "id": 5554,
+      "name": "Sting",
+      "slug": "sting"
+    },
+    {
+      "id": 5555,
+      "name": "Xciting",
+      "slug": "xciting"
+    },
+    {
+      "id": 5556,
+      "name": "Yager",
+      "slug": "yager"
+    },
+    {
+      "id": 5557,
+      "name": "Vitality",
+      "slug": "vitality"
+    },
+    {
+      "id": 5558,
+      "name": "Agility City",
+      "slug": "agility-city"
+    },
+    {
+      "id": 5559,
+      "name": "Sento",
+      "slug": "sento"
+    },
+    {
+      "id": 5560,
+      "name": "Downtown",
+      "slug": "downtown"
+    },
+    {
+      "id": 5561,
+      "name": "Compagno",
+      "slug": "compagno"
+    },
+    {
+      "id": 5562,
+      "name": "Myroad",
+      "slug": "myroad"
+    },
+    {
+      "id": 5563,
+      "name": "Movie",
+      "slug": "movie"
+    },
+    {
+      "id": 5571,
+      "name": "Like 50 / Compagno 50",
+      "slug": "like-50-compagno-50"
+    },
+    {
+      "id": 5574,
+      "name": "Like 200 / Compagno 200",
+      "slug": "like-200-compagno-200"
+    },
+    {
+      "id": 5576,
+      "name": "Agility",
+      "slug": "agility"
+    },
+    {
+      "id": 5577,
+      "name": "Super 8-50 2T",
+      "slug": "super-8-50-2t"
+    },
+    {
+      "id": 10584,
+      "name": "16\" Flat Bed Scooter",
+      "slug": "16-flat-bed-scooter"
+    },
+    {
+      "id": 10585,
+      "name": "Step Over Frame",
+      "slug": "step-over-frame"
+    },
+    {
+      "id": 10586,
+      "name": "Flat Bed Scooter",
+      "slug": "flat-bed-scooter"
+    },
+    {
+      "id": 11321,
+      "name": "Super 8",
+      "slug": "super-8"
+    },
+    {
+      "id": 11322,
+      "name": "K-Pipe",
+      "slug": "k-pipe"
+    },
+    {
+      "id": 12917,
+      "name": "PEOPLE 50 2T,PEOPLE 50",
+      "slug": "people-50-2t-people-50"
+    },
+    {
+      "id": 21846,
+      "name": "Tomos/Kymco Products",
+      "slug": "tomos-kymco-products"
+    },
+    {
+      "id": 25405,
+      "name": "Spade",
+      "slug": "spade"
+    },
+    {
+      "id": 25406,
+      "name": "Like 50 (4T) / Like 150",
+      "slug": "like-50-4t-like-150"
+    },
+    {
+      "id": 27685,
+      "name": "Like 50 / M50 / A-Town 50",
+      "slug": "like-50-m50-a-town-50"
+    },
+    {
+      "id": 27977,
+      "name": "Like 200i / Like 200i LX",
+      "slug": "like-200i-like-200i-lx"
+    },
+    {
+      "id": 28295,
+      "name": "AK 550",
+      "slug": "ak-550"
+    },
+    {
+      "id": 28823,
+      "name": "X-Town",
+      "slug": "x-town"
+    },
+    {
+      "id": 28824,
+      "name": "Like",
+      "slug": "like"
+    },
+    {
+      "id": 35268,
+      "name": "AK 550i",
+      "slug": "ak-550i"
+    },
+    {
+      "id": 35269,
+      "name": "CV3",
+      "slug": "cv3"
+    },
+    {
+      "id": 37246,
+      "name": "AK 575",
+      "slug": "ak-575"
+    }
+  ]
+}

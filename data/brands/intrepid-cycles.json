@@ -1,0 +1,13 @@
+{
+  "id": 1818,
+  "name": "INTREPID CYCLES",
+  "slug": "intrepid-cycles",
+  "logo": "logos/intrepid-cycles.svg",
+  "models": [
+    {
+      "id": 5302,
+      "name": "Intrepid Cycles",
+      "slug": "intrepid-cycles"
+    }
+  ]
+}

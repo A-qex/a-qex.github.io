@@ -1,0 +1,18 @@
+{
+  "id": 8272,
+  "name": "H E M ENTERPRISES INC",
+  "slug": "h-e-m-enterprises-inc",
+  "logo": "logos/h-e-m-enterprises-inc.svg",
+  "models": [
+    {
+      "id": 22016,
+      "name": "Angle Trailer",
+      "slug": "angle-trailer"
+    },
+    {
+      "id": 22017,
+      "name": "Channel Trailer",
+      "slug": "channel-trailer"
+    }
+  ]
+}

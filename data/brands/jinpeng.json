@@ -1,0 +1,53 @@
+{
+  "id": 9664,
+  "name": "JINPENG",
+  "slug": "jinpeng",
+  "logo": "logos/jinpeng.svg",
+  "models": [
+    {
+      "id": 24483,
+      "name": "Rainbow",
+      "slug": "rainbow"
+    },
+    {
+      "id": 24484,
+      "name": "Mling A2A",
+      "slug": "mling-a2a"
+    },
+    {
+      "id": 24485,
+      "name": "Jindian",
+      "slug": "jindian"
+    },
+    {
+      "id": 24486,
+      "name": "Coffeeshop",
+      "slug": "coffeeshop"
+    },
+    {
+      "id": 24487,
+      "name": "Q5",
+      "slug": "q5"
+    },
+    {
+      "id": 24488,
+      "name": "JY6B",
+      "slug": "jy6b"
+    },
+    {
+      "id": 24489,
+      "name": "JP P/U",
+      "slug": "jp-p-u"
+    },
+    {
+      "id": 24490,
+      "name": "X1",
+      "slug": "x1"
+    },
+    {
+      "id": 24491,
+      "name": "Q1",
+      "slug": "q1"
+    }
+  ]
+}

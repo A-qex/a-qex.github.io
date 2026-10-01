@@ -1,0 +1,13 @@
+{
+  "id": 5821,
+  "name": "LHT INDUSTRIES",
+  "slug": "lht-industries",
+  "logo": "logos/lht-industries.svg",
+  "models": [
+    {
+      "id": 15224,
+      "name": "LHT Industries Trailer",
+      "slug": "lht-industries-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13914,
+  "name": "GARDNER CRYOGENICS",
+  "slug": "gardner-cryogenics",
+  "logo": "logos/gardner-cryogenics.svg",
+  "models": [
+    {
+      "id": 37311,
+      "name": "Gardner Cryogenics",
+      "slug": "gardner-cryogenics"
+    }
+  ]
+}

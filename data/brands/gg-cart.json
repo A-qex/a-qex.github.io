@@ -1,0 +1,13 @@
+{
+  "id": 13974,
+  "name": "GG CART",
+  "slug": "gg-cart",
+  "logo": "logos/gg-cart.svg",
+  "models": [
+    {
+      "id": 36064,
+      "name": "GG Cart",
+      "slug": "gg-cart"
+    }
+  ]
+}

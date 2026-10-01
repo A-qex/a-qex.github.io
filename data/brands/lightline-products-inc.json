@@ -1,0 +1,18 @@
+{
+  "id": 7386,
+  "name": "LIGHTLINE PRODUCTS INC",
+  "slug": "lightline-products-inc",
+  "logo": "logos/lightline-products-inc.svg",
+  "models": [
+    {
+      "id": 19755,
+      "name": "Boat",
+      "slug": "boat"
+    },
+    {
+      "id": 19756,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

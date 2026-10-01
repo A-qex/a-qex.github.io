@@ -1,0 +1,13 @@
+{
+  "id": 8886,
+  "name": "LIMCO TRAILER",
+  "slug": "limco-trailer",
+  "logo": "logos/limco-trailer.svg",
+  "models": [
+    {
+      "id": 22992,
+      "name": "LIMCO Trailer",
+      "slug": "limco-trailer"
+    }
+  ]
+}

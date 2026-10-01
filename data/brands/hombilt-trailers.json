@@ -1,0 +1,13 @@
+{
+  "id": 455,
+  "name": "HOMBILT TRAILERS",
+  "slug": "hombilt-trailers",
+  "logo": "logos/hombilt-trailers.svg",
+  "models": [
+    {
+      "id": 1735,
+      "name": "Hombilt Trailers",
+      "slug": "hombilt-trailers"
+    }
+  ]
+}

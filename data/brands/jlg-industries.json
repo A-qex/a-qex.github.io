@@ -1,0 +1,13 @@
+{
+  "id": 1901,
+  "name": "JLG INDUSTRIES",
+  "slug": "jlg-industries",
+  "logo": "logos/jlg-industries.svg",
+  "models": [
+    {
+      "id": 5432,
+      "name": "JLG Industries, Inc.",
+      "slug": "jlg-industries-inc"
+    }
+  ]
+}

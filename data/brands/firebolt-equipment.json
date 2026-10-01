@@ -1,0 +1,13 @@
+{
+  "id": 13789,
+  "name": "FIREBOLT EQUIPMENT",
+  "slug": "firebolt-equipment",
+  "logo": "logos/firebolt-equipment.svg",
+  "models": [
+    {
+      "id": 36951,
+      "name": "Firebolt Equipment",
+      "slug": "firebolt-equipment"
+    }
+  ]
+}

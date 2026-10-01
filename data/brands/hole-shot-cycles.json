@@ -1,0 +1,13 @@
+{
+  "id": 4165,
+  "name": "HOLE SHOT CYCLES",
+  "slug": "hole-shot-cycles",
+  "logo": "logos/hole-shot-cycles.svg",
+  "models": [
+    {
+      "id": 8924,
+      "name": "Hole Shot Cycles",
+      "slug": "hole-shot-cycles"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 5087,
+  "name": "KUBVAN",
+  "slug": "kubvan",
+  "logo": "logos/kubvan.svg",
+  "models": [
+    {
+      "id": 12644,
+      "name": "Model 70",
+      "slug": "model-70"
+    },
+    {
+      "id": 12648,
+      "name": "Model 100",
+      "slug": "model-100"
+    },
+    {
+      "id": 12649,
+      "name": "Model 120",
+      "slug": "model-120"
+    }
+  ]
+}

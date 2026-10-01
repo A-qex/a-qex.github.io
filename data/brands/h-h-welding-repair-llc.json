@@ -1,0 +1,13 @@
+{
+  "id": 7604,
+  "name": "H & H WELDING & REPAIR LLC",
+  "slug": "h-h-welding-repair-llc",
+  "logo": "logos/h-h-welding-repair-llc.svg",
+  "models": [
+    {
+      "id": 20545,
+      "name": "H & H Welding & Repair LLC Trailer",
+      "slug": "h-h-welding-repair-llc-trailer"
+    }
+  ]
+}

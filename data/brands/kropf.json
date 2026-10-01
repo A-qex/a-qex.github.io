@@ -1,0 +1,73 @@
+{
+  "id": 13950,
+  "name": "KROPF",
+  "slug": "kropf",
+  "logo": "logos/kropf.svg",
+  "models": [
+    {
+      "id": 37356,
+      "name": "Kropf Standard Park Model",
+      "slug": "kropf-standard-park-model"
+    },
+    {
+      "id": 37357,
+      "name": "Little Casa Park Model",
+      "slug": "little-casa-park-model"
+    },
+    {
+      "id": 37358,
+      "name": "Bradenton",
+      "slug": "bradenton"
+    },
+    {
+      "id": 37359,
+      "name": "Lynbrooke",
+      "slug": "lynbrooke"
+    },
+    {
+      "id": 37360,
+      "name": "Wedgewood",
+      "slug": "wedgewood"
+    },
+    {
+      "id": 37361,
+      "name": "Malibu",
+      "slug": "malibu"
+    },
+    {
+      "id": 37362,
+      "name": "Executive",
+      "slug": "executive"
+    },
+    {
+      "id": 37363,
+      "name": "Special Edition",
+      "slug": "special-edition"
+    },
+    {
+      "id": 37364,
+      "name": "Lynbrooke Limited",
+      "slug": "lynbrooke-limited"
+    },
+    {
+      "id": 37365,
+      "name": "Lakeside",
+      "slug": "lakeside"
+    },
+    {
+      "id": 37366,
+      "name": "Eldorado",
+      "slug": "eldorado"
+    },
+    {
+      "id": 37367,
+      "name": "Canvas",
+      "slug": "canvas"
+    },
+    {
+      "id": 37368,
+      "name": "Island",
+      "slug": "island"
+    }
+  ]
+}

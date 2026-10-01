@@ -1,0 +1,13 @@
+{
+  "id": 7989,
+  "name": "MOUNTAIN LION OUTDOOR, INC",
+  "slug": "mountain-lion-outdoor-inc",
+  "logo": "logos/mountain-lion-outdoor-inc.svg",
+  "models": [
+    {
+      "id": 21384,
+      "name": "Flatbed/Utility",
+      "slug": "flatbed-utility"
+    }
+  ]
+}

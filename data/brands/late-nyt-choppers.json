@@ -1,0 +1,13 @@
+{
+  "id": 2264,
+  "name": "LATE NYT CHOPPERS",
+  "slug": "late-nyt-choppers",
+  "logo": "logos/late-nyt-choppers.svg",
+  "models": [
+    {
+      "id": 6062,
+      "name": "Late Nyt Choppers",
+      "slug": "late-nyt-choppers"
+    }
+  ]
+}

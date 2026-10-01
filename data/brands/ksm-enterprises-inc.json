@@ -1,0 +1,108 @@
+{
+  "id": 7787,
+  "name": "KSM ENTERPRISES, INC",
+  "slug": "ksm-enterprises-inc",
+  "logo": "logos/ksm-enterprises-inc.svg",
+  "models": [
+    {
+      "id": 20886,
+      "name": "Pan",
+      "slug": "pan"
+    },
+    {
+      "id": 20887,
+      "name": "Between the Wheels",
+      "slug": "between-the-wheels"
+    },
+    {
+      "id": 20888,
+      "name": "Over the Wheels",
+      "slug": "over-the-wheels"
+    },
+    {
+      "id": 20889,
+      "name": "Light Tilt",
+      "slug": "light-tilt"
+    },
+    {
+      "id": 20890,
+      "name": "Miscellaneous",
+      "slug": "miscellaneous"
+    },
+    {
+      "id": 20891,
+      "name": "Stinger Gooseneck",
+      "slug": "stinger-gooseneck"
+    },
+    {
+      "id": 20892,
+      "name": "Folding Gooseneck",
+      "slug": "folding-gooseneck"
+    },
+    {
+      "id": 20893,
+      "name": "Oilfield Floats",
+      "slug": "oilfield-floats"
+    },
+    {
+      "id": 20894,
+      "name": "Tilts & Tags",
+      "slug": "tilts-tags"
+    },
+    {
+      "id": 20895,
+      "name": "Specials",
+      "slug": "specials"
+    },
+    {
+      "id": 20896,
+      "name": "Jeeps/Dollies/ UC",
+      "slug": "jeeps-dollies-uc"
+    },
+    {
+      "id": 20897,
+      "name": "Pole",
+      "slug": "pole"
+    },
+    {
+      "id": 20898,
+      "name": "Hyd. Foot Gooseneck",
+      "slug": "hyd-foot-gooseneck"
+    },
+    {
+      "id": 20899,
+      "name": "Mech. Rem. Gooseneck",
+      "slug": "mech-rem-gooseneck"
+    },
+    {
+      "id": 20900,
+      "name": "T1",
+      "slug": "t1"
+    },
+    {
+      "id": 20901,
+      "name": "Trunnion Axles",
+      "slug": "trunnion-axles"
+    },
+    {
+      "id": 20902,
+      "name": "1240-FLS",
+      "slug": "1240-fls"
+    },
+    {
+      "id": 20903,
+      "name": "835-FLR",
+      "slug": "835-flr"
+    },
+    {
+      "id": 20904,
+      "name": "825-FLR",
+      "slug": "825-flr"
+    },
+    {
+      "id": 20905,
+      "name": "415-FLZ",
+      "slug": "415-flz"
+    }
+  ]
+}

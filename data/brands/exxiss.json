@@ -1,0 +1,18 @@
+{
+  "id": 3671,
+  "name": "EXXISS",
+  "slug": "exxiss",
+  "logo": "logos/exxiss.svg",
+  "models": [
+    {
+      "id": 8070,
+      "name": "Exiss",
+      "slug": "exiss"
+    },
+    {
+      "id": 21381,
+      "name": "Aluminum",
+      "slug": "aluminum"
+    }
+  ]
+}

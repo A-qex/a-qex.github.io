@@ -1,0 +1,13 @@
+{
+  "id": 1935,
+  "name": "KRUGGER",
+  "slug": "krugger",
+  "logo": "logos/krugger.svg",
+  "models": [
+    {
+      "id": 5465,
+      "name": "TR-14",
+      "slug": "tr-14"
+    }
+  ]
+}

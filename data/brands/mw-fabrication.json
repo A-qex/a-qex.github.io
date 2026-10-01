@@ -1,0 +1,13 @@
+{
+  "id": 13097,
+  "name": "MW FABRICATION",
+  "slug": "mw-fabrication",
+  "logo": "logos/mw-fabrication.svg",
+  "models": [
+    {
+      "id": 34735,
+      "name": "MW FABRICATION",
+      "slug": "mw-fabrication"
+    }
+  ]
+}

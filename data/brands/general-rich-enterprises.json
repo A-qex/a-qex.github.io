@@ -1,0 +1,28 @@
+{
+  "id": 1945,
+  "name": "GENERAL RICH ENTERPRISES",
+  "slug": "general-rich-enterprises",
+  "logo": "logos/general-rich-enterprises.svg",
+  "models": [
+    {
+      "id": 5476,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    },
+    {
+      "id": 5477,
+      "name": "PWC Trailer E8",
+      "slug": "pwc-trailer-e8"
+    },
+    {
+      "id": 5478,
+      "name": "PWC Trailer E4ST",
+      "slug": "pwc-trailer-e4st"
+    },
+    {
+      "id": 5479,
+      "name": "PWC Trailer 848",
+      "slug": "pwc-trailer-848"
+    }
+  ]
+}

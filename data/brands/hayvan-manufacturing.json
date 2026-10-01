@@ -1,0 +1,13 @@
+{
+  "id": 2260,
+  "name": "HAYVAN MANUFACTURING",
+  "slug": "hayvan-manufacturing",
+  "logo": "logos/hayvan-manufacturing.svg",
+  "models": [
+    {
+      "id": 6058,
+      "name": "Hayvan Manufacturing",
+      "slug": "hayvan-manufacturing"
+    }
+  ]
+}

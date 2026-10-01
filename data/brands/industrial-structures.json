@@ -1,0 +1,13 @@
+{
+  "id": 1766,
+  "name": "INDUSTRIAL STRUCTURES",
+  "slug": "industrial-structures",
+  "logo": "logos/industrial-structures.svg",
+  "models": [
+    {
+      "id": 5377,
+      "name": "Industrial Structures",
+      "slug": "industrial-structures"
+    }
+  ]
+}

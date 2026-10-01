@@ -1,0 +1,13 @@
+{
+  "id": 5716,
+  "name": "HALLBUILT TRAILERS",
+  "slug": "hallbuilt-trailers",
+  "logo": "logos/hallbuilt-trailers.svg",
+  "models": [
+    {
+      "id": 14938,
+      "name": "HallBuilt Trailers",
+      "slug": "hallbuilt-trailers"
+    }
+  ]
+}

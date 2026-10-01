@@ -1,0 +1,13 @@
+{
+  "id": 2505,
+  "name": "M & R TRAILERS",
+  "slug": "m-r-trailers",
+  "logo": "logos/m-r-trailers.svg",
+  "models": [
+    {
+      "id": 6329,
+      "name": "M & R Trailers",
+      "slug": "m-r-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11447,
+  "name": "MAICHE",
+  "slug": "maiche",
+  "logo": "logos/maiche.svg",
+  "models": [
+    {
+      "id": 29597,
+      "name": "Maiche",
+      "slug": "maiche"
+    }
+  ]
+}

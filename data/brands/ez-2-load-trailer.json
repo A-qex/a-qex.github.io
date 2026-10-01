@@ -1,0 +1,13 @@
+{
+  "id": 7003,
+  "name": "EZ-2-LOAD TRAILER",
+  "slug": "ez-2-load-trailer",
+  "logo": "logos/ez-2-load-trailer.svg",
+  "models": [
+    {
+      "id": 18625,
+      "name": "EZ-2-LOAD Trailer",
+      "slug": "ez-2-load-trailer"
+    }
+  ]
+}

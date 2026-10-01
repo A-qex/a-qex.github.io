@@ -1,0 +1,13 @@
+{
+  "id": 5049,
+  "name": "MAC-LANDER INCORPORATED",
+  "slug": "mac-lander-incorporated",
+  "logo": "logos/mac-lander-incorporated.svg",
+  "models": [
+    {
+      "id": 12436,
+      "name": "Mac-Lander Incorporated",
+      "slug": "mac-lander-incorporated"
+    }
+  ]
+}

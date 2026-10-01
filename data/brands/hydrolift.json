@@ -1,0 +1,13 @@
+{
+  "id": 5730,
+  "name": "HYDROLIFT",
+  "slug": "hydrolift",
+  "logo": "logos/hydrolift.svg",
+  "models": [
+    {
+      "id": 14967,
+      "name": "Pontoon",
+      "slug": "pontoon"
+    }
+  ]
+}

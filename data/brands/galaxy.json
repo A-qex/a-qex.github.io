@@ -1,0 +1,23 @@
+{
+  "id": 5569,
+  "name": "GALAXY",
+  "slug": "galaxy",
+  "logo": "logos/galaxy.svg",
+  "models": [
+    {
+      "id": 14387,
+      "name": "Galaxy Trailer",
+      "slug": "galaxy-trailer"
+    },
+    {
+      "id": 20583,
+      "name": "Galaxy Trailer Mfg.",
+      "slug": "galaxy-trailer-mfg"
+    },
+    {
+      "id": 38518,
+      "name": "Galaxy EV",
+      "slug": "galaxy-ev"
+    }
+  ]
+}

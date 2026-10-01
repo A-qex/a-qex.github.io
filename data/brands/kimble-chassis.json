@@ -1,0 +1,13 @@
+{
+  "id": 2089,
+  "name": "KIMBLE CHASSIS",
+  "slug": "kimble-chassis",
+  "logo": "logos/kimble-chassis.svg",
+  "models": [
+    {
+      "id": 5864,
+      "name": "Kimble Chassis",
+      "slug": "kimble-chassis"
+    }
+  ]
+}

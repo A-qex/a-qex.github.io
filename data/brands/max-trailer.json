@@ -1,0 +1,43 @@
+{
+  "id": 14195,
+  "name": "MAX TRAILER",
+  "slug": "max-trailer",
+  "logo": "logos/max-trailer.svg",
+  "models": [
+    {
+      "id": 3726,
+      "name": "Custom Max Trailers",
+      "slug": "custom-max-trailers"
+    },
+    {
+      "id": 5999,
+      "name": "Haulmax Trailer Company",
+      "slug": "haulmax-trailer-company"
+    },
+    {
+      "id": 20784,
+      "name": "Alumax Trailers",
+      "slug": "alumax-trailers"
+    },
+    {
+      "id": 22539,
+      "name": "Load Max Trailers, LTD",
+      "slug": "load-max-trailers-ltd"
+    },
+    {
+      "id": 29710,
+      "name": "JELMAX TRAILERS",
+      "slug": "jelmax-trailers"
+    },
+    {
+      "id": 34278,
+      "name": "TrailMax Trailers",
+      "slug": "trailmax-trailers"
+    },
+    {
+      "id": 38412,
+      "name": "Max Trailer",
+      "slug": "max-trailer"
+    }
+  ]
+}

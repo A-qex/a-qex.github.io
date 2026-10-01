@@ -1,0 +1,13 @@
+{
+  "id": 4831,
+  "name": "MOTORIZED HANDLEBAR",
+  "slug": "motorized-handlebar",
+  "logo": "logos/motorized-handlebar.svg",
+  "models": [
+    {
+      "id": 10717,
+      "name": "Motorized Handlebar",
+      "slug": "motorized-handlebar"
+    }
+  ]
+}

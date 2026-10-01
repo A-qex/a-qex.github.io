@@ -1,0 +1,13 @@
+{
+  "id": 5428,
+  "name": "HOOSIER TRAILERS",
+  "slug": "hoosier-trailers",
+  "logo": "logos/hoosier-trailers.svg",
+  "models": [
+    {
+      "id": 14108,
+      "name": "Hoosier",
+      "slug": "hoosier"
+    }
+  ]
+}

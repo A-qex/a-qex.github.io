@@ -1,0 +1,1908 @@
+{
+  "id": 10774,
+  "name": "HARLEY",
+  "slug": "harley",
+  "logo": "logos/harley.svg",
+  "models": [
+    {
+      "id": 8477,
+      "name": "SuperLow",
+      "slug": "superlow"
+    },
+    {
+      "id": 8479,
+      "name": "Sportster 1200 Custom",
+      "slug": "sportster-1200-custom"
+    },
+    {
+      "id": 8480,
+      "name": "Forty-Eight",
+      "slug": "forty-eight"
+    },
+    {
+      "id": 8489,
+      "name": "Seventy-Two",
+      "slug": "seventy-two"
+    },
+    {
+      "id": 8490,
+      "name": "SuperLow 1200T",
+      "slug": "superlow-1200t"
+    },
+    {
+      "id": 8491,
+      "name": "Switchback",
+      "slug": "switchback"
+    },
+    {
+      "id": 8497,
+      "name": "Night Rod Special",
+      "slug": "night-rod-special"
+    },
+    {
+      "id": 8498,
+      "name": "V-Rod Muscle",
+      "slug": "v-rod-muscle"
+    },
+    {
+      "id": 8499,
+      "name": "Softail Slim",
+      "slug": "softail-slim"
+    },
+    {
+      "id": 8501,
+      "name": "Heritage Softail Classic",
+      "slug": "heritage-softail-classic"
+    },
+    {
+      "id": 8502,
+      "name": "Fat Boy",
+      "slug": "fat-boy"
+    },
+    {
+      "id": 8503,
+      "name": "Fat Boy Lo",
+      "slug": "fat-boy-lo"
+    },
+    {
+      "id": 8505,
+      "name": "Softail Deluxe",
+      "slug": "softail-deluxe"
+    },
+    {
+      "id": 8506,
+      "name": "Breakout",
+      "slug": "breakout"
+    },
+    {
+      "id": 8507,
+      "name": "Police Road King",
+      "slug": "police-road-king"
+    },
+    {
+      "id": 8508,
+      "name": "Road King",
+      "slug": "road-king"
+    },
+    {
+      "id": 8509,
+      "name": "Electra Glide Ultra Classic",
+      "slug": "electra-glide-ultra-classic"
+    },
+    {
+      "id": 8512,
+      "name": "Ultra Limited Low",
+      "slug": "ultra-limited-low"
+    },
+    {
+      "id": 8515,
+      "name": "Street Glide",
+      "slug": "street-glide"
+    },
+    {
+      "id": 8516,
+      "name": "Street Glide Special",
+      "slug": "street-glide-special"
+    },
+    {
+      "id": 8517,
+      "name": "FLTRI / Road Glide",
+      "slug": "fltri-road-glide"
+    },
+    {
+      "id": 8518,
+      "name": "Road Glide Special",
+      "slug": "road-glide-special"
+    },
+    {
+      "id": 8519,
+      "name": "Road Glide Ultra",
+      "slug": "road-glide-ultra"
+    },
+    {
+      "id": 8521,
+      "name": "Freewheeler",
+      "slug": "freewheeler"
+    },
+    {
+      "id": 8523,
+      "name": "CVO Road Glide Ultra",
+      "slug": "cvo-road-glide-ultra"
+    },
+    {
+      "id": 8525,
+      "name": "CVO Street Glide",
+      "slug": "cvo-street-glide"
+    },
+    {
+      "id": 8526,
+      "name": "Harley-Davidson Street 500",
+      "slug": "harley-davidson-street-500"
+    },
+    {
+      "id": 8544,
+      "name": "Harley-Davidson Street 750",
+      "slug": "harley-davidson-street-750"
+    },
+    {
+      "id": 10240,
+      "name": "Sportster 1200",
+      "slug": "sportster-1200"
+    },
+    {
+      "id": 10588,
+      "name": "Dyna Super Glide",
+      "slug": "dyna-super-glide"
+    },
+    {
+      "id": 11042,
+      "name": "CVO Road King",
+      "slug": "cvo-road-king"
+    },
+    {
+      "id": 11043,
+      "name": "CVO Softail Deluxe",
+      "slug": "cvo-softail-deluxe"
+    },
+    {
+      "id": 11044,
+      "name": "CVO Breakout",
+      "slug": "cvo-breakout"
+    },
+    {
+      "id": 11046,
+      "name": "Shrine Street Glide",
+      "slug": "shrine-street-glide"
+    },
+    {
+      "id": 11053,
+      "name": "FXDB / Dyna Street Bob",
+      "slug": "fxdb-dyna-street-bob"
+    },
+    {
+      "id": 11055,
+      "name": "Dyna Fat Bob",
+      "slug": "dyna-fat-bob"
+    },
+    {
+      "id": 11056,
+      "name": "Dyna Wide Glide",
+      "slug": "dyna-wide-glide"
+    },
+    {
+      "id": 11059,
+      "name": "Ultra Classic Electra Glide",
+      "slug": "ultra-classic-electra-glide"
+    },
+    {
+      "id": 11060,
+      "name": "Softail Slim 103",
+      "slug": "softail-slim-103"
+    },
+    {
+      "id": 11062,
+      "name": "Fat Boy 103",
+      "slug": "fat-boy-103"
+    },
+    {
+      "id": 11064,
+      "name": "Softail Deluxe 103",
+      "slug": "softail-deluxe-103"
+    },
+    {
+      "id": 11065,
+      "name": "Blackline",
+      "slug": "blackline"
+    },
+    {
+      "id": 11067,
+      "name": "1200 Custom / 1200 Custom Anniversary",
+      "slug": "1200-custom-1200-custom-anniversary"
+    },
+    {
+      "id": 11074,
+      "name": "FLHRC103 / Road King Classic 103",
+      "slug": "flhrc103-road-king-classic-103"
+    },
+    {
+      "id": 11075,
+      "name": "Electra Glide Classic 103",
+      "slug": "electra-glide-classic-103"
+    },
+    {
+      "id": 11077,
+      "name": "Street Glide 103",
+      "slug": "street-glide-103"
+    },
+    {
+      "id": 11078,
+      "name": "Road Glide Custom 103",
+      "slug": "road-glide-custom-103"
+    },
+    {
+      "id": 11084,
+      "name": "CVO Ultra Classic Electra Glide",
+      "slug": "cvo-ultra-classic-electra-glide"
+    },
+    {
+      "id": 11085,
+      "name": "CVO Road Glide Custom",
+      "slug": "cvo-road-glide-custom"
+    },
+    {
+      "id": 11086,
+      "name": "CVO Softail Convertible",
+      "slug": "cvo-softail-convertible"
+    },
+    {
+      "id": 11087,
+      "name": "Dyna Super Glide Custom",
+      "slug": "dyna-super-glide-custom"
+    },
+    {
+      "id": 11117,
+      "name": "Fat Boy Lo 103",
+      "slug": "fat-boy-lo-103"
+    },
+    {
+      "id": 11120,
+      "name": "XR1200X",
+      "slug": "xr1200x"
+    },
+    {
+      "id": 11121,
+      "name": "Electra Glide Ultra Limited",
+      "slug": "electra-glide-ultra-limited"
+    },
+    {
+      "id": 11122,
+      "name": "Tri Glide Ultra Classic",
+      "slug": "tri-glide-ultra-classic"
+    },
+    {
+      "id": 11128,
+      "name": "Cross Bones",
+      "slug": "cross-bones"
+    },
+    {
+      "id": 11130,
+      "name": "Rocker C",
+      "slug": "rocker-c"
+    },
+    {
+      "id": 11131,
+      "name": "Sportster 1200 Low",
+      "slug": "sportster-1200-low"
+    },
+    {
+      "id": 11136,
+      "name": "FLHRCI / Road King Classic",
+      "slug": "flhrci-road-king-classic"
+    },
+    {
+      "id": 11137,
+      "name": "Electra Glide Classic",
+      "slug": "electra-glide-classic"
+    },
+    {
+      "id": 11138,
+      "name": "Road Glide Custom",
+      "slug": "road-glide-custom"
+    },
+    {
+      "id": 11139,
+      "name": "Street Glide Trike",
+      "slug": "street-glide-trike"
+    },
+    {
+      "id": 11141,
+      "name": "V-Rod",
+      "slug": "v-rod"
+    },
+    {
+      "id": 11142,
+      "name": "Electra Glide Standard",
+      "slug": "electra-glide-standard"
+    },
+    {
+      "id": 11143,
+      "name": "Sportster XR1200",
+      "slug": "sportster-xr1200"
+    },
+    {
+      "id": 11144,
+      "name": "Sportster 883 Low",
+      "slug": "sportster-883-low"
+    },
+    {
+      "id": 11145,
+      "name": "Softail Custom",
+      "slug": "softail-custom"
+    },
+    {
+      "id": 11146,
+      "name": "Heritage Softail",
+      "slug": "heritage-softail"
+    },
+    {
+      "id": 11147,
+      "name": "Night Train",
+      "slug": "night-train"
+    },
+    {
+      "id": 11157,
+      "name": "Rocker",
+      "slug": "rocker"
+    },
+    {
+      "id": 11159,
+      "name": "FXDLI / Dyna Low Rider",
+      "slug": "fxdli-dyna-low-rider"
+    },
+    {
+      "id": 11161,
+      "name": "Sportster 883",
+      "slug": "sportster-883"
+    },
+    {
+      "id": 11162,
+      "name": "Sportster 883 Custom",
+      "slug": "sportster-883-custom"
+    },
+    {
+      "id": 11163,
+      "name": "Sportster 883R",
+      "slug": "sportster-883r"
+    },
+    {
+      "id": 11164,
+      "name": "Sportster 1200 Roadster",
+      "slug": "sportster-1200-roadster"
+    },
+    {
+      "id": 11166,
+      "name": "Sidecar for FLHTC/I",
+      "slug": "sidecar-for-flhtc-i"
+    },
+    {
+      "id": 11167,
+      "name": "Sidecar for ULTRA",
+      "slug": "sidecar-for-ultra"
+    },
+    {
+      "id": 11171,
+      "name": "Sidecar for FLHRCI",
+      "slug": "sidecar-for-flhrci"
+    },
+    {
+      "id": 11175,
+      "name": "Softail Springer",
+      "slug": "softail-springer"
+    },
+    {
+      "id": 11196,
+      "name": "Road King Custom",
+      "slug": "road-king-custom"
+    },
+    {
+      "id": 11197,
+      "name": "Softail Standard",
+      "slug": "softail-standard"
+    },
+    {
+      "id": 11198,
+      "name": "Softail Springer Classic",
+      "slug": "softail-springer-classic"
+    },
+    {
+      "id": 11199,
+      "name": "Softail Deuce",
+      "slug": "softail-deuce"
+    },
+    {
+      "id": 11200,
+      "name": "50th Anniversary Sportster",
+      "slug": "50th-anniversary-sportster"
+    },
+    {
+      "id": 11202,
+      "name": "Street Rod",
+      "slug": "street-rod"
+    },
+    {
+      "id": 11203,
+      "name": "Night Rod",
+      "slug": "night-rod"
+    },
+    {
+      "id": 11206,
+      "name": "Sidecar for FLHT FLTH/I",
+      "slug": "sidecar-for-flht-flth-i"
+    },
+    {
+      "id": 11207,
+      "name": "Sidecar for FLHR/I",
+      "slug": "sidecar-for-flhr-i"
+    },
+    {
+      "id": 11208,
+      "name": "Sidecar for FLTR/I",
+      "slug": "sidecar-for-fltr-i"
+    },
+    {
+      "id": 11209,
+      "name": "Sidecar for FLHRS/I",
+      "slug": "sidecar-for-flhrs-i"
+    },
+    {
+      "id": 11210,
+      "name": "Sidecar for FLHX/I",
+      "slug": "sidecar-for-flhx-i"
+    },
+    {
+      "id": 11216,
+      "name": "Screamin' Eagle Road King",
+      "slug": "screamin-eagle-road-king"
+    },
+    {
+      "id": 11277,
+      "name": "Sportster 1200 Custom HD1 Base",
+      "slug": "sportster-1200-custom-hd1-base"
+    },
+    {
+      "id": 11283,
+      "name": "Ultra Classic Low",
+      "slug": "ultra-classic-low"
+    },
+    {
+      "id": 11288,
+      "name": "Electra Glide Ultra Limited Shrine",
+      "slug": "electra-glide-ultra-limited-shrine"
+    },
+    {
+      "id": 11289,
+      "name": "Sportster XL1200 Superlow",
+      "slug": "sportster-xl1200-superlow"
+    },
+    {
+      "id": 11290,
+      "name": "CVO Street Glide Special",
+      "slug": "cvo-street-glide-special"
+    },
+    {
+      "id": 11292,
+      "name": "CVO Electra Glide Ultra Limited",
+      "slug": "cvo-electra-glide-ultra-limited"
+    },
+    {
+      "id": 11293,
+      "name": "Sportster SuperLow",
+      "slug": "sportster-superlow"
+    },
+    {
+      "id": 11296,
+      "name": "Heritage Softail Classic Shrine",
+      "slug": "heritage-softail-classic-shrine"
+    },
+    {
+      "id": 11312,
+      "name": "CVO Road Glide Custom 2",
+      "slug": "cvo-road-glide-custom-2"
+    },
+    {
+      "id": 11315,
+      "name": "CVO Road King 5",
+      "slug": "cvo-road-king-5"
+    },
+    {
+      "id": 11319,
+      "name": "Road King Shrine",
+      "slug": "road-king-shrine"
+    },
+    {
+      "id": 11320,
+      "name": "Electra Glide Ultra Classic Shrine",
+      "slug": "electra-glide-ultra-classic-shrine"
+    },
+    {
+      "id": 11323,
+      "name": "Road Glide Ultra 103",
+      "slug": "road-glide-ultra-103"
+    },
+    {
+      "id": 11324,
+      "name": "Blackline 103",
+      "slug": "blackline-103"
+    },
+    {
+      "id": 11325,
+      "name": "Heritage Softail Classic 103 Shrine",
+      "slug": "heritage-softail-classic-103-shrine"
+    },
+    {
+      "id": 11326,
+      "name": "Road King 103 Shrine",
+      "slug": "road-king-103-shrine"
+    },
+    {
+      "id": 11329,
+      "name": "Road King 103",
+      "slug": "road-king-103"
+    },
+    {
+      "id": 11330,
+      "name": "Nightster",
+      "slug": "nightster"
+    },
+    {
+      "id": 11331,
+      "name": "Sportster 883 Superlow",
+      "slug": "sportster-883-superlow"
+    },
+    {
+      "id": 11332,
+      "name": "Heritage Softail Classic 103",
+      "slug": "heritage-softail-classic-103"
+    },
+    {
+      "id": 11343,
+      "name": "CVO Street Glide 2",
+      "slug": "cvo-street-glide-2"
+    },
+    {
+      "id": 11344,
+      "name": "CVO Softail Convertible 2",
+      "slug": "cvo-softail-convertible-2"
+    },
+    {
+      "id": 11346,
+      "name": "Fat Boy Shrine",
+      "slug": "fat-boy-shrine"
+    },
+    {
+      "id": 11347,
+      "name": "CVO Fat Bob 2",
+      "slug": "cvo-fat-bob-2"
+    },
+    {
+      "id": 11348,
+      "name": "CVO Ultra Classic Electra Glide 5 / CVO Ultra Classic Ltd",
+      "slug": "cvo-ultra-classic-electra-glide-5-cvo-ultra-classic-ltd"
+    },
+    {
+      "id": 11349,
+      "name": "XR1200",
+      "slug": "xr1200"
+    },
+    {
+      "id": 11352,
+      "name": "Road Glide 3",
+      "slug": "road-glide-3"
+    },
+    {
+      "id": 11353,
+      "name": "CVO Softail Springer 3",
+      "slug": "cvo-softail-springer-3"
+    },
+    {
+      "id": 11355,
+      "name": "Fat Bob",
+      "slug": "fat-bob"
+    },
+    {
+      "id": 11359,
+      "name": "Dyna Wide Glide 105th Anniversary",
+      "slug": "dyna-wide-glide-105th-anniversary"
+    },
+    {
+      "id": 11361,
+      "name": "CVO Dyna 2",
+      "slug": "cvo-dyna-2"
+    },
+    {
+      "id": 11362,
+      "name": "CVO Softail Springer 2",
+      "slug": "cvo-softail-springer-2"
+    },
+    {
+      "id": 11363,
+      "name": "CVO Road King 4",
+      "slug": "cvo-road-king-4"
+    },
+    {
+      "id": 11365,
+      "name": "V-Rod w/ABS",
+      "slug": "v-rod-w-abs"
+    },
+    {
+      "id": 11366,
+      "name": "Night Rod w/ABS",
+      "slug": "night-rod-w-abs"
+    },
+    {
+      "id": 11367,
+      "name": "Night Rod Special w/ABS",
+      "slug": "night-rod-special-w-abs"
+    },
+    {
+      "id": 11371,
+      "name": "CVO Softail Springer",
+      "slug": "cvo-softail-springer"
+    },
+    {
+      "id": 11372,
+      "name": "CVO Dyna",
+      "slug": "cvo-dyna"
+    },
+    {
+      "id": 11382,
+      "name": "CVO Road King 3",
+      "slug": "cvo-road-king-3"
+    },
+    {
+      "id": 11388,
+      "name": "Sportster XL883 Low",
+      "slug": "sportster-xl883-low"
+    },
+    {
+      "id": 11389,
+      "name": "CVO V-Rod 2",
+      "slug": "cvo-v-rod-2"
+    },
+    {
+      "id": 11390,
+      "name": "Dyna Super Glide 35th Anniversary",
+      "slug": "dyna-super-glide-35th-anniversary"
+    },
+    {
+      "id": 11391,
+      "name": "CVO Fat Boy 2",
+      "slug": "cvo-fat-boy-2"
+    },
+    {
+      "id": 11392,
+      "name": "CHP",
+      "slug": "chp"
+    },
+    {
+      "id": 11393,
+      "name": "CVO V-Rod",
+      "slug": "cvo-v-rod"
+    },
+    {
+      "id": 11394,
+      "name": "Dyna Super Glide Sport",
+      "slug": "dyna-super-glide-sport"
+    },
+    {
+      "id": 11395,
+      "name": "CVO Fat Boy",
+      "slug": "cvo-fat-boy"
+    },
+    {
+      "id": 11397,
+      "name": "Fat Boy Anniversary",
+      "slug": "fat-boy-anniversary"
+    },
+    {
+      "id": 11400,
+      "name": "CVO Electra Glide",
+      "slug": "cvo-electra-glide"
+    },
+    {
+      "id": 11401,
+      "name": "Electra Glide Classic Shrine",
+      "slug": "electra-glide-classic-shrine"
+    },
+    {
+      "id": 11406,
+      "name": "CVO Softail Deuce 2",
+      "slug": "cvo-softail-deuce-2"
+    },
+    {
+      "id": 11407,
+      "name": "Dyna Super Glide Police",
+      "slug": "dyna-super-glide-police"
+    },
+    {
+      "id": 11410,
+      "name": "Sportster 883 Hugger",
+      "slug": "sportster-883-hugger"
+    },
+    {
+      "id": 11411,
+      "name": "XL883R",
+      "slug": "xl883r"
+    },
+    {
+      "id": 11412,
+      "name": "Sportster 1200 Sport",
+      "slug": "sportster-1200-sport"
+    },
+    {
+      "id": 11413,
+      "name": "Dyna Super Glide T-Sport",
+      "slug": "dyna-super-glide-t-sport"
+    },
+    {
+      "id": 11414,
+      "name": "V-Rod 100th Anniversary / V-Rod",
+      "slug": "v-rod-100th-anniversary-v-rod"
+    },
+    {
+      "id": 11415,
+      "name": "Dyna Low Rider",
+      "slug": "dyna-low-rider"
+    },
+    {
+      "id": 11416,
+      "name": "Heritage Springer",
+      "slug": "heritage-springer"
+    },
+    {
+      "id": 11417,
+      "name": "CVO Softail Deuce",
+      "slug": "cvo-softail-deuce"
+    },
+    {
+      "id": 11418,
+      "name": "CVO Road King 2",
+      "slug": "cvo-road-king-2"
+    },
+    {
+      "id": 11420,
+      "name": "CVO Dyna Wide Glide 3",
+      "slug": "cvo-dyna-wide-glide-3"
+    },
+    {
+      "id": 11421,
+      "name": "CVO Dyna Wide Glide 2",
+      "slug": "cvo-dyna-wide-glide-2"
+    },
+    {
+      "id": 11422,
+      "name": "CVO Road Glide 2",
+      "slug": "cvo-road-glide-2"
+    },
+    {
+      "id": 11423,
+      "name": "Dyna Convertible",
+      "slug": "dyna-convertible"
+    },
+    {
+      "id": 11424,
+      "name": "CVO Road Glide",
+      "slug": "cvo-road-glide"
+    },
+    {
+      "id": 11425,
+      "name": "CVO Super Glide 4",
+      "slug": "cvo-super-glide-4"
+    },
+    {
+      "id": 11426,
+      "name": "MT500",
+      "slug": "mt500"
+    },
+    {
+      "id": 11523,
+      "name": "FXR2",
+      "slug": "fxr2"
+    },
+    {
+      "id": 11524,
+      "name": "FXR3",
+      "slug": "fxr3"
+    },
+    {
+      "id": 11526,
+      "name": "Military",
+      "slug": "military"
+    },
+    {
+      "id": 11530,
+      "name": "FLHTCUI w/Sidecar",
+      "slug": "flhtcui-w-sidecar"
+    },
+    {
+      "id": 11531,
+      "name": "FLHPI",
+      "slug": "flhpi"
+    },
+    {
+      "id": 11532,
+      "name": "FLHP",
+      "slug": "flhp"
+    },
+    {
+      "id": 11533,
+      "name": "FLHTCUI w/Shrine",
+      "slug": "flhtcui-w-shrine"
+    },
+    {
+      "id": 11535,
+      "name": "TLE for FLHTC",
+      "slug": "tle-for-flhtc"
+    },
+    {
+      "id": 11536,
+      "name": "TLE Ultra",
+      "slug": "tle-ultra"
+    },
+    {
+      "id": 11537,
+      "name": "TLE for FLHT",
+      "slug": "tle-for-flht"
+    },
+    {
+      "id": 11538,
+      "name": "TLE for FLHR",
+      "slug": "tle-for-flhr"
+    },
+    {
+      "id": 11539,
+      "name": "TLE for FLHRCI",
+      "slug": "tle-for-flhrci"
+    },
+    {
+      "id": 11540,
+      "name": "FLSTC / Heritage Softail Classic",
+      "slug": "flstc-heritage-softail-classic"
+    },
+    {
+      "id": 11541,
+      "name": "FXSTC",
+      "slug": "fxstc"
+    },
+    {
+      "id": 11542,
+      "name": "FXSTS / Springer Softail",
+      "slug": "fxsts-springer-softail"
+    },
+    {
+      "id": 11543,
+      "name": "FLSTF / Fat Boy",
+      "slug": "flstf-fat-boy"
+    },
+    {
+      "id": 11545,
+      "name": "FLSTN",
+      "slug": "flstn"
+    },
+    {
+      "id": 11549,
+      "name": "FXSTB / Night Train",
+      "slug": "fxstb-night-train"
+    },
+    {
+      "id": 11555,
+      "name": "XL1200C/XL1200C Anniversary",
+      "slug": "xl1200c-xl1200c-anniversary"
+    },
+    {
+      "id": 11556,
+      "name": "XL1200S",
+      "slug": "xl1200s"
+    },
+    {
+      "id": 11558,
+      "name": "FLHTP W / Windshield (Police)",
+      "slug": "flhtp-w-windshield-police"
+    },
+    {
+      "id": 11559,
+      "name": "Electra Glide",
+      "slug": "electra-glide"
+    },
+    {
+      "id": 11560,
+      "name": "FLHTC w/Fairing (Police)",
+      "slug": "flhtc-w-fairing-police"
+    },
+    {
+      "id": 11561,
+      "name": "FLHTC w/Shrine",
+      "slug": "flhtc-w-shrine"
+    },
+    {
+      "id": 11563,
+      "name": "FLTC Ultra",
+      "slug": "fltc-ultra"
+    },
+    {
+      "id": 11564,
+      "name": "FLHTC Ultra",
+      "slug": "flhtc-ultra"
+    },
+    {
+      "id": 11565,
+      "name": "FLHTC Ultra w/Sidecar",
+      "slug": "flhtc-ultra-w-sidecar"
+    },
+    {
+      "id": 11566,
+      "name": "FLHTC Ultra w/Shrine",
+      "slug": "flhtc-ultra-w-shrine"
+    },
+    {
+      "id": 11567,
+      "name": "FLHTCUI",
+      "slug": "flhtcui"
+    },
+    {
+      "id": 11568,
+      "name": "FLHTCUI / FLHTCUI Anniversary",
+      "slug": "flhtcui-flhtcui-anniversary"
+    },
+    {
+      "id": 11569,
+      "name": "FLHR",
+      "slug": "flhr"
+    },
+    {
+      "id": 11570,
+      "name": "FLHTCI",
+      "slug": "flhtci"
+    },
+    {
+      "id": 11571,
+      "name": "FLHTCI / FLHTCI Anniversary",
+      "slug": "flhtci-flhtci-anniversary"
+    },
+    {
+      "id": 11572,
+      "name": "FLHTCUI w/Sidecar / FLHTCUI w/Sidecar Anniversary",
+      "slug": "flhtcui-w-sidecar-flhtcui-w-sidecar-anniversary"
+    },
+    {
+      "id": 11573,
+      "name": "FLTR / Road Glide",
+      "slug": "fltr-road-glide"
+    },
+    {
+      "id": 11575,
+      "name": "FLHRCI",
+      "slug": "flhrci"
+    },
+    {
+      "id": 11577,
+      "name": "FLTRI/FLTRI Anniversary",
+      "slug": "fltri-fltri-anniversary"
+    },
+    {
+      "id": 11578,
+      "name": "FXDL / Dyna Low Rider",
+      "slug": "fxdl-dyna-low-rider"
+    },
+    {
+      "id": 11579,
+      "name": "FXDWG",
+      "slug": "fxdwg"
+    },
+    {
+      "id": 11580,
+      "name": "FXDWG/FXDWG Anniversary",
+      "slug": "fxdwg-fxdwg-anniversary"
+    },
+    {
+      "id": 11581,
+      "name": "FXDS Conv",
+      "slug": "fxds-conv"
+    },
+    {
+      "id": 11582,
+      "name": "FXD",
+      "slug": "fxd"
+    },
+    {
+      "id": 11583,
+      "name": "FXDX",
+      "slug": "fxdx"
+    },
+    {
+      "id": 11584,
+      "name": "FXRP Sidecar Alone (also called RLE)",
+      "slug": "fxrp-sidecar-alone-also-called-rle"
+    },
+    {
+      "id": 11585,
+      "name": "FXSTSB",
+      "slug": "fxstsb"
+    },
+    {
+      "id": 11586,
+      "name": "XL 883 / Sportster 883",
+      "slug": "xl-883-sportster-883"
+    },
+    {
+      "id": 11587,
+      "name": "XL 1200",
+      "slug": "xl-1200"
+    },
+    {
+      "id": 12306,
+      "name": "Harley Corp.",
+      "slug": "harley-corp"
+    },
+    {
+      "id": 12592,
+      "name": "XL883L / SUPERLOW",
+      "slug": "xl883l-superlow"
+    },
+    {
+      "id": 12593,
+      "name": "Iron 883",
+      "slug": "iron-883"
+    },
+    {
+      "id": 12594,
+      "name": "XL1200C/SPORSTER 1200 CUSTOM",
+      "slug": "xl1200c-sporster-1200-custom"
+    },
+    {
+      "id": 12595,
+      "name": "XL1200CP / SPORSTER 1200 CUSTOM",
+      "slug": "xl1200cp-sporster-1200-custom"
+    },
+    {
+      "id": 12596,
+      "name": "XL1200X / FORTY-EIGHT",
+      "slug": "xl1200x-forty-eight"
+    },
+    {
+      "id": 12597,
+      "name": "XL1200V / SEVENTY-TWO",
+      "slug": "xl1200v-seventy-two"
+    },
+    {
+      "id": 12598,
+      "name": "XL1200T / SUPERLOW 1200T",
+      "slug": "xl1200t-superlow-1200t"
+    },
+    {
+      "id": 12599,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 12600,
+      "name": "FLD103 / Switchback",
+      "slug": "fld103-switchback"
+    },
+    {
+      "id": 12601,
+      "name": "FXDL103 / Low Rider",
+      "slug": "fxdl103-low-rider"
+    },
+    {
+      "id": 12602,
+      "name": "FXDLS / Low Rider S",
+      "slug": "fxdls-low-rider-s"
+    },
+    {
+      "id": 12603,
+      "name": "Dyna Street Bob",
+      "slug": "dyna-street-bob"
+    },
+    {
+      "id": 12604,
+      "name": "FXDBP103 / Dyna Street Bob",
+      "slug": "fxdbp103-dyna-street-bob"
+    },
+    {
+      "id": 12605,
+      "name": "FXDF103 / Fat Bob",
+      "slug": "fxdf103-fat-bob"
+    },
+    {
+      "id": 12606,
+      "name": "Wide Glide",
+      "slug": "wide-glide"
+    },
+    {
+      "id": 12607,
+      "name": "VRSCDX / NIGHT ROD SPECIAL",
+      "slug": "vrscdx-night-rod-special"
+    },
+    {
+      "id": 12608,
+      "name": "VRSCF / V-ROD MUSCLE",
+      "slug": "vrscf-v-rod-muscle"
+    },
+    {
+      "id": 12609,
+      "name": "FLS103 / Softail Slim",
+      "slug": "fls103-softail-slim"
+    },
+    {
+      "id": 12610,
+      "name": "FLSS / Softail Slim S",
+      "slug": "flss-softail-slim-s"
+    },
+    {
+      "id": 12611,
+      "name": "FLSTC103 / Heritage Softail Classic",
+      "slug": "flstc103-heritage-softail-classic"
+    },
+    {
+      "id": 12612,
+      "name": "FLSTF103 / Fat Boy",
+      "slug": "flstf103-fat-boy"
+    },
+    {
+      "id": 12613,
+      "name": "FLSTFB103 / Fat Boy Lo",
+      "slug": "flstfb103-fat-boy-lo"
+    },
+    {
+      "id": 12616,
+      "name": "FLSTN103 / Softail Deluxe",
+      "slug": "flstn103-softail-deluxe"
+    },
+    {
+      "id": 12617,
+      "name": "FXSB103 / BREAKOUT",
+      "slug": "fxsb103-breakout"
+    },
+    {
+      "id": 12619,
+      "name": "FLHP / Police Road King",
+      "slug": "flhp-police-road-king"
+    },
+    {
+      "id": 12621,
+      "name": "FLHR / Road King",
+      "slug": "flhr-road-king"
+    },
+    {
+      "id": 12624,
+      "name": "FLHTK / Ultra Limited",
+      "slug": "flhtk-ultra-limited"
+    },
+    {
+      "id": 12625,
+      "name": "FLHTKL / Ultra Limited Low",
+      "slug": "flhtkl-ultra-limited-low"
+    },
+    {
+      "id": 12626,
+      "name": "FLHTK SHRINE / Ultra Limited Shrine",
+      "slug": "flhtk-shrine-ultra-limited-shrine"
+    },
+    {
+      "id": 12627,
+      "name": "Police Electra Glide",
+      "slug": "police-electra-glide"
+    },
+    {
+      "id": 12628,
+      "name": "FLHX / Street Glide",
+      "slug": "flhx-street-glide"
+    },
+    {
+      "id": 12629,
+      "name": "FLHXS / Street Glide Special",
+      "slug": "flhxs-street-glide-special"
+    },
+    {
+      "id": 12630,
+      "name": "FLTRX / Road Glide",
+      "slug": "fltrx-road-glide"
+    },
+    {
+      "id": 12632,
+      "name": "FLTRU / Road Glide Ultra",
+      "slug": "fltru-road-glide-ultra"
+    },
+    {
+      "id": 12633,
+      "name": "FLHTCUTG / Tri Glide Ultra",
+      "slug": "flhtcutg-tri-glide-ultra"
+    },
+    {
+      "id": 12634,
+      "name": "FLRT / Freewheeler",
+      "slug": "flrt-freewheeler"
+    },
+    {
+      "id": 12635,
+      "name": "CVO Limited",
+      "slug": "cvo-limited"
+    },
+    {
+      "id": 12637,
+      "name": "FLTRUSE / CVO Road Glide Ultra",
+      "slug": "fltruse-cvo-road-glide-ultra"
+    },
+    {
+      "id": 12638,
+      "name": "CVO Pro Street Breakout",
+      "slug": "cvo-pro-street-breakout"
+    },
+    {
+      "id": 12639,
+      "name": "FLHXSE / CVO Street Glide",
+      "slug": "flhxse-cvo-street-glide"
+    },
+    {
+      "id": 12640,
+      "name": "Street 500",
+      "slug": "street-500"
+    },
+    {
+      "id": 12641,
+      "name": "Street 750",
+      "slug": "street-750"
+    },
+    {
+      "id": 12646,
+      "name": "FLSTFBS / Fat Boy S",
+      "slug": "flstfbs-fat-boy-s"
+    },
+    {
+      "id": 12836,
+      "name": "FLHPEI",
+      "slug": "flhpei"
+    },
+    {
+      "id": 12838,
+      "name": "FLHRI / Road King",
+      "slug": "flhri-road-king"
+    },
+    {
+      "id": 13182,
+      "name": "FXSTD / Softail Deuce",
+      "slug": "fxstd-softail-deuce"
+    },
+    {
+      "id": 13365,
+      "name": "FLHTCUTG / Tri Glide Ultra Classic",
+      "slug": "flhtcutg-tri-glide-ultra-classic"
+    },
+    {
+      "id": 13366,
+      "name": "FXDFSE / Fat Bob",
+      "slug": "fxdfse-fat-bob"
+    },
+    {
+      "id": 15792,
+      "name": "FLHRXS / Road King Special",
+      "slug": "flhrxs-road-king-special"
+    },
+    {
+      "id": 15793,
+      "name": "XG750A / Street Rod",
+      "slug": "xg750a-street-rod"
+    },
+    {
+      "id": 15906,
+      "name": "FXLR",
+      "slug": "fxlr"
+    },
+    {
+      "id": 15907,
+      "name": "FXRP",
+      "slug": "fxrp"
+    },
+    {
+      "id": 15908,
+      "name": "TLE",
+      "slug": "tle"
+    },
+    {
+      "id": 15909,
+      "name": "RLE",
+      "slug": "rle"
+    },
+    {
+      "id": 15910,
+      "name": "FXRS",
+      "slug": "fxrs"
+    },
+    {
+      "id": 15911,
+      "name": "FLTC",
+      "slug": "fltc"
+    },
+    {
+      "id": 15912,
+      "name": "FXRT",
+      "slug": "fxrt"
+    },
+    {
+      "id": 15913,
+      "name": "FXRC",
+      "slug": "fxrc"
+    },
+    {
+      "id": 15914,
+      "name": "XLH-1100",
+      "slug": "xlh-1100"
+    },
+    {
+      "id": 15916,
+      "name": "XLH 883",
+      "slug": "xlh-883"
+    },
+    {
+      "id": 15917,
+      "name": "FXST",
+      "slug": "fxst"
+    },
+    {
+      "id": 15918,
+      "name": "FXWG",
+      "slug": "fxwg"
+    },
+    {
+      "id": 15919,
+      "name": "FXRD",
+      "slug": "fxrd"
+    },
+    {
+      "id": 15940,
+      "name": "FXEF",
+      "slug": "fxef"
+    },
+    {
+      "id": 15941,
+      "name": "FXSB",
+      "slug": "fxsb"
+    },
+    {
+      "id": 15942,
+      "name": "XLH",
+      "slug": "xlh"
+    },
+    {
+      "id": 15944,
+      "name": "XLX",
+      "slug": "xlx"
+    },
+    {
+      "id": 15945,
+      "name": "FLH",
+      "slug": "flh"
+    },
+    {
+      "id": 15947,
+      "name": "FLHX",
+      "slug": "flhx"
+    },
+    {
+      "id": 20323,
+      "name": "1200 Custom",
+      "slug": "1200-custom"
+    },
+    {
+      "id": 20325,
+      "name": "FLHCS ANV / 115th Anniversary Heritage Classic 114",
+      "slug": "flhcs-anv-115th-anniversary-heritage-classic-114"
+    },
+    {
+      "id": 20326,
+      "name": "FLFBS ANV / 115th Anniversary Fat Boy 114",
+      "slug": "flfbs-anv-115th-anniversary-fat-boy-114"
+    },
+    {
+      "id": 20327,
+      "name": "FLFBS ANX / 115th Anniversary Fat Boy 114",
+      "slug": "flfbs-anx-115th-anniversary-fat-boy-114"
+    },
+    {
+      "id": 20328,
+      "name": "FXBRS ANX / 115th Anniversary Breakout 114",
+      "slug": "fxbrs-anx-115th-anniversary-breakout-114"
+    },
+    {
+      "id": 20335,
+      "name": "FLHC / Heritage Classic",
+      "slug": "flhc-heritage-classic"
+    },
+    {
+      "id": 20336,
+      "name": "Heritage Classic 114",
+      "slug": "heritage-classic-114"
+    },
+    {
+      "id": 20338,
+      "name": "Fat Boy 114",
+      "slug": "fat-boy-114"
+    },
+    {
+      "id": 20339,
+      "name": "Deluxe",
+      "slug": "deluxe"
+    },
+    {
+      "id": 20340,
+      "name": "FLSL / Softail Slim",
+      "slug": "flsl-softail-slim"
+    },
+    {
+      "id": 20342,
+      "name": "FXBR / Breakout",
+      "slug": "fxbr-breakout"
+    },
+    {
+      "id": 20343,
+      "name": "Breakout 114",
+      "slug": "breakout-114"
+    },
+    {
+      "id": 20344,
+      "name": "FXBB / Street Bob",
+      "slug": "fxbb-street-bob"
+    },
+    {
+      "id": 20345,
+      "name": "FXFB / Fat Bob",
+      "slug": "fxfb-fat-bob"
+    },
+    {
+      "id": 20346,
+      "name": "Fat Bob 114",
+      "slug": "fat-bob-114"
+    },
+    {
+      "id": 20347,
+      "name": "FXLR / Low Rider",
+      "slug": "fxlr-low-rider"
+    },
+    {
+      "id": 20352,
+      "name": "FLHTK ANV / 115th Anniversary Ultra Limited",
+      "slug": "flhtk-anv-115th-anniversary-ultra-limited"
+    },
+    {
+      "id": 20353,
+      "name": "FLHTK SHRINE / Ultra Limited Special Edition",
+      "slug": "flhtk-shrine-ultra-limited-special-edition"
+    },
+    {
+      "id": 20356,
+      "name": "FLHTCUTG ANV / 115th Anniversary Tri Glide Ultra",
+      "slug": "flhtcutg-anv-115th-anniversary-tri-glide-ultra"
+    },
+    {
+      "id": 20357,
+      "name": "FLHTKSE ANV / 115th Anniversary CVO Limited",
+      "slug": "flhtkse-anv-115th-anniversary-cvo-limited"
+    },
+    {
+      "id": 20358,
+      "name": "FLTRXSE / CVO Road Glide",
+      "slug": "fltrxse-cvo-road-glide"
+    },
+    {
+      "id": 21963,
+      "name": "Sport Glide",
+      "slug": "sport-glide"
+    },
+    {
+      "id": 24760,
+      "name": "Iron 1200",
+      "slug": "iron-1200"
+    },
+    {
+      "id": 24761,
+      "name": "Forty-Eight Special",
+      "slug": "forty-eight-special"
+    },
+    {
+      "id": 25098,
+      "name": "FXDR 114",
+      "slug": "fxdr-114"
+    },
+    {
+      "id": 26823,
+      "name": "FLHS",
+      "slug": "flhs"
+    },
+    {
+      "id": 26824,
+      "name": "FLTCUI",
+      "slug": "fltcui"
+    },
+    {
+      "id": 26825,
+      "name": "FXDC",
+      "slug": "fxdc"
+    },
+    {
+      "id": 27261,
+      "name": "FXST / Softail Standard",
+      "slug": "fxst-softail-standard"
+    },
+    {
+      "id": 27262,
+      "name": "FXLRS / Low Rider S",
+      "slug": "fxlrs-low-rider-s"
+    },
+    {
+      "id": 27273,
+      "name": "FLTRK / Road Glide Limited",
+      "slug": "fltrk-road-glide-limited"
+    },
+    {
+      "id": 27699,
+      "name": "FLT",
+      "slug": "flt"
+    },
+    {
+      "id": 27700,
+      "name": "FXE",
+      "slug": "fxe"
+    },
+    {
+      "id": 27701,
+      "name": "FXS",
+      "slug": "fxs"
+    },
+    {
+      "id": 27702,
+      "name": "FXB",
+      "slug": "fxb"
+    },
+    {
+      "id": 27703,
+      "name": "FXDG",
+      "slug": "fxdg"
+    },
+    {
+      "id": 27704,
+      "name": "FXRDG",
+      "slug": "fxrdg"
+    },
+    {
+      "id": 27705,
+      "name": "FLSTSI / Heritage Springer",
+      "slug": "flstsi-heritage-springer"
+    },
+    {
+      "id": 27709,
+      "name": "FLSTCI / Heritage Softail Classic",
+      "slug": "flstci-heritage-softail-classic"
+    },
+    {
+      "id": 27710,
+      "name": "Springer Softail",
+      "slug": "springer-softail"
+    },
+    {
+      "id": 27711,
+      "name": "FLSTFI / Fat Boy",
+      "slug": "flstfi-fat-boy"
+    },
+    {
+      "id": 27712,
+      "name": "FLSTS / Heritage Springer",
+      "slug": "flsts-heritage-springer"
+    },
+    {
+      "id": 27714,
+      "name": "FXDB / Dyna Glide",
+      "slug": "fxdb-dyna-glide"
+    },
+    {
+      "id": 27715,
+      "name": "FXDBI / Dyna Street Bob",
+      "slug": "fxdbi-dyna-street-bob"
+    },
+    {
+      "id": 27717,
+      "name": "XR1000",
+      "slug": "xr1000"
+    },
+    {
+      "id": 27729,
+      "name": "FLHRC / Road King Classic",
+      "slug": "flhrc-road-king-classic"
+    },
+    {
+      "id": 28265,
+      "name": "MuscleRod",
+      "slug": "musclerod"
+    },
+    {
+      "id": 28288,
+      "name": "LowRider",
+      "slug": "lowrider"
+    },
+    {
+      "id": 28289,
+      "name": "Sportster",
+      "slug": "sportster"
+    },
+    {
+      "id": 28290,
+      "name": "Dyna",
+      "slug": "dyna"
+    },
+    {
+      "id": 28291,
+      "name": "SoftTail",
+      "slug": "softtail"
+    },
+    {
+      "id": 28292,
+      "name": "Road King",
+      "slug": "road-king"
+    },
+    {
+      "id": 28293,
+      "name": "SuperLow",
+      "slug": "superlow"
+    },
+    {
+      "id": 28326,
+      "name": "Street Glide Special",
+      "slug": "street-glide-special"
+    },
+    {
+      "id": 28728,
+      "name": "Pan America",
+      "slug": "pan-america"
+    },
+    {
+      "id": 28972,
+      "name": "Revival",
+      "slug": "revival"
+    },
+    {
+      "id": 29034,
+      "name": "Sportster",
+      "slug": "sportster"
+    },
+    {
+      "id": 29172,
+      "name": "Street Bob 114",
+      "slug": "street-bob-114"
+    },
+    {
+      "id": 29287,
+      "name": "CVO Tri Glide",
+      "slug": "cvo-tri-glide"
+    },
+    {
+      "id": 29634,
+      "name": "FXLRST / Low Rider ST",
+      "slug": "fxlrst-low-rider-st"
+    },
+    {
+      "id": 29635,
+      "name": "FLHXST / Street Glide ST",
+      "slug": "flhxst-street-glide-st"
+    },
+    {
+      "id": 29636,
+      "name": "FLTRXST / Road Glide ST",
+      "slug": "fltrxst-road-glide-st"
+    },
+    {
+      "id": 29637,
+      "name": "CVO Road Glide Limited",
+      "slug": "cvo-road-glide-limited"
+    },
+    {
+      "id": 30615,
+      "name": "Low Rider EL Diablo",
+      "slug": "low-rider-el-diablo"
+    },
+    {
+      "id": 31380,
+      "name": "Harley-Davidson X350RA",
+      "slug": "harley-davidson-x350ra"
+    },
+    {
+      "id": 32288,
+      "name": "FLST / Heritage Softail",
+      "slug": "flst-heritage-softail"
+    },
+    {
+      "id": 32293,
+      "name": "VRXSE",
+      "slug": "vrxse"
+    },
+    {
+      "id": 33178,
+      "name": "X350RA",
+      "slug": "x350ra"
+    },
+    {
+      "id": 33539,
+      "name": "FLTRT / Road Glide",
+      "slug": "fltrt-road-glide"
+    },
+    {
+      "id": 33559,
+      "name": "Police Road Glide",
+      "slug": "police-road-glide"
+    },
+    {
+      "id": 33766,
+      "name": "Hydra-Glide Revival",
+      "slug": "hydra-glide-revival"
+    },
+    {
+      "id": 35424,
+      "name": "Low Rider",
+      "slug": "low-rider"
+    },
+    {
+      "id": 36065,
+      "name": "Ultra Limited",
+      "slug": "ultra-limited"
+    },
+    {
+      "id": 36067,
+      "name": "Road Glide",
+      "slug": "road-glide"
+    },
+    {
+      "id": 36544,
+      "name": "Street Glide Ultra",
+      "slug": "street-glide-ultra"
+    },
+    {
+      "id": 36545,
+      "name": "Road King Special",
+      "slug": "road-king-special"
+    },
+    {
+      "id": 36546,
+      "name": "CVO Road Glide ST",
+      "slug": "cvo-road-glide-st"
+    },
+    {
+      "id": 36547,
+      "name": "CVO Road Glide RR",
+      "slug": "cvo-road-glide-rr"
+    },
+    {
+      "id": 36548,
+      "name": "Low Rider S",
+      "slug": "low-rider-s"
+    },
+    {
+      "id": 36549,
+      "name": "Low Rider ST",
+      "slug": "low-rider-st"
+    },
+    {
+      "id": 36550,
+      "name": "Tri Glide Ultra",
+      "slug": "tri-glide-ultra"
+    },
+    {
+      "id": 36551,
+      "name": "Heritage Classic",
+      "slug": "heritage-classic"
+    },
+    {
+      "id": 36552,
+      "name": "Street Bob",
+      "slug": "street-bob"
+    },
+    {
+      "id": 36553,
+      "name": "Nightster Special",
+      "slug": "nightster-special"
+    },
+    {
+      "id": 36554,
+      "name": "Road Glide Limited",
+      "slug": "road-glide-limited"
+    },
+    {
+      "id": 36555,
+      "name": "Pan America Special",
+      "slug": "pan-america-special"
+    },
+    {
+      "id": 36556,
+      "name": "CVO Pan America",
+      "slug": "cvo-pan-america"
+    },
+    {
+      "id": 36557,
+      "name": "Street Glide ST",
+      "slug": "street-glide-st"
+    },
+    {
+      "id": 36558,
+      "name": "Road Glide ST",
+      "slug": "road-glide-st"
+    },
+    {
+      "id": 36559,
+      "name": "Electra Glide Highway King",
+      "slug": "electra-glide-highway-king"
+    },
+    {
+      "id": 36560,
+      "name": "Sportster S",
+      "slug": "sportster-s"
+    },
+    {
+      "id": 36581,
+      "name": "Road King Classic",
+      "slug": "road-king-classic"
+    },
+    {
+      "id": 36611,
+      "name": "V-Rod Destroyer",
+      "slug": "v-rod-destroyer"
+    },
+    {
+      "id": 36662,
+      "name": "Bad Boy",
+      "slug": "bad-boy"
+    },
+    {
+      "id": 36681,
+      "name": "Super Glide",
+      "slug": "super-glide"
+    },
+    {
+      "id": 36682,
+      "name": "Police Pursuit Glide",
+      "slug": "police-pursuit-glide"
+    },
+    {
+      "id": 36683,
+      "name": "Low Glide Custom",
+      "slug": "low-glide-custom"
+    },
+    {
+      "id": 36684,
+      "name": "Disc Glide",
+      "slug": "disc-glide"
+    },
+    {
+      "id": 37406,
+      "name": "Fat Boy",
+      "slug": "fat-boy"
+    },
+    {
+      "id": 37407,
+      "name": "Breakout",
+      "slug": "breakout"
+    },
+    {
+      "id": 38167,
+      "name": "Electra Glide Ultra Classic 103",
+      "slug": "electra-glide-ultra-classic-103"
+    },
+    {
+      "id": 38168,
+      "name": "Deadwood",
+      "slug": "deadwood"
+    },
+    {
+      "id": 38170,
+      "name": "Electra Glide Ultra Classic 103 Shrine",
+      "slug": "electra-glide-ultra-classic-103-shrine"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12079,
+  "name": "MARWAY",
+  "slug": "marway",
+  "logo": "logos/marway.svg",
+  "models": [
+    {
+      "id": 31423,
+      "name": "MARWAY",
+      "slug": "marway"
+    }
+  ]
+}

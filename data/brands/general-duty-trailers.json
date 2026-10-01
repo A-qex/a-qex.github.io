@@ -1,0 +1,38 @@
+{
+  "id": 1922,
+  "name": "GENERAL DUTY TRAILERS",
+  "slug": "general-duty-trailers",
+  "logo": "logos/general-duty-trailers.svg",
+  "models": [
+    {
+      "id": 5451,
+      "name": "Car Hauler",
+      "slug": "car-hauler"
+    },
+    {
+      "id": 5452,
+      "name": "Dump",
+      "slug": "dump"
+    },
+    {
+      "id": 5453,
+      "name": "Equipment Hlr",
+      "slug": "equipment-hlr"
+    },
+    {
+      "id": 5454,
+      "name": "Gooseneck",
+      "slug": "gooseneck"
+    },
+    {
+      "id": 5455,
+      "name": "Landscape",
+      "slug": "landscape"
+    },
+    {
+      "id": 5456,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    }
+  ]
+}

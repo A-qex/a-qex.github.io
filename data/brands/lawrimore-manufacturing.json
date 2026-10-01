@@ -1,0 +1,13 @@
+{
+  "id": 2273,
+  "name": "LAWRIMORE MANUFACTURING",
+  "slug": "lawrimore-manufacturing",
+  "logo": "logos/lawrimore-manufacturing.svg",
+  "models": [
+    {
+      "id": 6085,
+      "name": "Lawrimore Manufacturing",
+      "slug": "lawrimore-manufacturing"
+    }
+  ]
+}

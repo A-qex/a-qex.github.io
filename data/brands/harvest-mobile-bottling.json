@@ -1,0 +1,13 @@
+{
+  "id": 13085,
+  "name": "HARVEST MOBILE BOTTLING",
+  "slug": "harvest-mobile-bottling",
+  "logo": "logos/harvest-mobile-bottling.svg",
+  "models": [
+    {
+      "id": 34715,
+      "name": "HARVEST MOBILE BOTTLING",
+      "slug": "harvest-mobile-bottling"
+    }
+  ]
+}

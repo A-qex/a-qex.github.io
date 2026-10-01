@@ -1,0 +1,23 @@
+{
+  "id": 1624,
+  "name": "GELIMEX JSC",
+  "slug": "gelimex-jsc",
+  "logo": "logos/gelimex-jsc.svg",
+  "models": [
+    {
+      "id": 5044,
+      "name": "Cub",
+      "slug": "cub"
+    },
+    {
+      "id": 5045,
+      "name": "Motorcycle",
+      "slug": "motorcycle"
+    },
+    {
+      "id": 5046,
+      "name": "Scooter",
+      "slug": "scooter"
+    }
+  ]
+}

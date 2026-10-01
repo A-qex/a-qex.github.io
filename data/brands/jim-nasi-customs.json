@@ -1,0 +1,13 @@
+{
+  "id": 1855,
+  "name": "JIM NASI CUSTOMS",
+  "slug": "jim-nasi-customs",
+  "logo": "logos/jim-nasi-customs.svg",
+  "models": [
+    {
+      "id": 5393,
+      "name": "Jim Nasi Customs, Inc.",
+      "slug": "jim-nasi-customs-inc"
+    }
+  ]
+}

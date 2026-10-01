@@ -1,0 +1,13 @@
+{
+  "id": 9454,
+  "name": "FORKS RV",
+  "slug": "forks-rv",
+  "logo": "logos/forks-rv.svg",
+  "models": [
+    {
+      "id": 23717,
+      "name": "Forks RV",
+      "slug": "forks-rv"
+    }
+  ]
+}

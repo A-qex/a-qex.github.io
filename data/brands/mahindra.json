@@ -1,0 +1,28 @@
+{
+  "id": 2146,
+  "name": "MAHINDRA",
+  "slug": "mahindra",
+  "logo": "logos/mahindra.svg",
+  "models": [
+    {
+      "id": 5902,
+      "name": "Mahindra TR40",
+      "slug": "mahindra-tr40"
+    },
+    {
+      "id": 5904,
+      "name": "Mahindra TR20",
+      "slug": "mahindra-tr20"
+    },
+    {
+      "id": 5905,
+      "name": "Mahindra MPV",
+      "slug": "mahindra-mpv"
+    },
+    {
+      "id": 26225,
+      "name": "RBT 2000",
+      "slug": "rbt-2000"
+    }
+  ]
+}

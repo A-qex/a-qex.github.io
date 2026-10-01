@@ -1,0 +1,13 @@
+{
+  "id": 3611,
+  "name": "MAGNUM FIRE AND SAFETY SYSTEMS",
+  "slug": "magnum-fire-and-safety-systems",
+  "logo": "logos/magnum-fire-and-safety-systems.svg",
+  "models": [
+    {
+      "id": 7992,
+      "name": "Magnum Fire and Safety Systems",
+      "slug": "magnum-fire-and-safety-systems"
+    }
+  ]
+}

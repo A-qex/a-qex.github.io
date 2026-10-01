@@ -1,0 +1,18 @@
+{
+  "id": 5115,
+  "name": "LAVERDA",
+  "slug": "laverda",
+  "logo": "logos/laverda.svg",
+  "models": [
+    {
+      "id": 12794,
+      "name": "1000 RGS",
+      "slug": "1000-rgs"
+    },
+    {
+      "id": 12795,
+      "name": "1000 RGA",
+      "slug": "1000-rga"
+    }
+  ]
+}

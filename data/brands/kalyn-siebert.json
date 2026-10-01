@@ -1,0 +1,23 @@
+{
+  "id": 5701,
+  "name": "KALYN SIEBERT",
+  "slug": "kalyn-siebert",
+  "logo": "logos/kalyn-siebert.svg",
+  "models": [
+    {
+      "id": 14920,
+      "name": "Patriot",
+      "slug": "patriot"
+    },
+    {
+      "id": 24177,
+      "name": "Kalyn/Siebert Canada",
+      "slug": "kalyn-siebert-canada"
+    },
+    {
+      "id": 36516,
+      "name": "Kalyn Siebert",
+      "slug": "kalyn-siebert"
+    }
+  ]
+}

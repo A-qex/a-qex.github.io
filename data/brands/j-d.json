@@ -1,0 +1,28 @@
+{
+  "id": 10852,
+  "name": "J&D",
+  "slug": "j-d",
+  "logo": "logos/j-d.svg",
+  "models": [
+    {
+      "id": 3820,
+      "name": "J&D Cycles",
+      "slug": "j-d-cycles"
+    },
+    {
+      "id": 5730,
+      "name": "J&D Hydraulic & Repair Co., Inc.",
+      "slug": "j-d-hydraulic-repair-co-inc"
+    },
+    {
+      "id": 18146,
+      "name": "J&D TRAILERS",
+      "slug": "j-d-trailers"
+    },
+    {
+      "id": 28400,
+      "name": "J&D",
+      "slug": "j-d"
+    }
+  ]
+}

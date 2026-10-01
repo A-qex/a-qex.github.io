@@ -1,0 +1,13 @@
+{
+  "id": 4097,
+  "name": "GILES RV",
+  "slug": "giles-rv",
+  "logo": "logos/giles-rv.svg",
+  "models": [
+    {
+      "id": 8806,
+      "name": "Giles RV, LLC.",
+      "slug": "giles-rv-llc"
+    }
+  ]
+}

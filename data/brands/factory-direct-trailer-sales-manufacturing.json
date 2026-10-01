@@ -1,0 +1,13 @@
+{
+  "id": 5180,
+  "name": "FACTORY DIRECT TRAILER SALES & MANUFACTURING",
+  "slug": "factory-direct-trailer-sales-manufacturing",
+  "logo": "logos/factory-direct-trailer-sales-manufacturing.svg",
+  "models": [
+    {
+      "id": 13044,
+      "name": "Factory Direct Trailer Sales & Manufacturing",
+      "slug": "factory-direct-trailer-sales-manufacturing"
+    }
+  ]
+}

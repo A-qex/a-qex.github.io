@@ -1,0 +1,23 @@
+{
+  "id": 12739,
+  "name": "MAEVING",
+  "slug": "maeving",
+  "logo": "logos/maeving.svg",
+  "models": [
+    {
+      "id": 33545,
+      "name": "RM1",
+      "slug": "rm1"
+    },
+    {
+      "id": 33546,
+      "name": "RM1S",
+      "slug": "rm1s"
+    },
+    {
+      "id": 36902,
+      "name": "RM2",
+      "slug": "rm2"
+    }
+  ]
+}

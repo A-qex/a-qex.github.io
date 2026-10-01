@@ -1,0 +1,13 @@
+{
+  "id": 11159,
+  "name": "GTO TRAILER",
+  "slug": "gto-trailer",
+  "logo": "logos/gto-trailer.svg",
+  "models": [
+    {
+      "id": 29110,
+      "name": "GTO Trailer",
+      "slug": "gto-trailer"
+    }
+  ]
+}

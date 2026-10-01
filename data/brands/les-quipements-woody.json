@@ -1,0 +1,13 @@
+{
+  "id": 12604,
+  "name": "LES ÉQUIPEMENTS WOODY",
+  "slug": "les-quipements-woody",
+  "logo": "logos/les-quipements-woody.svg",
+  "models": [
+    {
+      "id": 33103,
+      "name": "LES ÉQUIPEMENTS WOODY",
+      "slug": "les-quipements-woody"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2247,
+  "name": "LAS VEGAS CLASSIC COACH",
+  "slug": "las-vegas-classic-coach",
+  "logo": "logos/las-vegas-classic-coach.svg",
+  "models": [
+    {
+      "id": 6043,
+      "name": "Las Vegas Classic Coach",
+      "slug": "las-vegas-classic-coach"
+    }
+  ]
+}

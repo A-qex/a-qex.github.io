@@ -1,0 +1,13 @@
+{
+  "id": 7479,
+  "name": "JR WELDING INC",
+  "slug": "jr-welding-inc",
+  "logo": "logos/jr-welding-inc.svg",
+  "models": [
+    {
+      "id": 20311,
+      "name": "JR Welding Inc Trailer",
+      "slug": "jr-welding-inc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 7865,
+  "name": "HYDRA-TENSION INC",
+  "slug": "hydra-tension-inc",
+  "logo": "logos/hydra-tension-inc.svg",
+  "models": [
+    {
+      "id": 21069,
+      "name": "Utility Material Trailer",
+      "slug": "utility-material-trailer"
+    },
+    {
+      "id": 21070,
+      "name": "Poler Trailer",
+      "slug": "poler-trailer"
+    },
+    {
+      "id": 21071,
+      "name": "Conductor Transport Trailer",
+      "slug": "conductor-transport-trailer"
+    },
+    {
+      "id": 21072,
+      "name": "Single Drum Puller",
+      "slug": "single-drum-puller"
+    },
+    {
+      "id": 21073,
+      "name": "Multi Drum Puller",
+      "slug": "multi-drum-puller"
+    },
+    {
+      "id": 21074,
+      "name": "Single Bull Wheel Tensioner",
+      "slug": "single-bull-wheel-tensioner"
+    },
+    {
+      "id": 21075,
+      "name": "Multi Bull Wheel Tensioner",
+      "slug": "multi-bull-wheel-tensioner"
+    },
+    {
+      "id": 21076,
+      "name": "Single Bull Wheel Puller",
+      "slug": "single-bull-wheel-puller"
+    },
+    {
+      "id": 21077,
+      "name": "Multi Bull Wheel  Puller Tensioner",
+      "slug": "multi-bull-wheel-puller-tensioner"
+    }
+  ]
+}

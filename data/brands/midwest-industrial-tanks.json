@@ -1,0 +1,13 @@
+{
+  "id": 1178,
+  "name": "MIDWEST INDUSTRIAL TANKS",
+  "slug": "midwest-industrial-tanks",
+  "logo": "logos/midwest-industrial-tanks.svg",
+  "models": [
+    {
+      "id": 4486,
+      "name": "Midwest Industrial Tanks",
+      "slug": "midwest-industrial-tanks"
+    }
+  ]
+}

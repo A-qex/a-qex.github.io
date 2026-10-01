@@ -1,0 +1,18 @@
+{
+  "id": 8163,
+  "name": "MAISONS SRM BLONDEAU HOMES INC",
+  "slug": "maisons-srm-blondeau-homes-inc",
+  "logo": "logos/maisons-srm-blondeau-homes-inc.svg",
+  "models": [
+    {
+      "id": 21805,
+      "name": "Bay Front",
+      "slug": "bay-front"
+    },
+    {
+      "id": 21806,
+      "name": "Formed Front",
+      "slug": "formed-front"
+    }
+  ]
+}

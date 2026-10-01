@@ -1,0 +1,18 @@
+{
+  "id": 4853,
+  "name": "LIFETRIKE",
+  "slug": "lifetrike",
+  "logo": "logos/lifetrike.svg",
+  "models": [
+    {
+      "id": 10968,
+      "name": "LT-29",
+      "slug": "lt-29"
+    },
+    {
+      "id": 10969,
+      "name": "LT-29 HO",
+      "slug": "lt-29-ho"
+    }
+  ]
+}

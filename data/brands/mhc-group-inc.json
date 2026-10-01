@@ -1,0 +1,13 @@
+{
+  "id": 7766,
+  "name": "MHC GROUP INC",
+  "slug": "mhc-group-inc",
+  "logo": "logos/mhc-group-inc.svg",
+  "models": [
+    {
+      "id": 20826,
+      "name": "MHC Group Inc Trailer",
+      "slug": "mhc-group-inc-trailer"
+    }
+  ]
+}

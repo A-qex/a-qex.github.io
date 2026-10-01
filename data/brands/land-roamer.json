@@ -1,0 +1,13 @@
+{
+  "id": 13470,
+  "name": "LAND ROAMER",
+  "slug": "land-roamer",
+  "logo": "logos/land-roamer.svg",
+  "models": [
+    {
+      "id": 2832,
+      "name": "Land Roamer",
+      "slug": "land-roamer"
+    }
+  ]
+}

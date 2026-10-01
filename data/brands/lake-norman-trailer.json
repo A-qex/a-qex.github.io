@@ -1,0 +1,13 @@
+{
+  "id": 2055,
+  "name": "LAKE NORMAN TRAILER",
+  "slug": "lake-norman-trailer",
+  "logo": "logos/lake-norman-trailer.svg",
+  "models": [
+    {
+      "id": 5806,
+      "name": "Lake Norman Trailer",
+      "slug": "lake-norman-trailer"
+    }
+  ]
+}

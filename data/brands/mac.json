@@ -1,0 +1,1688 @@
+{
+  "id": 2552,
+  "name": "MAC",
+  "slug": "mac",
+  "logo": "logos/mac.svg",
+  "models": [
+    {
+      "id": 1726,
+      "name": "Brighton Comet",
+      "slug": "brighton-comet"
+    },
+    {
+      "id": 2028,
+      "name": "CHU (Pinnacle)",
+      "slug": "chu-pinnacle"
+    },
+    {
+      "id": 2029,
+      "name": "CXU (Pinnacle)",
+      "slug": "cxu-pinnacle"
+    },
+    {
+      "id": 2030,
+      "name": "GU (Granite)",
+      "slug": "gu-granite"
+    },
+    {
+      "id": 2031,
+      "name": "LEU (TerraPro)",
+      "slug": "leu-terrapro"
+    },
+    {
+      "id": 2032,
+      "name": "MRU (TerraPro)",
+      "slug": "mru-terrapro"
+    },
+    {
+      "id": 2033,
+      "name": "TD (Titan)",
+      "slug": "td-titan"
+    },
+    {
+      "id": 2034,
+      "name": "LR",
+      "slug": "lr"
+    },
+    {
+      "id": 3982,
+      "name": "Bike",
+      "slug": "bike"
+    },
+    {
+      "id": 4044,
+      "name": "DYMAC International",
+      "slug": "dymac-international"
+    },
+    {
+      "id": 4045,
+      "name": "Heavy Duty Type",
+      "slug": "heavy-duty-type"
+    },
+    {
+      "id": 4347,
+      "name": "Flynn's Welding & Machine Shop",
+      "slug": "flynn-s-welding-machine-shop"
+    },
+    {
+      "id": 4389,
+      "name": "Elk River Machine",
+      "slug": "elk-river-machine"
+    },
+    {
+      "id": 4477,
+      "name": "Arnold Machine",
+      "slug": "arnold-machine"
+    },
+    {
+      "id": 4582,
+      "name": "E.K. Machine CO. INC.",
+      "slug": "e-k-machine-co-inc"
+    },
+    {
+      "id": 4587,
+      "name": "Eagle Welding & Machine",
+      "slug": "eagle-welding-machine"
+    },
+    {
+      "id": 4868,
+      "name": "2P",
+      "slug": "2p"
+    },
+    {
+      "id": 4869,
+      "name": "4PS",
+      "slug": "4ps"
+    },
+    {
+      "id": 4870,
+      "name": "4PL",
+      "slug": "4pl"
+    },
+    {
+      "id": 4871,
+      "name": "6PS",
+      "slug": "6ps"
+    },
+    {
+      "id": 4873,
+      "name": "6PL",
+      "slug": "6pl"
+    },
+    {
+      "id": 4874,
+      "name": "8P",
+      "slug": "8p"
+    },
+    {
+      "id": 4876,
+      "name": "Viper 4x4",
+      "slug": "viper-4x4"
+    },
+    {
+      "id": 4884,
+      "name": "2P AAS",
+      "slug": "2p-aas"
+    },
+    {
+      "id": 4885,
+      "name": "4PS AAS",
+      "slug": "4ps-aas"
+    },
+    {
+      "id": 4886,
+      "name": "4PL AAS",
+      "slug": "4pl-aas"
+    },
+    {
+      "id": 4887,
+      "name": "6PS AAS",
+      "slug": "6ps-aas"
+    },
+    {
+      "id": 4888,
+      "name": "6PL AAS",
+      "slug": "6pl-aas"
+    },
+    {
+      "id": 4996,
+      "name": "DM Machine",
+      "slug": "dm-machine"
+    },
+    {
+      "id": 5172,
+      "name": "Centralia Machine & Fab",
+      "slug": "centralia-machine-fab"
+    },
+    {
+      "id": 5472,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    },
+    {
+      "id": 5501,
+      "name": "Jomar Machining & Fabricating, Inc.",
+      "slug": "jomar-machining-fabricating-inc"
+    },
+    {
+      "id": 5601,
+      "name": "Beiler Machine",
+      "slug": "beiler-machine"
+    },
+    {
+      "id": 5602,
+      "name": "Belmont Machine",
+      "slug": "belmont-machine"
+    },
+    {
+      "id": 5704,
+      "name": "Howell Precision Machine & Engineering",
+      "slug": "howell-precision-machine-engineering"
+    },
+    {
+      "id": 5746,
+      "name": "Charmac Trailers",
+      "slug": "charmac-trailers"
+    },
+    {
+      "id": 6064,
+      "name": "USA Motorcycle Company/Street Bob",
+      "slug": "usa-motorcycle-company-street-bob"
+    },
+    {
+      "id": 6330,
+      "name": "P & S Machine",
+      "slug": "p-s-machine"
+    },
+    {
+      "id": 6384,
+      "name": "MAC",
+      "slug": "mac"
+    },
+    {
+      "id": 6388,
+      "name": "Northland Machine Inc",
+      "slug": "northland-machine-inc"
+    },
+    {
+      "id": 6424,
+      "name": "MAC",
+      "slug": "mac"
+    },
+    {
+      "id": 6594,
+      "name": "JCH Solutions/Mace Welding",
+      "slug": "jch-solutions-mace-welding"
+    },
+    {
+      "id": 6631,
+      "name": "Quality Machine Company",
+      "slug": "quality-machine-company"
+    },
+    {
+      "id": 6677,
+      "name": "R&D Precision Machine & Fab Inc",
+      "slug": "r-d-precision-machine-fab-inc"
+    },
+    {
+      "id": 6689,
+      "name": "R&D Machine of Marlboro County",
+      "slug": "r-d-machine-of-marlboro-county"
+    },
+    {
+      "id": 6819,
+      "name": "GK Machine",
+      "slug": "gk-machine"
+    },
+    {
+      "id": 7510,
+      "name": "Hammerhead",
+      "slug": "hammerhead"
+    },
+    {
+      "id": 7685,
+      "name": "Model 1",
+      "slug": "model-1"
+    },
+    {
+      "id": 7686,
+      "name": "Model 2",
+      "slug": "model-2"
+    },
+    {
+      "id": 7687,
+      "name": "Model 3",
+      "slug": "model-3"
+    },
+    {
+      "id": 7688,
+      "name": "Model 4",
+      "slug": "model-4"
+    },
+    {
+      "id": 7722,
+      "name": "W.E. Machine & Welding, Inc.",
+      "slug": "w-e-machine-welding-inc"
+    },
+    {
+      "id": 8010,
+      "name": "Welding & Machine, Incorporated",
+      "slug": "welding-machine-incorporated"
+    },
+    {
+      "id": 8286,
+      "name": "Stonewell Bodies & Machine",
+      "slug": "stonewell-bodies-machine"
+    },
+    {
+      "id": 8576,
+      "name": "ZHEJIANG LEIKE MACHINE INDUSTRY CO",
+      "slug": "zhejiang-leike-machine-industry-co"
+    },
+    {
+      "id": 9038,
+      "name": "Kustom Machine & Sheet Metal, Inc.",
+      "slug": "kustom-machine-sheet-metal-inc"
+    },
+    {
+      "id": 9073,
+      "name": "Morgan Machine",
+      "slug": "morgan-machine"
+    },
+    {
+      "id": 9123,
+      "name": "NorthStar Fabrication & Machine",
+      "slug": "northstar-fabrication-machine"
+    },
+    {
+      "id": 9184,
+      "name": "Smack Trailers, LLC",
+      "slug": "smack-trailers-llc"
+    },
+    {
+      "id": 9430,
+      "name": "CHN",
+      "slug": "chn"
+    },
+    {
+      "id": 9431,
+      "name": "MR",
+      "slug": "mr"
+    },
+    {
+      "id": 9432,
+      "name": "LE",
+      "slug": "le"
+    },
+    {
+      "id": 9448,
+      "name": "CT (Granite)",
+      "slug": "ct-granite"
+    },
+    {
+      "id": 9449,
+      "name": "RD",
+      "slug": "rd"
+    },
+    {
+      "id": 9450,
+      "name": "CX (Vision)",
+      "slug": "cx-vision"
+    },
+    {
+      "id": 9451,
+      "name": "RB",
+      "slug": "rb"
+    },
+    {
+      "id": 9454,
+      "name": "CXN (Vision)",
+      "slug": "cxn-vision"
+    },
+    {
+      "id": 9455,
+      "name": "CV (Granite)",
+      "slug": "cv-granite"
+    },
+    {
+      "id": 9456,
+      "name": "CH",
+      "slug": "ch"
+    },
+    {
+      "id": 9457,
+      "name": "DMM",
+      "slug": "dmm"
+    },
+    {
+      "id": 9458,
+      "name": "CL",
+      "slug": "cl"
+    },
+    {
+      "id": 9586,
+      "name": "Waterman Welding & Machining",
+      "slug": "waterman-welding-machining"
+    },
+    {
+      "id": 9749,
+      "name": "Alexander's Machine and Maintenance Service Company Inc.",
+      "slug": "alexander-s-machine-and-maintenance-service-company-inc"
+    },
+    {
+      "id": 9798,
+      "name": "Maine Source Machining Co, Inc.",
+      "slug": "maine-source-machining-co-inc"
+    },
+    {
+      "id": 9925,
+      "name": "Advanced Metal Fabrication and Machine, Inc.",
+      "slug": "advanced-metal-fabrication-and-machine-inc"
+    },
+    {
+      "id": 10592,
+      "name": "Industrial Machine and Kitting SVCS",
+      "slug": "industrial-machine-and-kitting-svcs"
+    },
+    {
+      "id": 10967,
+      "name": "CTP (Granite)",
+      "slug": "ctp-granite"
+    },
+    {
+      "id": 10970,
+      "name": "DM",
+      "slug": "dm"
+    },
+    {
+      "id": 10974,
+      "name": "CXP (Pinnacle)",
+      "slug": "cxp-pinnacle"
+    },
+    {
+      "id": 12145,
+      "name": "Greenman Machinery Group(HK)Limited",
+      "slug": "greenman-machinery-group-hk-limited"
+    },
+    {
+      "id": 12436,
+      "name": "Mac-Lander Incorporated",
+      "slug": "mac-lander-incorporated"
+    },
+    {
+      "id": 13021,
+      "name": "El Dorado Foundry Machine & Supply Company, Inc.",
+      "slug": "el-dorado-foundry-machine-supply-company-inc"
+    },
+    {
+      "id": 13100,
+      "name": "Johnson Farm Machinery Co., Inc.",
+      "slug": "johnson-farm-machinery-co-inc"
+    },
+    {
+      "id": 13734,
+      "name": "Jo mac",
+      "slug": "jo-mac"
+    },
+    {
+      "id": 13971,
+      "name": "Maddock",
+      "slug": "maddock"
+    },
+    {
+      "id": 14312,
+      "name": "Wells Machine Co Inc",
+      "slug": "wells-machine-co-inc"
+    },
+    {
+      "id": 14523,
+      "name": "Hurd's Custom Machinery Inc",
+      "slug": "hurd-s-custom-machinery-inc"
+    },
+    {
+      "id": 14917,
+      "name": "Asphalt Machinery",
+      "slug": "asphalt-machinery"
+    },
+    {
+      "id": 15258,
+      "name": "Martin Machine Inc",
+      "slug": "martin-machine-inc"
+    },
+    {
+      "id": 15260,
+      "name": "DMC",
+      "slug": "dmc"
+    },
+    {
+      "id": 15263,
+      "name": "DML",
+      "slug": "dml"
+    },
+    {
+      "id": 15267,
+      "name": "MC",
+      "slug": "mc"
+    },
+    {
+      "id": 15277,
+      "name": "R",
+      "slug": "r"
+    },
+    {
+      "id": 15283,
+      "name": "RL",
+      "slug": "rl"
+    },
+    {
+      "id": 15285,
+      "name": "RM",
+      "slug": "rm"
+    },
+    {
+      "id": 15286,
+      "name": "RS",
+      "slug": "rs"
+    },
+    {
+      "id": 15288,
+      "name": "RWL",
+      "slug": "rwl"
+    },
+    {
+      "id": 15289,
+      "name": "RWS",
+      "slug": "rws"
+    },
+    {
+      "id": 15293,
+      "name": "MH",
+      "slug": "mh"
+    },
+    {
+      "id": 15301,
+      "name": "CF",
+      "slug": "cf"
+    },
+    {
+      "id": 15302,
+      "name": "RW",
+      "slug": "rw"
+    },
+    {
+      "id": 15303,
+      "name": "MCE",
+      "slug": "mce"
+    },
+    {
+      "id": 15304,
+      "name": "MRE",
+      "slug": "mre"
+    },
+    {
+      "id": 15317,
+      "name": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": 15323,
+      "name": "FR1",
+      "slug": "fr1"
+    },
+    {
+      "id": 15325,
+      "name": "Cowl-Chassis",
+      "slug": "cowl-chassis"
+    },
+    {
+      "id": 15399,
+      "name": "FDM",
+      "slug": "fdm"
+    },
+    {
+      "id": 15400,
+      "name": "LC",
+      "slug": "lc"
+    },
+    {
+      "id": 16209,
+      "name": "WILCO MACHINE & FAB INC.",
+      "slug": "wilco-machine-fab-inc"
+    },
+    {
+      "id": 16240,
+      "name": "Grooms Welding & Machine Inc",
+      "slug": "grooms-welding-machine-inc"
+    },
+    {
+      "id": 16296,
+      "name": "On Road Motorcycle",
+      "slug": "on-road-motorcycle"
+    },
+    {
+      "id": 16297,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 16302,
+      "name": "All Terrain Vehicle",
+      "slug": "all-terrain-vehicle"
+    },
+    {
+      "id": 16552,
+      "name": "TR400018",
+      "slug": "tr400018"
+    },
+    {
+      "id": 16553,
+      "name": "TR400022",
+      "slug": "tr400022"
+    },
+    {
+      "id": 16554,
+      "name": "T4002526",
+      "slug": "t4002526"
+    },
+    {
+      "id": 16555,
+      "name": "TR450020",
+      "slug": "tr450020"
+    },
+    {
+      "id": 16556,
+      "name": "TR450024",
+      "slug": "tr450024"
+    },
+    {
+      "id": 16557,
+      "name": "TR500018",
+      "slug": "tr500018"
+    },
+    {
+      "id": 16558,
+      "name": "TR500022",
+      "slug": "tr500022"
+    },
+    {
+      "id": 16559,
+      "name": "TR500026",
+      "slug": "tr500026"
+    },
+    {
+      "id": 16560,
+      "name": "TR550020",
+      "slug": "tr550020"
+    },
+    {
+      "id": 16561,
+      "name": "TR550024",
+      "slug": "tr550024"
+    },
+    {
+      "id": 16562,
+      "name": "SR120015",
+      "slug": "sr120015"
+    },
+    {
+      "id": 16563,
+      "name": "TR400020",
+      "slug": "tr400020"
+    },
+    {
+      "id": 16564,
+      "name": "TR400024",
+      "slug": "tr400024"
+    },
+    {
+      "id": 16565,
+      "name": "TR450018",
+      "slug": "tr450018"
+    },
+    {
+      "id": 16566,
+      "name": "TR450022",
+      "slug": "tr450022"
+    },
+    {
+      "id": 16567,
+      "name": "TR450026",
+      "slug": "tr450026"
+    },
+    {
+      "id": 16568,
+      "name": "TR500020",
+      "slug": "tr500020"
+    },
+    {
+      "id": 16569,
+      "name": "TR500024",
+      "slug": "tr500024"
+    },
+    {
+      "id": 16570,
+      "name": "TR550018",
+      "slug": "tr550018"
+    },
+    {
+      "id": 16572,
+      "name": "TR550026",
+      "slug": "tr550026"
+    },
+    {
+      "id": 16573,
+      "name": "SR120017",
+      "slug": "sr120017"
+    },
+    {
+      "id": 16574,
+      "name": "SR130015",
+      "slug": "sr130015"
+    },
+    {
+      "id": 16575,
+      "name": "SR160015",
+      "slug": "sr160015"
+    },
+    {
+      "id": 16576,
+      "name": "SR210018",
+      "slug": "sr210018"
+    },
+    {
+      "id": 16577,
+      "name": "SR210022",
+      "slug": "sr210022"
+    },
+    {
+      "id": 16578,
+      "name": "SR250020",
+      "slug": "sr250020"
+    },
+    {
+      "id": 16579,
+      "name": "SR265018",
+      "slug": "sr265018"
+    },
+    {
+      "id": 16581,
+      "name": "SR300020",
+      "slug": "sr300020"
+    },
+    {
+      "id": 16582,
+      "name": "MJ-900",
+      "slug": "mj-900"
+    },
+    {
+      "id": 16583,
+      "name": "9001415",
+      "slug": "9001415"
+    },
+    {
+      "id": 16584,
+      "name": "10001617",
+      "slug": "10001617"
+    },
+    {
+      "id": 16585,
+      "name": "12001617",
+      "slug": "12001617"
+    },
+    {
+      "id": 16586,
+      "name": "16001617",
+      "slug": "16001617"
+    },
+    {
+      "id": 16587,
+      "name": "1501617",
+      "slug": "1501617"
+    },
+    {
+      "id": 16588,
+      "name": "20001617",
+      "slug": "20001617"
+    },
+    {
+      "id": 16589,
+      "name": "24001718",
+      "slug": "24001718"
+    },
+    {
+      "id": 16590,
+      "name": "24002122",
+      "slug": "24002122"
+    },
+    {
+      "id": 16591,
+      "name": "26001920",
+      "slug": "26001920"
+    },
+    {
+      "id": 16592,
+      "name": "32001718",
+      "slug": "32001718"
+    },
+    {
+      "id": 16593,
+      "name": "32002122",
+      "slug": "32002122"
+    },
+    {
+      "id": 16594,
+      "name": "CS80018",
+      "slug": "cs80018"
+    },
+    {
+      "id": 16595,
+      "name": "CS1001418",
+      "slug": "cs1001418"
+    },
+    {
+      "id": 16596,
+      "name": "E-18",
+      "slug": "e-18"
+    },
+    {
+      "id": 16597,
+      "name": "U44648",
+      "slug": "u44648"
+    },
+    {
+      "id": 16598,
+      "name": "U5412010",
+      "slug": "u5412010"
+    },
+    {
+      "id": 16599,
+      "name": "U549615",
+      "slug": "u549615"
+    },
+    {
+      "id": 16600,
+      "name": "U5412015",
+      "slug": "u5412015"
+    },
+    {
+      "id": 16601,
+      "name": "U-34968",
+      "slug": "u-34968"
+    },
+    {
+      "id": 16602,
+      "name": "U-607210",
+      "slug": "u-607210"
+    },
+    {
+      "id": 16603,
+      "name": "U-729610",
+      "slug": "u-729610"
+    },
+    {
+      "id": 16604,
+      "name": "U-547220",
+      "slug": "u-547220"
+    },
+    {
+      "id": 16605,
+      "name": "U-72136",
+      "slug": "u-72136"
+    },
+    {
+      "id": 16606,
+      "name": "SM3410",
+      "slug": "sm3410"
+    },
+    {
+      "id": 16607,
+      "name": "SM4410",
+      "slug": "sm4410"
+    },
+    {
+      "id": 16608,
+      "name": "SM5410",
+      "slug": "sm5410"
+    },
+    {
+      "id": 16609,
+      "name": "SM6010",
+      "slug": "sm6010"
+    },
+    {
+      "id": 16610,
+      "name": "SM7210",
+      "slug": "sm7210"
+    },
+    {
+      "id": 16611,
+      "name": "SR130017",
+      "slug": "sr130017"
+    },
+    {
+      "id": 16612,
+      "name": "SR160017",
+      "slug": "sr160017"
+    },
+    {
+      "id": 16613,
+      "name": "SR210020",
+      "slug": "sr210020"
+    },
+    {
+      "id": 16614,
+      "name": "SR250018",
+      "slug": "sr250018"
+    },
+    {
+      "id": 16615,
+      "name": "SR250022",
+      "slug": "sr250022"
+    },
+    {
+      "id": 16616,
+      "name": "SR265020",
+      "slug": "sr265020"
+    },
+    {
+      "id": 16617,
+      "name": "SR300018",
+      "slug": "sr300018"
+    },
+    {
+      "id": 16618,
+      "name": "SR300022",
+      "slug": "sr300022"
+    },
+    {
+      "id": 16619,
+      "name": "MJ-1400",
+      "slug": "mj-1400"
+    },
+    {
+      "id": 16620,
+      "name": "10001415",
+      "slug": "10001415"
+    },
+    {
+      "id": 16621,
+      "name": "12001415",
+      "slug": "12001415"
+    },
+    {
+      "id": 16622,
+      "name": "1251516",
+      "slug": "1251516"
+    },
+    {
+      "id": 16623,
+      "name": "16001516",
+      "slug": "16001516"
+    },
+    {
+      "id": 16624,
+      "name": "15751718",
+      "slug": "15751718"
+    },
+    {
+      "id": 16625,
+      "name": "20001718",
+      "slug": "20001718"
+    },
+    {
+      "id": 16626,
+      "name": "24001920",
+      "slug": "24001920"
+    },
+    {
+      "id": 16627,
+      "name": "2601718",
+      "slug": "2601718"
+    },
+    {
+      "id": 16628,
+      "name": "26002122",
+      "slug": "26002122"
+    },
+    {
+      "id": 16629,
+      "name": "32001920",
+      "slug": "32001920"
+    },
+    {
+      "id": 16630,
+      "name": "MJ-600",
+      "slug": "mj-600"
+    },
+    {
+      "id": 16631,
+      "name": "WTV-1719",
+      "slug": "wtv-1719"
+    },
+    {
+      "id": 16632,
+      "name": "ET-18",
+      "slug": "et-18"
+    },
+    {
+      "id": 16633,
+      "name": "U549610",
+      "slug": "u549610"
+    },
+    {
+      "id": 16634,
+      "name": "U547215",
+      "slug": "u547215"
+    },
+    {
+      "id": 16635,
+      "name": "U-34648",
+      "slug": "u-34648"
+    },
+    {
+      "id": 16636,
+      "name": "U-44968",
+      "slug": "u-44968"
+    },
+    {
+      "id": 16637,
+      "name": "U-609610",
+      "slug": "u-609610"
+    },
+    {
+      "id": 16638,
+      "name": "U-727210",
+      "slug": "u-727210"
+    },
+    {
+      "id": 16639,
+      "name": "U-7212010",
+      "slug": "u-7212010"
+    },
+    {
+      "id": 16640,
+      "name": "U-549620",
+      "slug": "u-549620"
+    },
+    {
+      "id": 16641,
+      "name": "U-60136",
+      "slug": "u-60136"
+    },
+    {
+      "id": 16642,
+      "name": "TU-60136",
+      "slug": "tu-60136"
+    },
+    {
+      "id": 16643,
+      "name": "SM3408",
+      "slug": "sm3408"
+    },
+    {
+      "id": 16644,
+      "name": "SM4408",
+      "slug": "sm4408"
+    },
+    {
+      "id": 16645,
+      "name": "SM5408",
+      "slug": "sm5408"
+    },
+    {
+      "id": 16646,
+      "name": "SM6008",
+      "slug": "sm6008"
+    },
+    {
+      "id": 16647,
+      "name": "SM7208",
+      "slug": "sm7208"
+    },
+    {
+      "id": 16650,
+      "name": "U-6012010",
+      "slug": "u-6012010"
+    },
+    {
+      "id": 16651,
+      "name": "U-5412020",
+      "slug": "u-5412020"
+    },
+    {
+      "id": 16652,
+      "name": "TU-72136",
+      "slug": "tu-72136"
+    },
+    {
+      "id": 17859,
+      "name": "TOMKEN MACHINE INC.",
+      "slug": "tomken-machine-inc"
+    },
+    {
+      "id": 17908,
+      "name": "CHRISTIANSEN WELDING & MACHINE, INC.",
+      "slug": "christiansen-welding-machine-inc"
+    },
+    {
+      "id": 17918,
+      "name": "MACH ONE TRAILERS",
+      "slug": "mach-one-trailers"
+    },
+    {
+      "id": 18115,
+      "name": "GIDDINGS MACHINE COMPANY, INC.",
+      "slug": "giddings-machine-company-inc"
+    },
+    {
+      "id": 18180,
+      "name": "Slat Trax",
+      "slug": "slat-trax"
+    },
+    {
+      "id": 18288,
+      "name": "MAC TRAILER MANUFACTURING",
+      "slug": "mac-trailer-manufacturing"
+    },
+    {
+      "id": 18996,
+      "name": "NEW TECH MACHINERY CORP",
+      "slug": "new-tech-machinery-corp"
+    },
+    {
+      "id": 19282,
+      "name": "SHUFFETT MACHINE & WELDING, INC",
+      "slug": "shuffett-machine-welding-inc"
+    },
+    {
+      "id": 20262,
+      "name": "Bear River Fabrication & Machine",
+      "slug": "bear-river-fabrication-machine"
+    },
+    {
+      "id": 20264,
+      "name": "Zero Turn",
+      "slug": "zero-turn"
+    },
+    {
+      "id": 20332,
+      "name": "Thawing Trailer",
+      "slug": "thawing-trailer"
+    },
+    {
+      "id": 20669,
+      "name": "American Welding & Machine Co Trailer",
+      "slug": "american-welding-machine-co-trailer"
+    },
+    {
+      "id": 20695,
+      "name": "Elliott Machine Works Inc",
+      "slug": "elliott-machine-works-inc"
+    },
+    {
+      "id": 20842,
+      "name": "Anthem",
+      "slug": "anthem"
+    },
+    {
+      "id": 20843,
+      "name": "Granite",
+      "slug": "granite"
+    },
+    {
+      "id": 20844,
+      "name": "Pinnacle",
+      "slug": "pinnacle"
+    },
+    {
+      "id": 20845,
+      "name": "Terrapro",
+      "slug": "terrapro"
+    },
+    {
+      "id": 20884,
+      "name": "Allied Machine Inc Trailer",
+      "slug": "allied-machine-inc-trailer"
+    },
+    {
+      "id": 20959,
+      "name": "Dal-Fab & Machine, Inc Trailer",
+      "slug": "dal-fab-machine-inc-trailer"
+    },
+    {
+      "id": 21027,
+      "name": "Mac's Custom Trailers",
+      "slug": "mac-s-custom-trailers"
+    },
+    {
+      "id": 21225,
+      "name": "Mackey Trailers",
+      "slug": "mackey-trailers"
+    },
+    {
+      "id": 21364,
+      "name": "Savannah Machine Shop & Loader Co",
+      "slug": "savannah-machine-shop-loader-co"
+    },
+    {
+      "id": 21369,
+      "name": "Single Bike Trailer",
+      "slug": "single-bike-trailer"
+    },
+    {
+      "id": 21372,
+      "name": "Single Trailer",
+      "slug": "single-trailer"
+    },
+    {
+      "id": 21373,
+      "name": "Custom Made",
+      "slug": "custom-made"
+    },
+    {
+      "id": 21374,
+      "name": "Double Motorcycle Trailer",
+      "slug": "double-motorcycle-trailer"
+    },
+    {
+      "id": 21786,
+      "name": "Kirkley & Son Machine Shop Trailer",
+      "slug": "kirkley-son-machine-shop-trailer"
+    },
+    {
+      "id": 21869,
+      "name": "Ed's Machine & Repair",
+      "slug": "ed-s-machine-repair"
+    },
+    {
+      "id": 22012,
+      "name": "McCormick Machine Trailer",
+      "slug": "mccormick-machine-trailer"
+    },
+    {
+      "id": 22014,
+      "name": "Odyssey Extreme Machines Inc Motorcycle",
+      "slug": "odyssey-extreme-machines-inc-motorcycle"
+    },
+    {
+      "id": 22084,
+      "name": "Koester's Machine Shop Trailer",
+      "slug": "koester-s-machine-shop-trailer"
+    },
+    {
+      "id": 22163,
+      "name": "CMMC Machine, Inc.",
+      "slug": "cmmc-machine-inc"
+    },
+    {
+      "id": 22195,
+      "name": "Signalisation Ver-Mac Inc Trailer",
+      "slug": "signalisation-ver-mac-inc-trailer"
+    },
+    {
+      "id": 22205,
+      "name": "Amacsa",
+      "slug": "amacsa"
+    },
+    {
+      "id": 22278,
+      "name": "Macomb County Cycle Works",
+      "slug": "macomb-county-cycle-works"
+    },
+    {
+      "id": 22469,
+      "name": "Mach 1 Trailers",
+      "slug": "mach-1-trailers"
+    },
+    {
+      "id": 22517,
+      "name": "Heathen",
+      "slug": "heathen"
+    },
+    {
+      "id": 22518,
+      "name": "Instigator",
+      "slug": "instigator"
+    },
+    {
+      "id": 22519,
+      "name": "Forsaken",
+      "slug": "forsaken"
+    },
+    {
+      "id": 22520,
+      "name": "Punisher",
+      "slug": "punisher"
+    },
+    {
+      "id": 22724,
+      "name": "Ingenieria en Transformaciones Metalicas, S.A. De C.V.",
+      "slug": "ingenieria-en-transformaciones-metalicas-s-a-de-c-v"
+    },
+    {
+      "id": 22743,
+      "name": "Mac's Inc.",
+      "slug": "mac-s-inc"
+    },
+    {
+      "id": 22756,
+      "name": "MB Machine, Welding & Fabrication Inc.",
+      "slug": "mb-machine-welding-fabrication-inc"
+    },
+    {
+      "id": 22758,
+      "name": "Big Mac",
+      "slug": "big-mac"
+    },
+    {
+      "id": 22772,
+      "name": "D&D Machine and Welding",
+      "slug": "d-d-machine-and-welding"
+    },
+    {
+      "id": 22787,
+      "name": "MAC Inc.",
+      "slug": "mac-inc"
+    },
+    {
+      "id": 22822,
+      "name": "Bell Machine & Fabrication",
+      "slug": "bell-machine-fabrication"
+    },
+    {
+      "id": 22837,
+      "name": "Arizona Machine & Fabrication",
+      "slug": "arizona-machine-fabrication"
+    },
+    {
+      "id": 22863,
+      "name": "Machineco LLC",
+      "slug": "machineco-llc"
+    },
+    {
+      "id": 22967,
+      "name": "Starduster",
+      "slug": "starduster"
+    },
+    {
+      "id": 22990,
+      "name": "Piona's Machine & Fab",
+      "slug": "piona-s-machine-fab"
+    },
+    {
+      "id": 23000,
+      "name": "East River Machine Corporation",
+      "slug": "east-river-machine-corporation"
+    },
+    {
+      "id": 23010,
+      "name": "Potomac RV",
+      "slug": "potomac-rv"
+    },
+    {
+      "id": 23101,
+      "name": "Specialty Machine & Manufacturing, Inc.",
+      "slug": "specialty-machine-manufacturing-inc"
+    },
+    {
+      "id": 23318,
+      "name": "Diamond Machining Inc.",
+      "slug": "diamond-machining-inc"
+    },
+    {
+      "id": 23351,
+      "name": "John M. Hill Machine Co., Inc.",
+      "slug": "john-m-hill-machine-co-inc"
+    },
+    {
+      "id": 23412,
+      "name": "SEI A DIVISION OF STOVALL FAB & MACHINE, INC.",
+      "slug": "sei-a-division-of-stovall-fab-machine-inc"
+    },
+    {
+      "id": 23436,
+      "name": "Tensas Machine & Manufacturing",
+      "slug": "tensas-machine-manufacturing"
+    },
+    {
+      "id": 23458,
+      "name": "MAC Trailer Manufacturing, Inc.",
+      "slug": "mac-trailer-manufacturing-inc"
+    },
+    {
+      "id": 23473,
+      "name": "SCS Machine & Fabricating, Inc.",
+      "slug": "scs-machine-fabricating-inc"
+    },
+    {
+      "id": 23476,
+      "name": "Cajun Machine & Welding, Inc.",
+      "slug": "cajun-machine-welding-inc"
+    },
+    {
+      "id": 23496,
+      "name": "T.W.G. Machine, Inc.",
+      "slug": "t-w-g-machine-inc"
+    },
+    {
+      "id": 23649,
+      "name": "Burdick Bros. Machine & Repair",
+      "slug": "burdick-bros-machine-repair"
+    },
+    {
+      "id": 23662,
+      "name": "MAC Stripers Inc.",
+      "slug": "mac-stripers-inc"
+    },
+    {
+      "id": 23695,
+      "name": "Steve's Welding Service & Machine Shop",
+      "slug": "steve-s-welding-service-machine-shop"
+    },
+    {
+      "id": 23707,
+      "name": "Macklin Welding",
+      "slug": "macklin-welding"
+    },
+    {
+      "id": 23727,
+      "name": "Wayne's Screen Machine",
+      "slug": "wayne-s-screen-machine"
+    },
+    {
+      "id": 23758,
+      "name": "IXL Machine Shop",
+      "slug": "ixl-machine-shop"
+    },
+    {
+      "id": 23875,
+      "name": "Gilpin's Welding & Machine Works, Inc.",
+      "slug": "gilpin-s-welding-machine-works-inc"
+    },
+    {
+      "id": 24152,
+      "name": "H&H Farm Machine Co., Inc.",
+      "slug": "h-h-farm-machine-co-inc"
+    },
+    {
+      "id": 24394,
+      "name": "CS",
+      "slug": "cs"
+    },
+    {
+      "id": 24916,
+      "name": "Ver-Mac Inc.",
+      "slug": "ver-mac-inc"
+    },
+    {
+      "id": 25169,
+      "name": "Schroeder Machine",
+      "slug": "schroeder-machine"
+    },
+    {
+      "id": 25260,
+      "name": "Corey Machine Company",
+      "slug": "corey-machine-company"
+    },
+    {
+      "id": 25659,
+      "name": "Russ Welding and Machine, Inc.",
+      "slug": "russ-welding-and-machine-inc"
+    },
+    {
+      "id": 26446,
+      "name": "The American Road Machinery Company",
+      "slug": "the-american-road-machinery-company"
+    },
+    {
+      "id": 26452,
+      "name": "SATURN2016",
+      "slug": "saturn2016"
+    },
+    {
+      "id": 26453,
+      "name": "SATURN2019",
+      "slug": "saturn2019"
+    },
+    {
+      "id": 26501,
+      "name": "Tranformacion y Transporte SA de CV",
+      "slug": "tranformacion-y-transporte-sa-de-cv"
+    },
+    {
+      "id": 27044,
+      "name": "Trike",
+      "slug": "trike"
+    },
+    {
+      "id": 27045,
+      "name": "Bike / Trike",
+      "slug": "bike-trike"
+    },
+    {
+      "id": 27228,
+      "name": "COOK COUNTY WELDING & MACHINE",
+      "slug": "cook-county-welding-machine"
+    },
+    {
+      "id": 27407,
+      "name": "MD",
+      "slug": "md"
+    },
+    {
+      "id": 28398,
+      "name": "L&L Tool & Machine Co LLC",
+      "slug": "l-l-tool-machine-co-llc"
+    },
+    {
+      "id": 28588,
+      "name": "BRIO",
+      "slug": "brio"
+    },
+    {
+      "id": 28589,
+      "name": "TAOS",
+      "slug": "taos"
+    },
+    {
+      "id": 28590,
+      "name": "BERTAN",
+      "slug": "bertan"
+    },
+    {
+      "id": 28591,
+      "name": "PROFI",
+      "slug": "profi"
+    },
+    {
+      "id": 28592,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 28993,
+      "name": "VER-MAC",
+      "slug": "ver-mac"
+    },
+    {
+      "id": 29047,
+      "name": "REMACKEL TRAILERS",
+      "slug": "remackel-trailers"
+    },
+    {
+      "id": 29054,
+      "name": "Mactrail",
+      "slug": "mactrail"
+    },
+    {
+      "id": 29221,
+      "name": "MAC3",
+      "slug": "mac3"
+    },
+    {
+      "id": 29371,
+      "name": "AM MACHINERY INC.",
+      "slug": "am-machinery-inc"
+    },
+    {
+      "id": 29736,
+      "name": "Highwood Machine Tool LLC",
+      "slug": "highwood-machine-tool-llc"
+    },
+    {
+      "id": 30044,
+      "name": "General Machining &Welding",
+      "slug": "general-machining-welding"
+    },
+    {
+      "id": 30772,
+      "name": "Nevera",
+      "slug": "nevera"
+    },
+    {
+      "id": 31104,
+      "name": "NATIONAL MACHINERY & FABRICATION",
+      "slug": "national-machinery-fabrication"
+    },
+    {
+      "id": 31179,
+      "name": "MP50",
+      "slug": "mp50"
+    },
+    {
+      "id": 31180,
+      "name": "MP150",
+      "slug": "mp150"
+    },
+    {
+      "id": 33824,
+      "name": "Turner Machine Company",
+      "slug": "turner-machine-company"
+    },
+    {
+      "id": 34015,
+      "name": "F",
+      "slug": "f"
+    },
+    {
+      "id": 34016,
+      "name": "FM",
+      "slug": "fm"
+    },
+    {
+      "id": 34032,
+      "name": "U",
+      "slug": "u"
+    },
+    {
+      "id": 34047,
+      "name": "WL",
+      "slug": "wl"
+    },
+    {
+      "id": 34048,
+      "name": "WS",
+      "slug": "ws"
+    },
+    {
+      "id": 34066,
+      "name": "MV (Freedom)",
+      "slug": "mv-freedom"
+    },
+    {
+      "id": 34906,
+      "name": "MACKS METAL FAB",
+      "slug": "macks-metal-fab"
+    },
+    {
+      "id": 35382,
+      "name": "Evans Machinery",
+      "slug": "evans-machinery"
+    },
+    {
+      "id": 36025,
+      "name": "Atlas",
+      "slug": "atlas"
+    },
+    {
+      "id": 36026,
+      "name": "Stealth",
+      "slug": "stealth"
+    },
+    {
+      "id": 36027,
+      "name": "Commercial Duty",
+      "slug": "commercial-duty"
+    },
+    {
+      "id": 36028,
+      "name": "Tri Sport",
+      "slug": "tri-sport"
+    },
+    {
+      "id": 36029,
+      "name": "Snow Sport",
+      "slug": "snow-sport"
+    },
+    {
+      "id": 36030,
+      "name": "Race Sport",
+      "slug": "race-sport"
+    },
+    {
+      "id": 36031,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 36032,
+      "name": "Horse",
+      "slug": "horse"
+    },
+    {
+      "id": 36042,
+      "name": "Pioneer",
+      "slug": "pioneer"
+    },
+    {
+      "id": 36386,
+      "name": "Trailers By Machine WorX",
+      "slug": "trailers-by-machine-worx"
+    },
+    {
+      "id": 36618,
+      "name": "Panther",
+      "slug": "panther"
+    },
+    {
+      "id": 36619,
+      "name": "Jaguarundi",
+      "slug": "jaguarundi"
+    },
+    {
+      "id": 36620,
+      "name": "XT50",
+      "slug": "xt50"
+    },
+    {
+      "id": 37326,
+      "name": "Nevera R",
+      "slug": "nevera-r"
+    },
+    {
+      "id": 37635,
+      "name": "GM955",
+      "slug": "gm955"
+    },
+    {
+      "id": 37922,
+      "name": "Keystone",
+      "slug": "keystone"
+    },
+    {
+      "id": 38517,
+      "name": "Meta",
+      "slug": "meta"
+    }
+  ]
+}

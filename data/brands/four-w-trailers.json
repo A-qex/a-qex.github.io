@@ -1,0 +1,13 @@
+{
+  "id": 1176,
+  "name": "FOUR - W TRAILERS",
+  "slug": "four-w-trailers",
+  "logo": "logos/four-w-trailers.svg",
+  "models": [
+    {
+      "id": 4484,
+      "name": "Four - W Trailers",
+      "slug": "four-w-trailers"
+    }
+  ]
+}

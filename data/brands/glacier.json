@@ -1,0 +1,13 @@
+{
+  "id": 4910,
+  "name": "GLACIER",
+  "slug": "glacier",
+  "logo": "logos/glacier.svg",
+  "models": [
+    {
+      "id": 11977,
+      "name": "Glacier",
+      "slug": "glacier"
+    }
+  ]
+}

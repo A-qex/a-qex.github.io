@@ -1,0 +1,13 @@
+{
+  "id": 1760,
+  "name": "HUMDINGER TRAILERS",
+  "slug": "humdinger-trailers",
+  "logo": "logos/humdinger-trailers.svg",
+  "models": [
+    {
+      "id": 35291,
+      "name": "HumDinger Trailers",
+      "slug": "humdinger-trailers"
+    }
+  ]
+}

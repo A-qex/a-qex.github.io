@@ -1,0 +1,18 @@
+{
+  "id": 5819,
+  "name": "LANDMARK",
+  "slug": "landmark",
+  "logo": "logos/landmark.svg",
+  "models": [
+    {
+      "id": 13565,
+      "name": "Bighorn, Bighorn Traveler, Big Country, & Landmark",
+      "slug": "bighorn-bighorn-traveler-big-country-landmark"
+    },
+    {
+      "id": 15221,
+      "name": "Landmark Industries Inc Trailer",
+      "slug": "landmark-industries-inc-trailer"
+    }
+  ]
+}

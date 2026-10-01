@@ -1,0 +1,13 @@
+{
+  "id": 1861,
+  "name": "JINCHENG CORPORATION",
+  "slug": "jincheng-corporation",
+  "logo": "logos/jincheng-corporation.svg",
+  "models": [
+    {
+      "id": 5372,
+      "name": "Jincheng Corporation",
+      "slug": "jincheng-corporation"
+    }
+  ]
+}

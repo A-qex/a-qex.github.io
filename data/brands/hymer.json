@@ -1,0 +1,18 @@
+{
+  "id": 8547,
+  "name": "HYMER",
+  "slug": "hymer",
+  "logo": "logos/hymer.svg",
+  "models": [
+    {
+      "id": 16102,
+      "name": "Hymer Manufacturing Inc.",
+      "slug": "hymer-manufacturing-inc"
+    },
+    {
+      "id": 22508,
+      "name": "Hymer",
+      "slug": "hymer"
+    }
+  ]
+}

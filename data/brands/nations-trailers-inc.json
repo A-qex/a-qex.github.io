@@ -1,0 +1,13 @@
+{
+  "id": 6283,
+  "name": "NATIONS TRAILERS INC",
+  "slug": "nations-trailers-inc",
+  "logo": "logos/nations-trailers-inc.svg",
+  "models": [
+    {
+      "id": 17396,
+      "name": "Nations Trailers Inc",
+      "slug": "nations-trailers-inc"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 903,
+  "name": "EZ TRAILERS",
+  "slug": "ez-trailers",
+  "logo": "logos/ez-trailers.svg",
+  "models": [
+    {
+      "id": 4076,
+      "name": "EZ Trailers",
+      "slug": "ez-trailers"
+    },
+    {
+      "id": 6691,
+      "name": "SANCHEZ TRAILERS",
+      "slug": "sanchez-trailers"
+    },
+    {
+      "id": 22621,
+      "name": "Reel EZ Trailers",
+      "slug": "reel-ez-trailers"
+    },
+    {
+      "id": 34624,
+      "name": "CINCO ESTRELLAS MARQUEZ TRAILERS",
+      "slug": "cinco-estrellas-marquez-trailers"
+    }
+  ]
+}

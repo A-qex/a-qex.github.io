@@ -1,0 +1,13 @@
+{
+  "id": 11437,
+  "name": "INDUSTRIAS AMERICA",
+  "slug": "industrias-america",
+  "logo": "logos/industrias-america.svg",
+  "models": [
+    {
+      "id": 29580,
+      "name": "Industrias America",
+      "slug": "industrias-america"
+    }
+  ]
+}

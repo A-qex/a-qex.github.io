@@ -1,0 +1,18 @@
+{
+  "id": 4280,
+  "name": "LITHIUM HOUSE",
+  "slug": "lithium-house",
+  "logo": "logos/lithium-house.svg",
+  "models": [
+    {
+      "id": 17297,
+      "name": "Motorcycle",
+      "slug": "motorcycle"
+    },
+    {
+      "id": 17298,
+      "name": "ATV",
+      "slug": "atv"
+    }
+  ]
+}

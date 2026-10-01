@@ -118,6 +118,21 @@
       "id": 31111,
       "name": "CR",
       "slug": "cr"
+    },
+    {
+      "id": 38608,
+      "name": "Bed Boss",
+      "slug": "bed-boss"
+    },
+    {
+      "id": 38609,
+      "name": "Load Boss",
+      "slug": "load-boss"
+    },
+    {
+      "id": 38610,
+      "name": "Ranch Boss",
+      "slug": "ranch-boss"
     }
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "id": 5890,
+  "name": "J & R",
+  "slug": "j-r",
+  "logo": "logos/j-r.svg",
+  "models": [
+    {
+      "id": 15338,
+      "name": "Rock Rapids Stainless Steel Trailer",
+      "slug": "rock-rapids-stainless-steel-trailer"
+    },
+    {
+      "id": 22364,
+      "name": "J & R Trikes",
+      "slug": "j-r-trikes"
+    }
+  ]
+}

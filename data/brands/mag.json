@@ -1,0 +1,233 @@
+{
+  "id": 4720,
+  "name": "MAG",
+  "slug": "mag",
+  "logo": "logos/mag.svg",
+  "models": [
+    {
+      "id": 3783,
+      "name": "Magnum Choppers",
+      "slug": "magnum-choppers"
+    },
+    {
+      "id": 5118,
+      "name": "Road Ranger",
+      "slug": "road-ranger"
+    },
+    {
+      "id": 5119,
+      "name": "Lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 5120,
+      "name": "Fireball",
+      "slug": "fireball"
+    },
+    {
+      "id": 5121,
+      "name": "Wildfire",
+      "slug": "wildfire"
+    },
+    {
+      "id": 5122,
+      "name": "Road Ranger II",
+      "slug": "road-ranger-ii"
+    },
+    {
+      "id": 5123,
+      "name": "Lightning II",
+      "slug": "lightning-ii"
+    },
+    {
+      "id": 5124,
+      "name": "Fireball II",
+      "slug": "fireball-ii"
+    },
+    {
+      "id": 5125,
+      "name": "Wildfire II",
+      "slug": "wildfire-ii"
+    },
+    {
+      "id": 6039,
+      "name": "Image Custom Cycles Inc.",
+      "slug": "image-custom-cycles-inc"
+    },
+    {
+      "id": 7992,
+      "name": "Magnum Fire and Safety Systems",
+      "slug": "magnum-fire-and-safety-systems"
+    },
+    {
+      "id": 8146,
+      "name": "Magnum Trailers of Austin",
+      "slug": "magnum-trailers-of-austin"
+    },
+    {
+      "id": 9005,
+      "name": "Magic Tilt Trailers",
+      "slug": "magic-tilt-trailers"
+    },
+    {
+      "id": 9006,
+      "name": "Magnum Products",
+      "slug": "magnum-products"
+    },
+    {
+      "id": 9851,
+      "name": "M Series",
+      "slug": "m-series"
+    },
+    {
+      "id": 9852,
+      "name": "S Series",
+      "slug": "s-series"
+    },
+    {
+      "id": 9853,
+      "name": "B Series",
+      "slug": "b-series"
+    },
+    {
+      "id": 9855,
+      "name": "D Series",
+      "slug": "d-series"
+    },
+    {
+      "id": 9856,
+      "name": "R Series",
+      "slug": "r-series"
+    },
+    {
+      "id": 9857,
+      "name": "Millenium",
+      "slug": "millenium"
+    },
+    {
+      "id": 14516,
+      "name": "Magnum Trailer Manufacturing",
+      "slug": "magnum-trailer-manufacturing"
+    },
+    {
+      "id": 17319,
+      "name": "MagneTek Century Electric",
+      "slug": "magnetek-century-electric"
+    },
+    {
+      "id": 17699,
+      "name": "22 Magnum",
+      "slug": "22-magnum"
+    },
+    {
+      "id": 17700,
+      "name": "357 Magnum",
+      "slug": "357-magnum"
+    },
+    {
+      "id": 17701,
+      "name": "44 Magnum",
+      "slug": "44-magnum"
+    },
+    {
+      "id": 17702,
+      "name": "50 Caliber Magnum",
+      "slug": "50-caliber-magnum"
+    },
+    {
+      "id": 17703,
+      "name": "Bazooka",
+      "slug": "bazooka"
+    },
+    {
+      "id": 17905,
+      "name": "BOMAG PAVING PRODUCTS",
+      "slug": "bomag-paving-products"
+    },
+    {
+      "id": 18487,
+      "name": "Bold Image",
+      "slug": "bold-image"
+    },
+    {
+      "id": 18488,
+      "name": "Crown Image",
+      "slug": "crown-image"
+    },
+    {
+      "id": 18489,
+      "name": "Regal Image",
+      "slug": "regal-image"
+    },
+    {
+      "id": 18490,
+      "name": "Hot Image",
+      "slug": "hot-image"
+    },
+    {
+      "id": 18491,
+      "name": "Imagemaker",
+      "slug": "imagemaker"
+    },
+    {
+      "id": 18493,
+      "name": "Burning Image",
+      "slug": "burning-image"
+    },
+    {
+      "id": 19527,
+      "name": "CHEYENNE",
+      "slug": "cheyenne"
+    },
+    {
+      "id": 20620,
+      "name": "Magnolia Cargo,Inc Trailer",
+      "slug": "magnolia-cargo-inc-trailer"
+    },
+    {
+      "id": 23818,
+      "name": "Magnum Trailer & Equipment Inc.",
+      "slug": "magnum-trailer-equipment-inc"
+    },
+    {
+      "id": 30272,
+      "name": "AJAX TOCCO MAGNETHERMIC CORPORATION",
+      "slug": "ajax-tocco-magnethermic-corporation"
+    },
+    {
+      "id": 31669,
+      "name": "MAGNAMERICA TRAILERS",
+      "slug": "magnamerica-trailers"
+    },
+    {
+      "id": 32132,
+      "name": "MAGNOLIA TRAILERS, INC.",
+      "slug": "magnolia-trailers-inc"
+    },
+    {
+      "id": 33868,
+      "name": "Emagineered Solutions, Inc.",
+      "slug": "emagineered-solutions-inc"
+    },
+    {
+      "id": 35020,
+      "name": "MAG",
+      "slug": "mag"
+    },
+    {
+      "id": 36828,
+      "name": "Magna Manufacturing",
+      "slug": "magna-manufacturing"
+    },
+    {
+      "id": 37882,
+      "name": "Magic Mirror",
+      "slug": "magic-mirror"
+    },
+    {
+      "id": 37944,
+      "name": "Steel Magnolia",
+      "slug": "steel-magnolia"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 5798,
+  "name": "IMPERIAL",
+  "slug": "imperial",
+  "logo": "logos/imperial.svg",
+  "models": [
+    {
+      "id": 5718,
+      "name": "Imperialite",
+      "slug": "imperialite"
+    },
+    {
+      "id": 5722,
+      "name": "Imperial Industries",
+      "slug": "imperial-industries"
+    },
+    {
+      "id": 7266,
+      "name": "Semeredy Imperial",
+      "slug": "semeredy-imperial"
+    },
+    {
+      "id": 8961,
+      "name": "Imperial Trailers",
+      "slug": "imperial-trailers"
+    },
+    {
+      "id": 13364,
+      "name": "Imperial Trailer Manufacturing",
+      "slug": "imperial-trailer-manufacturing"
+    },
+    {
+      "id": 22761,
+      "name": "Imperial Structures LLC",
+      "slug": "imperial-structures-llc"
+    },
+    {
+      "id": 29385,
+      "name": "Imperial Trailer Systems",
+      "slug": "imperial-trailer-systems"
+    }
+  ]
+}

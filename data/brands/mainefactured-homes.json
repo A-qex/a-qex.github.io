@@ -1,0 +1,13 @@
+{
+  "id": 13781,
+  "name": "MAINEFACTURED HOMES",
+  "slug": "mainefactured-homes",
+  "logo": "logos/mainefactured-homes.svg",
+  "models": [
+    {
+      "id": 36943,
+      "name": "Mainefactured Homes",
+      "slug": "mainefactured-homes"
+    }
+  ]
+}

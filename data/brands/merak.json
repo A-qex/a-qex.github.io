@@ -1,0 +1,13 @@
+{
+  "id": 12081,
+  "name": "MERAK",
+  "slug": "merak",
+  "logo": "logos/merak.svg",
+  "models": [
+    {
+      "id": 31425,
+      "name": "MERAK",
+      "slug": "merak"
+    }
+  ]
+}

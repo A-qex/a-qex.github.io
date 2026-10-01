@@ -1,0 +1,13 @@
+{
+  "id": 9505,
+  "name": "KUSTOM TRAILERS & WELDING",
+  "slug": "kustom-trailers-welding",
+  "logo": "logos/kustom-trailers-welding.svg",
+  "models": [
+    {
+      "id": 23770,
+      "name": "Kustom Trailers & Welding",
+      "slug": "kustom-trailers-welding"
+    }
+  ]
+}

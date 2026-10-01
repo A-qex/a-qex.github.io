@@ -1,0 +1,13 @@
+{
+  "id": 2370,
+  "name": "MWE OF OHIO",
+  "slug": "mwe-of-ohio",
+  "logo": "logos/mwe-of-ohio.svg",
+  "models": [
+    {
+      "id": 6148,
+      "name": "MWE of Ohio",
+      "slug": "mwe-of-ohio"
+    }
+  ]
+}

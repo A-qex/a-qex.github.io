@@ -1,0 +1,13 @@
+{
+  "id": 3901,
+  "name": "MARREL CORPORATION",
+  "slug": "marrel-corporation",
+  "logo": "logos/marrel-corporation.svg",
+  "models": [
+    {
+      "id": 11177,
+      "name": "Marrel",
+      "slug": "marrel"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10489,
+  "name": "KUBERG",
+  "slug": "kuberg",
+  "logo": "logos/kuberg.svg",
+  "models": [
+    {
+      "id": 27605,
+      "name": "KUBERG",
+      "slug": "kuberg"
+    }
+  ]
+}

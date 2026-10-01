@@ -1,0 +1,6063 @@
+{
+  "id": 10453,
+  "name": "MP",
+  "slug": "mp",
+  "logo": "logos/mp.svg",
+  "models": [
+    {
+      "id": 2855,
+      "name": "Knapheide Truck",
+      "slug": "knapheide-truck"
+    },
+    {
+      "id": 2868,
+      "name": "Champion Trike",
+      "slug": "champion-trike"
+    },
+    {
+      "id": 2869,
+      "name": "Champion Telecom",
+      "slug": "champion-telecom"
+    },
+    {
+      "id": 2870,
+      "name": "Champion Bridge Company",
+      "slug": "champion-bridge-company"
+    },
+    {
+      "id": 2894,
+      "name": "Trophy",
+      "slug": "trophy"
+    },
+    {
+      "id": 2895,
+      "name": "Daytona 675 R",
+      "slug": "daytona-675-r"
+    },
+    {
+      "id": 2896,
+      "name": "Trident",
+      "slug": "trident"
+    },
+    {
+      "id": 2897,
+      "name": "Sprint",
+      "slug": "sprint"
+    },
+    {
+      "id": 2898,
+      "name": "Tiger",
+      "slug": "tiger"
+    },
+    {
+      "id": 2900,
+      "name": "Adventurer",
+      "slug": "adventurer"
+    },
+    {
+      "id": 2901,
+      "name": "Thunderbird",
+      "slug": "thunderbird"
+    },
+    {
+      "id": 2903,
+      "name": "Speed Four",
+      "slug": "speed-four"
+    },
+    {
+      "id": 2904,
+      "name": "America",
+      "slug": "america"
+    },
+    {
+      "id": 2905,
+      "name": "Bonneville",
+      "slug": "bonneville"
+    },
+    {
+      "id": 2906,
+      "name": "SpeedMaster",
+      "slug": "speedmaster"
+    },
+    {
+      "id": 2907,
+      "name": "Scrambler",
+      "slug": "scrambler"
+    },
+    {
+      "id": 2908,
+      "name": "Thruxton",
+      "slug": "thruxton"
+    },
+    {
+      "id": 2909,
+      "name": "Rocket III",
+      "slug": "rocket-iii"
+    },
+    {
+      "id": 2910,
+      "name": "Street Triple",
+      "slug": "street-triple"
+    },
+    {
+      "id": 3440,
+      "name": "TT600",
+      "slug": "tt600"
+    },
+    {
+      "id": 3725,
+      "name": "Custom Marine Components",
+      "slug": "custom-marine-components"
+    },
+    {
+      "id": 3837,
+      "name": "Champion Trailer Works",
+      "slug": "champion-trailer-works"
+    },
+    {
+      "id": 3890,
+      "name": "Deano Motorcycle Company",
+      "slug": "deano-motorcycle-company"
+    },
+    {
+      "id": 3957,
+      "name": "Advance Pump & Equipment",
+      "slug": "advance-pump-equipment"
+    },
+    {
+      "id": 4011,
+      "name": "Appalachian Teardrop Company",
+      "slug": "appalachian-teardrop-company"
+    },
+    {
+      "id": 4032,
+      "name": "Arcade Iron Motorcycle Company",
+      "slug": "arcade-iron-motorcycle-company"
+    },
+    {
+      "id": 4067,
+      "name": "Plug in Electric",
+      "slug": "plug-in-electric"
+    },
+    {
+      "id": 4128,
+      "name": "Capital Pump & Equipment",
+      "slug": "capital-pump-equipment"
+    },
+    {
+      "id": 4281,
+      "name": "Evil Empire Choppers",
+      "slug": "evil-empire-choppers"
+    },
+    {
+      "id": 4342,
+      "name": "Flex Temp Systems",
+      "slug": "flex-temp-systems"
+    },
+    {
+      "id": 4409,
+      "name": "Campa International",
+      "slug": "campa-international"
+    },
+    {
+      "id": 4451,
+      "name": "Campbell Supply Co.",
+      "slug": "campbell-supply-co"
+    },
+    {
+      "id": 4472,
+      "name": "Campers Choice",
+      "slug": "campers-choice"
+    },
+    {
+      "id": 4482,
+      "name": "Empire Tanker",
+      "slug": "empire-tanker"
+    },
+    {
+      "id": 4539,
+      "name": "Freedom Motorcycle Company",
+      "slug": "freedom-motorcycle-company"
+    },
+    {
+      "id": 4561,
+      "name": "AFC Company",
+      "slug": "afc-company"
+    },
+    {
+      "id": 4578,
+      "name": "E.F. Couvrette Company, INC",
+      "slug": "e-f-couvrette-company-inc"
+    },
+    {
+      "id": 4621,
+      "name": "ERICKSON TANK & PUMP",
+      "slug": "erickson-tank-pump"
+    },
+    {
+      "id": 4714,
+      "name": "Easyrider Motorcycle Company",
+      "slug": "easyrider-motorcycle-company"
+    },
+    {
+      "id": 4738,
+      "name": "Easyrider Motorcycle company trailers",
+      "slug": "easyrider-motorcycle-company-trailers"
+    },
+    {
+      "id": 4749,
+      "name": "Teardrop Camper",
+      "slug": "teardrop-camper"
+    },
+    {
+      "id": 4774,
+      "name": "Eco Motor Company",
+      "slug": "eco-motor-company"
+    },
+    {
+      "id": 4807,
+      "name": "Vanguard",
+      "slug": "vanguard"
+    },
+    {
+      "id": 4808,
+      "name": "Ecotrek Camper",
+      "slug": "ecotrek-camper"
+    },
+    {
+      "id": 4811,
+      "name": "EDDIE ENGLISH COMPANY, INC.",
+      "slug": "eddie-english-company-inc"
+    },
+    {
+      "id": 4866,
+      "name": "Aluma Tower Company",
+      "slug": "aluma-tower-company"
+    },
+    {
+      "id": 4963,
+      "name": "Display Compnay dba Speedcheck",
+      "slug": "display-compnay-dba-speedcheck"
+    },
+    {
+      "id": 5000,
+      "name": "DMP Awnings",
+      "slug": "dmp-awnings"
+    },
+    {
+      "id": 5037,
+      "name": "Fairplay",
+      "slug": "fairplay"
+    },
+    {
+      "id": 5038,
+      "name": "Club Car",
+      "slug": "club-car"
+    },
+    {
+      "id": 5039,
+      "name": "EZ Go",
+      "slug": "ez-go"
+    },
+    {
+      "id": 5040,
+      "name": "Yamaha",
+      "slug": "yamaha"
+    },
+    {
+      "id": 5041,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 5060,
+      "name": "Passenger",
+      "slug": "passenger"
+    },
+    {
+      "id": 5061,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 5062,
+      "name": "Multipurpose",
+      "slug": "multipurpose"
+    },
+    {
+      "id": 5143,
+      "name": "Cee-Jay Tool Company",
+      "slug": "cee-jay-tool-company"
+    },
+    {
+      "id": 5153,
+      "name": "CEI Equipment Company, Inc.",
+      "slug": "cei-equipment-company-inc"
+    },
+    {
+      "id": 5159,
+      "name": "Madrad",
+      "slug": "madrad"
+    },
+    {
+      "id": 5214,
+      "name": "Twin Peaks",
+      "slug": "twin-peaks"
+    },
+    {
+      "id": 5215,
+      "name": "Silver Creek",
+      "slug": "silver-creek"
+    },
+    {
+      "id": 5216,
+      "name": "Front Range",
+      "slug": "front-range"
+    },
+    {
+      "id": 5268,
+      "name": "COMFORT CAMPER",
+      "slug": "comfort-camper"
+    },
+    {
+      "id": 5318,
+      "name": "COMPACT CONSTRUCTION",
+      "slug": "compact-construction"
+    },
+    {
+      "id": 5319,
+      "name": "Cub",
+      "slug": "cub"
+    },
+    {
+      "id": 5320,
+      "name": "Scout",
+      "slug": "scout"
+    },
+    {
+      "id": 5321,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 5322,
+      "name": "Venturer",
+      "slug": "venturer"
+    },
+    {
+      "id": 5323,
+      "name": "COMPAIR USA",
+      "slug": "compair-usa"
+    },
+    {
+      "id": 5325,
+      "name": "COMPANION TRAILERS",
+      "slug": "companion-trailers"
+    },
+    {
+      "id": 5326,
+      "name": "COMPASS NORTH",
+      "slug": "compass-north"
+    },
+    {
+      "id": 5327,
+      "name": "COMPETITION BODYWORKS",
+      "slug": "competition-bodyworks"
+    },
+    {
+      "id": 5328,
+      "name": "COMPLETE FLEET SERVICES",
+      "slug": "complete-fleet-services"
+    },
+    {
+      "id": 5332,
+      "name": "COMPLIANCE ASSURANCE ASSOCIATES",
+      "slug": "compliance-assurance-associates"
+    },
+    {
+      "id": 5335,
+      "name": "COMPREHENSIVE COMMUNICATION SERVICES",
+      "slug": "comprehensive-communication-services"
+    },
+    {
+      "id": 5365,
+      "name": "Ravenhawk",
+      "slug": "ravenhawk"
+    },
+    {
+      "id": 5371,
+      "name": "Jinhua Regard Manufacturing Company USA",
+      "slug": "jinhua-regard-manufacturing-company-usa"
+    },
+    {
+      "id": 5434,
+      "name": "JMD Motor Company",
+      "slug": "jmd-motor-company"
+    },
+    {
+      "id": 5438,
+      "name": "John Jenkins Co., Inc. dba Jenkins Company",
+      "slug": "john-jenkins-co-inc-dba-jenkins-company"
+    },
+    {
+      "id": 5504,
+      "name": "Joseph R. Thompson Enterprises",
+      "slug": "joseph-r-thompson-enterprises"
+    },
+    {
+      "id": 5515,
+      "name": "Jubilee Motor Company, LLC",
+      "slug": "jubilee-motor-company-llc"
+    },
+    {
+      "id": 5516,
+      "name": "Jumping J-Jays Franchises USA LLC",
+      "slug": "jumping-j-jays-franchises-usa-llc"
+    },
+    {
+      "id": 5610,
+      "name": "Bergkamp",
+      "slug": "bergkamp"
+    },
+    {
+      "id": 5613,
+      "name": "Best Lane Enterprises dba Ramp Free",
+      "slug": "best-lane-enterprises-dba-ramp-free"
+    },
+    {
+      "id": 5656,
+      "name": "Blackstone Trailer Company",
+      "slug": "blackstone-trailer-company"
+    },
+    {
+      "id": 5670,
+      "name": "Bohnenkamp's Whitewater Customs",
+      "slug": "bohnenkamp-s-whitewater-customs"
+    },
+    {
+      "id": 5717,
+      "name": "Impact Hydraulic",
+      "slug": "impact-hydraulic"
+    },
+    {
+      "id": 5718,
+      "name": "Imperialite",
+      "slug": "imperialite"
+    },
+    {
+      "id": 5722,
+      "name": "Imperial Industries",
+      "slug": "imperial-industries"
+    },
+    {
+      "id": 5782,
+      "name": "Little Fox Campers",
+      "slug": "little-fox-campers"
+    },
+    {
+      "id": 5838,
+      "name": "Kimberley Kampers PTY LTD",
+      "slug": "kimberley-kampers-pty-ltd"
+    },
+    {
+      "id": 5840,
+      "name": "Kickin' Kampers Inc.",
+      "slug": "kickin-kampers-inc"
+    },
+    {
+      "id": 5850,
+      "name": "Lampi Equipment",
+      "slug": "lampi-equipment"
+    },
+    {
+      "id": 5861,
+      "name": "Kingdom Customs Motorcycle Company LLC",
+      "slug": "kingdom-customs-motorcycle-company-llc"
+    },
+    {
+      "id": 5866,
+      "name": "Lance Camper",
+      "slug": "lance-camper"
+    },
+    {
+      "id": 5898,
+      "name": "MADVENTURE CAMPING",
+      "slug": "madventure-camping"
+    },
+    {
+      "id": 5901,
+      "name": "Matrix Manufacturing Company",
+      "slug": "matrix-manufacturing-company"
+    },
+    {
+      "id": 5907,
+      "name": "Martino Motor Company",
+      "slug": "martino-motor-company"
+    },
+    {
+      "id": 5926,
+      "name": "Maine Wood heat co,INC",
+      "slug": "maine-wood-heat-co-inc"
+    },
+    {
+      "id": 5955,
+      "name": "Hamm & Phillips Service Company, Inc.",
+      "slug": "hamm-phillips-service-company-inc"
+    },
+    {
+      "id": 5995,
+      "name": "Ludwigsen Motor Company",
+      "slug": "ludwigsen-motor-company"
+    },
+    {
+      "id": 5999,
+      "name": "Haulmax Trailer Company",
+      "slug": "haulmax-trailer-company"
+    },
+    {
+      "id": 6018,
+      "name": "Maxey Companies Inc.",
+      "slug": "maxey-companies-inc"
+    },
+    {
+      "id": 6037,
+      "name": "Lumpkin Enterprises",
+      "slug": "lumpkin-enterprises"
+    },
+    {
+      "id": 6040,
+      "name": "Lumpkin Trailers",
+      "slug": "lumpkin-trailers"
+    },
+    {
+      "id": 6059,
+      "name": "M W Bourne Company",
+      "slug": "m-w-bourne-company"
+    },
+    {
+      "id": 6125,
+      "name": "Menard Manufacturing Company, Inc.",
+      "slug": "menard-manufacturing-company-inc"
+    },
+    {
+      "id": 6177,
+      "name": "Legion Motorcycle Company",
+      "slug": "legion-motorcycle-company"
+    },
+    {
+      "id": 6181,
+      "name": "Hemphill, LLC",
+      "slug": "hemphill-llc"
+    },
+    {
+      "id": 6183,
+      "name": "Leroy-Thompson",
+      "slug": "leroy-thompson"
+    },
+    {
+      "id": 6184,
+      "name": "Olympic Trailers",
+      "slug": "olympic-trailers"
+    },
+    {
+      "id": 6202,
+      "name": "Olympus Technologies Trailer",
+      "slug": "olympus-technologies-trailer"
+    },
+    {
+      "id": 6234,
+      "name": "Midland Equipment Company",
+      "slug": "midland-equipment-company"
+    },
+    {
+      "id": 6236,
+      "name": "Mid-State Tank Company, Inc.",
+      "slug": "mid-state-tank-company-inc"
+    },
+    {
+      "id": 6267,
+      "name": "Open Range RV Model",
+      "slug": "open-range-rv-model"
+    },
+    {
+      "id": 6315,
+      "name": "NORTH SHORE MANUFACTURING COMPANY INC",
+      "slug": "north-shore-manufacturing-company-inc"
+    },
+    {
+      "id": 6343,
+      "name": "Mission Motor Company",
+      "slug": "mission-motor-company"
+    },
+    {
+      "id": 6348,
+      "name": "Minitears Company",
+      "slug": "minitears-company"
+    },
+    {
+      "id": 6378,
+      "name": "National Pump & Compressor",
+      "slug": "national-pump-compressor"
+    },
+    {
+      "id": 6518,
+      "name": "E-Car",
+      "slug": "e-car"
+    },
+    {
+      "id": 6519,
+      "name": "Single Cab E-Truck",
+      "slug": "single-cab-e-truck"
+    },
+    {
+      "id": 6520,
+      "name": "E-Mini Bus",
+      "slug": "e-mini-bus"
+    },
+    {
+      "id": 6521,
+      "name": "Single Cab CNG-Truck",
+      "slug": "single-cab-cng-truck"
+    },
+    {
+      "id": 6523,
+      "name": "Single Cab LPG-Truck",
+      "slug": "single-cab-lpg-truck"
+    },
+    {
+      "id": 6524,
+      "name": "LPG-Mini Bus",
+      "slug": "lpg-mini-bus"
+    },
+    {
+      "id": 6631,
+      "name": "Quality Machine Company",
+      "slug": "quality-machine-company"
+    },
+    {
+      "id": 6651,
+      "name": "Hi-Tech E.V.S. Company",
+      "slug": "hi-tech-e-v-s-company"
+    },
+    {
+      "id": 6702,
+      "name": "SANKEPALLY MOTOR COMPANY LLC",
+      "slug": "sankepally-motor-company-llc"
+    },
+    {
+      "id": 6704,
+      "name": "R. E. Plante Company",
+      "slug": "r-e-plante-company"
+    },
+    {
+      "id": 6709,
+      "name": "R.M. Johnson Company",
+      "slug": "r-m-johnson-company"
+    },
+    {
+      "id": 6737,
+      "name": "Reinke Manufacturing Company Inc",
+      "slug": "reinke-manufacturing-company-inc"
+    },
+    {
+      "id": 6760,
+      "name": "Pioneer Pump",
+      "slug": "pioneer-pump"
+    },
+    {
+      "id": 6767,
+      "name": "Holland Equipment Company",
+      "slug": "holland-equipment-company"
+    },
+    {
+      "id": 6855,
+      "name": "Global Pump Company",
+      "slug": "global-pump-company"
+    },
+    {
+      "id": 6876,
+      "name": "RB Components",
+      "slug": "rb-components"
+    },
+    {
+      "id": 6981,
+      "name": "Portland Vintage",
+      "slug": "portland-vintage"
+    },
+    {
+      "id": 7003,
+      "name": "Redland Manufacturing Company",
+      "slug": "redland-manufacturing-company"
+    },
+    {
+      "id": 7011,
+      "name": "Spartan Truck Company, Inc.",
+      "slug": "spartan-truck-company-inc"
+    },
+    {
+      "id": 7058,
+      "name": "Stump Smokers",
+      "slug": "stump-smokers"
+    },
+    {
+      "id": 7074,
+      "name": "SELLNER MANUFACTURING COMPANY",
+      "slug": "sellner-manufacturing-company"
+    },
+    {
+      "id": 7075,
+      "name": "Jet Company Inc.",
+      "slug": "jet-company-inc"
+    },
+    {
+      "id": 7084,
+      "name": "Roadman Campers",
+      "slug": "roadman-campers"
+    },
+    {
+      "id": 7115,
+      "name": "Premier Pump and Power",
+      "slug": "premier-pump-and-power"
+    },
+    {
+      "id": 7207,
+      "name": "Suwanee Camper",
+      "slug": "suwanee-camper"
+    },
+    {
+      "id": 7248,
+      "name": "Bobsta'",
+      "slug": "bobsta"
+    },
+    {
+      "id": 7249,
+      "name": "Chopsta'",
+      "slug": "chopsta"
+    },
+    {
+      "id": 7250,
+      "name": "Thugsta'",
+      "slug": "thugsta"
+    },
+    {
+      "id": 7266,
+      "name": "Semeredy Imperial",
+      "slug": "semeredy-imperial"
+    },
+    {
+      "id": 7275,
+      "name": "Rockandrod LLC dba Terrain Campers",
+      "slug": "rockandrod-llc-dba-terrain-campers"
+    },
+    {
+      "id": 7281,
+      "name": "Rocky Mountain Trailer Company",
+      "slug": "rocky-mountain-trailer-company"
+    },
+    {
+      "id": 7284,
+      "name": "Rod Chomper, Inc.",
+      "slug": "rod-chomper-inc"
+    },
+    {
+      "id": 7405,
+      "name": "T-Built Trailer Company",
+      "slug": "t-built-trailer-company"
+    },
+    {
+      "id": 7502,
+      "name": "FiberLite PT",
+      "slug": "fiberlite-pt"
+    },
+    {
+      "id": 7503,
+      "name": "FiberLite POD",
+      "slug": "fiberlite-pod"
+    },
+    {
+      "id": 7504,
+      "name": "FiberLite XL",
+      "slug": "fiberlite-xl"
+    },
+    {
+      "id": 7505,
+      "name": "Custom Utility Trailer",
+      "slug": "custom-utility-trailer"
+    },
+    {
+      "id": 7506,
+      "name": "Custom Van Trailer",
+      "slug": "custom-van-trailer"
+    },
+    {
+      "id": 7648,
+      "name": "Temp-Air",
+      "slug": "temp-air"
+    },
+    {
+      "id": 7651,
+      "name": "The Toro Company",
+      "slug": "the-toro-company"
+    },
+    {
+      "id": 7653,
+      "name": "44539",
+      "slug": "44539"
+    },
+    {
+      "id": 7654,
+      "name": "22604",
+      "slug": "22604"
+    },
+    {
+      "id": 7655,
+      "name": "22606/68020C",
+      "slug": "22606-68020c"
+    },
+    {
+      "id": 7656,
+      "name": "68004C",
+      "slug": "68004c"
+    },
+    {
+      "id": 7657,
+      "name": "68006C",
+      "slug": "68006c"
+    },
+    {
+      "id": 7658,
+      "name": "68007C",
+      "slug": "68007c"
+    },
+    {
+      "id": 7659,
+      "name": "68008C",
+      "slug": "68008c"
+    },
+    {
+      "id": 7660,
+      "name": "68009C",
+      "slug": "68009c"
+    },
+    {
+      "id": 7661,
+      "name": "68011C",
+      "slug": "68011c"
+    },
+    {
+      "id": 7662,
+      "name": "68012C",
+      "slug": "68012c"
+    },
+    {
+      "id": 7663,
+      "name": "68013C",
+      "slug": "68013c"
+    },
+    {
+      "id": 7664,
+      "name": "68014C",
+      "slug": "68014c"
+    },
+    {
+      "id": 7665,
+      "name": "68016C",
+      "slug": "68016c"
+    },
+    {
+      "id": 7666,
+      "name": "68017C",
+      "slug": "68017c"
+    },
+    {
+      "id": 7667,
+      "name": "68019C",
+      "slug": "68019c"
+    },
+    {
+      "id": 7669,
+      "name": "68021C",
+      "slug": "68021c"
+    },
+    {
+      "id": 7670,
+      "name": "68023C",
+      "slug": "68023c"
+    },
+    {
+      "id": 7671,
+      "name": "68024C",
+      "slug": "68024c"
+    },
+    {
+      "id": 7678,
+      "name": "Ramp Champ",
+      "slug": "ramp-champ"
+    },
+    {
+      "id": 7695,
+      "name": "Thompson & Zaber's Garage, Inc",
+      "slug": "thompson-zaber-s-garage-inc"
+    },
+    {
+      "id": 7696,
+      "name": "Thompson Choppers",
+      "slug": "thompson-choppers"
+    },
+    {
+      "id": 7706,
+      "name": "STAHL/Scott Fetzer Company",
+      "slug": "stahl-scott-fetzer-company"
+    },
+    {
+      "id": 7738,
+      "name": "Viper Motorcycle Company",
+      "slug": "viper-motorcycle-company"
+    },
+    {
+      "id": 7762,
+      "name": "TRAILMANOR , LLC",
+      "slug": "trailmanor-llc"
+    },
+    {
+      "id": 7768,
+      "name": "Steamroller Motorcycle Company LLC",
+      "slug": "steamroller-motorcycle-company-llc"
+    },
+    {
+      "id": 7806,
+      "name": "Tilman Dump Trailers",
+      "slug": "tilman-dump-trailers"
+    },
+    {
+      "id": 7887,
+      "name": "Wahoo Marine Construction Company dba Aluma Technologies, Aluma Tek",
+      "slug": "wahoo-marine-construction-company-dba-aluma-technologies-aluma-tek"
+    },
+    {
+      "id": 7918,
+      "name": "SICK PIGS MOTORCYCLE COMPANY",
+      "slug": "sick-pigs-motorcycle-company"
+    },
+    {
+      "id": 7926,
+      "name": "U.S. Iron Horse Motor Cycle Company",
+      "slug": "u-s-iron-horse-motor-cycle-company"
+    },
+    {
+      "id": 7980,
+      "name": "SILVER EAGLE MANUFACTURING COMPANY",
+      "slug": "silver-eagle-manufacturing-company"
+    },
+    {
+      "id": 8000,
+      "name": "SnoDozer",
+      "slug": "snodozer"
+    },
+    {
+      "id": 8018,
+      "name": "TMP Out West",
+      "slug": "tmp-out-west"
+    },
+    {
+      "id": 8037,
+      "name": "Optimum",
+      "slug": "optimum"
+    },
+    {
+      "id": 8038,
+      "name": "Eltia",
+      "slug": "eltia"
+    },
+    {
+      "id": 8039,
+      "name": "Prelu",
+      "slug": "prelu"
+    },
+    {
+      "id": 8040,
+      "name": "Optia",
+      "slug": "optia"
+    },
+    {
+      "id": 8248,
+      "name": "SMOKIN CONCEPTS COMPOSITES",
+      "slug": "smokin-concepts-composites"
+    },
+    {
+      "id": 8295,
+      "name": "Western Trailer Company",
+      "slug": "western-trailer-company"
+    },
+    {
+      "id": 8376,
+      "name": "A. B. Chance Company",
+      "slug": "a-b-chance-company"
+    },
+    {
+      "id": 8401,
+      "name": "Ambush",
+      "slug": "ambush"
+    },
+    {
+      "id": 8566,
+      "name": "AMP Customs",
+      "slug": "amp-customs"
+    },
+    {
+      "id": 8586,
+      "name": "Blueline Manufacturing Company",
+      "slug": "blueline-manufacturing-company"
+    },
+    {
+      "id": 8738,
+      "name": "Evergreen Off Road Campers, LLC",
+      "slug": "evergreen-off-road-campers-llc"
+    },
+    {
+      "id": 8854,
+      "name": "Grumpys Custom Motorcycles",
+      "slug": "grumpys-custom-motorcycles"
+    },
+    {
+      "id": 8855,
+      "name": "Model No. 59",
+      "slug": "model-no-59"
+    },
+    {
+      "id": 8856,
+      "name": "Model No. 61",
+      "slug": "model-no-61"
+    },
+    {
+      "id": 8857,
+      "name": "Model No. 63",
+      "slug": "model-no-63"
+    },
+    {
+      "id": 8858,
+      "name": "Model No. 65",
+      "slug": "model-no-65"
+    },
+    {
+      "id": 8859,
+      "name": "Model No. 67",
+      "slug": "model-no-67"
+    },
+    {
+      "id": 8860,
+      "name": "Model No. 69",
+      "slug": "model-no-69"
+    },
+    {
+      "id": 8932,
+      "name": "Work Hawg Trailer Company, LLC",
+      "slug": "work-hawg-trailer-company-llc"
+    },
+    {
+      "id": 8961,
+      "name": "Imperial Trailers",
+      "slug": "imperial-trailers"
+    },
+    {
+      "id": 8969,
+      "name": "Jumping Jack, Inc.",
+      "slug": "jumping-jack-inc"
+    },
+    {
+      "id": 8975,
+      "name": "COWBOY TRADING COMPANY INC",
+      "slug": "cowboy-trading-company-inc"
+    },
+    {
+      "id": 9011,
+      "name": "Kenco Fabricating Company, Inc.",
+      "slug": "kenco-fabricating-company-inc"
+    },
+    {
+      "id": 9041,
+      "name": "Pierce Manufacturing",
+      "slug": "pierce-manufacturing"
+    },
+    {
+      "id": 9061,
+      "name": "Lippert Components MFG., Inc.",
+      "slug": "lippert-components-mfg-inc"
+    },
+    {
+      "id": 9063,
+      "name": "Logic Motor Company",
+      "slug": "logic-motor-company"
+    },
+    {
+      "id": 9182,
+      "name": "Shanghai Meitian Motorcycle Company., LTD.",
+      "slug": "shanghai-meitian-motorcycle-company-ltd"
+    },
+    {
+      "id": 9188,
+      "name": "Sharp Companies, LLC dba Stumphouse Scoots",
+      "slug": "sharp-companies-llc-dba-stumphouse-scoots"
+    },
+    {
+      "id": 9195,
+      "name": "Tisdell's Implements",
+      "slug": "tisdell-s-implements"
+    },
+    {
+      "id": 9245,
+      "name": "Universal Composite LLC",
+      "slug": "universal-composite-llc"
+    },
+    {
+      "id": 9628,
+      "name": "Gicon Pumps and Equipment Inc.",
+      "slug": "gicon-pumps-and-equipment-inc"
+    },
+    {
+      "id": 9665,
+      "name": "Armadillo Camper Kits, Inc.",
+      "slug": "armadillo-camper-kits-inc"
+    },
+    {
+      "id": 9749,
+      "name": "Alexander's Machine and Maintenance Service Company Inc.",
+      "slug": "alexander-s-machine-and-maintenance-service-company-inc"
+    },
+    {
+      "id": 9833,
+      "name": "Ironman Trailer Company",
+      "slug": "ironman-trailer-company"
+    },
+    {
+      "id": 9931,
+      "name": "EZ Life Campers LLC",
+      "slug": "ez-life-campers-llc"
+    },
+    {
+      "id": 10042,
+      "name": "MPD Trailers",
+      "slug": "mpd-trailers"
+    },
+    {
+      "id": 10196,
+      "name": "Street Twin",
+      "slug": "street-twin"
+    },
+    {
+      "id": 10526,
+      "name": "American Wash Company",
+      "slug": "american-wash-company"
+    },
+    {
+      "id": 10559,
+      "name": "SignaTour Campers, LLC",
+      "slug": "signatour-campers-llc"
+    },
+    {
+      "id": 10583,
+      "name": "Thurston Manufacturing Company",
+      "slug": "thurston-manufacturing-company"
+    },
+    {
+      "id": 10599,
+      "name": "Empire Cargo Trailers",
+      "slug": "empire-cargo-trailers"
+    },
+    {
+      "id": 10612,
+      "name": "Happy Valley Campers",
+      "slug": "happy-valley-campers"
+    },
+    {
+      "id": 10714,
+      "name": "Rampless",
+      "slug": "rampless"
+    },
+    {
+      "id": 10925,
+      "name": "Road Warrior",
+      "slug": "road-warrior"
+    },
+    {
+      "id": 10926,
+      "name": "Vigilante",
+      "slug": "vigilante"
+    },
+    {
+      "id": 10927,
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "id": 10928,
+      "name": "Frame",
+      "slug": "frame"
+    },
+    {
+      "id": 10929,
+      "name": "Shotgun",
+      "slug": "shotgun"
+    },
+    {
+      "id": 10930,
+      "name": "Wounded Warrior",
+      "slug": "wounded-warrior"
+    },
+    {
+      "id": 10931,
+      "name": "Special Addition",
+      "slug": "special-addition"
+    },
+    {
+      "id": 10932,
+      "name": "Cityslicker",
+      "slug": "cityslicker"
+    },
+    {
+      "id": 10933,
+      "name": "Gunslinger",
+      "slug": "gunslinger"
+    },
+    {
+      "id": 10934,
+      "name": "Peacemaker",
+      "slug": "peacemaker"
+    },
+    {
+      "id": 10935,
+      "name": "TR-Shooter",
+      "slug": "tr-shooter"
+    },
+    {
+      "id": 10936,
+      "name": "Dragoon",
+      "slug": "dragoon"
+    },
+    {
+      "id": 10937,
+      "name": "Highwayman",
+      "slug": "highwayman"
+    },
+    {
+      "id": 10938,
+      "name": "Gunfire",
+      "slug": "gunfire"
+    },
+    {
+      "id": 11219,
+      "name": "Captain America",
+      "slug": "captain-america"
+    },
+    {
+      "id": 11220,
+      "name": "Billy Bike",
+      "slug": "billy-bike"
+    },
+    {
+      "id": 11221,
+      "name": "Clipper",
+      "slug": "clipper"
+    },
+    {
+      "id": 11222,
+      "name": "Indestructible",
+      "slug": "indestructible"
+    },
+    {
+      "id": 11223,
+      "name": "Excalibur",
+      "slug": "excalibur"
+    },
+    {
+      "id": 11224,
+      "name": "Freedom",
+      "slug": "freedom"
+    },
+    {
+      "id": 11225,
+      "name": "Nostalgia",
+      "slug": "nostalgia"
+    },
+    {
+      "id": 11226,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 11227,
+      "name": "Independence",
+      "slug": "independence"
+    },
+    {
+      "id": 11228,
+      "name": "200SL",
+      "slug": "200sl"
+    },
+    {
+      "id": 11229,
+      "name": "Liberty",
+      "slug": "liberty"
+    },
+    {
+      "id": 11230,
+      "name": "Revolution",
+      "slug": "revolution"
+    },
+    {
+      "id": 11231,
+      "name": "Nomad",
+      "slug": "nomad"
+    },
+    {
+      "id": 11232,
+      "name": "Patriot",
+      "slug": "patriot"
+    },
+    {
+      "id": 11233,
+      "name": "Roamer",
+      "slug": "roamer"
+    },
+    {
+      "id": 11234,
+      "name": "Invincible",
+      "slug": "invincible"
+    },
+    {
+      "id": 11235,
+      "name": "Thug",
+      "slug": "thug"
+    },
+    {
+      "id": 11236,
+      "name": "Xtasy",
+      "slug": "xtasy"
+    },
+    {
+      "id": 11237,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 11494,
+      "name": "CH TRAILER COMPANY",
+      "slug": "ch-trailer-company"
+    },
+    {
+      "id": 11894,
+      "name": "go., Digita, go. maxx",
+      "slug": "go-digita-go-maxx"
+    },
+    {
+      "id": 11906,
+      "name": "Performance Street",
+      "slug": "performance-street"
+    },
+    {
+      "id": 11907,
+      "name": "Standard Street",
+      "slug": "standard-street"
+    },
+    {
+      "id": 11937,
+      "name": "Impac Manufacturing, Inc",
+      "slug": "impac-manufacturing-inc"
+    },
+    {
+      "id": 12027,
+      "name": "Tradesman Company",
+      "slug": "tradesman-company"
+    },
+    {
+      "id": 12086,
+      "name": "Rampless Motorcycle Trailers",
+      "slug": "rampless-motorcycle-trailers"
+    },
+    {
+      "id": 12171,
+      "name": "Camp365",
+      "slug": "camp365"
+    },
+    {
+      "id": 12268,
+      "name": "Street Cup",
+      "slug": "street-cup"
+    },
+    {
+      "id": 12292,
+      "name": "BG",
+      "slug": "bg"
+    },
+    {
+      "id": 12445,
+      "name": "Fiba Compressed Gas Equipment",
+      "slug": "fiba-compressed-gas-equipment"
+    },
+    {
+      "id": 12467,
+      "name": "Spudnik Trailer",
+      "slug": "spudnik-trailer"
+    },
+    {
+      "id": 12660,
+      "name": "DAECHANG MOTORS COMPANY LIMITED",
+      "slug": "daechang-motors-company-limited"
+    },
+    {
+      "id": 12672,
+      "name": "Hardee Manufacturing Company Inc.",
+      "slug": "hardee-manufacturing-company-inc"
+    },
+    {
+      "id": 12806,
+      "name": "Hackney Bros. Body Company",
+      "slug": "hackney-bros-body-company"
+    },
+    {
+      "id": 12842,
+      "name": "Fontaine Truck Equipment Company",
+      "slug": "fontaine-truck-equipment-company"
+    },
+    {
+      "id": 13021,
+      "name": "El Dorado Foundry Machine & Supply Company, Inc.",
+      "slug": "el-dorado-foundry-machine-supply-company-inc"
+    },
+    {
+      "id": 13135,
+      "name": "Matrix Motor Company",
+      "slug": "matrix-motor-company"
+    },
+    {
+      "id": 13141,
+      "name": "New York Motor Company of L.I., Inc.",
+      "slug": "new-york-motor-company-of-l-i-inc"
+    },
+    {
+      "id": 13291,
+      "name": "Stiles Trailer Company",
+      "slug": "stiles-trailer-company"
+    },
+    {
+      "id": 13315,
+      "name": "The Perfection Company",
+      "slug": "the-perfection-company"
+    },
+    {
+      "id": 13323,
+      "name": "Groundpounder",
+      "slug": "groundpounder"
+    },
+    {
+      "id": 13324,
+      "name": "Fat Pounder",
+      "slug": "fat-pounder"
+    },
+    {
+      "id": 13345,
+      "name": "Windward Campers Inc",
+      "slug": "windward-campers-inc"
+    },
+    {
+      "id": 13364,
+      "name": "Imperial Trailer Manufacturing",
+      "slug": "imperial-trailer-manufacturing"
+    },
+    {
+      "id": 13539,
+      "name": "T-Rex RR",
+      "slug": "t-rex-rr"
+    },
+    {
+      "id": 13540,
+      "name": "V13R",
+      "slug": "v13r"
+    },
+    {
+      "id": 13636,
+      "name": "Timpte",
+      "slug": "timpte"
+    },
+    {
+      "id": 13787,
+      "name": "TMP Truck & Trailer",
+      "slug": "tmp-truck-trailer"
+    },
+    {
+      "id": 14004,
+      "name": "Compaks",
+      "slug": "compaks"
+    },
+    {
+      "id": 14051,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 14177,
+      "name": "Global Power Components",
+      "slug": "global-power-components"
+    },
+    {
+      "id": 14191,
+      "name": "Inland Empire Trailers",
+      "slug": "inland-empire-trailers"
+    },
+    {
+      "id": 14251,
+      "name": "Classy Chassis Campers",
+      "slug": "classy-chassis-campers"
+    },
+    {
+      "id": 14268,
+      "name": "Wellspring Components, LLC",
+      "slug": "wellspring-components-llc"
+    },
+    {
+      "id": 14284,
+      "name": "Olympic",
+      "slug": "olympic"
+    },
+    {
+      "id": 14361,
+      "name": "Ramptek Trailers",
+      "slug": "ramptek-trailers"
+    },
+    {
+      "id": 14364,
+      "name": "TINY CAMPER COMPANY",
+      "slug": "tiny-camper-company"
+    },
+    {
+      "id": 14490,
+      "name": "Pack Mule Camper",
+      "slug": "pack-mule-camper"
+    },
+    {
+      "id": 14556,
+      "name": "X Series",
+      "slug": "x-series"
+    },
+    {
+      "id": 14557,
+      "name": "TH Series",
+      "slug": "th-series"
+    },
+    {
+      "id": 14558,
+      "name": "Hybrid Series",
+      "slug": "hybrid-series"
+    },
+    {
+      "id": 14700,
+      "name": "Modern",
+      "slug": "modern"
+    },
+    {
+      "id": 14701,
+      "name": "Retro",
+      "slug": "retro"
+    },
+    {
+      "id": 14711,
+      "name": "TR7",
+      "slug": "tr7"
+    },
+    {
+      "id": 14712,
+      "name": "TR8",
+      "slug": "tr8"
+    },
+    {
+      "id": 14780,
+      "name": "Xplor Campers",
+      "slug": "xplor-campers"
+    },
+    {
+      "id": 15033,
+      "name": "Simpson Diversified Metal Products",
+      "slug": "simpson-diversified-metal-products"
+    },
+    {
+      "id": 15071,
+      "name": "Street Scrambler",
+      "slug": "street-scrambler"
+    },
+    {
+      "id": 15193,
+      "name": "1500 Foldaway",
+      "slug": "1500-foldaway"
+    },
+    {
+      "id": 15600,
+      "name": "Systems Technology Company",
+      "slug": "systems-technology-company"
+    },
+    {
+      "id": 15601,
+      "name": "T & M Equipment",
+      "slug": "t-m-equipment"
+    },
+    {
+      "id": 15683,
+      "name": "Western Metals Company Inc",
+      "slug": "western-metals-company-inc"
+    },
+    {
+      "id": 15822,
+      "name": "Camp-Let Trailer",
+      "slug": "camp-let-trailer"
+    },
+    {
+      "id": 15827,
+      "name": "Champagne Trailer Mfg.",
+      "slug": "champagne-trailer-mfg"
+    },
+    {
+      "id": 15828,
+      "name": "Champion Manufacturing Inc",
+      "slug": "champion-manufacturing-inc"
+    },
+    {
+      "id": 15838,
+      "name": "Brainard Kilman Drill Company",
+      "slug": "brainard-kilman-drill-company"
+    },
+    {
+      "id": 15846,
+      "name": "Martin Camper",
+      "slug": "martin-camper"
+    },
+    {
+      "id": 15951,
+      "name": "500WC S",
+      "slug": "500wc-s"
+    },
+    {
+      "id": 15952,
+      "name": "600WC S",
+      "slug": "600wc-s"
+    },
+    {
+      "id": 15953,
+      "name": "600WC SS",
+      "slug": "600wc-ss"
+    },
+    {
+      "id": 15954,
+      "name": "600HC",
+      "slug": "600hc"
+    },
+    {
+      "id": 15955,
+      "name": "600WC SD",
+      "slug": "600wc-sd"
+    },
+    {
+      "id": 15956,
+      "name": "600JBG",
+      "slug": "600jbg"
+    },
+    {
+      "id": 15957,
+      "name": "600RC SG",
+      "slug": "600rc-sg"
+    },
+    {
+      "id": 15958,
+      "name": "600G",
+      "slug": "600g"
+    },
+    {
+      "id": 15959,
+      "name": "750WCS",
+      "slug": "750wcs"
+    },
+    {
+      "id": 15960,
+      "name": "750WC SD",
+      "slug": "750wc-sd"
+    },
+    {
+      "id": 15962,
+      "name": "750WC SS",
+      "slug": "750wc-ss"
+    },
+    {
+      "id": 15963,
+      "name": "750WC SGS",
+      "slug": "750wc-sgs"
+    },
+    {
+      "id": 15964,
+      "name": "1000WCSG",
+      "slug": "1000wcsg"
+    },
+    {
+      "id": 15965,
+      "name": "1000RCSG",
+      "slug": "1000rcsg"
+    },
+    {
+      "id": 15966,
+      "name": "1100WCSG",
+      "slug": "1100wcsg"
+    },
+    {
+      "id": 15967,
+      "name": "1100RCSG",
+      "slug": "1100rcsg"
+    },
+    {
+      "id": 15969,
+      "name": "1300WCS",
+      "slug": "1300wcs"
+    },
+    {
+      "id": 15970,
+      "name": "1300RCS",
+      "slug": "1300rcs"
+    },
+    {
+      "id": 15971,
+      "name": "1300RDF",
+      "slug": "1300rdf"
+    },
+    {
+      "id": 15972,
+      "name": "500WCSG",
+      "slug": "500wcsg"
+    },
+    {
+      "id": 15973,
+      "name": "600WCSG",
+      "slug": "600wcsg"
+    },
+    {
+      "id": 15974,
+      "name": "600WCSGS",
+      "slug": "600wcsgs"
+    },
+    {
+      "id": 15975,
+      "name": "600HCG",
+      "slug": "600hcg"
+    },
+    {
+      "id": 15976,
+      "name": "600JB",
+      "slug": "600jb"
+    },
+    {
+      "id": 15978,
+      "name": "600",
+      "slug": "600"
+    },
+    {
+      "id": 15979,
+      "name": "600RCS",
+      "slug": "600rcs"
+    },
+    {
+      "id": 15980,
+      "name": "600WCSGD",
+      "slug": "600wcsgd"
+    },
+    {
+      "id": 15981,
+      "name": "750WCSGD",
+      "slug": "750wcsgd"
+    },
+    {
+      "id": 15982,
+      "name": "750RCSG",
+      "slug": "750rcsg"
+    },
+    {
+      "id": 15983,
+      "name": "1000WCS",
+      "slug": "1000wcs"
+    },
+    {
+      "id": 15984,
+      "name": "1000RCS",
+      "slug": "1000rcs"
+    },
+    {
+      "id": 15986,
+      "name": "1100RCS",
+      "slug": "1100rcs"
+    },
+    {
+      "id": 15987,
+      "name": "1100WCSD",
+      "slug": "1100wcsd"
+    },
+    {
+      "id": 15988,
+      "name": "1100WCSS",
+      "slug": "1100wcss"
+    },
+    {
+      "id": 15989,
+      "name": "1300WCSG",
+      "slug": "1300wcsg"
+    },
+    {
+      "id": 15990,
+      "name": "1300RCSG",
+      "slug": "1300rcsg"
+    },
+    {
+      "id": 15991,
+      "name": "1300RDFG",
+      "slug": "1300rdfg"
+    },
+    {
+      "id": 15992,
+      "name": "1800RCS",
+      "slug": "1800rcs"
+    },
+    {
+      "id": 15993,
+      "name": "1800RDF",
+      "slug": "1800rdf"
+    },
+    {
+      "id": 15994,
+      "name": "2000RCS",
+      "slug": "2000rcs"
+    },
+    {
+      "id": 15995,
+      "name": "2000RDF",
+      "slug": "2000rdf"
+    },
+    {
+      "id": 15996,
+      "name": "2600RCSG",
+      "slug": "2600rcsg"
+    },
+    {
+      "id": 15997,
+      "name": "2600RCS",
+      "slug": "2600rcs"
+    },
+    {
+      "id": 15999,
+      "name": "2700RDF",
+      "slug": "2700rdf"
+    },
+    {
+      "id": 16004,
+      "name": "5000RDF",
+      "slug": "5000rdf"
+    },
+    {
+      "id": 16005,
+      "name": "SA1400G",
+      "slug": "sa1400g"
+    },
+    {
+      "id": 16006,
+      "name": "SA1420G",
+      "slug": "sa1420g"
+    },
+    {
+      "id": 16007,
+      "name": "SA1800",
+      "slug": "sa1800"
+    },
+    {
+      "id": 16008,
+      "name": "SA2000",
+      "slug": "sa2000"
+    },
+    {
+      "id": 16009,
+      "name": "SA2600",
+      "slug": "sa2600"
+    },
+    {
+      "id": 16010,
+      "name": "SA2600GS",
+      "slug": "sa2600gs"
+    },
+    {
+      "id": 16011,
+      "name": "SA2700GS",
+      "slug": "sa2700gs"
+    },
+    {
+      "id": 16012,
+      "name": "SA3000",
+      "slug": "sa3000"
+    },
+    {
+      "id": 16013,
+      "name": "SA3500G",
+      "slug": "sa3500g"
+    },
+    {
+      "id": 16014,
+      "name": "SA4500G",
+      "slug": "sa4500g"
+    },
+    {
+      "id": 16015,
+      "name": "SA6500G",
+      "slug": "sa6500g"
+    },
+    {
+      "id": 16016,
+      "name": "LU600",
+      "slug": "lu600"
+    },
+    {
+      "id": 16017,
+      "name": "LU4X8",
+      "slug": "lu4x8"
+    },
+    {
+      "id": 16018,
+      "name": "LU6X10",
+      "slug": "lu6x10"
+    },
+    {
+      "id": 16019,
+      "name": "LU6X12T",
+      "slug": "lu6x12t"
+    },
+    {
+      "id": 16020,
+      "name": "LU8X12T",
+      "slug": "lu8x12t"
+    },
+    {
+      "id": 16021,
+      "name": "LU6X14",
+      "slug": "lu6x14"
+    },
+    {
+      "id": 16022,
+      "name": "D33",
+      "slug": "d33"
+    },
+    {
+      "id": 16024,
+      "name": "2600SDKG",
+      "slug": "2600sdkg"
+    },
+    {
+      "id": 16025,
+      "name": "1500RCST",
+      "slug": "1500rcst"
+    },
+    {
+      "id": 16026,
+      "name": "3000RCS",
+      "slug": "3000rcs"
+    },
+    {
+      "id": 16027,
+      "name": "4500RDFG",
+      "slug": "4500rdfg"
+    },
+    {
+      "id": 16028,
+      "name": "SA1500",
+      "slug": "sa1500"
+    },
+    {
+      "id": 16029,
+      "name": "SA2700",
+      "slug": "sa2700"
+    },
+    {
+      "id": 16030,
+      "name": "SA3500",
+      "slug": "sa3500"
+    },
+    {
+      "id": 16031,
+      "name": "SA3000DG",
+      "slug": "sa3000dg"
+    },
+    {
+      "id": 16032,
+      "name": "SA4500SG",
+      "slug": "sa4500sg"
+    },
+    {
+      "id": 16034,
+      "name": "SA4500GD",
+      "slug": "sa4500gd"
+    },
+    {
+      "id": 16035,
+      "name": "SA3500GDK",
+      "slug": "sa3500gdk"
+    },
+    {
+      "id": 16108,
+      "name": "AMPHI-RANGER",
+      "slug": "amphi-ranger"
+    },
+    {
+      "id": 16109,
+      "name": "LU4X4",
+      "slug": "lu4x4"
+    },
+    {
+      "id": 16110,
+      "name": "1800RCSG",
+      "slug": "1800rcsg"
+    },
+    {
+      "id": 16111,
+      "name": "1800RDFG",
+      "slug": "1800rdfg"
+    },
+    {
+      "id": 16112,
+      "name": "2000RCSG",
+      "slug": "2000rcsg"
+    },
+    {
+      "id": 16113,
+      "name": "2000RDFG",
+      "slug": "2000rdfg"
+    },
+    {
+      "id": 16114,
+      "name": "2600RDF",
+      "slug": "2600rdf"
+    },
+    {
+      "id": 16115,
+      "name": "2600RDFG",
+      "slug": "2600rdfg"
+    },
+    {
+      "id": 16116,
+      "name": "2700RCSG",
+      "slug": "2700rcsg"
+    },
+    {
+      "id": 16121,
+      "name": "4500RDF",
+      "slug": "4500rdf"
+    },
+    {
+      "id": 16122,
+      "name": "SA1400",
+      "slug": "sa1400"
+    },
+    {
+      "id": 16124,
+      "name": "SA1420",
+      "slug": "sa1420"
+    },
+    {
+      "id": 16126,
+      "name": "SA1800G",
+      "slug": "sa1800g"
+    },
+    {
+      "id": 16127,
+      "name": "SA2000G",
+      "slug": "sa2000g"
+    },
+    {
+      "id": 16128,
+      "name": "SA2600G",
+      "slug": "sa2600g"
+    },
+    {
+      "id": 16129,
+      "name": "SA2700G",
+      "slug": "sa2700g"
+    },
+    {
+      "id": 16130,
+      "name": "SA2200G",
+      "slug": "sa2200g"
+    },
+    {
+      "id": 16131,
+      "name": "SA3000G",
+      "slug": "sa3000g"
+    },
+    {
+      "id": 16132,
+      "name": "SA3500GS",
+      "slug": "sa3500gs"
+    },
+    {
+      "id": 16133,
+      "name": "SA5500",
+      "slug": "sa5500"
+    },
+    {
+      "id": 16134,
+      "name": "SA6500",
+      "slug": "sa6500"
+    },
+    {
+      "id": 16135,
+      "name": "LU6X8",
+      "slug": "lu6x8"
+    },
+    {
+      "id": 16136,
+      "name": "LU5X18",
+      "slug": "lu5x18"
+    },
+    {
+      "id": 16137,
+      "name": "LU6X10T",
+      "slug": "lu6x10t"
+    },
+    {
+      "id": 16138,
+      "name": "LU7X10T",
+      "slug": "lu7x10t"
+    },
+    {
+      "id": 16139,
+      "name": "LU6X16",
+      "slug": "lu6x16"
+    },
+    {
+      "id": 16140,
+      "name": "750HCG",
+      "slug": "750hcg"
+    },
+    {
+      "id": 16141,
+      "name": "2200RDF",
+      "slug": "2200rdf"
+    },
+    {
+      "id": 16143,
+      "name": "1500RDFT",
+      "slug": "1500rdft"
+    },
+    {
+      "id": 16144,
+      "name": "3500RDF",
+      "slug": "3500rdf"
+    },
+    {
+      "id": 16145,
+      "name": "5000RDFG",
+      "slug": "5000rdfg"
+    },
+    {
+      "id": 16146,
+      "name": "SA2200",
+      "slug": "sa2200"
+    },
+    {
+      "id": 16147,
+      "name": "SA3000D",
+      "slug": "sa3000d"
+    },
+    {
+      "id": 16148,
+      "name": "3000RDFG",
+      "slug": "3000rdfg"
+    },
+    {
+      "id": 16149,
+      "name": "SA5500G",
+      "slug": "sa5500g"
+    },
+    {
+      "id": 16150,
+      "name": "SA2600GD",
+      "slug": "sa2600gd"
+    },
+    {
+      "id": 16152,
+      "name": "SA1800GS",
+      "slug": "sa1800gs"
+    },
+    {
+      "id": 16153,
+      "name": "SA3000GS",
+      "slug": "sa3000gs"
+    },
+    {
+      "id": 16154,
+      "name": "SA5500GDK",
+      "slug": "sa5500gdk"
+    },
+    {
+      "id": 16155,
+      "name": "SA9500G",
+      "slug": "sa9500g"
+    },
+    {
+      "id": 16156,
+      "name": "SA9500",
+      "slug": "sa9500"
+    },
+    {
+      "id": 16157,
+      "name": "LU6X12",
+      "slug": "lu6x12"
+    },
+    {
+      "id": 16158,
+      "name": "1500RCS",
+      "slug": "1500rcs"
+    },
+    {
+      "id": 16159,
+      "name": "1500RDF",
+      "slug": "1500rdf"
+    },
+    {
+      "id": 16160,
+      "name": "SA3100",
+      "slug": "sa3100"
+    },
+    {
+      "id": 16161,
+      "name": "SA3200",
+      "slug": "sa3200"
+    },
+    {
+      "id": 16162,
+      "name": "SA3200G",
+      "slug": "sa3200g"
+    },
+    {
+      "id": 16163,
+      "name": "LDO 1762",
+      "slug": "ldo-1762"
+    },
+    {
+      "id": 16164,
+      "name": "LD0 1972",
+      "slug": "ld0-1972"
+    },
+    {
+      "id": 16166,
+      "name": "LU5X10T",
+      "slug": "lu5x10t"
+    },
+    {
+      "id": 16167,
+      "name": "LDO1562",
+      "slug": "ldo1562"
+    },
+    {
+      "id": 16168,
+      "name": "PT2700T",
+      "slug": "pt2700t"
+    },
+    {
+      "id": 16169,
+      "name": "SA 3300G",
+      "slug": "sa-3300g"
+    },
+    {
+      "id": 16170,
+      "name": "SA 4300 G",
+      "slug": "sa-4300-g"
+    },
+    {
+      "id": 16171,
+      "name": "LDO 1860 G",
+      "slug": "ldo-1860-g"
+    },
+    {
+      "id": 16172,
+      "name": "LDO 1772",
+      "slug": "ldo-1772"
+    },
+    {
+      "id": 16173,
+      "name": "SA 1926",
+      "slug": "sa-1926"
+    },
+    {
+      "id": 16174,
+      "name": "LU5X10",
+      "slug": "lu5x10"
+    },
+    {
+      "id": 16175,
+      "name": "LDO1660",
+      "slug": "ldo1660"
+    },
+    {
+      "id": 16176,
+      "name": "SA1612",
+      "slug": "sa1612"
+    },
+    {
+      "id": 16177,
+      "name": "LDO1660G",
+      "slug": "ldo1660g"
+    },
+    {
+      "id": 16178,
+      "name": "SA3400 G",
+      "slug": "sa3400-g"
+    },
+    {
+      "id": 16179,
+      "name": "SA 4400 G",
+      "slug": "sa-4400-g"
+    },
+    {
+      "id": 16183,
+      "name": "APOLLO TRAILER COMPANY",
+      "slug": "apollo-trailer-company"
+    },
+    {
+      "id": 16202,
+      "name": "Unicell Body Company",
+      "slug": "unicell-body-company"
+    },
+    {
+      "id": 16205,
+      "name": "750WCSG",
+      "slug": "750wcsg"
+    },
+    {
+      "id": 16206,
+      "name": "MT800GK/GK-1/GK-2/GK-3",
+      "slug": "mt800gk-gk-1-gk-2-gk-3"
+    },
+    {
+      "id": 16207,
+      "name": "MT150(T-A/T-2/T-8D/T-3E/T-26/T-27/T-18B/T-29/T-21)(GK/GK-2/GK-3)/125(T-15/T-24/T-21)",
+      "slug": "mt150-t-a-t-2-t-8d-t-3e-t-26-t-27-t-18b-t-29-t-21-gk-gk-2-gk-3-125-t-15-t-24-t-21"
+    },
+    {
+      "id": 16208,
+      "name": "2700RCS",
+      "slug": "2700rcs"
+    },
+    {
+      "id": 16218,
+      "name": "Custom Line Campers",
+      "slug": "custom-line-campers"
+    },
+    {
+      "id": 16253,
+      "name": "Dempster Industries Inc",
+      "slug": "dempster-industries-inc"
+    },
+    {
+      "id": 16271,
+      "name": "Duncan Supply Company",
+      "slug": "duncan-supply-company"
+    },
+    {
+      "id": 16311,
+      "name": "RAMP AGE TRAILER CO.",
+      "slug": "ramp-age-trailer-co"
+    },
+    {
+      "id": 16314,
+      "name": "1300WCSS",
+      "slug": "1300wcss"
+    },
+    {
+      "id": 16315,
+      "name": "SA1800S",
+      "slug": "sa1800s"
+    },
+    {
+      "id": 16317,
+      "name": "SA2700S",
+      "slug": "sa2700s"
+    },
+    {
+      "id": 16318,
+      "name": "SA3000S",
+      "slug": "sa3000s"
+    },
+    {
+      "id": 16319,
+      "name": "SA3500S",
+      "slug": "sa3500s"
+    },
+    {
+      "id": 16320,
+      "name": "SA4500S",
+      "slug": "sa4500s"
+    },
+    {
+      "id": 16321,
+      "name": "1500RCSG",
+      "slug": "1500rcsg"
+    },
+    {
+      "id": 16322,
+      "name": "1500RDFG",
+      "slug": "1500rdfg"
+    },
+    {
+      "id": 16323,
+      "name": "SA3100G",
+      "slug": "sa3100g"
+    },
+    {
+      "id": 16451,
+      "name": "Acro Trailer Company",
+      "slug": "acro-trailer-company"
+    },
+    {
+      "id": 16750,
+      "name": "TL-15",
+      "slug": "tl-15"
+    },
+    {
+      "id": 16751,
+      "name": "TL-17",
+      "slug": "tl-17"
+    },
+    {
+      "id": 16752,
+      "name": "TL-19",
+      "slug": "tl-19"
+    },
+    {
+      "id": 16754,
+      "name": "TL-T15",
+      "slug": "tl-t15"
+    },
+    {
+      "id": 16755,
+      "name": "TL-T17",
+      "slug": "tl-t17"
+    },
+    {
+      "id": 16756,
+      "name": "TL-T19",
+      "slug": "tl-t19"
+    },
+    {
+      "id": 16757,
+      "name": "TL-T21",
+      "slug": "tl-t21"
+    },
+    {
+      "id": 16758,
+      "name": "CMC-15",
+      "slug": "cmc-15"
+    },
+    {
+      "id": 16759,
+      "name": "VOL-15",
+      "slug": "vol-15"
+    },
+    {
+      "id": 16760,
+      "name": "TL-16",
+      "slug": "tl-16"
+    },
+    {
+      "id": 16761,
+      "name": "TL-18",
+      "slug": "tl-18"
+    },
+    {
+      "id": 16762,
+      "name": "TL-20",
+      "slug": "tl-20"
+    },
+    {
+      "id": 16763,
+      "name": "TL-22",
+      "slug": "tl-22"
+    },
+    {
+      "id": 16764,
+      "name": "TL-T16",
+      "slug": "tl-t16"
+    },
+    {
+      "id": 16765,
+      "name": "TL-T18",
+      "slug": "tl-t18"
+    },
+    {
+      "id": 16766,
+      "name": "TL-T20",
+      "slug": "tl-t20"
+    },
+    {
+      "id": 16767,
+      "name": "TL-T22",
+      "slug": "tl-t22"
+    },
+    {
+      "id": 16768,
+      "name": "CMC-16",
+      "slug": "cmc-16"
+    },
+    {
+      "id": 16769,
+      "name": "VOL-16",
+      "slug": "vol-16"
+    },
+    {
+      "id": 16770,
+      "name": "VOL-18",
+      "slug": "vol-18"
+    },
+    {
+      "id": 16771,
+      "name": "VOL-17",
+      "slug": "vol-17"
+    },
+    {
+      "id": 16772,
+      "name": "VOL-19",
+      "slug": "vol-19"
+    },
+    {
+      "id": 16773,
+      "name": "TL-ST23",
+      "slug": "tl-st23"
+    },
+    {
+      "id": 16774,
+      "name": "TL-ST25",
+      "slug": "tl-st25"
+    },
+    {
+      "id": 16775,
+      "name": "TL-ST29",
+      "slug": "tl-st29"
+    },
+    {
+      "id": 16776,
+      "name": "TL-ST31",
+      "slug": "tl-st31"
+    },
+    {
+      "id": 16777,
+      "name": "TL-ST22",
+      "slug": "tl-st22"
+    },
+    {
+      "id": 16778,
+      "name": "TL-ST24",
+      "slug": "tl-st24"
+    },
+    {
+      "id": 16779,
+      "name": "TL-ST26",
+      "slug": "tl-st26"
+    },
+    {
+      "id": 16780,
+      "name": "TL-ST28",
+      "slug": "tl-st28"
+    },
+    {
+      "id": 16781,
+      "name": "TL-ST30",
+      "slug": "tl-st30"
+    },
+    {
+      "id": 16782,
+      "name": "TL-ST32",
+      "slug": "tl-st32"
+    },
+    {
+      "id": 16784,
+      "name": "TL-ST27",
+      "slug": "tl-st27"
+    },
+    {
+      "id": 17241,
+      "name": "MaxiScooter",
+      "slug": "maxiscooter"
+    },
+    {
+      "id": 17242,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 17299,
+      "name": "LIGHT CAMPERS, INC.",
+      "slug": "light-campers-inc"
+    },
+    {
+      "id": 17339,
+      "name": "Scranton Manufacturing Company Inc",
+      "slug": "scranton-manufacturing-company-inc"
+    },
+    {
+      "id": 17380,
+      "name": "LOGANO TRUCKING CO INC",
+      "slug": "logano-trucking-co-inc"
+    },
+    {
+      "id": 17402,
+      "name": "Brougham/Bel-Aire",
+      "slug": "brougham-bel-aire"
+    },
+    {
+      "id": 17566,
+      "name": "J and P Trailer Company",
+      "slug": "j-and-p-trailer-company"
+    },
+    {
+      "id": 17604,
+      "name": "Hart Steel Company",
+      "slug": "hart-steel-company"
+    },
+    {
+      "id": 17634,
+      "name": "RUFFNECK TRAILER COMPANY, INC.",
+      "slug": "ruffneck-trailer-company-inc"
+    },
+    {
+      "id": 17649,
+      "name": "HAVOC 113FTU",
+      "slug": "havoc-113ftu"
+    },
+    {
+      "id": 17650,
+      "name": "HAVOC SLAYER",
+      "slug": "havoc-slayer"
+    },
+    {
+      "id": 17651,
+      "name": "HAVOC IRON FLIGHT",
+      "slug": "havoc-iron-flight"
+    },
+    {
+      "id": 17652,
+      "name": "HAVOC 124SS",
+      "slug": "havoc-124ss"
+    },
+    {
+      "id": 17672,
+      "name": "M.B. BOWEN COMPANY LLC",
+      "slug": "m-b-bowen-company-llc"
+    },
+    {
+      "id": 17683,
+      "name": "Platform 1",
+      "slug": "platform-1"
+    },
+    {
+      "id": 17684,
+      "name": "Platform 2",
+      "slug": "platform-2"
+    },
+    {
+      "id": 17709,
+      "name": "INLAND EMPIRE CHOPPERS",
+      "slug": "inland-empire-choppers"
+    },
+    {
+      "id": 17759,
+      "name": "THOMPSON CHOPPERS INC",
+      "slug": "thompson-choppers-inc"
+    },
+    {
+      "id": 17762,
+      "name": "System \"1\"",
+      "slug": "system-1"
+    },
+    {
+      "id": 17763,
+      "name": "System \"2\"",
+      "slug": "system-2"
+    },
+    {
+      "id": 17764,
+      "name": "System \"3\"",
+      "slug": "system-3"
+    },
+    {
+      "id": 17765,
+      "name": "System \"4\"",
+      "slug": "system-4"
+    },
+    {
+      "id": 17766,
+      "name": "System \"5\"",
+      "slug": "system-5"
+    },
+    {
+      "id": 17795,
+      "name": "CARY CART COMPANY",
+      "slug": "cary-cart-company"
+    },
+    {
+      "id": 17911,
+      "name": "CAMPER PRODUCT INC",
+      "slug": "camper-product-inc"
+    },
+    {
+      "id": 17924,
+      "name": "KEMP KUSTOMS MOTORCYCLE",
+      "slug": "kemp-kustoms-motorcycle"
+    },
+    {
+      "id": 17968,
+      "name": "E Z Dumper Products LLC",
+      "slug": "e-z-dumper-products-llc"
+    },
+    {
+      "id": 17970,
+      "name": "THE HYDROSEEDING COMPANY LLC",
+      "slug": "the-hydroseeding-company-llc"
+    },
+    {
+      "id": 17985,
+      "name": "CYGNUS MANUFACTURING COMPANY (CMC)",
+      "slug": "cygnus-manufacturing-company-cmc"
+    },
+    {
+      "id": 17990,
+      "name": "EXCALIBUR TRAILER COMPANY",
+      "slug": "excalibur-trailer-company"
+    },
+    {
+      "id": 18017,
+      "name": "TEMPEST CYCLES",
+      "slug": "tempest-cycles"
+    },
+    {
+      "id": 18107,
+      "name": "DORCHEAT MANUFACTURING COMPANY",
+      "slug": "dorcheat-manufacturing-company"
+    },
+    {
+      "id": 18115,
+      "name": "GIDDINGS MACHINE COMPANY, INC.",
+      "slug": "giddings-machine-company-inc"
+    },
+    {
+      "id": 18123,
+      "name": "ALLISON DUMP BODIES & TRAILERS",
+      "slug": "allison-dump-bodies-trailers"
+    },
+    {
+      "id": 18138,
+      "name": "B's In A Pod Camping LLC",
+      "slug": "b-s-in-a-pod-camping-llc"
+    },
+    {
+      "id": 18161,
+      "name": "DAVID BREWER IMPLEMENT INC.",
+      "slug": "david-brewer-implement-inc"
+    },
+    {
+      "id": 18188,
+      "name": "Vernon Trailer Company",
+      "slug": "vernon-trailer-company"
+    },
+    {
+      "id": 18189,
+      "name": "CONTRACTORS SPECIALTIES COMPANY/WATER WORKS",
+      "slug": "contractors-specialties-company-water-works"
+    },
+    {
+      "id": 18230,
+      "name": "400",
+      "slug": "400"
+    },
+    {
+      "id": 18231,
+      "name": "600",
+      "slug": "600"
+    },
+    {
+      "id": 18232,
+      "name": "1000",
+      "slug": "1000"
+    },
+    {
+      "id": 18233,
+      "name": "1200",
+      "slug": "1200"
+    },
+    {
+      "id": 18279,
+      "name": "JIM CAMPEN TRAILERS",
+      "slug": "jim-campen-trailers"
+    },
+    {
+      "id": 18281,
+      "name": "TEXAS TRAILER COMPANY",
+      "slug": "texas-trailer-company"
+    },
+    {
+      "id": 18354,
+      "name": "PRECISION EQUIPMENT COMPANY, INC.",
+      "slug": "precision-equipment-company-inc"
+    },
+    {
+      "id": 18379,
+      "name": "Loadmaster Trailer Company Ltd",
+      "slug": "loadmaster-trailer-company-ltd"
+    },
+    {
+      "id": 18392,
+      "name": "EXPLORER VAN COMPANY",
+      "slug": "explorer-van-company"
+    },
+    {
+      "id": 18429,
+      "name": "ProStar 190 S",
+      "slug": "prostar-190-s"
+    },
+    {
+      "id": 18430,
+      "name": "ProStar 190 T",
+      "slug": "prostar-190-t"
+    },
+    {
+      "id": 18431,
+      "name": "Barefoot 200 S",
+      "slug": "barefoot-200-s"
+    },
+    {
+      "id": 18432,
+      "name": "ProStar 205 S",
+      "slug": "prostar-205-s"
+    },
+    {
+      "id": 18433,
+      "name": "ProStar 205 T",
+      "slug": "prostar-205-t"
+    },
+    {
+      "id": 18434,
+      "name": "Mari Star 225V T",
+      "slug": "mari-star-225v-t"
+    },
+    {
+      "id": 18435,
+      "name": "Mari Star 200V T",
+      "slug": "mari-star-200v-t"
+    },
+    {
+      "id": 18436,
+      "name": "Mari Star 200V S",
+      "slug": "mari-star-200v-s"
+    },
+    {
+      "id": 18453,
+      "name": "Olympic Manufacturing and Sales, Inc.",
+      "slug": "olympic-manufacturing-and-sales-inc"
+    },
+    {
+      "id": 18582,
+      "name": "OLYMPIC FIBERGLASS INDUSTRIES, INC",
+      "slug": "olympic-fiberglass-industries-inc"
+    },
+    {
+      "id": 18594,
+      "name": "44553",
+      "slug": "44553"
+    },
+    {
+      "id": 18595,
+      "name": "22614",
+      "slug": "22614"
+    },
+    {
+      "id": 18596,
+      "name": "22614G",
+      "slug": "22614g"
+    },
+    {
+      "id": 18597,
+      "name": "32614",
+      "slug": "32614"
+    },
+    {
+      "id": 18598,
+      "name": "60212C",
+      "slug": "60212c"
+    },
+    {
+      "id": 18599,
+      "name": "60213C",
+      "slug": "60213c"
+    },
+    {
+      "id": 18600,
+      "name": "68009HD",
+      "slug": "68009hd"
+    },
+    {
+      "id": 18601,
+      "name": "68021HD",
+      "slug": "68021hd"
+    },
+    {
+      "id": 18602,
+      "name": "60216C",
+      "slug": "60216c"
+    },
+    {
+      "id": 18603,
+      "name": "38018C",
+      "slug": "38018c"
+    },
+    {
+      "id": 18604,
+      "name": "60219C",
+      "slug": "60219c"
+    },
+    {
+      "id": 18605,
+      "name": "60220C",
+      "slug": "60220c"
+    },
+    {
+      "id": 18606,
+      "name": "68020C",
+      "slug": "68020c"
+    },
+    {
+      "id": 18607,
+      "name": "68010C",
+      "slug": "68010c"
+    },
+    {
+      "id": 18608,
+      "name": "60218C",
+      "slug": "60218c"
+    },
+    {
+      "id": 18610,
+      "name": "Debris blower",
+      "slug": "debris-blower"
+    },
+    {
+      "id": 18611,
+      "name": "Log splitter",
+      "slug": "log-splitter"
+    },
+    {
+      "id": 18612,
+      "name": "Concrete mixer",
+      "slug": "concrete-mixer"
+    },
+    {
+      "id": 18613,
+      "name": "Mortar mixer",
+      "slug": "mortar-mixer"
+    },
+    {
+      "id": 18620,
+      "name": "Temples Trailer Sales Inc",
+      "slug": "temples-trailer-sales-inc"
+    },
+    {
+      "id": 18655,
+      "name": "U-Dump Trailers LLC",
+      "slug": "u-dump-trailers-llc"
+    },
+    {
+      "id": 18771,
+      "name": "Camper Exchange",
+      "slug": "camper-exchange"
+    },
+    {
+      "id": 18808,
+      "name": "FIBERGLASS PROTOTYPES DEVELOPMENT MANUFACTURING COMPANY",
+      "slug": "fiberglass-prototypes-development-manufacturing-company"
+    },
+    {
+      "id": 18810,
+      "name": "JAMES EQUIPMENT COMPANY, INC",
+      "slug": "james-equipment-company-inc"
+    },
+    {
+      "id": 18817,
+      "name": "SUGGS MANUFACTURING COMPANY",
+      "slug": "suggs-manufacturing-company"
+    },
+    {
+      "id": 18821,
+      "name": "1955",
+      "slug": "1955"
+    },
+    {
+      "id": 18822,
+      "name": "1956",
+      "slug": "1956"
+    },
+    {
+      "id": 18823,
+      "name": "UNION CITY BODY COMPANY INCORP.",
+      "slug": "union-city-body-company-incorp"
+    },
+    {
+      "id": 18934,
+      "name": "FISHER WELDING COMPANY",
+      "slug": "fisher-welding-company"
+    },
+    {
+      "id": 19018,
+      "name": "MOBILE UNIT",
+      "slug": "mobile-unit"
+    },
+    {
+      "id": 19019,
+      "name": "TIRE CUTTER",
+      "slug": "tire-cutter"
+    },
+    {
+      "id": 19020,
+      "name": "POWER CUTTER",
+      "slug": "power-cutter"
+    },
+    {
+      "id": 19021,
+      "name": "SUPER CUTTER",
+      "slug": "super-cutter"
+    },
+    {
+      "id": 19022,
+      "name": "MISCELLANEOUS TRAILERS",
+      "slug": "miscellaneous-trailers"
+    },
+    {
+      "id": 19281,
+      "name": "NATIONAL MANUFACTURING COMPANY",
+      "slug": "national-manufacturing-company"
+    },
+    {
+      "id": 19563,
+      "name": "LIMBO CONTAINER COMPANY",
+      "slug": "limbo-container-company"
+    },
+    {
+      "id": 19588,
+      "name": "FANTASY COACH COMPANY, INC",
+      "slug": "fantasy-coach-company-inc"
+    },
+    {
+      "id": 19636,
+      "name": "AERO",
+      "slug": "aero"
+    },
+    {
+      "id": 19648,
+      "name": "Biscamp's Trailer Sales",
+      "slug": "biscamp-s-trailer-sales"
+    },
+    {
+      "id": 19661,
+      "name": "Foral Company",
+      "slug": "foral-company"
+    },
+    {
+      "id": 19721,
+      "name": "Hansen Mfg. Company",
+      "slug": "hansen-mfg-company"
+    },
+    {
+      "id": 19737,
+      "name": "5 Starr Trailer Company, Inc",
+      "slug": "5-starr-trailer-company-inc"
+    },
+    {
+      "id": 19749,
+      "name": "Cabrillo King",
+      "slug": "cabrillo-king"
+    },
+    {
+      "id": 19750,
+      "name": "Diablo",
+      "slug": "diablo"
+    },
+    {
+      "id": 19751,
+      "name": "Rocket 88",
+      "slug": "rocket-88"
+    },
+    {
+      "id": 19752,
+      "name": "Stingrey",
+      "slug": "stingrey"
+    },
+    {
+      "id": 19753,
+      "name": "Vaquero",
+      "slug": "vaquero"
+    },
+    {
+      "id": 19754,
+      "name": "Ventana",
+      "slug": "ventana"
+    },
+    {
+      "id": 19786,
+      "name": "Spirit",
+      "slug": "spirit"
+    },
+    {
+      "id": 19787,
+      "name": "BigBoy",
+      "slug": "bigboy"
+    },
+    {
+      "id": 19800,
+      "name": "Sunray",
+      "slug": "sunray"
+    },
+    {
+      "id": 19801,
+      "name": "Utility  Service Vehicle (USV)",
+      "slug": "utility-service-vehicle-usv"
+    },
+    {
+      "id": 19814,
+      "name": "Popper Chopper",
+      "slug": "popper-chopper"
+    },
+    {
+      "id": 19815,
+      "name": "Captain America",
+      "slug": "captain-america"
+    },
+    {
+      "id": 19816,
+      "name": "The Billy Bike",
+      "slug": "the-billy-bike"
+    },
+    {
+      "id": 19843,
+      "name": "Custom Trailer Company",
+      "slug": "custom-trailer-company"
+    },
+    {
+      "id": 20291,
+      "name": "'34 Landau",
+      "slug": "34-landau"
+    },
+    {
+      "id": 20292,
+      "name": "'32 Phaeton",
+      "slug": "32-phaeton"
+    },
+    {
+      "id": 20293,
+      "name": "'32 Roadster",
+      "slug": "32-roadster"
+    },
+    {
+      "id": 20294,
+      "name": "'36 Stepside Pickup",
+      "slug": "36-stepside-pickup"
+    },
+    {
+      "id": 20295,
+      "name": "'32 Roadster Wide Body",
+      "slug": "32-roadster-wide-body"
+    },
+    {
+      "id": 20296,
+      "name": "'35 Cabriolet",
+      "slug": "35-cabriolet"
+    },
+    {
+      "id": 20298,
+      "name": "Belt Bulk Bed Trailer",
+      "slug": "belt-bulk-bed-trailer"
+    },
+    {
+      "id": 20299,
+      "name": "Chain Bulk Bed Trailer",
+      "slug": "chain-bulk-bed-trailer"
+    },
+    {
+      "id": 20300,
+      "name": "Belly Dump Trailer",
+      "slug": "belly-dump-trailer"
+    },
+    {
+      "id": 20332,
+      "name": "Thawing Trailer",
+      "slug": "thawing-trailer"
+    },
+    {
+      "id": 20373,
+      "name": "Olympic Trailers Inc",
+      "slug": "olympic-trailers-inc"
+    },
+    {
+      "id": 20375,
+      "name": "MP Trailer & Truck Bodies Inc",
+      "slug": "mp-trailer-truck-bodies-inc"
+    },
+    {
+      "id": 20388,
+      "name": "Troxell Company",
+      "slug": "troxell-company"
+    },
+    {
+      "id": 20516,
+      "name": "A Model Liquid Comptank DOT 412",
+      "slug": "a-model-liquid-comptank-dot-412"
+    },
+    {
+      "id": 20534,
+      "name": "Independence Motorcycle Company",
+      "slug": "independence-motorcycle-company"
+    },
+    {
+      "id": 20560,
+      "name": "Boondock Campers LLC",
+      "slug": "boondock-campers-llc"
+    },
+    {
+      "id": 20569,
+      "name": "Demon Motorcycle",
+      "slug": "demon-motorcycle"
+    },
+    {
+      "id": 20571,
+      "name": "Deluxe",
+      "slug": "deluxe"
+    },
+    {
+      "id": 20584,
+      "name": "Western Construction Components",
+      "slug": "western-construction-components"
+    },
+    {
+      "id": 20587,
+      "name": "Queens Motor Company",
+      "slug": "queens-motor-company"
+    },
+    {
+      "id": 20606,
+      "name": "CPT20F2T1",
+      "slug": "cpt20f2t1"
+    },
+    {
+      "id": 20607,
+      "name": "CPT20F2T2",
+      "slug": "cpt20f2t2"
+    },
+    {
+      "id": 20608,
+      "name": "CPT33F3T1",
+      "slug": "cpt33f3t1"
+    },
+    {
+      "id": 20609,
+      "name": "CPT33F3T2",
+      "slug": "cpt33f3t2"
+    },
+    {
+      "id": 20610,
+      "name": "CPT40F2G1",
+      "slug": "cpt40f2g1"
+    },
+    {
+      "id": 20611,
+      "name": "CPT40F2G2",
+      "slug": "cpt40f2g2"
+    },
+    {
+      "id": 20612,
+      "name": "CPT40F3C1",
+      "slug": "cpt40f3c1"
+    },
+    {
+      "id": 20613,
+      "name": "CPT40F3C2",
+      "slug": "cpt40f3c2"
+    },
+    {
+      "id": 20614,
+      "name": "CPT45F3E1",
+      "slug": "cpt45f3e1"
+    },
+    {
+      "id": 20615,
+      "name": "CPT45F3E2",
+      "slug": "cpt45f3e2"
+    },
+    {
+      "id": 20619,
+      "name": "Revolution Cycle Company",
+      "slug": "revolution-cycle-company"
+    },
+    {
+      "id": 20636,
+      "name": "TJ Raese and Company LLC",
+      "slug": "tj-raese-and-company-llc"
+    },
+    {
+      "id": 20676,
+      "name": "Ameri-Camp Trailer",
+      "slug": "ameri-camp-trailer"
+    },
+    {
+      "id": 20774,
+      "name": "Hampton Amusement Rides LLC",
+      "slug": "hampton-amusement-rides-llc"
+    },
+    {
+      "id": 20794,
+      "name": "THOMPSON PUMP & MANUFACTURING CO., INC. TRAILER",
+      "slug": "thompson-pump-manufacturing-co-inc-trailer"
+    },
+    {
+      "id": 20798,
+      "name": "Ledbetter Welding Company Trailer",
+      "slug": "ledbetter-welding-company-trailer"
+    },
+    {
+      "id": 20832,
+      "name": "TERRADYNE EQUIPMENT COMPANY TRAILER",
+      "slug": "terradyne-equipment-company-trailer"
+    },
+    {
+      "id": 20839,
+      "name": "Ohio Fluid Products Company",
+      "slug": "ohio-fluid-products-company"
+    },
+    {
+      "id": 20941,
+      "name": "Luggage",
+      "slug": "luggage"
+    },
+    {
+      "id": 20942,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 20943,
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "id": 20944,
+      "name": "Parkridge",
+      "slug": "parkridge"
+    },
+    {
+      "id": 20945,
+      "name": "Sunview",
+      "slug": "sunview"
+    },
+    {
+      "id": 20946,
+      "name": "Park River",
+      "slug": "park-river"
+    },
+    {
+      "id": 20947,
+      "name": "Manatee",
+      "slug": "manatee"
+    },
+    {
+      "id": 21083,
+      "name": "Non-Code",
+      "slug": "non-code"
+    },
+    {
+      "id": 21084,
+      "name": "MC-306",
+      "slug": "mc-306"
+    },
+    {
+      "id": 21085,
+      "name": "MC-307",
+      "slug": "mc-307"
+    },
+    {
+      "id": 21086,
+      "name": "MC-312",
+      "slug": "mc-312"
+    },
+    {
+      "id": 21087,
+      "name": "McC-307/MC-312",
+      "slug": "mcc-307-mc-312"
+    },
+    {
+      "id": 21088,
+      "name": "Exemption",
+      "slug": "exemption"
+    },
+    {
+      "id": 21089,
+      "name": "DOT 406",
+      "slug": "dot-406"
+    },
+    {
+      "id": 21090,
+      "name": "DOT 407",
+      "slug": "dot-407"
+    },
+    {
+      "id": 21091,
+      "name": "DOT 412",
+      "slug": "dot-412"
+    },
+    {
+      "id": 21092,
+      "name": "DOT 407/412",
+      "slug": "dot-407-412"
+    },
+    {
+      "id": 21105,
+      "name": "American Trailer Manufacturing Company",
+      "slug": "american-trailer-manufacturing-company"
+    },
+    {
+      "id": 21118,
+      "name": "Rancher Trailer Company, Inc.",
+      "slug": "rancher-trailer-company-inc"
+    },
+    {
+      "id": 21144,
+      "name": "Tow Dolly",
+      "slug": "tow-dolly"
+    },
+    {
+      "id": 21167,
+      "name": "Boat Trailer Kit",
+      "slug": "boat-trailer-kit"
+    },
+    {
+      "id": 21168,
+      "name": "Utility Trailer Kit",
+      "slug": "utility-trailer-kit"
+    },
+    {
+      "id": 21186,
+      "name": "Lamco Mfg and Distributing Company Inc",
+      "slug": "lamco-mfg-and-distributing-company-inc"
+    },
+    {
+      "id": 21193,
+      "name": "Knowles Manufacturing Company, Inc",
+      "slug": "knowles-manufacturing-company-inc"
+    },
+    {
+      "id": 21198,
+      "name": "Blackseries Campers Inc.",
+      "slug": "blackseries-campers-inc"
+    },
+    {
+      "id": 21202,
+      "name": "Allen Boat Company Trailer",
+      "slug": "allen-boat-company-trailer"
+    },
+    {
+      "id": 21203,
+      "name": "Bottom Dump Trailer",
+      "slug": "bottom-dump-trailer"
+    },
+    {
+      "id": 21204,
+      "name": "Flatbed Trailer",
+      "slug": "flatbed-trailer"
+    },
+    {
+      "id": 21205,
+      "name": "Grain Trailer",
+      "slug": "grain-trailer"
+    },
+    {
+      "id": 21206,
+      "name": "Van Trailer",
+      "slug": "van-trailer"
+    },
+    {
+      "id": 21207,
+      "name": "End Dump Trailer",
+      "slug": "end-dump-trailer"
+    },
+    {
+      "id": 21208,
+      "name": "Bumper Hitch Pup Trailer",
+      "slug": "bumper-hitch-pup-trailer"
+    },
+    {
+      "id": 21209,
+      "name": "Container Roll Off Trailer",
+      "slug": "container-roll-off-trailer"
+    },
+    {
+      "id": 21210,
+      "name": "Dolly",
+      "slug": "dolly"
+    },
+    {
+      "id": 21211,
+      "name": "Hopper Trailer",
+      "slug": "hopper-trailer"
+    },
+    {
+      "id": 21212,
+      "name": "Drop Deck Trailer",
+      "slug": "drop-deck-trailer"
+    },
+    {
+      "id": 21213,
+      "name": "Gooseneck Trailer",
+      "slug": "gooseneck-trailer"
+    },
+    {
+      "id": 21214,
+      "name": "Bumper Hitch",
+      "slug": "bumper-hitch"
+    },
+    {
+      "id": 21264,
+      "name": "Pump Unit",
+      "slug": "pump-unit"
+    },
+    {
+      "id": 21390,
+      "name": "Mari Star 225 T",
+      "slug": "mari-star-225-t"
+    },
+    {
+      "id": 21391,
+      "name": "Mari Star 200 S",
+      "slug": "mari-star-200-s"
+    },
+    {
+      "id": 21464,
+      "name": "Empire Manufacturing Company",
+      "slug": "empire-manufacturing-company"
+    },
+    {
+      "id": 21468,
+      "name": "Miller Trailer and Manufacturing Company",
+      "slug": "miller-trailer-and-manufacturing-company"
+    },
+    {
+      "id": 21538,
+      "name": "Nelson Manufacturing Company",
+      "slug": "nelson-manufacturing-company"
+    },
+    {
+      "id": 21555,
+      "name": "Hay Competitor",
+      "slug": "hay-competitor"
+    },
+    {
+      "id": 21684,
+      "name": "Champion Trailer Company",
+      "slug": "champion-trailer-company"
+    },
+    {
+      "id": 21803,
+      "name": "S * S COMPANY",
+      "slug": "s-s-company"
+    },
+    {
+      "id": 21838,
+      "name": "Animal Transport",
+      "slug": "animal-transport"
+    },
+    {
+      "id": 21899,
+      "name": "A & D Company",
+      "slug": "a-d-company"
+    },
+    {
+      "id": 21900,
+      "name": "Cancade Company Limited",
+      "slug": "cancade-company-limited"
+    },
+    {
+      "id": 21913,
+      "name": "Arrow Dump Trailers",
+      "slug": "arrow-dump-trailers"
+    },
+    {
+      "id": 22004,
+      "name": "AMPERE",
+      "slug": "ampere"
+    },
+    {
+      "id": 22086,
+      "name": "SRTS Company Inc Trailer",
+      "slug": "srts-company-inc-trailer"
+    },
+    {
+      "id": 22097,
+      "name": "Camp N Boat",
+      "slug": "camp-n-boat"
+    },
+    {
+      "id": 22159,
+      "name": "MCM Company",
+      "slug": "mcm-company"
+    },
+    {
+      "id": 22169,
+      "name": "DMP TRAILERS",
+      "slug": "dmp-trailers"
+    },
+    {
+      "id": 22238,
+      "name": "MPH Industries, Inc.",
+      "slug": "mph-industries-inc"
+    },
+    {
+      "id": 22287,
+      "name": "Associated Side Dump Development, Inc.",
+      "slug": "associated-side-dump-development-inc"
+    },
+    {
+      "id": 22293,
+      "name": "Phoenix USA Impex, Inc.",
+      "slug": "phoenix-usa-impex-inc"
+    },
+    {
+      "id": 22299,
+      "name": "Aggressor",
+      "slug": "aggressor"
+    },
+    {
+      "id": 22300,
+      "name": "Avenger",
+      "slug": "avenger"
+    },
+    {
+      "id": 22301,
+      "name": "Enforcer",
+      "slug": "enforcer"
+    },
+    {
+      "id": 22382,
+      "name": "Morocco Welding Company",
+      "slug": "morocco-welding-company"
+    },
+    {
+      "id": 22385,
+      "name": "Eastmond Trailer Company",
+      "slug": "eastmond-trailer-company"
+    },
+    {
+      "id": 22389,
+      "name": "Brute Engineering Company, Inc.",
+      "slug": "brute-engineering-company-inc"
+    },
+    {
+      "id": 22451,
+      "name": "Thumper Motorcycle",
+      "slug": "thumper-motorcycle"
+    },
+    {
+      "id": 22453,
+      "name": "Empire Choppers",
+      "slug": "empire-choppers"
+    },
+    {
+      "id": 22465,
+      "name": "Sage Pump Services, LLC",
+      "slug": "sage-pump-services-llc"
+    },
+    {
+      "id": 22473,
+      "name": "Boston Motorcycle Company",
+      "slug": "boston-motorcycle-company"
+    },
+    {
+      "id": 22503,
+      "name": "Bumper Bar Products",
+      "slug": "bumper-bar-products"
+    },
+    {
+      "id": 22610,
+      "name": "Anarchy Motorcycle Company, LLC",
+      "slug": "anarchy-motorcycle-company-llc"
+    },
+    {
+      "id": 22680,
+      "name": "Timberline Range Camps Inc.",
+      "slug": "timberline-range-camps-inc"
+    },
+    {
+      "id": 22703,
+      "name": "Emtec Composites Inc.",
+      "slug": "emtec-composites-inc"
+    },
+    {
+      "id": 22706,
+      "name": "Allstates Production Equipment Company",
+      "slug": "allstates-production-equipment-company"
+    },
+    {
+      "id": 22761,
+      "name": "Imperial Structures LLC",
+      "slug": "imperial-structures-llc"
+    },
+    {
+      "id": 22789,
+      "name": "Water Wars Company",
+      "slug": "water-wars-company"
+    },
+    {
+      "id": 22829,
+      "name": "Champion Trailer",
+      "slug": "champion-trailer"
+    },
+    {
+      "id": 22855,
+      "name": "Stone's Motorcycle Company, Inc.",
+      "slug": "stone-s-motorcycle-company-inc"
+    },
+    {
+      "id": 22860,
+      "name": "Nuttall Manufacturing and Equipment Company",
+      "slug": "nuttall-manufacturing-and-equipment-company"
+    },
+    {
+      "id": 22878,
+      "name": "Humphrey Trailer",
+      "slug": "humphrey-trailer"
+    },
+    {
+      "id": 22887,
+      "name": "3&1 Enterprises, LLC dba Impact Trailers",
+      "slug": "3-1-enterprises-llc-dba-impact-trailers"
+    },
+    {
+      "id": 22912,
+      "name": "Predator Motorcycle Company",
+      "slug": "predator-motorcycle-company"
+    },
+    {
+      "id": 22942,
+      "name": "Moto Aupa",
+      "slug": "moto-aupa"
+    },
+    {
+      "id": 22947,
+      "name": "Fatcat",
+      "slug": "fatcat"
+    },
+    {
+      "id": 22948,
+      "name": "TomTom Tail",
+      "slug": "tomtom-tail"
+    },
+    {
+      "id": 22949,
+      "name": "Wild West",
+      "slug": "wild-west"
+    },
+    {
+      "id": 22957,
+      "name": "Crew Cab",
+      "slug": "crew-cab"
+    },
+    {
+      "id": 22958,
+      "name": "Kwik Dump Trailer Supply, Inc.",
+      "slug": "kwik-dump-trailer-supply-inc"
+    },
+    {
+      "id": 22971,
+      "name": "Fabricated Designs Company",
+      "slug": "fabricated-designs-company"
+    },
+    {
+      "id": 22973,
+      "name": "Companion Trailer Company",
+      "slug": "companion-trailer-company"
+    },
+    {
+      "id": 22987,
+      "name": "Longhorn Trailer Company",
+      "slug": "longhorn-trailer-company"
+    },
+    {
+      "id": 23015,
+      "name": "Amphibian Boat Trailers, Inc.",
+      "slug": "amphibian-boat-trailers-inc"
+    },
+    {
+      "id": 23040,
+      "name": "Amko Service Company",
+      "slug": "amko-service-company"
+    },
+    {
+      "id": 23042,
+      "name": "Dempster Systems Western Div.",
+      "slug": "dempster-systems-western-div"
+    },
+    {
+      "id": 23046,
+      "name": "Roberts Metal Manufacturing COmpany",
+      "slug": "roberts-metal-manufacturing-company"
+    },
+    {
+      "id": 23048,
+      "name": "Perry's Manufacturing Company",
+      "slug": "perry-s-manufacturing-company"
+    },
+    {
+      "id": 23074,
+      "name": "Tampa Trailerworks, Inc.",
+      "slug": "tampa-trailerworks-inc"
+    },
+    {
+      "id": 23095,
+      "name": "Empire RV's Inc.",
+      "slug": "empire-rv-s-inc"
+    },
+    {
+      "id": 23096,
+      "name": "American Trailer Company",
+      "slug": "american-trailer-company"
+    },
+    {
+      "id": 23097,
+      "name": "MiniKamp",
+      "slug": "minikamp"
+    },
+    {
+      "id": 23100,
+      "name": "Deluxe Bumper Works",
+      "slug": "deluxe-bumper-works"
+    },
+    {
+      "id": 23102,
+      "name": "Layton Manufacturing Company",
+      "slug": "layton-manufacturing-company"
+    },
+    {
+      "id": 23145,
+      "name": "TABSA Trailer Company",
+      "slug": "tabsa-trailer-company"
+    },
+    {
+      "id": 23301,
+      "name": "Amp'd Up Trailers",
+      "slug": "amp-d-up-trailers"
+    },
+    {
+      "id": 23302,
+      "name": "Specialized Equipment Company, LLC",
+      "slug": "specialized-equipment-company-llc"
+    },
+    {
+      "id": 23333,
+      "name": "Ash Company of Mountain Lake",
+      "slug": "ash-company-of-mountain-lake"
+    },
+    {
+      "id": 23345,
+      "name": "Competition Trailers",
+      "slug": "competition-trailers"
+    },
+    {
+      "id": 23372,
+      "name": "Trailer-for-Two",
+      "slug": "trailer-for-two"
+    },
+    {
+      "id": 23373,
+      "name": "Base Camp",
+      "slug": "base-camp"
+    },
+    {
+      "id": 23374,
+      "name": "Lite Haul",
+      "slug": "lite-haul"
+    },
+    {
+      "id": 23449,
+      "name": "High Country Camps LLC",
+      "slug": "high-country-camps-llc"
+    },
+    {
+      "id": 23463,
+      "name": "Model A",
+      "slug": "model-a"
+    },
+    {
+      "id": 23464,
+      "name": "Model B",
+      "slug": "model-b"
+    },
+    {
+      "id": 23465,
+      "name": "Model C",
+      "slug": "model-c"
+    },
+    {
+      "id": 23471,
+      "name": "Sopko Manufacturing Company",
+      "slug": "sopko-manufacturing-company"
+    },
+    {
+      "id": 23484,
+      "name": "The Nolan Company",
+      "slug": "the-nolan-company"
+    },
+    {
+      "id": 23517,
+      "name": "Campbell & Kelly Inc.",
+      "slug": "campbell-kelly-inc"
+    },
+    {
+      "id": 23559,
+      "name": "Kamplite",
+      "slug": "kamplite"
+    },
+    {
+      "id": 23567,
+      "name": "Triple-B Truck Body and Metal Fabricating Company",
+      "slug": "triple-b-truck-body-and-metal-fabricating-company"
+    },
+    {
+      "id": 23577,
+      "name": "Maynard & Company",
+      "slug": "maynard-company"
+    },
+    {
+      "id": 23642,
+      "name": "Two-Pak Trailer Company Inc.",
+      "slug": "two-pak-trailer-company-inc"
+    },
+    {
+      "id": 23665,
+      "name": "Marathon Equipment Company",
+      "slug": "marathon-equipment-company"
+    },
+    {
+      "id": 23694,
+      "name": "Whitley Motor Company, Inc.",
+      "slug": "whitley-motor-company-inc"
+    },
+    {
+      "id": 23700,
+      "name": "T8120 S/U",
+      "slug": "t8120-s-u"
+    },
+    {
+      "id": 23701,
+      "name": "T8144V S/U",
+      "slug": "t8144v-s-u"
+    },
+    {
+      "id": 23705,
+      "name": "Hog Wild Trailer Company",
+      "slug": "hog-wild-trailer-company"
+    },
+    {
+      "id": 23710,
+      "name": "MI-6",
+      "slug": "mi-6"
+    },
+    {
+      "id": 23713,
+      "name": "Bobcat Trailer Company, Inc.",
+      "slug": "bobcat-trailer-company-inc"
+    },
+    {
+      "id": 23810,
+      "name": "Big Boy Toy",
+      "slug": "big-boy-toy"
+    },
+    {
+      "id": 23811,
+      "name": "Enforcer",
+      "slug": "enforcer"
+    },
+    {
+      "id": 23812,
+      "name": "Road-Bandit",
+      "slug": "road-bandit"
+    },
+    {
+      "id": 23813,
+      "name": "Tri-Shooter",
+      "slug": "tri-shooter"
+    },
+    {
+      "id": 23819,
+      "name": "ESSP 550",
+      "slug": "essp-550"
+    },
+    {
+      "id": 23820,
+      "name": "ESSP 280",
+      "slug": "essp-280"
+    },
+    {
+      "id": 23821,
+      "name": "ESSP 760",
+      "slug": "essp-760"
+    },
+    {
+      "id": 23822,
+      "name": "HT 540",
+      "slug": "ht-540"
+    },
+    {
+      "id": 23823,
+      "name": "HT 270",
+      "slug": "ht-270"
+    },
+    {
+      "id": 23824,
+      "name": "HT 200",
+      "slug": "ht-200"
+    },
+    {
+      "id": 23825,
+      "name": "350T",
+      "slug": "350t"
+    },
+    {
+      "id": 23826,
+      "name": "210T",
+      "slug": "210t"
+    },
+    {
+      "id": 23827,
+      "name": "DP 200",
+      "slug": "dp-200"
+    },
+    {
+      "id": 23828,
+      "name": "SMT 550",
+      "slug": "smt-550"
+    },
+    {
+      "id": 23831,
+      "name": "Aspen Trailer Company Ltd.",
+      "slug": "aspen-trailer-company-ltd"
+    },
+    {
+      "id": 23834,
+      "name": "68018C",
+      "slug": "68018c"
+    },
+    {
+      "id": 23844,
+      "name": "MasterCraft Boat Company",
+      "slug": "mastercraft-boat-company"
+    },
+    {
+      "id": 23846,
+      "name": "UEC Equipment Company",
+      "slug": "uec-equipment-company"
+    },
+    {
+      "id": 23849,
+      "name": "Union Chill Mat Company",
+      "slug": "union-chill-mat-company"
+    },
+    {
+      "id": 23850,
+      "name": "Incomplete Vehicle",
+      "slug": "incomplete-vehicle"
+    },
+    {
+      "id": 23854,
+      "name": "Trailer Components of Florida, Inc.",
+      "slug": "trailer-components-of-florida-inc"
+    },
+    {
+      "id": 23856,
+      "name": "Graham Company",
+      "slug": "graham-company"
+    },
+    {
+      "id": 23895,
+      "name": "The Scotty Company",
+      "slug": "the-scotty-company"
+    },
+    {
+      "id": 23897,
+      "name": "E.F. Marsh Engineering Company",
+      "slug": "e-f-marsh-engineering-company"
+    },
+    {
+      "id": 23906,
+      "name": "Pumps Incorporated",
+      "slug": "pumps-incorporated"
+    },
+    {
+      "id": 23943,
+      "name": "Scamper Canada Ltd.",
+      "slug": "scamper-canada-ltd"
+    },
+    {
+      "id": 24057,
+      "name": "Circle H Trailer Company",
+      "slug": "circle-h-trailer-company"
+    },
+    {
+      "id": 24397,
+      "name": "MP Trailers Manufacturing, Inc.",
+      "slug": "mp-trailers-manufacturing-inc"
+    },
+    {
+      "id": 24864,
+      "name": "Happier Camper",
+      "slug": "happier-camper"
+    },
+    {
+      "id": 24869,
+      "name": "Market Direct Campers",
+      "slug": "market-direct-campers"
+    },
+    {
+      "id": 24911,
+      "name": "Generator C",
+      "slug": "generator-c"
+    },
+    {
+      "id": 24912,
+      "name": "Generator D",
+      "slug": "generator-d"
+    },
+    {
+      "id": 24913,
+      "name": "Flow Device",
+      "slug": "flow-device"
+    },
+    {
+      "id": 24914,
+      "name": "Pump",
+      "slug": "pump"
+    },
+    {
+      "id": 24950,
+      "name": "Unified Trailer Company",
+      "slug": "unified-trailer-company"
+    },
+    {
+      "id": 24954,
+      "name": "Trail Campers",
+      "slug": "trail-campers"
+    },
+    {
+      "id": 24980,
+      "name": "Overbilt Trailer Company",
+      "slug": "overbilt-trailer-company"
+    },
+    {
+      "id": 25127,
+      "name": "Global Equipment Company, Inc.",
+      "slug": "global-equipment-company-inc"
+    },
+    {
+      "id": 25260,
+      "name": "Corey Machine Company",
+      "slug": "corey-machine-company"
+    },
+    {
+      "id": 25366,
+      "name": "Escapade Camper",
+      "slug": "escapade-camper"
+    },
+    {
+      "id": 25372,
+      "name": "Fast Flow Pumps, LLC",
+      "slug": "fast-flow-pumps-llc"
+    },
+    {
+      "id": 25527,
+      "name": "Cruise N Camp",
+      "slug": "cruise-n-camp"
+    },
+    {
+      "id": 25654,
+      "name": "Speed Twin",
+      "slug": "speed-twin"
+    },
+    {
+      "id": 25863,
+      "name": "Car-Tex Trailer Company Inc.",
+      "slug": "car-tex-trailer-company-inc"
+    },
+    {
+      "id": 25895,
+      "name": "Manley ORV Company Inc.",
+      "slug": "manley-orv-company-inc"
+    },
+    {
+      "id": 26008,
+      "name": "Safari Explorer",
+      "slug": "safari-explorer"
+    },
+    {
+      "id": 26009,
+      "name": "Safari Extenda",
+      "slug": "safari-extenda"
+    },
+    {
+      "id": 26084,
+      "name": "Scamp",
+      "slug": "scamp"
+    },
+    {
+      "id": 26156,
+      "name": "Lifted Cars (Titan2)",
+      "slug": "lifted-cars-titan2"
+    },
+    {
+      "id": 26157,
+      "name": "Utility Cars (Spartan)",
+      "slug": "utility-cars-spartan"
+    },
+    {
+      "id": 26158,
+      "name": "Shuttles (Odyssey)",
+      "slug": "shuttles-odyssey"
+    },
+    {
+      "id": 26159,
+      "name": "Gemini, Apollo, Orion",
+      "slug": "gemini-apollo-orion"
+    },
+    {
+      "id": 26244,
+      "name": "Mississippi Tank Company",
+      "slug": "mississippi-tank-company"
+    },
+    {
+      "id": 26247,
+      "name": "BCN",
+      "slug": "bcn"
+    },
+    {
+      "id": 26303,
+      "name": "LET2",
+      "slug": "let2"
+    },
+    {
+      "id": 26304,
+      "name": "LET2CC",
+      "slug": "let2cc"
+    },
+    {
+      "id": 26305,
+      "name": "LDT2",
+      "slug": "ldt2"
+    },
+    {
+      "id": 26306,
+      "name": "LDT2CC",
+      "slug": "ldt2cc"
+    },
+    {
+      "id": 26307,
+      "name": "COE2",
+      "slug": "coe2"
+    },
+    {
+      "id": 26308,
+      "name": "COE3",
+      "slug": "coe3"
+    },
+    {
+      "id": 26309,
+      "name": "DR",
+      "slug": "dr"
+    },
+    {
+      "id": 26310,
+      "name": "WS",
+      "slug": "ws"
+    },
+    {
+      "id": 26311,
+      "name": "AG",
+      "slug": "ag"
+    },
+    {
+      "id": 26312,
+      "name": "C3100",
+      "slug": "c3100"
+    },
+    {
+      "id": 26313,
+      "name": "KF3200C",
+      "slug": "kf3200c"
+    },
+    {
+      "id": 26314,
+      "name": "C3300",
+      "slug": "c3300"
+    },
+    {
+      "id": 26315,
+      "name": "C6000",
+      "slug": "c6000"
+    },
+    {
+      "id": 26317,
+      "name": "Crane Carrier Company",
+      "slug": "crane-carrier-company"
+    },
+    {
+      "id": 26446,
+      "name": "The American Road Machinery Company",
+      "slug": "the-american-road-machinery-company"
+    },
+    {
+      "id": 26584,
+      "name": "Extended Cab",
+      "slug": "extended-cab"
+    },
+    {
+      "id": 26585,
+      "name": "Standard Cab",
+      "slug": "standard-cab"
+    },
+    {
+      "id": 26589,
+      "name": "Plug in Hybrid Electric",
+      "slug": "plug-in-hybrid-electric"
+    },
+    {
+      "id": 26992,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 26993,
+      "name": "Speed Triple",
+      "slug": "speed-triple"
+    },
+    {
+      "id": 26995,
+      "name": "Rocket 3 R/GT",
+      "slug": "rocket-3-r-gt"
+    },
+    {
+      "id": 27039,
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "id": 27040,
+      "name": "Stretch",
+      "slug": "stretch"
+    },
+    {
+      "id": 27052,
+      "name": "Spudnik Equipment Company LLC",
+      "slug": "spudnik-equipment-company-llc"
+    },
+    {
+      "id": 27055,
+      "name": "Olympic Trailer MFG",
+      "slug": "olympic-trailer-mfg"
+    },
+    {
+      "id": 27088,
+      "name": "Thomas Humphries Innovative Solutions",
+      "slug": "thomas-humphries-innovative-solutions"
+    },
+    {
+      "id": 27164,
+      "name": "HB Custom Components, Inc.",
+      "slug": "hb-custom-components-inc"
+    },
+    {
+      "id": 27197,
+      "name": "2 Seater",
+      "slug": "2-seater"
+    },
+    {
+      "id": 27198,
+      "name": "4 Seater",
+      "slug": "4-seater"
+    },
+    {
+      "id": 27201,
+      "name": "Mini Truck",
+      "slug": "mini-truck"
+    },
+    {
+      "id": 27203,
+      "name": "Streach 2 seater",
+      "slug": "streach-2-seater"
+    },
+    {
+      "id": 27232,
+      "name": "My Getaway Camper",
+      "slug": "my-getaway-camper"
+    },
+    {
+      "id": 27319,
+      "name": "JumpStreet Custom",
+      "slug": "jumpstreet-custom"
+    },
+    {
+      "id": 27376,
+      "name": "Barco Pump Co.",
+      "slug": "barco-pump-co"
+    },
+    {
+      "id": 27390,
+      "name": "Complete Dewatering",
+      "slug": "complete-dewatering"
+    },
+    {
+      "id": 27492,
+      "name": "US FIRE PUMP COMPANY, LLC",
+      "slug": "us-fire-pump-company-llc"
+    },
+    {
+      "id": 27562,
+      "name": "MP",
+      "slug": "mp"
+    },
+    {
+      "id": 27568,
+      "name": "Roving Pony Campers",
+      "slug": "roving-pony-campers"
+    },
+    {
+      "id": 27572,
+      "name": "WENDUMP",
+      "slug": "wendump"
+    },
+    {
+      "id": 27576,
+      "name": "Campfire Homes",
+      "slug": "campfire-homes"
+    },
+    {
+      "id": 27582,
+      "name": "Kampereen",
+      "slug": "kampereen"
+    },
+    {
+      "id": 27583,
+      "name": "MP TRAILER MFG LLP",
+      "slug": "mp-trailer-mfg-llp"
+    },
+    {
+      "id": 27598,
+      "name": "Kumpan Electric",
+      "slug": "kumpan-electric"
+    },
+    {
+      "id": 27619,
+      "name": "USA Trailer Company",
+      "slug": "usa-trailer-company"
+    },
+    {
+      "id": 27622,
+      "name": "Athens Park",
+      "slug": "athens-park"
+    },
+    {
+      "id": 27623,
+      "name": "Shore Park",
+      "slug": "shore-park"
+    },
+    {
+      "id": 27624,
+      "name": "Highland Park Models",
+      "slug": "highland-park-models"
+    },
+    {
+      "id": 27625,
+      "name": "Foundation",
+      "slug": "foundation"
+    },
+    {
+      "id": 27626,
+      "name": "Athens Park Limited",
+      "slug": "athens-park-limited"
+    },
+    {
+      "id": 27627,
+      "name": "Royal",
+      "slug": "royal"
+    },
+    {
+      "id": 27628,
+      "name": "Sierra Limited",
+      "slug": "sierra-limited"
+    },
+    {
+      "id": 27629,
+      "name": "Palm Bay",
+      "slug": "palm-bay"
+    },
+    {
+      "id": 27630,
+      "name": "Grand Park",
+      "slug": "grand-park"
+    },
+    {
+      "id": 27631,
+      "name": "Desert Vista",
+      "slug": "desert-vista"
+    },
+    {
+      "id": 27632,
+      "name": "Trinity",
+      "slug": "trinity"
+    },
+    {
+      "id": 27633,
+      "name": "Sonoran",
+      "slug": "sonoran"
+    },
+    {
+      "id": 27634,
+      "name": "Sizzler",
+      "slug": "sizzler"
+    },
+    {
+      "id": 27636,
+      "name": "Swap-N-Dump",
+      "slug": "swap-n-dump"
+    },
+    {
+      "id": 27676,
+      "name": "Carapace Campers",
+      "slug": "carapace-campers"
+    },
+    {
+      "id": 27736,
+      "name": "SIMPLIFIED FABRICATORS INC",
+      "slug": "simplified-fabricators-inc"
+    },
+    {
+      "id": 27738,
+      "name": "TuffDump",
+      "slug": "tuffdump"
+    },
+    {
+      "id": 27742,
+      "name": "CMP",
+      "slug": "cmp"
+    },
+    {
+      "id": 27777,
+      "name": "SWAMP DADDY",
+      "slug": "swamp-daddy"
+    },
+    {
+      "id": 27789,
+      "name": "S.O.5.10.",
+      "slug": "s-o-5-10"
+    },
+    {
+      "id": 27790,
+      "name": "X.5.8.",
+      "slug": "x-5-8"
+    },
+    {
+      "id": 27791,
+      "name": "T.K.4.7.",
+      "slug": "t-k-4-7"
+    },
+    {
+      "id": 27809,
+      "name": "Pug",
+      "slug": "pug"
+    },
+    {
+      "id": 27810,
+      "name": "Nitro Sport",
+      "slug": "nitro-sport"
+    },
+    {
+      "id": 27811,
+      "name": "Bella Classic",
+      "slug": "bella-classic"
+    },
+    {
+      "id": 27812,
+      "name": "Tune",
+      "slug": "tune"
+    },
+    {
+      "id": 27813,
+      "name": "go., go. Max",
+      "slug": "go-go-max"
+    },
+    {
+      "id": 27814,
+      "name": "Piper",
+      "slug": "piper"
+    },
+    {
+      "id": 27815,
+      "name": "Lift",
+      "slug": "lift"
+    },
+    {
+      "id": 27847,
+      "name": "New Braunfels Trailer Company",
+      "slug": "new-braunfels-trailer-company"
+    },
+    {
+      "id": 27952,
+      "name": "HUDSON TRAILER COMPANY",
+      "slug": "hudson-trailer-company"
+    },
+    {
+      "id": 28049,
+      "name": "Stampede",
+      "slug": "stampede"
+    },
+    {
+      "id": 28055,
+      "name": "OEM",
+      "slug": "oem"
+    },
+    {
+      "id": 28056,
+      "name": "LNT",
+      "slug": "lnt"
+    },
+    {
+      "id": 28057,
+      "name": "LETOE",
+      "slug": "letoe"
+    },
+    {
+      "id": 28183,
+      "name": "Jackson Canvas Company",
+      "slug": "jackson-canvas-company"
+    },
+    {
+      "id": 28202,
+      "name": "CONESTOGA WAGON COMPANY, LLC",
+      "slug": "conestoga-wagon-company-llc"
+    },
+    {
+      "id": 28268,
+      "name": "Journey",
+      "slug": "journey"
+    },
+    {
+      "id": 28269,
+      "name": "Journey Pro",
+      "slug": "journey-pro"
+    },
+    {
+      "id": 28273,
+      "name": "WeGo Camp Trailers",
+      "slug": "wego-camp-trailers"
+    },
+    {
+      "id": 28349,
+      "name": "KIMBERLEY KAMPERS",
+      "slug": "kimberley-kampers"
+    },
+    {
+      "id": 28487,
+      "name": "Model D",
+      "slug": "model-d"
+    },
+    {
+      "id": 28631,
+      "name": "CAMPWORKS",
+      "slug": "campworks"
+    },
+    {
+      "id": 28649,
+      "name": "Daytona",
+      "slug": "daytona"
+    },
+    {
+      "id": 28668,
+      "name": "Amp Trailers Mfg.",
+      "slug": "amp-trailers-mfg"
+    },
+    {
+      "id": 28674,
+      "name": "Dweller",
+      "slug": "dweller"
+    },
+    {
+      "id": 28678,
+      "name": "Graveler",
+      "slug": "graveler"
+    },
+    {
+      "id": 28682,
+      "name": "Graveler XT",
+      "slug": "graveler-xt"
+    },
+    {
+      "id": 28686,
+      "name": "Summit",
+      "slug": "summit"
+    },
+    {
+      "id": 28690,
+      "name": "UEV",
+      "slug": "uev"
+    },
+    {
+      "id": 28836,
+      "name": "UKANCAMP",
+      "slug": "ukancamp"
+    },
+    {
+      "id": 28930,
+      "name": "Hampton",
+      "slug": "hampton"
+    },
+    {
+      "id": 28932,
+      "name": "Impact",
+      "slug": "impact"
+    },
+    {
+      "id": 28952,
+      "name": "SARO CAMPER",
+      "slug": "saro-camper"
+    },
+    {
+      "id": 28963,
+      "name": "Lipert Components",
+      "slug": "lipert-components"
+    },
+    {
+      "id": 29057,
+      "name": "PJ TRAILERS COMPANY, S.A. DE C.V.",
+      "slug": "pj-trailers-company-s-a-de-c-v"
+    },
+    {
+      "id": 29058,
+      "name": "60\" All Steel Utility",
+      "slug": "60-all-steel-utility"
+    },
+    {
+      "id": 29059,
+      "name": "5\" Channel Buggy Hauler",
+      "slug": "5-channel-buggy-hauler"
+    },
+    {
+      "id": 29060,
+      "name": "I Beam",
+      "slug": "i-beam"
+    },
+    {
+      "id": 29061,
+      "name": "6\" Channel Superwide",
+      "slug": "6-channel-superwide"
+    },
+    {
+      "id": 29062,
+      "name": "Channel Carhauler",
+      "slug": "channel-carhauler"
+    },
+    {
+      "id": 29063,
+      "name": "Channel Equipment",
+      "slug": "channel-equipment"
+    },
+    {
+      "id": 29065,
+      "name": "Single Axle HD Tilt",
+      "slug": "single-axle-hd-tilt"
+    },
+    {
+      "id": 29066,
+      "name": "Deckover Tilt",
+      "slug": "deckover-tilt"
+    },
+    {
+      "id": 29067,
+      "name": "83\" Hydraulic Quick Tilt",
+      "slug": "83-hydraulic-quick-tilt"
+    },
+    {
+      "id": 29068,
+      "name": "HD Equipment Tilt",
+      "slug": "hd-equipment-tilt"
+    },
+    {
+      "id": 29069,
+      "name": "83\" Manual Tilt",
+      "slug": "83-manual-tilt"
+    },
+    {
+      "id": 29070,
+      "name": "Channel Utility",
+      "slug": "channel-utility"
+    },
+    {
+      "id": 29073,
+      "name": "ELITE AIRBOAT COMPANY",
+      "slug": "elite-airboat-company"
+    },
+    {
+      "id": 29085,
+      "name": "Olympia",
+      "slug": "olympia"
+    },
+    {
+      "id": 29093,
+      "name": "Fighter 200",
+      "slug": "fighter-200"
+    },
+    {
+      "id": 29095,
+      "name": "Cherokee 200",
+      "slug": "cherokee-200"
+    },
+    {
+      "id": 29097,
+      "name": "Back Roads 200",
+      "slug": "back-roads-200"
+    },
+    {
+      "id": 29099,
+      "name": "Justice 200",
+      "slug": "justice-200"
+    },
+    {
+      "id": 29101,
+      "name": "Eagle 200",
+      "slug": "eagle-200"
+    },
+    {
+      "id": 29103,
+      "name": "Patriot 200",
+      "slug": "patriot-200"
+    },
+    {
+      "id": 29105,
+      "name": "Allegiance 200",
+      "slug": "allegiance-200"
+    },
+    {
+      "id": 29107,
+      "name": "General 200",
+      "slug": "general-200"
+    },
+    {
+      "id": 29109,
+      "name": "Scooper Company",
+      "slug": "scooper-company"
+    },
+    {
+      "id": 29140,
+      "name": "STONES RIVER TRAILER COMPANY, LLC",
+      "slug": "stones-river-trailer-company-llc"
+    },
+    {
+      "id": 29197,
+      "name": "RUPP OVERLAND CAMPERS, LLC",
+      "slug": "rupp-overland-campers-llc"
+    },
+    {
+      "id": 29220,
+      "name": "EATON COMPRESSOR AND FABRICATION",
+      "slug": "eaton-compressor-and-fabrication"
+    },
+    {
+      "id": 29247,
+      "name": "ARKTO CAMPERS LTD.",
+      "slug": "arkto-campers-ltd"
+    },
+    {
+      "id": 29285,
+      "name": "OFFTRAX CAMPERS",
+      "slug": "offtrax-campers"
+    },
+    {
+      "id": 29378,
+      "name": "EMPRESAS Y EQUIPOS INDUSTRIALES, S.A. DE C.V",
+      "slug": "empresas-y-equipos-industriales-s-a-de-c-v"
+    },
+    {
+      "id": 29385,
+      "name": "Imperial Trailer Systems",
+      "slug": "imperial-trailer-systems"
+    },
+    {
+      "id": 29416,
+      "name": "Rustic Trail Campers",
+      "slug": "rustic-trail-campers"
+    },
+    {
+      "id": 29465,
+      "name": "EggCamper",
+      "slug": "eggcamper"
+    },
+    {
+      "id": 29508,
+      "name": "MWI PUMP",
+      "slug": "mwi-pump"
+    },
+    {
+      "id": 29540,
+      "name": "Weld-It Company",
+      "slug": "weld-it-company"
+    },
+    {
+      "id": 29542,
+      "name": "DIAMOND",
+      "slug": "diamond"
+    },
+    {
+      "id": 29573,
+      "name": "Sasquatch Campers",
+      "slug": "sasquatch-campers"
+    },
+    {
+      "id": 29589,
+      "name": "COE4",
+      "slug": "coe4"
+    },
+    {
+      "id": 29694,
+      "name": "BARNTS SALES COMPANY LLC",
+      "slug": "barnts-sales-company-llc"
+    },
+    {
+      "id": 29735,
+      "name": "KCP Concrete Pumps",
+      "slug": "kcp-concrete-pumps"
+    },
+    {
+      "id": 29786,
+      "name": "Super Champion",
+      "slug": "super-champion"
+    },
+    {
+      "id": 29824,
+      "name": "Montone",
+      "slug": "montone"
+    },
+    {
+      "id": 29849,
+      "name": "Silvercat Trailer Company LLC",
+      "slug": "silvercat-trailer-company-llc"
+    },
+    {
+      "id": 29850,
+      "name": "Frolik Cargo Campers",
+      "slug": "frolik-cargo-campers"
+    },
+    {
+      "id": 29862,
+      "name": "Model K",
+      "slug": "model-k"
+    },
+    {
+      "id": 29863,
+      "name": "Model J",
+      "slug": "model-j"
+    },
+    {
+      "id": 29864,
+      "name": "Model R",
+      "slug": "model-r"
+    },
+    {
+      "id": 29865,
+      "name": "Model X",
+      "slug": "model-x"
+    },
+    {
+      "id": 29866,
+      "name": "Model Z",
+      "slug": "model-z"
+    },
+    {
+      "id": 29874,
+      "name": "KPE IMPLEMENTOS",
+      "slug": "kpe-implementos"
+    },
+    {
+      "id": 29882,
+      "name": "E-90 Car",
+      "slug": "e-90-car"
+    },
+    {
+      "id": 29883,
+      "name": "E-100 Car",
+      "slug": "e-100-car"
+    },
+    {
+      "id": 29884,
+      "name": "Double Cab E-Truck",
+      "slug": "double-cab-e-truck"
+    },
+    {
+      "id": 29885,
+      "name": "Double Cab CNG-Truck",
+      "slug": "double-cab-cng-truck"
+    },
+    {
+      "id": 29886,
+      "name": "CNG-Mini Bus",
+      "slug": "cng-mini-bus"
+    },
+    {
+      "id": 29887,
+      "name": "Double Cab LPG-Truck",
+      "slug": "double-cab-lpg-truck"
+    },
+    {
+      "id": 29888,
+      "name": "E-85 Car",
+      "slug": "e-85-car"
+    },
+    {
+      "id": 29889,
+      "name": "E-95 Car",
+      "slug": "e-95-car"
+    },
+    {
+      "id": 30033,
+      "name": "Compass Trailers",
+      "slug": "compass-trailers"
+    },
+    {
+      "id": 30034,
+      "name": "Impact Trailers",
+      "slug": "impact-trailers"
+    },
+    {
+      "id": 30045,
+      "name": "FOUR DEGREE TRAILER COMPANY",
+      "slug": "four-degree-trailer-company"
+    },
+    {
+      "id": 30232,
+      "name": "Compass Point Trailers",
+      "slug": "compass-point-trailers"
+    },
+    {
+      "id": 30238,
+      "name": "HYTEC EQUIPMENT COMPANY",
+      "slug": "hytec-equipment-company"
+    },
+    {
+      "id": 30267,
+      "name": "Camppad",
+      "slug": "camppad"
+    },
+    {
+      "id": 30320,
+      "name": "Lippert Components",
+      "slug": "lippert-components"
+    },
+    {
+      "id": 30321,
+      "name": "ALPACAMPER",
+      "slug": "alpacamper"
+    },
+    {
+      "id": 30391,
+      "name": "AMP Marine LLC",
+      "slug": "amp-marine-llc"
+    },
+    {
+      "id": 30395,
+      "name": "Mars",
+      "slug": "mars"
+    },
+    {
+      "id": 30541,
+      "name": "Hypermono",
+      "slug": "hypermono"
+    },
+    {
+      "id": 30542,
+      "name": "Hypervolt",
+      "slug": "hypervolt"
+    },
+    {
+      "id": 30614,
+      "name": "TERRAROVER OVERLAND COMPANY",
+      "slug": "terrarover-overland-company"
+    },
+    {
+      "id": 30626,
+      "name": "Champion",
+      "slug": "champion"
+    },
+    {
+      "id": 30654,
+      "name": "ROAD TRAMPS MC",
+      "slug": "road-tramps-mc"
+    },
+    {
+      "id": 31117,
+      "name": "CACHE CAMPER MFG. INC",
+      "slug": "cache-camper-mfg-inc"
+    },
+    {
+      "id": 31236,
+      "name": "212FB",
+      "slug": "212fb"
+    },
+    {
+      "id": 31237,
+      "name": "241BH",
+      "slug": "241bh"
+    },
+    {
+      "id": 31238,
+      "name": "225CK",
+      "slug": "225ck"
+    },
+    {
+      "id": 31239,
+      "name": "242RL",
+      "slug": "242rl"
+    },
+    {
+      "id": 31240,
+      "name": "20FBS",
+      "slug": "20fbs"
+    },
+    {
+      "id": 31241,
+      "name": "26BH",
+      "slug": "26bh"
+    },
+    {
+      "id": 31242,
+      "name": "26BHS",
+      "slug": "26bhs"
+    },
+    {
+      "id": 31243,
+      "name": "20MB",
+      "slug": "20mb"
+    },
+    {
+      "id": 31244,
+      "name": "26RLS",
+      "slug": "26rls"
+    },
+    {
+      "id": 31245,
+      "name": "28BHS",
+      "slug": "28bhs"
+    },
+    {
+      "id": 31246,
+      "name": "25TH",
+      "slug": "25th"
+    },
+    {
+      "id": 31247,
+      "name": "233TH",
+      "slug": "233th"
+    },
+    {
+      "id": 31248,
+      "name": "263TH",
+      "slug": "263th"
+    },
+    {
+      "id": 31249,
+      "name": "182RB",
+      "slug": "182rb"
+    },
+    {
+      "id": 31250,
+      "name": "19BH",
+      "slug": "19bh"
+    },
+    {
+      "id": 31251,
+      "name": "180BHS",
+      "slug": "180bhs"
+    },
+    {
+      "id": 31252,
+      "name": "172FB",
+      "slug": "172fb"
+    },
+    {
+      "id": 31253,
+      "name": "188BHS",
+      "slug": "188bhs"
+    },
+    {
+      "id": 31778,
+      "name": "DISCOUNT DUMPS",
+      "slug": "discount-dumps"
+    },
+    {
+      "id": 31860,
+      "name": "JVS Cart Company",
+      "slug": "jvs-cart-company"
+    },
+    {
+      "id": 32048,
+      "name": "OFFROAD CAMPERS LLC",
+      "slug": "offroad-campers-llc"
+    },
+    {
+      "id": 32068,
+      "name": "ARCHE OLIVE COMPANY LLC.",
+      "slug": "arche-olive-company-llc"
+    },
+    {
+      "id": 32118,
+      "name": "27BH",
+      "slug": "27bh"
+    },
+    {
+      "id": 32119,
+      "name": "233ML",
+      "slug": "233ml"
+    },
+    {
+      "id": 32120,
+      "name": "189RG",
+      "slug": "189rg"
+    },
+    {
+      "id": 32128,
+      "name": "Craggy",
+      "slug": "craggy"
+    },
+    {
+      "id": 32273,
+      "name": "OLYMPUS",
+      "slug": "olympus"
+    },
+    {
+      "id": 32294,
+      "name": "DY Concrete Pumps",
+      "slug": "dy-concrete-pumps"
+    },
+    {
+      "id": 32313,
+      "name": "Model Cargo Tank Semi-Trailer",
+      "slug": "model-cargo-tank-semi-trailer"
+    },
+    {
+      "id": 32998,
+      "name": "Skinny Guy Campers",
+      "slug": "skinny-guy-campers"
+    },
+    {
+      "id": 33048,
+      "name": "MKK",
+      "slug": "mkk"
+    },
+    {
+      "id": 33052,
+      "name": "MYY",
+      "slug": "myy"
+    },
+    {
+      "id": 33056,
+      "name": "MTB",
+      "slug": "mtb"
+    },
+    {
+      "id": 33060,
+      "name": "MTC",
+      "slug": "mtc"
+    },
+    {
+      "id": 33064,
+      "name": "MTD",
+      "slug": "mtd"
+    },
+    {
+      "id": 33068,
+      "name": "MTE",
+      "slug": "mte"
+    },
+    {
+      "id": 33072,
+      "name": "HTX",
+      "slug": "htx"
+    },
+    {
+      "id": 33076,
+      "name": "INNOX",
+      "slug": "innox"
+    },
+    {
+      "id": 33080,
+      "name": "MB5",
+      "slug": "mb5"
+    },
+    {
+      "id": 33084,
+      "name": "MVV",
+      "slug": "mvv"
+    },
+    {
+      "id": 33120,
+      "name": "Wonder Camper",
+      "slug": "wonder-camper"
+    },
+    {
+      "id": 33122,
+      "name": "ECOCAMPOR",
+      "slug": "ecocampor"
+    },
+    {
+      "id": 33192,
+      "name": "Titan Imports",
+      "slug": "titan-imports"
+    },
+    {
+      "id": 33262,
+      "name": "Type 2 Campers",
+      "slug": "type-2-campers"
+    },
+    {
+      "id": 33305,
+      "name": "TRIUMPH TRAILERS",
+      "slug": "triumph-trailers"
+    },
+    {
+      "id": 33824,
+      "name": "Turner Machine Company",
+      "slug": "turner-machine-company"
+    },
+    {
+      "id": 34019,
+      "name": "URSUS CAMPERS LLC",
+      "slug": "ursus-campers-llc"
+    },
+    {
+      "id": 34133,
+      "name": "Cumberland Camper",
+      "slug": "cumberland-camper"
+    },
+    {
+      "id": 34230,
+      "name": "JAYCO TRAILER COMPANY",
+      "slug": "jayco-trailer-company"
+    },
+    {
+      "id": 34284,
+      "name": "THE DUMP TRAILER COMPANY, LLC",
+      "slug": "the-dump-trailer-company-llc"
+    },
+    {
+      "id": 34332,
+      "name": "Carhauler",
+      "slug": "carhauler"
+    },
+    {
+      "id": 34333,
+      "name": "Enclosed",
+      "slug": "enclosed"
+    },
+    {
+      "id": 34334,
+      "name": "Flat Bed",
+      "slug": "flat-bed"
+    },
+    {
+      "id": 34335,
+      "name": "Gooseneck",
+      "slug": "gooseneck"
+    },
+    {
+      "id": 34336,
+      "name": "Tilt",
+      "slug": "tilt"
+    },
+    {
+      "id": 34337,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 34338,
+      "name": "Murcator",
+      "slug": "murcator"
+    },
+    {
+      "id": 34792,
+      "name": "Daytona 660",
+      "slug": "daytona-660"
+    },
+    {
+      "id": 34793,
+      "name": "Rocket 3 Storm R/GT",
+      "slug": "rocket-3-storm-r-gt"
+    },
+    {
+      "id": 34796,
+      "name": "SIMPLEX, INC",
+      "slug": "simplex-inc"
+    },
+    {
+      "id": 34869,
+      "name": "Hunt & Play",
+      "slug": "hunt-play"
+    },
+    {
+      "id": 35215,
+      "name": "Tiger Sport",
+      "slug": "tiger-sport"
+    },
+    {
+      "id": 35219,
+      "name": "Complete Trailer Solutions",
+      "slug": "complete-trailer-solutions"
+    },
+    {
+      "id": 35237,
+      "name": "Kompact Kamp",
+      "slug": "kompact-kamp"
+    },
+    {
+      "id": 35251,
+      "name": "Compass",
+      "slug": "compass"
+    },
+    {
+      "id": 35280,
+      "name": "Century Trailer Company",
+      "slug": "century-trailer-company"
+    },
+    {
+      "id": 35288,
+      "name": "Bobber TFC",
+      "slug": "bobber-tfc"
+    },
+    {
+      "id": 35296,
+      "name": "B&B CAMPER INC",
+      "slug": "b-b-camper-inc"
+    },
+    {
+      "id": 35317,
+      "name": "C.E. Smith Company",
+      "slug": "c-e-smith-company"
+    },
+    {
+      "id": 35334,
+      "name": "Van Camp Trailer & Body",
+      "slug": "van-camp-trailer-body"
+    },
+    {
+      "id": 35450,
+      "name": "Blower",
+      "slug": "blower"
+    },
+    {
+      "id": 35740,
+      "name": "MPG",
+      "slug": "mpg"
+    },
+    {
+      "id": 36401,
+      "name": "TF250-X",
+      "slug": "tf250-x"
+    },
+    {
+      "id": 36402,
+      "name": "TF450-RC Edition",
+      "slug": "tf450-rc-edition"
+    },
+    {
+      "id": 36424,
+      "name": "2X2 Adventure",
+      "slug": "2x2-adventure"
+    },
+    {
+      "id": 36425,
+      "name": "2x2 Work",
+      "slug": "2x2-work"
+    },
+    {
+      "id": 36561,
+      "name": "Neo Camper",
+      "slug": "neo-camper"
+    },
+    {
+      "id": 36563,
+      "name": "X1",
+      "slug": "x1"
+    },
+    {
+      "id": 36564,
+      "name": "X2",
+      "slug": "x2"
+    },
+    {
+      "id": 36565,
+      "name": "X3",
+      "slug": "x3"
+    },
+    {
+      "id": 36566,
+      "name": "MX",
+      "slug": "mx"
+    },
+    {
+      "id": 36567,
+      "name": "TH610",
+      "slug": "th610"
+    },
+    {
+      "id": 36568,
+      "name": "TH730/TT730",
+      "slug": "th730-tt730"
+    },
+    {
+      "id": 36569,
+      "name": "Caravan",
+      "slug": "caravan"
+    },
+    {
+      "id": 36570,
+      "name": "Supertourer",
+      "slug": "supertourer"
+    },
+    {
+      "id": 36575,
+      "name": "Lost Road Campers",
+      "slug": "lost-road-campers"
+    },
+    {
+      "id": 36584,
+      "name": "CP3000DGY-5A",
+      "slug": "cp3000dgy-5a"
+    },
+    {
+      "id": 36585,
+      "name": "CP4000DGY-5A",
+      "slug": "cp4000dgy-5a"
+    },
+    {
+      "id": 36586,
+      "name": "CP3000DGY-8B",
+      "slug": "cp3000dgy-8b"
+    },
+    {
+      "id": 36587,
+      "name": "CP4000DGY-8B",
+      "slug": "cp4000dgy-8b"
+    },
+    {
+      "id": 36717,
+      "name": "Campbound",
+      "slug": "campbound"
+    },
+    {
+      "id": 36980,
+      "name": "Haven",
+      "slug": "haven"
+    },
+    {
+      "id": 36986,
+      "name": "MB2",
+      "slug": "mb2"
+    },
+    {
+      "id": 36987,
+      "name": "MB3",
+      "slug": "mb3"
+    },
+    {
+      "id": 36988,
+      "name": "MB4",
+      "slug": "mb4"
+    },
+    {
+      "id": 36989,
+      "name": "MB5",
+      "slug": "mb5"
+    },
+    {
+      "id": 36990,
+      "name": "SINGLE ENGINE BLOWER",
+      "slug": "single-engine-blower"
+    },
+    {
+      "id": 36991,
+      "name": "MB6P",
+      "slug": "mb6p"
+    },
+    {
+      "id": 37118,
+      "name": "TAB",
+      "slug": "tab"
+    },
+    {
+      "id": 37119,
+      "name": "TAG",
+      "slug": "tag"
+    },
+    {
+      "id": 37120,
+      "name": "Barefoot",
+      "slug": "barefoot"
+    },
+    {
+      "id": 37121,
+      "name": "AVIA",
+      "slug": "avia"
+    },
+    {
+      "id": 37122,
+      "name": "TADA",
+      "slug": "tada"
+    },
+    {
+      "id": 37123,
+      "name": "Ultimate Camper",
+      "slug": "ultimate-camper"
+    },
+    {
+      "id": 37138,
+      "name": "KASE Pumping Systems LLC",
+      "slug": "kase-pumping-systems-llc"
+    },
+    {
+      "id": 37280,
+      "name": "CustomPro Trailers",
+      "slug": "custompro-trailers"
+    },
+    {
+      "id": 37335,
+      "name": "IMPLEMENTOS AGRICOLAS DOS ESTELLAS",
+      "slug": "implementos-agricolas-dos-estellas"
+    },
+    {
+      "id": 37375,
+      "name": "DUMPLING MOTORS INC",
+      "slug": "dumpling-motors-inc"
+    },
+    {
+      "id": 37431,
+      "name": "THE RAYMATH COMPANY",
+      "slug": "the-raymath-company"
+    },
+    {
+      "id": 37634,
+      "name": "Simple Injection",
+      "slug": "simple-injection"
+    },
+    {
+      "id": 37643,
+      "name": "Campinawe",
+      "slug": "campinawe"
+    },
+    {
+      "id": 37648,
+      "name": "Thompson Trailers",
+      "slug": "thompson-trailers"
+    },
+    {
+      "id": 37990,
+      "name": "Empire Trailers of Texas",
+      "slug": "empire-trailers-of-texas"
+    },
+    {
+      "id": 38172,
+      "name": "Tiger 900",
+      "slug": "tiger-900"
+    },
+    {
+      "id": 38173,
+      "name": "Tiger 1200",
+      "slug": "tiger-1200"
+    },
+    {
+      "id": 38174,
+      "name": "Tiger Sport 660",
+      "slug": "tiger-sport-660"
+    },
+    {
+      "id": 38175,
+      "name": "Tiger Sport 800",
+      "slug": "tiger-sport-800"
+    },
+    {
+      "id": 38176,
+      "name": "Tiger 850 Sport",
+      "slug": "tiger-850-sport"
+    },
+    {
+      "id": 38177,
+      "name": "Trident 660",
+      "slug": "trident-660"
+    },
+    {
+      "id": 38178,
+      "name": "Trident 800",
+      "slug": "trident-800"
+    },
+    {
+      "id": 38179,
+      "name": "Speed Twin 1200",
+      "slug": "speed-twin-1200"
+    },
+    {
+      "id": 38180,
+      "name": "Speed Twin 900",
+      "slug": "speed-twin-900"
+    },
+    {
+      "id": 38181,
+      "name": "Speed Triple 1200",
+      "slug": "speed-triple-1200"
+    },
+    {
+      "id": 38182,
+      "name": "Speed 400",
+      "slug": "speed-400"
+    },
+    {
+      "id": 38183,
+      "name": "Scrambler 400 X",
+      "slug": "scrambler-400-x"
+    },
+    {
+      "id": 38184,
+      "name": "Scrambler 400XC",
+      "slug": "scrambler-400xc"
+    },
+    {
+      "id": 38185,
+      "name": "Scrambler 1200 X",
+      "slug": "scrambler-1200-x"
+    },
+    {
+      "id": 38186,
+      "name": "Scrambler 1200 XE",
+      "slug": "scrambler-1200-xe"
+    },
+    {
+      "id": 38187,
+      "name": "Scrambler 900",
+      "slug": "scrambler-900"
+    },
+    {
+      "id": 38188,
+      "name": "Street Triple R",
+      "slug": "street-triple-r"
+    },
+    {
+      "id": 38189,
+      "name": "Street Triple RS",
+      "slug": "street-triple-rs"
+    },
+    {
+      "id": 38190,
+      "name": "Street Triple Moto2TM Edition",
+      "slug": "street-triple-moto2tm-edition"
+    },
+    {
+      "id": 38191,
+      "name": "Bonneville T100",
+      "slug": "bonneville-t100"
+    },
+    {
+      "id": 38192,
+      "name": "Bonneville T120",
+      "slug": "bonneville-t120"
+    },
+    {
+      "id": 38193,
+      "name": "Bonneville Speedmaster",
+      "slug": "bonneville-speedmaster"
+    },
+    {
+      "id": 38194,
+      "name": "Bonneville Bobber",
+      "slug": "bonneville-bobber"
+    },
+    {
+      "id": 38195,
+      "name": "Thruxton 400",
+      "slug": "thruxton-400"
+    },
+    {
+      "id": 38196,
+      "name": "Tracker 400",
+      "slug": "tracker-400"
+    },
+    {
+      "id": 38199,
+      "name": "Thruxton RS",
+      "slug": "thruxton-rs"
+    },
+    {
+      "id": 38200,
+      "name": "Speed Triple 1200 RS",
+      "slug": "speed-triple-1200-rs"
+    },
+    {
+      "id": 38201,
+      "name": "Speed Triple 1200 RR",
+      "slug": "speed-triple-1200-rr"
+    },
+    {
+      "id": 38202,
+      "name": "Speed Triple 1200 RX",
+      "slug": "speed-triple-1200-rx"
+    },
+    {
+      "id": 38203,
+      "name": "Tiger 1200 GT",
+      "slug": "tiger-1200-gt"
+    },
+    {
+      "id": 38205,
+      "name": "Tiger 900 GT",
+      "slug": "tiger-900-gt"
+    },
+    {
+      "id": 38206,
+      "name": "Tiger 900 Rally",
+      "slug": "tiger-900-rally"
+    },
+    {
+      "id": 38207,
+      "name": "Tiger 1200 Rally",
+      "slug": "tiger-1200-rally"
+    },
+    {
+      "id": 38208,
+      "name": "Street Triple Moto2 Edition",
+      "slug": "street-triple-moto2-edition"
+    },
+    {
+      "id": 38209,
+      "name": "Rocket 3 GT",
+      "slug": "rocket-3-gt"
+    },
+    {
+      "id": 38210,
+      "name": "Rocket 3 R",
+      "slug": "rocket-3-r"
+    },
+    {
+      "id": 38211,
+      "name": "Scrambler 1200 XC",
+      "slug": "scrambler-1200-xc"
+    },
+    {
+      "id": 38215,
+      "name": "Rocket 3",
+      "slug": "rocket-3"
+    },
+    {
+      "id": 38216,
+      "name": "Daytona Moto2 765",
+      "slug": "daytona-moto2-765"
+    },
+    {
+      "id": 38217,
+      "name": "Street Triple S",
+      "slug": "street-triple-s"
+    },
+    {
+      "id": 38218,
+      "name": "Thunderbird Storm",
+      "slug": "thunderbird-storm"
+    },
+    {
+      "id": 38219,
+      "name": "Thunderbird Commander",
+      "slug": "thunderbird-commander"
+    },
+    {
+      "id": 38220,
+      "name": "Thunderbird LT",
+      "slug": "thunderbird-lt"
+    },
+    {
+      "id": 38221,
+      "name": "Thruxton R",
+      "slug": "thruxton-r"
+    },
+    {
+      "id": 38223,
+      "name": "Tiger 800",
+      "slug": "tiger-800"
+    },
+    {
+      "id": 38224,
+      "name": "Speed Triple S",
+      "slug": "speed-triple-s"
+    },
+    {
+      "id": 38225,
+      "name": "Speed Triple R",
+      "slug": "speed-triple-r"
+    },
+    {
+      "id": 38226,
+      "name": "Speed Triple RS",
+      "slug": "speed-triple-rs"
+    },
+    {
+      "id": 38231,
+      "name": "Daytona 675",
+      "slug": "daytona-675"
+    },
+    {
+      "id": 38233,
+      "name": "Trophy 900",
+      "slug": "trophy-900"
+    },
+    {
+      "id": 38234,
+      "name": "Trophy 1200",
+      "slug": "trophy-1200"
+    },
+    {
+      "id": 38235,
+      "name": "Daytona 900",
+      "slug": "daytona-900"
+    },
+    {
+      "id": 38236,
+      "name": "Daytona 1200",
+      "slug": "daytona-1200"
+    },
+    {
+      "id": 38237,
+      "name": "Daytona Super III",
+      "slug": "daytona-super-iii"
+    },
+    {
+      "id": 38238,
+      "name": "Trident 900",
+      "slug": "trident-900"
+    },
+    {
+      "id": 38239,
+      "name": "Trident 750",
+      "slug": "trident-750"
+    },
+    {
+      "id": 38240,
+      "name": "Legend 750",
+      "slug": "legend-750"
+    },
+    {
+      "id": 38241,
+      "name": "Legend TT",
+      "slug": "legend-tt"
+    },
+    {
+      "id": 38242,
+      "name": "Sprint ST",
+      "slug": "sprint-st"
+    },
+    {
+      "id": 38243,
+      "name": "Sprint RS",
+      "slug": "sprint-rs"
+    },
+    {
+      "id": 38244,
+      "name": "Daytona 600",
+      "slug": "daytona-600"
+    },
+    {
+      "id": 38245,
+      "name": "Daytona 650",
+      "slug": "daytona-650"
+    },
+    {
+      "id": 38246,
+      "name": "Thruxton 1200",
+      "slug": "thruxton-1200"
+    },
+    {
+      "id": 38247,
+      "name": "Thruxton 1200R",
+      "slug": "thruxton-1200r"
+    },
+    {
+      "id": 38248,
+      "name": "Street Twin 900",
+      "slug": "street-twin-900"
+    },
+    {
+      "id": 38250,
+      "name": "Speed Triple 1050",
+      "slug": "speed-triple-1050"
+    },
+    {
+      "id": 38251,
+      "name": "Speed Triple 1050R",
+      "slug": "speed-triple-1050r"
+    },
+    {
+      "id": 38252,
+      "name": "Speedmaster 900",
+      "slug": "speedmaster-900"
+    },
+    {
+      "id": 38407,
+      "name": "T-Rex Evo",
+      "slug": "t-rex-evo"
+    },
+    {
+      "id": 38408,
+      "name": "T-Rex 16S",
+      "slug": "t-rex-16s"
+    },
+    {
+      "id": 38409,
+      "name": "T-Rex 14R",
+      "slug": "t-rex-14r"
+    },
+    {
+      "id": 38410,
+      "name": "T-Rex Electric",
+      "slug": "t-rex-electric"
+    },
+    {
+      "id": 38411,
+      "name": "T-Rex 16X",
+      "slug": "t-rex-16x"
+    },
+    {
+      "id": 38613,
+      "name": "Temporary Climate Solutions",
+      "slug": "temporary-climate-solutions"
+    },
+    {
+      "id": 38622,
+      "name": "Chaleston",
+      "slug": "chaleston"
+    },
+    {
+      "id": 38623,
+      "name": "Central Park",
+      "slug": "central-park"
+    },
+    {
+      "id": 38624,
+      "name": "Valentino",
+      "slug": "valentino"
+    }
+  ]
+}

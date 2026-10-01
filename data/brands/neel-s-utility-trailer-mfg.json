@@ -1,0 +1,13 @@
+{
+  "id": 5650,
+  "name": "NEEL'S UTILITY TRAILER MFG",
+  "slug": "neel-s-utility-trailer-mfg",
+  "logo": "logos/neel-s-utility-trailer-mfg.svg",
+  "models": [
+    {
+      "id": 14540,
+      "name": "Neel's Utility Trailer Mfg",
+      "slug": "neel-s-utility-trailer-mfg"
+    }
+  ]
+}

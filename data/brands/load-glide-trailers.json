@@ -1,0 +1,13 @@
+{
+  "id": 2075,
+  "name": "LOAD GLIDE TRAILERS",
+  "slug": "load-glide-trailers",
+  "logo": "logos/load-glide-trailers.svg",
+  "models": [
+    {
+      "id": 5829,
+      "name": "Load Glide Trailers",
+      "slug": "load-glide-trailers"
+    }
+  ]
+}

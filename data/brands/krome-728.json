@@ -1,0 +1,13 @@
+{
+  "id": 10351,
+  "name": "KROME 728",
+  "slug": "krome-728",
+  "logo": "logos/krome-728.svg",
+  "models": [
+    {
+      "id": 27346,
+      "name": "KROME 728",
+      "slug": "krome-728"
+    }
+  ]
+}

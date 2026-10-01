@@ -1,0 +1,13 @@
+{
+  "id": 4151,
+  "name": "HERBS",
+  "slug": "herbs",
+  "logo": "logos/herbs.svg",
+  "models": [
+    {
+      "id": 8898,
+      "name": "Herbs",
+      "slug": "herbs"
+    }
+  ]
+}

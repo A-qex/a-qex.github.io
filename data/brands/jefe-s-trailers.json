@@ -1,0 +1,13 @@
+{
+  "id": 9725,
+  "name": "JEFE'S TRAILERS",
+  "slug": "jefe-s-trailers",
+  "logo": "logos/jefe-s-trailers.svg",
+  "models": [
+    {
+      "id": 24897,
+      "name": "Jefe's Trailers",
+      "slug": "jefe-s-trailers"
+    }
+  ]
+}

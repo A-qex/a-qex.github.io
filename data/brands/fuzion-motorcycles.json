@@ -1,0 +1,63 @@
+{
+  "id": 985,
+  "name": "FUZION MOTORCYCLES",
+  "slug": "fuzion-motorcycles",
+  "logo": "logos/fuzion-motorcycles.svg",
+  "models": [
+    {
+      "id": 4198,
+      "name": "Economy",
+      "slug": "economy"
+    },
+    {
+      "id": 4199,
+      "name": "Family",
+      "slug": "family"
+    },
+    {
+      "id": 4200,
+      "name": "Green",
+      "slug": "green"
+    },
+    {
+      "id": 4201,
+      "name": "Performance",
+      "slug": "performance"
+    },
+    {
+      "id": 4202,
+      "name": "Luxury",
+      "slug": "luxury"
+    },
+    {
+      "id": 4203,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 4204,
+      "name": "Commercial",
+      "slug": "commercial"
+    },
+    {
+      "id": 4205,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 4206,
+      "name": "Off Road",
+      "slug": "off-road"
+    },
+    {
+      "id": 4207,
+      "name": "Racing",
+      "slug": "racing"
+    },
+    {
+      "id": 4208,
+      "name": "Specialty",
+      "slug": "specialty"
+    }
+  ]
+}

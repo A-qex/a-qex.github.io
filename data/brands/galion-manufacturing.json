@@ -1,0 +1,13 @@
+{
+  "id": 4119,
+  "name": "GALION MANUFACTURING",
+  "slug": "galion-manufacturing",
+  "logo": "logos/galion-manufacturing.svg",
+  "models": [
+    {
+      "id": 8846,
+      "name": "Galion Manufacturing Co.",
+      "slug": "galion-manufacturing-co"
+    }
+  ]
+}

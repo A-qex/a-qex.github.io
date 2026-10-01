@@ -1,0 +1,13 @@
+{
+  "id": 7754,
+  "name": "FREEMAN'S",
+  "slug": "freeman-s",
+  "logo": "logos/freeman-s.svg",
+  "models": [
+    {
+      "id": 20806,
+      "name": "Freeman's Trailers",
+      "slug": "freeman-s-trailers"
+    }
+  ]
+}

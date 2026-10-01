@@ -1,0 +1,13 @@
+{
+  "id": 1572,
+  "name": "HOT HEAD CUSTOMS",
+  "slug": "hot-head-customs",
+  "logo": "logos/hot-head-customs.svg",
+  "models": [
+    {
+      "id": 5971,
+      "name": "Hot Head Customs",
+      "slug": "hot-head-customs"
+    }
+  ]
+}

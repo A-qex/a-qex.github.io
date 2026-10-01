@@ -1,0 +1,18 @@
+{
+  "id": 7906,
+  "name": "JONCO MANUFACTURING",
+  "slug": "jonco-manufacturing",
+  "logo": "logos/jonco-manufacturing.svg",
+  "models": [
+    {
+      "id": 21169,
+      "name": "Dovetail",
+      "slug": "dovetail"
+    },
+    {
+      "id": 21170,
+      "name": "Other",
+      "slug": "other"
+    }
+  ]
+}

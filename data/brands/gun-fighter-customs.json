@@ -1,0 +1,13 @@
+{
+  "id": 4950,
+  "name": "GUN FIGHTER CUSTOMS",
+  "slug": "gun-fighter-customs",
+  "logo": "logos/gun-fighter-customs.svg",
+  "models": [
+    {
+      "id": 12084,
+      "name": "Gun Fighter Customs",
+      "slug": "gun-fighter-customs"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5645,
+  "name": "FLEETWOOD ENTERPRISES (PARK MODELS)",
+  "slug": "fleetwood-enterprises-park-models",
+  "logo": "logos/fleetwood-enterprises-park-models.svg",
+  "models": [
+    {
+      "id": 24477,
+      "name": "Fleetwood Enterprises, Inc. (Park Models)",
+      "slug": "fleetwood-enterprises-inc-park-models"
+    }
+  ]
+}

@@ -1270,11 +1270,6 @@
       "slug": "danny-s-custom-golf-carts"
     },
     {
-      "id": 25775,
-      "name": "Fortwo Electric Drive",
-      "slug": "fortwo-electric-drive"
-    },
-    {
       "id": 25858,
       "name": "357 Golf Carts",
       "slug": "357-golf-carts"
@@ -2218,6 +2213,11 @@
       "id": 38442,
       "name": "Southern Carts",
       "slug": "southern-carts"
+    },
+    {
+      "id": 38612,
+      "name": "Carts on 12",
+      "slug": "carts-on-12"
     }
   ]
 }

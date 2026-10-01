@@ -1,0 +1,58 @@
+{
+  "id": 13430,
+  "name": "HANHU",
+  "slug": "hanhu",
+  "logo": "logos/hanhu.svg",
+  "models": [
+    {
+      "id": 35582,
+      "name": "H2",
+      "slug": "h2"
+    },
+    {
+      "id": 35590,
+      "name": "H3",
+      "slug": "h3"
+    },
+    {
+      "id": 35598,
+      "name": "Zorex",
+      "slug": "zorex"
+    },
+    {
+      "id": 35606,
+      "name": "PA6",
+      "slug": "pa6"
+    },
+    {
+      "id": 35614,
+      "name": "Plus",
+      "slug": "plus"
+    },
+    {
+      "id": 35622,
+      "name": "G500",
+      "slug": "g500"
+    },
+    {
+      "id": 35630,
+      "name": "G300",
+      "slug": "g300"
+    },
+    {
+      "id": 35638,
+      "name": "Stage",
+      "slug": "stage"
+    },
+    {
+      "id": 35646,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 35654,
+      "name": "Votex",
+      "slug": "votex"
+    }
+  ]
+}

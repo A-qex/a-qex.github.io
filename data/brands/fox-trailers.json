@@ -1,0 +1,13 @@
+{
+  "id": 1185,
+  "name": "FOX TRAILERS",
+  "slug": "fox-trailers",
+  "logo": "logos/fox-trailers.svg",
+  "models": [
+    {
+      "id": 4496,
+      "name": "Fox Trailers",
+      "slug": "fox-trailers"
+    }
+  ]
+}

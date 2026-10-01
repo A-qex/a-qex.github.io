@@ -1,0 +1,13 @@
+{
+  "id": 5507,
+  "name": "NATIONAL TRAILER ASSEMBLY",
+  "slug": "national-trailer-assembly",
+  "logo": "logos/national-trailer-assembly.svg",
+  "models": [
+    {
+      "id": 14275,
+      "name": "National TMA",
+      "slug": "national-tma"
+    }
+  ]
+}

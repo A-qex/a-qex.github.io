@@ -1,0 +1,18 @@
+{
+  "id": 2756,
+  "name": "J-CRAFT",
+  "slug": "j-craft",
+  "logo": "logos/j-craft.svg",
+  "models": [
+    {
+      "id": 6682,
+      "name": "J-Craft",
+      "slug": "j-craft"
+    },
+    {
+      "id": 23382,
+      "name": "J-Craft of Canada Ltd.",
+      "slug": "j-craft-of-canada-ltd"
+    }
+  ]
+}

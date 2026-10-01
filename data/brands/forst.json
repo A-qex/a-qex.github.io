@@ -1,0 +1,58 @@
+{
+  "id": 12065,
+  "name": "FORST",
+  "slug": "forst",
+  "logo": "logos/forst.svg",
+  "models": [
+    {
+      "id": 31368,
+      "name": "PT6",
+      "slug": "pt6"
+    },
+    {
+      "id": 31369,
+      "name": "PT8",
+      "slug": "pt8"
+    },
+    {
+      "id": 31370,
+      "name": "ST6",
+      "slug": "st6"
+    },
+    {
+      "id": 31371,
+      "name": "TR6",
+      "slug": "tr6"
+    },
+    {
+      "id": 31372,
+      "name": "TT6",
+      "slug": "tt6"
+    },
+    {
+      "id": 31373,
+      "name": "ST8",
+      "slug": "st8"
+    },
+    {
+      "id": 31374,
+      "name": "TR8",
+      "slug": "tr8"
+    },
+    {
+      "id": 31375,
+      "name": "TT8",
+      "slug": "tt8"
+    },
+    {
+      "id": 31376,
+      "name": "XR8",
+      "slug": "xr8"
+    },
+    {
+      "id": 36610,
+      "name": "Cadet 6",
+      "slug": "cadet-6"
+    }
+  ]
+}

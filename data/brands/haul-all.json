@@ -1,0 +1,18 @@
+{
+  "id": 14186,
+  "name": "HAUL-ALL",
+  "slug": "haul-all",
+  "logo": "logos/haul-all.svg",
+  "models": [
+    {
+      "id": 5997,
+      "name": "Haul-All, Inc.",
+      "slug": "haul-all-inc"
+    },
+    {
+      "id": 38367,
+      "name": "Haul-All",
+      "slug": "haul-all"
+    }
+  ]
+}

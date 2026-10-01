@@ -1,0 +1,23 @@
+{
+  "id": 5328,
+  "name": "FLXIBLE",
+  "slug": "flxible",
+  "logo": "logos/flxible.svg",
+  "models": [
+    {
+      "id": 13631,
+      "name": "GFC Model 870",
+      "slug": "gfc-model-870"
+    },
+    {
+      "id": 13632,
+      "name": "METRO",
+      "slug": "metro"
+    },
+    {
+      "id": 17329,
+      "name": "Common Sense Bus (CSB)",
+      "slug": "common-sense-bus-csb"
+    }
+  ]
+}

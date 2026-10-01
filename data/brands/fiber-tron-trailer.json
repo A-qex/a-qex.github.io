@@ -1,0 +1,13 @@
+{
+  "id": 8635,
+  "name": "FIBER-TRON TRAILER",
+  "slug": "fiber-tron-trailer",
+  "logo": "logos/fiber-tron-trailer.svg",
+  "models": [
+    {
+      "id": 22666,
+      "name": "Fiber-Tron Trailer",
+      "slug": "fiber-tron-trailer"
+    }
+  ]
+}

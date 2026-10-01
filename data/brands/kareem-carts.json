@@ -1,0 +1,13 @@
+{
+  "id": 10305,
+  "name": "KAREEM CARTS",
+  "slug": "kareem-carts",
+  "logo": "logos/kareem-carts.svg",
+  "models": [
+    {
+      "id": 27234,
+      "name": "Kareem Carts",
+      "slug": "kareem-carts"
+    }
+  ]
+}

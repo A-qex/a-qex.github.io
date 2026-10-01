@@ -1,0 +1,13 @@
+{
+  "id": 2443,
+  "name": "MID SOUTH DISTRIBUTION SERVICES",
+  "slug": "mid-south-distribution-services",
+  "logo": "logos/mid-south-distribution-services.svg",
+  "models": [
+    {
+      "id": 6231,
+      "name": "Mid South Distribution Services",
+      "slug": "mid-south-distribution-services"
+    }
+  ]
+}

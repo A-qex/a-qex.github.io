@@ -1,0 +1,13 @@
+{
+  "id": 5782,
+  "name": "KERR-BILT",
+  "slug": "kerr-bilt",
+  "logo": "logos/kerr-bilt.svg",
+  "models": [
+    {
+      "id": 15138,
+      "name": "KERR-BILT TRAILERS",
+      "slug": "kerr-bilt-trailers"
+    }
+  ]
+}

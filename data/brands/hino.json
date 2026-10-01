@@ -1,0 +1,218 @@
+{
+  "id": 514,
+  "name": "HINO",
+  "slug": "hino",
+  "logo": "logos/hino.svg",
+  "models": [
+    {
+      "id": 2168,
+      "name": "Conventional Type Truck",
+      "slug": "conventional-type-truck"
+    },
+    {
+      "id": 2169,
+      "name": "Incomplete Vehicle",
+      "slug": "incomplete-vehicle"
+    },
+    {
+      "id": 2174,
+      "name": "XJC710  / XFC710",
+      "slug": "xjc710-xfc710"
+    },
+    {
+      "id": 2175,
+      "name": "XJC700",
+      "slug": "xjc700"
+    },
+    {
+      "id": 2176,
+      "name": "XJC720 / XFC720",
+      "slug": "xjc720-xfc720"
+    },
+    {
+      "id": 2177,
+      "name": "XJC740 / XFC740",
+      "slug": "xjc740-xfc740"
+    },
+    {
+      "id": 2848,
+      "name": "XJC730/XFC730",
+      "slug": "xjc730-xfc730"
+    },
+    {
+      "id": 6748,
+      "name": "Rhino Motorcycles",
+      "slug": "rhino-motorcycles"
+    },
+    {
+      "id": 6749,
+      "name": "Rhino Trailers LLC",
+      "slug": "rhino-trailers-llc"
+    },
+    {
+      "id": 9172,
+      "name": "RHINO MARINE",
+      "slug": "rhino-marine"
+    },
+    {
+      "id": 9639,
+      "name": "Forward Control Type Truck",
+      "slug": "forward-control-type-truck"
+    },
+    {
+      "id": 9640,
+      "name": "Coach-Type Rear Engine Bus",
+      "slug": "coach-type-rear-engine-bus"
+    },
+    {
+      "id": 13870,
+      "name": "Conventional /Conventional Low Profile Truck",
+      "slug": "conventional-conventional-low-profile-truck"
+    },
+    {
+      "id": 17535,
+      "name": "Rhino Metals Inc",
+      "slug": "rhino-metals-inc"
+    },
+    {
+      "id": 17663,
+      "name": "RHINO POWER SPORT INDUSTRIAL",
+      "slug": "rhino-power-sport-industrial"
+    },
+    {
+      "id": 20679,
+      "name": "Red Rhino Manufacturing",
+      "slug": "red-rhino-manufacturing"
+    },
+    {
+      "id": 21459,
+      "name": "Rhino Corporation Trailer",
+      "slug": "rhino-corporation-trailer"
+    },
+    {
+      "id": 21552,
+      "name": "Red Rhino",
+      "slug": "red-rhino"
+    },
+    {
+      "id": 22981,
+      "name": "Rhino Services LLC",
+      "slug": "rhino-services-llc"
+    },
+    {
+      "id": 25750,
+      "name": "Rhino Trailers LLC",
+      "slug": "rhino-trailers-llc"
+    },
+    {
+      "id": 27153,
+      "name": "HS",
+      "slug": "hs"
+    },
+    {
+      "id": 27486,
+      "name": "Rhino",
+      "slug": "rhino"
+    },
+    {
+      "id": 27675,
+      "name": "Black Rhino Trailers",
+      "slug": "black-rhino-trailers"
+    },
+    {
+      "id": 27980,
+      "name": "Rhino, Prime Cargo",
+      "slug": "rhino-prime-cargo"
+    },
+    {
+      "id": 28956,
+      "name": "RHINO FOOD",
+      "slug": "rhino-food"
+    },
+    {
+      "id": 29030,
+      "name": "Tractor",
+      "slug": "tractor"
+    },
+    {
+      "id": 29225,
+      "name": "S41",
+      "slug": "s41"
+    },
+    {
+      "id": 29226,
+      "name": "S42",
+      "slug": "s42"
+    },
+    {
+      "id": 29227,
+      "name": "S51",
+      "slug": "s51"
+    },
+    {
+      "id": 29228,
+      "name": "S52",
+      "slug": "s52"
+    },
+    {
+      "id": 31671,
+      "name": "PRS Holdings, LLC. DBA Rhino Trailers",
+      "slug": "prs-holdings-llc-dba-rhino-trailers"
+    },
+    {
+      "id": 33251,
+      "name": "Rhino Chassis",
+      "slug": "rhino-chassis"
+    },
+    {
+      "id": 33965,
+      "name": "Rhino Building",
+      "slug": "rhino-building"
+    },
+    {
+      "id": 35164,
+      "name": "Chinook",
+      "slug": "chinook"
+    },
+    {
+      "id": 36668,
+      "name": "L6",
+      "slug": "l6"
+    },
+    {
+      "id": 36669,
+      "name": "L7",
+      "slug": "l7"
+    },
+    {
+      "id": 36670,
+      "name": "L6/L7",
+      "slug": "l6-l7"
+    },
+    {
+      "id": 36671,
+      "name": "L7/L8/XL6 /XL7/XL8",
+      "slug": "l7-l8-xl6-xl7-xl8"
+    },
+    {
+      "id": 36672,
+      "name": "XL7/XL8",
+      "slug": "xl7-xl8"
+    },
+    {
+      "id": 36673,
+      "name": "XL8",
+      "slug": "xl8"
+    },
+    {
+      "id": 37349,
+      "name": "L6e",
+      "slug": "l6e"
+    },
+    {
+      "id": 37350,
+      "name": "L7e",
+      "slug": "l7e"
+    }
+  ]
+}

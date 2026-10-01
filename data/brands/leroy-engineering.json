@@ -1,0 +1,13 @@
+{
+  "id": 6809,
+  "name": "LEROY ENGINEERING",
+  "slug": "leroy-engineering",
+  "logo": "logos/leroy-engineering.svg",
+  "models": [
+    {
+      "id": 18253,
+      "name": "Leroy Engineering",
+      "slug": "leroy-engineering"
+    }
+  ]
+}

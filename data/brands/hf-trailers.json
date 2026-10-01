@@ -1,0 +1,13 @@
+{
+  "id": 11827,
+  "name": "HF TRAILERS",
+  "slug": "hf-trailers",
+  "logo": "logos/hf-trailers.svg",
+  "models": [
+    {
+      "id": 30565,
+      "name": "HF Trailers",
+      "slug": "hf-trailers"
+    }
+  ]
+}

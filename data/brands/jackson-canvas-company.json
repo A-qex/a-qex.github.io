@@ -1,0 +1,13 @@
+{
+  "id": 10738,
+  "name": "JACKSON CANVAS COMPANY",
+  "slug": "jackson-canvas-company",
+  "logo": "logos/jackson-canvas-company.svg",
+  "models": [
+    {
+      "id": 28183,
+      "name": "Jackson Canvas Company",
+      "slug": "jackson-canvas-company"
+    }
+  ]
+}

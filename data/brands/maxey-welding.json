@@ -1,0 +1,13 @@
+{
+  "id": 2226,
+  "name": "MAXEY WELDING",
+  "slug": "maxey-welding",
+  "logo": "logos/maxey-welding.svg",
+  "models": [
+    {
+      "id": 6019,
+      "name": "Maxey Welding",
+      "slug": "maxey-welding"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7246,
+  "name": "MARTIN ENTERPRISES",
+  "slug": "martin-enterprises",
+  "logo": "logos/martin-enterprises.svg",
+  "models": [
+    {
+      "id": 19566,
+      "name": "MARTIN ENTERPRISES",
+      "slug": "martin-enterprises"
+    }
+  ]
+}

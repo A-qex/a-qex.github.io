@@ -1,0 +1,13 @@
+{
+  "id": 10442,
+  "name": "MIA MANUFACTURING",
+  "slug": "mia-manufacturing",
+  "logo": "logos/mia-manufacturing.svg",
+  "models": [
+    {
+      "id": 27549,
+      "name": "Mia Manufacturing",
+      "slug": "mia-manufacturing"
+    }
+  ]
+}

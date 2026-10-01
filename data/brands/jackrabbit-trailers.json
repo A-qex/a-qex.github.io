@@ -1,0 +1,13 @@
+{
+  "id": 6401,
+  "name": "JACKRABBIT TRAILERS",
+  "slug": "jackrabbit-trailers",
+  "logo": "logos/jackrabbit-trailers.svg",
+  "models": [
+    {
+      "id": 17653,
+      "name": "JACKRABBIT TRAILERS",
+      "slug": "jackrabbit-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2612,
+  "name": "MOD CAR",
+  "slug": "mod-car",
+  "logo": "logos/mod-car.svg",
+  "models": [
+    {
+      "id": 6585,
+      "name": "Mod Car",
+      "slug": "mod-car"
+    }
+  ]
+}

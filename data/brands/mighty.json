@@ -1,0 +1,33 @@
+{
+  "id": 13532,
+  "name": "MIGHTY",
+  "slug": "mighty",
+  "logo": "logos/mighty.svg",
+  "models": [
+    {
+      "id": 6239,
+      "name": "Mighty Lite Aluminum Products",
+      "slug": "mighty-lite-aluminum-products"
+    },
+    {
+      "id": 20785,
+      "name": "Mighty Mite Industries, Inc",
+      "slug": "mighty-mite-industries-inc"
+    },
+    {
+      "id": 21649,
+      "name": "MightyMover Trailers Inc",
+      "slug": "mightymover-trailers-inc"
+    },
+    {
+      "id": 23289,
+      "name": "Almighty Trailers LLC",
+      "slug": "almighty-trailers-llc"
+    },
+    {
+      "id": 36055,
+      "name": "Mighty",
+      "slug": "mighty"
+    }
+  ]
+}

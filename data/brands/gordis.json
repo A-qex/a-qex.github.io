@@ -1,0 +1,13 @@
+{
+  "id": 13528,
+  "name": "GORDIS",
+  "slug": "gordis",
+  "logo": "logos/gordis.svg",
+  "models": [
+    {
+      "id": 36051,
+      "name": "Gordis",
+      "slug": "gordis"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 6064,
+  "name": "MONARCH TRAILER",
+  "slug": "monarch-trailer",
+  "logo": "logos/monarch-trailer.svg",
+  "models": [
+    {
+      "id": 15863,
+      "name": "Monarch Trailer",
+      "slug": "monarch-trailer"
+    },
+    {
+      "id": 23049,
+      "name": "Monarch Trailers Co",
+      "slug": "monarch-trailers-co"
+    }
+  ]
+}

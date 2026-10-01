@@ -1,0 +1,13 @@
+{
+  "id": 7535,
+  "name": "MATTY'S  MARINE & MOTORSPORTS, INC",
+  "slug": "matty-s-marine-motorsports-inc",
+  "logo": "logos/matty-s-marine-motorsports-inc.svg",
+  "models": [
+    {
+      "id": 20431,
+      "name": "Matty's  Marine & Motorsports, Inc Trailer",
+      "slug": "matty-s-marine-motorsports-inc-trailer"
+    }
+  ]
+}

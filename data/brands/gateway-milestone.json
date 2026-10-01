@@ -1,0 +1,13 @@
+{
+  "id": 11560,
+  "name": "GATEWAY & MILESTONE",
+  "slug": "gateway-milestone",
+  "logo": "logos/gateway-milestone.svg",
+  "models": [
+    {
+      "id": 29856,
+      "name": "Gateway & Milestone",
+      "slug": "gateway-milestone"
+    }
+  ]
+}

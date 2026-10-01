@@ -1,0 +1,13 @@
+{
+  "id": 8997,
+  "name": "K & W LOAD STAR",
+  "slug": "k-w-load-star",
+  "logo": "logos/k-w-load-star.svg",
+  "models": [
+    {
+      "id": 23124,
+      "name": "K & W Load Star",
+      "slug": "k-w-load-star"
+    }
+  ]
+}

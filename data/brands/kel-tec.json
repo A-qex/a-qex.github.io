@@ -1,0 +1,13 @@
+{
+  "id": 11499,
+  "name": "KEL-TEC",
+  "slug": "kel-tec",
+  "logo": "logos/kel-tec.svg",
+  "models": [
+    {
+      "id": 29728,
+      "name": "Kel-Tec",
+      "slug": "kel-tec"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4783,
+  "name": "IRON OUTFITTER",
+  "slug": "iron-outfitter",
+  "logo": "logos/iron-outfitter.svg",
+  "models": [
+    {
+      "id": 10527,
+      "name": "Iron Outfitter",
+      "slug": "iron-outfitter"
+    }
+  ]
+}

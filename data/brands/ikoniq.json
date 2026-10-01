@@ -1,0 +1,13 @@
+{
+  "id": 11434,
+  "name": "IKONIQ",
+  "slug": "ikoniq",
+  "logo": "logos/ikoniq.svg",
+  "models": [
+    {
+      "id": 29575,
+      "name": "IKONIQ",
+      "slug": "ikoniq"
+    }
+  ]
+}

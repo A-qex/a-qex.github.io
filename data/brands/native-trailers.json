@@ -1,0 +1,13 @@
+{
+  "id": 13289,
+  "name": "NATIVE TRAILERS",
+  "slug": "native-trailers",
+  "logo": "logos/native-trailers.svg",
+  "models": [
+    {
+      "id": 35252,
+      "name": "Native Trailers",
+      "slug": "native-trailers"
+    }
+  ]
+}

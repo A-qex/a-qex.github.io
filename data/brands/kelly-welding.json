@@ -1,0 +1,13 @@
+{
+  "id": 7295,
+  "name": "KELLY WELDING",
+  "slug": "kelly-welding",
+  "logo": "logos/kelly-welding.svg",
+  "models": [
+    {
+      "id": 19628,
+      "name": "KELLY WELDING TRAILER",
+      "slug": "kelly-welding-trailer"
+    }
+  ]
+}

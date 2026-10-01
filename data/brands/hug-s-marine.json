@@ -1,0 +1,13 @@
+{
+  "id": 14160,
+  "name": "HUG’S MARINE",
+  "slug": "hug-s-marine",
+  "logo": "logos/hug-s-marine.svg",
+  "models": [
+    {
+      "id": 38232,
+      "name": "Hug’s Marine",
+      "slug": "hug-s-marine"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": 12426,
+  "name": "FAT",
+  "slug": "fat",
+  "logo": "logos/fat.svg",
+  "models": [
+    {
+      "id": 4196,
+      "name": "Fat Boy Trailers, LLC.",
+      "slug": "fat-boy-trailers-llc"
+    },
+    {
+      "id": 4197,
+      "name": "Fat Daddy Racing",
+      "slug": "fat-daddy-racing"
+    },
+    {
+      "id": 4210,
+      "name": "Fat Guinea Customs",
+      "slug": "fat-guinea-customs"
+    },
+    {
+      "id": 4211,
+      "name": "Fat Socks Motorsports",
+      "slug": "fat-socks-motorsports"
+    },
+    {
+      "id": 4213,
+      "name": "Fatmancycleworks",
+      "slug": "fatmancycleworks"
+    },
+    {
+      "id": 13050,
+      "name": "Fat Attack Custom Bikes",
+      "slug": "fat-attack-custom-bikes"
+    },
+    {
+      "id": 13073,
+      "name": "Hogfather Trailers",
+      "slug": "hogfather-trailers"
+    },
+    {
+      "id": 17997,
+      "name": "FATT HOGG FRAMES",
+      "slug": "fatt-hogg-frames"
+    },
+    {
+      "id": 26087,
+      "name": "FATMAN",
+      "slug": "fatman"
+    },
+    {
+      "id": 27966,
+      "name": "Fat Boy",
+      "slug": "fat-boy"
+    },
+    {
+      "id": 32380,
+      "name": "FAT A",
+      "slug": "fat-a"
+    },
+    {
+      "id": 32381,
+      "name": "FAT B",
+      "slug": "fat-b"
+    },
+    {
+      "id": 32382,
+      "name": "FAT D",
+      "slug": "fat-d"
+    },
+    {
+      "id": 32383,
+      "name": "FAT E",
+      "slug": "fat-e"
+    },
+    {
+      "id": 32676,
+      "name": "HB1",
+      "slug": "hb1"
+    },
+    {
+      "id": 32683,
+      "name": "B01",
+      "slug": "b01"
+    },
+    {
+      "id": 32689,
+      "name": "C06",
+      "slug": "c06"
+    },
+    {
+      "id": 32696,
+      "name": "NC05",
+      "slug": "nc05"
+    },
+    {
+      "id": 32703,
+      "name": "NC09",
+      "slug": "nc09"
+    },
+    {
+      "id": 32710,
+      "name": "HR7",
+      "slug": "hr7"
+    },
+    {
+      "id": 32717,
+      "name": "HS1",
+      "slug": "hs1"
+    },
+    {
+      "id": 32724,
+      "name": "Q01",
+      "slug": "q01"
+    },
+    {
+      "id": 32731,
+      "name": "Q05",
+      "slug": "q05"
+    },
+    {
+      "id": 32738,
+      "name": "KH01",
+      "slug": "kh01"
+    },
+    {
+      "id": 32745,
+      "name": "HS6",
+      "slug": "hs6"
+    },
+    {
+      "id": 32752,
+      "name": "MH3",
+      "slug": "mh3"
+    },
+    {
+      "id": 32759,
+      "name": "HR4",
+      "slug": "hr4"
+    },
+    {
+      "id": 32766,
+      "name": "HR2",
+      "slug": "hr2"
+    },
+    {
+      "id": 32773,
+      "name": "HR9",
+      "slug": "hr9"
+    },
+    {
+      "id": 32780,
+      "name": "HS2",
+      "slug": "hs2"
+    },
+    {
+      "id": 32787,
+      "name": "HT5",
+      "slug": "ht5"
+    },
+    {
+      "id": 32794,
+      "name": "HR8",
+      "slug": "hr8"
+    },
+    {
+      "id": 32801,
+      "name": "HR10",
+      "slug": "hr10"
+    },
+    {
+      "id": 32808,
+      "name": "MH6",
+      "slug": "mh6"
+    },
+    {
+      "id": 32815,
+      "name": "MX06",
+      "slug": "mx06"
+    },
+    {
+      "id": 32822,
+      "name": "MX09",
+      "slug": "mx09"
+    },
+    {
+      "id": 32829,
+      "name": "MX10",
+      "slug": "mx10"
+    }
+  ]
+}

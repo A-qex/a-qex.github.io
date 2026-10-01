@@ -1,0 +1,48 @@
+{
+  "id": 13762,
+  "name": "HIGHTOP GROUP",
+  "slug": "hightop-group",
+  "logo": "logos/hightop-group.svg",
+  "models": [
+    {
+      "id": 36850,
+      "name": "HTGF",
+      "slug": "htgf"
+    },
+    {
+      "id": 36851,
+      "name": "HT-XK2, HT-ZXK2",
+      "slug": "ht-xk2-ht-zxk2"
+    },
+    {
+      "id": 36852,
+      "name": "HT-LK2",
+      "slug": "ht-lk2"
+    },
+    {
+      "id": 36853,
+      "name": "HT-HM5, HT-HZ8",
+      "slug": "ht-hm5-ht-hz8"
+    },
+    {
+      "id": 36854,
+      "name": "HT-YG8",
+      "slug": "ht-yg8"
+    },
+    {
+      "id": 36855,
+      "name": "HT-LYC8",
+      "slug": "ht-lyc8"
+    },
+    {
+      "id": 36856,
+      "name": "HT-XL5, HT-XLD5",
+      "slug": "ht-xl5-ht-xld5"
+    },
+    {
+      "id": 36857,
+      "name": "HTGF-A",
+      "slug": "htgf-a"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4230,
+  "name": "MAINE PORTAGE",
+  "slug": "maine-portage",
+  "logo": "logos/maine-portage.svg",
+  "models": [
+    {
+      "id": 9007,
+      "name": "Maine Portage",
+      "slug": "maine-portage"
+    }
+  ]
+}

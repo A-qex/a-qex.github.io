@@ -1,0 +1,13 @@
+{
+  "id": 2034,
+  "name": "LITTLE GUYS GROUP",
+  "slug": "little-guys-group",
+  "logo": "logos/little-guys-group.svg",
+  "models": [
+    {
+      "id": 5783,
+      "name": "Little Guys Group",
+      "slug": "little-guys-group"
+    }
+  ]
+}

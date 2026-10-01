@@ -1,0 +1,13 @@
+{
+  "id": 13040,
+  "name": "IRON BLACKBIRD CYCLE",
+  "slug": "iron-blackbird-cycle",
+  "logo": "logos/iron-blackbird-cycle.svg",
+  "models": [
+    {
+      "id": 34340,
+      "name": "MSR 71",
+      "slug": "msr-71"
+    }
+  ]
+}

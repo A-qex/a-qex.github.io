@@ -1,0 +1,13 @@
+{
+  "id": 2360,
+  "name": "MICHAEL D'S CUSTOM CYCLES",
+  "slug": "michael-d-s-custom-cycles",
+  "logo": "logos/michael-d-s-custom-cycles.svg",
+  "models": [
+    {
+      "id": 6137,
+      "name": "Michael D's Custom Cycles",
+      "slug": "michael-d-s-custom-cycles"
+    }
+  ]
+}

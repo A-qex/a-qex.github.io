@@ -1,0 +1,13 @@
+{
+  "id": 7650,
+  "name": "LA SHADOW TRAILERS",
+  "slug": "la-shadow-trailers",
+  "logo": "logos/la-shadow-trailers.svg",
+  "models": [
+    {
+      "id": 20593,
+      "name": "LA Shadow Trailers",
+      "slug": "la-shadow-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10942,
+  "name": "KELLER2",
+  "slug": "keller2",
+  "logo": "logos/keller2.svg",
+  "models": [
+    {
+      "id": 28641,
+      "name": "KELLER2",
+      "slug": "keller2"
+    }
+  ]
+}

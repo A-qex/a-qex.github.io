@@ -1,0 +1,13 @@
+{
+  "id": 2737,
+  "name": "HI-VAC CORPORATION",
+  "slug": "hi-vac-corporation",
+  "logo": "logos/hi-vac-corporation.svg",
+  "models": [
+    {
+      "id": 6655,
+      "name": "Hi-Vac Corporation",
+      "slug": "hi-vac-corporation"
+    }
+  ]
+}

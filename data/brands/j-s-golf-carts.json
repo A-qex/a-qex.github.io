@@ -1,0 +1,13 @@
+{
+  "id": 9829,
+  "name": "J'S GOLF CARTS",
+  "slug": "j-s-golf-carts",
+  "logo": "logos/j-s-golf-carts.svg",
+  "models": [
+    {
+      "id": 25209,
+      "name": "J's Golf Carts",
+      "slug": "j-s-golf-carts"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2057,
+  "name": "LIVESTOCK TRAILER EQUIPMENT",
+  "slug": "livestock-trailer-equipment",
+  "logo": "logos/livestock-trailer-equipment.svg",
+  "models": [
+    {
+      "id": 5810,
+      "name": "Livestock Trailer Equipment",
+      "slug": "livestock-trailer-equipment"
+    }
+  ]
+}

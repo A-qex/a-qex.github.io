@@ -1,0 +1,33 @@
+{
+  "id": 2223,
+  "name": "MATRIX",
+  "slug": "matrix",
+  "logo": "logos/matrix.svg",
+  "models": [
+    {
+      "id": 3691,
+      "name": "Matrixx Specialized Trailers",
+      "slug": "matrixx-specialized-trailers"
+    },
+    {
+      "id": 5900,
+      "name": "Matrix Manufacturing, Inc.",
+      "slug": "matrix-manufacturing-inc"
+    },
+    {
+      "id": 5901,
+      "name": "Matrix Manufacturing Company",
+      "slug": "matrix-manufacturing-company"
+    },
+    {
+      "id": 6016,
+      "name": "Matrix, Inc",
+      "slug": "matrix-inc"
+    },
+    {
+      "id": 13135,
+      "name": "Matrix Motor Company",
+      "slug": "matrix-motor-company"
+    }
+  ]
+}

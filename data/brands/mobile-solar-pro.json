@@ -1,0 +1,13 @@
+{
+  "id": 10969,
+  "name": "MOBILE SOLAR PRO",
+  "slug": "mobile-solar-pro",
+  "logo": "logos/mobile-solar-pro.svg",
+  "models": [
+    {
+      "id": 28703,
+      "name": "Mobile Solar Pro",
+      "slug": "mobile-solar-pro"
+    }
+  ]
+}

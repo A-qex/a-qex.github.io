@@ -1,0 +1,13 @@
+{
+  "id": 14184,
+  "name": "JTRL",
+  "slug": "jtrl",
+  "logo": "logos/jtrl.svg",
+  "models": [
+    {
+      "id": 38362,
+      "name": "JTRL",
+      "slug": "jtrl"
+    }
+  ]
+}

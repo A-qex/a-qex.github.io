@@ -1,0 +1,13 @@
+{
+  "id": 5648,
+  "name": "FLEETWOOD ENTERPRISES (ELKHORN)",
+  "slug": "fleetwood-enterprises-elkhorn",
+  "logo": "logos/fleetwood-enterprises-elkhorn.svg",
+  "models": [
+    {
+      "id": 24479,
+      "name": "Fleetwood Enterprises, Inc. (Elkhorn)",
+      "slug": "fleetwood-enterprises-inc-elkhorn"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 3673,
+  "name": "MILEY",
+  "slug": "miley",
+  "logo": "logos/miley.svg",
+  "models": [
+    {
+      "id": 8072,
+      "name": "Miley",
+      "slug": "miley"
+    },
+    {
+      "id": 8222,
+      "name": "SMILEY RILEY'S TRAILER",
+      "slug": "smiley-riley-s-trailer"
+    }
+  ]
+}

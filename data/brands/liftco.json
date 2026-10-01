@@ -1,0 +1,18 @@
+{
+  "id": 5823,
+  "name": "LIFTCO",
+  "slug": "liftco",
+  "logo": "logos/liftco.svg",
+  "models": [
+    {
+      "id": 15227,
+      "name": "LIFTCO TRAILER",
+      "slug": "liftco-trailer"
+    },
+    {
+      "id": 35481,
+      "name": "Liftco",
+      "slug": "liftco"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 12584,
+  "name": "MORBIDELLI",
+  "slug": "morbidelli",
+  "logo": "logos/morbidelli.svg",
+  "models": [
+    {
+      "id": 33009,
+      "name": "Formula",
+      "slug": "formula"
+    },
+    {
+      "id": 33015,
+      "name": "Buccaneer",
+      "slug": "buccaneer"
+    },
+    {
+      "id": 33021,
+      "name": "V-Bob",
+      "slug": "v-bob"
+    },
+    {
+      "id": 33027,
+      "name": "Sixties",
+      "slug": "sixties"
+    },
+    {
+      "id": 33033,
+      "name": "Vieste (VMaxie)",
+      "slug": "vieste-vmaxie"
+    },
+    {
+      "id": 33039,
+      "name": "Vieste XDV",
+      "slug": "vieste-xdv"
+    }
+  ]
+}

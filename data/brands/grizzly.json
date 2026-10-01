@@ -1,0 +1,23 @@
+{
+  "id": 13640,
+  "name": "GRIZZLY",
+  "slug": "grizzly",
+  "logo": "logos/grizzly.svg",
+  "models": [
+    {
+      "id": 21562,
+      "name": "Grizzly Cycle Works",
+      "slug": "grizzly-cycle-works"
+    },
+    {
+      "id": 21823,
+      "name": "Grizzly Mountain Manufacturing Inc Trailer",
+      "slug": "grizzly-mountain-manufacturing-inc-trailer"
+    },
+    {
+      "id": 36397,
+      "name": "Grizzly",
+      "slug": "grizzly"
+    }
+  ]
+}

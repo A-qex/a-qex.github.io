@@ -1,0 +1,48 @@
+{
+  "id": 12456,
+  "name": "MAYHEM BIKE",
+  "slug": "mayhem-bike",
+  "logo": "logos/mayhem-bike.svg",
+  "models": [
+    {
+      "id": 32438,
+      "name": "ROGUE",
+      "slug": "rogue"
+    },
+    {
+      "id": 32439,
+      "name": "ZEPHYR",
+      "slug": "zephyr"
+    },
+    {
+      "id": 32440,
+      "name": "ALTER EGO",
+      "slug": "alter-ego"
+    },
+    {
+      "id": 32441,
+      "name": "MEDALLION",
+      "slug": "medallion"
+    },
+    {
+      "id": 32442,
+      "name": "CHAOS",
+      "slug": "chaos"
+    },
+    {
+      "id": 32443,
+      "name": "HOLIDAY",
+      "slug": "holiday"
+    },
+    {
+      "id": 32444,
+      "name": "RUSHMORE",
+      "slug": "rushmore"
+    },
+    {
+      "id": 32445,
+      "name": "BULLET",
+      "slug": "bullet"
+    }
+  ]
+}

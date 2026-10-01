@@ -1,0 +1,13 @@
+{
+  "id": 10469,
+  "name": "GENCO MINE SERVICE",
+  "slug": "genco-mine-service",
+  "logo": "logos/genco-mine-service.svg",
+  "models": [
+    {
+      "id": 27580,
+      "name": "Genco Mine Service",
+      "slug": "genco-mine-service"
+    }
+  ]
+}

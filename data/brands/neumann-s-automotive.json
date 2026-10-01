@@ -1,0 +1,13 @@
+{
+  "id": 6324,
+  "name": "NEUMANN'S AUTOMOTIVE",
+  "slug": "neumann-s-automotive",
+  "logo": "logos/neumann-s-automotive.svg",
+  "models": [
+    {
+      "id": 35283,
+      "name": "Neumann's Automotive",
+      "slug": "neumann-s-automotive"
+    }
+  ]
+}

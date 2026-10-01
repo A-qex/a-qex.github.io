@@ -1,0 +1,118 @@
+{
+  "id": 5422,
+  "name": "GARLOCK TRAILERS",
+  "slug": "garlock-trailers",
+  "logo": "logos/garlock-trailers.svg",
+  "models": [
+    {
+      "id": 13990,
+      "name": "150 RAM",
+      "slug": "150-ram"
+    },
+    {
+      "id": 13991,
+      "name": "230 RAM",
+      "slug": "230-ram"
+    },
+    {
+      "id": 13992,
+      "name": "410 RAM",
+      "slug": "410-ram"
+    },
+    {
+      "id": 13993,
+      "name": "150 GSX",
+      "slug": "150-gsx"
+    },
+    {
+      "id": 13994,
+      "name": "230 GSX",
+      "slug": "230-gsx"
+    },
+    {
+      "id": 13995,
+      "name": "410 GSX",
+      "slug": "410-gsx"
+    },
+    {
+      "id": 13996,
+      "name": "150 MAGMA (GEN 4)",
+      "slug": "150-magma-gen-4"
+    },
+    {
+      "id": 13997,
+      "name": "230 MAGMA (GEN 4)",
+      "slug": "230-magma-gen-4"
+    },
+    {
+      "id": 13998,
+      "name": "250 TACK KETTLE",
+      "slug": "250-tack-kettle"
+    },
+    {
+      "id": 13999,
+      "name": "500 TACK KETTLE",
+      "slug": "500-tack-kettle"
+    },
+    {
+      "id": 14000,
+      "name": "410 MAGMA (GEN 4)",
+      "slug": "410-magma-gen-4"
+    },
+    {
+      "id": 14001,
+      "name": "M-1 MELTER",
+      "slug": "m-1-melter"
+    },
+    {
+      "id": 14002,
+      "name": "M-2 MELTER",
+      "slug": "m-2-melter"
+    },
+    {
+      "id": 14003,
+      "name": "M-4 MELTER",
+      "slug": "m-4-melter"
+    },
+    {
+      "id": 15847,
+      "name": "Burner Well",
+      "slug": "burner-well"
+    },
+    {
+      "id": 15848,
+      "name": "Northstar",
+      "slug": "northstar"
+    },
+    {
+      "id": 15849,
+      "name": "Flange",
+      "slug": "flange"
+    },
+    {
+      "id": 15850,
+      "name": "Conveyor",
+      "slug": "conveyor"
+    },
+    {
+      "id": 24783,
+      "name": "C-1 Melter",
+      "slug": "c-1-melter"
+    },
+    {
+      "id": 31849,
+      "name": "MA-4 MELTER",
+      "slug": "ma-4-melter"
+    },
+    {
+      "id": 31850,
+      "name": "ME2 MELTER",
+      "slug": "me2-melter"
+    },
+    {
+      "id": 31851,
+      "name": "ME3 MELTER",
+      "slug": "me3-melter"
+    }
+  ]
+}

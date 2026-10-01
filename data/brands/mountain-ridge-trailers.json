@@ -1,0 +1,13 @@
+{
+  "id": 4285,
+  "name": "MOUNTAIN RIDGE TRAILERS",
+  "slug": "mountain-ridge-trailers",
+  "logo": "logos/mountain-ridge-trailers.svg",
+  "models": [
+    {
+      "id": 9075,
+      "name": "Mountain Ridge Trailers",
+      "slug": "mountain-ridge-trailers"
+    }
+  ]
+}

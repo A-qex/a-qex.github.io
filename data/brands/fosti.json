@@ -1,0 +1,718 @@
+{
+  "id": 4821,
+  "name": "FOSTI",
+  "slug": "fosti",
+  "logo": "logos/fosti.svg",
+  "models": [
+    {
+      "id": 4466,
+      "name": "Foshan Fosti Motorcycle Manufacturing Co.",
+      "slug": "foshan-fosti-motorcycle-manufacturing-co"
+    },
+    {
+      "id": 10644,
+      "name": "FT50QT-D/DP, FT500/800DQT-D, FT1200/1500DQT-D, FT2000DQT-D, FT3000DT-D",
+      "slug": "ft50qt-d-dp-ft500-800dqt-d-ft1200-1500dqt-d-ft2000dqt-d-ft3000dt-d"
+    },
+    {
+      "id": 10645,
+      "name": "FT50QT-E/EP, FT125/150T-E, FT500/800/1200/1500/2000/3000DQT-E",
+      "slug": "ft50qt-e-ep-ft125-150t-e-ft500-800-1200-1500-2000-3000dqt-e"
+    },
+    {
+      "id": 10660,
+      "name": "FT50QT-E3/E3P, FT125T/150T-E3, FT500/800/1200/1500/2000DT-E3, FT3000DT-E3",
+      "slug": "ft50qt-e3-e3p-ft125t-150t-e3-ft500-800-1200-1500-2000dt-e3-ft3000dt-e3"
+    },
+    {
+      "id": 10661,
+      "name": "FT50QT-H/HP, FT125/150T-H, FT500/800/1200/1500/2000DQT-H, FT3000DT-H",
+      "slug": "ft50qt-h-hp-ft125-150t-h-ft500-800-1200-1500-2000dqt-h-ft3000dt-h"
+    },
+    {
+      "id": 10662,
+      "name": "FT50QT-K/KP, FT125/150T-K, FT500/800/1200/1500/2000DQT-K, FT3000DT-K",
+      "slug": "ft50qt-k-kp-ft125-150t-k-ft500-800-1200-1500-2000dqt-k-ft3000dt-k"
+    },
+    {
+      "id": 10663,
+      "name": "FT50QT-36/36P, FT125/150T-36, FT500/800/1200/1500/2000DQT-36, FT3000DT-36",
+      "slug": "ft50qt-36-36p-ft125-150t-36-ft500-800-1200-1500-2000dqt-36-ft3000dt-36"
+    },
+    {
+      "id": 10664,
+      "name": "FT50QT-36A/36AP, FT125/150T-36A, FT500/800/1200/1500/2000DQT-36A, FT3000DT-36A",
+      "slug": "ft50qt-36a-36ap-ft125-150t-36a-ft500-800-1200-1500-2000dqt-36a-ft3000dt-36a"
+    },
+    {
+      "id": 10665,
+      "name": "FT50QT-12, FT125/150T-12, FT500/800/1200/1500/2000DQT-12, FT3000DT12",
+      "slug": "ft50qt-12-ft125-150t-12-ft500-800-1200-1500-2000dqt-12-ft3000dt12"
+    },
+    {
+      "id": 10666,
+      "name": "FT50T-11B/BP, FT125/150T-11B",
+      "slug": "ft50t-11b-bp-ft125-150t-11b"
+    },
+    {
+      "id": 10667,
+      "name": "FT50QT-20/20P, FT125/150T-20, FT500/800/1200/1500/2000DQT-20, FT3000DT-20",
+      "slug": "ft50qt-20-20p-ft125-150t-20-ft500-800-1200-1500-2000dqt-20-ft3000dt-20"
+    },
+    {
+      "id": 10668,
+      "name": "FT50QT-A/AP, FT500/800/1200/1500DQT-A",
+      "slug": "ft50qt-a-ap-ft500-800-1200-1500dqt-a"
+    },
+    {
+      "id": 10669,
+      "name": "FT50QT-E5/E5P, FT125/150T-E5, FT500/800/1200/1500DQT-12, FT3000DT-E5",
+      "slug": "ft50qt-e5-e5p-ft125-150t-e5-ft500-800-1200-1500dqt-12-ft3000dt-e5"
+    },
+    {
+      "id": 10670,
+      "name": "FT50QT-11D/E, FT125/150T-11D, FT500/800/1200/1500/2000DQT-11D, FT3000DT-11D",
+      "slug": "ft50qt-11d-e-ft125-150t-11d-ft500-800-1200-1500-2000dqt-11d-ft3000dt-11d"
+    },
+    {
+      "id": 10671,
+      "name": "FT50QT-9/9P, FT125/150/250/300T-9",
+      "slug": "ft50qt-9-9p-ft125-150-250-300t-9"
+    },
+    {
+      "id": 10672,
+      "name": "FT50QT-F/FP, FT125/150T-F, FT500/800/1200/1500/2000DQT-F, FT3000DT-F",
+      "slug": "ft50qt-f-fp-ft125-150t-f-ft500-800-1200-1500-2000dqt-f-ft3000dt-f"
+    },
+    {
+      "id": 10673,
+      "name": "FT125/150/250/300T-24",
+      "slug": "ft125-150-250-300t-24"
+    },
+    {
+      "id": 10674,
+      "name": "FT50QT-7C/8C, FT125/150/250/300T-7C",
+      "slug": "ft50qt-7c-8c-ft125-150-250-300t-7c"
+    },
+    {
+      "id": 10675,
+      "name": "FT125/150/250/300T-10",
+      "slug": "ft125-150-250-300t-10"
+    },
+    {
+      "id": 10676,
+      "name": "FT125/150/250/300T-10A",
+      "slug": "ft125-150-250-300t-10a"
+    },
+    {
+      "id": 10677,
+      "name": "FT250/350/500DQT-C",
+      "slug": "ft250-350-500dqt-c"
+    },
+    {
+      "id": 10678,
+      "name": "FT50QT-32/32C, FT125/150T-32, FT500/800/1200/1500/2000DQT-32",
+      "slug": "ft50qt-32-32c-ft125-150t-32-ft500-800-1200-1500-2000dqt-32"
+    },
+    {
+      "id": 10679,
+      "name": "FT50QT-25/25P, FT125/150T-25",
+      "slug": "ft50qt-25-25p-ft125-150t-25"
+    },
+    {
+      "id": 10680,
+      "name": "FT50QT-26/26P, FT125/150T-26",
+      "slug": "ft50qt-26-26p-ft125-150t-26"
+    },
+    {
+      "id": 10681,
+      "name": "FT50QT-28/28P, FT125/150T-28",
+      "slug": "ft50qt-28-28p-ft125-150t-28"
+    },
+    {
+      "id": 10682,
+      "name": "FT50QT-29/29P, FT125/150T-29, FT500/800/1200/1500/2000DQT-29, FT3000DT-29",
+      "slug": "ft50qt-29-29p-ft125-150t-29-ft500-800-1200-1500-2000dqt-29-ft3000dt-29"
+    },
+    {
+      "id": 10683,
+      "name": "FT50QT-30/30P, FT125/150T-30, FT500/800/1200/1500/2000DQT-30, FT3000DT-30",
+      "slug": "ft50qt-30-30p-ft125-150t-30-ft500-800-1200-1500-2000dqt-30-ft3000dt-30"
+    },
+    {
+      "id": 10684,
+      "name": "FT50QT-31/31P, FT125/150T-31",
+      "slug": "ft50qt-31-31p-ft125-150t-31"
+    },
+    {
+      "id": 10685,
+      "name": "FT50QT-35/35P, FT125/150T-35",
+      "slug": "ft50qt-35-35p-ft125-150t-35"
+    },
+    {
+      "id": 10686,
+      "name": "FT50QT-38/38P, FT125/150T-38",
+      "slug": "ft50qt-38-38p-ft125-150t-38"
+    },
+    {
+      "id": 10687,
+      "name": "FT50QT-1919P, FT125/150T-19",
+      "slug": "ft50qt-1919p-ft125-150t-19"
+    },
+    {
+      "id": 10688,
+      "name": "FT-125/150T-D, FT250/300T-39",
+      "slug": "ft-125-150t-d-ft250-300t-39"
+    },
+    {
+      "id": 10689,
+      "name": "FT125/150T-M, FT250/300T-39A",
+      "slug": "ft125-150t-m-ft250-300t-39a"
+    },
+    {
+      "id": 10690,
+      "name": "FT125/150/250/300T-39B",
+      "slug": "ft125-150-250-300t-39b"
+    },
+    {
+      "id": 10691,
+      "name": "FT125/150/250/300T-B",
+      "slug": "ft125-150-250-300t-b"
+    },
+    {
+      "id": 10692,
+      "name": "FT250/300T-11D",
+      "slug": "ft250-300t-11d"
+    },
+    {
+      "id": 10693,
+      "name": "FT250/300T-E5",
+      "slug": "ft250-300t-e5"
+    },
+    {
+      "id": 10694,
+      "name": "FT250/300T-12",
+      "slug": "ft250-300t-12"
+    },
+    {
+      "id": 10695,
+      "name": "FT250/300T-10",
+      "slug": "ft250-300t-10"
+    },
+    {
+      "id": 10696,
+      "name": "FT125/150/250-A",
+      "slug": "ft125-150-250-a"
+    },
+    {
+      "id": 10697,
+      "name": "FT125/150/250-B",
+      "slug": "ft125-150-250-b"
+    },
+    {
+      "id": 10698,
+      "name": "FT125/150/250-C",
+      "slug": "ft125-150-250-c"
+    },
+    {
+      "id": 10699,
+      "name": "FT125/150/250-D",
+      "slug": "ft125-150-250-d"
+    },
+    {
+      "id": 10700,
+      "name": "FT125/150/250-E",
+      "slug": "ft125-150-250-e"
+    },
+    {
+      "id": 10701,
+      "name": "FT125/150/250-F",
+      "slug": "ft125-150-250-f"
+    },
+    {
+      "id": 10703,
+      "name": "FT125/150/250-9C",
+      "slug": "ft125-150-250-9c"
+    },
+    {
+      "id": 10704,
+      "name": "FT125/150/250-8B",
+      "slug": "ft125-150-250-8b"
+    },
+    {
+      "id": 10705,
+      "name": "FT125/150/250-15",
+      "slug": "ft125-150-250-15"
+    },
+    {
+      "id": 10706,
+      "name": "FT125/150/250-16",
+      "slug": "ft125-150-250-16"
+    },
+    {
+      "id": 10707,
+      "name": "FT125/150/250-18",
+      "slug": "ft125-150-250-18"
+    },
+    {
+      "id": 10708,
+      "name": "FT125/150/250-20",
+      "slug": "ft125-150-250-20"
+    },
+    {
+      "id": 26329,
+      "name": "FT50QT-69A/FT125T-69A/FT150T-69A",
+      "slug": "ft50qt-69a-ft125t-69a-ft150t-69a"
+    },
+    {
+      "id": 26330,
+      "name": "FT50QT-A/FT125T-A/FT150T-A",
+      "slug": "ft50qt-a-ft125t-a-ft150t-a"
+    },
+    {
+      "id": 26331,
+      "name": "FT50QT-D/FT125T-D/FT150T-D",
+      "slug": "ft50qt-d-ft125t-d-ft150t-d"
+    },
+    {
+      "id": 26332,
+      "name": "FT50QT-E/FT125T-E/FT150T-E",
+      "slug": "ft50qt-e-ft125t-e-ft150t-e"
+    },
+    {
+      "id": 26333,
+      "name": "FT50QT-G/FT125T-G/FT150T-G",
+      "slug": "ft50qt-g-ft125t-g-ft150t-g"
+    },
+    {
+      "id": 26334,
+      "name": "FT50QT-E3/FT125T-E3/FT150T-E3",
+      "slug": "ft50qt-e3-ft125t-e3-ft150t-e3"
+    },
+    {
+      "id": 26335,
+      "name": "FT50QT-H/FT125T-H/FT150T-H",
+      "slug": "ft50qt-h-ft125t-h-ft150t-h"
+    },
+    {
+      "id": 26336,
+      "name": "FT50QT-K/FT125T-K/FT150T-K",
+      "slug": "ft50qt-k-ft125t-k-ft150t-k"
+    },
+    {
+      "id": 26337,
+      "name": "FT50QT-15A/FT125T-15A/FT150T-15A",
+      "slug": "ft50qt-15a-ft125t-15a-ft150t-15a"
+    },
+    {
+      "id": 26338,
+      "name": "FT50QT-F/FT125T-F/FT150T-F",
+      "slug": "ft50qt-f-ft125t-f-ft150t-f"
+    },
+    {
+      "id": 26339,
+      "name": "FT50QT-8B/FT125T-7B/FT150T-7B",
+      "slug": "ft50qt-8b-ft125t-7b-ft150t-7b"
+    },
+    {
+      "id": 26340,
+      "name": "FT50QT-8C/FT125T-8C/FT150T-8C",
+      "slug": "ft50qt-8c-ft125t-8c-ft150t-8c"
+    },
+    {
+      "id": 26341,
+      "name": "FT50QT-8/FT125T-7/FT150T-7",
+      "slug": "ft50qt-8-ft125t-7-ft150t-7"
+    },
+    {
+      "id": 26342,
+      "name": "FT50QT-8A/FT125T-7A/FT150T-7A",
+      "slug": "ft50qt-8a-ft125t-7a-ft150t-7a"
+    },
+    {
+      "id": 26343,
+      "name": "FT50QT-8E/FT125T-7E/FT150T-7E",
+      "slug": "ft50qt-8e-ft125t-7e-ft150t-7e"
+    },
+    {
+      "id": 26344,
+      "name": "FT50QT-8F/FT125T-7F/FT150T-7F",
+      "slug": "ft50qt-8f-ft125t-7f-ft150t-7f"
+    },
+    {
+      "id": 26345,
+      "name": "FT50QT-8G/FT125T-7G/FT150T-7G",
+      "slug": "ft50qt-8g-ft125t-7g-ft150t-7g"
+    },
+    {
+      "id": 26346,
+      "name": "FT50QT-8H/FT125T-7H/FT150T-7H",
+      "slug": "ft50qt-8h-ft125t-7h-ft150t-7h"
+    },
+    {
+      "id": 26347,
+      "name": "FT50QT-9/FT150T-9/FT250T-9/FT300T-9",
+      "slug": "ft50qt-9-ft150t-9-ft250t-9-ft300t-9"
+    },
+    {
+      "id": 26348,
+      "name": "FT50QT-10/FT150T-10/FT250T-10/FT300T-10",
+      "slug": "ft50qt-10-ft150t-10-ft250t-10-ft300t-10"
+    },
+    {
+      "id": 26349,
+      "name": "FT50QT-11/FT150T-11/FT250T-11/FT300T-11",
+      "slug": "ft50qt-11-ft150t-11-ft250t-11-ft300t-11"
+    },
+    {
+      "id": 26350,
+      "name": "FT50QT-11B/FT150T-11B/FT250T-11B/FT300T-11B",
+      "slug": "ft50qt-11b-ft150t-11b-ft250t-11b-ft300t-11b"
+    },
+    {
+      "id": 26351,
+      "name": "FT50QT-11D/FT150T-11D/FT250T-11D/FT300T-11D",
+      "slug": "ft50qt-11d-ft150t-11d-ft250t-11d-ft300t-11d"
+    },
+    {
+      "id": 26352,
+      "name": "FT50QT-12/FT125T-12/FT150T-12",
+      "slug": "ft50qt-12-ft125t-12-ft150t-12"
+    },
+    {
+      "id": 26353,
+      "name": "FT50QT-E5/FT125T-E5/FT150T-E5",
+      "slug": "ft50qt-e5-ft125t-e5-ft150t-e5"
+    },
+    {
+      "id": 26354,
+      "name": "FT50QT-15B/FT125T-15B/FT150T-15B",
+      "slug": "ft50qt-15b-ft125t-15b-ft150t-15b"
+    },
+    {
+      "id": 26355,
+      "name": "FT50QT-15D/FT125T-15D/FT150T-15D",
+      "slug": "ft50qt-15d-ft125t-15d-ft150t-15d"
+    },
+    {
+      "id": 26356,
+      "name": "FT50QT-18/FT150T-18/FT250T-18/FT300T-18",
+      "slug": "ft50qt-18-ft150t-18-ft250t-18-ft300t-18"
+    },
+    {
+      "id": 26357,
+      "name": "FT50QT-18AT150T-18A/FT250T-18A/FT300T-18A",
+      "slug": "ft50qt-18at150t-18a-ft250t-18a-ft300t-18a"
+    },
+    {
+      "id": 26358,
+      "name": "FT50QT-19/FT125T-19/FT150T-19",
+      "slug": "ft50qt-19-ft125t-19-ft150t-19"
+    },
+    {
+      "id": 26359,
+      "name": "FT50QT-20/FT125T-20/FT150T-20",
+      "slug": "ft50qt-20-ft125t-20-ft150t-20"
+    },
+    {
+      "id": 26360,
+      "name": "FT50QT-22/FT125T-22/FT150T-22",
+      "slug": "ft50qt-22-ft125t-22-ft150t-22"
+    },
+    {
+      "id": 26361,
+      "name": "FT50QT-23/FT125T-23/FT150T-23",
+      "slug": "ft50qt-23-ft125t-23-ft150t-23"
+    },
+    {
+      "id": 26362,
+      "name": "FT50QT-24/FT125T-24/FT150T-24/FT250T-24/FT300T-24",
+      "slug": "ft50qt-24-ft125t-24-ft150t-24-ft250t-24-ft300t-24"
+    },
+    {
+      "id": 26363,
+      "name": "FT50QT-27/FT125T-27/FT150T-27",
+      "slug": "ft50qt-27-ft125t-27-ft150t-27"
+    },
+    {
+      "id": 26364,
+      "name": "FT50QT-28/FT125T-28/FT150T-28",
+      "slug": "ft50qt-28-ft125t-28-ft150t-28"
+    },
+    {
+      "id": 26365,
+      "name": "FT50QT-30A/FT125T-30A/FT150T-30A",
+      "slug": "ft50qt-30a-ft125t-30a-ft150t-30a"
+    },
+    {
+      "id": 26366,
+      "name": "FT50QT-31/FT125T-31/FT150T-31",
+      "slug": "ft50qt-31-ft125t-31-ft150t-31"
+    },
+    {
+      "id": 26367,
+      "name": "FT50QT-31A/FT125T-31A/FT150T-31A",
+      "slug": "ft50qt-31a-ft125t-31a-ft150t-31a"
+    },
+    {
+      "id": 26368,
+      "name": "FT50QT-31B/FT125T-31B/FT150T-31B",
+      "slug": "ft50qt-31b-ft125t-31b-ft150t-31b"
+    },
+    {
+      "id": 26369,
+      "name": "FT50QT-32/FT150T-32",
+      "slug": "ft50qt-32-ft150t-32"
+    },
+    {
+      "id": 26370,
+      "name": "FT50QT-32A/FT150T-32A",
+      "slug": "ft50qt-32a-ft150t-32a"
+    },
+    {
+      "id": 26371,
+      "name": "FT50QT-34/FT150T-34",
+      "slug": "ft50qt-34-ft150t-34"
+    },
+    {
+      "id": 26372,
+      "name": "FT50QT-35/FT150T-35",
+      "slug": "ft50qt-35-ft150t-35"
+    },
+    {
+      "id": 26373,
+      "name": "FT50QT-36/FT125T-36/FT150T-36",
+      "slug": "ft50qt-36-ft125t-36-ft150t-36"
+    },
+    {
+      "id": 26374,
+      "name": "FT50QT-36A/FT125T-36A/FT150T-36A",
+      "slug": "ft50qt-36a-ft125t-36a-ft150t-36a"
+    },
+    {
+      "id": 26375,
+      "name": "FT50QT-37/FT125T-37/FT150T-37",
+      "slug": "ft50qt-37-ft125t-37-ft150t-37"
+    },
+    {
+      "id": 26376,
+      "name": "FT50QT-38/FT125T-38/FT150T-38",
+      "slug": "ft50qt-38-ft125t-38-ft150t-38"
+    },
+    {
+      "id": 26377,
+      "name": "FT50QT-39B/FT125T-39B/FT150T-39B",
+      "slug": "ft50qt-39b-ft125t-39b-ft150t-39b"
+    },
+    {
+      "id": 26378,
+      "name": "FT50QT-39C/FT125T-39C/FT150T-39C",
+      "slug": "ft50qt-39c-ft125t-39c-ft150t-39c"
+    },
+    {
+      "id": 26379,
+      "name": "FT50QT-40/FT125T-40/FT150T-40",
+      "slug": "ft50qt-40-ft125t-40-ft150t-40"
+    },
+    {
+      "id": 26380,
+      "name": "FT50QT-48/FT125T-48/FT150T-48",
+      "slug": "ft50qt-48-ft125t-48-ft150t-48"
+    },
+    {
+      "id": 26381,
+      "name": "FT50QT-50/FT125T-50/FT150T-50",
+      "slug": "ft50qt-50-ft125t-50-ft150t-50"
+    },
+    {
+      "id": 26382,
+      "name": "FT50QT-51/FT125T-51/FT150T-51",
+      "slug": "ft50qt-51-ft125t-51-ft150t-51"
+    },
+    {
+      "id": 26383,
+      "name": "FT50QT-51A/FT125T-51A/FT150T-51A",
+      "slug": "ft50qt-51a-ft125t-51a-ft150t-51a"
+    },
+    {
+      "id": 26384,
+      "name": "FT50QT-52/FT125T-52/FT150T-52",
+      "slug": "ft50qt-52-ft125t-52-ft150t-52"
+    },
+    {
+      "id": 26385,
+      "name": "FT50QT-52A/FT125T-52A/FT150T-52A",
+      "slug": "ft50qt-52a-ft125t-52a-ft150t-52a"
+    },
+    {
+      "id": 26386,
+      "name": "FT50QT-52C/FT125T-52C/FT150T-52C",
+      "slug": "ft50qt-52c-ft125t-52c-ft150t-52c"
+    },
+    {
+      "id": 26387,
+      "name": "FT50QT-55/FT125T-55/FT150T-55",
+      "slug": "ft50qt-55-ft125t-55-ft150t-55"
+    },
+    {
+      "id": 26388,
+      "name": "FT50QT-56/FT125T-56/FT150T-56",
+      "slug": "ft50qt-56-ft125t-56-ft150t-56"
+    },
+    {
+      "id": 26389,
+      "name": "FT50QT-57/FT125T-57/FT150T-57/FT250T-57/FT300T-57",
+      "slug": "ft50qt-57-ft125t-57-ft150t-57-ft250t-57-ft300t-57"
+    },
+    {
+      "id": 26390,
+      "name": "FT50QT-58/FT125T-58/FT150T-58/FT250T-58/FT300T-58",
+      "slug": "ft50qt-58-ft125t-58-ft150t-58-ft250t-58-ft300t-58"
+    },
+    {
+      "id": 26391,
+      "name": "FT50QT-59/FT125T-59/FT150T-59/FT250T-59/FT300T-59",
+      "slug": "ft50qt-59-ft125t-59-ft150t-59-ft250t-59-ft300t-59"
+    },
+    {
+      "id": 26392,
+      "name": "FT50QT-60/FT125T-60/FT150T-60/FT250T-60/FT300T-60",
+      "slug": "ft50qt-60-ft125t-60-ft150t-60-ft250t-60-ft300t-60"
+    },
+    {
+      "id": 26393,
+      "name": "FT50QT-61/FT125T-61/FT150T-61",
+      "slug": "ft50qt-61-ft125t-61-ft150t-61"
+    },
+    {
+      "id": 26394,
+      "name": "FT50QT-62/FT125T-62/FT150T-62",
+      "slug": "ft50qt-62-ft125t-62-ft150t-62"
+    },
+    {
+      "id": 26395,
+      "name": "FT50QT-63/FT125T-63/FT150T-63",
+      "slug": "ft50qt-63-ft125t-63-ft150t-63"
+    },
+    {
+      "id": 26396,
+      "name": "FT50QT-64/FT125T-64/FT150T-64",
+      "slug": "ft50qt-64-ft125t-64-ft150t-64"
+    },
+    {
+      "id": 26397,
+      "name": "FT50QT-65/FT125T-65/FT150T-65",
+      "slug": "ft50qt-65-ft125t-65-ft150t-65"
+    },
+    {
+      "id": 26398,
+      "name": "FT50QT-66/FT125T-66/FT150T-66",
+      "slug": "ft50qt-66-ft125t-66-ft150t-66"
+    },
+    {
+      "id": 26399,
+      "name": "FT50QT-67/FT125T-67/FT150T-67",
+      "slug": "ft50qt-67-ft125t-67-ft150t-67"
+    },
+    {
+      "id": 26400,
+      "name": "FT50QT-68/FT125T-68/FT150T-68",
+      "slug": "ft50qt-68-ft125t-68-ft150t-68"
+    },
+    {
+      "id": 26401,
+      "name": "FT50QT-69/FT125T-69/FT150T-69",
+      "slug": "ft50qt-69-ft125t-69-ft150t-69"
+    },
+    {
+      "id": 26402,
+      "name": "FT50QT-70/FT125T-70/FT150T-70",
+      "slug": "ft50qt-70-ft125t-70-ft150t-70"
+    },
+    {
+      "id": 26403,
+      "name": "FT50QT-71/FT125T-71/FT150T-71",
+      "slug": "ft50qt-71-ft125t-71-ft150t-71"
+    },
+    {
+      "id": 26404,
+      "name": "FT50QT-72/FT125T-72/FT150T-72",
+      "slug": "ft50qt-72-ft125t-72-ft150t-72"
+    },
+    {
+      "id": 26406,
+      "name": "FT150T-72/FT250T-72/FT300T-72",
+      "slug": "ft150t-72-ft250t-72-ft300t-72"
+    },
+    {
+      "id": 26407,
+      "name": "FT150T-73/FT250T-73/FT300T-73",
+      "slug": "ft150t-73-ft250t-73-ft300t-73"
+    },
+    {
+      "id": 26408,
+      "name": "FT150T-75/FT250T-75/FT300T-75",
+      "slug": "ft150t-75-ft250t-75-ft300t-75"
+    },
+    {
+      "id": 26409,
+      "name": "FT50QT-76/FT125T-76/FT150T-76",
+      "slug": "ft50qt-76-ft125t-76-ft150t-76"
+    },
+    {
+      "id": 26410,
+      "name": "FT50QT-77/FT125T-77/FT150T-77",
+      "slug": "ft50qt-77-ft125t-77-ft150t-77"
+    },
+    {
+      "id": 26411,
+      "name": "FT50QT-78/FT125T-78/FT150T-78",
+      "slug": "ft50qt-78-ft125t-78-ft150t-78"
+    },
+    {
+      "id": 26412,
+      "name": "FT50QT-79/FT125T-79/FT150T-79",
+      "slug": "ft50qt-79-ft125t-79-ft150t-79"
+    },
+    {
+      "id": 26413,
+      "name": "FT50QT-80/FT125T-80/FT150T-80",
+      "slug": "ft50qt-80-ft125t-80-ft150t-80"
+    },
+    {
+      "id": 26414,
+      "name": "FT50QT-81/FT125T-81/FT150T-81",
+      "slug": "ft50qt-81-ft125t-81-ft150t-81"
+    },
+    {
+      "id": 26415,
+      "name": "FT50QT-82/FT125T-82/FT150T-82",
+      "slug": "ft50qt-82-ft125t-82-ft150t-82"
+    },
+    {
+      "id": 26416,
+      "name": "FT50QT-83/FT125T-83/FT150T-83",
+      "slug": "ft50qt-83-ft125t-83-ft150t-83"
+    },
+    {
+      "id": 26417,
+      "name": "Electric Motorcycle - Lithium battery",
+      "slug": "electric-motorcycle-lithium-battery"
+    },
+    {
+      "id": 26418,
+      "name": "Electric Motorcycle - Lead Acid battery",
+      "slug": "electric-motorcycle-lead-acid-battery"
+    },
+    {
+      "id": 26419,
+      "name": "Electric Mopeds - Lithium battery",
+      "slug": "electric-mopeds-lithium-battery"
+    },
+    {
+      "id": 26420,
+      "name": "Electric Mopeds - Lead Acid battery",
+      "slug": "electric-mopeds-lead-acid-battery"
+    }
+  ]
+}

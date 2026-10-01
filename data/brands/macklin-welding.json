@@ -1,0 +1,13 @@
+{
+  "id": 9445,
+  "name": "MACKLIN WELDING",
+  "slug": "macklin-welding",
+  "logo": "logos/macklin-welding.svg",
+  "models": [
+    {
+      "id": 23707,
+      "name": "Macklin Welding",
+      "slug": "macklin-welding"
+    }
+  ]
+}

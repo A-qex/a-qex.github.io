@@ -1,0 +1,18 @@
+{
+  "id": 10047,
+  "name": "LITE CAR",
+  "slug": "lite-car",
+  "logo": "logos/lite-car.svg",
+  "models": [
+    {
+      "id": 25935,
+      "name": "Lite Car",
+      "slug": "lite-car"
+    },
+    {
+      "id": 29446,
+      "name": "Elite Cargo Trailers",
+      "slug": "elite-cargo-trailers"
+    }
+  ]
+}

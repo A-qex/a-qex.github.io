@@ -1,0 +1,13 @@
+{
+  "id": 10670,
+  "name": "GATORBACK TRAILER",
+  "slug": "gatorback-trailer",
+  "logo": "logos/gatorback-trailer.svg",
+  "models": [
+    {
+      "id": 28059,
+      "name": "Gatorback Trailer",
+      "slug": "gatorback-trailer"
+    }
+  ]
+}

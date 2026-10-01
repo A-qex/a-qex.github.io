@@ -1,0 +1,13 @@
+{
+  "id": 10664,
+  "name": "MANITEX",
+  "slug": "manitex",
+  "logo": "logos/manitex.svg",
+  "models": [
+    {
+      "id": 28044,
+      "name": "Manitex",
+      "slug": "manitex"
+    }
+  ]
+}

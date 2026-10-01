@@ -1,0 +1,58 @@
+{
+  "id": 12597,
+  "name": "HMP",
+  "slug": "hmp",
+  "logo": "logos/hmp.svg",
+  "models": [
+    {
+      "id": 33048,
+      "name": "MKK",
+      "slug": "mkk"
+    },
+    {
+      "id": 33052,
+      "name": "MYY",
+      "slug": "myy"
+    },
+    {
+      "id": 33056,
+      "name": "MTB",
+      "slug": "mtb"
+    },
+    {
+      "id": 33060,
+      "name": "MTC",
+      "slug": "mtc"
+    },
+    {
+      "id": 33064,
+      "name": "MTD",
+      "slug": "mtd"
+    },
+    {
+      "id": 33068,
+      "name": "MTE",
+      "slug": "mte"
+    },
+    {
+      "id": 33072,
+      "name": "HTX",
+      "slug": "htx"
+    },
+    {
+      "id": 33076,
+      "name": "INNOX",
+      "slug": "innox"
+    },
+    {
+      "id": 33080,
+      "name": "MB5",
+      "slug": "mb5"
+    },
+    {
+      "id": 33084,
+      "name": "MVV",
+      "slug": "mvv"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5762,
+  "name": "MONTONE TRAILER COMPANY",
+  "slug": "montone-trailer-company",
+  "logo": "logos/montone-trailer-company.svg",
+  "models": [
+    {
+      "id": 29824,
+      "name": "Montone",
+      "slug": "montone"
+    }
+  ]
+}

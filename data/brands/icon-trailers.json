@@ -1,0 +1,13 @@
+{
+  "id": 10832,
+  "name": "ICON TRAILERS",
+  "slug": "icon-trailers",
+  "logo": "logos/icon-trailers.svg",
+  "models": [
+    {
+      "id": 28369,
+      "name": "iCon Trailers",
+      "slug": "icon-trailers"
+    }
+  ]
+}

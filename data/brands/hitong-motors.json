@@ -1,0 +1,13 @@
+{
+  "id": 4160,
+  "name": "HITONG MOTORS",
+  "slug": "hitong-motors",
+  "logo": "logos/hitong-motors.svg",
+  "models": [
+    {
+      "id": 8918,
+      "name": "Hitong Motors",
+      "slug": "hitong-motors"
+    }
+  ]
+}

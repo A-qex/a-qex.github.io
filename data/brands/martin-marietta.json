@@ -1,0 +1,13 @@
+{
+  "id": 5360,
+  "name": "MARTIN MARIETTA",
+  "slug": "martin-marietta",
+  "logo": "logos/martin-marietta.svg",
+  "models": [
+    {
+      "id": 35326,
+      "name": "Martin Marietta",
+      "slug": "martin-marietta"
+    }
+  ]
+}

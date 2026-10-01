@@ -1,0 +1,13 @@
+{
+  "id": 4547,
+  "name": "NEST CARAVANS",
+  "slug": "nest-caravans",
+  "logo": "logos/nest-caravans.svg",
+  "models": [
+    {
+      "id": 9648,
+      "name": "Nest Caravans",
+      "slug": "nest-caravans"
+    }
+  ]
+}

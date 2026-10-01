@@ -1,0 +1,13 @@
+{
+  "id": 9943,
+  "name": "FLARE STACK",
+  "slug": "flare-stack",
+  "logo": "logos/flare-stack.svg",
+  "models": [
+    {
+      "id": 25662,
+      "name": "Flare Stack",
+      "slug": "flare-stack"
+    }
+  ]
+}

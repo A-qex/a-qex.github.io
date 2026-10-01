@@ -1,0 +1,13 @@
+{
+  "id": 8173,
+  "name": "GRIZZLY MOUNTAIN MANUFACTURING INC",
+  "slug": "grizzly-mountain-manufacturing-inc",
+  "logo": "logos/grizzly-mountain-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 21823,
+      "name": "Grizzly Mountain Manufacturing Inc Trailer",
+      "slug": "grizzly-mountain-manufacturing-inc-trailer"
+    }
+  ]
+}

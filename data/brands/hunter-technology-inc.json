@@ -1,0 +1,13 @@
+{
+  "id": 8178,
+  "name": "HUNTER TECHNOLOGY INC",
+  "slug": "hunter-technology-inc",
+  "logo": "logos/hunter-technology-inc.svg",
+  "models": [
+    {
+      "id": 21829,
+      "name": "Kit Trailer",
+      "slug": "kit-trailer"
+    }
+  ]
+}

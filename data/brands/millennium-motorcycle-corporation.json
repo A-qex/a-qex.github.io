@@ -1,0 +1,13 @@
+{
+  "id": 8086,
+  "name": "MILLENNIUM MOTORCYCLE CORPORATION",
+  "slug": "millennium-motorcycle-corporation",
+  "logo": "logos/millennium-motorcycle-corporation.svg",
+  "models": [
+    {
+      "id": 21563,
+      "name": "Millennium Motorcycle Corporation",
+      "slug": "millennium-motorcycle-corporation"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4584,
+  "name": "JOHNSON INDUSTRIES",
+  "slug": "johnson-industries",
+  "logo": "logos/johnson-industries.svg",
+  "models": [
+    {
+      "id": 35016,
+      "name": "Johnson Industries",
+      "slug": "johnson-industries"
+    }
+  ]
+}

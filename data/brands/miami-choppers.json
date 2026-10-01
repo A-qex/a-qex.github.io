@@ -1,0 +1,13 @@
+{
+  "id": 2359,
+  "name": "MIAMI CHOPPERS",
+  "slug": "miami-choppers",
+  "logo": "logos/miami-choppers.svg",
+  "models": [
+    {
+      "id": 6136,
+      "name": "Miami Choppers Inc.",
+      "slug": "miami-choppers-inc"
+    }
+  ]
+}

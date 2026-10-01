@@ -1,0 +1,13 @@
+{
+  "id": 8503,
+  "name": "FULLMOON CUSTOMS",
+  "slug": "fullmoon-customs",
+  "logo": "logos/fullmoon-customs.svg",
+  "models": [
+    {
+      "id": 22446,
+      "name": "Fullmoon Customs Motorcycle",
+      "slug": "fullmoon-customs-motorcycle"
+    }
+  ]
+}

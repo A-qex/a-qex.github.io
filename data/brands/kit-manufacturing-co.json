@@ -1,0 +1,13 @@
+{
+  "id": 6354,
+  "name": "KIT MANUFACTURING CO",
+  "slug": "kit-manufacturing-co",
+  "logo": "logos/kit-manufacturing-co.svg",
+  "models": [
+    {
+      "id": 17585,
+      "name": "KIT Manufacturing Co",
+      "slug": "kit-manufacturing-co"
+    }
+  ]
+}

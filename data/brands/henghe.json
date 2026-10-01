@@ -1,0 +1,38 @@
+{
+  "id": 13687,
+  "name": "HENGHE",
+  "slug": "henghe",
+  "logo": "logos/henghe.svg",
+  "models": [
+    {
+      "id": 36532,
+      "name": "Cool Breeze",
+      "slug": "cool-breeze"
+    },
+    {
+      "id": 36534,
+      "name": "Box",
+      "slug": "box"
+    },
+    {
+      "id": 36536,
+      "name": "Bread",
+      "slug": "bread"
+    },
+    {
+      "id": 36538,
+      "name": "Creative",
+      "slug": "creative"
+    },
+    {
+      "id": 36540,
+      "name": "Carriage",
+      "slug": "carriage"
+    },
+    {
+      "id": 36542,
+      "name": "Campervan",
+      "slug": "campervan"
+    }
+  ]
+}

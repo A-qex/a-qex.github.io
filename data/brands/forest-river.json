@@ -1,0 +1,1903 @@
+{
+  "id": 531,
+  "name": "FOREST RIVER",
+  "slug": "forest-river",
+  "logo": "logos/forest-river.svg",
+  "models": [
+    {
+      "id": 2380,
+      "name": "Auto Plus",
+      "slug": "auto-plus"
+    },
+    {
+      "id": 2381,
+      "name": "Auto Plus with Living Quarters",
+      "slug": "auto-plus-with-living-quarters"
+    },
+    {
+      "id": 2382,
+      "name": "Auto Master",
+      "slug": "auto-master"
+    },
+    {
+      "id": 2383,
+      "name": "Auto Master with Living Quarters",
+      "slug": "auto-master-with-living-quarters"
+    },
+    {
+      "id": 2385,
+      "name": "All American Sport",
+      "slug": "all-american-sport"
+    },
+    {
+      "id": 2386,
+      "name": "Amera-lite",
+      "slug": "amera-lite"
+    },
+    {
+      "id": 2387,
+      "name": "Aero Wedge",
+      "slug": "aero-wedge"
+    },
+    {
+      "id": 2388,
+      "name": "Bigmax",
+      "slug": "bigmax"
+    },
+    {
+      "id": 2389,
+      "name": "Cardinal Towables",
+      "slug": "cardinal-towables"
+    },
+    {
+      "id": 2390,
+      "name": "Cabin",
+      "slug": "cabin"
+    },
+    {
+      "id": 2391,
+      "name": "Continental Cargo",
+      "slug": "continental-cargo"
+    },
+    {
+      "id": 2392,
+      "name": "Cedar Creek",
+      "slug": "cedar-creek"
+    },
+    {
+      "id": 2393,
+      "name": "Cherokee",
+      "slug": "cherokee"
+    },
+    {
+      "id": 2394,
+      "name": "Cargo Mate",
+      "slug": "cargo-mate"
+    },
+    {
+      "id": 2395,
+      "name": "Covington",
+      "slug": "covington"
+    },
+    {
+      "id": 2396,
+      "name": "Elf",
+      "slug": "elf"
+    },
+    {
+      "id": 2397,
+      "name": "Eliminator",
+      "slug": "eliminator"
+    },
+    {
+      "id": 2398,
+      "name": "Eliminator with Living Quarters",
+      "slug": "eliminator-with-living-quarters"
+    },
+    {
+      "id": 2399,
+      "name": "E-Line Round Top",
+      "slug": "e-line-round-top"
+    },
+    {
+      "id": 2400,
+      "name": "Express",
+      "slug": "express"
+    },
+    {
+      "id": 2401,
+      "name": "Flagstaff Lite Weight Trailers",
+      "slug": "flagstaff-lite-weight-trailers"
+    },
+    {
+      "id": 2402,
+      "name": "Freedom Camping Trailer",
+      "slug": "freedom-camping-trailer"
+    },
+    {
+      "id": 2403,
+      "name": "Glaval Apollo",
+      "slug": "glaval-apollo"
+    },
+    {
+      "id": 2404,
+      "name": "Glaval Concorde",
+      "slug": "glaval-concorde"
+    },
+    {
+      "id": 2405,
+      "name": "Grand Surveyor",
+      "slug": "grand-surveyor"
+    },
+    {
+      "id": 2406,
+      "name": "Georgetown",
+      "slug": "georgetown"
+    },
+    {
+      "id": 2407,
+      "name": "Glaval Titan",
+      "slug": "glaval-titan"
+    },
+    {
+      "id": 2408,
+      "name": "Glaval Universal",
+      "slug": "glaval-universal"
+    },
+    {
+      "id": 2409,
+      "name": "Haulin",
+      "slug": "haulin"
+    },
+    {
+      "id": 2410,
+      "name": "Hydra-Lift",
+      "slug": "hydra-lift"
+    },
+    {
+      "id": 2411,
+      "name": "Lexington GT",
+      "slug": "lexington-gt"
+    },
+    {
+      "id": 2412,
+      "name": "Qualifier",
+      "slug": "qualifier"
+    },
+    {
+      "id": 2413,
+      "name": "Qualifier with Living Quarters",
+      "slug": "qualifier-with-living-quarters"
+    },
+    {
+      "id": 2414,
+      "name": "Patriot",
+      "slug": "patriot"
+    },
+    {
+      "id": 2415,
+      "name": "Phantom",
+      "slug": "phantom"
+    },
+    {
+      "id": 2416,
+      "name": "Platinum Edition",
+      "slug": "platinum-edition"
+    },
+    {
+      "id": 2417,
+      "name": "Primetime",
+      "slug": "primetime"
+    },
+    {
+      "id": 2418,
+      "name": "Real-lite / Rockwood Lite Weight Trailers",
+      "slug": "real-lite-rockwood-lite-weight-trailers"
+    },
+    {
+      "id": 2419,
+      "name": "Reflection",
+      "slug": "reflection"
+    },
+    {
+      "id": 2420,
+      "name": "Regency",
+      "slug": "regency"
+    },
+    {
+      "id": 2421,
+      "name": "Rockwood Tent Campers",
+      "slug": "rockwood-tent-campers"
+    },
+    {
+      "id": 2422,
+      "name": "Real-lite",
+      "slug": "real-lite"
+    },
+    {
+      "id": 2423,
+      "name": "Rockport",
+      "slug": "rockport"
+    },
+    {
+      "id": 2424,
+      "name": "Quailridge Park Model Trailers",
+      "slug": "quailridge-park-model-trailers"
+    },
+    {
+      "id": 2425,
+      "name": "Sandpiper Towables",
+      "slug": "sandpiper-towables"
+    },
+    {
+      "id": 2426,
+      "name": "Snowbird",
+      "slug": "snowbird"
+    },
+    {
+      "id": 2427,
+      "name": "Starcraft Starcruiser",
+      "slug": "starcraft-starcruiser"
+    },
+    {
+      "id": 2428,
+      "name": "Starbus/Starvan",
+      "slug": "starbus-starvan"
+    },
+    {
+      "id": 2429,
+      "name": "Sierra Towables",
+      "slug": "sierra-towables"
+    },
+    {
+      "id": 2430,
+      "name": "Starcraft Allstar",
+      "slug": "starcraft-allstar"
+    },
+    {
+      "id": 2431,
+      "name": "Signature Camping Trailer",
+      "slug": "signature-camping-trailer"
+    },
+    {
+      "id": 2432,
+      "name": "Starshuttle",
+      "slug": "starshuttle"
+    },
+    {
+      "id": 2433,
+      "name": "Snow King",
+      "slug": "snow-king"
+    },
+    {
+      "id": 2434,
+      "name": "Surveyor Lite",
+      "slug": "surveyor-lite"
+    },
+    {
+      "id": 2435,
+      "name": "Salem Towables",
+      "slug": "salem-towables"
+    },
+    {
+      "id": 2436,
+      "name": "Sentinal Park Model Trailers",
+      "slug": "sentinal-park-model-trailers"
+    },
+    {
+      "id": 2437,
+      "name": "Spinnaker Towables",
+      "slug": "spinnaker-towables"
+    },
+    {
+      "id": 2438,
+      "name": "Sportster",
+      "slug": "sportster"
+    },
+    {
+      "id": 2439,
+      "name": "Sunseeker",
+      "slug": "sunseeker"
+    },
+    {
+      "id": 2440,
+      "name": "Starcraft Starlite",
+      "slug": "starcraft-starlite"
+    },
+    {
+      "id": 2441,
+      "name": "Summit Park Model Trailer",
+      "slug": "summit-park-model-trailer"
+    },
+    {
+      "id": 2442,
+      "name": "Surveyor",
+      "slug": "surveyor"
+    },
+    {
+      "id": 2443,
+      "name": "Snowmate",
+      "slug": "snowmate"
+    },
+    {
+      "id": 2444,
+      "name": "Starcraft Mobility",
+      "slug": "starcraft-mobility"
+    },
+    {
+      "id": 2445,
+      "name": "Trail Blazer",
+      "slug": "trail-blazer"
+    },
+    {
+      "id": 2446,
+      "name": "Tsunami",
+      "slug": "tsunami"
+    },
+    {
+      "id": 2447,
+      "name": "Trail & Sport",
+      "slug": "trail-sport"
+    },
+    {
+      "id": 2448,
+      "name": "US Cargo Round Top",
+      "slug": "us-cargo-round-top"
+    },
+    {
+      "id": 2449,
+      "name": "Victory Lane",
+      "slug": "victory-lane"
+    },
+    {
+      "id": 2450,
+      "name": "Value-Sport",
+      "slug": "value-sport"
+    },
+    {
+      "id": 2451,
+      "name": "Veri-lite",
+      "slug": "veri-lite"
+    },
+    {
+      "id": 2452,
+      "name": "Wildcat",
+      "slug": "wildcat"
+    },
+    {
+      "id": 2453,
+      "name": "We Haul",
+      "slug": "we-haul"
+    },
+    {
+      "id": 2454,
+      "name": "Wildwood Towables",
+      "slug": "wildwood-towables"
+    },
+    {
+      "id": 2455,
+      "name": "Wildwood Lite",
+      "slug": "wildwood-lite"
+    },
+    {
+      "id": 2456,
+      "name": "Work and Play",
+      "slug": "work-and-play"
+    },
+    {
+      "id": 2457,
+      "name": "Windsong",
+      "slug": "windsong"
+    },
+    {
+      "id": 2503,
+      "name": "Angle Steel",
+      "slug": "angle-steel"
+    },
+    {
+      "id": 2506,
+      "name": "Banshee",
+      "slug": "banshee"
+    },
+    {
+      "id": 2507,
+      "name": "Berkshire",
+      "slug": "berkshire"
+    },
+    {
+      "id": 2508,
+      "name": "Bronco",
+      "slug": "bronco"
+    },
+    {
+      "id": 2509,
+      "name": "Car Dolly",
+      "slug": "car-dolly"
+    },
+    {
+      "id": 2510,
+      "name": "Charleston",
+      "slug": "charleston"
+    },
+    {
+      "id": 2511,
+      "name": "Colt",
+      "slug": "colt"
+    },
+    {
+      "id": 2512,
+      "name": "Cherokee Toy Hauler",
+      "slug": "cherokee-toy-hauler"
+    },
+    {
+      "id": 2513,
+      "name": "16EC Work and Play",
+      "slug": "16ec-work-and-play"
+    },
+    {
+      "id": 2514,
+      "name": "Elites",
+      "slug": "elites"
+    },
+    {
+      "id": 2518,
+      "name": "Economy Car Hauler",
+      "slug": "economy-car-hauler"
+    },
+    {
+      "id": 2520,
+      "name": "Economy Hauler",
+      "slug": "economy-hauler"
+    },
+    {
+      "id": 2524,
+      "name": "Flat Top Trail Blazer",
+      "slug": "flat-top-trail-blazer"
+    },
+    {
+      "id": 2527,
+      "name": "Flat Top Express",
+      "slug": "flat-top-express"
+    },
+    {
+      "id": 2530,
+      "name": "Rockwood Freedom Camping Trailer",
+      "slug": "rockwood-freedom-camping-trailer"
+    },
+    {
+      "id": 2532,
+      "name": "Forester",
+      "slug": "forester"
+    },
+    {
+      "id": 2534,
+      "name": "Gazelle",
+      "slug": "gazelle"
+    },
+    {
+      "id": 2541,
+      "name": "Flagstaff Camping Trailer",
+      "slug": "flagstaff-camping-trailer"
+    },
+    {
+      "id": 2542,
+      "name": "GTX",
+      "slug": "gtx"
+    },
+    {
+      "id": 2545,
+      "name": "Glaval Primetime",
+      "slug": "glaval-primetime"
+    },
+    {
+      "id": 2588,
+      "name": "Winter Creek",
+      "slug": "winter-creek"
+    },
+    {
+      "id": 2589,
+      "name": "Yearlings Camping Trailer",
+      "slug": "yearlings-camping-trailer"
+    },
+    {
+      "id": 2590,
+      "name": "Salem Laminated Towables",
+      "slug": "salem-laminated-towables"
+    },
+    {
+      "id": 2591,
+      "name": "Salem Toy Hauler",
+      "slug": "salem-toy-hauler"
+    },
+    {
+      "id": 2592,
+      "name": "Sierra Toy Hauler",
+      "slug": "sierra-toy-hauler"
+    },
+    {
+      "id": 2593,
+      "name": "Wildwood Toy Hauler",
+      "slug": "wildwood-toy-hauler"
+    },
+    {
+      "id": 2594,
+      "name": "Wildwood Laminated Towables",
+      "slug": "wildwood-laminated-towables"
+    },
+    {
+      "id": 2595,
+      "name": "Value Hauler",
+      "slug": "value-hauler"
+    },
+    {
+      "id": 2596,
+      "name": "V-Cross",
+      "slug": "v-cross"
+    },
+    {
+      "id": 2597,
+      "name": "Thoroughbred",
+      "slug": "thoroughbred"
+    },
+    {
+      "id": 2598,
+      "name": "Single Draw Bar",
+      "slug": "single-draw-bar"
+    },
+    {
+      "id": 2599,
+      "name": "Hurricane Special",
+      "slug": "hurricane-special"
+    },
+    {
+      "id": 2600,
+      "name": "Junior Eliminator",
+      "slug": "junior-eliminator"
+    },
+    {
+      "id": 2601,
+      "name": "Junior Automaster",
+      "slug": "junior-automaster"
+    },
+    {
+      "id": 2602,
+      "name": "Lexington",
+      "slug": "lexington"
+    },
+    {
+      "id": 2603,
+      "name": "MB Cruiser",
+      "slug": "mb-cruiser"
+    },
+    {
+      "id": 2604,
+      "name": "FR Mema",
+      "slug": "fr-mema"
+    },
+    {
+      "id": 2605,
+      "name": "Mustangs Camping Trailer",
+      "slug": "mustangs-camping-trailer"
+    },
+    {
+      "id": 2606,
+      "name": "Maverick",
+      "slug": "maverick"
+    },
+    {
+      "id": 2608,
+      "name": "Middle Tongue",
+      "slug": "middle-tongue"
+    },
+    {
+      "id": 2609,
+      "name": "Pipe Top Trailer",
+      "slug": "pipe-top-trailer"
+    },
+    {
+      "id": 2613,
+      "name": "Ponys Camping Trailer",
+      "slug": "ponys-camping-trailer"
+    },
+    {
+      "id": 2615,
+      "name": "Premier",
+      "slug": "premier"
+    },
+    {
+      "id": 2617,
+      "name": "Puma Toy Hauler",
+      "slug": "puma-toy-hauler"
+    },
+    {
+      "id": 2619,
+      "name": "Puma Towables",
+      "slug": "puma-towables"
+    },
+    {
+      "id": 2621,
+      "name": "Rockwood Signature Camping Trailer",
+      "slug": "rockwood-signature-camping-trailer"
+    },
+    {
+      "id": 2625,
+      "name": "Stampede Camping Trailers",
+      "slug": "stampede-camping-trailers"
+    },
+    {
+      "id": 2627,
+      "name": "Real-lite Camping Trailer",
+      "slug": "real-lite-camping-trailer"
+    },
+    {
+      "id": 2628,
+      "name": "Real-lite Truck Camper",
+      "slug": "real-lite-truck-camper"
+    },
+    {
+      "id": 2630,
+      "name": "Shockwave Toy Hauler",
+      "slug": "shockwave-toy-hauler"
+    },
+    {
+      "id": 2632,
+      "name": "Starcraft Ultra Star",
+      "slug": "starcraft-ultra-star"
+    },
+    {
+      "id": 2828,
+      "name": "Heavy Hauler",
+      "slug": "heavy-hauler"
+    },
+    {
+      "id": 2829,
+      "name": "Road Warrior",
+      "slug": "road-warrior"
+    },
+    {
+      "id": 2830,
+      "name": "Tropic Hurricane",
+      "slug": "tropic-hurricane"
+    },
+    {
+      "id": 2934,
+      "name": "Sabre",
+      "slug": "sabre"
+    },
+    {
+      "id": 2935,
+      "name": "Sandpiper Toy Hauler",
+      "slug": "sandpiper-toy-hauler"
+    },
+    {
+      "id": 2937,
+      "name": "Ridge View",
+      "slug": "ridge-view"
+    },
+    {
+      "id": 2938,
+      "name": "Sandstorm Toy Hauler",
+      "slug": "sandstorm-toy-hauler"
+    },
+    {
+      "id": 2940,
+      "name": "FR FEMA",
+      "slug": "fr-fema"
+    },
+    {
+      "id": 2941,
+      "name": "Palomino Trailer",
+      "slug": "palomino-trailer"
+    },
+    {
+      "id": 2942,
+      "name": "Palomino Camping Trailer",
+      "slug": "palomino-camping-trailer"
+    },
+    {
+      "id": 2943,
+      "name": "Stealth Towables",
+      "slug": "stealth-towables"
+    },
+    {
+      "id": 2944,
+      "name": "Rpod Towable",
+      "slug": "rpod-towable"
+    },
+    {
+      "id": 2946,
+      "name": "Surge",
+      "slug": "surge"
+    },
+    {
+      "id": 2947,
+      "name": "Blast Multi-Purpose Hauler",
+      "slug": "blast-multi-purpose-hauler"
+    },
+    {
+      "id": 2948,
+      "name": "Airflyte",
+      "slug": "airflyte"
+    },
+    {
+      "id": 2949,
+      "name": "Avant-Garde",
+      "slug": "avant-garde"
+    },
+    {
+      "id": 2950,
+      "name": "Aurora",
+      "slug": "aurora"
+    },
+    {
+      "id": 2951,
+      "name": "Brookstone",
+      "slug": "brookstone"
+    },
+    {
+      "id": 2952,
+      "name": "Catalina",
+      "slug": "catalina"
+    },
+    {
+      "id": 2953,
+      "name": "Coachmen Park Trailer",
+      "slug": "coachmen-park-trailer"
+    },
+    {
+      "id": 2954,
+      "name": "Cross Country",
+      "slug": "cross-country"
+    },
+    {
+      "id": 2955,
+      "name": "Viking Canadian Leisure",
+      "slug": "viking-canadian-leisure"
+    },
+    {
+      "id": 2956,
+      "name": "Chaparral",
+      "slug": "chaparral"
+    },
+    {
+      "id": 2957,
+      "name": "Chaparral Lite",
+      "slug": "chaparral-lite"
+    },
+    {
+      "id": 2958,
+      "name": "Concord",
+      "slug": "concord"
+    },
+    {
+      "id": 2959,
+      "name": "Cruisemaster",
+      "slug": "cruisemaster"
+    },
+    {
+      "id": 2960,
+      "name": "Clipper Camping Trailer",
+      "slug": "clipper-camping-trailer"
+    },
+    {
+      "id": 2961,
+      "name": "Capri",
+      "slug": "capri"
+    },
+    {
+      "id": 2962,
+      "name": "Captiva",
+      "slug": "captiva"
+    },
+    {
+      "id": 2963,
+      "name": "Encounter",
+      "slug": "encounter"
+    },
+    {
+      "id": 2964,
+      "name": "Epic",
+      "slug": "epic"
+    },
+    {
+      "id": 2965,
+      "name": "Encore",
+      "slug": "encore"
+    },
+    {
+      "id": 2966,
+      "name": "Freedom Express",
+      "slug": "freedom-express"
+    },
+    {
+      "id": 2967,
+      "name": "Futura Grand Pointe",
+      "slug": "futura-grand-pointe"
+    },
+    {
+      "id": 2968,
+      "name": "Freelander",
+      "slug": "freelander"
+    },
+    {
+      "id": 2969,
+      "name": "Harbor Lite",
+      "slug": "harbor-lite"
+    },
+    {
+      "id": 2970,
+      "name": "Viking Grand Haven",
+      "slug": "viking-grand-haven"
+    },
+    {
+      "id": 2971,
+      "name": "Grand Haven Lite",
+      "slug": "grand-haven-lite"
+    },
+    {
+      "id": 2972,
+      "name": "Lacrosse Towable",
+      "slug": "lacrosse-towable"
+    },
+    {
+      "id": 2973,
+      "name": "Landau",
+      "slug": "landau"
+    },
+    {
+      "id": 2974,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 2975,
+      "name": "Leprechaun",
+      "slug": "leprechaun"
+    },
+    {
+      "id": 2976,
+      "name": "Mirada",
+      "slug": "mirada"
+    },
+    {
+      "id": 2977,
+      "name": "M-Series Lightweight",
+      "slug": "m-series-lightweight"
+    },
+    {
+      "id": 2978,
+      "name": "North Ridge",
+      "slug": "north-ridge"
+    },
+    {
+      "id": 2979,
+      "name": "Pathfinder",
+      "slug": "pathfinder"
+    },
+    {
+      "id": 2980,
+      "name": "Prism",
+      "slug": "prism"
+    },
+    {
+      "id": 2981,
+      "name": "Pursuit",
+      "slug": "pursuit"
+    },
+    {
+      "id": 2982,
+      "name": "Spirit of America",
+      "slug": "spirit-of-america"
+    },
+    {
+      "id": 2983,
+      "name": "Sportscoach Elite",
+      "slug": "sportscoach-elite"
+    },
+    {
+      "id": 2984,
+      "name": "Shasta STD",
+      "slug": "shasta-std"
+    },
+    {
+      "id": 2985,
+      "name": "Swift",
+      "slug": "swift"
+    },
+    {
+      "id": 2986,
+      "name": "Tracer",
+      "slug": "tracer"
+    },
+    {
+      "id": 2987,
+      "name": "Wyoming",
+      "slug": "wyoming"
+    },
+    {
+      "id": 2988,
+      "name": "Wyoming Summit",
+      "slug": "wyoming-summit"
+    },
+    {
+      "id": 2989,
+      "name": "Viking Apex",
+      "slug": "viking-apex"
+    },
+    {
+      "id": 2990,
+      "name": "Viking Camping Trailer",
+      "slug": "viking-camping-trailer"
+    },
+    {
+      "id": 2991,
+      "name": "V-TREC",
+      "slug": "v-trec"
+    },
+    {
+      "id": 3006,
+      "name": "Atic Cargo Mate Snow Trailer",
+      "slug": "atic-cargo-mate-snow-trailer"
+    },
+    {
+      "id": 3007,
+      "name": "Aztex",
+      "slug": "aztex"
+    },
+    {
+      "id": 3008,
+      "name": "Blazer",
+      "slug": "blazer"
+    },
+    {
+      "id": 3009,
+      "name": "Challenger",
+      "slug": "challenger"
+    },
+    {
+      "id": 3010,
+      "name": "Century Series",
+      "slug": "century-series"
+    },
+    {
+      "id": 3011,
+      "name": "Comfort Isle",
+      "slug": "comfort-isle"
+    },
+    {
+      "id": 3012,
+      "name": "Duracraft",
+      "slug": "duracraft"
+    },
+    {
+      "id": 3013,
+      "name": "Elkhart Coach/Elkc",
+      "slug": "elkhart-coach-elkc"
+    },
+    {
+      "id": 3014,
+      "name": "Starcraft Quest",
+      "slug": "starcraft-quest"
+    },
+    {
+      "id": 3015,
+      "name": "Forest River Companion",
+      "slug": "forest-river-companion"
+    },
+    {
+      "id": 3016,
+      "name": "Federal Coach",
+      "slug": "federal-coach"
+    },
+    {
+      "id": 3017,
+      "name": "Glaval Entourage",
+      "slug": "glaval-entourage"
+    },
+    {
+      "id": 3018,
+      "name": "Glaval Titan 11 LP",
+      "slug": "glaval-titan-11-lp"
+    },
+    {
+      "id": 3019,
+      "name": "Glaval Easy On",
+      "slug": "glaval-easy-on"
+    },
+    {
+      "id": 3020,
+      "name": "Glaval Sport",
+      "slug": "glaval-sport"
+    },
+    {
+      "id": 3021,
+      "name": "Glaval Synergy",
+      "slug": "glaval-synergy"
+    },
+    {
+      "id": 3022,
+      "name": "Tow-N-Stow",
+      "slug": "tow-n-stow"
+    },
+    {
+      "id": 3023,
+      "name": "Limited Edition Econo Hauler",
+      "slug": "limited-edition-econo-hauler"
+    },
+    {
+      "id": 3024,
+      "name": "Light Hauler",
+      "slug": "light-hauler"
+    },
+    {
+      "id": 3025,
+      "name": "Low Rider",
+      "slug": "low-rider"
+    },
+    {
+      "id": 3026,
+      "name": "Lightining",
+      "slug": "lightining"
+    },
+    {
+      "id": 3027,
+      "name": "Limited Edition Value Hauler",
+      "slug": "limited-edition-value-hauler"
+    },
+    {
+      "id": 3028,
+      "name": "Multiple Purpose Trailer",
+      "slug": "multiple-purpose-trailer"
+    },
+    {
+      "id": 3029,
+      "name": "Sunshine",
+      "slug": "sunshine"
+    },
+    {
+      "id": 3030,
+      "name": "Nitro",
+      "slug": "nitro"
+    },
+    {
+      "id": 3031,
+      "name": "Starcraft MFSAB/RONDAK",
+      "slug": "starcraft-mfsab-rondak"
+    },
+    {
+      "id": 3032,
+      "name": "Renegade",
+      "slug": "renegade"
+    },
+    {
+      "id": 3033,
+      "name": "Ranger",
+      "slug": "ranger"
+    },
+    {
+      "id": 3034,
+      "name": "Rambler",
+      "slug": "rambler"
+    },
+    {
+      "id": 3035,
+      "name": "Rough Rider",
+      "slug": "rough-rider"
+    },
+    {
+      "id": 3036,
+      "name": "RS Series",
+      "slug": "rs-series"
+    },
+    {
+      "id": 3037,
+      "name": "Special Value Hauler CC",
+      "slug": "special-value-hauler-cc"
+    },
+    {
+      "id": 3038,
+      "name": "Starcraft All star XL",
+      "slug": "starcraft-all-star-xl"
+    },
+    {
+      "id": 3039,
+      "name": "Starcraft Bus",
+      "slug": "starcraft-bus"
+    },
+    {
+      "id": 3040,
+      "name": "Travel Companion",
+      "slug": "travel-companion"
+    },
+    {
+      "id": 3041,
+      "name": "Travel Mate",
+      "slug": "travel-mate"
+    },
+    {
+      "id": 3042,
+      "name": "Tailwind",
+      "slug": "tailwind"
+    },
+    {
+      "id": 3043,
+      "name": "US Cargo",
+      "slug": "us-cargo"
+    },
+    {
+      "id": 3044,
+      "name": "Outlaw",
+      "slug": "outlaw"
+    },
+    {
+      "id": 3045,
+      "name": "V-low",
+      "slug": "v-low"
+    },
+    {
+      "id": 3046,
+      "name": "Work And Tow",
+      "slug": "work-and-tow"
+    },
+    {
+      "id": 3048,
+      "name": "Starcraft XLT",
+      "slug": "starcraft-xlt"
+    },
+    {
+      "id": 3049,
+      "name": "Starcraft Express",
+      "slug": "starcraft-express"
+    },
+    {
+      "id": 3064,
+      "name": "ATTC Continental Snow Trailer",
+      "slug": "attc-continental-snow-trailer"
+    },
+    {
+      "id": 3065,
+      "name": "Brave",
+      "slug": "brave"
+    },
+    {
+      "id": 3066,
+      "name": "Special Economy Hauler CM",
+      "slug": "special-economy-hauler-cm"
+    },
+    {
+      "id": 3067,
+      "name": "Starcraft MFSAB/PRODIGY",
+      "slug": "starcraft-mfsab-prodigy"
+    },
+    {
+      "id": 3068,
+      "name": "SS Series",
+      "slug": "ss-series"
+    },
+    {
+      "id": 3069,
+      "name": "Glaval Legacy",
+      "slug": "glaval-legacy"
+    },
+    {
+      "id": 3070,
+      "name": "Starcraft Gaurdian Series",
+      "slug": "starcraft-gaurdian-series"
+    },
+    {
+      "id": 3072,
+      "name": "Aviator",
+      "slug": "aviator"
+    },
+    {
+      "id": 3073,
+      "name": "Vengeance",
+      "slug": "vengeance"
+    },
+    {
+      "id": 3074,
+      "name": "Blue Ridge",
+      "slug": "blue-ridge"
+    },
+    {
+      "id": 3075,
+      "name": "Convington Cottage",
+      "slug": "convington-cottage"
+    },
+    {
+      "id": 3076,
+      "name": "Columbus",
+      "slug": "columbus"
+    },
+    {
+      "id": 3077,
+      "name": "Hardside",
+      "slug": "hardside"
+    },
+    {
+      "id": 3078,
+      "name": "Stealth EVO Towables",
+      "slug": "stealth-evo-towables"
+    },
+    {
+      "id": 3079,
+      "name": "Softside",
+      "slug": "softside"
+    },
+    {
+      "id": 3080,
+      "name": "XLR Toy Hauler",
+      "slug": "xlr-toy-hauler"
+    },
+    {
+      "id": 3081,
+      "name": "Cascades",
+      "slug": "cascades"
+    },
+    {
+      "id": 3082,
+      "name": "Avenger",
+      "slug": "avenger"
+    },
+    {
+      "id": 3083,
+      "name": "Sanibel",
+      "slug": "sanibel"
+    },
+    {
+      "id": 3084,
+      "name": "Odyssey",
+      "slug": "odyssey"
+    },
+    {
+      "id": 3085,
+      "name": "Real-lite Towable",
+      "slug": "real-lite-towable"
+    },
+    {
+      "id": 3086,
+      "name": "Crusader",
+      "slug": "crusader"
+    },
+    {
+      "id": 3087,
+      "name": "Shasta Airflyte",
+      "slug": "shasta-airflyte"
+    },
+    {
+      "id": 3088,
+      "name": "Shasta Freeport",
+      "slug": "shasta-freeport"
+    },
+    {
+      "id": 3089,
+      "name": "Shasta Revere",
+      "slug": "shasta-revere"
+    },
+    {
+      "id": 3090,
+      "name": "Spirit of America Liberty",
+      "slug": "spirit-of-america-liberty"
+    },
+    {
+      "id": 3091,
+      "name": "Shasta Phoenix",
+      "slug": "shasta-phoenix"
+    },
+    {
+      "id": 3092,
+      "name": "Shasta Oasis",
+      "slug": "shasta-oasis"
+    },
+    {
+      "id": 3093,
+      "name": "Spartan Toy Hauler",
+      "slug": "spartan-toy-hauler"
+    },
+    {
+      "id": 3094,
+      "name": "Trilogy",
+      "slug": "trilogy"
+    },
+    {
+      "id": 3095,
+      "name": "Trilogy SLC",
+      "slug": "trilogy-slc"
+    },
+    {
+      "id": 3096,
+      "name": "Trilogy Touring Editon",
+      "slug": "trilogy-touring-editon"
+    },
+    {
+      "id": 3098,
+      "name": "Catalyst",
+      "slug": "catalyst"
+    },
+    {
+      "id": 3099,
+      "name": "Vibe",
+      "slug": "vibe"
+    },
+    {
+      "id": 3100,
+      "name": "ADU",
+      "slug": "adu"
+    },
+    {
+      "id": 3101,
+      "name": "Clipper Towable",
+      "slug": "clipper-towable"
+    },
+    {
+      "id": 3102,
+      "name": "Coachmen Apex",
+      "slug": "coachmen-apex"
+    },
+    {
+      "id": 3103,
+      "name": "Shasta Flyte",
+      "slug": "shasta-flyte"
+    },
+    {
+      "id": 3104,
+      "name": "Viking Towable",
+      "slug": "viking-towable"
+    },
+    {
+      "id": 3105,
+      "name": "Coachmen",
+      "slug": "coachmen"
+    },
+    {
+      "id": 3158,
+      "name": "Rockwood Lite Weight Trailers",
+      "slug": "rockwood-lite-weight-trailers"
+    },
+    {
+      "id": 9320,
+      "name": "Riverstone",
+      "slug": "riverstone"
+    },
+    {
+      "id": 9333,
+      "name": "Allure",
+      "slug": "allure"
+    },
+    {
+      "id": 9334,
+      "name": "Rainier",
+      "slug": "rainier"
+    },
+    {
+      "id": 9378,
+      "name": "Base Camp",
+      "slug": "base-camp"
+    },
+    {
+      "id": 9395,
+      "name": "Corsica Towables",
+      "slug": "corsica-towables"
+    },
+    {
+      "id": 9396,
+      "name": "Forest Lodge Trailer",
+      "slug": "forest-lodge-trailer"
+    },
+    {
+      "id": 9397,
+      "name": "Lumina Towables",
+      "slug": "lumina-towables"
+    },
+    {
+      "id": 9398,
+      "name": "Limited Basement Wide Body Class C",
+      "slug": "limited-basement-wide-body-class-c"
+    },
+    {
+      "id": 9399,
+      "name": "Premier Camping Trailer",
+      "slug": "premier-camping-trailer"
+    },
+    {
+      "id": 9400,
+      "name": "Refrigerated Cargo",
+      "slug": "refrigerated-cargo"
+    },
+    {
+      "id": 9401,
+      "name": "Sandpiper/Sierra Hardwall Towables",
+      "slug": "sandpiper-sierra-hardwall-towables"
+    },
+    {
+      "id": 9402,
+      "name": "Sandpiper LTD Towables",
+      "slug": "sandpiper-ltd-towables"
+    },
+    {
+      "id": 9403,
+      "name": "Sunrise Towables",
+      "slug": "sunrise-towables"
+    },
+    {
+      "id": 9404,
+      "name": "Wee Go",
+      "slug": "wee-go"
+    },
+    {
+      "id": 9405,
+      "name": "Wildwood Hardwall Towables",
+      "slug": "wildwood-hardwall-towables"
+    },
+    {
+      "id": 9406,
+      "name": "Salem Lite Trailers",
+      "slug": "salem-lite-trailers"
+    },
+    {
+      "id": 9408,
+      "name": "Haulin-Go",
+      "slug": "haulin-go"
+    },
+    {
+      "id": 9410,
+      "name": "Solara",
+      "slug": "solara"
+    },
+    {
+      "id": 9411,
+      "name": "ATTC Cargo Mate Snow Trailer",
+      "slug": "attc-cargo-mate-snow-trailer"
+    },
+    {
+      "id": 9412,
+      "name": "Ameri-Pro",
+      "slug": "ameri-pro"
+    },
+    {
+      "id": 9413,
+      "name": "Starcraft School Bus/Quest",
+      "slug": "starcraft-school-bus-quest"
+    },
+    {
+      "id": 9414,
+      "name": "Shipse Trailer",
+      "slug": "shipse-trailer"
+    },
+    {
+      "id": 9415,
+      "name": "Open Texas Unit",
+      "slug": "open-texas-unit"
+    },
+    {
+      "id": 9416,
+      "name": "Solar",
+      "slug": "solar"
+    },
+    {
+      "id": 9417,
+      "name": "Force",
+      "slug": "force"
+    },
+    {
+      "id": 9418,
+      "name": "Dyna Aire",
+      "slug": "dyna-aire"
+    },
+    {
+      "id": 9419,
+      "name": "Dyna Aire Foundation-Max",
+      "slug": "dyna-aire-foundation-max"
+    },
+    {
+      "id": 9420,
+      "name": "Dynaquest XL",
+      "slug": "dynaquest-xl"
+    },
+    {
+      "id": 9421,
+      "name": "Dynaquest ST",
+      "slug": "dynaquest-st"
+    },
+    {
+      "id": 9422,
+      "name": "Dynaquest XV",
+      "slug": "dynaquest-xv"
+    },
+    {
+      "id": 9423,
+      "name": "Dynamax",
+      "slug": "dynamax"
+    },
+    {
+      "id": 9424,
+      "name": "Grand Sport GT",
+      "slug": "grand-sport-gt"
+    },
+    {
+      "id": 9425,
+      "name": "Grand Sport Ultra",
+      "slug": "grand-sport-ultra"
+    },
+    {
+      "id": 9426,
+      "name": "Shasta Cynara",
+      "slug": "shasta-cynara"
+    },
+    {
+      "id": 9427,
+      "name": "Isata E Series",
+      "slug": "isata-e-series"
+    },
+    {
+      "id": 9428,
+      "name": "Isata F Series",
+      "slug": "isata-f-series"
+    },
+    {
+      "id": 10382,
+      "name": "Coachmen Adrenaline",
+      "slug": "coachmen-adrenaline"
+    },
+    {
+      "id": 10383,
+      "name": "Fury Toyhauler",
+      "slug": "fury-toyhauler"
+    },
+    {
+      "id": 11436,
+      "name": "Crossbow",
+      "slug": "crossbow"
+    },
+    {
+      "id": 11437,
+      "name": "Redline",
+      "slug": "redline"
+    },
+    {
+      "id": 17828,
+      "name": "R Pod Towable",
+      "slug": "r-pod-towable"
+    },
+    {
+      "id": 18324,
+      "name": "Impression",
+      "slug": "impression"
+    },
+    {
+      "id": 18325,
+      "name": "ROCKWOOD LIGHT WEIGHT TRAILERS",
+      "slug": "rockwood-light-weight-trailers"
+    },
+    {
+      "id": 20363,
+      "name": "Black Diamond",
+      "slug": "black-diamond"
+    },
+    {
+      "id": 20364,
+      "name": "Puma",
+      "slug": "puma"
+    },
+    {
+      "id": 20365,
+      "name": "Flagstaff Light Weight Trailers",
+      "slug": "flagstaff-light-weight-trailers"
+    },
+    {
+      "id": 21612,
+      "name": "Acadia",
+      "slug": "acadia"
+    },
+    {
+      "id": 22797,
+      "name": "Spirit",
+      "slug": "spirit"
+    },
+    {
+      "id": 23522,
+      "name": "Cascade",
+      "slug": "cascade"
+    },
+    {
+      "id": 24771,
+      "name": "NAVI Towable",
+      "slug": "navi-towable"
+    },
+    {
+      "id": 25007,
+      "name": "PTX Trailer",
+      "slug": "ptx-trailer"
+    },
+    {
+      "id": 25202,
+      "name": "Silver Lake Towable",
+      "slug": "silver-lake-towable"
+    },
+    {
+      "id": 25367,
+      "name": "Ozark Towable",
+      "slug": "ozark-towable"
+    },
+    {
+      "id": 26713,
+      "name": "Rogue Truck Camper",
+      "slug": "rogue-truck-camper"
+    },
+    {
+      "id": 27022,
+      "name": "Alta Trailer",
+      "slug": "alta-trailer"
+    },
+    {
+      "id": 27023,
+      "name": "Della Terra Trailer",
+      "slug": "della-terra-trailer"
+    },
+    {
+      "id": 27024,
+      "name": "Independence Trail Trailer",
+      "slug": "independence-trail-trailer"
+    },
+    {
+      "id": 27025,
+      "name": "Shasta",
+      "slug": "shasta"
+    },
+    {
+      "id": 27026,
+      "name": "Ozark Towables",
+      "slug": "ozark-towables"
+    },
+    {
+      "id": 27236,
+      "name": "IBEX",
+      "slug": "ibex"
+    },
+    {
+      "id": 27681,
+      "name": "Tandara Towable",
+      "slug": "tandara-towable"
+    },
+    {
+      "id": 29767,
+      "name": "Commander",
+      "slug": "commander"
+    },
+    {
+      "id": 29768,
+      "name": "Cargo King",
+      "slug": "cargo-king"
+    },
+    {
+      "id": 29769,
+      "name": "Defender",
+      "slug": "defender"
+    },
+    {
+      "id": 29770,
+      "name": "Grand Sport",
+      "slug": "grand-sport"
+    },
+    {
+      "id": 29771,
+      "name": "Highlander",
+      "slug": "highlander"
+    },
+    {
+      "id": 29772,
+      "name": "Lancer",
+      "slug": "lancer"
+    },
+    {
+      "id": 29773,
+      "name": "Nomad",
+      "slug": "nomad"
+    },
+    {
+      "id": 29774,
+      "name": "Innovation",
+      "slug": "innovation"
+    },
+    {
+      "id": 29775,
+      "name": "Royale",
+      "slug": "royale"
+    },
+    {
+      "id": 29776,
+      "name": "Slingshot",
+      "slug": "slingshot"
+    },
+    {
+      "id": 29777,
+      "name": "Vulcan",
+      "slug": "vulcan"
+    },
+    {
+      "id": 31665,
+      "name": "Pause Towable",
+      "slug": "pause-towable"
+    },
+    {
+      "id": 32210,
+      "name": "Blackthorn Towable",
+      "slug": "blackthorn-towable"
+    },
+    {
+      "id": 32211,
+      "name": "Takoda Towable",
+      "slug": "takoda-towable"
+    },
+    {
+      "id": 32456,
+      "name": "EVO Laminated Towable",
+      "slug": "evo-laminated-towable"
+    },
+    {
+      "id": 32457,
+      "name": "Margaritaville Trailer",
+      "slug": "margaritaville-trailer"
+    },
+    {
+      "id": 32459,
+      "name": "Sonoma Laminated Towable",
+      "slug": "sonoma-laminated-towable"
+    },
+    {
+      "id": 32475,
+      "name": "Campsite Reserve",
+      "slug": "campsite-reserve"
+    },
+    {
+      "id": 32476,
+      "name": "Ahara Trailer",
+      "slug": "ahara-trailer"
+    },
+    {
+      "id": 32647,
+      "name": "Nightfall",
+      "slug": "nightfall"
+    },
+    {
+      "id": 32648,
+      "name": "Relax Trailer",
+      "slug": "relax-trailer"
+    },
+    {
+      "id": 33158,
+      "name": "Coachmen Remote",
+      "slug": "coachmen-remote"
+    },
+    {
+      "id": 33184,
+      "name": "Low Max Seven",
+      "slug": "low-max-seven"
+    },
+    {
+      "id": 33621,
+      "name": "No Boundaries",
+      "slug": "no-boundaries"
+    },
+    {
+      "id": 33842,
+      "name": "Longitude Towable",
+      "slug": "longitude-towable"
+    },
+    {
+      "id": 35267,
+      "name": "Destiny Trail",
+      "slug": "destiny-trail"
+    },
+    {
+      "id": 35367,
+      "name": "Stealth EVO",
+      "slug": "stealth-evo"
+    },
+    {
+      "id": 35731,
+      "name": "WESTBROOK",
+      "slug": "westbrook"
+    },
+    {
+      "id": 36142,
+      "name": "Ove",
+      "slug": "ove"
+    },
+    {
+      "id": 36143,
+      "name": "Lost Pines",
+      "slug": "lost-pines"
+    },
+    {
+      "id": 37160,
+      "name": "Airelume",
+      "slug": "airelume"
+    },
+    {
+      "id": 37161,
+      "name": "Acclaim",
+      "slug": "acclaim"
+    },
+    {
+      "id": 37162,
+      "name": "R-Pod Un-Mapped",
+      "slug": "r-pod-un-mapped"
+    },
+    {
+      "id": 37163,
+      "name": "Velden",
+      "slug": "velden"
+    },
+    {
+      "id": 37164,
+      "name": "Lacrosse",
+      "slug": "lacrosse"
+    },
+    {
+      "id": 37165,
+      "name": "Mesquite",
+      "slug": "mesquite"
+    },
+    {
+      "id": 37166,
+      "name": "Puma Laminated Trailer",
+      "slug": "puma-laminated-trailer"
+    },
+    {
+      "id": 37352,
+      "name": "Puma Tracks",
+      "slug": "puma-tracks"
+    },
+    {
+      "id": 37353,
+      "name": "Urban",
+      "slug": "urban"
+    },
+    {
+      "id": 37428,
+      "name": "Deer Ridge",
+      "slug": "deer-ridge"
+    },
+    {
+      "id": 37645,
+      "name": "Hill Country",
+      "slug": "hill-country"
+    },
+    {
+      "id": 37646,
+      "name": "Trailcrest",
+      "slug": "trailcrest"
+    },
+    {
+      "id": 37647,
+      "name": "Wolverine",
+      "slug": "wolverine"
+    },
+    {
+      "id": 37903,
+      "name": "Puma Mirage",
+      "slug": "puma-mirage"
+    },
+    {
+      "id": 37938,
+      "name": "Teleos",
+      "slug": "teleos"
+    },
+    {
+      "id": 37980,
+      "name": "Cherokee Arctic Wolf",
+      "slug": "cherokee-arctic-wolf"
+    },
+    {
+      "id": 37981,
+      "name": "Cherokee Alpha Wolf",
+      "slug": "cherokee-alpha-wolf"
+    },
+    {
+      "id": 38162,
+      "name": "Rockwood Reserve",
+      "slug": "rockwood-reserve"
+    }
+  ]
+}

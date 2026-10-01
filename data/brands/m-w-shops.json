@@ -1,0 +1,13 @@
+{
+  "id": 2256,
+  "name": "M & W SHOPS",
+  "slug": "m-w-shops",
+  "logo": "logos/m-w-shops.svg",
+  "models": [
+    {
+      "id": 6054,
+      "name": "M & W Shops",
+      "slug": "m-w-shops"
+    }
+  ]
+}

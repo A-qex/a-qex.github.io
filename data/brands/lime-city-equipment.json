@@ -1,0 +1,13 @@
+{
+  "id": 1986,
+  "name": "LIME CITY EQUIPMENT",
+  "slug": "lime-city-equipment",
+  "logo": "logos/lime-city-equipment.svg",
+  "models": [
+    {
+      "id": 5564,
+      "name": "Lime City Equipment",
+      "slug": "lime-city-equipment"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11711,
+  "name": "LAWLIS CYCLES",
+  "slug": "lawlis-cycles",
+  "logo": "logos/lawlis-cycles.svg",
+  "models": [
+    {
+      "id": 30278,
+      "name": "Lawlis Cycles",
+      "slug": "lawlis-cycles"
+    }
+  ]
+}

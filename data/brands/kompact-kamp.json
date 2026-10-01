@@ -1,0 +1,13 @@
+{
+  "id": 13279,
+  "name": "KOMPACT KAMP",
+  "slug": "kompact-kamp",
+  "logo": "logos/kompact-kamp.svg",
+  "models": [
+    {
+      "id": 35237,
+      "name": "Kompact Kamp",
+      "slug": "kompact-kamp"
+    }
+  ]
+}

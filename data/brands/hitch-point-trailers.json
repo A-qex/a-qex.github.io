@@ -1,0 +1,13 @@
+{
+  "id": 13233,
+  "name": "HITCH-POINT TRAILERS",
+  "slug": "hitch-point-trailers",
+  "logo": "logos/hitch-point-trailers.svg",
+  "models": [
+    {
+      "id": 35133,
+      "name": "Hitch-Point Trailers",
+      "slug": "hitch-point-trailers"
+    }
+  ]
+}

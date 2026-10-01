@@ -1,0 +1,63 @@
+{
+  "id": 2645,
+  "name": "NEAL MANUFACTURING",
+  "slug": "neal-manufacturing",
+  "logo": "logos/neal-manufacturing.svg",
+  "models": [
+    {
+      "id": 6498,
+      "name": "Neal Manufacturing",
+      "slug": "neal-manufacturing"
+    },
+    {
+      "id": 23819,
+      "name": "ESSP 550",
+      "slug": "essp-550"
+    },
+    {
+      "id": 23820,
+      "name": "ESSP 280",
+      "slug": "essp-280"
+    },
+    {
+      "id": 23821,
+      "name": "ESSP 760",
+      "slug": "essp-760"
+    },
+    {
+      "id": 23822,
+      "name": "HT 540",
+      "slug": "ht-540"
+    },
+    {
+      "id": 23823,
+      "name": "HT 270",
+      "slug": "ht-270"
+    },
+    {
+      "id": 23824,
+      "name": "HT 200",
+      "slug": "ht-200"
+    },
+    {
+      "id": 23825,
+      "name": "350T",
+      "slug": "350t"
+    },
+    {
+      "id": 23826,
+      "name": "210T",
+      "slug": "210t"
+    },
+    {
+      "id": 23827,
+      "name": "DP 200",
+      "slug": "dp-200"
+    },
+    {
+      "id": 23828,
+      "name": "SMT 550",
+      "slug": "smt-550"
+    }
+  ]
+}

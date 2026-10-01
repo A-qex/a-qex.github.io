@@ -1,0 +1,13 @@
+{
+  "id": 2707,
+  "name": "MOOSE BOATS",
+  "slug": "moose-boats",
+  "logo": "logos/moose-boats.svg",
+  "models": [
+    {
+      "id": 6625,
+      "name": "Moose Boats",
+      "slug": "moose-boats"
+    }
+  ]
+}

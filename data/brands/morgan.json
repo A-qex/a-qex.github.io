@@ -1,0 +1,78 @@
+{
+  "id": 539,
+  "name": "MORGAN",
+  "slug": "morgan",
+  "logo": "logos/morgan.svg",
+  "models": [
+    {
+      "id": 2809,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 2810,
+      "name": "Aero 8",
+      "slug": "aero-8"
+    },
+    {
+      "id": 2813,
+      "name": "Morgan Trailers",
+      "slug": "morgan-trailers"
+    },
+    {
+      "id": 2814,
+      "name": "3 Wheeler",
+      "slug": "3-wheeler"
+    },
+    {
+      "id": 9073,
+      "name": "Morgan Machine",
+      "slug": "morgan-machine"
+    },
+    {
+      "id": 15287,
+      "name": "Morgan Industries Inc",
+      "slug": "morgan-industries-inc"
+    },
+    {
+      "id": 21100,
+      "name": "Debra H Morgan Co Trailer",
+      "slug": "debra-h-morgan-co-trailer"
+    },
+    {
+      "id": 22448,
+      "name": "Dave Morgan Trailers",
+      "slug": "dave-morgan-trailers"
+    },
+    {
+      "id": 23941,
+      "name": "Plus 8",
+      "slug": "plus-8"
+    },
+    {
+      "id": 31976,
+      "name": "Super 3",
+      "slug": "super-3"
+    },
+    {
+      "id": 35113,
+      "name": "Plus Four",
+      "slug": "plus-four"
+    },
+    {
+      "id": 35253,
+      "name": "Morgan Hatfield",
+      "slug": "morgan-hatfield"
+    },
+    {
+      "id": 36114,
+      "name": "Aero Supersports",
+      "slug": "aero-supersports"
+    },
+    {
+      "id": 38354,
+      "name": "SuperSport",
+      "slug": "supersport"
+    }
+  ]
+}

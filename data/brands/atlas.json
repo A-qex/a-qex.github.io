@@ -63,6 +63,21 @@
       "id": 35281,
       "name": "Atlas Steel Products",
       "slug": "atlas-steel-products"
+    },
+    {
+      "id": 38601,
+      "name": "Non-Lifted",
+      "slug": "non-lifted"
+    },
+    {
+      "id": 38602,
+      "name": "Lifted",
+      "slug": "lifted"
+    },
+    {
+      "id": 38603,
+      "name": "4 Forward Lifted",
+      "slug": "4-forward-lifted"
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "id": 14169,
+  "name": "KIZZARNY",
+  "slug": "kizzarny",
+  "logo": "logos/kizzarny.svg",
+  "models": [
+    {
+      "id": 38305,
+      "name": "Kizzarny",
+      "slug": "kizzarny"
+    }
+  ]
+}

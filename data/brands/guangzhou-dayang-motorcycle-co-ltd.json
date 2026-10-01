@@ -1,0 +1,23 @@
+{
+  "id": 8431,
+  "name": "GUANGZHOU DAYANG MOTORCYCLE CO LTD",
+  "slug": "guangzhou-dayang-motorcycle-co-ltd",
+  "logo": "logos/guangzhou-dayang-motorcycle-co-ltd.svg",
+  "models": [
+    {
+      "id": 22358,
+      "name": "Ordinary",
+      "slug": "ordinary"
+    },
+    {
+      "id": 22359,
+      "name": "Downward Sloping Frame",
+      "slug": "downward-sloping-frame"
+    },
+    {
+      "id": 22360,
+      "name": "Floor Panel Frame",
+      "slug": "floor-panel-frame"
+    }
+  ]
+}

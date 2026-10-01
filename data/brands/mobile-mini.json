@@ -1,0 +1,13 @@
+{
+  "id": 2523,
+  "name": "MOBILE MINI",
+  "slug": "mobile-mini",
+  "logo": "logos/mobile-mini.svg",
+  "models": [
+    {
+      "id": 6332,
+      "name": "Mobile Mini Inc.",
+      "slug": "mobile-mini-inc"
+    }
+  ]
+}

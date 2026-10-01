@@ -1,0 +1,153 @@
+{
+  "id": 14047,
+  "name": "JOWIN",
+  "slug": "jowin",
+  "logo": "logos/jowin.svg",
+  "models": [
+    {
+      "id": 37707,
+      "name": "JW6000D",
+      "slug": "jw6000d"
+    },
+    {
+      "id": 37708,
+      "name": "JW5000D",
+      "slug": "jw5000d"
+    },
+    {
+      "id": 37709,
+      "name": "JW3000D",
+      "slug": "jw3000d"
+    },
+    {
+      "id": 37710,
+      "name": "JW2000D",
+      "slug": "jw2000d"
+    },
+    {
+      "id": 37711,
+      "name": "JW1500D",
+      "slug": "jw1500d"
+    },
+    {
+      "id": 37712,
+      "name": "JW1200D",
+      "slug": "jw1200d"
+    },
+    {
+      "id": 37713,
+      "name": "JW1000D",
+      "slug": "jw1000d"
+    },
+    {
+      "id": 37714,
+      "name": "JW800D",
+      "slug": "jw800d"
+    },
+    {
+      "id": 37715,
+      "name": "JW500D",
+      "slug": "jw500d"
+    },
+    {
+      "id": 37716,
+      "name": "JW350D",
+      "slug": "jw350d"
+    },
+    {
+      "id": 37717,
+      "name": "JW800YS",
+      "slug": "jw800ys"
+    },
+    {
+      "id": 37718,
+      "name": "JW700YS",
+      "slug": "jw700ys"
+    },
+    {
+      "id": 37719,
+      "name": "JW600YS",
+      "slug": "jw600ys"
+    },
+    {
+      "id": 37720,
+      "name": "JW500YS",
+      "slug": "jw500ys"
+    },
+    {
+      "id": 37721,
+      "name": "JW350YS",
+      "slug": "jw350ys"
+    },
+    {
+      "id": 37722,
+      "name": "JW300YS",
+      "slug": "jw300ys"
+    },
+    {
+      "id": 37723,
+      "name": "JW250YS",
+      "slug": "jw250ys"
+    },
+    {
+      "id": 37724,
+      "name": "JW200YS",
+      "slug": "jw200ys"
+    },
+    {
+      "id": 37725,
+      "name": "JW150YS",
+      "slug": "jw150ys"
+    },
+    {
+      "id": 37726,
+      "name": "JW125YS",
+      "slug": "jw125ys"
+    },
+    {
+      "id": 37727,
+      "name": "JW800GY",
+      "slug": "jw800gy"
+    },
+    {
+      "id": 37728,
+      "name": "JW700GY",
+      "slug": "jw700gy"
+    },
+    {
+      "id": 37729,
+      "name": "JW500GY",
+      "slug": "jw500gy"
+    },
+    {
+      "id": 37730,
+      "name": "JW350GY",
+      "slug": "jw350gy"
+    },
+    {
+      "id": 37731,
+      "name": "JW300GY",
+      "slug": "jw300gy"
+    },
+    {
+      "id": 37732,
+      "name": "JW250GY",
+      "slug": "jw250gy"
+    },
+    {
+      "id": 37733,
+      "name": "JW200GY",
+      "slug": "jw200gy"
+    },
+    {
+      "id": 37734,
+      "name": "JW150GY",
+      "slug": "jw150gy"
+    },
+    {
+      "id": 37735,
+      "name": "JW125GY",
+      "slug": "jw125gy"
+    }
+  ]
+}

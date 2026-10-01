@@ -1,0 +1,13 @@
+{
+  "id": 4231,
+  "name": "MANNING MARINE",
+  "slug": "manning-marine",
+  "logo": "logos/manning-marine.svg",
+  "models": [
+    {
+      "id": 9008,
+      "name": "Manning Marine",
+      "slug": "manning-marine"
+    }
+  ]
+}

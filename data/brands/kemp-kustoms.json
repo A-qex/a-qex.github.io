@@ -1,0 +1,13 @@
+{
+  "id": 6593,
+  "name": "KEMP KUSTOMS",
+  "slug": "kemp-kustoms",
+  "logo": "logos/kemp-kustoms.svg",
+  "models": [
+    {
+      "id": 17924,
+      "name": "KEMP KUSTOMS MOTORCYCLE",
+      "slug": "kemp-kustoms-motorcycle"
+    }
+  ]
+}

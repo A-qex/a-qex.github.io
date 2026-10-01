@@ -1,0 +1,18 @@
+{
+  "id": 2090,
+  "name": "KING AMERICAN",
+  "slug": "king-american",
+  "logo": "logos/king-american.svg",
+  "models": [
+    {
+      "id": 5863,
+      "name": "King American, LLC",
+      "slug": "king-american-llc"
+    },
+    {
+      "id": 30162,
+      "name": "Making American Trailers",
+      "slug": "making-american-trailers"
+    }
+  ]
+}

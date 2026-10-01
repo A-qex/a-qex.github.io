@@ -1,0 +1,13 @@
+{
+  "id": 9441,
+  "name": "MAUCK SPECIAL VEHICLES",
+  "slug": "mauck-special-vehicles",
+  "logo": "logos/mauck-special-vehicles.svg",
+  "models": [
+    {
+      "id": 23704,
+      "name": "1120S",
+      "slug": "1120s"
+    }
+  ]
+}

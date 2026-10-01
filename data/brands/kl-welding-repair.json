@@ -1,0 +1,13 @@
+{
+  "id": 2100,
+  "name": "KL WELDING & REPAIR",
+  "slug": "kl-welding-repair",
+  "logo": "logos/kl-welding-repair.svg",
+  "models": [
+    {
+      "id": 5854,
+      "name": "KL Welding & Repair LLC",
+      "slug": "kl-welding-repair-llc"
+    }
+  ]
+}

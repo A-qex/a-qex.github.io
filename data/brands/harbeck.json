@@ -1,0 +1,13 @@
+{
+  "id": 9702,
+  "name": "HARBECK",
+  "slug": "harbeck",
+  "logo": "logos/harbeck.svg",
+  "models": [
+    {
+      "id": 24786,
+      "name": "Harbeck",
+      "slug": "harbeck"
+    }
+  ]
+}

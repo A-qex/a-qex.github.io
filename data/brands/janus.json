@@ -1,0 +1,33 @@
+{
+  "id": 2533,
+  "name": "JANUS",
+  "slug": "janus",
+  "logo": "logos/janus.svg",
+  "models": [
+    {
+      "id": 6359,
+      "name": "Paragon Motorcycles",
+      "slug": "paragon-motorcycles"
+    },
+    {
+      "id": 11383,
+      "name": "Gryffin",
+      "slug": "gryffin"
+    },
+    {
+      "id": 11384,
+      "name": "Halcyon",
+      "slug": "halcyon"
+    },
+    {
+      "id": 11385,
+      "name": "Phoenix",
+      "slug": "phoenix"
+    },
+    {
+      "id": 21380,
+      "name": "CAR",
+      "slug": "car"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 13812,
+  "name": "FANTIC",
+  "slug": "fantic",
+  "logo": "logos/fantic.svg",
+  "models": [
+    {
+      "id": 37005,
+      "name": "XEF250TL",
+      "slug": "xef250tl"
+    },
+    {
+      "id": 37006,
+      "name": "XE300",
+      "slug": "xe300"
+    },
+    {
+      "id": 37007,
+      "name": "XEF310",
+      "slug": "xef310"
+    },
+    {
+      "id": 37008,
+      "name": "Caballero 500",
+      "slug": "caballero-500"
+    },
+    {
+      "id": 37009,
+      "name": "Stealth 500",
+      "slug": "stealth-500"
+    }
+  ]
+}

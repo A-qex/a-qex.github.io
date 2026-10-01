@@ -1,0 +1,13 @@
+{
+  "id": 6275,
+  "name": "LONG HORN WELDING",
+  "slug": "long-horn-welding",
+  "logo": "logos/long-horn-welding.svg",
+  "models": [
+    {
+      "id": 17388,
+      "name": "Long Horn Welding",
+      "slug": "long-horn-welding"
+    }
+  ]
+}

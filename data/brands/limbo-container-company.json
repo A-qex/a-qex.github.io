@@ -1,0 +1,13 @@
+{
+  "id": 7243,
+  "name": "LIMBO CONTAINER COMPANY",
+  "slug": "limbo-container-company",
+  "logo": "logos/limbo-container-company.svg",
+  "models": [
+    {
+      "id": 19563,
+      "name": "LIMBO CONTAINER COMPANY",
+      "slug": "limbo-container-company"
+    }
+  ]
+}

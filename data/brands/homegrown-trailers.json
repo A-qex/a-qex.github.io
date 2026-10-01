@@ -1,0 +1,13 @@
+{
+  "id": 5127,
+  "name": "HOMEGROWN TRAILERS",
+  "slug": "homegrown-trailers",
+  "logo": "logos/homegrown-trailers.svg",
+  "models": [
+    {
+      "id": 12844,
+      "name": "Homegrown Trailers",
+      "slug": "homegrown-trailers"
+    }
+  ]
+}

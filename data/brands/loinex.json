@@ -1,0 +1,13 @@
+{
+  "id": 12407,
+  "name": "LOINEX",
+  "slug": "loinex",
+  "logo": "logos/loinex.svg",
+  "models": [
+    {
+      "id": 32350,
+      "name": "LOINEX",
+      "slug": "loinex"
+    }
+  ]
+}

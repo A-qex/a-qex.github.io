@@ -1,0 +1,13 @@
+{
+  "id": 8529,
+  "name": "L & J SERVICES",
+  "slug": "l-j-services",
+  "logo": "logos/l-j-services.svg",
+  "models": [
+    {
+      "id": 22471,
+      "name": "L & J Services",
+      "slug": "l-j-services"
+    }
+  ]
+}

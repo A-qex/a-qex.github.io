@@ -1,0 +1,13 @@
+{
+  "id": 7303,
+  "name": "HYDRA-LIFT TRAILERS",
+  "slug": "hydra-lift-trailers",
+  "logo": "logos/hydra-lift-trailers.svg",
+  "models": [
+    {
+      "id": 19638,
+      "name": "Hydra-Lift Trailers",
+      "slug": "hydra-lift-trailers"
+    }
+  ]
+}

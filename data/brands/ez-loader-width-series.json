@@ -1,0 +1,123 @@
+{
+  "id": 9705,
+  "name": "EZ LOADER WIDTH SERIES",
+  "slug": "ez-loader-width-series",
+  "logo": "logos/ez-loader-width-series.svg",
+  "models": [
+    {
+      "id": 24837,
+      "name": "58*S/58*T",
+      "slug": "58-s-58-t"
+    },
+    {
+      "id": 24838,
+      "name": "64*S",
+      "slug": "64-s"
+    },
+    {
+      "id": 24839,
+      "name": "67*S/67*T",
+      "slug": "67-s-67-t"
+    },
+    {
+      "id": 24840,
+      "name": "68*T",
+      "slug": "68-t"
+    },
+    {
+      "id": 24841,
+      "name": "73*S",
+      "slug": "73-s"
+    },
+    {
+      "id": 24842,
+      "name": "80*S/80*T",
+      "slug": "80-s-80-t"
+    },
+    {
+      "id": 24843,
+      "name": "90*S/90*T",
+      "slug": "90-s-90-t"
+    },
+    {
+      "id": 24844,
+      "name": "96*S/96*T",
+      "slug": "96-s-96-t"
+    },
+    {
+      "id": 24845,
+      "name": "100*T",
+      "slug": "100-t"
+    },
+    {
+      "id": 24846,
+      "name": "102*S/102*T",
+      "slug": "102-s-102-t"
+    },
+    {
+      "id": 24847,
+      "name": "T90*T",
+      "slug": "t90-t"
+    },
+    {
+      "id": 24848,
+      "name": "T96*S/T96/T",
+      "slug": "t96-s-t96-t"
+    },
+    {
+      "id": 24849,
+      "name": "T102*S/T102*T",
+      "slug": "t102-s-t102-t"
+    },
+    {
+      "id": 24850,
+      "name": "TI96*T",
+      "slug": "ti96-t"
+    },
+    {
+      "id": 24851,
+      "name": "TI102BT",
+      "slug": "ti102bt"
+    },
+    {
+      "id": 24852,
+      "name": "A67*S",
+      "slug": "a67-s"
+    },
+    {
+      "id": 24853,
+      "name": "A80*S/A90*S",
+      "slug": "a80-s-a90-s"
+    },
+    {
+      "id": 24854,
+      "name": "A96*S/A96*T",
+      "slug": "a96-s-a96-t"
+    },
+    {
+      "id": 24855,
+      "name": "A100*S/A100*T",
+      "slug": "a100-s-a100-t"
+    },
+    {
+      "id": 24856,
+      "name": "A102*S/A102*T",
+      "slug": "a102-s-a102-t"
+    },
+    {
+      "id": 24857,
+      "name": "TA96*S/TA96*T",
+      "slug": "ta96-s-ta96-t"
+    },
+    {
+      "id": 24858,
+      "name": "TA100*S/TA102*S/TA102*T",
+      "slug": "ta100-s-ta102-s-ta102-t"
+    },
+    {
+      "id": 24859,
+      "name": "TIA96*T/TI102*T",
+      "slug": "tia96-t-ti102-t"
+    }
+  ]
+}

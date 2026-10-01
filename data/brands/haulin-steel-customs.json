@@ -1,0 +1,13 @@
+{
+  "id": 13735,
+  "name": "HAULIN STEEL CUSTOMS",
+  "slug": "haulin-steel-customs",
+  "logo": "logos/haulin-steel-customs.svg",
+  "models": [
+    {
+      "id": 36701,
+      "name": "Haulin Steel Customs",
+      "slug": "haulin-steel-customs"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5016,
+  "name": "MOGI MFG",
+  "slug": "mogi-mfg",
+  "logo": "logos/mogi-mfg.svg",
+  "models": [
+    {
+      "id": 12290,
+      "name": "Mogi MFG",
+      "slug": "mogi-mfg"
+    }
+  ]
+}

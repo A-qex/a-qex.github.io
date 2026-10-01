@@ -1,0 +1,13 @@
+{
+  "id": 6413,
+  "name": "LAMAR TRAILERS",
+  "slug": "lamar-trailers",
+  "logo": "logos/lamar-trailers.svg",
+  "models": [
+    {
+      "id": 17669,
+      "name": "LAMAR TRAILERS",
+      "slug": "lamar-trailers"
+    }
+  ]
+}

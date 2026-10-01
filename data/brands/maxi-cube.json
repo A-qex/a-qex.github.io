@@ -1,0 +1,13 @@
+{
+  "id": 5842,
+  "name": "MAXI-CUBE",
+  "slug": "maxi-cube",
+  "logo": "logos/maxi-cube.svg",
+  "models": [
+    {
+      "id": 15259,
+      "name": "Maxi-Cube Transportation Systems",
+      "slug": "maxi-cube-transportation-systems"
+    }
+  ]
+}

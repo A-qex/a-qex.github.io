@@ -1,0 +1,13 @@
+{
+  "id": 4236,
+  "name": "KING KUSTOM CYCLE",
+  "slug": "king-kustom-cycle",
+  "logo": "logos/king-kustom-cycle.svg",
+  "models": [
+    {
+      "id": 9013,
+      "name": "King Kustom Cycle",
+      "slug": "king-kustom-cycle"
+    }
+  ]
+}

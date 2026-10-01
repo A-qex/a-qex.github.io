@@ -1,0 +1,13 @@
+{
+  "id": 8691,
+  "name": "INDCOM SERVICES",
+  "slug": "indcom-services",
+  "logo": "logos/indcom-services.svg",
+  "models": [
+    {
+      "id": 22749,
+      "name": "IndCom Services",
+      "slug": "indcom-services"
+    }
+  ]
+}

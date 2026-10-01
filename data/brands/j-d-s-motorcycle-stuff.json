@@ -1,0 +1,28 @@
+{
+  "id": 8236,
+  "name": "J-D'S MOTORCYCLE STUFF",
+  "slug": "j-d-s-motorcycle-stuff",
+  "logo": "logos/j-d-s-motorcycle-stuff.svg",
+  "models": [
+    {
+      "id": 21923,
+      "name": "Standard A Frame Trailer",
+      "slug": "standard-a-frame-trailer"
+    },
+    {
+      "id": 21924,
+      "name": "Special Design",
+      "slug": "special-design"
+    },
+    {
+      "id": 21925,
+      "name": "Camper Frame",
+      "slug": "camper-frame"
+    },
+    {
+      "id": 35166,
+      "name": "J-D's Motorcycle Stuff",
+      "slug": "j-d-s-motorcycle-stuff"
+    }
+  ]
+}

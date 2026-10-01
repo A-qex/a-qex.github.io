@@ -1,0 +1,13 @@
+{
+  "id": 14152,
+  "name": "KNOXDROPS",
+  "slug": "knoxdrops",
+  "logo": "logos/knoxdrops.svg",
+  "models": [
+    {
+      "id": 38171,
+      "name": "KnoxDrops",
+      "slug": "knoxdrops"
+    }
+  ]
+}

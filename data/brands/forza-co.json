@@ -1,0 +1,13 @@
+{
+  "id": 11688,
+  "name": "FORZA CO",
+  "slug": "forza-co",
+  "logo": "logos/forza-co.svg",
+  "models": [
+    {
+      "id": 30235,
+      "name": "FORZA CO",
+      "slug": "forza-co"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8215,
+  "name": "LESTERS MANUFACTURING INC",
+  "slug": "lesters-manufacturing-inc",
+  "logo": "logos/lesters-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 21895,
+      "name": "Lesters Manufacturing Inc Trailer",
+      "slug": "lesters-manufacturing-inc-trailer"
+    }
+  ]
+}

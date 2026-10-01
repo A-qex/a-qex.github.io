@@ -1,0 +1,218 @@
+{
+  "id": 12327,
+  "name": "GO PLAY",
+  "slug": "go-play",
+  "logo": "logos/go-play.svg",
+  "models": [
+    {
+      "id": 32109,
+      "name": "20FBS",
+      "slug": "20fbs"
+    },
+    {
+      "id": 32110,
+      "name": "26BH",
+      "slug": "26bh"
+    },
+    {
+      "id": 32111,
+      "name": "26BHS",
+      "slug": "26bhs"
+    },
+    {
+      "id": 32112,
+      "name": "20MB",
+      "slug": "20mb"
+    },
+    {
+      "id": 32113,
+      "name": "26RLS",
+      "slug": "26rls"
+    },
+    {
+      "id": 32114,
+      "name": "263TH",
+      "slug": "263th"
+    },
+    {
+      "id": 32115,
+      "name": "19BH",
+      "slug": "19bh"
+    },
+    {
+      "id": 32116,
+      "name": "180BHS",
+      "slug": "180bhs"
+    },
+    {
+      "id": 32117,
+      "name": "188BHS",
+      "slug": "188bhs"
+    },
+    {
+      "id": 34201,
+      "name": "22 MLS",
+      "slug": "22-mls"
+    },
+    {
+      "id": 34202,
+      "name": "27 BHP",
+      "slug": "27-bhp"
+    },
+    {
+      "id": 34203,
+      "name": "182 RB",
+      "slug": "182-rb"
+    },
+    {
+      "id": 34204,
+      "name": "27 BH",
+      "slug": "27-bh"
+    },
+    {
+      "id": 34205,
+      "name": "28 BHS",
+      "slug": "28-bhs"
+    },
+    {
+      "id": 36308,
+      "name": "177 BH",
+      "slug": "177-bh"
+    },
+    {
+      "id": 36309,
+      "name": "173 MD",
+      "slug": "173-md"
+    },
+    {
+      "id": 36310,
+      "name": "231 BH",
+      "slug": "231-bh"
+    },
+    {
+      "id": 36311,
+      "name": "25 TH",
+      "slug": "25-th"
+    },
+    {
+      "id": 36312,
+      "name": "20 DB",
+      "slug": "20-db"
+    },
+    {
+      "id": 36313,
+      "name": "25 BH",
+      "slug": "25-bh"
+    },
+    {
+      "id": 36314,
+      "name": "27 BPS",
+      "slug": "27-bps"
+    },
+    {
+      "id": 36315,
+      "name": "28 DBS",
+      "slug": "28-dbs"
+    },
+    {
+      "id": 36316,
+      "name": "22 MDS",
+      "slug": "22-mds"
+    },
+    {
+      "id": 36317,
+      "name": "21 QB",
+      "slug": "21-qb"
+    },
+    {
+      "id": 36318,
+      "name": "21 RBS",
+      "slug": "21-rbs"
+    },
+    {
+      "id": 36319,
+      "name": "26 DB",
+      "slug": "26-db"
+    },
+    {
+      "id": 36320,
+      "name": "26 DBS",
+      "slug": "26-dbs"
+    },
+    {
+      "id": 36321,
+      "name": "26 RCS",
+      "slug": "26-rcs"
+    },
+    {
+      "id": 37581,
+      "name": "33 RLT",
+      "slug": "33-rlt"
+    },
+    {
+      "id": 37582,
+      "name": "26 BH",
+      "slug": "26-bh"
+    },
+    {
+      "id": 37583,
+      "name": "29 QBS",
+      "slug": "29-qbs"
+    },
+    {
+      "id": 37584,
+      "name": "27 DBS",
+      "slug": "27-dbs"
+    },
+    {
+      "id": 37585,
+      "name": "32 DSB",
+      "slug": "32-dsb"
+    },
+    {
+      "id": 37586,
+      "name": "28 RLD",
+      "slug": "28-rld"
+    },
+    {
+      "id": 37587,
+      "name": "17 QB",
+      "slug": "17-qb"
+    },
+    {
+      "id": 37588,
+      "name": "17 BH",
+      "slug": "17-bh"
+    },
+    {
+      "id": 37589,
+      "name": "17 DB",
+      "slug": "17-db"
+    },
+    {
+      "id": 37590,
+      "name": "17 DBS",
+      "slug": "17-dbs"
+    },
+    {
+      "id": 37591,
+      "name": "18 BH",
+      "slug": "18-bh"
+    },
+    {
+      "id": 37592,
+      "name": "18 MBS",
+      "slug": "18-mbs"
+    },
+    {
+      "id": 37593,
+      "name": "18 QB",
+      "slug": "18-qb"
+    },
+    {
+      "id": 37594,
+      "name": "13 RD",
+      "slug": "13-rd"
+    }
+  ]
+}

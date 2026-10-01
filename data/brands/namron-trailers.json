@@ -1,0 +1,18 @@
+{
+  "id": 7902,
+  "name": "NAMRON TRAILERS",
+  "slug": "namron-trailers",
+  "logo": "logos/namron-trailers.svg",
+  "models": [
+    {
+      "id": 21161,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 21162,
+      "name": "Namron Trailers",
+      "slug": "namron-trailers"
+    }
+  ]
+}

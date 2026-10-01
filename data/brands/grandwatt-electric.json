@@ -1,0 +1,13 @@
+{
+  "id": 1354,
+  "name": "GRANDWATT ELECTRIC",
+  "slug": "grandwatt-electric",
+  "logo": "logos/grandwatt-electric.svg",
+  "models": [
+    {
+      "id": 4698,
+      "name": "GRANDWATT ELECTRIC",
+      "slug": "grandwatt-electric"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": 7565,
+  "name": "GAM",
+  "slug": "gam",
+  "logo": "logos/gam.svg",
+  "models": [
+    {
+      "id": 5036,
+      "name": "Gambler",
+      "slug": "gambler"
+    },
+    {
+      "id": 5914,
+      "name": "Manufacturas Industriales Gami, S.A. de C.V",
+      "slug": "manufacturas-industriales-gami-s-a-de-c-v"
+    },
+    {
+      "id": 6426,
+      "name": "Qingdao Singamas",
+      "slug": "qingdao-singamas"
+    },
+    {
+      "id": 12087,
+      "name": "Game Day Traditions",
+      "slug": "game-day-traditions"
+    },
+    {
+      "id": 20361,
+      "name": "REMOLQUES AGAMAR C.A. TRAILER",
+      "slug": "remolques-agamar-c-a-trailer"
+    },
+    {
+      "id": 20477,
+      "name": "Model One",
+      "slug": "model-one"
+    },
+    {
+      "id": 20478,
+      "name": "Model Two",
+      "slug": "model-two"
+    },
+    {
+      "id": 20479,
+      "name": "Model Three",
+      "slug": "model-three"
+    },
+    {
+      "id": 20480,
+      "name": "Model Four",
+      "slug": "model-four"
+    },
+    {
+      "id": 20481,
+      "name": "Model Five",
+      "slug": "model-five"
+    },
+    {
+      "id": 20482,
+      "name": "Model Six",
+      "slug": "model-six"
+    },
+    {
+      "id": 20483,
+      "name": "Model Seven",
+      "slug": "model-seven"
+    },
+    {
+      "id": 20484,
+      "name": "Model Eight",
+      "slug": "model-eight"
+    },
+    {
+      "id": 20485,
+      "name": "Model Nine",
+      "slug": "model-nine"
+    },
+    {
+      "id": 20997,
+      "name": "Gamble's Welding & Fabrication Trailer",
+      "slug": "gamble-s-welding-fabrication-trailer"
+    },
+    {
+      "id": 23769,
+      "name": "Burlingame Industries, Inc.",
+      "slug": "burlingame-industries-inc"
+    },
+    {
+      "id": 27614,
+      "name": "AGAMS, CO. LTD",
+      "slug": "agams-co-ltd"
+    },
+    {
+      "id": 34773,
+      "name": "GAMBLE TRAILERS INC",
+      "slug": "gamble-trailers-inc"
+    }
+  ]
+}

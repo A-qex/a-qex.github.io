@@ -1,0 +1,23 @@
+{
+  "id": 2016,
+  "name": "LIQUID ASPHALT SYSTEMS",
+  "slug": "liquid-asphalt-systems",
+  "logo": "logos/liquid-asphalt-systems.svg",
+  "models": [
+    {
+      "id": 5784,
+      "name": "FB",
+      "slug": "fb"
+    },
+    {
+      "id": 5785,
+      "name": "DD",
+      "slug": "dd"
+    },
+    {
+      "id": 5786,
+      "name": "TC",
+      "slug": "tc"
+    }
+  ]
+}

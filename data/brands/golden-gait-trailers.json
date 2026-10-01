@@ -1,0 +1,13 @@
+{
+  "id": 4592,
+  "name": "GOLDEN GAIT TRAILERS",
+  "slug": "golden-gait-trailers",
+  "logo": "logos/golden-gait-trailers.svg",
+  "models": [
+    {
+      "id": 9753,
+      "name": "Golden Gait Trailers, LLC",
+      "slug": "golden-gait-trailers-llc"
+    }
+  ]
+}

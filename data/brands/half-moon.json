@@ -1,0 +1,13 @@
+{
+  "id": 8207,
+  "name": "HALF MOON",
+  "slug": "half-moon",
+  "logo": "logos/half-moon.svg",
+  "models": [
+    {
+      "id": 21883,
+      "name": "Half Moon",
+      "slug": "half-moon"
+    }
+  ]
+}

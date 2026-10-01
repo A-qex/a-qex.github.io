@@ -1,0 +1,13 @@
+{
+  "id": 1409,
+  "name": "GSN CUSTOMS",
+  "slug": "gsn-customs",
+  "logo": "logos/gsn-customs.svg",
+  "models": [
+    {
+      "id": 4756,
+      "name": "GSN CUSTOMS",
+      "slug": "gsn-customs"
+    }
+  ]
+}

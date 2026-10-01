@@ -1,0 +1,13 @@
+{
+  "id": 2072,
+  "name": "LO-PRO FLUID TRANSPORTS",
+  "slug": "lo-pro-fluid-transports",
+  "logo": "logos/lo-pro-fluid-transports.svg",
+  "models": [
+    {
+      "id": 5828,
+      "name": "Lo-Pro Fluid Transports",
+      "slug": "lo-pro-fluid-transports"
+    }
+  ]
+}

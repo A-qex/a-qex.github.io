@@ -1,0 +1,13 @@
+{
+  "id": 8776,
+  "name": "L & M TRAILER MANUFACTURING",
+  "slug": "l-m-trailer-manufacturing",
+  "logo": "logos/l-m-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 22871,
+      "name": "L & M Trailer Manufacturing",
+      "slug": "l-m-trailer-manufacturing"
+    }
+  ]
+}

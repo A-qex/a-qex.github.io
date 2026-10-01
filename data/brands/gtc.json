@@ -1,0 +1,13 @@
+{
+  "id": 9652,
+  "name": "GTC",
+  "slug": "gtc",
+  "logo": "logos/gtc.svg",
+  "models": [
+    {
+      "id": 24393,
+      "name": "GTC",
+      "slug": "gtc"
+    }
+  ]
+}

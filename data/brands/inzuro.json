@@ -1,0 +1,18 @@
+{
+  "id": 5472,
+  "name": "INZURO",
+  "slug": "inzuro",
+  "logo": "logos/inzuro.svg",
+  "models": [
+    {
+      "id": 14210,
+      "name": "Ensei",
+      "slug": "ensei"
+    },
+    {
+      "id": 14211,
+      "name": "Maruchi",
+      "slug": "maruchi"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1798,
+  "name": "LEKTRON",
+  "slug": "lektron",
+  "logo": "logos/lektron.svg",
+  "models": [
+    {
+      "id": 5250,
+      "name": "Stelth",
+      "slug": "stelth"
+    }
+  ]
+}

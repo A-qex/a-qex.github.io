@@ -1,0 +1,13 @@
+{
+  "id": 9247,
+  "name": "LE HICKORY PITS",
+  "slug": "le-hickory-pits",
+  "logo": "logos/le-hickory-pits.svg",
+  "models": [
+    {
+      "id": 23483,
+      "name": "Le Hickory Pits",
+      "slug": "le-hickory-pits"
+    }
+  ]
+}

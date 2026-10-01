@@ -1,0 +1,13 @@
+{
+  "id": 8445,
+  "name": "FLETCHER'S EQUIPMENT",
+  "slug": "fletcher-s-equipment",
+  "logo": "logos/fletcher-s-equipment.svg",
+  "models": [
+    {
+      "id": 22377,
+      "name": "Fletcher's Equipment",
+      "slug": "fletcher-s-equipment"
+    }
+  ]
+}

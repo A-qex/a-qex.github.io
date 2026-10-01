@@ -1,0 +1,13 @@
+{
+  "id": 10262,
+  "name": "KIBBI",
+  "slug": "kibbi",
+  "logo": "logos/kibbi.svg",
+  "models": [
+    {
+      "id": 27058,
+      "name": "Kibbi",
+      "slug": "kibbi"
+    }
+  ]
+}

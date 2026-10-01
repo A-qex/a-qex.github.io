@@ -1,0 +1,13 @@
+{
+  "id": 5073,
+  "name": "LOGAN FARM EQUIPMENT",
+  "slug": "logan-farm-equipment",
+  "logo": "logos/logan-farm-equipment.svg",
+  "models": [
+    {
+      "id": 12519,
+      "name": "Logan Farm Equipment",
+      "slug": "logan-farm-equipment"
+    }
+  ]
+}

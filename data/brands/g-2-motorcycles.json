@@ -1,0 +1,23 @@
+{
+  "id": 1019,
+  "name": "G-2 MOTORCYCLES",
+  "slug": "g-2-motorcycles",
+  "logo": "logos/g-2-motorcycles.svg",
+  "models": [
+    {
+      "id": 4248,
+      "name": "Hardtail",
+      "slug": "hardtail"
+    },
+    {
+      "id": 4249,
+      "name": "Softail",
+      "slug": "softail"
+    },
+    {
+      "id": 4250,
+      "name": "Rubber Mount",
+      "slug": "rubber-mount"
+    }
+  ]
+}

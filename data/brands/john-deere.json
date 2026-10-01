@@ -1,0 +1,98 @@
+{
+  "id": 5431,
+  "name": "JOHN DEERE",
+  "slug": "john-deere",
+  "logo": "logos/john-deere.svg",
+  "models": [
+    {
+      "id": 14247,
+      "name": "John Deere Chassis",
+      "slug": "john-deere-chassis"
+    },
+    {
+      "id": 26053,
+      "name": "LC/RV",
+      "slug": "lc-rv"
+    },
+    {
+      "id": 26054,
+      "name": "LB/Bus",
+      "slug": "lb-bus"
+    },
+    {
+      "id": 26055,
+      "name": "LT/COMMERCIAL",
+      "slug": "lt-commercial"
+    },
+    {
+      "id": 26056,
+      "name": "MC/RV",
+      "slug": "mc-rv"
+    },
+    {
+      "id": 26057,
+      "name": "MB/BUS",
+      "slug": "mb-bus"
+    },
+    {
+      "id": 26058,
+      "name": "MT/COMMERCIAL FORWARD",
+      "slug": "mt-commercial-forward"
+    },
+    {
+      "id": 26059,
+      "name": "MT/COMMERCIAL AFT",
+      "slug": "mt-commercial-aft"
+    },
+    {
+      "id": 26060,
+      "name": "VC/RV",
+      "slug": "vc-rv"
+    },
+    {
+      "id": 26061,
+      "name": "SB/BUS STYLE C",
+      "slug": "sb-bus-style-c"
+    },
+    {
+      "id": 26062,
+      "name": "ST/COMMERCIAL",
+      "slug": "st-commercial"
+    },
+    {
+      "id": 26064,
+      "name": "VB/BUS",
+      "slug": "vb-bus"
+    },
+    {
+      "id": 26065,
+      "name": "SB/BUS STYLE D",
+      "slug": "sb-bus-style-d"
+    },
+    {
+      "id": 26066,
+      "name": "XC/RV",
+      "slug": "xc-rv"
+    },
+    {
+      "id": 26067,
+      "name": "MD/BUS",
+      "slug": "md-bus"
+    },
+    {
+      "id": 26068,
+      "name": "UB/Bus",
+      "slug": "ub-bus"
+    },
+    {
+      "id": 26069,
+      "name": "TC/RV",
+      "slug": "tc-rv"
+    },
+    {
+      "id": 26070,
+      "name": "SB/BUS RD",
+      "slug": "sb-bus-rd"
+    }
+  ]
+}

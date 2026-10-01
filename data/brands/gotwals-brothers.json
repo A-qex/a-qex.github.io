@@ -1,0 +1,13 @@
+{
+  "id": 2864,
+  "name": "GOTWALS BROTHERS",
+  "slug": "gotwals-brothers",
+  "logo": "logos/gotwals-brothers.svg",
+  "models": [
+    {
+      "id": 6808,
+      "name": "Gotwals Brothers",
+      "slug": "gotwals-brothers"
+    }
+  ]
+}

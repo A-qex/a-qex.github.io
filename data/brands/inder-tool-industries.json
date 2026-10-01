@@ -1,0 +1,13 @@
+{
+  "id": 1924,
+  "name": "INDER TOOL INDUSTRIES",
+  "slug": "inder-tool-industries",
+  "logo": "logos/inder-tool-industries.svg",
+  "models": [
+    {
+      "id": 5457,
+      "name": "Luggage Trailer",
+      "slug": "luggage-trailer"
+    }
+  ]
+}

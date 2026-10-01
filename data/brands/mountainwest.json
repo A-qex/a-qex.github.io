@@ -1,0 +1,13 @@
+{
+  "id": 5210,
+  "name": "MOUNTAINWEST",
+  "slug": "mountainwest",
+  "logo": "logos/mountainwest.svg",
+  "models": [
+    {
+      "id": 13137,
+      "name": "MountainWest",
+      "slug": "mountainwest"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 5655,
+  "name": "GOVECS",
+  "slug": "govecs",
+  "logo": "logos/govecs.svg",
+  "models": [
+    {
+      "id": 14559,
+      "name": "S Line Models",
+      "slug": "s-line-models"
+    },
+    {
+      "id": 14560,
+      "name": "T Line / Transport Line Models",
+      "slug": "t-line-transport-line-models"
+    },
+    {
+      "id": 29086,
+      "name": "Flex",
+      "slug": "flex"
+    }
+  ]
+}

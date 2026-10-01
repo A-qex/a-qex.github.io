@@ -1,0 +1,13 @@
+{
+  "id": 5638,
+  "name": "FLEETWOOD ENTERPRISES (TERRY)",
+  "slug": "fleetwood-enterprises-terry",
+  "logo": "logos/fleetwood-enterprises-terry.svg",
+  "models": [
+    {
+      "id": 24471,
+      "name": "Fleetwood Enterprises, Inc. (Terry)",
+      "slug": "fleetwood-enterprises-inc-terry"
+    }
+  ]
+}

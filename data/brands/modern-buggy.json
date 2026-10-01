@@ -1,0 +1,13 @@
+{
+  "id": 11796,
+  "name": "MODERN BUGGY",
+  "slug": "modern-buggy",
+  "logo": "logos/modern-buggy.svg",
+  "models": [
+    {
+      "id": 30474,
+      "name": "MODERN BUGGY",
+      "slug": "modern-buggy"
+    }
+  ]
+}

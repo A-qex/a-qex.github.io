@@ -1,0 +1,13 @@
+{
+  "id": 8311,
+  "name": "METAL CRAFT TRAILERS",
+  "slug": "metal-craft-trailers",
+  "logo": "logos/metal-craft-trailers.svg",
+  "models": [
+    {
+      "id": 22099,
+      "name": "Metal Craft Trailers",
+      "slug": "metal-craft-trailers"
+    }
+  ]
+}

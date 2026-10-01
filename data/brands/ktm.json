@@ -1,0 +1,493 @@
+{
+  "id": 596,
+  "name": "KTM",
+  "slug": "ktm",
+  "logo": "logos/ktm.svg",
+  "models": [
+    {
+      "id": 3533,
+      "name": "Minis",
+      "slug": "minis"
+    },
+    {
+      "id": 3534,
+      "name": "Closed Course Competition",
+      "slug": "closed-course-competition"
+    },
+    {
+      "id": 3535,
+      "name": "Enduro Two-Stroke",
+      "slug": "enduro-two-stroke"
+    },
+    {
+      "id": 3536,
+      "name": "Enduro four-stroke/EXC-R",
+      "slug": "enduro-four-stroke-exc-r"
+    },
+    {
+      "id": 3538,
+      "name": "Single Cylinder LC4 Duke",
+      "slug": "single-cylinder-lc4-duke"
+    },
+    {
+      "id": 3539,
+      "name": "V-twin LC8 Adventure",
+      "slug": "v-twin-lc8-adventure"
+    },
+    {
+      "id": 3540,
+      "name": "V-twin LC8 Supermoto",
+      "slug": "v-twin-lc8-supermoto"
+    },
+    {
+      "id": 3541,
+      "name": "V-twin RC8 Adventure",
+      "slug": "v-twin-rc8-adventure"
+    },
+    {
+      "id": 3543,
+      "name": "V-twin RC8 Super Duke R",
+      "slug": "v-twin-rc8-super-duke-r"
+    },
+    {
+      "id": 3544,
+      "name": "V-twin RC8 + RC8 R",
+      "slug": "v-twin-rc8-rc8-r"
+    },
+    {
+      "id": 3568,
+      "name": "Racing",
+      "slug": "racing"
+    },
+    {
+      "id": 3569,
+      "name": "Gelande Sport",
+      "slug": "gelande-sport"
+    },
+    {
+      "id": 3570,
+      "name": "Duke",
+      "slug": "duke"
+    },
+    {
+      "id": 3571,
+      "name": "Competition",
+      "slug": "competition"
+    },
+    {
+      "id": 3573,
+      "name": "R-Racing F-ECF-F",
+      "slug": "r-racing-f-ecf-f"
+    },
+    {
+      "id": 3574,
+      "name": "LC4 Engine 1-1st Version",
+      "slug": "lc4-engine-1-1st-version"
+    },
+    {
+      "id": 3576,
+      "name": "LC4 Engine SMC",
+      "slug": "lc4-engine-smc"
+    },
+    {
+      "id": 3578,
+      "name": "V-Engine Duke",
+      "slug": "v-engine-duke"
+    },
+    {
+      "id": 3579,
+      "name": "Urban",
+      "slug": "urban"
+    },
+    {
+      "id": 3580,
+      "name": "Econo",
+      "slug": "econo"
+    },
+    {
+      "id": 3581,
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "id": 3582,
+      "name": "Sporty",
+      "slug": "sporty"
+    },
+    {
+      "id": 3583,
+      "name": "Customs",
+      "slug": "customs"
+    },
+    {
+      "id": 3584,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 3585,
+      "name": "Mudder",
+      "slug": "mudder"
+    },
+    {
+      "id": 3586,
+      "name": "Racer",
+      "slug": "racer"
+    },
+    {
+      "id": 3587,
+      "name": "Scout",
+      "slug": "scout"
+    },
+    {
+      "id": 3588,
+      "name": "Trail",
+      "slug": "trail"
+    },
+    {
+      "id": 3589,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 3590,
+      "name": "Vision",
+      "slug": "vision"
+    },
+    {
+      "id": 3591,
+      "name": "Dune Rat",
+      "slug": "dune-rat"
+    },
+    {
+      "id": 3592,
+      "name": "Courier",
+      "slug": "courier"
+    },
+    {
+      "id": 3593,
+      "name": "Rover",
+      "slug": "rover"
+    },
+    {
+      "id": 3594,
+      "name": "Sunny",
+      "slug": "sunny"
+    },
+    {
+      "id": 3596,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 3609,
+      "name": "Viaggio",
+      "slug": "viaggio"
+    },
+    {
+      "id": 3610,
+      "name": "TTR",
+      "slug": "ttr"
+    },
+    {
+      "id": 3611,
+      "name": "TTX",
+      "slug": "ttx"
+    },
+    {
+      "id": 3612,
+      "name": "Utilitrax",
+      "slug": "utilitrax"
+    },
+    {
+      "id": 3613,
+      "name": "Lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 3614,
+      "name": "Storm",
+      "slug": "storm"
+    },
+    {
+      "id": 3615,
+      "name": "U",
+      "slug": "u"
+    },
+    {
+      "id": 3619,
+      "name": "R2",
+      "slug": "r2"
+    },
+    {
+      "id": 3620,
+      "name": "R3",
+      "slug": "r3"
+    },
+    {
+      "id": 3621,
+      "name": "Khaos",
+      "slug": "khaos"
+    },
+    {
+      "id": 3622,
+      "name": "E",
+      "slug": "e"
+    },
+    {
+      "id": 3630,
+      "name": "Redcat MPX",
+      "slug": "redcat-mpx"
+    },
+    {
+      "id": 3631,
+      "name": "E85",
+      "slug": "e85"
+    },
+    {
+      "id": 3632,
+      "name": "PG",
+      "slug": "pg"
+    },
+    {
+      "id": 3633,
+      "name": "Dazon GC",
+      "slug": "dazon-gc"
+    },
+    {
+      "id": 9128,
+      "name": "390 Duke",
+      "slug": "390-duke"
+    },
+    {
+      "id": 9129,
+      "name": "RC",
+      "slug": "rc"
+    },
+    {
+      "id": 13377,
+      "name": "V-twin RC8 Adventure R",
+      "slug": "v-twin-rc8-adventure-r"
+    },
+    {
+      "id": 13485,
+      "name": "FREERIDE",
+      "slug": "freeride"
+    },
+    {
+      "id": 13486,
+      "name": "Super Duke R",
+      "slug": "super-duke-r"
+    },
+    {
+      "id": 13487,
+      "name": "Super Adventure",
+      "slug": "super-adventure"
+    },
+    {
+      "id": 13728,
+      "name": "Adventure + Adventure R",
+      "slug": "adventure-adventure-r"
+    },
+    {
+      "id": 17536,
+      "name": "KTM Aluminum Frame",
+      "slug": "ktm-aluminum-frame"
+    },
+    {
+      "id": 17537,
+      "name": "KTM Steel Frame",
+      "slug": "ktm-steel-frame"
+    },
+    {
+      "id": 18884,
+      "name": "Rally",
+      "slug": "rally"
+    },
+    {
+      "id": 18885,
+      "name": "1090 Adventure",
+      "slug": "1090-adventure"
+    },
+    {
+      "id": 18886,
+      "name": "Super Duke GT",
+      "slug": "super-duke-gt"
+    },
+    {
+      "id": 18887,
+      "name": "Super Adventure T",
+      "slug": "super-adventure-t"
+    },
+    {
+      "id": 19154,
+      "name": "1190 Adventure",
+      "slug": "1190-adventure"
+    },
+    {
+      "id": 19155,
+      "name": "1190 Adventure R",
+      "slug": "1190-adventure-r"
+    },
+    {
+      "id": 19156,
+      "name": "1090 Adventure R",
+      "slug": "1090-adventure-r"
+    },
+    {
+      "id": 19157,
+      "name": "Super Adventure R/S",
+      "slug": "super-adventure-r-s"
+    },
+    {
+      "id": 19158,
+      "name": "Enduro Four-Stroke",
+      "slug": "enduro-four-stroke"
+    },
+    {
+      "id": 19159,
+      "name": "LC4 Enduro",
+      "slug": "lc4-enduro"
+    },
+    {
+      "id": 19160,
+      "name": "LC4 Duke",
+      "slug": "lc4-duke"
+    },
+    {
+      "id": 19161,
+      "name": "LC8 Adventure",
+      "slug": "lc8-adventure"
+    },
+    {
+      "id": 19162,
+      "name": "LC8 Supermoto",
+      "slug": "lc8-supermoto"
+    },
+    {
+      "id": 19163,
+      "name": "RC8, RC8 R",
+      "slug": "rc8-rc8-r"
+    },
+    {
+      "id": 19720,
+      "name": "Freeride E-XC",
+      "slug": "freeride-e-xc"
+    },
+    {
+      "id": 26521,
+      "name": "690 Enduro",
+      "slug": "690-enduro"
+    },
+    {
+      "id": 26522,
+      "name": "690 SMC",
+      "slug": "690-smc"
+    },
+    {
+      "id": 26523,
+      "name": "690 Duke",
+      "slug": "690-duke"
+    },
+    {
+      "id": 26524,
+      "name": "950/990 Adv",
+      "slug": "950-990-adv"
+    },
+    {
+      "id": 26525,
+      "name": "950/990 Supermoto",
+      "slug": "950-990-supermoto"
+    },
+    {
+      "id": 26526,
+      "name": "1190 Adv",
+      "slug": "1190-adv"
+    },
+    {
+      "id": 26528,
+      "name": "Super Adventure S",
+      "slug": "super-adventure-s"
+    },
+    {
+      "id": 26529,
+      "name": "790 Duke",
+      "slug": "790-duke"
+    },
+    {
+      "id": 26530,
+      "name": "790 Adventure",
+      "slug": "790-adventure"
+    },
+    {
+      "id": 26531,
+      "name": "790 Adventure R",
+      "slug": "790-adventure-r"
+    },
+    {
+      "id": 29326,
+      "name": "Adventure + Rally",
+      "slug": "adventure-rally"
+    },
+    {
+      "id": 29407,
+      "name": "790/890 Adv R, Rally",
+      "slug": "790-890-adv-r-rally"
+    },
+    {
+      "id": 29408,
+      "name": "Street Legal Enduro",
+      "slug": "street-legal-enduro"
+    },
+    {
+      "id": 29409,
+      "name": "790/890 Duke, R",
+      "slug": "790-890-duke-r"
+    },
+    {
+      "id": 29410,
+      "name": "790/890 Adv",
+      "slug": "790-890-adv"
+    },
+    {
+      "id": 30529,
+      "name": "Super Enduro",
+      "slug": "super-enduro"
+    },
+    {
+      "id": 30538,
+      "name": "Adventure",
+      "slug": "adventure"
+    },
+    {
+      "id": 30539,
+      "name": "R2R",
+      "slug": "r2r"
+    },
+    {
+      "id": 32639,
+      "name": "990 Duke",
+      "slug": "990-duke"
+    },
+    {
+      "id": 32640,
+      "name": "790/890 Adv, SMT",
+      "slug": "790-890-adv-smt"
+    },
+    {
+      "id": 35449,
+      "name": "990 RC R",
+      "slug": "990-rc-r"
+    },
+    {
+      "id": 38329,
+      "name": "SMC",
+      "slug": "smc"
+    },
+    {
+      "id": 38526,
+      "name": "690 Rally",
+      "slug": "690-rally"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8219,
+  "name": "INDIANA PHOENIX INC",
+  "slug": "indiana-phoenix-inc",
+  "logo": "logos/indiana-phoenix-inc.svg",
+  "models": [
+    {
+      "id": 21898,
+      "name": "Mixer",
+      "slug": "mixer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1969,
+  "name": "JUBILEE MOTOR CAMPANY",
+  "slug": "jubilee-motor-campany",
+  "logo": "logos/jubilee-motor-campany.svg",
+  "models": [
+    {
+      "id": 5515,
+      "name": "Jubilee Motor Company, LLC",
+      "slug": "jubilee-motor-company-llc"
+    }
+  ]
+}

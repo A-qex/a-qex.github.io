@@ -1,0 +1,13 @@
+{
+  "id": 7648,
+  "name": "GOLDEN BUILDING CORPORATION",
+  "slug": "golden-building-corporation",
+  "logo": "logos/golden-building-corporation.svg",
+  "models": [
+    {
+      "id": 20590,
+      "name": "Golden Building Corporation",
+      "slug": "golden-building-corporation"
+    }
+  ]
+}

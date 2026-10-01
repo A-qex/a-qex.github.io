@@ -1,0 +1,258 @@
+{
+  "id": 10425,
+  "name": "GLOBAL",
+  "slug": "global",
+  "logo": "logos/global.svg",
+  "models": [
+    {
+      "id": 3992,
+      "name": "AMS Global",
+      "slug": "ams-global"
+    },
+    {
+      "id": 5909,
+      "name": "Martex Global Enterprises LLC",
+      "slug": "martex-global-enterprises-llc"
+    },
+    {
+      "id": 6017,
+      "name": "Mattman Global Specialty Vehicles",
+      "slug": "mattman-global-specialty-vehicles"
+    },
+    {
+      "id": 6676,
+      "name": "Phoenix Global",
+      "slug": "phoenix-global"
+    },
+    {
+      "id": 6833,
+      "name": "Global Generation Cult",
+      "slug": "global-generation-cult"
+    },
+    {
+      "id": 6855,
+      "name": "Global Pump Company",
+      "slug": "global-pump-company"
+    },
+    {
+      "id": 6858,
+      "name": "Bobber",
+      "slug": "bobber"
+    },
+    {
+      "id": 6986,
+      "name": "Duralite",
+      "slug": "duralite"
+    },
+    {
+      "id": 6992,
+      "name": "Global Steel",
+      "slug": "global-steel"
+    },
+    {
+      "id": 6995,
+      "name": "Global Vaccum Systems",
+      "slug": "global-vaccum-systems"
+    },
+    {
+      "id": 7079,
+      "name": "JH Global Services Inc. dba Star",
+      "slug": "jh-global-services-inc-dba-star"
+    },
+    {
+      "id": 7262,
+      "name": "Global Inventive Industries",
+      "slug": "global-inventive-industries"
+    },
+    {
+      "id": 7785,
+      "name": "TRANSGLOBAL CONTAINER, LLC",
+      "slug": "transglobal-container-llc"
+    },
+    {
+      "id": 9801,
+      "name": "Highwood Global, LP",
+      "slug": "highwood-global-lp"
+    },
+    {
+      "id": 13726,
+      "name": "Global Fabricators",
+      "slug": "global-fabricators"
+    },
+    {
+      "id": 14177,
+      "name": "Global Power Components",
+      "slug": "global-power-components"
+    },
+    {
+      "id": 15643,
+      "name": "Transglobal Industries",
+      "slug": "transglobal-industries"
+    },
+    {
+      "id": 17964,
+      "name": "ETI Global Solutions Inc",
+      "slug": "eti-global-solutions-inc"
+    },
+    {
+      "id": 18000,
+      "name": "GLOBAL FACTORY PRODUCTS, INC",
+      "slug": "global-factory-products-inc"
+    },
+    {
+      "id": 19878,
+      "name": "El Dorado Classic",
+      "slug": "el-dorado-classic"
+    },
+    {
+      "id": 19879,
+      "name": "Doss Rocket",
+      "slug": "doss-rocket"
+    },
+    {
+      "id": 19880,
+      "name": "El Dorado",
+      "slug": "el-dorado"
+    },
+    {
+      "id": 19881,
+      "name": "Goliath",
+      "slug": "goliath"
+    },
+    {
+      "id": 19882,
+      "name": "Hard Core II",
+      "slug": "hard-core-ii"
+    },
+    {
+      "id": 19883,
+      "name": "Nemesis",
+      "slug": "nemesis"
+    },
+    {
+      "id": 19884,
+      "name": "Outlaw",
+      "slug": "outlaw"
+    },
+    {
+      "id": 19885,
+      "name": "Venom ProStreet",
+      "slug": "venom-prostreet"
+    },
+    {
+      "id": 19886,
+      "name": "300 Right Side Drive",
+      "slug": "300-right-side-drive"
+    },
+    {
+      "id": 19887,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 19888,
+      "name": "Venom Chopper",
+      "slug": "venom-chopper"
+    },
+    {
+      "id": 25127,
+      "name": "Global Equipment Company, Inc.",
+      "slug": "global-equipment-company-inc"
+    },
+    {
+      "id": 25179,
+      "name": "FAST Global Solutions, Inc.",
+      "slug": "fast-global-solutions-inc"
+    },
+    {
+      "id": 26540,
+      "name": "Singles Mast carrier",
+      "slug": "singles-mast-carrier"
+    },
+    {
+      "id": 26541,
+      "name": "Doubles Mast carrier",
+      "slug": "doubles-mast-carrier"
+    },
+    {
+      "id": 27313,
+      "name": "Global M3",
+      "slug": "global-m3"
+    },
+    {
+      "id": 27314,
+      "name": "Global M4",
+      "slug": "global-m4"
+    },
+    {
+      "id": 27315,
+      "name": "Global HSD",
+      "slug": "global-hsd"
+    },
+    {
+      "id": 27316,
+      "name": "Global R4",
+      "slug": "global-r4"
+    },
+    {
+      "id": 27317,
+      "name": "Global R3",
+      "slug": "global-r3"
+    },
+    {
+      "id": 27318,
+      "name": "Global M4 NYC",
+      "slug": "global-m4-nyc"
+    },
+    {
+      "id": 27343,
+      "name": "Global",
+      "slug": "global"
+    },
+    {
+      "id": 27526,
+      "name": "Global",
+      "slug": "global"
+    },
+    {
+      "id": 28569,
+      "name": "GLOBALECO",
+      "slug": "globaleco"
+    },
+    {
+      "id": 29162,
+      "name": "AMT #1",
+      "slug": "amt-1"
+    },
+    {
+      "id": 29163,
+      "name": "AMT #2",
+      "slug": "amt-2"
+    },
+    {
+      "id": 29164,
+      "name": "AMT #3",
+      "slug": "amt-3"
+    },
+    {
+      "id": 29165,
+      "name": "AMT #5",
+      "slug": "amt-5"
+    },
+    {
+      "id": 29166,
+      "name": "AMT #4",
+      "slug": "amt-4"
+    },
+    {
+      "id": 29361,
+      "name": "ENGLOBAL",
+      "slug": "englobal"
+    },
+    {
+      "id": 36253,
+      "name": "K-H Series",
+      "slug": "k-h-series"
+    }
+  ]
+}

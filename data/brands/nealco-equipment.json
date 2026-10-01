@@ -1,0 +1,13 @@
+{
+  "id": 2855,
+  "name": "NEALCO EQUIPMENT",
+  "slug": "nealco-equipment",
+  "logo": "logos/nealco-equipment.svg",
+  "models": [
+    {
+      "id": 6799,
+      "name": "Nealco Equipment",
+      "slug": "nealco-equipment"
+    }
+  ]
+}

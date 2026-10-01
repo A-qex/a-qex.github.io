@@ -1,0 +1,188 @@
+{
+  "id": 10529,
+  "name": "GOLDEN",
+  "slug": "golden",
+  "logo": "logos/golden.svg",
+  "models": [
+    {
+      "id": 7460,
+      "name": "BH",
+      "slug": "bh"
+    },
+    {
+      "id": 7461,
+      "name": "BK",
+      "slug": "bk"
+    },
+    {
+      "id": 7462,
+      "name": "BR",
+      "slug": "br"
+    },
+    {
+      "id": 7463,
+      "name": "GE",
+      "slug": "ge"
+    },
+    {
+      "id": 7464,
+      "name": "BM",
+      "slug": "bm"
+    },
+    {
+      "id": 7465,
+      "name": "CU",
+      "slug": "cu"
+    },
+    {
+      "id": 7466,
+      "name": "DJ",
+      "slug": "dj"
+    },
+    {
+      "id": 7467,
+      "name": "GI5",
+      "slug": "gi5"
+    },
+    {
+      "id": 7468,
+      "name": "FA",
+      "slug": "fa"
+    },
+    {
+      "id": 7469,
+      "name": "BF",
+      "slug": "bf"
+    },
+    {
+      "id": 7470,
+      "name": "BS",
+      "slug": "bs"
+    },
+    {
+      "id": 9753,
+      "name": "Golden Gait Trailers, LLC",
+      "slug": "golden-gait-trailers-llc"
+    },
+    {
+      "id": 10624,
+      "name": "Blade-Rigidity",
+      "slug": "blade-rigidity"
+    },
+    {
+      "id": 10625,
+      "name": "Target-Rigidity",
+      "slug": "target-rigidity"
+    },
+    {
+      "id": 10626,
+      "name": "Street-Rigidity",
+      "slug": "street-rigidity"
+    },
+    {
+      "id": 10627,
+      "name": "Blade-IRS, Onslaught",
+      "slug": "blade-irs-onslaught"
+    },
+    {
+      "id": 19168,
+      "name": "GOLDEN WEST HOMES",
+      "slug": "golden-west-homes"
+    },
+    {
+      "id": 19869,
+      "name": "101S",
+      "slug": "101s"
+    },
+    {
+      "id": 19870,
+      "name": "Laser 303/303R/303RS",
+      "slug": "laser-303-303r-303rs"
+    },
+    {
+      "id": 19871,
+      "name": "Delivery",
+      "slug": "delivery"
+    },
+    {
+      "id": 19872,
+      "name": "F409",
+      "slug": "f409"
+    },
+    {
+      "id": 19873,
+      "name": "507",
+      "slug": "507"
+    },
+    {
+      "id": 19874,
+      "name": "FA1",
+      "slug": "fa1"
+    },
+    {
+      "id": 19875,
+      "name": "FCB",
+      "slug": "fcb"
+    },
+    {
+      "id": 19876,
+      "name": "FBE",
+      "slug": "fbe"
+    },
+    {
+      "id": 20590,
+      "name": "Golden Building Corporation",
+      "slug": "golden-building-corporation"
+    },
+    {
+      "id": 23502,
+      "name": "Golden Eagle Trailer Manufacturing & Welding Works",
+      "slug": "golden-eagle-trailer-manufacturing-welding-works"
+    },
+    {
+      "id": 27680,
+      "name": "Golden",
+      "slug": "golden"
+    },
+    {
+      "id": 28371,
+      "name": "Blade-IRS, Xplorer",
+      "slug": "blade-irs-xplorer"
+    },
+    {
+      "id": 28372,
+      "name": "Target-IRS",
+      "slug": "target-irs"
+    },
+    {
+      "id": 29273,
+      "name": "GOLDEN ARM TRAILERS, LLC",
+      "slug": "golden-arm-trailers-llc"
+    },
+    {
+      "id": 32302,
+      "name": "LandMax",
+      "slug": "landmax"
+    },
+    {
+      "id": 34056,
+      "name": "Golden Trailers",
+      "slug": "golden-trailers"
+    },
+    {
+      "id": 34068,
+      "name": "2 GOLDEN EAGLES",
+      "slug": "2-golden-eagles"
+    },
+    {
+      "id": 35297,
+      "name": "Golden Road Trailers",
+      "slug": "golden-road-trailers"
+    },
+    {
+      "id": 37188,
+      "name": "Golden Guard Card",
+      "slug": "golden-guard-card"
+    }
+  ]
+}

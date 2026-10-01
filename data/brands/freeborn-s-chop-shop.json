@@ -1,0 +1,13 @@
+{
+  "id": 1208,
+  "name": "FREEBORN'S CHOP SHOP",
+  "slug": "freeborn-s-chop-shop",
+  "logo": "logos/freeborn-s-chop-shop.svg",
+  "models": [
+    {
+      "id": 4535,
+      "name": "Freeborn Chop Shop",
+      "slug": "freeborn-chop-shop"
+    }
+  ]
+}

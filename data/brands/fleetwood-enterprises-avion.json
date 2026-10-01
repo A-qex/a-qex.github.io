@@ -1,0 +1,13 @@
+{
+  "id": 5642,
+  "name": "FLEETWOOD ENTERPRISES (AVION)",
+  "slug": "fleetwood-enterprises-avion",
+  "logo": "logos/fleetwood-enterprises-avion.svg",
+  "models": [
+    {
+      "id": 24474,
+      "name": "Fleetwood Enterprises, Inc. (Avion)",
+      "slug": "fleetwood-enterprises-inc-avion"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11910,
+  "name": "GRANITE INDUSTRIES",
+  "slug": "granite-industries",
+  "logo": "logos/granite-industries.svg",
+  "models": [
+    {
+      "id": 30750,
+      "name": "GRANITE INDUSTRIES",
+      "slug": "granite-industries"
+    }
+  ]
+}

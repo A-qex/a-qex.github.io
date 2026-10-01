@@ -1,0 +1,23 @@
+{
+  "id": 2189,
+  "name": "LPD TRAILERS",
+  "slug": "lpd-trailers",
+  "logo": "logos/lpd-trailers.svg",
+  "models": [
+    {
+      "id": 5975,
+      "name": "WildSide/Double Door",
+      "slug": "wildside-double-door"
+    },
+    {
+      "id": 5976,
+      "name": "WildSide/Ramp Door",
+      "slug": "wildside-ramp-door"
+    },
+    {
+      "id": 5977,
+      "name": "WildSide/Lift Gate Door",
+      "slug": "wildside-lift-gate-door"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6411,
+  "name": "K-LINE TRAILERS LTD",
+  "slug": "k-line-trailers-ltd",
+  "logo": "logos/k-line-trailers-ltd.svg",
+  "models": [
+    {
+      "id": 17664,
+      "name": "K-Line Trailers Ltd",
+      "slug": "k-line-trailers-ltd"
+    }
+  ]
+}

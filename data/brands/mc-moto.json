@@ -1,0 +1,23 @@
+{
+  "id": 12121,
+  "name": "MC MOTO",
+  "slug": "mc-moto",
+  "logo": "logos/mc-moto.svg",
+  "models": [
+    {
+      "id": 8585,
+      "name": "BMC Motorcycle Co.",
+      "slug": "bmc-motorcycle-co"
+    },
+    {
+      "id": 31505,
+      "name": "1R",
+      "slug": "1r"
+    },
+    {
+      "id": 31506,
+      "name": "2R",
+      "slug": "2r"
+    }
+  ]
+}

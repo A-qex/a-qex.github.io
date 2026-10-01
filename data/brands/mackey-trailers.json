@@ -1,0 +1,13 @@
+{
+  "id": 7941,
+  "name": "MACKEY TRAILERS",
+  "slug": "mackey-trailers",
+  "logo": "logos/mackey-trailers.svg",
+  "models": [
+    {
+      "id": 21225,
+      "name": "Mackey Trailers",
+      "slug": "mackey-trailers"
+    }
+  ]
+}

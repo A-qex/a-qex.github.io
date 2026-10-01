@@ -1,0 +1,13 @@
+{
+  "id": 571,
+  "name": "GENUINE JACKS",
+  "slug": "genuine-jacks",
+  "logo": "logos/genuine-jacks.svg",
+  "models": [
+    {
+      "id": 3532,
+      "name": "Genuine Jacks",
+      "slug": "genuine-jacks"
+    }
+  ]
+}

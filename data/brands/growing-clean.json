@@ -1,0 +1,13 @@
+{
+  "id": 14221,
+  "name": "GROWING CLEAN",
+  "slug": "growing-clean",
+  "logo": "logos/growing-clean.svg",
+  "models": [
+    {
+      "id": 38524,
+      "name": "Growing Clean",
+      "slug": "growing-clean"
+    }
+  ]
+}

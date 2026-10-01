@@ -1,0 +1,23 @@
+{
+  "id": 5522,
+  "name": "LUCAS",
+  "slug": "lucas",
+  "logo": "logos/lucas.svg",
+  "models": [
+    {
+      "id": 5982,
+      "name": "Lucas Cycles",
+      "slug": "lucas-cycles"
+    },
+    {
+      "id": 14290,
+      "name": "Lucas Trailers",
+      "slug": "lucas-trailers"
+    },
+    {
+      "id": 29459,
+      "name": "LUCAS FABRICATION LLC",
+      "slug": "lucas-fabrication-llc"
+    }
+  ]
+}

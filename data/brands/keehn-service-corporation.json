@@ -1,0 +1,13 @@
+{
+  "id": 9414,
+  "name": "KEEHN SERVICE CORPORATION",
+  "slug": "keehn-service-corporation",
+  "logo": "logos/keehn-service-corporation.svg",
+  "models": [
+    {
+      "id": 23675,
+      "name": "Keehn Service Corporation",
+      "slug": "keehn-service-corporation"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2069,
+  "name": "LAKESIDE TRAILER MANUFACTURING",
+  "slug": "lakeside-trailer-manufacturing",
+  "logo": "logos/lakeside-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 5825,
+      "name": "Lakeside Trailer Manufacturing",
+      "slug": "lakeside-trailer-manufacturing"
+    }
+  ]
+}

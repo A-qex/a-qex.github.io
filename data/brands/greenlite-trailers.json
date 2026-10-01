@@ -1,0 +1,13 @@
+{
+  "id": 1525,
+  "name": "GREENLITE TRAILERS",
+  "slug": "greenlite-trailers",
+  "logo": "logos/greenlite-trailers.svg",
+  "models": [
+    {
+      "id": 4919,
+      "name": "GREENLITE TRAILERS",
+      "slug": "greenlite-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 559,
+  "name": "MICRO-LITE TRAILER",
+  "slug": "micro-lite-trailer",
+  "logo": "logos/micro-lite-trailer.svg",
+  "models": [
+    {
+      "id": 2872,
+      "name": "Micro-Lite Trailer",
+      "slug": "micro-lite-trailer"
+    }
+  ]
+}

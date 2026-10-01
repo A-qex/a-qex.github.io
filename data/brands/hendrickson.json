@@ -1,0 +1,58 @@
+{
+  "id": 5123,
+  "name": "HENDRICKSON",
+  "slug": "hendrickson",
+  "logo": "logos/hendrickson.svg",
+  "models": [
+    {
+      "id": 12825,
+      "name": "FC Bus",
+      "slug": "fc-bus"
+    },
+    {
+      "id": 12826,
+      "name": "RE Bus",
+      "slug": "re-bus"
+    },
+    {
+      "id": 12827,
+      "name": "FD Bus",
+      "slug": "fd-bus"
+    },
+    {
+      "id": 12828,
+      "name": "Refueler",
+      "slug": "refueler"
+    },
+    {
+      "id": 12829,
+      "name": "H-Model",
+      "slug": "h-model"
+    },
+    {
+      "id": 12830,
+      "name": "Glider Kit",
+      "slug": "glider-kit"
+    },
+    {
+      "id": 12831,
+      "name": "Crane Carrier/Drill Rig",
+      "slug": "crane-carrier-drill-rig"
+    },
+    {
+      "id": 12832,
+      "name": "Dockmaster",
+      "slug": "dockmaster"
+    },
+    {
+      "id": 12833,
+      "name": "Firetruck",
+      "slug": "firetruck"
+    },
+    {
+      "id": 12834,
+      "name": "Truck",
+      "slug": "truck"
+    }
+  ]
+}

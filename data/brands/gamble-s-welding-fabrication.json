@@ -1,0 +1,13 @@
+{
+  "id": 7825,
+  "name": "GAMBLE'S WELDING & FABRICATION",
+  "slug": "gamble-s-welding-fabrication",
+  "logo": "logos/gamble-s-welding-fabrication.svg",
+  "models": [
+    {
+      "id": 20997,
+      "name": "Gamble's Welding & Fabrication Trailer",
+      "slug": "gamble-s-welding-fabrication-trailer"
+    }
+  ]
+}

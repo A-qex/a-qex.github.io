@@ -1,0 +1,13 @@
+{
+  "id": 13939,
+  "name": "KINETIC CARRIERS",
+  "slug": "kinetic-carriers",
+  "logo": "logos/kinetic-carriers.svg",
+  "models": [
+    {
+      "id": 37340,
+      "name": "Kinetic Carriers",
+      "slug": "kinetic-carriers"
+    }
+  ]
+}

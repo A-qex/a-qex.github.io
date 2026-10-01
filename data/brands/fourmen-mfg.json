@@ -1,0 +1,13 @@
+{
+  "id": 12075,
+  "name": "FOURMEN MFG",
+  "slug": "fourmen-mfg",
+  "logo": "logos/fourmen-mfg.svg",
+  "models": [
+    {
+      "id": 31418,
+      "name": "Fourmen MFG",
+      "slug": "fourmen-mfg"
+    }
+  ]
+}

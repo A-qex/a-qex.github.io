@@ -1,0 +1,123 @@
+{
+  "id": 8256,
+  "name": "LORGANO",
+  "slug": "lorgano",
+  "logo": "logos/lorgano.svg",
+  "models": [
+    {
+      "id": 21966,
+      "name": "Griffon",
+      "slug": "griffon"
+    },
+    {
+      "id": 21967,
+      "name": "Griffon M",
+      "slug": "griffon-m"
+    },
+    {
+      "id": 21968,
+      "name": "Griffon R",
+      "slug": "griffon-r"
+    },
+    {
+      "id": 21969,
+      "name": "Griffon T",
+      "slug": "griffon-t"
+    },
+    {
+      "id": 21970,
+      "name": "Griffon RT",
+      "slug": "griffon-rt"
+    },
+    {
+      "id": 21971,
+      "name": "Griffon MR",
+      "slug": "griffon-mr"
+    },
+    {
+      "id": 21972,
+      "name": "Griffon MT",
+      "slug": "griffon-mt"
+    },
+    {
+      "id": 21973,
+      "name": "Griffon MRT",
+      "slug": "griffon-mrt"
+    },
+    {
+      "id": 21974,
+      "name": "Falcon",
+      "slug": "falcon"
+    },
+    {
+      "id": 21975,
+      "name": "Falcon M",
+      "slug": "falcon-m"
+    },
+    {
+      "id": 21976,
+      "name": "Falcon R",
+      "slug": "falcon-r"
+    },
+    {
+      "id": 21977,
+      "name": "Falcon T",
+      "slug": "falcon-t"
+    },
+    {
+      "id": 21978,
+      "name": "Falcon RT",
+      "slug": "falcon-rt"
+    },
+    {
+      "id": 21979,
+      "name": "Falcon MR",
+      "slug": "falcon-mr"
+    },
+    {
+      "id": 21980,
+      "name": "Falcon MT",
+      "slug": "falcon-mt"
+    },
+    {
+      "id": 21981,
+      "name": "Falcon MRT",
+      "slug": "falcon-mrt"
+    },
+    {
+      "id": 21982,
+      "name": "Phoenix",
+      "slug": "phoenix"
+    },
+    {
+      "id": 21983,
+      "name": "Phoenix R",
+      "slug": "phoenix-r"
+    },
+    {
+      "id": 21984,
+      "name": "Titan",
+      "slug": "titan"
+    },
+    {
+      "id": 21985,
+      "name": "Dreadnought",
+      "slug": "dreadnought"
+    },
+    {
+      "id": 21986,
+      "name": "Dreadnought R",
+      "slug": "dreadnought-r"
+    },
+    {
+      "id": 21987,
+      "name": "Dreadnought B",
+      "slug": "dreadnought-b"
+    },
+    {
+      "id": 25752,
+      "name": "Lorgano",
+      "slug": "lorgano"
+    }
+  ]
+}

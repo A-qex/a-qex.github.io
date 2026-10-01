@@ -1,0 +1,13 @@
+{
+  "id": 5738,
+  "name": "INTERNATIONAL TANK & TRAILER INC",
+  "slug": "international-tank-trailer-inc",
+  "logo": "logos/international-tank-trailer-inc.svg",
+  "models": [
+    {
+      "id": 14983,
+      "name": "International Tank & Trailer Inc",
+      "slug": "international-tank-trailer-inc"
+    }
+  ]
+}

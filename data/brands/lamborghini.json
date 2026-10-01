@@ -1,0 +1,58 @@
+{
+  "id": 502,
+  "name": "LAMBORGHINI",
+  "slug": "lamborghini",
+  "logo": "logos/lamborghini.svg",
+  "models": [
+    {
+      "id": 2066,
+      "name": "Murcielago",
+      "slug": "murcielago"
+    },
+    {
+      "id": 2067,
+      "name": "Gallardo",
+      "slug": "gallardo"
+    },
+    {
+      "id": 8619,
+      "name": "Diablo",
+      "slug": "diablo"
+    },
+    {
+      "id": 8621,
+      "name": "147",
+      "slug": "147"
+    },
+    {
+      "id": 9927,
+      "name": "Aventador",
+      "slug": "aventador"
+    },
+    {
+      "id": 9928,
+      "name": "Huracan",
+      "slug": "huracan"
+    },
+    {
+      "id": 25121,
+      "name": "URUS",
+      "slug": "urus"
+    },
+    {
+      "id": 27375,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 32362,
+      "name": "Revuelto",
+      "slug": "revuelto"
+    },
+    {
+      "id": 37318,
+      "name": "Temerario",
+      "slug": "temerario"
+    }
+  ]
+}

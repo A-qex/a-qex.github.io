@@ -1,0 +1,13 @@
+{
+  "id": 2376,
+  "name": "MYCAR",
+  "slug": "mycar",
+  "logo": "logos/mycar.svg",
+  "models": [
+    {
+      "id": 6159,
+      "name": "CV .2",
+      "slug": "cv-2"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12919,
+  "name": "MILLROAD MANUFACTURING",
+  "slug": "millroad-manufacturing",
+  "logo": "logos/millroad-manufacturing.svg",
+  "models": [
+    {
+      "id": 33961,
+      "name": "Millroad Manufacturing",
+      "slug": "millroad-manufacturing"
+    }
+  ]
+}

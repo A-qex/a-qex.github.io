@@ -1,0 +1,158 @@
+{
+  "id": 7206,
+  "name": "GANGTIEXIA",
+  "slug": "gangtiexia",
+  "logo": "logos/gangtiexia.svg",
+  "models": [
+    {
+      "id": 19498,
+      "name": "JN50QT, JN125T, JN150T",
+      "slug": "jn50qt-jn125t-jn150t"
+    },
+    {
+      "id": 19499,
+      "name": "JN50QT-2A, JN125T-2A, JN150T-2A",
+      "slug": "jn50qt-2a-jn125t-2a-jn150t-2a"
+    },
+    {
+      "id": 19500,
+      "name": "JN50QT-3C, JN125T-3C, JN150T-3C",
+      "slug": "jn50qt-3c-jn125t-3c-jn150t-3c"
+    },
+    {
+      "id": 19501,
+      "name": "JN50QT-4A, JN125T-4A, JN150T-4A",
+      "slug": "jn50qt-4a-jn125t-4a-jn150t-4a"
+    },
+    {
+      "id": 19502,
+      "name": "JN50QT-5A, JN125T-5A, JN150T-5A",
+      "slug": "jn50qt-5a-jn125t-5a-jn150t-5a"
+    },
+    {
+      "id": 19503,
+      "name": "JN50QT-6C, JN125T-6C, JN150T-6C",
+      "slug": "jn50qt-6c-jn125t-6c-jn150t-6c"
+    },
+    {
+      "id": 19504,
+      "name": "JN50QT-7D, JN125T-7D, JN150T-7D",
+      "slug": "jn50qt-7d-jn125t-7d-jn150t-7d"
+    },
+    {
+      "id": 19505,
+      "name": "JN50QT-8B, JN125T-8B, JN150T-8B",
+      "slug": "jn50qt-8b-jn125t-8b-jn150t-8b"
+    },
+    {
+      "id": 19506,
+      "name": "JN50QT-9A, JN125T-9A, JN150T-9A",
+      "slug": "jn50qt-9a-jn125t-9a-jn150t-9a"
+    },
+    {
+      "id": 19507,
+      "name": "JN50QT-10A, JN125T-10A, JN1550T-10A",
+      "slug": "jn50qt-10a-jn125t-10a-jn1550t-10a"
+    },
+    {
+      "id": 19508,
+      "name": "JN50QT-11A, JN125T-11A, JN150T-11A",
+      "slug": "jn50qt-11a-jn125t-11a-jn150t-11a"
+    },
+    {
+      "id": 19509,
+      "name": "JN50QT-12A, JN125T-12A, JN150T-12A",
+      "slug": "jn50qt-12a-jn125t-12a-jn150t-12a"
+    },
+    {
+      "id": 19510,
+      "name": "JN50QT-13A, JN125T-13A, JN150T-13A",
+      "slug": "jn50qt-13a-jn125t-13a-jn150t-13a"
+    },
+    {
+      "id": 19511,
+      "name": "JN50QT-14A, JN125T-14A, JN150T-14A",
+      "slug": "jn50qt-14a-jn125t-14a-jn150t-14a"
+    },
+    {
+      "id": 19512,
+      "name": "JN50QT-15A, JN125T-15A, JN150T-15A",
+      "slug": "jn50qt-15a-jn125t-15a-jn150t-15a"
+    },
+    {
+      "id": 19513,
+      "name": "JN50QT-26B, JN125T-26B, JN150T-26B",
+      "slug": "jn50qt-26b-jn125t-26b-jn150t-26b"
+    },
+    {
+      "id": 32165,
+      "name": "Cappucino",
+      "slug": "cappucino"
+    },
+    {
+      "id": 32166,
+      "name": "Mojito",
+      "slug": "mojito"
+    },
+    {
+      "id": 32167,
+      "name": "Bravo",
+      "slug": "bravo"
+    },
+    {
+      "id": 32168,
+      "name": "Shiny",
+      "slug": "shiny"
+    },
+    {
+      "id": 32169,
+      "name": "Versilia",
+      "slug": "versilia"
+    },
+    {
+      "id": 32170,
+      "name": "Arron",
+      "slug": "arron"
+    },
+    {
+      "id": 32171,
+      "name": "SC",
+      "slug": "sc"
+    },
+    {
+      "id": 32172,
+      "name": "Flamenco",
+      "slug": "flamenco"
+    },
+    {
+      "id": 32173,
+      "name": "Beso",
+      "slug": "beso"
+    },
+    {
+      "id": 32174,
+      "name": "Martrix",
+      "slug": "martrix"
+    },
+    {
+      "id": 32175,
+      "name": "Retrostar",
+      "slug": "retrostar"
+    },
+    {
+      "id": 32176,
+      "name": "Racestar",
+      "slug": "racestar"
+    },
+    {
+      "id": 32177,
+      "name": "Shadowstar",
+      "slug": "shadowstar"
+    },
+    {
+      "id": 32178,
+      "name": "Titan",
+      "slug": "titan"
+    }
+  ]
+}

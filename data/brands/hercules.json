@@ -1,0 +1,28 @@
+{
+  "id": 7005,
+  "name": "HERCULES",
+  "slug": "hercules",
+  "logo": "logos/hercules.svg",
+  "models": [
+    {
+      "id": 8530,
+      "name": "Manufacturas Hercules S.A.DE C.V.",
+      "slug": "manufacturas-hercules-s-a-de-c-v"
+    },
+    {
+      "id": 18244,
+      "name": "HERCULES AJAX",
+      "slug": "hercules-ajax"
+    },
+    {
+      "id": 18627,
+      "name": "HERCULES MOTOR COACH",
+      "slug": "hercules-motor-coach"
+    },
+    {
+      "id": 28275,
+      "name": "HERCULES ENTERPRISES LLC.",
+      "slug": "hercules-enterprises-llc"
+    }
+  ]
+}

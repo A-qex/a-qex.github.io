@@ -1,0 +1,13 @@
+{
+  "id": 1148,
+  "name": "FORMULA TRAILERS",
+  "slug": "formula-trailers",
+  "logo": "logos/formula-trailers.svg",
+  "models": [
+    {
+      "id": 4455,
+      "name": "Formula Trailers",
+      "slug": "formula-trailers"
+    }
+  ]
+}

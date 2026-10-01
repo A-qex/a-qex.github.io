@@ -1,0 +1,13 @@
+{
+  "id": 5500,
+  "name": "EZ TRAC",
+  "slug": "ez-trac",
+  "logo": "logos/ez-trac.svg",
+  "models": [
+    {
+      "id": 14252,
+      "name": "EZ Trac Trailers",
+      "slug": "ez-trac-trailers"
+    }
+  ]
+}

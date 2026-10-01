@@ -1,0 +1,18 @@
+{
+  "id": 6826,
+  "name": "MAC TRAILER MANUFACTURING",
+  "slug": "mac-trailer-manufacturing",
+  "logo": "logos/mac-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 18288,
+      "name": "MAC TRAILER MANUFACTURING",
+      "slug": "mac-trailer-manufacturing"
+    },
+    {
+      "id": 23458,
+      "name": "MAC Trailer Manufacturing, Inc.",
+      "slug": "mac-trailer-manufacturing-inc"
+    }
+  ]
+}

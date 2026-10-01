@@ -1,0 +1,158 @@
+{
+  "id": 9674,
+  "name": "NAZAXX",
+  "slug": "nazaxx",
+  "logo": "logos/nazaxx.svg",
+  "models": [
+    {
+      "id": 24561,
+      "name": "SHARK",
+      "slug": "shark"
+    },
+    {
+      "id": 24563,
+      "name": "SHARK2",
+      "slug": "shark2"
+    },
+    {
+      "id": 24565,
+      "name": "NEW BIG SHARK BASIC",
+      "slug": "new-big-shark-basic"
+    },
+    {
+      "id": 24567,
+      "name": "NEW BIG SHARK SS18",
+      "slug": "new-big-shark-ss18"
+    },
+    {
+      "id": 24571,
+      "name": "NEW BIG SHARK 2",
+      "slug": "new-big-shark-2"
+    },
+    {
+      "id": 24573,
+      "name": "HARRIS",
+      "slug": "harris"
+    },
+    {
+      "id": 24575,
+      "name": "HARRIS LITHIUM",
+      "slug": "harris-lithium"
+    },
+    {
+      "id": 24577,
+      "name": "BUHO",
+      "slug": "buho"
+    },
+    {
+      "id": 24579,
+      "name": "BUHO2",
+      "slug": "buho2"
+    },
+    {
+      "id": 24583,
+      "name": "COYOTE 2",
+      "slug": "coyote-2"
+    },
+    {
+      "id": 24585,
+      "name": "NEW COYOTE",
+      "slug": "new-coyote"
+    },
+    {
+      "id": 24587,
+      "name": "DRG",
+      "slug": "drg"
+    },
+    {
+      "id": 24589,
+      "name": "RACING;S",
+      "slug": "racing-s"
+    },
+    {
+      "id": 24591,
+      "name": "GAVIOTA",
+      "slug": "gaviota"
+    },
+    {
+      "id": 24593,
+      "name": "NZE-A1",
+      "slug": "nze-a1"
+    },
+    {
+      "id": 24595,
+      "name": "NZE-A2",
+      "slug": "nze-a2"
+    },
+    {
+      "id": 24597,
+      "name": "NZE-B1",
+      "slug": "nze-b1"
+    },
+    {
+      "id": 24599,
+      "name": "NZE-B2",
+      "slug": "nze-b2"
+    },
+    {
+      "id": 24601,
+      "name": "NZE-C1",
+      "slug": "nze-c1"
+    },
+    {
+      "id": 24603,
+      "name": "NZE-C2",
+      "slug": "nze-c2"
+    },
+    {
+      "id": 24605,
+      "name": "NZE-D1",
+      "slug": "nze-d1"
+    },
+    {
+      "id": 24609,
+      "name": "NZE-G1",
+      "slug": "nze-g1"
+    },
+    {
+      "id": 24611,
+      "name": "NZE-G2",
+      "slug": "nze-g2"
+    },
+    {
+      "id": 24613,
+      "name": "NZE-R1",
+      "slug": "nze-r1"
+    },
+    {
+      "id": 24615,
+      "name": "NZE-R2",
+      "slug": "nze-r2"
+    },
+    {
+      "id": 24617,
+      "name": "NZE-S1",
+      "slug": "nze-s1"
+    },
+    {
+      "id": 24619,
+      "name": "NZE-S2",
+      "slug": "nze-s2"
+    },
+    {
+      "id": 24621,
+      "name": "NZE-H1",
+      "slug": "nze-h1"
+    },
+    {
+      "id": 24623,
+      "name": "NZE-H2",
+      "slug": "nze-h2"
+    },
+    {
+      "id": 24625,
+      "name": "NEW BIG SHARK 2 LITHIUM",
+      "slug": "new-big-shark-2-lithium"
+    }
+  ]
+}

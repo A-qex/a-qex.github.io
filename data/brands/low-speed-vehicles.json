@@ -1,0 +1,18 @@
+{
+  "id": 2170,
+  "name": "LOW SPEED VEHICLES",
+  "slug": "low-speed-vehicles",
+  "logo": "logos/low-speed-vehicles.svg",
+  "models": [
+    {
+      "id": 5952,
+      "name": "GAC12",
+      "slug": "gac12"
+    },
+    {
+      "id": 5953,
+      "name": "GAC8",
+      "slug": "gac8"
+    }
+  ]
+}

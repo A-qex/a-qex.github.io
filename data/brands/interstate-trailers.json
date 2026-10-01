@@ -1,0 +1,18 @@
+{
+  "id": 1815,
+  "name": "INTERSTATE TRAILERS",
+  "slug": "interstate-trailers",
+  "logo": "logos/interstate-trailers.svg",
+  "models": [
+    {
+      "id": 5299,
+      "name": "Interstate Trailer",
+      "slug": "interstate-trailer"
+    },
+    {
+      "id": 21789,
+      "name": "Interstate Trailers, Inc.",
+      "slug": "interstate-trailers-inc"
+    }
+  ]
+}

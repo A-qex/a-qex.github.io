@@ -1,0 +1,13 @@
+{
+  "id": 2248,
+  "name": "LUX CUSTOMS",
+  "slug": "lux-customs",
+  "logo": "logos/lux-customs.svg",
+  "models": [
+    {
+      "id": 6045,
+      "name": "Lux Customs",
+      "slug": "lux-customs"
+    }
+  ]
+}

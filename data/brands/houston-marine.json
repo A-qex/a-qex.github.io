@@ -1,0 +1,13 @@
+{
+  "id": 5726,
+  "name": "HOUSTON MARINE",
+  "slug": "houston-marine",
+  "logo": "logos/houston-marine.svg",
+  "models": [
+    {
+      "id": 14952,
+      "name": "Houston Marine Containers",
+      "slug": "houston-marine-containers"
+    }
+  ]
+}

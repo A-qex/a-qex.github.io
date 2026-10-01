@@ -1,0 +1,13 @@
+{
+  "id": 11143,
+  "name": "FUELTEC",
+  "slug": "fueltec",
+  "logo": "logos/fueltec.svg",
+  "models": [
+    {
+      "id": 29079,
+      "name": "FUELTEC",
+      "slug": "fueltec"
+    }
+  ]
+}

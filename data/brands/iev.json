@@ -1,0 +1,63 @@
+{
+  "id": 11512,
+  "name": "IEV",
+  "slug": "iev",
+  "logo": "logos/iev.svg",
+  "models": [
+    {
+      "id": 5303,
+      "name": "Retriever Trailers",
+      "slug": "retriever-trailers"
+    },
+    {
+      "id": 7458,
+      "name": "GL1800",
+      "slug": "gl1800"
+    },
+    {
+      "id": 11246,
+      "name": "150",
+      "slug": "150"
+    },
+    {
+      "id": 11247,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 11248,
+      "name": "250",
+      "slug": "250"
+    },
+    {
+      "id": 11249,
+      "name": "300",
+      "slug": "300"
+    },
+    {
+      "id": 11250,
+      "name": "330",
+      "slug": "330"
+    },
+    {
+      "id": 29741,
+      "name": "Model 5",
+      "slug": "model-5"
+    },
+    {
+      "id": 29742,
+      "name": "Model 6",
+      "slug": "model-6"
+    },
+    {
+      "id": 31378,
+      "name": "Model 5",
+      "slug": "model-5"
+    },
+    {
+      "id": 31379,
+      "name": "Model 6",
+      "slug": "model-6"
+    }
+  ]
+}

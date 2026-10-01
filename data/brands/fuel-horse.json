@@ -1,0 +1,13 @@
+{
+  "id": 823,
+  "name": "FUEL HORSE",
+  "slug": "fuel-horse",
+  "logo": "logos/fuel-horse.svg",
+  "models": [
+    {
+      "id": 3993,
+      "name": "Andersen Industries",
+      "slug": "andersen-industries"
+    }
+  ]
+}

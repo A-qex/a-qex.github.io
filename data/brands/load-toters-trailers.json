@@ -1,0 +1,13 @@
+{
+  "id": 2110,
+  "name": "LOAD TOTERS TRAILERS",
+  "slug": "load-toters-trailers",
+  "logo": "logos/load-toters-trailers.svg",
+  "models": [
+    {
+      "id": 5873,
+      "name": "Load Toters Trailers",
+      "slug": "load-toters-trailers"
+    }
+  ]
+}

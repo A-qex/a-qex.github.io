@@ -1,0 +1,53 @@
+{
+  "id": 11442,
+  "name": "MOTION",
+  "slug": "motion",
+  "logo": "logos/motion.svg",
+  "models": [
+    {
+      "id": 4488,
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "id": 4489,
+      "name": "Chopper",
+      "slug": "chopper"
+    },
+    {
+      "id": 4490,
+      "name": "Ladies",
+      "slug": "ladies"
+    },
+    {
+      "id": 4491,
+      "name": "Rat",
+      "slug": "rat"
+    },
+    {
+      "id": 5779,
+      "name": "1st Model",
+      "slug": "1st-model"
+    },
+    {
+      "id": 6662,
+      "name": "Motion Trailers",
+      "slug": "motion-trailers"
+    },
+    {
+      "id": 13874,
+      "name": "Auto Motion",
+      "slug": "auto-motion"
+    },
+    {
+      "id": 29585,
+      "name": "Motion",
+      "slug": "motion"
+    },
+    {
+      "id": 35217,
+      "name": "Trike",
+      "slug": "trike"
+    }
+  ]
+}

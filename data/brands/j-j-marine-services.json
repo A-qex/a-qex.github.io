@@ -1,0 +1,13 @@
+{
+  "id": 4188,
+  "name": "J & J MARINE SERVICES",
+  "slug": "j-j-marine-services",
+  "logo": "logos/j-j-marine-services.svg",
+  "models": [
+    {
+      "id": 8946,
+      "name": "J & J Marine Services, Inc.",
+      "slug": "j-j-marine-services-inc"
+    }
+  ]
+}

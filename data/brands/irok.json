@@ -1,0 +1,13 @@
+{
+  "id": 11710,
+  "name": "IROK",
+  "slug": "irok",
+  "logo": "logos/irok.svg",
+  "models": [
+    {
+      "id": 30277,
+      "name": "Irok",
+      "slug": "irok"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5342,
+  "name": "MERIT TANK",
+  "slug": "merit-tank",
+  "logo": "logos/merit-tank.svg",
+  "models": [
+    {
+      "id": 13667,
+      "name": "Merit Tank",
+      "slug": "merit-tank"
+    }
+  ]
+}

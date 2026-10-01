@@ -1,0 +1,43 @@
+{
+  "id": 11099,
+  "name": "KODIAK",
+  "slug": "kodiak",
+  "logo": "logos/kodiak.svg",
+  "models": [
+    {
+      "id": 5400,
+      "name": "Kodiak Adventure Products",
+      "slug": "kodiak-adventure-products"
+    },
+    {
+      "id": 22299,
+      "name": "Aggressor",
+      "slug": "aggressor"
+    },
+    {
+      "id": 22300,
+      "name": "Avenger",
+      "slug": "avenger"
+    },
+    {
+      "id": 22301,
+      "name": "Enforcer",
+      "slug": "enforcer"
+    },
+    {
+      "id": 22842,
+      "name": "Kodiak Aluminum MFG., Inc.",
+      "slug": "kodiak-aluminum-mfg-inc"
+    },
+    {
+      "id": 28933,
+      "name": "Kodiak",
+      "slug": "kodiak"
+    },
+    {
+      "id": 29683,
+      "name": "Kodiak EV",
+      "slug": "kodiak-ev"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2432,
+  "name": "MIKE'S WELDING & TRAILER",
+  "slug": "mike-s-welding-trailer",
+  "logo": "logos/mike-s-welding-trailer.svg",
+  "models": [
+    {
+      "id": 6242,
+      "name": "Mike's Welding & Trailer MFG., LLC.",
+      "slug": "mike-s-welding-trailer-mfg-llc"
+    }
+  ]
+}

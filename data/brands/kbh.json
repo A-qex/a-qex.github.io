@@ -1,0 +1,13 @@
+{
+  "id": 4389,
+  "name": "KBH",
+  "slug": "kbh",
+  "logo": "logos/kbh.svg",
+  "models": [
+    {
+      "id": 9193,
+      "name": "KBH",
+      "slug": "kbh"
+    }
+  ]
+}

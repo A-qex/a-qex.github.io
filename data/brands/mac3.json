@@ -1,0 +1,13 @@
+{
+  "id": 11216,
+  "name": "MAC3",
+  "slug": "mac3",
+  "logo": "logos/mac3.svg",
+  "models": [
+    {
+      "id": 29221,
+      "name": "MAC3",
+      "slug": "mac3"
+    }
+  ]
+}

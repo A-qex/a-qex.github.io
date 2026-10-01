@@ -1,0 +1,13 @@
+{
+  "id": 9990,
+  "name": "HIGH ALTITUDE TRAILERS",
+  "slug": "high-altitude-trailers",
+  "logo": "logos/high-altitude-trailers.svg",
+  "models": [
+    {
+      "id": 25842,
+      "name": "High Altitude Trailers",
+      "slug": "high-altitude-trailers"
+    }
+  ]
+}

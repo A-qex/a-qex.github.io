@@ -1,0 +1,18 @@
+{
+  "id": 4255,
+  "name": "KUSTOM MACHINE & SHEET METAL",
+  "slug": "kustom-machine-sheet-metal",
+  "logo": "logos/kustom-machine-sheet-metal.svg",
+  "models": [
+    {
+      "id": 9038,
+      "name": "Kustom Machine & Sheet Metal, Inc.",
+      "slug": "kustom-machine-sheet-metal-inc"
+    },
+    {
+      "id": 20264,
+      "name": "Zero Turn",
+      "slug": "zero-turn"
+    }
+  ]
+}

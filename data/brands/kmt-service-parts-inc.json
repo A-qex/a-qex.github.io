@@ -1,0 +1,13 @@
+{
+  "id": 8287,
+  "name": "KMT SERVICE PARTS INC",
+  "slug": "kmt-service-parts-inc",
+  "logo": "logos/kmt-service-parts-inc.svg",
+  "models": [
+    {
+      "id": 22053,
+      "name": "K Series",
+      "slug": "k-series"
+    }
+  ]
+}

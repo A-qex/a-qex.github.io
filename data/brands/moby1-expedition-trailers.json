@@ -1,0 +1,13 @@
+{
+  "id": 2611,
+  "name": "MOBY1 EXPEDITION TRAILERS",
+  "slug": "moby1-expedition-trailers",
+  "logo": "logos/moby1-expedition-trailers.svg",
+  "models": [
+    {
+      "id": 6584,
+      "name": "Moby1 Expedition Trailers LLC",
+      "slug": "moby1-expedition-trailers-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10411,
+  "name": "MUSARRO",
+  "slug": "musarro",
+  "logo": "logos/musarro.svg",
+  "models": [
+    {
+      "id": 27473,
+      "name": "Musarro",
+      "slug": "musarro"
+    }
+  ]
+}

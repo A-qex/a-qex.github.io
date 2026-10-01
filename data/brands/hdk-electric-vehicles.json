@@ -1,0 +1,18 @@
+{
+  "id": 10669,
+  "name": "HDK ELECTRIC VEHICLES",
+  "slug": "hdk-electric-vehicles",
+  "logo": "logos/hdk-electric-vehicles.svg",
+  "models": [
+    {
+      "id": 28054,
+      "name": "Light Duty",
+      "slug": "light-duty"
+    },
+    {
+      "id": 32015,
+      "name": "HDK EV",
+      "slug": "hdk-ev"
+    }
+  ]
+}

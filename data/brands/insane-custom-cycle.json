@@ -1,0 +1,13 @@
+{
+  "id": 8361,
+  "name": "INSANE CUSTOM CYCLE",
+  "slug": "insane-custom-cycle",
+  "logo": "logos/insane-custom-cycle.svg",
+  "models": [
+    {
+      "id": 22206,
+      "name": "Insane Custom Cycle",
+      "slug": "insane-custom-cycle"
+    }
+  ]
+}

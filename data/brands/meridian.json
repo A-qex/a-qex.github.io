@@ -1,0 +1,33 @@
+{
+  "id": 12914,
+  "name": "MERIDIAN",
+  "slug": "meridian",
+  "logo": "logos/meridian.svg",
+  "models": [
+    {
+      "id": 27197,
+      "name": "2 Seater",
+      "slug": "2-seater"
+    },
+    {
+      "id": 27198,
+      "name": "4 Seater",
+      "slug": "4-seater"
+    },
+    {
+      "id": 27201,
+      "name": "Mini Truck",
+      "slug": "mini-truck"
+    },
+    {
+      "id": 27203,
+      "name": "Streach 2 seater",
+      "slug": "streach-2-seater"
+    },
+    {
+      "id": 33957,
+      "name": "Meridian",
+      "slug": "meridian"
+    }
+  ]
+}

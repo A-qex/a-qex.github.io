@@ -1,0 +1,13 @@
+{
+  "id": 996,
+  "name": "FEARLESS CHOPPERS",
+  "slug": "fearless-choppers",
+  "logo": "logos/fearless-choppers.svg",
+  "models": [
+    {
+      "id": 4225,
+      "name": "Fearless Choppers",
+      "slug": "fearless-choppers"
+    }
+  ]
+}

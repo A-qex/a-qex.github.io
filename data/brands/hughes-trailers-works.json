@@ -1,0 +1,13 @@
+{
+  "id": 5601,
+  "name": "HUGHES TRAILERS WORKS",
+  "slug": "hughes-trailers-works",
+  "logo": "logos/hughes-trailers-works.svg",
+  "models": [
+    {
+      "id": 14517,
+      "name": "Hughes Trailers Works",
+      "slug": "hughes-trailers-works"
+    }
+  ]
+}

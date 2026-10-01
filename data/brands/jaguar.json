@@ -1,0 +1,98 @@
+{
+  "id": 442,
+  "name": "JAGUAR",
+  "slug": "jaguar",
+  "logo": "logos/jaguar.svg",
+  "models": [
+    {
+      "id": 2242,
+      "name": "XJ",
+      "slug": "xj"
+    },
+    {
+      "id": 2285,
+      "name": "XF",
+      "slug": "xf"
+    },
+    {
+      "id": 2286,
+      "name": "XK",
+      "slug": "xk"
+    },
+    {
+      "id": 2313,
+      "name": "X-Type",
+      "slug": "x-type"
+    },
+    {
+      "id": 2314,
+      "name": "S-Type",
+      "slug": "s-type"
+    },
+    {
+      "id": 2375,
+      "name": "F-TYPE",
+      "slug": "f-type"
+    },
+    {
+      "id": 6437,
+      "name": "Vanden Plas",
+      "slug": "vanden-plas"
+    },
+    {
+      "id": 9339,
+      "name": "XK8",
+      "slug": "xk8"
+    },
+    {
+      "id": 9340,
+      "name": "XJR",
+      "slug": "xjr"
+    },
+    {
+      "id": 11440,
+      "name": "XE",
+      "slug": "xe"
+    },
+    {
+      "id": 11441,
+      "name": "F-PACE",
+      "slug": "f-pace"
+    },
+    {
+      "id": 13578,
+      "name": "XJ8",
+      "slug": "xj8"
+    },
+    {
+      "id": 14145,
+      "name": "XJ6",
+      "slug": "xj6"
+    },
+    {
+      "id": 14615,
+      "name": "XJS",
+      "slug": "xjs"
+    },
+    {
+      "id": 22434,
+      "name": "E-PACE",
+      "slug": "e-pace"
+    },
+    {
+      "id": 24904,
+      "name": "I-PACE",
+      "slug": "i-pace"
+    },
+    {
+      "id": 25776,
+      "name": "XJ12",
+      "slug": "xj12"
+    },
+    {
+      "id": 36994,
+      "name": "Black Jaguar",
+      "slug": "black-jaguar"
+    }
+  ]
+}

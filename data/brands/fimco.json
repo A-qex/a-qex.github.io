@@ -1,0 +1,13 @@
+{
+  "id": 1012,
+  "name": "FIMCO",
+  "slug": "fimco",
+  "logo": "logos/fimco.svg",
+  "models": [
+    {
+      "id": 4242,
+      "name": "FIMCO",
+      "slug": "fimco"
+    }
+  ]
+}

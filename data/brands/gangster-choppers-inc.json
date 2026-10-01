@@ -1,0 +1,13 @@
+{
+  "id": 1059,
+  "name": "GANGSTER CHOPPERS INC",
+  "slug": "gangster-choppers-inc",
+  "logo": "logos/gangster-choppers-inc.svg",
+  "models": [
+    {
+      "id": 4725,
+      "name": "Gangster Choppers Inc",
+      "slug": "gangster-choppers-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1225,
+  "name": "FRIESEN WELDING",
+  "slug": "friesen-welding",
+  "logo": "logos/friesen-welding.svg",
+  "models": [
+    {
+      "id": 4544,
+      "name": "Friesen Welding",
+      "slug": "friesen-welding"
+    }
+  ]
+}

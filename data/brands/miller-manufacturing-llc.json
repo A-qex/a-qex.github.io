@@ -1,0 +1,13 @@
+{
+  "id": 8546,
+  "name": "MILLER MANUFACTURING, LLC",
+  "slug": "miller-manufacturing-llc",
+  "logo": "logos/miller-manufacturing-llc.svg",
+  "models": [
+    {
+      "id": 22507,
+      "name": "Miller Manufacturing, LLC",
+      "slug": "miller-manufacturing-llc"
+    }
+  ]
+}

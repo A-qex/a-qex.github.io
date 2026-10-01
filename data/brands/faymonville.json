@@ -1,0 +1,13 @@
+{
+  "id": 13639,
+  "name": "FAYMONVILLE",
+  "slug": "faymonville",
+  "logo": "logos/faymonville.svg",
+  "models": [
+    {
+      "id": 36396,
+      "name": "Faymonville",
+      "slug": "faymonville"
+    }
+  ]
+}

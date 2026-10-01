@@ -1,0 +1,13 @@
+{
+  "id": 7919,
+  "name": "HEMCO",
+  "slug": "hemco",
+  "logo": "logos/hemco.svg",
+  "models": [
+    {
+      "id": 21188,
+      "name": "Hemco Trailer",
+      "slug": "hemco-trailer"
+    }
+  ]
+}

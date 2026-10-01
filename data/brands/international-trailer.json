@@ -1,0 +1,13 @@
+{
+  "id": 5739,
+  "name": "INTERNATIONAL TRAILER",
+  "slug": "international-trailer",
+  "logo": "logos/international-trailer.svg",
+  "models": [
+    {
+      "id": 14984,
+      "name": "International Trailer",
+      "slug": "international-trailer"
+    }
+  ]
+}

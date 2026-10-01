@@ -1,0 +1,13 @@
+{
+  "id": 2199,
+  "name": "LUCKY MFG",
+  "slug": "lucky-mfg",
+  "logo": "logos/lucky-mfg.svg",
+  "models": [
+    {
+      "id": 5986,
+      "name": "Lucky MFG",
+      "slug": "lucky-mfg"
+    }
+  ]
+}

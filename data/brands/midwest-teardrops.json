@@ -1,0 +1,13 @@
+{
+  "id": 9471,
+  "name": "MIDWEST TEARDROPS",
+  "slug": "midwest-teardrops",
+  "logo": "logos/midwest-teardrops.svg",
+  "models": [
+    {
+      "id": 23734,
+      "name": "Midwest Teardrops",
+      "slug": "midwest-teardrops"
+    }
+  ]
+}

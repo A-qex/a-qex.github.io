@@ -1,0 +1,13 @@
+{
+  "id": 1982,
+  "name": "LIGHT ENGINEERING",
+  "slug": "light-engineering",
+  "logo": "logos/light-engineering.svg",
+  "models": [
+    {
+      "id": 5533,
+      "name": "Light Engineering",
+      "slug": "light-engineering"
+    }
+  ]
+}

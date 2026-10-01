@@ -1,0 +1,13 @@
+{
+  "id": 13538,
+  "name": "LYFORD OVERLAND",
+  "slug": "lyford-overland",
+  "logo": "logos/lyford-overland.svg",
+  "models": [
+    {
+      "id": 36061,
+      "name": "Lyford Overland",
+      "slug": "lyford-overland"
+    }
+  ]
+}

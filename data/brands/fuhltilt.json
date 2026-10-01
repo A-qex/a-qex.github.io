@@ -1,0 +1,13 @@
+{
+  "id": 13963,
+  "name": "FUHLTILT",
+  "slug": "fuhltilt",
+  "logo": "logos/fuhltilt.svg",
+  "models": [
+    {
+      "id": 37401,
+      "name": "Fuhltilt",
+      "slug": "fuhltilt"
+    }
+  ]
+}

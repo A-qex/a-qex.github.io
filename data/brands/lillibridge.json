@@ -1,0 +1,13 @@
+{
+  "id": 12010,
+  "name": "LILLIBRIDGE",
+  "slug": "lillibridge",
+  "logo": "logos/lillibridge.svg",
+  "models": [
+    {
+      "id": 31123,
+      "name": "LILLIBRIDGE",
+      "slug": "lillibridge"
+    }
+  ]
+}

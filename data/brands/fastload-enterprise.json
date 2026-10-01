@@ -1,0 +1,13 @@
+{
+  "id": 4085,
+  "name": "FASTLOAD ENTERPRISE",
+  "slug": "fastload-enterprise",
+  "logo": "logos/fastload-enterprise.svg",
+  "models": [
+    {
+      "id": 8783,
+      "name": "Fastload Enterprise, Inc.",
+      "slug": "fastload-enterprise-inc"
+    }
+  ]
+}

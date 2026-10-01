@@ -1,0 +1,253 @@
+{
+  "id": 4843,
+  "name": "MOONRA",
+  "slug": "moonra",
+  "logo": "logos/moonra.svg",
+  "models": [
+    {
+      "id": 10855,
+      "name": "EB02",
+      "slug": "eb02"
+    },
+    {
+      "id": 10856,
+      "name": "EM48",
+      "slug": "em48"
+    },
+    {
+      "id": 10857,
+      "name": "EM37",
+      "slug": "em37"
+    },
+    {
+      "id": 10858,
+      "name": "EM39",
+      "slug": "em39"
+    },
+    {
+      "id": 10859,
+      "name": "EM44",
+      "slug": "em44"
+    },
+    {
+      "id": 10860,
+      "name": "EM36",
+      "slug": "em36"
+    },
+    {
+      "id": 10861,
+      "name": "EM04",
+      "slug": "em04"
+    },
+    {
+      "id": 10862,
+      "name": "EM51",
+      "slug": "em51"
+    },
+    {
+      "id": 10863,
+      "name": "EM55",
+      "slug": "em55"
+    },
+    {
+      "id": 10864,
+      "name": "EM56",
+      "slug": "em56"
+    },
+    {
+      "id": 10865,
+      "name": "EM54",
+      "slug": "em54"
+    },
+    {
+      "id": 10866,
+      "name": "EM17",
+      "slug": "em17"
+    },
+    {
+      "id": 10867,
+      "name": "EM01",
+      "slug": "em01"
+    },
+    {
+      "id": 10868,
+      "name": "EM50",
+      "slug": "em50"
+    },
+    {
+      "id": 10869,
+      "name": "EM53",
+      "slug": "em53"
+    },
+    {
+      "id": 10870,
+      "name": "EM59",
+      "slug": "em59"
+    },
+    {
+      "id": 10871,
+      "name": "EM45",
+      "slug": "em45"
+    },
+    {
+      "id": 10872,
+      "name": "NGY-1",
+      "slug": "ngy-1"
+    },
+    {
+      "id": 10873,
+      "name": "EM05",
+      "slug": "em05"
+    },
+    {
+      "id": 10874,
+      "name": "NC12",
+      "slug": "nc12"
+    },
+    {
+      "id": 10875,
+      "name": "EM06",
+      "slug": "em06"
+    },
+    {
+      "id": 10876,
+      "name": "FB",
+      "slug": "fb"
+    },
+    {
+      "id": 10878,
+      "name": "LS",
+      "slug": "ls"
+    },
+    {
+      "id": 10879,
+      "name": "EM31",
+      "slug": "em31"
+    },
+    {
+      "id": 10880,
+      "name": "SMZY",
+      "slug": "smzy"
+    },
+    {
+      "id": 10881,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 10882,
+      "name": "DLY",
+      "slug": "dly"
+    },
+    {
+      "id": 10883,
+      "name": "SD",
+      "slug": "sd"
+    },
+    {
+      "id": 10884,
+      "name": "XDGW",
+      "slug": "xdgw"
+    },
+    {
+      "id": 10885,
+      "name": "EM07",
+      "slug": "em07"
+    },
+    {
+      "id": 10888,
+      "name": "BQ",
+      "slug": "bq"
+    },
+    {
+      "id": 10892,
+      "name": "GS3000",
+      "slug": "gs3000"
+    },
+    {
+      "id": 19415,
+      "name": "HAWK A",
+      "slug": "hawk-a"
+    },
+    {
+      "id": 19416,
+      "name": "HAWK B",
+      "slug": "hawk-b"
+    },
+    {
+      "id": 19418,
+      "name": "GRACE",
+      "slug": "grace"
+    },
+    {
+      "id": 19419,
+      "name": "XJZS",
+      "slug": "xjzs"
+    },
+    {
+      "id": 19421,
+      "name": "LION",
+      "slug": "lion"
+    },
+    {
+      "id": 19423,
+      "name": "D01",
+      "slug": "d01"
+    },
+    {
+      "id": 19426,
+      "name": "C6",
+      "slug": "c6"
+    },
+    {
+      "id": 19427,
+      "name": "V5",
+      "slug": "v5"
+    },
+    {
+      "id": 19429,
+      "name": "DPX",
+      "slug": "dpx"
+    },
+    {
+      "id": 19430,
+      "name": "CRYSTAL",
+      "slug": "crystal"
+    },
+    {
+      "id": 19431,
+      "name": "JAN11",
+      "slug": "jan11"
+    },
+    {
+      "id": 19432,
+      "name": "LMJR",
+      "slug": "lmjr"
+    },
+    {
+      "id": 19433,
+      "name": "T9",
+      "slug": "t9"
+    },
+    {
+      "id": 19434,
+      "name": "HB",
+      "slug": "hb"
+    },
+    {
+      "id": 19435,
+      "name": "GRACE-G",
+      "slug": "grace-g"
+    },
+    {
+      "id": 25648,
+      "name": "HAWK",
+      "slug": "hawk"
+    },
+    {
+      "id": 25649,
+      "name": "CAGOO",
+      "slug": "cagoo"
+    }
+  ]
+}

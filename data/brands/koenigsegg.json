@@ -1,0 +1,38 @@
+{
+  "id": 1896,
+  "name": "KOENIGSEGG",
+  "slug": "koenigsegg",
+  "logo": "logos/koenigsegg.svg",
+  "models": [
+    {
+      "id": 5427,
+      "name": "Koenigsegg Automotive",
+      "slug": "koenigsegg-automotive"
+    },
+    {
+      "id": 13791,
+      "name": "One:1",
+      "slug": "one-1"
+    },
+    {
+      "id": 13792,
+      "name": "Agera",
+      "slug": "agera"
+    },
+    {
+      "id": 13793,
+      "name": "Regera",
+      "slug": "regera"
+    },
+    {
+      "id": 35683,
+      "name": "Jesko",
+      "slug": "jesko"
+    },
+    {
+      "id": 35684,
+      "name": "CC850",
+      "slug": "cc850"
+    }
+  ]
+}

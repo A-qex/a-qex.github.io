@@ -1,0 +1,13 @@
+{
+  "id": 5035,
+  "name": "INTERNATIONAL TRANSIT SYSTEM",
+  "slug": "international-transit-system",
+  "logo": "logos/international-transit-system.svg",
+  "models": [
+    {
+      "id": 12377,
+      "name": "Tourstar",
+      "slug": "tourstar"
+    }
+  ]
+}

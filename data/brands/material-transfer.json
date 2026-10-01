@@ -1,0 +1,13 @@
+{
+  "id": 9636,
+  "name": "MATERIAL TRANSFER",
+  "slug": "material-transfer",
+  "logo": "logos/material-transfer.svg",
+  "models": [
+    {
+      "id": 24205,
+      "name": "Material Transfer",
+      "slug": "material-transfer"
+    }
+  ]
+}

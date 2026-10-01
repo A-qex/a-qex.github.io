@@ -1,0 +1,13 @@
+{
+  "id": 1928,
+  "name": "KRAFT CUSTOM CYCLES",
+  "slug": "kraft-custom-cycles",
+  "logo": "logos/kraft-custom-cycles.svg",
+  "models": [
+    {
+      "id": 5460,
+      "name": "Kraft Custom Cycles",
+      "slug": "kraft-custom-cycles"
+    }
+  ]
+}

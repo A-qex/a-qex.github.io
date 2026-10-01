@@ -1,0 +1,28 @@
+{
+  "id": 4961,
+  "name": "MOTO1",
+  "slug": "moto1",
+  "logo": "logos/moto1.svg",
+  "models": [
+    {
+      "id": 12118,
+      "name": "DBX",
+      "slug": "dbx"
+    },
+    {
+      "id": 12119,
+      "name": "Tesi 3D",
+      "slug": "tesi-3d"
+    },
+    {
+      "id": 12120,
+      "name": "984",
+      "slug": "984"
+    },
+    {
+      "id": 24890,
+      "name": "MOTO1",
+      "slug": "moto1"
+    }
+  ]
+}

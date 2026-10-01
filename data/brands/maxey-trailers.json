@@ -1,0 +1,18 @@
+{
+  "id": 4264,
+  "name": "MAXEY TRAILERS",
+  "slug": "maxey-trailers",
+  "logo": "logos/maxey-trailers.svg",
+  "models": [
+    {
+      "id": 9046,
+      "name": "Maxey Trailers",
+      "slug": "maxey-trailers"
+    },
+    {
+      "id": 22643,
+      "name": "Maxey Trailers MFG",
+      "slug": "maxey-trailers-mfg"
+    }
+  ]
+}

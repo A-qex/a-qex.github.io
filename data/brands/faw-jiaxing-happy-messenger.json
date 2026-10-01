@@ -1,0 +1,13 @@
+{
+  "id": 992,
+  "name": "FAW JIAXING HAPPY MESSENGER",
+  "slug": "faw-jiaxing-happy-messenger",
+  "logo": "logos/faw-jiaxing-happy-messenger.svg",
+  "models": [
+    {
+      "id": 4214,
+      "name": "Faw Jianxing Happy Messenger",
+      "slug": "faw-jianxing-happy-messenger"
+    }
+  ]
+}

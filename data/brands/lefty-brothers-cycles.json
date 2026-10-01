@@ -1,0 +1,13 @@
+{
+  "id": 2378,
+  "name": "LEFTY BROTHERS CYCLES",
+  "slug": "lefty-brothers-cycles",
+  "logo": "logos/lefty-brothers-cycles.svg",
+  "models": [
+    {
+      "id": 6155,
+      "name": "Lefty Brothers Cycles",
+      "slug": "lefty-brothers-cycles"
+    }
+  ]
+}

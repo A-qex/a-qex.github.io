@@ -1,0 +1,13 @@
+{
+  "id": 5574,
+  "name": "MOTO8IGHT",
+  "slug": "moto8ight",
+  "logo": "logos/moto8ight.svg",
+  "models": [
+    {
+      "id": 14401,
+      "name": "Roller Kit",
+      "slug": "roller-kit"
+    }
+  ]
+}

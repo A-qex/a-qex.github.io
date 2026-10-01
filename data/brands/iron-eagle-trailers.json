@@ -1,0 +1,13 @@
+{
+  "id": 4184,
+  "name": "IRON EAGLE TRAILERS",
+  "slug": "iron-eagle-trailers",
+  "logo": "logos/iron-eagle-trailers.svg",
+  "models": [
+    {
+      "id": 8942,
+      "name": "Iron Eagle Trailers, Inc.",
+      "slug": "iron-eagle-trailers-inc"
+    }
+  ]
+}

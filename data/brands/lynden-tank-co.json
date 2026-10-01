@@ -1,0 +1,13 @@
+{
+  "id": 9336,
+  "name": "LYNDEN TANK CO",
+  "slug": "lynden-tank-co",
+  "logo": "logos/lynden-tank-co.svg",
+  "models": [
+    {
+      "id": 23572,
+      "name": "Lynden Tank Co",
+      "slug": "lynden-tank-co"
+    }
+  ]
+}

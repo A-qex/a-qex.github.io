@@ -1,0 +1,13 @@
+{
+  "id": 2384,
+  "name": "LEGACY RV",
+  "slug": "legacy-rv",
+  "logo": "logos/legacy-rv.svg",
+  "models": [
+    {
+      "id": 6163,
+      "name": "Legacy RV",
+      "slug": "legacy-rv"
+    }
+  ]
+}

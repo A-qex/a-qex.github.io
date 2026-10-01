@@ -1,0 +1,33 @@
+{
+  "id": 5415,
+  "name": "HAWK TRAILERS",
+  "slug": "hawk-trailers",
+  "logo": "logos/hawk-trailers.svg",
+  "models": [
+    {
+      "id": 5796,
+      "name": "C-Hawk Trailers",
+      "slug": "c-hawk-trailers"
+    },
+    {
+      "id": 8555,
+      "name": "Black Hawk Trailers",
+      "slug": "black-hawk-trailers"
+    },
+    {
+      "id": 13982,
+      "name": "Hawk",
+      "slug": "hawk"
+    },
+    {
+      "id": 19579,
+      "name": "TOMAHAWK TRAILERS INC",
+      "slug": "tomahawk-trailers-inc"
+    },
+    {
+      "id": 34331,
+      "name": "TOMAHAWK TRAILERS",
+      "slug": "tomahawk-trailers"
+    }
+  ]
+}

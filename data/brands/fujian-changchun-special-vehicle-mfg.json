@@ -1,0 +1,13 @@
+{
+  "id": 977,
+  "name": "FUJIAN CHANGCHUN (SPECIAL VEHICLE MFG)",
+  "slug": "fujian-changchun-special-vehicle-mfg",
+  "logo": "logos/fujian-changchun-special-vehicle-mfg.svg",
+  "models": [
+    {
+      "id": 4187,
+      "name": "Fujian Changchun (Special Vehicle Mfg)",
+      "slug": "fujian-changchun-special-vehicle-mfg"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1817,
+  "name": "GEMINI AUTO LIFTS",
+  "slug": "gemini-auto-lifts",
+  "logo": "logos/gemini-auto-lifts.svg",
+  "models": [
+    {
+      "id": 5301,
+      "name": "Mobile Frac Storage Tank",
+      "slug": "mobile-frac-storage-tank"
+    }
+  ]
+}

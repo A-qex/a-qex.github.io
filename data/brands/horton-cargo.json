@@ -1,0 +1,13 @@
+{
+  "id": 10560,
+  "name": "HORTON CARGO",
+  "slug": "horton-cargo",
+  "logo": "logos/horton-cargo.svg",
+  "models": [
+    {
+      "id": 27749,
+      "name": "HORTON CARGO",
+      "slug": "horton-cargo"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 2636,
+  "name": "LONGJIA",
+  "slug": "longjia",
+  "logo": "logos/longjia.svg",
+  "models": [
+    {
+      "id": 6479,
+      "name": "Ningbo Longjia Motorcycle",
+      "slug": "ningbo-longjia-motorcycle"
+    },
+    {
+      "id": 11898,
+      "name": "Buccaneer",
+      "slug": "buccaneer"
+    },
+    {
+      "id": 19259,
+      "name": "CLASSIC (Buccaneer from SSR Motorsports)",
+      "slug": "classic-buccaneer-from-ssr-motorsports"
+    },
+    {
+      "id": 19260,
+      "name": "CAFE (Buccaneer from SSR Motorsports)",
+      "slug": "cafe-buccaneer-from-ssr-motorsports"
+    },
+    {
+      "id": 19261,
+      "name": "Buccaneer (Longjia)",
+      "slug": "buccaneer-longjia"
+    },
+    {
+      "id": 33011,
+      "name": "Formula",
+      "slug": "formula"
+    },
+    {
+      "id": 33025,
+      "name": "V-Bob",
+      "slug": "v-bob"
+    },
+    {
+      "id": 33031,
+      "name": "Sixties",
+      "slug": "sixties"
+    },
+    {
+      "id": 33037,
+      "name": "Vieste (VMaxie)",
+      "slug": "vieste-vmaxie"
+    },
+    {
+      "id": 33043,
+      "name": "Vieste XDV",
+      "slug": "vieste-xdv"
+    }
+  ]
+}

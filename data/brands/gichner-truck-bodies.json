@@ -1,0 +1,13 @@
+{
+  "id": 2872,
+  "name": "GICHNER TRUCK BODIES",
+  "slug": "gichner-truck-bodies",
+  "logo": "logos/gichner-truck-bodies.svg",
+  "models": [
+    {
+      "id": 6817,
+      "name": "Gichner Truck Bodies",
+      "slug": "gichner-truck-bodies"
+    }
+  ]
+}

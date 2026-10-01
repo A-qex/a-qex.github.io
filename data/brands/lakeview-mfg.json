@@ -1,0 +1,13 @@
+{
+  "id": 7589,
+  "name": "LAKEVIEW MFG",
+  "slug": "lakeview-mfg",
+  "logo": "logos/lakeview-mfg.svg",
+  "models": [
+    {
+      "id": 20530,
+      "name": "Lakeview Mfg Trailer",
+      "slug": "lakeview-mfg-trailer"
+    }
+  ]
+}

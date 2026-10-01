@@ -1,0 +1,13 @@
+{
+  "id": 13649,
+  "name": "GEMILANG",
+  "slug": "gemilang",
+  "logo": "logos/gemilang.svg",
+  "models": [
+    {
+      "id": 36436,
+      "name": "EVC",
+      "slug": "evc"
+    }
+  ]
+}

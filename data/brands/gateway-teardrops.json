@@ -1,0 +1,13 @@
+{
+  "id": 4850,
+  "name": "GATEWAY TEARDROPS",
+  "slug": "gateway-teardrops",
+  "logo": "logos/gateway-teardrops.svg",
+  "models": [
+    {
+      "id": 10964,
+      "name": "Gateway Teardrops",
+      "slug": "gateway-teardrops"
+    }
+  ]
+}

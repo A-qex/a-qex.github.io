@@ -1,0 +1,13 @@
+{
+  "id": 9688,
+  "name": "IKA TRAILERS",
+  "slug": "ika-trailers",
+  "logo": "logos/ika-trailers.svg",
+  "models": [
+    {
+      "id": 24724,
+      "name": "IKA TRAILERS",
+      "slug": "ika-trailers"
+    }
+  ]
+}

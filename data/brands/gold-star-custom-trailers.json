@@ -1,0 +1,13 @@
+{
+  "id": 2871,
+  "name": "GOLD STAR CUSTOM TRAILERS",
+  "slug": "gold-star-custom-trailers",
+  "logo": "logos/gold-star-custom-trailers.svg",
+  "models": [
+    {
+      "id": 6815,
+      "name": "Gold Star Custom Trailers",
+      "slug": "gold-star-custom-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12791,
+  "name": "HILLCREST TRAILERS",
+  "slug": "hillcrest-trailers",
+  "logo": "logos/hillcrest-trailers.svg",
+  "models": [
+    {
+      "id": 33667,
+      "name": "Hillcrest Trailers",
+      "slug": "hillcrest-trailers"
+    }
+  ]
+}

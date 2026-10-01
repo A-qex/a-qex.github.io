@@ -1,0 +1,83 @@
+{
+  "id": 5083,
+  "name": "GENESIS",
+  "slug": "genesis",
+  "logo": "logos/genesis.svg",
+  "models": [
+    {
+      "id": 12579,
+      "name": "G80",
+      "slug": "g80"
+    },
+    {
+      "id": 12580,
+      "name": "G90",
+      "slug": "g90"
+    },
+    {
+      "id": 18326,
+      "name": "Genesis Supreme",
+      "slug": "genesis-supreme"
+    },
+    {
+      "id": 18327,
+      "name": "Envy",
+      "slug": "envy"
+    },
+    {
+      "id": 18328,
+      "name": "Vortex",
+      "slug": "vortex"
+    },
+    {
+      "id": 18329,
+      "name": "Supreme",
+      "slug": "supreme"
+    },
+    {
+      "id": 18330,
+      "name": "Genesis",
+      "slug": "genesis"
+    },
+    {
+      "id": 18331,
+      "name": "Tahoe",
+      "slug": "tahoe"
+    },
+    {
+      "id": 22523,
+      "name": "Genesis Trailers Inc.",
+      "slug": "genesis-trailers-inc"
+    },
+    {
+      "id": 23521,
+      "name": "G70",
+      "slug": "g70"
+    },
+    {
+      "id": 27424,
+      "name": "GV80",
+      "slug": "gv80"
+    },
+    {
+      "id": 28061,
+      "name": "Genesis",
+      "slug": "genesis"
+    },
+    {
+      "id": 28463,
+      "name": "GV70",
+      "slug": "gv70"
+    },
+    {
+      "id": 29588,
+      "name": "GV60",
+      "slug": "gv60"
+    },
+    {
+      "id": 37966,
+      "name": "GV60 Magma",
+      "slug": "gv60-magma"
+    }
+  ]
+}

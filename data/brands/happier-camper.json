@@ -1,0 +1,13 @@
+{
+  "id": 9710,
+  "name": "HAPPIER CAMPER",
+  "slug": "happier-camper",
+  "logo": "logos/happier-camper.svg",
+  "models": [
+    {
+      "id": 24864,
+      "name": "Happier Camper",
+      "slug": "happier-camper"
+    }
+  ]
+}

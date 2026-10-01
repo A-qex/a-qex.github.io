@@ -1,0 +1,13 @@
+{
+  "id": 7568,
+  "name": "HAMILTON TRAILERS",
+  "slug": "hamilton-trailers",
+  "logo": "logos/hamilton-trailers.svg",
+  "models": [
+    {
+      "id": 20496,
+      "name": "Hamilton Trailers",
+      "slug": "hamilton-trailers"
+    }
+  ]
+}

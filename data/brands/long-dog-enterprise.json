@@ -1,0 +1,13 @@
+{
+  "id": 2151,
+  "name": "LONG DOG ENTERPRISE",
+  "slug": "long-dog-enterprise",
+  "logo": "logos/long-dog-enterprise.svg",
+  "models": [
+    {
+      "id": 5925,
+      "name": "Long Dog Enterprise",
+      "slug": "long-dog-enterprise"
+    }
+  ]
+}

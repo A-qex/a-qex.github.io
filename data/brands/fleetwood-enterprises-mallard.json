@@ -1,0 +1,13 @@
+{
+  "id": 5646,
+  "name": "FLEETWOOD ENTERPRISES (MALLARD)",
+  "slug": "fleetwood-enterprises-mallard",
+  "logo": "logos/fleetwood-enterprises-mallard.svg",
+  "models": [
+    {
+      "id": 24475,
+      "name": "Fleetwood Enterprises, Inc. (Mallard)",
+      "slug": "fleetwood-enterprises-inc-mallard"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 11098,
+  "name": "IMPACT",
+  "slug": "impact",
+  "logo": "logos/impact.svg",
+  "models": [
+    {
+      "id": 5717,
+      "name": "Impact Hydraulic",
+      "slug": "impact-hydraulic"
+    },
+    {
+      "id": 22887,
+      "name": "3&1 Enterprises, LLC dba Impact Trailers",
+      "slug": "3-1-enterprises-llc-dba-impact-trailers"
+    },
+    {
+      "id": 28932,
+      "name": "Impact",
+      "slug": "impact"
+    },
+    {
+      "id": 30034,
+      "name": "Impact Trailers",
+      "slug": "impact-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2198,
+  "name": "HARRIS CUSTOM CYCLES",
+  "slug": "harris-custom-cycles",
+  "logo": "logos/harris-custom-cycles.svg",
+  "models": [
+    {
+      "id": 5985,
+      "name": "Harris Custom Cycles",
+      "slug": "harris-custom-cycles"
+    }
+  ]
+}

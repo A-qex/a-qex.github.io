@@ -1,0 +1,13 @@
+{
+  "id": 13163,
+  "name": "MERTZ INTEGRATION",
+  "slug": "mertz-integration",
+  "logo": "logos/mertz-integration.svg",
+  "models": [
+    {
+      "id": 34879,
+      "name": "MERTZ INTEGRATION",
+      "slug": "mertz-integration"
+    }
+  ]
+}

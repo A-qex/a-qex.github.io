@@ -1,0 +1,13 @@
+{
+  "id": 8677,
+  "name": "MAJESTIK TRAILERS",
+  "slug": "majestik-trailers",
+  "logo": "logos/majestik-trailers.svg",
+  "models": [
+    {
+      "id": 22736,
+      "name": "Majestik Trailers",
+      "slug": "majestik-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10270,
+  "name": "FOWLER WELDING AND REPAIR",
+  "slug": "fowler-welding-and-repair",
+  "logo": "logos/fowler-welding-and-repair.svg",
+  "models": [
+    {
+      "id": 27079,
+      "name": "Fowler Welding and Repair",
+      "slug": "fowler-welding-and-repair"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1688,
+  "name": "HOWELL PRECISION MACHINE & ENGINEERING",
+  "slug": "howell-precision-machine-engineering",
+  "logo": "logos/howell-precision-machine-engineering.svg",
+  "models": [
+    {
+      "id": 5704,
+      "name": "Howell Precision Machine & Engineering",
+      "slug": "howell-precision-machine-engineering"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7901,
+  "name": "MARCI'S DIESEL SERVICE INC",
+  "slug": "marci-s-diesel-service-inc",
+  "logo": "logos/marci-s-diesel-service-inc.svg",
+  "models": [
+    {
+      "id": 21160,
+      "name": "Marci's Diesel Service Inc",
+      "slug": "marci-s-diesel-service-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2261,
+  "name": "M W BOURNE COMPANY",
+  "slug": "m-w-bourne-company",
+  "logo": "logos/m-w-bourne-company.svg",
+  "models": [
+    {
+      "id": 6059,
+      "name": "M W Bourne Company",
+      "slug": "m-w-bourne-company"
+    }
+  ]
+}

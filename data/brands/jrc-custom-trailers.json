@@ -1,0 +1,13 @@
+{
+  "id": 1962,
+  "name": "JRC CUSTOM TRAILERS",
+  "slug": "jrc-custom-trailers",
+  "logo": "logos/jrc-custom-trailers.svg",
+  "models": [
+    {
+      "id": 5508,
+      "name": "JRC Custom Fabrication, Inc.",
+      "slug": "jrc-custom-fabrication-inc"
+    }
+  ]
+}

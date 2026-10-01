@@ -1,0 +1,13 @@
+{
+  "id": 1029,
+  "name": "FIRST FUELING SYSTEMS",
+  "slug": "first-fueling-systems",
+  "logo": "logos/first-fueling-systems.svg",
+  "models": [
+    {
+      "id": 4272,
+      "name": "First Fueling Systems",
+      "slug": "first-fueling-systems"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 2099,
+  "name": "K-JACK MOTORS",
+  "slug": "k-jack-motors",
+  "logo": "logos/k-jack-motors.svg",
+  "models": [
+    {
+      "id": 11368,
+      "name": "Highlander",
+      "slug": "highlander"
+    },
+    {
+      "id": 11369,
+      "name": "Roadking",
+      "slug": "roadking"
+    },
+    {
+      "id": 11370,
+      "name": "Eagle",
+      "slug": "eagle"
+    }
+  ]
+}

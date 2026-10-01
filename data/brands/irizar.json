@@ -1,0 +1,13 @@
+{
+  "id": 10370,
+  "name": "IRIZAR",
+  "slug": "irizar",
+  "logo": "logos/irizar.svg",
+  "models": [
+    {
+      "id": 27392,
+      "name": "Gamma",
+      "slug": "gamma"
+    }
+  ]
+}

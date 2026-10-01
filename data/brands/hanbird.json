@@ -1,0 +1,23 @@
+{
+  "id": 10966,
+  "name": "HANBIRD",
+  "slug": "hanbird",
+  "logo": "logos/hanbird.svg",
+  "models": [
+    {
+      "id": 28698,
+      "name": "ES",
+      "slug": "es"
+    },
+    {
+      "id": 28699,
+      "name": "EM",
+      "slug": "em"
+    },
+    {
+      "id": 28700,
+      "name": "EB",
+      "slug": "eb"
+    }
+  ]
+}

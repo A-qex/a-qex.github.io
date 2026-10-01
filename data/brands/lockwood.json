@@ -1,0 +1,13 @@
+{
+  "id": 4944,
+  "name": "LOCKWOOD",
+  "slug": "lockwood",
+  "logo": "logos/lockwood.svg",
+  "models": [
+    {
+      "id": 12065,
+      "name": "Lockwood",
+      "slug": "lockwood"
+    }
+  ]
+}

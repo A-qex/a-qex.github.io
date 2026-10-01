@@ -1,0 +1,83 @@
+{
+  "id": 9792,
+  "name": "MUNRO",
+  "slug": "munro",
+  "logo": "logos/munro.svg",
+  "models": [
+    {
+      "id": 25137,
+      "name": "2.0 normal",
+      "slug": "2-0-normal"
+    },
+    {
+      "id": 25138,
+      "name": "2.0 Plus",
+      "slug": "2-0-plus"
+    },
+    {
+      "id": 25139,
+      "name": "2.0 Speed",
+      "slug": "2-0-speed"
+    },
+    {
+      "id": 25140,
+      "name": "3.0 normal",
+      "slug": "3-0-normal"
+    },
+    {
+      "id": 25141,
+      "name": "3.0 Plus",
+      "slug": "3-0-plus"
+    },
+    {
+      "id": 25142,
+      "name": "3.0 Speed",
+      "slug": "3-0-speed"
+    },
+    {
+      "id": 25143,
+      "name": "4.0 normal",
+      "slug": "4-0-normal"
+    },
+    {
+      "id": 25144,
+      "name": "4.0 Plus",
+      "slug": "4-0-plus"
+    },
+    {
+      "id": 25145,
+      "name": "4.0 Speed",
+      "slug": "4-0-speed"
+    },
+    {
+      "id": 25146,
+      "name": "5.0 normal",
+      "slug": "5-0-normal"
+    },
+    {
+      "id": 25147,
+      "name": "5.0 Plus",
+      "slug": "5-0-plus"
+    },
+    {
+      "id": 25148,
+      "name": "5.0 Speed",
+      "slug": "5-0-speed"
+    },
+    {
+      "id": 25149,
+      "name": "6.0 normal",
+      "slug": "6-0-normal"
+    },
+    {
+      "id": 25150,
+      "name": "6.0 Plus",
+      "slug": "6-0-plus"
+    },
+    {
+      "id": 25151,
+      "name": "6.0 Speed",
+      "slug": "6-0-speed"
+    }
+  ]
+}

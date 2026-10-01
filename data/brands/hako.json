@@ -1,0 +1,13 @@
+{
+  "id": 14155,
+  "name": "HAKO",
+  "slug": "hako",
+  "logo": "logos/hako.svg",
+  "models": [
+    {
+      "id": 38213,
+      "name": "Hako",
+      "slug": "hako"
+    }
+  ]
+}

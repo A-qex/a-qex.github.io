@@ -1,0 +1,18 @@
+{
+  "id": 7395,
+  "name": "HODGES MANUFACTURING INC",
+  "slug": "hodges-manufacturing-inc",
+  "logo": "logos/hodges-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 19767,
+      "name": "Stump Grinder",
+      "slug": "stump-grinder"
+    },
+    {
+      "id": 19768,
+      "name": "Wood Splitter",
+      "slug": "wood-splitter"
+    }
+  ]
+}

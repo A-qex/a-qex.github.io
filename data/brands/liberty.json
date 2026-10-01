@@ -1,0 +1,78 @@
+{
+  "id": 1942,
+  "name": "LIBERTY",
+  "slug": "liberty",
+  "logo": "logos/liberty.svg",
+  "models": [
+    {
+      "id": 5474,
+      "name": "Liberty",
+      "slug": "liberty"
+    },
+    {
+      "id": 5475,
+      "name": "LIBERTY MOTORS",
+      "slug": "liberty-motors"
+    },
+    {
+      "id": 5481,
+      "name": "LIBERTY SEAMLESS ENTERPRISES",
+      "slug": "liberty-seamless-enterprises"
+    },
+    {
+      "id": 13522,
+      "name": "LIBERTY CABINS",
+      "slug": "liberty-cabins"
+    },
+    {
+      "id": 15759,
+      "name": "Little Guy",
+      "slug": "little-guy"
+    },
+    {
+      "id": 15760,
+      "name": "Serro Scotty",
+      "slug": "serro-scotty"
+    },
+    {
+      "id": 15761,
+      "name": "Silver Shadow",
+      "slug": "silver-shadow"
+    },
+    {
+      "id": 15762,
+      "name": "My Pod",
+      "slug": "my-pod"
+    },
+    {
+      "id": 15763,
+      "name": "Park Liner",
+      "slug": "park-liner"
+    },
+    {
+      "id": 17579,
+      "name": "LIBERTY INDUSTRIES",
+      "slug": "liberty-industries"
+    },
+    {
+      "id": 17898,
+      "name": "LIBERTY TRAILERS, INC.",
+      "slug": "liberty-trailers-inc"
+    },
+    {
+      "id": 23739,
+      "name": "Liberty Outdoors",
+      "slug": "liberty-outdoors"
+    },
+    {
+      "id": 28413,
+      "name": "Liberty",
+      "slug": "liberty"
+    },
+    {
+      "id": 34279,
+      "name": "LIBERTY TRAILERS LLC",
+      "slug": "liberty-trailers-llc"
+    }
+  ]
+}

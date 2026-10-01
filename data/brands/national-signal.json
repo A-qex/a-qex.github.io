@@ -1,0 +1,188 @@
+{
+  "id": 2652,
+  "name": "NATIONAL SIGNAL",
+  "slug": "national-signal",
+  "logo": "logos/national-signal.svg",
+  "models": [
+    {
+      "id": 6507,
+      "name": "SUNRAY",
+      "slug": "sunray"
+    },
+    {
+      "id": 6508,
+      "name": "Sun-Up",
+      "slug": "sun-up"
+    },
+    {
+      "id": 6509,
+      "name": "Aro-Lite",
+      "slug": "aro-lite"
+    },
+    {
+      "id": 6510,
+      "name": "CALTRANS",
+      "slug": "caltrans"
+    },
+    {
+      "id": 6511,
+      "name": "VU POinte",
+      "slug": "vu-pointe"
+    },
+    {
+      "id": 6512,
+      "name": "Text PCMS",
+      "slug": "text-pcms"
+    },
+    {
+      "id": 6513,
+      "name": "Full Matrix PCMS",
+      "slug": "full-matrix-pcms"
+    },
+    {
+      "id": 6514,
+      "name": "SPEED RITE RADAR",
+      "slug": "speed-rite-radar"
+    },
+    {
+      "id": 6515,
+      "name": "Info Sign PS-50",
+      "slug": "info-sign-ps-50"
+    },
+    {
+      "id": 30726,
+      "name": "Light Tower",
+      "slug": "light-tower"
+    },
+    {
+      "id": 30728,
+      "name": "Utility Trailer",
+      "slug": "utility-trailer"
+    },
+    {
+      "id": 30729,
+      "name": "2001 DIESEL",
+      "slug": "2001-diesel"
+    },
+    {
+      "id": 30730,
+      "name": "AZDOT",
+      "slug": "azdot"
+    },
+    {
+      "id": 30731,
+      "name": "SIGNAL TRAILER",
+      "slug": "signal-trailer"
+    },
+    {
+      "id": 37344,
+      "name": "National Signal",
+      "slug": "national-signal"
+    },
+    {
+      "id": 37380,
+      "name": "ARROW BOARD",
+      "slug": "arrow-board"
+    },
+    {
+      "id": 37381,
+      "name": "LTS NARROW",
+      "slug": "lts-narrow"
+    },
+    {
+      "id": 37382,
+      "name": "SMC1000",
+      "slug": "smc1000"
+    },
+    {
+      "id": 37383,
+      "name": "SMC2000",
+      "slug": "smc2000"
+    },
+    {
+      "id": 37384,
+      "name": "SMC4000",
+      "slug": "smc4000"
+    },
+    {
+      "id": 37385,
+      "name": "SAM,CONSAM",
+      "slug": "sam-consam"
+    },
+    {
+      "id": 37386,
+      "name": "SMC5000",
+      "slug": "smc5000"
+    },
+    {
+      "id": 37387,
+      "name": "LTS WIDE PANEL",
+      "slug": "lts-wide-panel"
+    },
+    {
+      "id": 37388,
+      "name": "LTS DIESEL HYBRID",
+      "slug": "lts-diesel-hybrid"
+    },
+    {
+      "id": 37389,
+      "name": "LTS PROPANE HYBRID",
+      "slug": "lts-propane-hybrid"
+    },
+    {
+      "id": 37390,
+      "name": "LITEPOD GO",
+      "slug": "litepod-go"
+    },
+    {
+      "id": 37391,
+      "name": "CAMERA",
+      "slug": "camera"
+    },
+    {
+      "id": 37392,
+      "name": "CAMERA INTEGRATOR",
+      "slug": "camera-integrator"
+    },
+    {
+      "id": 37393,
+      "name": "SOLAR GENERATOR",
+      "slug": "solar-generator"
+    },
+    {
+      "id": 37394,
+      "name": "QUEUE",
+      "slug": "queue"
+    },
+    {
+      "id": 37395,
+      "name": "CONNECT CAMERA",
+      "slug": "connect-camera"
+    },
+    {
+      "id": 37396,
+      "name": "CONNECT RADAR",
+      "slug": "connect-radar"
+    },
+    {
+      "id": 37397,
+      "name": "VSL,VSL SAM",
+      "slug": "vsl-vsl-sam"
+    },
+    {
+      "id": 37398,
+      "name": "WIGWAG",
+      "slug": "wigwag"
+    },
+    {
+      "id": 37399,
+      "name": "WORKER PRESENT",
+      "slug": "worker-present"
+    },
+    {
+      "id": 37400,
+      "name": "BEACON",
+      "slug": "beacon"
+    }
+  ]
+}

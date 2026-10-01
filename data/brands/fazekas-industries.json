@@ -1,0 +1,13 @@
+{
+  "id": 8239,
+  "name": "FAZEKAS INDUSTRIES",
+  "slug": "fazekas-industries",
+  "logo": "logos/fazekas-industries.svg",
+  "models": [
+    {
+      "id": 21936,
+      "name": "Fazekas Industries Trailer",
+      "slug": "fazekas-industries-trailer"
+    }
+  ]
+}

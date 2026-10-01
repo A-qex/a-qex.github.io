@@ -1,0 +1,23 @@
+{
+  "id": 5835,
+  "name": "HAOYING",
+  "slug": "haoying",
+  "logo": "logos/haoying.svg",
+  "models": [
+    {
+      "id": 15243,
+      "name": "YB",
+      "slug": "yb"
+    },
+    {
+      "id": 15244,
+      "name": "BD",
+      "slug": "bd"
+    },
+    {
+      "id": 15245,
+      "name": "JH",
+      "slug": "jh"
+    }
+  ]
+}

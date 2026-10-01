@@ -1,0 +1,13 @@
+{
+  "id": 2207,
+  "name": "LUDWIGSEN MOTOR COMPANY",
+  "slug": "ludwigsen-motor-company",
+  "logo": "logos/ludwigsen-motor-company.svg",
+  "models": [
+    {
+      "id": 5995,
+      "name": "Ludwigsen Motor Company",
+      "slug": "ludwigsen-motor-company"
+    }
+  ]
+}

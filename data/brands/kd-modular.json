@@ -1,0 +1,13 @@
+{
+  "id": 13353,
+  "name": "KD MODULAR",
+  "slug": "kd-modular",
+  "logo": "logos/kd-modular.svg",
+  "models": [
+    {
+      "id": 35400,
+      "name": "KD Modular",
+      "slug": "kd-modular"
+    }
+  ]
+}

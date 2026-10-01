@@ -1,0 +1,13 @@
+{
+  "id": 8474,
+  "name": "FAIRLINE INC",
+  "slug": "fairline-inc",
+  "logo": "logos/fairline-inc.svg",
+  "models": [
+    {
+      "id": 22407,
+      "name": "Fairline Inc Trailer",
+      "slug": "fairline-inc-trailer"
+    }
+  ]
+}

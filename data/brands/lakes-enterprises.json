@@ -1,0 +1,13 @@
+{
+  "id": 2060,
+  "name": "LAKES ENTERPRISES",
+  "slug": "lakes-enterprises",
+  "logo": "logos/lakes-enterprises.svg",
+  "models": [
+    {
+      "id": 5814,
+      "name": "Lakes Enterprises",
+      "slug": "lakes-enterprises"
+    }
+  ]
+}

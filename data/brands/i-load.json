@@ -1,0 +1,18 @@
+{
+  "id": 12220,
+  "name": "I-LOAD",
+  "slug": "i-load",
+  "logo": "logos/i-load.svg",
+  "models": [
+    {
+      "id": 24896,
+      "name": "PONTI-LOAD",
+      "slug": "ponti-load"
+    },
+    {
+      "id": 31856,
+      "name": "i-Load",
+      "slug": "i-load"
+    }
+  ]
+}

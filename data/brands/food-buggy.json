@@ -1,0 +1,13 @@
+{
+  "id": 4940,
+  "name": "FOOD BUGGY",
+  "slug": "food-buggy",
+  "logo": "logos/food-buggy.svg",
+  "models": [
+    {
+      "id": 12059,
+      "name": "Food Buggy",
+      "slug": "food-buggy"
+    }
+  ]
+}

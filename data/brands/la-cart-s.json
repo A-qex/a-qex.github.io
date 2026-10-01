@@ -1,0 +1,13 @@
+{
+  "id": 2013,
+  "name": "LA CART'S",
+  "slug": "la-cart-s",
+  "logo": "logos/la-cart-s.svg",
+  "models": [
+    {
+      "id": 5749,
+      "name": "LA Cart's",
+      "slug": "la-cart-s"
+    }
+  ]
+}

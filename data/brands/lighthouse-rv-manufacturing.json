@@ -1,0 +1,13 @@
+{
+  "id": 1983,
+  "name": "LIGHTHOUSE RV MANUFACTURING",
+  "slug": "lighthouse-rv-manufacturing",
+  "logo": "logos/lighthouse-rv-manufacturing.svg",
+  "models": [
+    {
+      "id": 5538,
+      "name": "Lighthouse RV Manufacturing",
+      "slug": "lighthouse-rv-manufacturing"
+    }
+  ]
+}

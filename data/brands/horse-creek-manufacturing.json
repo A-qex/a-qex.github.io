@@ -1,0 +1,13 @@
+{
+  "id": 1664,
+  "name": "HORSE CREEK MANUFACTURING",
+  "slug": "horse-creek-manufacturing",
+  "logo": "logos/horse-creek-manufacturing.svg",
+  "models": [
+    {
+      "id": 5698,
+      "name": "Horse Creek Manufacturing",
+      "slug": "horse-creek-manufacturing"
+    }
+  ]
+}

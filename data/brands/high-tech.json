@@ -1,0 +1,123 @@
+{
+  "id": 12539,
+  "name": "HIGH-TECH",
+  "slug": "high-tech",
+  "logo": "logos/high-tech.svg",
+  "models": [
+    {
+      "id": 32678,
+      "name": "HB1",
+      "slug": "hb1"
+    },
+    {
+      "id": 32685,
+      "name": "B01",
+      "slug": "b01"
+    },
+    {
+      "id": 32691,
+      "name": "C06",
+      "slug": "c06"
+    },
+    {
+      "id": 32698,
+      "name": "NC05",
+      "slug": "nc05"
+    },
+    {
+      "id": 32705,
+      "name": "NC09",
+      "slug": "nc09"
+    },
+    {
+      "id": 32712,
+      "name": "HR7",
+      "slug": "hr7"
+    },
+    {
+      "id": 32719,
+      "name": "HS1",
+      "slug": "hs1"
+    },
+    {
+      "id": 32726,
+      "name": "Q01",
+      "slug": "q01"
+    },
+    {
+      "id": 32733,
+      "name": "Q05",
+      "slug": "q05"
+    },
+    {
+      "id": 32740,
+      "name": "KH01",
+      "slug": "kh01"
+    },
+    {
+      "id": 32747,
+      "name": "HS6",
+      "slug": "hs6"
+    },
+    {
+      "id": 32754,
+      "name": "MH3",
+      "slug": "mh3"
+    },
+    {
+      "id": 32761,
+      "name": "HR4",
+      "slug": "hr4"
+    },
+    {
+      "id": 32768,
+      "name": "HR2",
+      "slug": "hr2"
+    },
+    {
+      "id": 32775,
+      "name": "HR9",
+      "slug": "hr9"
+    },
+    {
+      "id": 32782,
+      "name": "HS2",
+      "slug": "hs2"
+    },
+    {
+      "id": 32789,
+      "name": "HT5",
+      "slug": "ht5"
+    },
+    {
+      "id": 32796,
+      "name": "HR8",
+      "slug": "hr8"
+    },
+    {
+      "id": 32803,
+      "name": "HR10",
+      "slug": "hr10"
+    },
+    {
+      "id": 32810,
+      "name": "MH6",
+      "slug": "mh6"
+    },
+    {
+      "id": 32817,
+      "name": "MX06",
+      "slug": "mx06"
+    },
+    {
+      "id": 32824,
+      "name": "MX09",
+      "slug": "mx09"
+    },
+    {
+      "id": 32831,
+      "name": "MX10",
+      "slug": "mx10"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": 10019,
+  "name": "LANCE",
+  "slug": "lance",
+  "logo": "logos/lance.svg",
+  "models": [
+    {
+      "id": 5866,
+      "name": "Lance Camper",
+      "slug": "lance-camper"
+    },
+    {
+      "id": 25887,
+      "name": "Italia Classic 150",
+      "slug": "italia-classic-150"
+    },
+    {
+      "id": 26450,
+      "name": "AE series",
+      "slug": "ae-series"
+    },
+    {
+      "id": 26906,
+      "name": "Digital Defense Surveillance LLC",
+      "slug": "digital-defense-surveillance-llc"
+    },
+    {
+      "id": 28527,
+      "name": "AJ series",
+      "slug": "aj-series"
+    },
+    {
+      "id": 28529,
+      "name": "AV series",
+      "slug": "av-series"
+    },
+    {
+      "id": 28531,
+      "name": "AY series",
+      "slug": "ay-series"
+    },
+    {
+      "id": 28533,
+      "name": "BC series",
+      "slug": "bc-series"
+    },
+    {
+      "id": 28535,
+      "name": "FS series",
+      "slug": "fs-series"
+    },
+    {
+      "id": 28537,
+      "name": "XA series",
+      "slug": "xa-series"
+    },
+    {
+      "id": 28539,
+      "name": "LL series",
+      "slug": "ll-series"
+    },
+    {
+      "id": 28541,
+      "name": "PF series",
+      "slug": "pf-series"
+    },
+    {
+      "id": 31168,
+      "name": "CARBO",
+      "slug": "carbo"
+    },
+    {
+      "id": 31169,
+      "name": "CALI CLASSIC",
+      "slug": "cali-classic"
+    },
+    {
+      "id": 31170,
+      "name": "HAVANA",
+      "slug": "havana"
+    },
+    {
+      "id": 31171,
+      "name": "PCH",
+      "slug": "pch"
+    },
+    {
+      "id": 33958,
+      "name": "Backstreet Surveillance",
+      "slug": "backstreet-surveillance"
+    }
+  ]
+}

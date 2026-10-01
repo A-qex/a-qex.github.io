@@ -1,0 +1,13 @@
+{
+  "id": 6157,
+  "name": "MORRIS FARMS",
+  "slug": "morris-farms",
+  "logo": "logos/morris-farms.svg",
+  "models": [
+    {
+      "id": 16290,
+      "name": "Morris Farms",
+      "slug": "morris-farms"
+    }
+  ]
+}

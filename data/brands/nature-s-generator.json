@@ -1,0 +1,13 @@
+{
+  "id": 12789,
+  "name": "NATURE’S GENERATOR",
+  "slug": "nature-s-generator",
+  "logo": "logos/nature-s-generator.svg",
+  "models": [
+    {
+      "id": 33665,
+      "name": "Nature’s Generator",
+      "slug": "nature-s-generator"
+    }
+  ]
+}

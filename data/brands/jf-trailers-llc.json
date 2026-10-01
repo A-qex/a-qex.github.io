@@ -1,0 +1,13 @@
+{
+  "id": 12911,
+  "name": "JF TRAILERS LLC",
+  "slug": "jf-trailers-llc",
+  "logo": "logos/jf-trailers-llc.svg",
+  "models": [
+    {
+      "id": 33954,
+      "name": "JF TRAILERS",
+      "slug": "jf-trailers"
+    }
+  ]
+}

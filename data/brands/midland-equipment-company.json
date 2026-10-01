@@ -1,0 +1,13 @@
+{
+  "id": 2440,
+  "name": "MIDLAND EQUIPMENT COMPANY",
+  "slug": "midland-equipment-company",
+  "logo": "logos/midland-equipment-company.svg",
+  "models": [
+    {
+      "id": 6234,
+      "name": "Midland Equipment Company",
+      "slug": "midland-equipment-company"
+    }
+  ]
+}

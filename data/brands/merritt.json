@@ -1,0 +1,18 @@
+{
+  "id": 2353,
+  "name": "MERRITT",
+  "slug": "merritt",
+  "logo": "logos/merritt.svg",
+  "models": [
+    {
+      "id": 6129,
+      "name": "Merritt Equipment Co.",
+      "slug": "merritt-equipment-co"
+    },
+    {
+      "id": 29522,
+      "name": "Merritt",
+      "slug": "merritt"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3030,
+  "name": "JERRY'S WELDING SERVICE",
+  "slug": "jerry-s-welding-service",
+  "logo": "logos/jerry-s-welding-service.svg",
+  "models": [
+    {
+      "id": 7054,
+      "name": "Jerry's Welding Service",
+      "slug": "jerry-s-welding-service"
+    }
+  ]
+}

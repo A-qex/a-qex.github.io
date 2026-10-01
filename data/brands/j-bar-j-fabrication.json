@@ -1,0 +1,13 @@
+{
+  "id": 12891,
+  "name": "J BAR J FABRICATION",
+  "slug": "j-bar-j-fabrication",
+  "logo": "logos/j-bar-j-fabrication.svg",
+  "models": [
+    {
+      "id": 33866,
+      "name": "J bar J Fabrication",
+      "slug": "j-bar-j-fabrication"
+    }
+  ]
+}

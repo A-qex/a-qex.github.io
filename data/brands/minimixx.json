@@ -1,0 +1,13 @@
+{
+  "id": 6171,
+  "name": "MINIMIXX",
+  "slug": "minimixx",
+  "logo": "logos/minimixx.svg",
+  "models": [
+    {
+      "id": 16309,
+      "name": "MiniMixx",
+      "slug": "minimixx"
+    }
+  ]
+}

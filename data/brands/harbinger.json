@@ -1,0 +1,18 @@
+{
+  "id": 12722,
+  "name": "HARBINGER",
+  "slug": "harbinger",
+  "logo": "logos/harbinger.svg",
+  "models": [
+    {
+      "id": 33493,
+      "name": "Harbinger",
+      "slug": "harbinger"
+    },
+    {
+      "id": 34720,
+      "name": "Harbinger",
+      "slug": "harbinger"
+    }
+  ]
+}

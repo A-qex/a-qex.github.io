@@ -1,0 +1,13 @@
+{
+  "id": 4979,
+  "name": "JOHN EVANS MANUFACTURING",
+  "slug": "john-evans-manufacturing",
+  "logo": "logos/john-evans-manufacturing.svg",
+  "models": [
+    {
+      "id": 12187,
+      "name": "John Evans Manufacturing",
+      "slug": "john-evans-manufacturing"
+    }
+  ]
+}

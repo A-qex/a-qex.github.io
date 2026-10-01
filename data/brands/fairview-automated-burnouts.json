@@ -1,0 +1,13 @@
+{
+  "id": 6553,
+  "name": "FAIRVIEW AUTOMATED BURNOUTS",
+  "slug": "fairview-automated-burnouts",
+  "logo": "logos/fairview-automated-burnouts.svg",
+  "models": [
+    {
+      "id": 17880,
+      "name": "Fairview Automated Burnouts",
+      "slug": "fairview-automated-burnouts"
+    }
+  ]
+}

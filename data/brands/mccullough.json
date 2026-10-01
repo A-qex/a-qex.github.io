@@ -1,0 +1,18 @@
+{
+  "id": 5843,
+  "name": "MCCULLOUGH",
+  "slug": "mccullough",
+  "logo": "logos/mccullough.svg",
+  "models": [
+    {
+      "id": 15261,
+      "name": "McCullough Aluminum Trailer",
+      "slug": "mccullough-aluminum-trailer"
+    },
+    {
+      "id": 23146,
+      "name": "McCullough Trailer Corporation",
+      "slug": "mccullough-trailer-corporation"
+    }
+  ]
+}

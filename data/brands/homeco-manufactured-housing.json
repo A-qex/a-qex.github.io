@@ -1,0 +1,18 @@
+{
+  "id": 6694,
+  "name": "HOMECO MANUFACTURED HOUSING",
+  "slug": "homeco-manufactured-housing",
+  "logo": "logos/homeco-manufactured-housing.svg",
+  "models": [
+    {
+      "id": 18100,
+      "name": "Parkmodel",
+      "slug": "parkmodel"
+    },
+    {
+      "id": 18101,
+      "name": "Modular",
+      "slug": "modular"
+    }
+  ]
+}

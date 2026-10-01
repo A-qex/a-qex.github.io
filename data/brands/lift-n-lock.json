@@ -1,0 +1,13 @@
+{
+  "id": 1980,
+  "name": "LIFT N LOCK",
+  "slug": "lift-n-lock",
+  "logo": "logos/lift-n-lock.svg",
+  "models": [
+    {
+      "id": 5532,
+      "name": "Lift N Lock",
+      "slug": "lift-n-lock"
+    }
+  ]
+}

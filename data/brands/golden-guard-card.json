@@ -1,0 +1,13 @@
+{
+  "id": 13843,
+  "name": "GOLDEN GUARD CARD",
+  "slug": "golden-guard-card",
+  "logo": "logos/golden-guard-card.svg",
+  "models": [
+    {
+      "id": 37188,
+      "name": "Golden Guard Card",
+      "slug": "golden-guard-card"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1337,
+  "name": "GARLAND TRAILER DESIGNS",
+  "slug": "garland-trailer-designs",
+  "logo": "logos/garland-trailer-designs.svg",
+  "models": [
+    {
+      "id": 4691,
+      "name": "Garland Trailer Designs",
+      "slug": "garland-trailer-designs"
+    }
+  ]
+}

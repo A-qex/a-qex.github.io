@@ -1,0 +1,13 @@
+{
+  "id": 2107,
+  "name": "LOAD PRO TRAILERS",
+  "slug": "load-pro-trailers",
+  "logo": "logos/load-pro-trailers.svg",
+  "models": [
+    {
+      "id": 5867,
+      "name": "Load Pro Trailers",
+      "slug": "load-pro-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7226,
+  "name": "HITCHES 'N' WELDING",
+  "slug": "hitches-n-welding",
+  "logo": "logos/hitches-n-welding.svg",
+  "models": [
+    {
+      "id": 19546,
+      "name": "Hitches 'N' Welding",
+      "slug": "hitches-n-welding"
+    }
+  ]
+}

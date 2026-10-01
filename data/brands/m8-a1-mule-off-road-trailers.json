@@ -1,0 +1,13 @@
+{
+  "id": 6755,
+  "name": "M8 A1 MULE OFF ROAD TRAILERS",
+  "slug": "m8-a1-mule-off-road-trailers",
+  "logo": "logos/m8-a1-mule-off-road-trailers.svg",
+  "models": [
+    {
+      "id": 18173,
+      "name": "M8 A1 MULE OFF ROAD TRAILERS",
+      "slug": "m8-a1-mule-off-road-trailers"
+    }
+  ]
+}

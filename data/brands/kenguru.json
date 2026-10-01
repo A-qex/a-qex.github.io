@@ -1,0 +1,13 @@
+{
+  "id": 1824,
+  "name": "KENGURU",
+  "slug": "kenguru",
+  "logo": "logos/kenguru.svg",
+  "models": [
+    {
+      "id": 5307,
+      "name": "B1",
+      "slug": "b1"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2103,
+  "name": "KLINGER TRAILER",
+  "slug": "klinger-trailer",
+  "logo": "logos/klinger-trailer.svg",
+  "models": [
+    {
+      "id": 5852,
+      "name": "Klinger Trailer, Inc.",
+      "slug": "klinger-trailer-inc"
+    },
+    {
+      "id": 35038,
+      "name": "KLINGER TRAILER, LLC",
+      "slug": "klinger-trailer-llc"
+    }
+  ]
+}

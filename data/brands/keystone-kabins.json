@@ -1,0 +1,13 @@
+{
+  "id": 4685,
+  "name": "KEYSTONE KABINS",
+  "slug": "keystone-kabins",
+  "logo": "logos/keystone-kabins.svg",
+  "models": [
+    {
+      "id": 9951,
+      "name": "Keystone Kabins",
+      "slug": "keystone-kabins"
+    }
+  ]
+}

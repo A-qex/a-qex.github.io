@@ -1,0 +1,23 @@
+{
+  "id": 13808,
+  "name": "GREENFIELD",
+  "slug": "greenfield",
+  "logo": "logos/greenfield.svg",
+  "models": [
+    {
+      "id": 4853,
+      "name": "GREENFIELD TRAILERS",
+      "slug": "greenfield-trailers"
+    },
+    {
+      "id": 33800,
+      "name": "GREENFIELD PRODUCTS LLC",
+      "slug": "greenfield-products-llc"
+    },
+    {
+      "id": 36993,
+      "name": "Greenfield",
+      "slug": "greenfield"
+    }
+  ]
+}

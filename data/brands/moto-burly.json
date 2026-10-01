@@ -1,0 +1,13 @@
+{
+  "id": 9758,
+  "name": "MOTO BURLY",
+  "slug": "moto-burly",
+  "logo": "logos/moto-burly.svg",
+  "models": [
+    {
+      "id": 24966,
+      "name": "MOTO BURLY",
+      "slug": "moto-burly"
+    }
+  ]
+}

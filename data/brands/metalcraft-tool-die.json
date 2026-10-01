@@ -1,0 +1,13 @@
+{
+  "id": 2358,
+  "name": "METALCRAFT TOOL & DIE",
+  "slug": "metalcraft-tool-die",
+  "logo": "logos/metalcraft-tool-die.svg",
+  "models": [
+    {
+      "id": 6135,
+      "name": "Metalcraft Tool & Die Inc.",
+      "slug": "metalcraft-tool-die-inc"
+    }
+  ]
+}

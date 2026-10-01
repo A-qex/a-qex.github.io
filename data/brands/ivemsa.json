@@ -1,0 +1,13 @@
+{
+  "id": 8323,
+  "name": "IVEMSA",
+  "slug": "ivemsa",
+  "logo": "logos/ivemsa.svg",
+  "models": [
+    {
+      "id": 22117,
+      "name": "IVEMSA",
+      "slug": "ivemsa"
+    }
+  ]
+}

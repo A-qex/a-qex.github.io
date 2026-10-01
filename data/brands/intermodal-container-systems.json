@@ -1,0 +1,13 @@
+{
+  "id": 7739,
+  "name": "INTERMODAL CONTAINER SYSTEMS",
+  "slug": "intermodal-container-systems",
+  "logo": "logos/intermodal-container-systems.svg",
+  "models": [
+    {
+      "id": 20790,
+      "name": "Intermodal Container Systems Trailer",
+      "slug": "intermodal-container-systems-trailer"
+    }
+  ]
+}

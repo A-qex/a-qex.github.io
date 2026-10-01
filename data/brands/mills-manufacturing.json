@@ -1,0 +1,23 @@
+{
+  "id": 501,
+  "name": "MILLS MANUFACTURING",
+  "slug": "mills-manufacturing",
+  "logo": "logos/mills-manufacturing.svg",
+  "models": [
+    {
+      "id": 2063,
+      "name": "Gooseneck",
+      "slug": "gooseneck"
+    },
+    {
+      "id": 2064,
+      "name": "Fifth Wheel",
+      "slug": "fifth-wheel"
+    },
+    {
+      "id": 2065,
+      "name": "Ball Type Pull",
+      "slug": "ball-type-pull"
+    }
+  ]
+}

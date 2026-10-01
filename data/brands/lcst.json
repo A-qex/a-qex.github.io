@@ -1,0 +1,13 @@
+{
+  "id": 14183,
+  "name": "LCST",
+  "slug": "lcst",
+  "logo": "logos/lcst.svg",
+  "models": [
+    {
+      "id": 38361,
+      "name": "LCST",
+      "slug": "lcst"
+    }
+  ]
+}

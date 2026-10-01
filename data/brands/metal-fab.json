@@ -1,0 +1,133 @@
+{
+  "id": 5847,
+  "name": "METAL FAB",
+  "slug": "metal-fab",
+  "logo": "logos/metal-fab.svg",
+  "models": [
+    {
+      "id": 3810,
+      "name": "American Metal Fabrication",
+      "slug": "american-metal-fabrication"
+    },
+    {
+      "id": 4233,
+      "name": "G & G METAL FABRICATION",
+      "slug": "g-g-metal-fabrication"
+    },
+    {
+      "id": 5208,
+      "name": "Chahta Enterprise Metal Fabrication",
+      "slug": "chahta-enterprise-metal-fabrication"
+    },
+    {
+      "id": 5267,
+      "name": "Integrity Metal Fab LLC",
+      "slug": "integrity-metal-fab-llc"
+    },
+    {
+      "id": 6349,
+      "name": "PDQ Metal Fab.,Inc.",
+      "slug": "pdq-metal-fab-inc"
+    },
+    {
+      "id": 6351,
+      "name": "Orlando Metal",
+      "slug": "orlando-metal"
+    },
+    {
+      "id": 6735,
+      "name": "Reilley Welding & Metal Fabrication",
+      "slug": "reilley-welding-metal-fabrication"
+    },
+    {
+      "id": 7055,
+      "name": "Structural Metal Fabricators",
+      "slug": "structural-metal-fabricators"
+    },
+    {
+      "id": 7069,
+      "name": "SEALION METAL FABRICATORS",
+      "slug": "sealion-metal-fabricators"
+    },
+    {
+      "id": 7880,
+      "name": "Stein Metal Fab",
+      "slug": "stein-metal-fab"
+    },
+    {
+      "id": 9207,
+      "name": "Specialty Metal Fab.",
+      "slug": "specialty-metal-fab"
+    },
+    {
+      "id": 9925,
+      "name": "Advanced Metal Fabrication and Machine, Inc.",
+      "slug": "advanced-metal-fabrication-and-machine-inc"
+    },
+    {
+      "id": 15269,
+      "name": "T-48/T-58/T-68",
+      "slug": "t-48-t-58-t-68"
+    },
+    {
+      "id": 15270,
+      "name": "T-510/T-610",
+      "slug": "t-510-t-610"
+    },
+    {
+      "id": 19262,
+      "name": "WESTECH CUSTOM METAL FABRICATION TRAILER",
+      "slug": "westech-custom-metal-fabrication-trailer"
+    },
+    {
+      "id": 20829,
+      "name": "D&R METAL FAB. INC.",
+      "slug": "d-r-metal-fab-inc"
+    },
+    {
+      "id": 22698,
+      "name": "Coastal Metal Fab, Inc.",
+      "slug": "coastal-metal-fab-inc"
+    },
+    {
+      "id": 22715,
+      "name": "Nudawn Metal Fabrication Inc.",
+      "slug": "nudawn-metal-fabrication-inc"
+    },
+    {
+      "id": 23567,
+      "name": "Triple-B Truck Body and Metal Fabricating Company",
+      "slug": "triple-b-truck-body-and-metal-fabricating-company"
+    },
+    {
+      "id": 25013,
+      "name": "Evans Metal Fab",
+      "slug": "evans-metal-fab"
+    },
+    {
+      "id": 29204,
+      "name": "BAY AREA METAL FABRICATION",
+      "slug": "bay-area-metal-fabrication"
+    },
+    {
+      "id": 29246,
+      "name": "ASHLEY'S WELDING AND METAL FABRICATION",
+      "slug": "ashley-s-welding-and-metal-fabrication"
+    },
+    {
+      "id": 30228,
+      "name": "Bowe Metal Fabrication & Repair Inc.",
+      "slug": "bowe-metal-fabrication-repair-inc"
+    },
+    {
+      "id": 34906,
+      "name": "MACKS METAL FAB",
+      "slug": "macks-metal-fab"
+    },
+    {
+      "id": 35170,
+      "name": "Wolf Design Metal Fabrication",
+      "slug": "wolf-design-metal-fabrication"
+    }
+  ]
+}

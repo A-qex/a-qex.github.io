@@ -1,0 +1,13 @@
+{
+  "id": 3160,
+  "name": "GLOBAL INVENTIVE INDUSTRIES",
+  "slug": "global-inventive-industries",
+  "logo": "logos/global-inventive-industries.svg",
+  "models": [
+    {
+      "id": 7262,
+      "name": "Global Inventive Industries",
+      "slug": "global-inventive-industries"
+    }
+  ]
+}

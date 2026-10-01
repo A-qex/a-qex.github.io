@@ -1,0 +1,13 @@
+{
+  "id": 4734,
+  "name": "JRB CUZ ENTERPRISES",
+  "slug": "jrb-cuz-enterprises",
+  "logo": "logos/jrb-cuz-enterprises.svg",
+  "models": [
+    {
+      "id": 9996,
+      "name": "JRB Cuz Enterprises LLC",
+      "slug": "jrb-cuz-enterprises-llc"
+    }
+  ]
+}

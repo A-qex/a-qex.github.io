@@ -1,0 +1,13 @@
+{
+  "id": 2039,
+  "name": "LITTLE JOE'S WELDING & SONS",
+  "slug": "little-joe-s-welding-sons",
+  "logo": "logos/little-joe-s-welding-sons.svg",
+  "models": [
+    {
+      "id": 5790,
+      "name": "Little Joe's Welding & Sons",
+      "slug": "little-joe-s-welding-sons"
+    }
+  ]
+}

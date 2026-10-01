@@ -1,0 +1,13 @@
+{
+  "id": 9081,
+  "name": "HICKLIN ENGINEERING",
+  "slug": "hicklin-engineering",
+  "logo": "logos/hicklin-engineering.svg",
+  "models": [
+    {
+      "id": 23314,
+      "name": "Brake Dyno Trailer",
+      "slug": "brake-dyno-trailer"
+    }
+  ]
+}

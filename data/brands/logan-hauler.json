@@ -1,0 +1,13 @@
+{
+  "id": 12666,
+  "name": "LOGAN HAULER",
+  "slug": "logan-hauler",
+  "logo": "logos/logan-hauler.svg",
+  "models": [
+    {
+      "id": 33213,
+      "name": "Logan Hauler",
+      "slug": "logan-hauler"
+    }
+  ]
+}

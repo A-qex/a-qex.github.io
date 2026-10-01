@@ -1,0 +1,13 @@
+{
+  "id": 9654,
+  "name": "JOBSITE TRAILER",
+  "slug": "jobsite-trailer",
+  "logo": "logos/jobsite-trailer.svg",
+  "models": [
+    {
+      "id": 24396,
+      "name": "Jobsite Trailer",
+      "slug": "jobsite-trailer"
+    }
+  ]
+}

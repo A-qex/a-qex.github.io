@@ -1,0 +1,13 @@
+{
+  "id": 7628,
+  "name": "MANSFIELD FABRICATED PRODUCTS",
+  "slug": "mansfield-fabricated-products",
+  "logo": "logos/mansfield-fabricated-products.svg",
+  "models": [
+    {
+      "id": 20568,
+      "name": "Mansfield Fabricated Products",
+      "slug": "mansfield-fabricated-products"
+    }
+  ]
+}

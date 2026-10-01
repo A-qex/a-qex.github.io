@@ -1,0 +1,13 @@
+{
+  "id": 4202,
+  "name": "INDIANHEAD TRUCK & BODY",
+  "slug": "indianhead-truck-body",
+  "logo": "logos/indianhead-truck-body.svg",
+  "models": [
+    {
+      "id": 8962,
+      "name": "Indianhead Truck & Body",
+      "slug": "indianhead-truck-body"
+    }
+  ]
+}

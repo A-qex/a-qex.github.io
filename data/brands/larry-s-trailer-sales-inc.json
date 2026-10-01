@@ -1,0 +1,13 @@
+{
+  "id": 6254,
+  "name": "LARRY'S TRAILER SALES INC",
+  "slug": "larry-s-trailer-sales-inc",
+  "logo": "logos/larry-s-trailer-sales-inc.svg",
+  "models": [
+    {
+      "id": 17331,
+      "name": "Larry's Trailer Sales Inc",
+      "slug": "larry-s-trailer-sales-inc"
+    }
+  ]
+}

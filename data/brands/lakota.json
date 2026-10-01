@@ -1,0 +1,18 @@
+{
+  "id": 2073,
+  "name": "LAKOTA",
+  "slug": "lakota",
+  "logo": "logos/lakota.svg",
+  "models": [
+    {
+      "id": 5830,
+      "name": "Lakota",
+      "slug": "lakota"
+    },
+    {
+      "id": 37595,
+      "name": "Legacy",
+      "slug": "legacy"
+    }
+  ]
+}

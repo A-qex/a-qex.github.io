@@ -1,0 +1,13 @@
+{
+  "id": 8072,
+  "name": "J D B ALUMINUM FABRICATING INC",
+  "slug": "j-d-b-aluminum-fabricating-inc",
+  "logo": "logos/j-d-b-aluminum-fabricating-inc.svg",
+  "models": [
+    {
+      "id": 21547,
+      "name": "J D B Aluminum Fabricating Inc Trailer",
+      "slug": "j-d-b-aluminum-fabricating-inc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12481,
+  "name": "JOY RIDE EV",
+  "slug": "joy-ride-ev",
+  "logo": "logos/joy-ride-ev.svg",
+  "models": [
+    {
+      "id": 32551,
+      "name": "JOY RIDE EV",
+      "slug": "joy-ride-ev"
+    }
+  ]
+}

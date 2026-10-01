@@ -1,0 +1,13 @@
+{
+  "id": 1063,
+  "name": "FLYNN'S WELDING & MACHINE SHOP",
+  "slug": "flynn-s-welding-machine-shop",
+  "logo": "logos/flynn-s-welding-machine-shop.svg",
+  "models": [
+    {
+      "id": 4347,
+      "name": "Flynn's Welding & Machine Shop",
+      "slug": "flynn-s-welding-machine-shop"
+    }
+  ]
+}

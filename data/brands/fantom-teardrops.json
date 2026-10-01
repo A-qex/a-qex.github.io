@@ -1,0 +1,13 @@
+{
+  "id": 10244,
+  "name": "FANTOM TEARDROPS",
+  "slug": "fantom-teardrops",
+  "logo": "logos/fantom-teardrops.svg",
+  "models": [
+    {
+      "id": 26917,
+      "name": "Fantom Teardrops",
+      "slug": "fantom-teardrops"
+    }
+  ]
+}

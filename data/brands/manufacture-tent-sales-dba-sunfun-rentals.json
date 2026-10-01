@@ -1,0 +1,48 @@
+{
+  "id": 4870,
+  "name": "MANUFACTURE TENT SALES DBA SUNFUN RENTALS",
+  "slug": "manufacture-tent-sales-dba-sunfun-rentals",
+  "logo": "logos/manufacture-tent-sales-dba-sunfun-rentals.svg",
+  "models": [
+    {
+      "id": 11427,
+      "name": "EZ GO 4 Passenger",
+      "slug": "ez-go-4-passenger"
+    },
+    {
+      "id": 11428,
+      "name": "EZ GO 6 Passenger",
+      "slug": "ez-go-6-passenger"
+    },
+    {
+      "id": 11429,
+      "name": "CLUB CAR 4 Passenger",
+      "slug": "club-car-4-passenger"
+    },
+    {
+      "id": 11430,
+      "name": "CLUB CAR 6 Passenger",
+      "slug": "club-car-6-passenger"
+    },
+    {
+      "id": 11431,
+      "name": "RUFF TUFF 4 Passenger",
+      "slug": "ruff-tuff-4-passenger"
+    },
+    {
+      "id": 11432,
+      "name": "RUFF TUFF 6 Passenger",
+      "slug": "ruff-tuff-6-passenger"
+    },
+    {
+      "id": 11433,
+      "name": "YAMAHA 4 Passenger",
+      "slug": "yamaha-4-passenger"
+    },
+    {
+      "id": 11434,
+      "name": "YAMAHA 6 Passenger",
+      "slug": "yamaha-6-passenger"
+    }
+  ]
+}

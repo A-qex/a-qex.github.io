@@ -1,0 +1,13 @@
+{
+  "id": 12362,
+  "name": "GULF COAST TRAILERS",
+  "slug": "gulf-coast-trailers",
+  "logo": "logos/gulf-coast-trailers.svg",
+  "models": [
+    {
+      "id": 32263,
+      "name": "Boat Trailer",
+      "slug": "boat-trailer"
+    }
+  ]
+}

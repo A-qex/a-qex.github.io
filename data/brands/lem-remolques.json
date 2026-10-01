@@ -1,0 +1,13 @@
+{
+  "id": 12769,
+  "name": "LEM REMOLQUES",
+  "slug": "lem-remolques",
+  "logo": "logos/lem-remolques.svg",
+  "models": [
+    {
+      "id": 33622,
+      "name": "Lem Remolques",
+      "slug": "lem-remolques"
+    }
+  ]
+}

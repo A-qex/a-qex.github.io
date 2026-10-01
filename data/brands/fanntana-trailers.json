@@ -1,0 +1,13 @@
+{
+  "id": 974,
+  "name": "FANNTANA TRAILERS",
+  "slug": "fanntana-trailers",
+  "logo": "logos/fanntana-trailers.svg",
+  "models": [
+    {
+      "id": 4182,
+      "name": "Fanntana Trailers",
+      "slug": "fanntana-trailers"
+    }
+  ]
+}

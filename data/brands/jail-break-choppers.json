@@ -1,0 +1,13 @@
+{
+  "id": 2340,
+  "name": "JAIL BREAK CHOPPERS",
+  "slug": "jail-break-choppers",
+  "logo": "logos/jail-break-choppers.svg",
+  "models": [
+    {
+      "id": 6110,
+      "name": "Jail Break Choppers",
+      "slug": "jail-break-choppers"
+    }
+  ]
+}

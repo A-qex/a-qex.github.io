@@ -1,0 +1,13 @@
+{
+  "id": 7362,
+  "name": "MORRIS TRAILERS",
+  "slug": "morris-trailers",
+  "logo": "logos/morris-trailers.svg",
+  "models": [
+    {
+      "id": 19718,
+      "name": "Morris Trailers",
+      "slug": "morris-trailers"
+    }
+  ]
+}

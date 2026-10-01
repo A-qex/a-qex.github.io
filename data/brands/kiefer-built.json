@@ -1,0 +1,13 @@
+{
+  "id": 5329,
+  "name": "KIEFER-BUILT",
+  "slug": "kiefer-built",
+  "logo": "logos/kiefer-built.svg",
+  "models": [
+    {
+      "id": 13633,
+      "name": "Kiefer-Built",
+      "slug": "kiefer-built"
+    }
+  ]
+}

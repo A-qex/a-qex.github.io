@@ -1,0 +1,13 @@
+{
+  "id": 5420,
+  "name": "HAULINIT",
+  "slug": "haulinit",
+  "logo": "logos/haulinit.svg",
+  "models": [
+    {
+      "id": 13988,
+      "name": "Haulinit Trailers LLC",
+      "slug": "haulinit-trailers-llc"
+    }
+  ]
+}

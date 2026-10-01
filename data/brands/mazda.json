@@ -1,0 +1,148 @@
+{
+  "id": 473,
+  "name": "MAZDA",
+  "slug": "mazda",
+  "logo": "logos/mazda.svg",
+  "models": [
+    {
+      "id": 1860,
+      "name": "Tribute",
+      "slug": "tribute"
+    },
+    {
+      "id": 2072,
+      "name": "MX-5",
+      "slug": "mx-5"
+    },
+    {
+      "id": 2073,
+      "name": "RX-8",
+      "slug": "rx-8"
+    },
+    {
+      "id": 2074,
+      "name": "Mazda3",
+      "slug": "mazda3"
+    },
+    {
+      "id": 2075,
+      "name": "Mazda5",
+      "slug": "mazda5"
+    },
+    {
+      "id": 2076,
+      "name": "CX-7",
+      "slug": "cx-7"
+    },
+    {
+      "id": 2077,
+      "name": "CX-9",
+      "slug": "cx-9"
+    },
+    {
+      "id": 2078,
+      "name": "Mazda6",
+      "slug": "mazda6"
+    },
+    {
+      "id": 2153,
+      "name": "Mazda2",
+      "slug": "mazda2"
+    },
+    {
+      "id": 2322,
+      "name": "MPV",
+      "slug": "mpv"
+    },
+    {
+      "id": 2369,
+      "name": "CX-5",
+      "slug": "cx-5"
+    },
+    {
+      "id": 2741,
+      "name": "B-Series",
+      "slug": "b-series"
+    },
+    {
+      "id": 5410,
+      "name": "Protege",
+      "slug": "protege"
+    },
+    {
+      "id": 5470,
+      "name": "Millenia",
+      "slug": "millenia"
+    },
+    {
+      "id": 5471,
+      "name": "626",
+      "slug": "626"
+    },
+    {
+      "id": 5494,
+      "name": "323",
+      "slug": "323"
+    },
+    {
+      "id": 5495,
+      "name": "MX-3",
+      "slug": "mx-3"
+    },
+    {
+      "id": 5496,
+      "name": "929",
+      "slug": "929"
+    },
+    {
+      "id": 5497,
+      "name": "RX-7",
+      "slug": "rx-7"
+    },
+    {
+      "id": 7791,
+      "name": "MX-6",
+      "slug": "mx-6"
+    },
+    {
+      "id": 10202,
+      "name": "CX-3",
+      "slug": "cx-3"
+    },
+    {
+      "id": 13839,
+      "name": "GLC",
+      "slug": "glc"
+    },
+    {
+      "id": 13901,
+      "name": "Navajo",
+      "slug": "navajo"
+    },
+    {
+      "id": 26914,
+      "name": "CX-30",
+      "slug": "cx-30"
+    },
+    {
+      "id": 29125,
+      "name": "MX-30",
+      "slug": "mx-30"
+    },
+    {
+      "id": 30046,
+      "name": "CX-50",
+      "slug": "cx-50"
+    },
+    {
+      "id": 31832,
+      "name": "CX-90",
+      "slug": "cx-90"
+    },
+    {
+      "id": 33867,
+      "name": "CX-70",
+      "slug": "cx-70"
+    }
+  ]
+}

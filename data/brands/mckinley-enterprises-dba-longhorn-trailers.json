@@ -1,0 +1,13 @@
+{
+  "id": 2235,
+  "name": "MCKINLEY ENTERPRISES DBA LONGHORN TRAILERS",
+  "slug": "mckinley-enterprises-dba-longhorn-trailers",
+  "logo": "logos/mckinley-enterprises-dba-longhorn-trailers.svg",
+  "models": [
+    {
+      "id": 6028,
+      "name": "Mckinley Enterprises dba Longhorn Trailers",
+      "slug": "mckinley-enterprises-dba-longhorn-trailers"
+    }
+  ]
+}

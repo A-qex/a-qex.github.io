@@ -1,0 +1,13 @@
+{
+  "id": 9224,
+  "name": "FARRINGTON CHARIOTS",
+  "slug": "farrington-chariots",
+  "logo": "logos/farrington-chariots.svg",
+  "models": [
+    {
+      "id": 23459,
+      "name": "Farrington Chariots",
+      "slug": "farrington-chariots"
+    }
+  ]
+}

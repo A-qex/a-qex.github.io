@@ -1,0 +1,13 @@
+{
+  "id": 7128,
+  "name": "JOHNSON MANUFACTURING, INC",
+  "slug": "johnson-manufacturing-inc",
+  "logo": "logos/johnson-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 18981,
+      "name": "Gravel Trailer",
+      "slug": "gravel-trailer"
+    }
+  ]
+}

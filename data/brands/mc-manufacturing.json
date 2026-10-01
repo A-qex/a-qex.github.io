@@ -1,0 +1,13 @@
+{
+  "id": 13114,
+  "name": "MC MANUFACTURING",
+  "slug": "mc-manufacturing",
+  "logo": "logos/mc-manufacturing.svg",
+  "models": [
+    {
+      "id": 34764,
+      "name": "MC MANUFACTURING",
+      "slug": "mc-manufacturing"
+    }
+  ]
+}

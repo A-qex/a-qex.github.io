@@ -1,0 +1,13 @@
+{
+  "id": 1539,
+  "name": "GRUPO REMOLQUES DEL NORTE",
+  "slug": "grupo-remolques-del-norte",
+  "logo": "logos/grupo-remolques-del-norte.svg",
+  "models": [
+    {
+      "id": 4947,
+      "name": "GRUPO REMOLQUES del NORTE",
+      "slug": "grupo-remolques-del-norte"
+    }
+  ]
+}

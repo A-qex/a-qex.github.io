@@ -1,0 +1,33 @@
+{
+  "id": 8391,
+  "name": "LA CONCEPT CARS INC",
+  "slug": "la-concept-cars-inc",
+  "logo": "logos/la-concept-cars-inc.svg",
+  "models": [
+    {
+      "id": 22270,
+      "name": "Ramcota",
+      "slug": "ramcota"
+    },
+    {
+      "id": 22273,
+      "name": "Warrior",
+      "slug": "warrior"
+    },
+    {
+      "id": 22274,
+      "name": "LA-150",
+      "slug": "la-150"
+    },
+    {
+      "id": 22275,
+      "name": "Buick",
+      "slug": "buick"
+    },
+    {
+      "id": 22276,
+      "name": "B-2000",
+      "slug": "b-2000"
+    }
+  ]
+}

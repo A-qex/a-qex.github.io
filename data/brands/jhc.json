@@ -1,0 +1,13 @@
+{
+  "id": 6644,
+  "name": "JHC",
+  "slug": "jhc",
+  "logo": "logos/jhc.svg",
+  "models": [
+    {
+      "id": 18011,
+      "name": "JHC",
+      "slug": "jhc"
+    }
+  ]
+}

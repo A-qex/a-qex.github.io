@@ -1,0 +1,23 @@
+{
+  "id": 13455,
+  "name": "INTI",
+  "slug": "inti",
+  "logo": "logos/inti.svg",
+  "models": [
+    {
+      "id": 29170,
+      "name": "MCINTIRE WELDING SERVICES INC",
+      "slug": "mcintire-welding-services-inc"
+    },
+    {
+      "id": 35728,
+      "name": "INTI",
+      "slug": "inti"
+    },
+    {
+      "id": 36583,
+      "name": "FRX",
+      "slug": "frx"
+    }
+  ]
+}

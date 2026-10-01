@@ -1,0 +1,13 @@
+{
+  "id": 10295,
+  "name": "LITTLE GUY MAX",
+  "slug": "little-guy-max",
+  "logo": "logos/little-guy-max.svg",
+  "models": [
+    {
+      "id": 27224,
+      "name": "Little Guy Max",
+      "slug": "little-guy-max"
+    }
+  ]
+}

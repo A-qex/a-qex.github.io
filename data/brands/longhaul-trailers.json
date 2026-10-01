@@ -1,0 +1,13 @@
+{
+  "id": 10842,
+  "name": "LONGHAUL TRAILERS",
+  "slug": "longhaul-trailers",
+  "logo": "logos/longhaul-trailers.svg",
+  "models": [
+    {
+      "id": 28390,
+      "name": "LONGHAUL TRAILERS",
+      "slug": "longhaul-trailers"
+    }
+  ]
+}

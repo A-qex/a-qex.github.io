@@ -1,0 +1,18 @@
+{
+  "id": 5995,
+  "name": "KAR-TOTE",
+  "slug": "kar-tote",
+  "logo": "logos/kar-tote.svg",
+  "models": [
+    {
+      "id": 15739,
+      "name": "Model 100",
+      "slug": "model-100"
+    },
+    {
+      "id": 15740,
+      "name": "Model 75",
+      "slug": "model-75"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11900,
+  "name": "MALLARD, NORTH TRAIL, & WILDERNESS",
+  "slug": "mallard-north-trail-wilderness",
+  "logo": "logos/mallard-north-trail-wilderness.svg",
+  "models": [
+    {
+      "id": 13569,
+      "name": "Mallard, North Trail, & Wilderness",
+      "slug": "mallard-north-trail-wilderness"
+    }
+  ]
+}

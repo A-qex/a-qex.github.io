@@ -1,0 +1,13 @@
+{
+  "id": 8199,
+  "name": "MANITOWOC CRANES GROUP",
+  "slug": "manitowoc-cranes-group",
+  "logo": "logos/manitowoc-cranes-group.svg",
+  "models": [
+    {
+      "id": 21868,
+      "name": "Manitowoc Cranes Group",
+      "slug": "manitowoc-cranes-group"
+    }
+  ]
+}

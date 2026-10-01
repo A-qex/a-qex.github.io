@@ -1,0 +1,13 @@
+{
+  "id": 11500,
+  "name": "MAXFIELD",
+  "slug": "maxfield",
+  "logo": "logos/maxfield.svg",
+  "models": [
+    {
+      "id": 29729,
+      "name": "MAXFIELD",
+      "slug": "maxfield"
+    }
+  ]
+}

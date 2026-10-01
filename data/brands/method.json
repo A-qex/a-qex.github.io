@@ -1,0 +1,13 @@
+{
+  "id": 8522,
+  "name": "METHOD",
+  "slug": "method",
+  "logo": "logos/method.svg",
+  "models": [
+    {
+      "id": 22466,
+      "name": "METHOD",
+      "slug": "method"
+    }
+  ]
+}

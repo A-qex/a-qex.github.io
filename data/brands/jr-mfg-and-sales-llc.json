@@ -1,0 +1,13 @@
+{
+  "id": 1961,
+  "name": "JR MFG AND SALES LLC",
+  "slug": "jr-mfg-and-sales-llc",
+  "logo": "logos/jr-mfg-and-sales-llc.svg",
+  "models": [
+    {
+      "id": 5507,
+      "name": "JR Mfg and Sales LLC",
+      "slug": "jr-mfg-and-sales-llc"
+    }
+  ]
+}

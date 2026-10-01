@@ -1,0 +1,18 @@
+{
+  "id": 8050,
+  "name": "GICHNER REFRIGERATED SYSTEMS",
+  "slug": "gichner-refrigerated-systems",
+  "logo": "logos/gichner-refrigerated-systems.svg",
+  "models": [
+    {
+      "id": 21505,
+      "name": "Altech",
+      "slug": "altech"
+    },
+    {
+      "id": 21506,
+      "name": "Arctech",
+      "slug": "arctech"
+    }
+  ]
+}

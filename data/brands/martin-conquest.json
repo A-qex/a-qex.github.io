@@ -1,0 +1,13 @@
+{
+  "id": 4247,
+  "name": "MARTIN CONQUEST",
+  "slug": "martin-conquest",
+  "logo": "logos/martin-conquest.svg",
+  "models": [
+    {
+      "id": 9028,
+      "name": "Conquest",
+      "slug": "conquest"
+    }
+  ]
+}

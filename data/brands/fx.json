@@ -1,0 +1,28 @@
+{
+  "id": 13291,
+  "name": "FX",
+  "slug": "fx",
+  "logo": "logos/fx.svg",
+  "models": [
+    {
+      "id": 7422,
+      "name": "TRAILER FX CUSTOM MANUFACTURING",
+      "slug": "trailer-fx-custom-manufacturing"
+    },
+    {
+      "id": 22415,
+      "name": "FX Motorcycle Design & Performance",
+      "slug": "fx-motorcycle-design-performance"
+    },
+    {
+      "id": 35255,
+      "name": "E40FX",
+      "slug": "e40fx"
+    },
+    {
+      "id": 38415,
+      "name": "FocalPointFX",
+      "slug": "focalpointfx"
+    }
+  ]
+}

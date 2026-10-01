@@ -1,0 +1,23 @@
+{
+  "id": 4269,
+  "name": "HYOSUNG MOTORS & MACHINERY",
+  "slug": "hyosung-motors-machinery",
+  "logo": "logos/hyosung-motors-machinery.svg",
+  "models": [
+    {
+      "id": 16296,
+      "name": "On Road Motorcycle",
+      "slug": "on-road-motorcycle"
+    },
+    {
+      "id": 16297,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 16302,
+      "name": "All Terrain Vehicle",
+      "slug": "all-terrain-vehicle"
+    }
+  ]
+}

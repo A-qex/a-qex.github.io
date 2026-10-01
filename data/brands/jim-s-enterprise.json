@@ -1,0 +1,13 @@
+{
+  "id": 1859,
+  "name": "JIM'S ENTERPRISE",
+  "slug": "jim-s-enterprise",
+  "logo": "logos/jim-s-enterprise.svg",
+  "models": [
+    {
+      "id": 5375,
+      "name": "Jim's Enterprise",
+      "slug": "jim-s-enterprise"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4041,
+  "name": "IRON MIKE CYCLES",
+  "slug": "iron-mike-cycles",
+  "logo": "logos/iron-mike-cycles.svg",
+  "models": [
+    {
+      "id": 8709,
+      "name": "Iron Mike Cycles LLC",
+      "slug": "iron-mike-cycles-llc"
+    }
+  ]
+}

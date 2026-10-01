@@ -1,0 +1,18 @@
+{
+  "id": 6509,
+  "name": "JOHNS GOLF CARS INC",
+  "slug": "johns-golf-cars-inc",
+  "logo": "logos/johns-golf-cars-inc.svg",
+  "models": [
+    {
+      "id": 17830,
+      "name": "Regular/JGCI48VR LSV",
+      "slug": "regular-jgci48vr-lsv"
+    },
+    {
+      "id": 17831,
+      "name": "Stretch/ JGCI48VS LSV",
+      "slug": "stretch-jgci48vs-lsv"
+    }
+  ]
+}

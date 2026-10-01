@@ -1,0 +1,13 @@
+{
+  "id": 14098,
+  "name": "JB MANUFACTURING & REPAIR",
+  "slug": "jb-manufacturing-repair",
+  "logo": "logos/jb-manufacturing-repair.svg",
+  "models": [
+    {
+      "id": 37970,
+      "name": "JB Manufacturing & Repair",
+      "slug": "jb-manufacturing-repair"
+    }
+  ]
+}

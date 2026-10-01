@@ -1,0 +1,13 @@
+{
+  "id": 11322,
+  "name": "IMPERIAL TRAILER SYSTEMS",
+  "slug": "imperial-trailer-systems",
+  "logo": "logos/imperial-trailer-systems.svg",
+  "models": [
+    {
+      "id": 29385,
+      "name": "Imperial Trailer Systems",
+      "slug": "imperial-trailer-systems"
+    }
+  ]
+}

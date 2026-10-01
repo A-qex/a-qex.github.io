@@ -1,0 +1,28 @@
+{
+  "id": 11493,
+  "name": "GORILLA",
+  "slug": "gorilla",
+  "logo": "logos/gorilla.svg",
+  "models": [
+    {
+      "id": 6005,
+      "name": "Gorilla Built Enterprises",
+      "slug": "gorilla-built-enterprises"
+    },
+    {
+      "id": 20466,
+      "name": "Gorilla PUV",
+      "slug": "gorilla-puv"
+    },
+    {
+      "id": 29200,
+      "name": "GORILLA TRAILERS LLC",
+      "slug": "gorilla-trailers-llc"
+    },
+    {
+      "id": 29716,
+      "name": "GORILLA",
+      "slug": "gorilla"
+    }
+  ]
+}

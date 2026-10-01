@@ -1,0 +1,13 @@
+{
+  "id": 7319,
+  "name": "FLAME KING INC",
+  "slug": "flame-king-inc",
+  "logo": "logos/flame-king-inc.svg",
+  "models": [
+    {
+      "id": 19655,
+      "name": "Flame King Trailer/Grills",
+      "slug": "flame-king-trailer-grills"
+    }
+  ]
+}

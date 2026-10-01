@@ -1,0 +1,13 @@
+{
+  "id": 8351,
+  "name": "K-TRAIL",
+  "slug": "k-trail",
+  "logo": "logos/k-trail.svg",
+  "models": [
+    {
+      "id": 22177,
+      "name": "K-Trail",
+      "slug": "k-trail"
+    }
+  ]
+}

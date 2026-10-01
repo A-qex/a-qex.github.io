@@ -1,0 +1,13 @@
+{
+  "id": 11897,
+  "name": "MID-TOWN TRAILERS",
+  "slug": "mid-town-trailers",
+  "logo": "logos/mid-town-trailers.svg",
+  "models": [
+    {
+      "id": 30727,
+      "name": "Mid-Town Trailers",
+      "slug": "mid-town-trailers"
+    }
+  ]
+}

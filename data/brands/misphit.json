@@ -1,0 +1,13 @@
+{
+  "id": 10014,
+  "name": "MISPHIT",
+  "slug": "misphit",
+  "logo": "logos/misphit.svg",
+  "models": [
+    {
+      "id": 25875,
+      "name": "Misphit",
+      "slug": "misphit"
+    }
+  ]
+}

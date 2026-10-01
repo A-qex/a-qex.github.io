@@ -1,0 +1,33 @@
+{
+  "id": 9928,
+  "name": "FERRARA",
+  "slug": "ferrara",
+  "logo": "logos/ferrara.svg",
+  "models": [
+    {
+      "id": 25567,
+      "name": "Ferrara Fire Apparatus",
+      "slug": "ferrara-fire-apparatus"
+    },
+    {
+      "id": 29673,
+      "name": "Inferno",
+      "slug": "inferno"
+    },
+    {
+      "id": 29674,
+      "name": "Igniter",
+      "slug": "igniter"
+    },
+    {
+      "id": 29675,
+      "name": "Cinder",
+      "slug": "cinder"
+    },
+    {
+      "id": 29676,
+      "name": "Ultra",
+      "slug": "ultra"
+    }
+  ]
+}

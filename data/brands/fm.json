@@ -1,0 +1,203 @@
+{
+  "id": 12761,
+  "name": "FM",
+  "slug": "fm",
+  "logo": "logos/fm.svg",
+  "models": [
+    {
+      "id": 4414,
+      "name": "FM Mfg., Inc.",
+      "slug": "fm-mfg-inc"
+    },
+    {
+      "id": 4415,
+      "name": "FMB Choppers",
+      "slug": "fmb-choppers"
+    },
+    {
+      "id": 12645,
+      "name": "JFM Services, Inc",
+      "slug": "jfm-services-inc"
+    },
+    {
+      "id": 17541,
+      "name": "KAUFMAN TRAILERS",
+      "slug": "kaufman-trailers"
+    },
+    {
+      "id": 17977,
+      "name": "KAUFMAN TRAILERS OF NC",
+      "slug": "kaufman-trailers-of-nc"
+    },
+    {
+      "id": 20800,
+      "name": "KAUFMAN TRAILERS OF SC",
+      "slug": "kaufman-trailers-of-sc"
+    },
+    {
+      "id": 22701,
+      "name": "TurfMaker Corporation",
+      "slug": "turfmaker-corporation"
+    },
+    {
+      "id": 26220,
+      "name": "Kaufman Trailers of NE, Inc.",
+      "slug": "kaufman-trailers-of-ne-inc"
+    },
+    {
+      "id": 27784,
+      "name": "FM Aerovault",
+      "slug": "fm-aerovault"
+    },
+    {
+      "id": 30315,
+      "name": "CF650",
+      "slug": "cf650"
+    },
+    {
+      "id": 30480,
+      "name": "CF125",
+      "slug": "cf125"
+    },
+    {
+      "id": 30481,
+      "name": "CF300",
+      "slug": "cf300"
+    },
+    {
+      "id": 30482,
+      "name": "CF700",
+      "slug": "cf700"
+    },
+    {
+      "id": 31116,
+      "name": "Kaufman Trailers Group, LLC",
+      "slug": "kaufman-trailers-group-llc"
+    },
+    {
+      "id": 31927,
+      "name": "Papio",
+      "slug": "papio"
+    },
+    {
+      "id": 31928,
+      "name": "300NK",
+      "slug": "300nk"
+    },
+    {
+      "id": 31929,
+      "name": "300SS",
+      "slug": "300ss"
+    },
+    {
+      "id": 31930,
+      "name": "450SS",
+      "slug": "450ss"
+    },
+    {
+      "id": 31931,
+      "name": "650NK",
+      "slug": "650nk"
+    },
+    {
+      "id": 31932,
+      "name": "650 ADVentura",
+      "slug": "650-adventura"
+    },
+    {
+      "id": 31933,
+      "name": "700CL-X",
+      "slug": "700cl-x"
+    },
+    {
+      "id": 31934,
+      "name": "IBEX 800",
+      "slug": "ibex-800"
+    },
+    {
+      "id": 31936,
+      "name": "CFORCE",
+      "slug": "cforce"
+    },
+    {
+      "id": 31937,
+      "name": "UFORCE",
+      "slug": "uforce"
+    },
+    {
+      "id": 31938,
+      "name": "ZFORCE",
+      "slug": "zforce"
+    },
+    {
+      "id": 33599,
+      "name": "FM",
+      "slug": "fm"
+    },
+    {
+      "id": 36103,
+      "name": "450NK",
+      "slug": "450nk"
+    },
+    {
+      "id": 36104,
+      "name": "IBEX",
+      "slug": "ibex"
+    },
+    {
+      "id": 36105,
+      "name": "450CL",
+      "slug": "450cl"
+    },
+    {
+      "id": 36106,
+      "name": "675SS",
+      "slug": "675ss"
+    },
+    {
+      "id": 36107,
+      "name": "675NK",
+      "slug": "675nk"
+    },
+    {
+      "id": 36108,
+      "name": "800NK",
+      "slug": "800nk"
+    },
+    {
+      "id": 37292,
+      "name": "Golf",
+      "slug": "golf"
+    },
+    {
+      "id": 37293,
+      "name": "RV",
+      "slug": "rv"
+    },
+    {
+      "id": 37296,
+      "name": "SV",
+      "slug": "sv"
+    },
+    {
+      "id": 37297,
+      "name": "MG",
+      "slug": "mg"
+    },
+    {
+      "id": 37298,
+      "name": "FT",
+      "slug": "ft"
+    },
+    {
+      "id": 38556,
+      "name": "IBEX 950",
+      "slug": "ibex-950"
+    },
+    {
+      "id": 38557,
+      "name": "XFORCE",
+      "slug": "xforce"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5074,
+  "name": "MOTOR TRUCK AND TRAILER CO",
+  "slug": "motor-truck-and-trailer-co",
+  "logo": "logos/motor-truck-and-trailer-co.svg",
+  "models": [
+    {
+      "id": 12521,
+      "name": "Motor Truck and Trailer Co",
+      "slug": "motor-truck-and-trailer-co"
+    }
+  ]
+}

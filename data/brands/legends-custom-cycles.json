@@ -1,0 +1,13 @@
+{
+  "id": 2392,
+  "name": "LEGENDS CUSTOM CYCLES",
+  "slug": "legends-custom-cycles",
+  "logo": "logos/legends-custom-cycles.svg",
+  "models": [
+    {
+      "id": 6170,
+      "name": "Legends Custom Cycles",
+      "slug": "legends-custom-cycles"
+    }
+  ]
+}

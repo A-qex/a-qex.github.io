@@ -1,0 +1,48 @@
+{
+  "id": 2081,
+  "name": "LUXE",
+  "slug": "luxe",
+  "logo": "logos/luxe.svg",
+  "models": [
+    {
+      "id": 5837,
+      "name": "Luxe",
+      "slug": "luxe"
+    },
+    {
+      "id": 18097,
+      "name": "DELUXE WELDING INC.",
+      "slug": "deluxe-welding-inc"
+    },
+    {
+      "id": 23100,
+      "name": "Deluxe Bumper Works",
+      "slug": "deluxe-bumper-works"
+    },
+    {
+      "id": 31096,
+      "name": "LUXE MFG. LLC",
+      "slug": "luxe-mfg-llc"
+    },
+    {
+      "id": 37616,
+      "name": "Deluxe Trailers",
+      "slug": "deluxe-trailers"
+    },
+    {
+      "id": 38615,
+      "name": "TRAILUXE Specialty",
+      "slug": "trailuxe-specialty"
+    },
+    {
+      "id": 38616,
+      "name": "Heavy Duty",
+      "slug": "heavy-duty"
+    },
+    {
+      "id": 38617,
+      "name": "Reserve",
+      "slug": "reserve"
+    }
+  ]
+}

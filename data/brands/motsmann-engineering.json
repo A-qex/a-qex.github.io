@@ -1,0 +1,13 @@
+{
+  "id": 13414,
+  "name": "MOTSMANN ENGINEERING",
+  "slug": "motsmann-engineering",
+  "logo": "logos/motsmann-engineering.svg",
+  "models": [
+    {
+      "id": 35551,
+      "name": "Motsmann Engineering",
+      "slug": "motsmann-engineering"
+    }
+  ]
+}

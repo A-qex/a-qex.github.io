@@ -1,0 +1,13 @@
+{
+  "id": 2243,
+  "name": "LUMPKIN ENTERPRISES",
+  "slug": "lumpkin-enterprises",
+  "logo": "logos/lumpkin-enterprises.svg",
+  "models": [
+    {
+      "id": 6037,
+      "name": "Lumpkin Enterprises",
+      "slug": "lumpkin-enterprises"
+    }
+  ]
+}

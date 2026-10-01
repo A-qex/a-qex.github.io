@@ -1,0 +1,13 @@
+{
+  "id": 8359,
+  "name": "KANSAS KUSTOMS",
+  "slug": "kansas-kustoms",
+  "logo": "logos/kansas-kustoms.svg",
+  "models": [
+    {
+      "id": 22202,
+      "name": "Kansas Kustoms",
+      "slug": "kansas-kustoms"
+    }
+  ]
+}

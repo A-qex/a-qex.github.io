@@ -1,0 +1,13 @@
+{
+  "id": 12603,
+  "name": "JEGA TRAILERS",
+  "slug": "jega-trailers",
+  "logo": "logos/jega-trailers.svg",
+  "models": [
+    {
+      "id": 33102,
+      "name": "JEGA TRAILERS",
+      "slug": "jega-trailers"
+    }
+  ]
+}

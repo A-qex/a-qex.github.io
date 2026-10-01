@@ -1,0 +1,13 @@
+{
+  "id": 8390,
+  "name": "LMC",
+  "slug": "lmc",
+  "logo": "logos/lmc.svg",
+  "models": [
+    {
+      "id": 22266,
+      "name": "Lehman Mfg Co Inc Trailer",
+      "slug": "lehman-mfg-co-inc-trailer"
+    }
+  ]
+}

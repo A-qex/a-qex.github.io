@@ -1,0 +1,13 @@
+{
+  "id": 10607,
+  "name": "MAUSLEIN FUEL MAX",
+  "slug": "mauslein-fuel-max",
+  "logo": "logos/mauslein-fuel-max.svg",
+  "models": [
+    {
+      "id": 27934,
+      "name": "Mauslein Fuel Max",
+      "slug": "mauslein-fuel-max"
+    }
+  ]
+}

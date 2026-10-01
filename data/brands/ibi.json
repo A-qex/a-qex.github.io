@@ -1,0 +1,28 @@
+{
+  "id": 1703,
+  "name": "IBI",
+  "slug": "ibi",
+  "logo": "logos/ibi.svg",
+  "models": [
+    {
+      "id": 5353,
+      "name": "IBI",
+      "slug": "ibi"
+    },
+    {
+      "id": 6905,
+      "name": "Multiphibious Bike",
+      "slug": "multiphibious-bike"
+    },
+    {
+      "id": 23015,
+      "name": "Amphibian Boat Trailers, Inc.",
+      "slug": "amphibian-boat-trailers-inc"
+    },
+    {
+      "id": 27208,
+      "name": "Multiphibious Trike",
+      "slug": "multiphibious-trike"
+    }
+  ]
+}

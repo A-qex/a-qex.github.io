@@ -1,0 +1,13 @@
+{
+  "id": 2735,
+  "name": "HITMAN CHOPPERS",
+  "slug": "hitman-choppers",
+  "logo": "logos/hitman-choppers.svg",
+  "models": [
+    {
+      "id": 6653,
+      "name": "Hitman Choppers",
+      "slug": "hitman-choppers"
+    }
+  ]
+}

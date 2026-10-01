@@ -1,0 +1,23 @@
+{
+  "id": 14198,
+  "name": "LAUGHLIN",
+  "slug": "laughlin",
+  "logo": "logos/laughlin.svg",
+  "models": [
+    {
+      "id": 22826,
+      "name": "McLaughlin Refuse Equip., Inc.",
+      "slug": "mclaughlin-refuse-equip-inc"
+    },
+    {
+      "id": 26890,
+      "name": "CS418",
+      "slug": "cs418"
+    },
+    {
+      "id": 38416,
+      "name": "Laughlin",
+      "slug": "laughlin"
+    }
+  ]
+}

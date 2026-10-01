@@ -1,0 +1,13 @@
+{
+  "id": 10768,
+  "name": "LORDSTOWN",
+  "slug": "lordstown",
+  "logo": "logos/lordstown.svg",
+  "models": [
+    {
+      "id": 28258,
+      "name": "Endurance",
+      "slug": "endurance"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9914,
+  "name": "LONGWAY",
+  "slug": "longway",
+  "logo": "logos/longway.svg",
+  "models": [
+    {
+      "id": 25538,
+      "name": "Longway",
+      "slug": "longway"
+    }
+  ]
+}

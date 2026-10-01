@@ -1,0 +1,13 @@
+{
+  "id": 13545,
+  "name": "LOVE FOR YOU TRAILERS",
+  "slug": "love-for-you-trailers",
+  "logo": "logos/love-for-you-trailers.svg",
+  "models": [
+    {
+      "id": 36071,
+      "name": "Love for You Trailers",
+      "slug": "love-for-you-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1232,
+  "name": "MAN CAVE RV",
+  "slug": "man-cave-rv",
+  "logo": "logos/man-cave-rv.svg",
+  "models": [
+    {
+      "id": 4558,
+      "name": "Man cave RV",
+      "slug": "man-cave-rv"
+    }
+  ]
+}

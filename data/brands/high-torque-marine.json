@@ -1,0 +1,13 @@
+{
+  "id": 4158,
+  "name": "HIGH TORQUE MARINE",
+  "slug": "high-torque-marine",
+  "logo": "logos/high-torque-marine.svg",
+  "models": [
+    {
+      "id": 8916,
+      "name": "High Torque Marine",
+      "slug": "high-torque-marine"
+    }
+  ]
+}

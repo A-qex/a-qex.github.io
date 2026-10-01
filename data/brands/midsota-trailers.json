@@ -1,0 +1,13 @@
+{
+  "id": 10694,
+  "name": "MIDSOTA TRAILERS",
+  "slug": "midsota-trailers",
+  "logo": "logos/midsota-trailers.svg",
+  "models": [
+    {
+      "id": 28121,
+      "name": "Midsota Trailers",
+      "slug": "midsota-trailers"
+    }
+  ]
+}

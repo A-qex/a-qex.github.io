@@ -1,0 +1,13 @@
+{
+  "id": 10163,
+  "name": "FAST CARGO LLC",
+  "slug": "fast-cargo-llc",
+  "logo": "logos/fast-cargo-llc.svg",
+  "models": [
+    {
+      "id": 26328,
+      "name": "FAST CARGO LLC",
+      "slug": "fast-cargo-llc"
+    }
+  ]
+}

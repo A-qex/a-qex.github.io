@@ -1,0 +1,13 @@
+{
+  "id": 13284,
+  "name": "MTI",
+  "slug": "mti",
+  "logo": "logos/mti.svg",
+  "models": [
+    {
+      "id": 35247,
+      "name": "MTI",
+      "slug": "mti"
+    }
+  ]
+}

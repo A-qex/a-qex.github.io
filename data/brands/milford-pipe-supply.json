@@ -1,0 +1,13 @@
+{
+  "id": 4265,
+  "name": "MILFORD PIPE & SUPPLY",
+  "slug": "milford-pipe-supply",
+  "logo": "logos/milford-pipe-supply.svg",
+  "models": [
+    {
+      "id": 9047,
+      "name": "Milford Pipe & Supply",
+      "slug": "milford-pipe-supply"
+    }
+  ]
+}

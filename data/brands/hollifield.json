@@ -1,0 +1,13 @@
+{
+  "id": 11729,
+  "name": "HOLLIFIELD",
+  "slug": "hollifield",
+  "logo": "logos/hollifield.svg",
+  "models": [
+    {
+      "id": 30332,
+      "name": "HOLLIFIELD",
+      "slug": "hollifield"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9778,
+  "name": "METALWERX TRAILERS",
+  "slug": "metalwerx-trailers",
+  "logo": "logos/metalwerx-trailers.svg",
+  "models": [
+    {
+      "id": 25104,
+      "name": "Metalwerx Trailers",
+      "slug": "metalwerx-trailers"
+    }
+  ]
+}

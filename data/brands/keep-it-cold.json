@@ -1,0 +1,13 @@
+{
+  "id": 10273,
+  "name": "KEEP IT COLD",
+  "slug": "keep-it-cold",
+  "logo": "logos/keep-it-cold.svg",
+  "models": [
+    {
+      "id": 27086,
+      "name": "Keep It Cold",
+      "slug": "keep-it-cold"
+    }
+  ]
+}

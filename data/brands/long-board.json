@@ -1,0 +1,13 @@
+{
+  "id": 10604,
+  "name": "LONG BOARD",
+  "slug": "long-board",
+  "logo": "logos/long-board.svg",
+  "models": [
+    {
+      "id": 27900,
+      "name": "Long Board",
+      "slug": "long-board"
+    }
+  ]
+}

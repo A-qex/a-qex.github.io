@@ -1,0 +1,18 @@
+{
+  "id": 5651,
+  "name": "J & J TRAILER",
+  "slug": "j-j-trailer",
+  "logo": "logos/j-j-trailer.svg",
+  "models": [
+    {
+      "id": 14541,
+      "name": "J & J Trailer",
+      "slug": "j-j-trailer"
+    },
+    {
+      "id": 30149,
+      "name": "J & J TRAILER REPAIR",
+      "slug": "j-j-trailer-repair"
+    }
+  ]
+}

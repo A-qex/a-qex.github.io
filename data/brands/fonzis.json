@@ -1,0 +1,13 @@
+{
+  "id": 10914,
+  "name": "FONZIS",
+  "slug": "fonzis",
+  "logo": "logos/fonzis.svg",
+  "models": [
+    {
+      "id": 28584,
+      "name": "Fonzis",
+      "slug": "fonzis"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13155,
+  "name": "MPJ",
+  "slug": "mpj",
+  "logo": "logos/mpj.svg",
+  "models": [
+    {
+      "id": 34869,
+      "name": "Hunt & Play",
+      "slug": "hunt-play"
+    }
+  ]
+}

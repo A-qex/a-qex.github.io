@@ -1,0 +1,13 @@
+{
+  "id": 2755,
+  "name": "HJV TRAILERS LLC",
+  "slug": "hjv-trailers-llc",
+  "logo": "logos/hjv-trailers-llc.svg",
+  "models": [
+    {
+      "id": 6681,
+      "name": "HJV Trailers LLC",
+      "slug": "hjv-trailers-llc"
+    }
+  ]
+}

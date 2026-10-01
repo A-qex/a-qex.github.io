@@ -1,0 +1,13 @@
+{
+  "id": 2628,
+  "name": "NASH MOTOCYCLES",
+  "slug": "nash-motocycles",
+  "logo": "logos/nash-motocycles.svg",
+  "models": [
+    {
+      "id": 6469,
+      "name": "Nash Motocycles",
+      "slug": "nash-motocycles"
+    }
+  ]
+}

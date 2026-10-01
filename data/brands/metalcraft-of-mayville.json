@@ -1,0 +1,13 @@
+{
+  "id": 11568,
+  "name": "METALCRAFT OF MAYVILLE",
+  "slug": "metalcraft-of-mayville",
+  "logo": "logos/metalcraft-of-mayville.svg",
+  "models": [
+    {
+      "id": 29868,
+      "name": "Metalcraft of Mayville",
+      "slug": "metalcraft-of-mayville"
+    }
+  ]
+}

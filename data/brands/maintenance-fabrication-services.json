@@ -1,0 +1,13 @@
+{
+  "id": 7671,
+  "name": "MAINTENANCE & FABRICATION SERVICES",
+  "slug": "maintenance-fabrication-services",
+  "logo": "logos/maintenance-fabrication-services.svg",
+  "models": [
+    {
+      "id": 20666,
+      "name": "Maintenance & Fabrication Services",
+      "slug": "maintenance-fabrication-services"
+    }
+  ]
+}

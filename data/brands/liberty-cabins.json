@@ -1,0 +1,13 @@
+{
+  "id": 5300,
+  "name": "LIBERTY CABINS",
+  "slug": "liberty-cabins",
+  "logo": "logos/liberty-cabins.svg",
+  "models": [
+    {
+      "id": 13522,
+      "name": "LIBERTY CABINS",
+      "slug": "liberty-cabins"
+    }
+  ]
+}

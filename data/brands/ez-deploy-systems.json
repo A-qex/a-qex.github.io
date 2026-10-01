@@ -1,0 +1,13 @@
+{
+  "id": 894,
+  "name": "EZ DEPLOY SYSTEMS",
+  "slug": "ez-deploy-systems",
+  "logo": "logos/ez-deploy-systems.svg",
+  "models": [
+    {
+      "id": 4069,
+      "name": "EZ Deploy Systems",
+      "slug": "ez-deploy-systems"
+    }
+  ]
+}

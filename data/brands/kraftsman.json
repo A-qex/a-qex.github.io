@@ -1,0 +1,128 @@
+{
+  "id": 13983,
+  "name": "KRAFTSMAN",
+  "slug": "kraftsman",
+  "logo": "logos/kraftsman.svg",
+  "models": [
+    {
+      "id": 37435,
+      "name": "LS",
+      "slug": "ls"
+    },
+    {
+      "id": 37436,
+      "name": "LX",
+      "slug": "lx"
+    },
+    {
+      "id": 37437,
+      "name": "L3",
+      "slug": "l3"
+    },
+    {
+      "id": 37438,
+      "name": "L4",
+      "slug": "l4"
+    },
+    {
+      "id": 37439,
+      "name": "C3",
+      "slug": "c3"
+    },
+    {
+      "id": 37440,
+      "name": "C4",
+      "slug": "c4"
+    },
+    {
+      "id": 37441,
+      "name": "C5",
+      "slug": "c5"
+    },
+    {
+      "id": 37442,
+      "name": "E5",
+      "slug": "e5"
+    },
+    {
+      "id": 37443,
+      "name": "E6",
+      "slug": "e6"
+    },
+    {
+      "id": 37444,
+      "name": "E8",
+      "slug": "e8"
+    },
+    {
+      "id": 37445,
+      "name": "T6",
+      "slug": "t6"
+    },
+    {
+      "id": 37446,
+      "name": "FT",
+      "slug": "ft"
+    },
+    {
+      "id": 37447,
+      "name": "F1",
+      "slug": "f1"
+    },
+    {
+      "id": 37448,
+      "name": "FS",
+      "slug": "fs"
+    },
+    {
+      "id": 37449,
+      "name": "FL",
+      "slug": "fl"
+    },
+    {
+      "id": 37450,
+      "name": "G1",
+      "slug": "g1"
+    },
+    {
+      "id": 37451,
+      "name": "GS",
+      "slug": "gs"
+    },
+    {
+      "id": 37452,
+      "name": "GL",
+      "slug": "gl"
+    },
+    {
+      "id": 37453,
+      "name": "G4",
+      "slug": "g4"
+    },
+    {
+      "id": 37454,
+      "name": "GX",
+      "slug": "gx"
+    },
+    {
+      "id": 37455,
+      "name": "HP",
+      "slug": "hp"
+    },
+    {
+      "id": 37456,
+      "name": "HD",
+      "slug": "hd"
+    },
+    {
+      "id": 37457,
+      "name": "HK",
+      "slug": "hk"
+    },
+    {
+      "id": 37458,
+      "name": "HT",
+      "slug": "ht"
+    }
+  ]
+}

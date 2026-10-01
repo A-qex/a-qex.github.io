@@ -1,0 +1,13 @@
+{
+  "id": 9613,
+  "name": "JONES TRAILER SALES",
+  "slug": "jones-trailer-sales",
+  "logo": "logos/jones-trailer-sales.svg",
+  "models": [
+    {
+      "id": 24067,
+      "name": "Jones Trailer Sales",
+      "slug": "jones-trailer-sales"
+    }
+  ]
+}

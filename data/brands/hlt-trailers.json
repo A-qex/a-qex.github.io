@@ -1,0 +1,13 @@
+{
+  "id": 5298,
+  "name": "HLT TRAILERS",
+  "slug": "hlt-trailers",
+  "logo": "logos/hlt-trailers.svg",
+  "models": [
+    {
+      "id": 13492,
+      "name": "HLT TRAILERS",
+      "slug": "hlt-trailers"
+    }
+  ]
+}

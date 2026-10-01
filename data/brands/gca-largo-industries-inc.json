@@ -1,0 +1,13 @@
+{
+  "id": 8233,
+  "name": "GCA - LARGO INDUSTRIES INC",
+  "slug": "gca-largo-industries-inc",
+  "logo": "logos/gca-largo-industries-inc.svg",
+  "models": [
+    {
+      "id": 21920,
+      "name": "Pressure Washer",
+      "slug": "pressure-washer"
+    }
+  ]
+}

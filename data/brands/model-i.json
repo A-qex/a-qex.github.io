@@ -1,0 +1,18 @@
+{
+  "id": 11954,
+  "name": "MODEL I",
+  "slug": "model-i",
+  "logo": "logos/model-i.svg",
+  "models": [
+    {
+      "id": 17914,
+      "name": "New Generation Park Model Inc",
+      "slug": "new-generation-park-model-inc"
+    },
+    {
+      "id": 30891,
+      "name": "Model I",
+      "slug": "model-i"
+    }
+  ]
+}

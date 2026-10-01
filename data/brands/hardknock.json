@@ -1,0 +1,13 @@
+{
+  "id": 4840,
+  "name": "HARDKNOCK",
+  "slug": "hardknock",
+  "logo": "logos/hardknock.svg",
+  "models": [
+    {
+      "id": 7430,
+      "name": "HK 50",
+      "slug": "hk-50"
+    }
+  ]
+}

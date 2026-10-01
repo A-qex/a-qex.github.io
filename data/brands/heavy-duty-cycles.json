@@ -1,0 +1,13 @@
+{
+  "id": 2335,
+  "name": "HEAVY DUTY CYCLES",
+  "slug": "heavy-duty-cycles",
+  "logo": "logos/heavy-duty-cycles.svg",
+  "models": [
+    {
+      "id": 6101,
+      "name": "Heavy Duty Cycles",
+      "slug": "heavy-duty-cycles"
+    }
+  ]
+}

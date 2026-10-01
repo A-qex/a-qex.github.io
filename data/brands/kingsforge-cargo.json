@@ -1,0 +1,13 @@
+{
+  "id": 14062,
+  "name": "KINGSFORGE CARGO",
+  "slug": "kingsforge-cargo",
+  "logo": "logos/kingsforge-cargo.svg",
+  "models": [
+    {
+      "id": 37873,
+      "name": "KingsForge Cargo",
+      "slug": "kingsforge-cargo"
+    }
+  ]
+}

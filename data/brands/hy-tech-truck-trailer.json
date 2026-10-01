@@ -1,0 +1,13 @@
+{
+  "id": 1690,
+  "name": "HY-TECH TRUCK & TRAILER",
+  "slug": "hy-tech-truck-trailer",
+  "logo": "logos/hy-tech-truck-trailer.svg",
+  "models": [
+    {
+      "id": 5705,
+      "name": "Hy-Tech Truck & Trailer",
+      "slug": "hy-tech-truck-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2114,
+  "name": "LOG - MASTER PORTABLE",
+  "slug": "log-master-portable",
+  "logo": "logos/log-master-portable.svg",
+  "models": [
+    {
+      "id": 5883,
+      "name": "Log - Master Portable",
+      "slug": "log-master-portable"
+    }
+  ]
+}

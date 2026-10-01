@@ -1,0 +1,13 @@
+{
+  "id": 1656,
+  "name": "HORIZON MANUFACTURING",
+  "slug": "horizon-manufacturing",
+  "logo": "logos/horizon-manufacturing.svg",
+  "models": [
+    {
+      "id": 5693,
+      "name": "Horizon Manufacturing",
+      "slug": "horizon-manufacturing"
+    }
+  ]
+}

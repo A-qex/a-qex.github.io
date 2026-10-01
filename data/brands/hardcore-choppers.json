@@ -1,0 +1,13 @@
+{
+  "id": 6638,
+  "name": "HARDCORE CHOPPERS",
+  "slug": "hardcore-choppers",
+  "logo": "logos/hardcore-choppers.svg",
+  "models": [
+    {
+      "id": 18001,
+      "name": "HARDCORE CHOPPERS",
+      "slug": "hardcore-choppers"
+    }
+  ]
+}

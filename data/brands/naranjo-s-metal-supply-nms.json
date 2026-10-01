@@ -1,0 +1,23 @@
+{
+  "id": 14192,
+  "name": "NARANJO'S METAL SUPPLY (NMS)",
+  "slug": "naranjo-s-metal-supply-nms",
+  "logo": "logos/naranjo-s-metal-supply-nms.svg",
+  "models": [
+    {
+      "id": 38384,
+      "name": "FB14K-20",
+      "slug": "fb14k-20"
+    },
+    {
+      "id": 38385,
+      "name": "UT7K-16",
+      "slug": "ut7k-16"
+    },
+    {
+      "id": 38386,
+      "name": "DT10K-12",
+      "slug": "dt10k-12"
+    }
+  ]
+}

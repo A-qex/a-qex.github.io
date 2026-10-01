@@ -1,0 +1,13 @@
+{
+  "id": 4930,
+  "name": "ISLAND CART",
+  "slug": "island-cart",
+  "logo": "logos/island-cart.svg",
+  "models": [
+    {
+      "id": 12035,
+      "name": "Island Cart",
+      "slug": "island-cart"
+    }
+  ]
+}

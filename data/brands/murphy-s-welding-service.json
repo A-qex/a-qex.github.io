@@ -1,0 +1,13 @@
+{
+  "id": 7454,
+  "name": "MURPHY'S WELDING SERVICE",
+  "slug": "murphy-s-welding-service",
+  "logo": "logos/murphy-s-welding-service.svg",
+  "models": [
+    {
+      "id": 19847,
+      "name": "Light Angle Trailer",
+      "slug": "light-angle-trailer"
+    }
+  ]
+}

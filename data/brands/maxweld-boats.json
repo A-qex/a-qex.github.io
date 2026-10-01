@@ -1,0 +1,13 @@
+{
+  "id": 2227,
+  "name": "MAXWELD BOATS",
+  "slug": "maxweld-boats",
+  "logo": "logos/maxweld-boats.svg",
+  "models": [
+    {
+      "id": 6020,
+      "name": "Maxweld Boats, Inc.",
+      "slug": "maxweld-boats-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11960,
+  "name": "J&J TRAILER STAR",
+  "slug": "j-j-trailer-star",
+  "logo": "logos/j-j-trailer-star.svg",
+  "models": [
+    {
+      "id": 30895,
+      "name": "J&J Trailer Star",
+      "slug": "j-j-trailer-star"
+    }
+  ]
+}

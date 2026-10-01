@@ -1,0 +1,13 @@
+{
+  "id": 6619,
+  "name": "K&K REPAIR SERVICE",
+  "slug": "k-k-repair-service",
+  "logo": "logos/k-k-repair-service.svg",
+  "models": [
+    {
+      "id": 17982,
+      "name": "K&K REPAIR SERVICE",
+      "slug": "k-k-repair-service"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 4687,
+  "name": "MONARCH",
+  "slug": "monarch",
+  "logo": "logos/monarch.svg",
+  "models": [
+    {
+      "id": 9949,
+      "name": "Monarch, LLC",
+      "slug": "monarch-llc"
+    },
+    {
+      "id": 15863,
+      "name": "Monarch Trailer",
+      "slug": "monarch-trailer"
+    },
+    {
+      "id": 19783,
+      "name": "Luggage Trailer",
+      "slug": "luggage-trailer"
+    },
+    {
+      "id": 23049,
+      "name": "Monarch Trailers Co",
+      "slug": "monarch-trailers-co"
+    },
+    {
+      "id": 24878,
+      "name": "Monarch - VC",
+      "slug": "monarch-vc"
+    }
+  ]
+}

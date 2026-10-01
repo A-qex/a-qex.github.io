@@ -1,0 +1,38 @@
+{
+  "id": 2166,
+  "name": "LONG CHIH INDUSTRIAL",
+  "slug": "long-chih-industrial",
+  "logo": "logos/long-chih-industrial.svg",
+  "models": [
+    {
+      "id": 5943,
+      "name": "Long Chih Industrial",
+      "slug": "long-chih-industrial"
+    },
+    {
+      "id": 15164,
+      "name": "LCI850T",
+      "slug": "lci850t"
+    },
+    {
+      "id": 15165,
+      "name": "LCI-860T",
+      "slug": "lci-860t"
+    },
+    {
+      "id": 15166,
+      "name": "LCI-851T",
+      "slug": "lci-851t"
+    },
+    {
+      "id": 20448,
+      "name": "LCI-748TC",
+      "slug": "lci-748tc"
+    },
+    {
+      "id": 23942,
+      "name": "LCI - 832T",
+      "slug": "lci-832t"
+    }
+  ]
+}

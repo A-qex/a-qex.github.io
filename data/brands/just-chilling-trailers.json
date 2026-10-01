@@ -1,0 +1,13 @@
+{
+  "id": 13837,
+  "name": "JUST CHILLING TRAILERS",
+  "slug": "just-chilling-trailers",
+  "logo": "logos/just-chilling-trailers.svg",
+  "models": [
+    {
+      "id": 37167,
+      "name": "Just Chilling Trailers",
+      "slug": "just-chilling-trailers"
+    }
+  ]
+}

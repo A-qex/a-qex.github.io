@@ -1,0 +1,18 @@
+{
+  "id": 5434,
+  "name": "LIDDELL",
+  "slug": "liddell",
+  "logo": "logos/liddell.svg",
+  "models": [
+    {
+      "id": 14142,
+      "name": "Liddell Trailers",
+      "slug": "liddell-trailers"
+    },
+    {
+      "id": 30608,
+      "name": "FABRICACIONES Y SERVICIOS DE MEXICO SA DE CV ( FASEMEX/ LIDDELL)",
+      "slug": "fabricaciones-y-servicios-de-mexico-sa-de-cv-fasemex-liddell"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9980,
+  "name": "GP TRAILERS INC",
+  "slug": "gp-trailers-inc",
+  "logo": "logos/gp-trailers-inc.svg",
+  "models": [
+    {
+      "id": 25832,
+      "name": "GP Trailers Inc",
+      "slug": "gp-trailers-inc"
+    }
+  ]
+}

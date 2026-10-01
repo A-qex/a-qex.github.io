@@ -1,0 +1,13 @@
+{
+  "id": 2569,
+  "name": "MONSOON MARINE",
+  "slug": "monsoon-marine",
+  "logo": "logos/monsoon-marine.svg",
+  "models": [
+    {
+      "id": 6398,
+      "name": "Monsoon Marine",
+      "slug": "monsoon-marine"
+    }
+  ]
+}

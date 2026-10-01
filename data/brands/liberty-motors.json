@@ -1,0 +1,13 @@
+{
+  "id": 1944,
+  "name": "LIBERTY MOTORS",
+  "slug": "liberty-motors",
+  "logo": "logos/liberty-motors.svg",
+  "models": [
+    {
+      "id": 5475,
+      "name": "LIBERTY MOTORS",
+      "slug": "liberty-motors"
+    }
+  ]
+}

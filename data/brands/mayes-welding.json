@@ -1,0 +1,13 @@
+{
+  "id": 7653,
+  "name": "MAYES WELDING",
+  "slug": "mayes-welding",
+  "logo": "logos/mayes-welding.svg",
+  "models": [
+    {
+      "id": 20618,
+      "name": "Mayes Welding Trailer",
+      "slug": "mayes-welding-trailer"
+    }
+  ]
+}

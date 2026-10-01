@@ -1,0 +1,38 @@
+{
+  "id": 1057,
+  "name": "FRONTIER RV",
+  "slug": "frontier-rv",
+  "logo": "logos/frontier-rv.svg",
+  "models": [
+    {
+      "id": 4337,
+      "name": "Lake Park",
+      "slug": "lake-park"
+    },
+    {
+      "id": 4338,
+      "name": "Trax",
+      "slug": "trax"
+    },
+    {
+      "id": 4340,
+      "name": "Grand Bayou",
+      "slug": "grand-bayou"
+    },
+    {
+      "id": 4341,
+      "name": "Hyperlite",
+      "slug": "hyperlite"
+    },
+    {
+      "id": 4343,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 4421,
+      "name": "Tazor",
+      "slug": "tazor"
+    }
+  ]
+}

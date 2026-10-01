@@ -1,0 +1,13 @@
+{
+  "id": 11071,
+  "name": "LOAD READY",
+  "slug": "load-ready",
+  "logo": "logos/load-ready.svg",
+  "models": [
+    {
+      "id": 28973,
+      "name": "LOAD READY",
+      "slug": "load-ready"
+    }
+  ]
+}

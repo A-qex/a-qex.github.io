@@ -1,0 +1,78 @@
+{
+  "id": 4273,
+  "name": "LEGEND",
+  "slug": "legend",
+  "logo": "logos/legend.svg",
+  "models": [
+    {
+      "id": 6169,
+      "name": "lege",
+      "slug": "lege"
+    },
+    {
+      "id": 6170,
+      "name": "Legends Custom Cycles",
+      "slug": "legends-custom-cycles"
+    },
+    {
+      "id": 9055,
+      "name": "Legend",
+      "slug": "legend"
+    },
+    {
+      "id": 9056,
+      "name": "Legend Valley Products / O'Brien MFG",
+      "slug": "legend-valley-products-o-brien-mfg"
+    },
+    {
+      "id": 9057,
+      "name": "Legends Motorsports LLC.",
+      "slug": "legends-motorsports-llc"
+    },
+    {
+      "id": 11890,
+      "name": "Legend Manufacturing Inc",
+      "slug": "legend-manufacturing-inc"
+    },
+    {
+      "id": 17865,
+      "name": "Legend Ice House",
+      "slug": "legend-ice-house"
+    },
+    {
+      "id": 19818,
+      "name": "Legend Trailers Inc",
+      "slug": "legend-trailers-inc"
+    },
+    {
+      "id": 22430,
+      "name": "Legend One Mfg. Inc Trailer",
+      "slug": "legend-one-mfg-inc-trailer"
+    },
+    {
+      "id": 25528,
+      "name": "Legend Outdoors Trailers",
+      "slug": "legend-outdoors-trailers"
+    },
+    {
+      "id": 33873,
+      "name": "LEGENDARY TRAILERS",
+      "slug": "legendary-trailers"
+    },
+    {
+      "id": 35350,
+      "name": "Jawa",
+      "slug": "jawa"
+    },
+    {
+      "id": 35351,
+      "name": "Yezdi",
+      "slug": "yezdi"
+    },
+    {
+      "id": 35352,
+      "name": "BSA",
+      "slug": "bsa"
+    }
+  ]
+}

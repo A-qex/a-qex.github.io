@@ -1,0 +1,13 @@
+{
+  "id": 13015,
+  "name": "FTD",
+  "slug": "ftd",
+  "logo": "logos/ftd.svg",
+  "models": [
+    {
+      "id": 34286,
+      "name": "FTD",
+      "slug": "ftd"
+    }
+  ]
+}

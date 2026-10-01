@@ -1,0 +1,13 @@
+{
+  "id": 7239,
+  "name": "MOORE ENTERPRESES",
+  "slug": "moore-enterpreses",
+  "logo": "logos/moore-enterpreses.svg",
+  "models": [
+    {
+      "id": 19559,
+      "name": "Moore Enterpreses",
+      "slug": "moore-enterpreses"
+    }
+  ]
+}

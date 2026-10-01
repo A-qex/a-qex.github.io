@@ -1,0 +1,13 @@
+{
+  "id": 11920,
+  "name": "GRANDVIEW",
+  "slug": "grandview",
+  "logo": "logos/grandview.svg",
+  "models": [
+    {
+      "id": 30769,
+      "name": "Grandview",
+      "slug": "grandview"
+    }
+  ]
+}

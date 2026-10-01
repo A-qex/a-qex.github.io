@@ -1,0 +1,13 @@
+{
+  "id": 6264,
+  "name": "GRUPPE B",
+  "slug": "gruppe-b",
+  "logo": "logos/gruppe-b.svg",
+  "models": [
+    {
+      "id": 17378,
+      "name": "Gruppe B",
+      "slug": "gruppe-b"
+    }
+  ]
+}

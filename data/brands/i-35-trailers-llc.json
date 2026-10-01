@@ -1,0 +1,13 @@
+{
+  "id": 10867,
+  "name": "I-35 TRAILERS LLC",
+  "slug": "i-35-trailers-llc",
+  "logo": "logos/i-35-trailers-llc.svg",
+  "models": [
+    {
+      "id": 28426,
+      "name": "I-35 Trailers LLC",
+      "slug": "i-35-trailers-llc"
+    }
+  ]
+}

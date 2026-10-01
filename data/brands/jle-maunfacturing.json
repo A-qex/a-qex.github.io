@@ -1,0 +1,13 @@
+{
+  "id": 1866,
+  "name": "JLE MAUNFACTURING",
+  "slug": "jle-maunfacturing",
+  "logo": "logos/jle-maunfacturing.svg",
+  "models": [
+    {
+      "id": 5726,
+      "name": "JLE Maunfacturing",
+      "slug": "jle-maunfacturing"
+    }
+  ]
+}

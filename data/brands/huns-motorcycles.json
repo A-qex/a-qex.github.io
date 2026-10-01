@@ -1,0 +1,13 @@
+{
+  "id": 1779,
+  "name": "HUNS MOTORCYCLES",
+  "slug": "huns-motorcycles",
+  "logo": "logos/huns-motorcycles.svg",
+  "models": [
+    {
+      "id": 27168,
+      "name": "HUNS Motorcycles",
+      "slug": "huns-motorcycles"
+    }
+  ]
+}

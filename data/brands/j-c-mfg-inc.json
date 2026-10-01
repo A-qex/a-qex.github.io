@@ -1,0 +1,13 @@
+{
+  "id": 5745,
+  "name": "J & C MFG INC",
+  "slug": "j-c-mfg-inc",
+  "logo": "logos/j-c-mfg-inc.svg",
+  "models": [
+    {
+      "id": 14995,
+      "name": "J & C Mfg Inc Trailer",
+      "slug": "j-c-mfg-inc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13187,
+  "name": "HELLS CANYON",
+  "slug": "hells-canyon",
+  "logo": "logos/hells-canyon.svg",
+  "models": [
+    {
+      "id": 35012,
+      "name": "Hells Canyon",
+      "slug": "hells-canyon"
+    }
+  ]
+}

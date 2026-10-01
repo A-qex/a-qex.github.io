@@ -1,0 +1,13 @@
+{
+  "id": 14251,
+  "name": "SIEDLER INDUSTRIES",
+  "slug": "siedler-industries",
+  "logo": "logos/siedler-industries.svg",
+  "models": [
+    {
+      "id": 38620,
+      "name": "Siedler Industries",
+      "slug": "siedler-industries"
+    }
+  ]
+}

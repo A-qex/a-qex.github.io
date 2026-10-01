@@ -1,0 +1,18 @@
+{
+  "id": 451,
+  "name": "FULMER FABRICATIONS",
+  "slug": "fulmer-fabrications",
+  "logo": "logos/fulmer-fabrications.svg",
+  "models": [
+    {
+      "id": 1705,
+      "name": "Fulmer Bike",
+      "slug": "fulmer-bike"
+    },
+    {
+      "id": 1706,
+      "name": "Fulmer Trike",
+      "slug": "fulmer-trike"
+    }
+  ]
+}

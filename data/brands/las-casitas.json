@@ -1,0 +1,13 @@
+{
+  "id": 12646,
+  "name": "LAS CASITAS",
+  "slug": "las-casitas",
+  "logo": "logos/las-casitas.svg",
+  "models": [
+    {
+      "id": 33176,
+      "name": "LAS CASITAS",
+      "slug": "las-casitas"
+    }
+  ]
+}

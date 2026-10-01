@@ -1,0 +1,18 @@
+{
+  "id": 7950,
+  "name": "GMR TRAILERS, INC",
+  "slug": "gmr-trailers-inc",
+  "logo": "logos/gmr-trailers-inc.svg",
+  "models": [
+    {
+      "id": 21250,
+      "name": "Aluminum Construction",
+      "slug": "aluminum-construction"
+    },
+    {
+      "id": 21251,
+      "name": "Steel Construction",
+      "slug": "steel-construction"
+    }
+  ]
+}

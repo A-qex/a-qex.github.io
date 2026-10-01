@@ -1,0 +1,98 @@
+{
+  "id": 6218,
+  "name": "LINHAI",
+  "slug": "linhai",
+  "logo": "logos/linhai.svg",
+  "models": [
+    {
+      "id": 13733,
+      "name": "Prince Class",
+      "slug": "prince-class"
+    },
+    {
+      "id": 17231,
+      "name": "Scooter 300",
+      "slug": "scooter-300"
+    },
+    {
+      "id": 17232,
+      "name": "Scooter 260",
+      "slug": "scooter-260"
+    },
+    {
+      "id": 17233,
+      "name": "Scooter 150R",
+      "slug": "scooter-150r"
+    },
+    {
+      "id": 17234,
+      "name": "Scooter 50",
+      "slug": "scooter-50"
+    },
+    {
+      "id": 24870,
+      "name": "LH50QT",
+      "slug": "lh50qt"
+    },
+    {
+      "id": 24871,
+      "name": "LH150T",
+      "slug": "lh150t"
+    },
+    {
+      "id": 24872,
+      "name": "LH260T",
+      "slug": "lh260t"
+    },
+    {
+      "id": 24873,
+      "name": "CUV",
+      "slug": "cuv"
+    },
+    {
+      "id": 24874,
+      "name": "ATV",
+      "slug": "atv"
+    },
+    {
+      "id": 33194,
+      "name": "LH200T",
+      "slug": "lh200t"
+    },
+    {
+      "id": 33195,
+      "name": "LH300T",
+      "slug": "lh300t"
+    },
+    {
+      "id": 33196,
+      "name": "LH400T",
+      "slug": "lh400t"
+    },
+    {
+      "id": 33198,
+      "name": "LH150",
+      "slug": "lh150"
+    },
+    {
+      "id": 33199,
+      "name": "LH500",
+      "slug": "lh500"
+    },
+    {
+      "id": 33200,
+      "name": "LH410U",
+      "slug": "lh410u"
+    },
+    {
+      "id": 33201,
+      "name": "LH1100U",
+      "slug": "lh1100u"
+    },
+    {
+      "id": 33202,
+      "name": "LH800U",
+      "slug": "lh800u"
+    }
+  ]
+}

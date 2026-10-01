@@ -1,0 +1,13 @@
+{
+  "id": 11629,
+  "name": "LJ CUSTOM TRAILERS",
+  "slug": "lj-custom-trailers",
+  "logo": "logos/lj-custom-trailers.svg",
+  "models": [
+    {
+      "id": 30110,
+      "name": "LJ Custom Trailers",
+      "slug": "lj-custom-trailers"
+    }
+  ]
+}

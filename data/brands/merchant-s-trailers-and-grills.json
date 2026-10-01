@@ -1,0 +1,13 @@
+{
+  "id": 2351,
+  "name": "MERCHANT'S TRAILERS AND GRILLS",
+  "slug": "merchant-s-trailers-and-grills",
+  "logo": "logos/merchant-s-trailers-and-grills.svg",
+  "models": [
+    {
+      "id": 6127,
+      "name": "Merchants Trailers and Grills LLC",
+      "slug": "merchants-trailers-and-grills-llc"
+    }
+  ]
+}

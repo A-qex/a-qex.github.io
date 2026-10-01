@@ -1,0 +1,13 @@
+{
+  "id": 2875,
+  "name": "GK MACHINE",
+  "slug": "gk-machine",
+  "logo": "logos/gk-machine.svg",
+  "models": [
+    {
+      "id": 6819,
+      "name": "GK Machine",
+      "slug": "gk-machine"
+    }
+  ]
+}

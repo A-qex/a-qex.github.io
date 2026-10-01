@@ -1,0 +1,13 @@
+{
+  "id": 11786,
+  "name": "IDLE-TIME",
+  "slug": "idle-time",
+  "logo": "logos/idle-time.svg",
+  "models": [
+    {
+      "id": 30431,
+      "name": "Idle-Time",
+      "slug": "idle-time"
+    }
+  ]
+}

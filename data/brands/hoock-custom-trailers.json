@@ -1,0 +1,13 @@
+{
+  "id": 7673,
+  "name": "HOOCK CUSTOM TRAILERS",
+  "slug": "hoock-custom-trailers",
+  "logo": "logos/hoock-custom-trailers.svg",
+  "models": [
+    {
+      "id": 20668,
+      "name": "Hoock Custom Trailers",
+      "slug": "hoock-custom-trailers"
+    }
+  ]
+}

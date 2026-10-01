@@ -1,0 +1,13 @@
+{
+  "id": 7997,
+  "name": "HI-LITE RV MANUFACTURING",
+  "slug": "hi-lite-rv-manufacturing",
+  "logo": "logos/hi-lite-rv-manufacturing.svg",
+  "models": [
+    {
+      "id": 21396,
+      "name": "Hi-Lite RV Manufacturing",
+      "slug": "hi-lite-rv-manufacturing"
+    }
+  ]
+}

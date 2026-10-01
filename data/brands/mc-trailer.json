@@ -1,0 +1,28 @@
+{
+  "id": 12970,
+  "name": "MC TRAILER",
+  "slug": "mc-trailer",
+  "logo": "logos/mc-trailer.svg",
+  "models": [
+    {
+      "id": 12034,
+      "name": "MC Trailers LLC",
+      "slug": "mc-trailers-llc"
+    },
+    {
+      "id": 22930,
+      "name": "TMC Trailers, LLC",
+      "slug": "tmc-trailers-llc"
+    },
+    {
+      "id": 26249,
+      "name": "SMC Trailers",
+      "slug": "smc-trailers"
+    },
+    {
+      "id": 34067,
+      "name": "MC Trailer",
+      "slug": "mc-trailer"
+    }
+  ]
+}

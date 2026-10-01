@@ -1,0 +1,23 @@
+{
+  "id": 9830,
+  "name": "NEVCO ENGINEERING",
+  "slug": "nevco-engineering",
+  "logo": "logos/nevco-engineering.svg",
+  "models": [
+    {
+      "id": 25215,
+      "name": "Ezy Approach",
+      "slug": "ezy-approach"
+    },
+    {
+      "id": 25216,
+      "name": "Conventional",
+      "slug": "conventional"
+    },
+    {
+      "id": 25217,
+      "name": "Ezy Load",
+      "slug": "ezy-load"
+    }
+  ]
+}

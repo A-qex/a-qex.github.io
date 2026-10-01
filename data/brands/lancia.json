@@ -1,0 +1,23 @@
+{
+  "id": 497,
+  "name": "LANCIA",
+  "slug": "lancia",
+  "logo": "logos/lancia.svg",
+  "models": [
+    {
+      "id": 2051,
+      "name": "Thema",
+      "slug": "thema"
+    },
+    {
+      "id": 2052,
+      "name": "Flavia",
+      "slug": "flavia"
+    },
+    {
+      "id": 3486,
+      "name": "RTL53",
+      "slug": "rtl53"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 10142,
+  "name": "MAHINDRA TRAILER",
+  "slug": "mahindra-trailer",
+  "logo": "logos/mahindra-trailer.svg",
+  "models": [
+    {
+      "id": 26225,
+      "name": "RBT 2000",
+      "slug": "rbt-2000"
+    }
+  ]
+}

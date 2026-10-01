@@ -1,0 +1,13 @@
+{
+  "id": 13366,
+  "name": "GREEN RIVER CABINS",
+  "slug": "green-river-cabins",
+  "logo": "logos/green-river-cabins.svg",
+  "models": [
+    {
+      "id": 35430,
+      "name": "Green River Cabins",
+      "slug": "green-river-cabins"
+    }
+  ]
+}

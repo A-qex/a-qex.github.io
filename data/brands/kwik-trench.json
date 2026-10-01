@@ -1,0 +1,13 @@
+{
+  "id": 7790,
+  "name": "KWIK TRENCH",
+  "slug": "kwik-trench",
+  "logo": "logos/kwik-trench.svg",
+  "models": [
+    {
+      "id": 20914,
+      "name": "KT 1000",
+      "slug": "kt-1000"
+    }
+  ]
+}

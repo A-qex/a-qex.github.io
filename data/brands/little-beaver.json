@@ -1,0 +1,13 @@
+{
+  "id": 2031,
+  "name": "LITTLE BEAVER",
+  "slug": "little-beaver",
+  "logo": "logos/little-beaver.svg",
+  "models": [
+    {
+      "id": 5780,
+      "name": "Little Beaver",
+      "slug": "little-beaver"
+    }
+  ]
+}

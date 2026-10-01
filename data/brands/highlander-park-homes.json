@@ -1,0 +1,13 @@
+{
+  "id": 8388,
+  "name": "HIGHLANDER PARK HOMES",
+  "slug": "highlander-park-homes",
+  "logo": "logos/highlander-park-homes.svg",
+  "models": [
+    {
+      "id": 22264,
+      "name": "Highlander Park Homes",
+      "slug": "highlander-park-homes"
+    }
+  ]
+}

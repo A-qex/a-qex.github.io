@@ -1,0 +1,13 @@
+{
+  "id": 12225,
+  "name": "GCGC",
+  "slug": "gcgc",
+  "logo": "logos/gcgc.svg",
+  "models": [
+    {
+      "id": 31862,
+      "name": "GCGC",
+      "slug": "gcgc"
+    }
+  ]
+}

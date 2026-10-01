@@ -1,0 +1,18 @@
+{
+  "id": 7854,
+  "name": "FONTAINE TRAILER",
+  "slug": "fontaine-trailer",
+  "logo": "logos/fontaine-trailer.svg",
+  "models": [
+    {
+      "id": 4416,
+      "name": "Fontaine Trailer Co.",
+      "slug": "fontaine-trailer-co"
+    },
+    {
+      "id": 21047,
+      "name": "Fontaine Trailer",
+      "slug": "fontaine-trailer"
+    }
+  ]
+}

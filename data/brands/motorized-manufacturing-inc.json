@@ -1,0 +1,73 @@
+{
+  "id": 7444,
+  "name": "MOTORIZED MANUFACTURING INC",
+  "slug": "motorized-manufacturing-inc",
+  "logo": "logos/motorized-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 27001,
+      "name": "Motorhome",
+      "slug": "motorhome"
+    },
+    {
+      "id": 27002,
+      "name": "CCAR",
+      "slug": "ccar"
+    },
+    {
+      "id": 27003,
+      "name": "Boat Trailer",
+      "slug": "boat-trailer"
+    },
+    {
+      "id": 27004,
+      "name": "Dump Trailer",
+      "slug": "dump-trailer"
+    },
+    {
+      "id": 27005,
+      "name": "Equipment Trailer",
+      "slug": "equipment-trailer"
+    },
+    {
+      "id": 27006,
+      "name": "Flat bed Trailer",
+      "slug": "flat-bed-trailer"
+    },
+    {
+      "id": 27007,
+      "name": "Gooseneck Trailer",
+      "slug": "gooseneck-trailer"
+    },
+    {
+      "id": 27008,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 27009,
+      "name": "Lowboy Trailer",
+      "slug": "lowboy-trailer"
+    },
+    {
+      "id": 27010,
+      "name": "Mulitipurpose",
+      "slug": "mulitipurpose"
+    },
+    {
+      "id": 27011,
+      "name": "Pull Trailer",
+      "slug": "pull-trailer"
+    },
+    {
+      "id": 27012,
+      "name": "Tongu Trailer",
+      "slug": "tongu-trailer"
+    },
+    {
+      "id": 27013,
+      "name": "Semi Trailer",
+      "slug": "semi-trailer"
+    }
+  ]
+}

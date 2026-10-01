@@ -1,0 +1,13 @@
+{
+  "id": 7809,
+  "name": "MKR FABRICATORS, INC",
+  "slug": "mkr-fabricators-inc",
+  "logo": "logos/mkr-fabricators-inc.svg",
+  "models": [
+    {
+      "id": 20977,
+      "name": "MKR Fabricators, Inc Trailer",
+      "slug": "mkr-fabricators-inc-trailer"
+    }
+  ]
+}

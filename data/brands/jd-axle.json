@@ -1,0 +1,13 @@
+{
+  "id": 11429,
+  "name": "JD AXLE",
+  "slug": "jd-axle",
+  "logo": "logos/jd-axle.svg",
+  "models": [
+    {
+      "id": 29567,
+      "name": "JD AXLE",
+      "slug": "jd-axle"
+    }
+  ]
+}

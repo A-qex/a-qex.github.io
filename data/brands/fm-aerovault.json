@@ -1,0 +1,13 @@
+{
+  "id": 10574,
+  "name": "FM AEROVAULT",
+  "slug": "fm-aerovault",
+  "logo": "logos/fm-aerovault.svg",
+  "models": [
+    {
+      "id": 27784,
+      "name": "FM Aerovault",
+      "slug": "fm-aerovault"
+    }
+  ]
+}

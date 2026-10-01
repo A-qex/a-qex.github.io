@@ -1,0 +1,13 @@
+{
+  "id": 8783,
+  "name": "HUMPHREY TRAILER",
+  "slug": "humphrey-trailer",
+  "logo": "logos/humphrey-trailer.svg",
+  "models": [
+    {
+      "id": 22878,
+      "name": "Humphrey Trailer",
+      "slug": "humphrey-trailer"
+    }
+  ]
+}

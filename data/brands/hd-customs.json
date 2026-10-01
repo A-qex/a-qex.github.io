@@ -1,0 +1,13 @@
+{
+  "id": 11501,
+  "name": "HD CUSTOMS",
+  "slug": "hd-customs",
+  "logo": "logos/hd-customs.svg",
+  "models": [
+    {
+      "id": 29730,
+      "name": "HD Customs",
+      "slug": "hd-customs"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11205,
+  "name": "MUNICH WELDING",
+  "slug": "munich-welding",
+  "logo": "logos/munich-welding.svg",
+  "models": [
+    {
+      "id": 29206,
+      "name": "Munich Welding",
+      "slug": "munich-welding"
+    }
+  ]
+}

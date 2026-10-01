@@ -1,0 +1,23 @@
+{
+  "id": 2499,
+  "name": "HIGH DESERT GOLF CARS",
+  "slug": "high-desert-golf-cars",
+  "logo": "logos/high-desert-golf-cars.svg",
+  "models": [
+    {
+      "id": 6321,
+      "name": "Street and Golf",
+      "slug": "street-and-golf"
+    },
+    {
+      "id": 6322,
+      "name": "4 Pass",
+      "slug": "4-pass"
+    },
+    {
+      "id": 6323,
+      "name": "Utility",
+      "slug": "utility"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6721,
+  "name": "MASTER TOW",
+  "slug": "master-tow",
+  "logo": "logos/master-tow.svg",
+  "models": [
+    {
+      "id": 18134,
+      "name": "Master Tow",
+      "slug": "master-tow"
+    }
+  ]
+}

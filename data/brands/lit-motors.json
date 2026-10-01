@@ -1,0 +1,13 @@
+{
+  "id": 2027,
+  "name": "LIT MOTORS",
+  "slug": "lit-motors",
+  "logo": "logos/lit-motors.svg",
+  "models": [
+    {
+      "id": 5771,
+      "name": "C-1",
+      "slug": "c-1"
+    }
+  ]
+}

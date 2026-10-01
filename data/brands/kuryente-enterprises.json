@@ -1,0 +1,38 @@
+{
+  "id": 1951,
+  "name": "KURYENTE ENTERPRISES",
+  "slug": "kuryente-enterprises",
+  "logo": "logos/kuryente-enterprises.svg",
+  "models": [
+    {
+      "id": 5484,
+      "name": "TDP17Z",
+      "slug": "tdp17z"
+    },
+    {
+      "id": 5485,
+      "name": "TDR01Z",
+      "slug": "tdr01z"
+    },
+    {
+      "id": 5486,
+      "name": "TDP18Z",
+      "slug": "tdp18z"
+    },
+    {
+      "id": 5487,
+      "name": "TDM05Z",
+      "slug": "tdm05z"
+    },
+    {
+      "id": 5488,
+      "name": "TDM06Z",
+      "slug": "tdm06z"
+    },
+    {
+      "id": 5489,
+      "name": "TDM08Z",
+      "slug": "tdm08z"
+    }
+  ]
+}

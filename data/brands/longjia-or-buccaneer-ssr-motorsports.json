@@ -1,0 +1,23 @@
+{
+  "id": 7170,
+  "name": "LONGJIA OR BUCCANEER (SSR MOTORSPORTS)",
+  "slug": "longjia-or-buccaneer-ssr-motorsports",
+  "logo": "logos/longjia-or-buccaneer-ssr-motorsports.svg",
+  "models": [
+    {
+      "id": 19259,
+      "name": "CLASSIC (Buccaneer from SSR Motorsports)",
+      "slug": "classic-buccaneer-from-ssr-motorsports"
+    },
+    {
+      "id": 19260,
+      "name": "CAFE (Buccaneer from SSR Motorsports)",
+      "slug": "cafe-buccaneer-from-ssr-motorsports"
+    },
+    {
+      "id": 19261,
+      "name": "Buccaneer (Longjia)",
+      "slug": "buccaneer-longjia"
+    }
+  ]
+}

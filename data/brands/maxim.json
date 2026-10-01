@@ -1,0 +1,53 @@
+{
+  "id": 5458,
+  "name": "MAXIM",
+  "slug": "maxim",
+  "logo": "logos/maxim.svg",
+  "models": [
+    {
+      "id": 14189,
+      "name": "Great Northern Equipment Distributing, Inc.",
+      "slug": "great-northern-equipment-distributing-inc"
+    },
+    {
+      "id": 23594,
+      "name": "Pumper",
+      "slug": "pumper"
+    },
+    {
+      "id": 23595,
+      "name": "Tractor Drawn Aerial",
+      "slug": "tractor-drawn-aerial"
+    },
+    {
+      "id": 23596,
+      "name": "Midship Aerial",
+      "slug": "midship-aerial"
+    },
+    {
+      "id": 23597,
+      "name": "Rear Mount Aerial",
+      "slug": "rear-mount-aerial"
+    },
+    {
+      "id": 23598,
+      "name": "Brush Breaker",
+      "slug": "brush-breaker"
+    },
+    {
+      "id": 23599,
+      "name": "Tanker",
+      "slug": "tanker"
+    },
+    {
+      "id": 28223,
+      "name": "Maximum Cargo Trailers",
+      "slug": "maximum-cargo-trailers"
+    },
+    {
+      "id": 36282,
+      "name": "MAXIM TRAILERS INC.",
+      "slug": "maxim-trailers-inc"
+    }
+  ]
+}

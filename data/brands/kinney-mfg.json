@@ -1,0 +1,23 @@
+{
+  "id": 10188,
+  "name": "KINNEY MFG",
+  "slug": "kinney-mfg",
+  "logo": "logos/kinney-mfg.svg",
+  "models": [
+    {
+      "id": 26506,
+      "name": "Kinney Mfg",
+      "slug": "kinney-mfg"
+    },
+    {
+      "id": 38618,
+      "name": "BESS-A001",
+      "slug": "bess-a001"
+    },
+    {
+      "id": 38619,
+      "name": "300GPA",
+      "slug": "300gpa"
+    }
+  ]
+}

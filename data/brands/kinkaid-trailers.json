@@ -1,0 +1,13 @@
+{
+  "id": 2094,
+  "name": "KINKAID TRAILERS",
+  "slug": "kinkaid-trailers",
+  "logo": "logos/kinkaid-trailers.svg",
+  "models": [
+    {
+      "id": 5860,
+      "name": "Kinkaid Trailers, LLC",
+      "slug": "kinkaid-trailers-llc"
+    }
+  ]
+}

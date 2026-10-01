@@ -1,0 +1,13 @@
+{
+  "id": 3897,
+  "name": "MANN'S WELDING AND FABRICATIONG",
+  "slug": "mann-s-welding-and-fabricationg",
+  "logo": "logos/mann-s-welding-and-fabricationg.svg",
+  "models": [
+    {
+      "id": 8529,
+      "name": "Mann's Welding and Fabricating, Inc.",
+      "slug": "mann-s-welding-and-fabricating-inc"
+    }
+  ]
+}

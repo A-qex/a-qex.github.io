@@ -1,0 +1,13 @@
+{
+  "id": 13620,
+  "name": "HOMETOWN MFG",
+  "slug": "hometown-mfg",
+  "logo": "logos/hometown-mfg.svg",
+  "models": [
+    {
+      "id": 36345,
+      "name": "View",
+      "slug": "view"
+    }
+  ]
+}

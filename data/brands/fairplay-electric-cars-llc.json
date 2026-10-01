@@ -1,0 +1,23 @@
+{
+  "id": 968,
+  "name": "FAIRPLAY ELECTRIC CARS, LLC",
+  "slug": "fairplay-electric-cars-llc",
+  "logo": "logos/fairplay-electric-cars-llc.svg",
+  "models": [
+    {
+      "id": 4174,
+      "name": "Legacy",
+      "slug": "legacy"
+    },
+    {
+      "id": 4175,
+      "name": "Goat",
+      "slug": "goat"
+    },
+    {
+      "id": 4176,
+      "name": "ZX",
+      "slug": "zx"
+    }
+  ]
+}

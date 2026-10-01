@@ -1,0 +1,13 @@
+{
+  "id": 2510,
+  "name": "MISANTHROPY CYCLES",
+  "slug": "misanthropy-cycles",
+  "logo": "logos/misanthropy-cycles.svg",
+  "models": [
+    {
+      "id": 6345,
+      "name": "Misanthropy Cycles",
+      "slug": "misanthropy-cycles"
+    }
+  ]
+}

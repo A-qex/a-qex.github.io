@@ -1,0 +1,23 @@
+{
+  "id": 12634,
+  "name": "FLASH",
+  "slug": "flash",
+  "logo": "logos/flash.svg",
+  "models": [
+    {
+      "id": 33146,
+      "name": "ES",
+      "slug": "es"
+    },
+    {
+      "id": 33150,
+      "name": "EM",
+      "slug": "em"
+    },
+    {
+      "id": 33153,
+      "name": "EB",
+      "slug": "eb"
+    }
+  ]
+}

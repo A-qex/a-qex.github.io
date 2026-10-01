@@ -1,0 +1,18 @@
+{
+  "id": 10246,
+  "name": "GLADIATOR",
+  "slug": "gladiator",
+  "logo": "logos/gladiator.svg",
+  "models": [
+    {
+      "id": 13057,
+      "name": "Gladiator Custom Trailers, Inc.",
+      "slug": "gladiator-custom-trailers-inc"
+    },
+    {
+      "id": 26954,
+      "name": "GLADIATOR",
+      "slug": "gladiator"
+    }
+  ]
+}

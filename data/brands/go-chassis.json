@@ -1,0 +1,13 @@
+{
+  "id": 14154,
+  "name": "GO CHASSIS",
+  "slug": "go-chassis",
+  "logo": "logos/go-chassis.svg",
+  "models": [
+    {
+      "id": 38212,
+      "name": "Go Chassis",
+      "slug": "go-chassis"
+    }
+  ]
+}

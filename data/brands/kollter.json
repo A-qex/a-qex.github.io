@@ -1,0 +1,58 @@
+{
+  "id": 10033,
+  "name": "KOLLTER",
+  "slug": "kollter",
+  "logo": "logos/kollter.svg",
+  "models": [
+    {
+      "id": 25912,
+      "name": "ES1-S",
+      "slug": "es1-s"
+    },
+    {
+      "id": 25913,
+      "name": "ES1-X",
+      "slug": "es1-x"
+    },
+    {
+      "id": 25914,
+      "name": "XS1-S",
+      "slug": "xs1-s"
+    },
+    {
+      "id": 25915,
+      "name": "XS2-X",
+      "slug": "xs2-x"
+    },
+    {
+      "id": 30585,
+      "name": "RS1",
+      "slug": "rs1"
+    },
+    {
+      "id": 30587,
+      "name": "CS1",
+      "slug": "cs1"
+    },
+    {
+      "id": 30589,
+      "name": "TS1",
+      "slug": "ts1"
+    },
+    {
+      "id": 30591,
+      "name": "SS1",
+      "slug": "ss1"
+    },
+    {
+      "id": 30593,
+      "name": "GS1",
+      "slug": "gs1"
+    },
+    {
+      "id": 30595,
+      "name": "HS1",
+      "slug": "hs1"
+    }
+  ]
+}

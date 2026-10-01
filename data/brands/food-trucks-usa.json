@@ -1,0 +1,13 @@
+{
+  "id": 10719,
+  "name": "FOOD TRUCKS USA",
+  "slug": "food-trucks-usa",
+  "logo": "logos/food-trucks-usa.svg",
+  "models": [
+    {
+      "id": 28164,
+      "name": "Food Trucks USA",
+      "slug": "food-trucks-usa"
+    }
+  ]
+}

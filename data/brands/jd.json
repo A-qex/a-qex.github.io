@@ -1,0 +1,48 @@
+{
+  "id": 13175,
+  "name": "JD",
+  "slug": "jd",
+  "logo": "logos/jd.svg",
+  "models": [
+    {
+      "id": 4653,
+      "name": "JD - Bertonlini Ind. Ltd.",
+      "slug": "jd-bertonlini-ind-ltd"
+    },
+    {
+      "id": 6550,
+      "name": "R32",
+      "slug": "r32"
+    },
+    {
+      "id": 6687,
+      "name": "JDCI Enterprises Inc.",
+      "slug": "jdci-enterprises-inc"
+    },
+    {
+      "id": 19821,
+      "name": "Heavy Hauler",
+      "slug": "heavy-hauler"
+    },
+    {
+      "id": 21504,
+      "name": "JD Enterprise",
+      "slug": "jd-enterprise"
+    },
+    {
+      "id": 28468,
+      "name": "JDH ENTERPRISE LLC",
+      "slug": "jdh-enterprise-llc"
+    },
+    {
+      "id": 29567,
+      "name": "JD AXLE",
+      "slug": "jd-axle"
+    },
+    {
+      "id": 34900,
+      "name": "JD",
+      "slug": "jd"
+    }
+  ]
+}

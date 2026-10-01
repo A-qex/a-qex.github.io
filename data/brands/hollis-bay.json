@@ -1,0 +1,13 @@
+{
+  "id": 13518,
+  "name": "HOLLIS BAY",
+  "slug": "hollis-bay",
+  "logo": "logos/hollis-bay.svg",
+  "models": [
+    {
+      "id": 36033,
+      "name": "Hollis Bay",
+      "slug": "hollis-bay"
+    }
+  ]
+}

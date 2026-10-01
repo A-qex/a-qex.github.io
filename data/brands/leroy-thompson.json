@@ -1,0 +1,13 @@
+{
+  "id": 2403,
+  "name": "LEROY-THOMPSON",
+  "slug": "leroy-thompson",
+  "logo": "logos/leroy-thompson.svg",
+  "models": [
+    {
+      "id": 6183,
+      "name": "Leroy-Thompson",
+      "slug": "leroy-thompson"
+    }
+  ]
+}

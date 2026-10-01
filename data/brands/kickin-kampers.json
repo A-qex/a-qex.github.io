@@ -1,0 +1,13 @@
+{
+  "id": 2083,
+  "name": "KICKIN' KAMPERS",
+  "slug": "kickin-kampers",
+  "logo": "logos/kickin-kampers.svg",
+  "models": [
+    {
+      "id": 5840,
+      "name": "Kickin' Kampers Inc.",
+      "slug": "kickin-kampers-inc"
+    }
+  ]
+}

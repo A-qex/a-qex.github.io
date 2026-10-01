@@ -1,0 +1,18 @@
+{
+  "id": 10755,
+  "name": "KARSAN",
+  "slug": "karsan",
+  "logo": "logos/karsan.svg",
+  "models": [
+    {
+      "id": 28203,
+      "name": "CS USA",
+      "slug": "cs-usa"
+    },
+    {
+      "id": 30413,
+      "name": "Jest Electric, Jest EV, e-JEST",
+      "slug": "jest-electric-jest-ev-e-jest"
+    }
+  ]
+}

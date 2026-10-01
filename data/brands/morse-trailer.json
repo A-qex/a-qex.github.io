@@ -1,0 +1,13 @@
+{
+  "id": 8436,
+  "name": "MORSE TRAILER",
+  "slug": "morse-trailer",
+  "logo": "logos/morse-trailer.svg",
+  "models": [
+    {
+      "id": 22365,
+      "name": "Morse Trailer",
+      "slug": "morse-trailer"
+    }
+  ]
+}

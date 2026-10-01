@@ -1,0 +1,13 @@
+{
+  "id": 1802,
+  "name": "INTEGRITY MANUFACTURING",
+  "slug": "integrity-manufacturing",
+  "logo": "logos/integrity-manufacturing.svg",
+  "models": [
+    {
+      "id": 5266,
+      "name": "Integrity Manufacturing",
+      "slug": "integrity-manufacturing"
+    }
+  ]
+}

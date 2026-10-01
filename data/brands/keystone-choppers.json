@@ -1,0 +1,13 @@
+{
+  "id": 2052,
+  "name": "KEYSTONE CHOPPERS",
+  "slug": "keystone-choppers",
+  "logo": "logos/keystone-choppers.svg",
+  "models": [
+    {
+      "id": 5799,
+      "name": "Keystone Choppers",
+      "slug": "keystone-choppers"
+    }
+  ]
+}

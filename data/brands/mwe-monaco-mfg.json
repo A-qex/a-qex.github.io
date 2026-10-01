@@ -1,0 +1,13 @@
+{
+  "id": 2371,
+  "name": "MWE MONACO MFG",
+  "slug": "mwe-monaco-mfg",
+  "logo": "logos/mwe-monaco-mfg.svg",
+  "models": [
+    {
+      "id": 6149,
+      "name": "MWE Monaco MFG",
+      "slug": "mwe-monaco-mfg"
+    }
+  ]
+}

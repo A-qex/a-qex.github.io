@@ -1,0 +1,13 @@
+{
+  "id": 2030,
+  "name": "LITO GREEN MOTION",
+  "slug": "lito-green-motion",
+  "logo": "logos/lito-green-motion.svg",
+  "models": [
+    {
+      "id": 5779,
+      "name": "1st Model",
+      "slug": "1st-model"
+    }
+  ]
+}

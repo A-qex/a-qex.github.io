@@ -1,0 +1,13 @@
+{
+  "id": 12240,
+  "name": "HONOR LSV",
+  "slug": "honor-lsv",
+  "logo": "logos/honor-lsv.svg",
+  "models": [
+    {
+      "id": 31919,
+      "name": "G1",
+      "slug": "g1"
+    }
+  ]
+}

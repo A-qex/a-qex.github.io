@@ -1,0 +1,13 @@
+{
+  "id": 2244,
+  "name": "LUMPKIN TRAILERS",
+  "slug": "lumpkin-trailers",
+  "logo": "logos/lumpkin-trailers.svg",
+  "models": [
+    {
+      "id": 6040,
+      "name": "Lumpkin Trailers",
+      "slug": "lumpkin-trailers"
+    }
+  ]
+}

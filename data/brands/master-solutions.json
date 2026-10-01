@@ -1,0 +1,13 @@
+{
+  "id": 4249,
+  "name": "MASTER SOLUTIONS",
+  "slug": "master-solutions",
+  "logo": "logos/master-solutions.svg",
+  "models": [
+    {
+      "id": 9030,
+      "name": "Master Solutions",
+      "slug": "master-solutions"
+    }
+  ]
+}

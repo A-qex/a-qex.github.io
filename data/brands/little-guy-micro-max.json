@@ -1,0 +1,13 @@
+{
+  "id": 11417,
+  "name": "LITTLE GUY MICRO MAX",
+  "slug": "little-guy-micro-max",
+  "logo": "logos/little-guy-micro-max.svg",
+  "models": [
+    {
+      "id": 29547,
+      "name": "Little Guy Micro Max",
+      "slug": "little-guy-micro-max"
+    }
+  ]
+}

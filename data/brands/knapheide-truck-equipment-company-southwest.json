@@ -1,0 +1,13 @@
+{
+  "id": 551,
+  "name": "KNAPHEIDE TRUCK EQUIPMENT COMPANY SOUTHWEST",
+  "slug": "knapheide-truck-equipment-company-southwest",
+  "logo": "logos/knapheide-truck-equipment-company-southwest.svg",
+  "models": [
+    {
+      "id": 2855,
+      "name": "Knapheide Truck",
+      "slug": "knapheide-truck"
+    }
+  ]
+}

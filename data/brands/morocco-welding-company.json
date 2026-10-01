@@ -1,0 +1,13 @@
+{
+  "id": 8449,
+  "name": "MOROCCO WELDING COMPANY",
+  "slug": "morocco-welding-company",
+  "logo": "logos/morocco-welding-company.svg",
+  "models": [
+    {
+      "id": 22382,
+      "name": "Morocco Welding Company",
+      "slug": "morocco-welding-company"
+    }
+  ]
+}

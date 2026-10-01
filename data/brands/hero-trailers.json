@@ -1,0 +1,18 @@
+{
+  "id": 13016,
+  "name": "HERO TRAILERS",
+  "slug": "hero-trailers",
+  "logo": "logos/hero-trailers.svg",
+  "models": [
+    {
+      "id": 34287,
+      "name": "Hero Trailers",
+      "slug": "hero-trailers"
+    },
+    {
+      "id": 35482,
+      "name": "HERO TRAILERS LLC",
+      "slug": "hero-trailers-llc"
+    }
+  ]
+}

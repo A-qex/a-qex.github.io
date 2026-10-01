@@ -1,0 +1,13 @@
+{
+  "id": 5767,
+  "name": "LONDONCOACH INC",
+  "slug": "londoncoach-inc",
+  "logo": "logos/londoncoach-inc.svg",
+  "models": [
+    {
+      "id": 15079,
+      "name": "London Taxi",
+      "slug": "london-taxi"
+    }
+  ]
+}

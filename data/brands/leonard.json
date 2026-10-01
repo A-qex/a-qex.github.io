@@ -1,0 +1,43 @@
+{
+  "id": 10457,
+  "name": "LEONARD",
+  "slug": "leonard",
+  "logo": "logos/leonard.svg",
+  "models": [
+    {
+      "id": 14399,
+      "name": "Leonard Aluminum Utility Buildings",
+      "slug": "leonard-aluminum-utility-buildings"
+    },
+    {
+      "id": 27566,
+      "name": "Leonard",
+      "slug": "leonard"
+    },
+    {
+      "id": 28795,
+      "name": "Starrettania",
+      "slug": "starrettania"
+    },
+    {
+      "id": 28796,
+      "name": "Lanconia",
+      "slug": "lanconia"
+    },
+    {
+      "id": 28797,
+      "name": "Druxbury",
+      "slug": "druxbury"
+    },
+    {
+      "id": 28798,
+      "name": "Araceli",
+      "slug": "araceli"
+    },
+    {
+      "id": 28799,
+      "name": "Magnolia",
+      "slug": "magnolia"
+    }
+  ]
+}

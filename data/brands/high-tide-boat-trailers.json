@@ -1,0 +1,13 @@
+{
+  "id": 4661,
+  "name": "HIGH TIDE BOAT TRAILERS",
+  "slug": "high-tide-boat-trailers",
+  "logo": "logos/high-tide-boat-trailers.svg",
+  "models": [
+    {
+      "id": 9914,
+      "name": "High Tide Boat Trailers, LLC",
+      "slug": "high-tide-boat-trailers-llc"
+    }
+  ]
+}

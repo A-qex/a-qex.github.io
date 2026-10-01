@@ -1,0 +1,13 @@
+{
+  "id": 13180,
+  "name": "LUMINYS",
+  "slug": "luminys",
+  "logo": "logos/luminys.svg",
+  "models": [
+    {
+      "id": 34904,
+      "name": "Luminys",
+      "slug": "luminys"
+    }
+  ]
+}

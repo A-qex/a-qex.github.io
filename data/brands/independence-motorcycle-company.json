@@ -1,0 +1,13 @@
+{
+  "id": 7593,
+  "name": "INDEPENDENCE MOTORCYCLE COMPANY",
+  "slug": "independence-motorcycle-company",
+  "logo": "logos/independence-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 20534,
+      "name": "Independence Motorcycle Company",
+      "slug": "independence-motorcycle-company"
+    }
+  ]
+}

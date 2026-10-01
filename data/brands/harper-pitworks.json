@@ -1,0 +1,13 @@
+{
+  "id": 10290,
+  "name": "HARPER PITWORKS",
+  "slug": "harper-pitworks",
+  "logo": "logos/harper-pitworks.svg",
+  "models": [
+    {
+      "id": 27216,
+      "name": "Harper Pitworks",
+      "slug": "harper-pitworks"
+    }
+  ]
+}

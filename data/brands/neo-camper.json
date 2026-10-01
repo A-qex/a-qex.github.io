@@ -1,0 +1,13 @@
+{
+  "id": 13689,
+  "name": "NEO CAMPER",
+  "slug": "neo-camper",
+  "logo": "logos/neo-camper.svg",
+  "models": [
+    {
+      "id": 36561,
+      "name": "Neo Camper",
+      "slug": "neo-camper"
+    }
+  ]
+}

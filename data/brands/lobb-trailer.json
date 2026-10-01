@@ -1,0 +1,13 @@
+{
+  "id": 5682,
+  "name": "LOBB TRAILER",
+  "slug": "lobb-trailer",
+  "logo": "logos/lobb-trailer.svg",
+  "models": [
+    {
+      "id": 14897,
+      "name": "LOBB TRAILER",
+      "slug": "lobb-trailer"
+    }
+  ]
+}

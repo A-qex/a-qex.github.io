@@ -598,6 +598,11 @@
       "id": 37283,
       "name": "300CT, 350CT, 400CT, 450CT, 500CT, 550CT, 600CT, CFT",
       "slug": "300ct-350ct-400ct-450ct-500ct-550ct-600ct-cft"
+    },
+    {
+      "id": 38559,
+      "name": "BF Teams",
+      "slug": "bf-teams"
     }
   ]
 }

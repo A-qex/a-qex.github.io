@@ -1,0 +1,13 @@
+{
+  "id": 1899,
+  "name": "KORRUPT CHOPPERS",
+  "slug": "korrupt-choppers",
+  "logo": "logos/korrupt-choppers.svg",
+  "models": [
+    {
+      "id": 5430,
+      "name": "Korrupt Choppers",
+      "slug": "korrupt-choppers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8389,
+  "name": "KING MANUFACTURING INC",
+  "slug": "king-manufacturing-inc",
+  "logo": "logos/king-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 22265,
+      "name": "King Manufacturing Inc",
+      "slug": "king-manufacturing-inc"
+    }
+  ]
+}

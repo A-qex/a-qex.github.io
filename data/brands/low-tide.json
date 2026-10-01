@@ -1,0 +1,13 @@
+{
+  "id": 13668,
+  "name": "LOW TIDE",
+  "slug": "low-tide",
+  "logo": "logos/low-tide.svg",
+  "models": [
+    {
+      "id": 36478,
+      "name": "Low Tide",
+      "slug": "low-tide"
+    }
+  ]
+}

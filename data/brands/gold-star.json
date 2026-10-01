@@ -1,0 +1,28 @@
+{
+  "id": 7290,
+  "name": "GOLD STAR",
+  "slug": "gold-star",
+  "logo": "logos/gold-star.svg",
+  "models": [
+    {
+      "id": 6815,
+      "name": "Gold Star Custom Trailers",
+      "slug": "gold-star-custom-trailers"
+    },
+    {
+      "id": 6853,
+      "name": "Gold Star Communications",
+      "slug": "gold-star-communications"
+    },
+    {
+      "id": 19622,
+      "name": "Gold Star",
+      "slug": "gold-star"
+    },
+    {
+      "id": 35173,
+      "name": "Gold Star Trailer",
+      "slug": "gold-star-trailer"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8231,
+  "name": "LOADMASTER MANUFACTURING INC",
+  "slug": "loadmaster-manufacturing-inc",
+  "logo": "logos/loadmaster-manufacturing-inc.svg",
+  "models": [
+    {
+      "id": 21916,
+      "name": "Loadmaster Manufacturing Inc Trailer",
+      "slug": "loadmaster-manufacturing-inc-trailer"
+    }
+  ]
+}

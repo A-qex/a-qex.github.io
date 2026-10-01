@@ -1,0 +1,13 @@
+{
+  "id": 4752,
+  "name": "MPD TRAILERS",
+  "slug": "mpd-trailers",
+  "logo": "logos/mpd-trailers.svg",
+  "models": [
+    {
+      "id": 10042,
+      "name": "MPD Trailers",
+      "slug": "mpd-trailers"
+    }
+  ]
+}

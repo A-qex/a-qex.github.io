@@ -1,0 +1,58 @@
+{
+  "id": 13427,
+  "name": "LAOYE",
+  "slug": "laoye",
+  "logo": "logos/laoye.svg",
+  "models": [
+    {
+      "id": 35579,
+      "name": "H2",
+      "slug": "h2"
+    },
+    {
+      "id": 35587,
+      "name": "H3",
+      "slug": "h3"
+    },
+    {
+      "id": 35595,
+      "name": "Zorex",
+      "slug": "zorex"
+    },
+    {
+      "id": 35603,
+      "name": "PA6",
+      "slug": "pa6"
+    },
+    {
+      "id": 35611,
+      "name": "Plus",
+      "slug": "plus"
+    },
+    {
+      "id": 35619,
+      "name": "G500",
+      "slug": "g500"
+    },
+    {
+      "id": 35627,
+      "name": "G300",
+      "slug": "g300"
+    },
+    {
+      "id": 35635,
+      "name": "Stage",
+      "slug": "stage"
+    },
+    {
+      "id": 35643,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 35651,
+      "name": "Votex",
+      "slug": "votex"
+    }
+  ]
+}

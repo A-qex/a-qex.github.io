@@ -1,0 +1,13 @@
+{
+  "id": 4525,
+  "name": "HOLT BROTHERS CUSTOMS",
+  "slug": "holt-brothers-customs",
+  "logo": "logos/holt-brothers-customs.svg",
+  "models": [
+    {
+      "id": 9614,
+      "name": "Holt Brothers Customs Inc.",
+      "slug": "holt-brothers-customs-inc"
+    }
+  ]
+}

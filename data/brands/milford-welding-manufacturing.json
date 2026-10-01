@@ -1,0 +1,13 @@
+{
+  "id": 2431,
+  "name": "MILFORD WELDING & MANUFACTURING",
+  "slug": "milford-welding-manufacturing",
+  "logo": "logos/milford-welding-manufacturing.svg",
+  "models": [
+    {
+      "id": 6243,
+      "name": "Milford Welding & Manufacturing Inc.",
+      "slug": "milford-welding-manufacturing-inc"
+    }
+  ]
+}

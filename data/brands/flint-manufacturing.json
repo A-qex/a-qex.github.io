@@ -1,0 +1,13 @@
+{
+  "id": 6397,
+  "name": "FLINT MANUFACTURING",
+  "slug": "flint-manufacturing",
+  "logo": "logos/flint-manufacturing.svg",
+  "models": [
+    {
+      "id": 17645,
+      "name": "FLINT MANUFACTURING",
+      "slug": "flint-manufacturing"
+    }
+  ]
+}

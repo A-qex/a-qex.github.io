@@ -1,0 +1,13 @@
+{
+  "id": 984,
+  "name": "FAT DADDY RACING",
+  "slug": "fat-daddy-racing",
+  "logo": "logos/fat-daddy-racing.svg",
+  "models": [
+    {
+      "id": 4197,
+      "name": "Fat Daddy Racing",
+      "slug": "fat-daddy-racing"
+    }
+  ]
+}

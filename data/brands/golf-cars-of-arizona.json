@@ -1,0 +1,18 @@
+{
+  "id": 486,
+  "name": "GOLF CARS OF ARIZONA",
+  "slug": "golf-cars-of-arizona",
+  "logo": "logos/golf-cars-of-arizona.svg",
+  "models": [
+    {
+      "id": 1953,
+      "name": "Fairplay Car",
+      "slug": "fairplay-car"
+    },
+    {
+      "id": 20351,
+      "name": "Club Car",
+      "slug": "club-car"
+    }
+  ]
+}

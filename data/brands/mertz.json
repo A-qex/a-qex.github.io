@@ -1,0 +1,58 @@
+{
+  "id": 5065,
+  "name": "MERTZ",
+  "slug": "mertz",
+  "logo": "logos/mertz.svg",
+  "models": [
+    {
+      "id": 6130,
+      "name": "Mertz Manufacturing, LLC",
+      "slug": "mertz-manufacturing-llc"
+    },
+    {
+      "id": 12469,
+      "name": "Mertz, Inc.",
+      "slug": "mertz-inc"
+    },
+    {
+      "id": 22352,
+      "name": "Diamond Trailers",
+      "slug": "diamond-trailers"
+    },
+    {
+      "id": 22353,
+      "name": "Dump (construction)",
+      "slug": "dump-construction"
+    },
+    {
+      "id": 22354,
+      "name": "Haliburton (contract)",
+      "slug": "haliburton-contract"
+    },
+    {
+      "id": 22355,
+      "name": "Tenders (dry bulk)",
+      "slug": "tenders-dry-bulk"
+    },
+    {
+      "id": 22356,
+      "name": "Stewart Stevenson (contract)",
+      "slug": "stewart-stevenson-contract"
+    },
+    {
+      "id": 24088,
+      "name": "M18/617",
+      "slug": "m18-617"
+    },
+    {
+      "id": 24089,
+      "name": "M26/619",
+      "slug": "m26-619"
+    },
+    {
+      "id": 34879,
+      "name": "MERTZ INTEGRATION",
+      "slug": "mertz-integration"
+    }
+  ]
+}

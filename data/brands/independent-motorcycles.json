@@ -1,0 +1,13 @@
+{
+  "id": 10525,
+  "name": "INDEPENDENT MOTORCYCLES",
+  "slug": "independent-motorcycles",
+  "logo": "logos/independent-motorcycles.svg",
+  "models": [
+    {
+      "id": 27677,
+      "name": "Independent Motorcycles",
+      "slug": "independent-motorcycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2741,
+  "name": "HJ CUSTOMS",
+  "slug": "hj-customs",
+  "logo": "logos/hj-customs.svg",
+  "models": [
+    {
+      "id": 6659,
+      "name": "HJ Customs",
+      "slug": "hj-customs"
+    }
+  ]
+}

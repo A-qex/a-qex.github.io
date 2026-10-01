@@ -1,0 +1,13 @@
+{
+  "id": 13131,
+  "name": "GATOR PIT",
+  "slug": "gator-pit",
+  "logo": "logos/gator-pit.svg",
+  "models": [
+    {
+      "id": 34806,
+      "name": "Gator Pit",
+      "slug": "gator-pit"
+    }
+  ]
+}

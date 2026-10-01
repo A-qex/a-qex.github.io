@@ -1,0 +1,13 @@
+{
+  "id": 7539,
+  "name": "GENERAC POWER SYSTEMS INC",
+  "slug": "generac-power-systems-inc",
+  "logo": "logos/generac-power-systems-inc.svg",
+  "models": [
+    {
+      "id": 20436,
+      "name": "Generac Power Systems Inc Trailer",
+      "slug": "generac-power-systems-inc-trailer"
+    }
+  ]
+}

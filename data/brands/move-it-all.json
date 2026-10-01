@@ -1,0 +1,13 @@
+{
+  "id": 2908,
+  "name": "MOVE-IT-ALL",
+  "slug": "move-it-all",
+  "logo": "logos/move-it-all.svg",
+  "models": [
+    {
+      "id": 6860,
+      "name": "Move-It-All",
+      "slug": "move-it-all"
+    }
+  ]
+}

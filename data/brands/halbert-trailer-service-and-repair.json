@@ -1,0 +1,13 @@
+{
+  "id": 2167,
+  "name": "HALBERT TRAILER SERVICE AND REPAIR",
+  "slug": "halbert-trailer-service-and-repair",
+  "logo": "logos/halbert-trailer-service-and-repair.svg",
+  "models": [
+    {
+      "id": 5944,
+      "name": "Halbert Trailer Service and Repair",
+      "slug": "halbert-trailer-service-and-repair"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11755,
+  "name": "FLORIDA BUILT",
+  "slug": "florida-built",
+  "logo": "logos/florida-built.svg",
+  "models": [
+    {
+      "id": 30396,
+      "name": "Florida Built",
+      "slug": "florida-built"
+    }
+  ]
+}

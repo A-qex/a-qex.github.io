@@ -1,0 +1,13 @@
+{
+  "id": 1973,
+  "name": "JV MANUFACTURING",
+  "slug": "jv-manufacturing",
+  "logo": "logos/jv-manufacturing.svg",
+  "models": [
+    {
+      "id": 5519,
+      "name": "JV Manufacturing",
+      "slug": "jv-manufacturing"
+    }
+  ]
+}

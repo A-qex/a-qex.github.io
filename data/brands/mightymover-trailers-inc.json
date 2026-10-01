@@ -1,0 +1,13 @@
+{
+  "id": 8114,
+  "name": "MIGHTYMOVER TRAILERS INC",
+  "slug": "mightymover-trailers-inc",
+  "logo": "logos/mightymover-trailers-inc.svg",
+  "models": [
+    {
+      "id": 21649,
+      "name": "MightyMover Trailers Inc",
+      "slug": "mightymover-trailers-inc"
+    }
+  ]
+}

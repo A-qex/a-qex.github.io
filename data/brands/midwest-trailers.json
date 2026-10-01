@@ -1,0 +1,23 @@
+{
+  "id": 6321,
+  "name": "MIDWEST TRAILERS",
+  "slug": "midwest-trailers",
+  "logo": "logos/midwest-trailers.svg",
+  "models": [
+    {
+      "id": 17539,
+      "name": "Midwest Trailers",
+      "slug": "midwest-trailers"
+    },
+    {
+      "id": 23378,
+      "name": "Midwest Trailers of Sikeston, Inc.",
+      "slug": "midwest-trailers-of-sikeston-inc"
+    },
+    {
+      "id": 30450,
+      "name": "MIDWEST TRAILERS LLC",
+      "slug": "midwest-trailers-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2826,
+  "name": "HOLLAND EQUIPMENT COMPANY",
+  "slug": "holland-equipment-company",
+  "logo": "logos/holland-equipment-company.svg",
+  "models": [
+    {
+      "id": 6767,
+      "name": "Holland Equipment Company",
+      "slug": "holland-equipment-company"
+    }
+  ]
+}

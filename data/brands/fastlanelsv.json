@@ -1,0 +1,28 @@
+{
+  "id": 981,
+  "name": "FASTLANELSV",
+  "slug": "fastlanelsv",
+  "logo": "logos/fastlanelsv.svg",
+  "models": [
+    {
+      "id": 4191,
+      "name": "2 Passenger w/oak box",
+      "slug": "2-passenger-w-oak-box"
+    },
+    {
+      "id": 4192,
+      "name": "4 Passenger",
+      "slug": "4-passenger"
+    },
+    {
+      "id": 4193,
+      "name": "Roadster",
+      "slug": "roadster"
+    },
+    {
+      "id": 4194,
+      "name": "Utility Vehicle",
+      "slug": "utility-vehicle"
+    }
+  ]
+}

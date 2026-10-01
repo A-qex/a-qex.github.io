@@ -1,0 +1,13 @@
+{
+  "id": 8286,
+  "name": "MICHIANA CARGO INC",
+  "slug": "michiana-cargo-inc",
+  "logo": "logos/michiana-cargo-inc.svg",
+  "models": [
+    {
+      "id": 22052,
+      "name": "Michiana Cargo Inc Trailer",
+      "slug": "michiana-cargo-inc-trailer"
+    }
+  ]
+}

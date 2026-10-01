@@ -1,0 +1,13 @@
+{
+  "id": 11852,
+  "name": "HITCH KING",
+  "slug": "hitch-king",
+  "logo": "logos/hitch-king.svg",
+  "models": [
+    {
+      "id": 30609,
+      "name": "Hitch King",
+      "slug": "hitch-king"
+    }
+  ]
+}

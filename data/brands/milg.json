@@ -1,0 +1,103 @@
+{
+  "id": 12040,
+  "name": "MILG",
+  "slug": "milg",
+  "logo": "logos/milg.svg",
+  "models": [
+    {
+      "id": 31184,
+      "name": "XYH",
+      "slug": "xyh"
+    },
+    {
+      "id": 31186,
+      "name": "X",
+      "slug": "x"
+    },
+    {
+      "id": 31188,
+      "name": "JY",
+      "slug": "jy"
+    },
+    {
+      "id": 31190,
+      "name": "YW",
+      "slug": "yw"
+    },
+    {
+      "id": 31192,
+      "name": "BLW",
+      "slug": "blw"
+    },
+    {
+      "id": 31194,
+      "name": "S",
+      "slug": "s"
+    },
+    {
+      "id": 31196,
+      "name": "XGW",
+      "slug": "xgw"
+    },
+    {
+      "id": 31198,
+      "name": "M",
+      "slug": "m"
+    },
+    {
+      "id": 31200,
+      "name": "JZ",
+      "slug": "jz"
+    },
+    {
+      "id": 31202,
+      "name": "ZS",
+      "slug": "zs"
+    },
+    {
+      "id": 31204,
+      "name": "N",
+      "slug": "n"
+    },
+    {
+      "id": 31206,
+      "name": "XYG",
+      "slug": "xyg"
+    },
+    {
+      "id": 31208,
+      "name": "K",
+      "slug": "k"
+    },
+    {
+      "id": 31210,
+      "name": "KING",
+      "slug": "king"
+    },
+    {
+      "id": 31212,
+      "name": "STEALTH",
+      "slug": "stealth"
+    },
+    {
+      "id": 31214,
+      "name": "CONQUEROR",
+      "slug": "conqueror"
+    },
+    {
+      "id": 31216,
+      "name": "SWAN",
+      "slug": "swan"
+    },
+    {
+      "id": 31218,
+      "name": "T3",
+      "slug": "t3"
+    },
+    {
+      "id": 31220,
+      "name": "CH",
+      "slug": "ch"
+    }
+  ]
+}

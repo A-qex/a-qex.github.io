@@ -1,0 +1,28 @@
+{
+  "id": 10062,
+  "name": "GAPVAX",
+  "slug": "gapvax",
+  "logo": "logos/gapvax.svg",
+  "models": [
+    {
+      "id": 26010,
+      "name": "Non-Code",
+      "slug": "non-code"
+    },
+    {
+      "id": 26011,
+      "name": "DOT 406",
+      "slug": "dot-406"
+    },
+    {
+      "id": 26012,
+      "name": "DOT 407",
+      "slug": "dot-407"
+    },
+    {
+      "id": 26013,
+      "name": "DOT 412",
+      "slug": "dot-412"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1548,
+  "name": "HYDE DRIFT BOATS",
+  "slug": "hyde-drift-boats",
+  "logo": "logos/hyde-drift-boats.svg",
+  "models": [
+    {
+      "id": 4962,
+      "name": "Hyde Drift Boats",
+      "slug": "hyde-drift-boats"
+    }
+  ]
+}

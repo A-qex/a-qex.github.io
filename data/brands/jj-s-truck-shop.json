@@ -1,0 +1,13 @@
+{
+  "id": 8745,
+  "name": "JJ'S TRUCK SHOP",
+  "slug": "jj-s-truck-shop",
+  "logo": "logos/jj-s-truck-shop.svg",
+  "models": [
+    {
+      "id": 22838,
+      "name": "JJ's Truck Shop",
+      "slug": "jj-s-truck-shop"
+    }
+  ]
+}

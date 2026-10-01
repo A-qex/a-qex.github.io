@@ -1,0 +1,13 @@
+{
+  "id": 1060,
+  "name": "FLICKER GROUP",
+  "slug": "flicker-group",
+  "logo": "logos/flicker-group.svg",
+  "models": [
+    {
+      "id": 4344,
+      "name": "Flicker Group",
+      "slug": "flicker-group"
+    }
+  ]
+}

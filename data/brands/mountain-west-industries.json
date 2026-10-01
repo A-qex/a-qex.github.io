@@ -1,0 +1,13 @@
+{
+  "id": 2900,
+  "name": "MOUNTAIN WEST INDUSTRIES",
+  "slug": "mountain-west-industries",
+  "logo": "logos/mountain-west-industries.svg",
+  "models": [
+    {
+      "id": 6852,
+      "name": "Mountain West Industries",
+      "slug": "mountain-west-industries"
+    }
+  ]
+}

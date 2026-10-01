@@ -1,0 +1,338 @@
+{
+  "id": 603,
+  "name": "FERRARI",
+  "slug": "ferrari",
+  "logo": "logos/ferrari.svg",
+  "models": [
+    {
+      "id": 3601,
+      "name": "612 Scaglietti",
+      "slug": "612-scaglietti"
+    },
+    {
+      "id": 3603,
+      "name": "599",
+      "slug": "599"
+    },
+    {
+      "id": 3605,
+      "name": "599 GTB Fiorano",
+      "slug": "599-gtb-fiorano"
+    },
+    {
+      "id": 3606,
+      "name": "430",
+      "slug": "430"
+    },
+    {
+      "id": 3607,
+      "name": "F430",
+      "slug": "f430"
+    },
+    {
+      "id": 9940,
+      "name": "360",
+      "slug": "360"
+    },
+    {
+      "id": 9941,
+      "name": "575M Maranello",
+      "slug": "575m-maranello"
+    },
+    {
+      "id": 9942,
+      "name": "456M",
+      "slug": "456m"
+    },
+    {
+      "id": 9944,
+      "name": "Enzo",
+      "slug": "enzo"
+    },
+    {
+      "id": 9954,
+      "name": "F355",
+      "slug": "f355"
+    },
+    {
+      "id": 9957,
+      "name": "550 Maranello",
+      "slug": "550-maranello"
+    },
+    {
+      "id": 13843,
+      "name": "F12 Berlinetta",
+      "slug": "f12-berlinetta"
+    },
+    {
+      "id": 13849,
+      "name": "California T",
+      "slug": "california-t"
+    },
+    {
+      "id": 13850,
+      "name": "FF",
+      "slug": "ff"
+    },
+    {
+      "id": 13851,
+      "name": "La Ferrari",
+      "slug": "la-ferrari"
+    },
+    {
+      "id": 13852,
+      "name": "458 Italia",
+      "slug": "458-italia"
+    },
+    {
+      "id": 13855,
+      "name": "458",
+      "slug": "458"
+    },
+    {
+      "id": 13856,
+      "name": "California",
+      "slug": "california"
+    },
+    {
+      "id": 14016,
+      "name": "348 tb",
+      "slug": "348-tb"
+    },
+    {
+      "id": 14017,
+      "name": "348 ts",
+      "slug": "348-ts"
+    },
+    {
+      "id": 14020,
+      "name": "512 TR",
+      "slug": "512-tr"
+    },
+    {
+      "id": 14024,
+      "name": "355 Berlinetta",
+      "slug": "355-berlinetta"
+    },
+    {
+      "id": 14025,
+      "name": "355 GTS",
+      "slug": "355-gts"
+    },
+    {
+      "id": 14026,
+      "name": "348 Spider",
+      "slug": "348-spider"
+    },
+    {
+      "id": 14027,
+      "name": "456",
+      "slug": "456"
+    },
+    {
+      "id": 14028,
+      "name": "355 Spider",
+      "slug": "355-spider"
+    },
+    {
+      "id": 14031,
+      "name": "Mondial T",
+      "slug": "mondial-t"
+    },
+    {
+      "id": 14038,
+      "name": "Testarossa",
+      "slug": "testarossa"
+    },
+    {
+      "id": 14039,
+      "name": "F40",
+      "slug": "f40"
+    },
+    {
+      "id": 14047,
+      "name": "328 GTB",
+      "slug": "328-gtb"
+    },
+    {
+      "id": 14048,
+      "name": "328 GTS",
+      "slug": "328-gts"
+    },
+    {
+      "id": 14049,
+      "name": "3.2 Mondial",
+      "slug": "3-2-mondial"
+    },
+    {
+      "id": 14050,
+      "name": "328",
+      "slug": "328"
+    },
+    {
+      "id": 14052,
+      "name": "308GTB Quattrovalvole",
+      "slug": "308gtb-quattrovalvole"
+    },
+    {
+      "id": 14053,
+      "name": "308GTS Quattrovalvole",
+      "slug": "308gts-quattrovalvole"
+    },
+    {
+      "id": 14055,
+      "name": "Mondial 8",
+      "slug": "mondial-8"
+    },
+    {
+      "id": 14056,
+      "name": "308 Convertible",
+      "slug": "308-convertible"
+    },
+    {
+      "id": 14113,
+      "name": "F12 Special Series",
+      "slug": "f12-special-series"
+    },
+    {
+      "id": 14114,
+      "name": "F60 America",
+      "slug": "f60-america"
+    },
+    {
+      "id": 14598,
+      "name": "308GTBi",
+      "slug": "308gtbi"
+    },
+    {
+      "id": 14599,
+      "name": "308GTSi",
+      "slug": "308gtsi"
+    },
+    {
+      "id": 14600,
+      "name": "308GTB",
+      "slug": "308gtb"
+    },
+    {
+      "id": 14601,
+      "name": "308GTS",
+      "slug": "308gts"
+    },
+    {
+      "id": 25180,
+      "name": "F12 tdf (Tour de France)",
+      "slug": "f12-tdf-tour-de-france"
+    },
+    {
+      "id": 25181,
+      "name": "GTC4Lusso",
+      "slug": "gtc4lusso"
+    },
+    {
+      "id": 26486,
+      "name": "488",
+      "slug": "488"
+    },
+    {
+      "id": 26488,
+      "name": "Portofino",
+      "slug": "portofino"
+    },
+    {
+      "id": 27823,
+      "name": "812",
+      "slug": "812"
+    },
+    {
+      "id": 27825,
+      "name": "F8",
+      "slug": "f8"
+    },
+    {
+      "id": 27827,
+      "name": "Roma",
+      "slug": "roma"
+    },
+    {
+      "id": 31617,
+      "name": "Challenge Stradale",
+      "slug": "challenge-stradale"
+    },
+    {
+      "id": 31829,
+      "name": "Portofino M",
+      "slug": "portofino-m"
+    },
+    {
+      "id": 31831,
+      "name": "SF90",
+      "slug": "sf90"
+    },
+    {
+      "id": 31833,
+      "name": "550 Barchetta",
+      "slug": "550-barchetta"
+    },
+    {
+      "id": 31836,
+      "name": "F50",
+      "slug": "f50"
+    },
+    {
+      "id": 31864,
+      "name": "Purosangue",
+      "slug": "purosangue"
+    },
+    {
+      "id": 31865,
+      "name": "Monza SP1/SP2",
+      "slug": "monza-sp1-sp2"
+    },
+    {
+      "id": 31866,
+      "name": "Daytona SP3",
+      "slug": "daytona-sp3"
+    },
+    {
+      "id": 31868,
+      "name": "296",
+      "slug": "296"
+    },
+    {
+      "id": 34095,
+      "name": "12Cilindri",
+      "slug": "12cilindri"
+    },
+    {
+      "id": 38030,
+      "name": "F80",
+      "slug": "f80"
+    },
+    {
+      "id": 38031,
+      "name": "849 Testarossa",
+      "slug": "849-testarossa"
+    },
+    {
+      "id": 38032,
+      "name": "296 Speciale",
+      "slug": "296-speciale"
+    },
+    {
+      "id": 38033,
+      "name": "296 Speciale A",
+      "slug": "296-speciale-a"
+    },
+    {
+      "id": 38115,
+      "name": "Luce",
+      "slug": "luce"
+    },
+    {
+      "id": 38116,
+      "name": "Amalfi",
+      "slug": "amalfi"
+    }
+  ]
+}

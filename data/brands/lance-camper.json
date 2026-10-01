@@ -1,0 +1,13 @@
+{
+  "id": 2106,
+  "name": "LANCE CAMPER",
+  "slug": "lance-camper",
+  "logo": "logos/lance-camper.svg",
+  "models": [
+    {
+      "id": 5866,
+      "name": "Lance Camper",
+      "slug": "lance-camper"
+    }
+  ]
+}

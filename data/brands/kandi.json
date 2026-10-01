@@ -1,0 +1,98 @@
+{
+  "id": 2018,
+  "name": "KANDI",
+  "slug": "kandi",
+  "logo": "logos/kandi.svg",
+  "models": [
+    {
+      "id": 5761,
+      "name": "Kandi Steel LLC dba Kandi Steel",
+      "slug": "kandi-steel-llc-dba-kandi-steel"
+    },
+    {
+      "id": 25597,
+      "name": "K10 Roadster",
+      "slug": "k10-roadster"
+    },
+    {
+      "id": 25598,
+      "name": "K11 Panda",
+      "slug": "k11-panda"
+    },
+    {
+      "id": 25599,
+      "name": "K12 City Beauty",
+      "slug": "k12-city-beauty"
+    },
+    {
+      "id": 25600,
+      "name": "K13 Urban Cowboy",
+      "slug": "k13-urban-cowboy"
+    },
+    {
+      "id": 25601,
+      "name": "K17A",
+      "slug": "k17a"
+    },
+    {
+      "id": 25602,
+      "name": "K28",
+      "slug": "k28"
+    },
+    {
+      "id": 25603,
+      "name": "K23-300",
+      "slug": "k23-300"
+    },
+    {
+      "id": 25604,
+      "name": "K27-300",
+      "slug": "k27-300"
+    },
+    {
+      "id": 25605,
+      "name": "K28-300",
+      "slug": "k28-300"
+    },
+    {
+      "id": 25606,
+      "name": "K30",
+      "slug": "k30"
+    },
+    {
+      "id": 26500,
+      "name": "K22",
+      "slug": "k22"
+    },
+    {
+      "id": 27178,
+      "name": "Single-row Passenger Cab",
+      "slug": "single-row-passenger-cab"
+    },
+    {
+      "id": 27179,
+      "name": "Double-row Passenger Cab",
+      "slug": "double-row-passenger-cab"
+    },
+    {
+      "id": 28571,
+      "name": "KD08",
+      "slug": "kd08"
+    },
+    {
+      "id": 28572,
+      "name": "Closed Body",
+      "slug": "closed-body"
+    },
+    {
+      "id": 28573,
+      "name": "Convertible Vehicles",
+      "slug": "convertible-vehicles"
+    },
+    {
+      "id": 28574,
+      "name": "KANDI",
+      "slug": "kandi"
+    }
+  ]
+}

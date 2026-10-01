@@ -1,0 +1,13 @@
+{
+  "id": 11212,
+  "name": "FAMILY GARDEN",
+  "slug": "family-garden",
+  "logo": "logos/family-garden.svg",
+  "models": [
+    {
+      "id": 29213,
+      "name": "FAMILY GARDEN",
+      "slug": "family-garden"
+    }
+  ]
+}

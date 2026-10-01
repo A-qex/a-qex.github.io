@@ -1,0 +1,13 @@
+{
+  "id": 4268,
+  "name": "MJL",
+  "slug": "mjl",
+  "logo": "logos/mjl.svg",
+  "models": [
+    {
+      "id": 9050,
+      "name": "MJL",
+      "slug": "mjl"
+    }
+  ]
+}

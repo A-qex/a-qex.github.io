@@ -1,0 +1,13 @@
+{
+  "id": 12699,
+  "name": "FIREVENT",
+  "slug": "firevent",
+  "logo": "logos/firevent.svg",
+  "models": [
+    {
+      "id": 33270,
+      "name": "FireVent",
+      "slug": "firevent"
+    }
+  ]
+}

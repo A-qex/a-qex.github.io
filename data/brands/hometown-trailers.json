@@ -1,0 +1,13 @@
+{
+  "id": 10288,
+  "name": "HOMETOWN TRAILERS",
+  "slug": "hometown-trailers",
+  "logo": "logos/hometown-trailers.svg",
+  "models": [
+    {
+      "id": 27211,
+      "name": "Hometown Trailers",
+      "slug": "hometown-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6226,
+  "name": "N & N REMORQUE INC",
+  "slug": "n-n-remorque-inc",
+  "logo": "logos/n-n-remorque-inc.svg",
+  "models": [
+    {
+      "id": 17243,
+      "name": "N & N Remorque Inc",
+      "slug": "n-n-remorque-inc"
+    }
+  ]
+}

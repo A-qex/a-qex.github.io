@@ -1,0 +1,13 @@
+{
+  "id": 4608,
+  "name": "KYFAB",
+  "slug": "kyfab",
+  "logo": "logos/kyfab.svg",
+  "models": [
+    {
+      "id": 9781,
+      "name": "Kyfab",
+      "slug": "kyfab"
+    }
+  ]
+}

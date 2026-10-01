@@ -1,0 +1,13 @@
+{
+  "id": 9314,
+  "name": "H&H MANUFACTURING",
+  "slug": "h-h-manufacturing",
+  "logo": "logos/h-h-manufacturing.svg",
+  "models": [
+    {
+      "id": 23549,
+      "name": "H&H Manufacturing",
+      "slug": "h-h-manufacturing"
+    }
+  ]
+}

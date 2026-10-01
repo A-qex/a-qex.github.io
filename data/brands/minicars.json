@@ -1,0 +1,18 @@
+{
+  "id": 5845,
+  "name": "MINICARS",
+  "slug": "minicars",
+  "logo": "logos/minicars.svg",
+  "models": [
+    {
+      "id": 15264,
+      "name": "Miller",
+      "slug": "miller"
+    },
+    {
+      "id": 15265,
+      "name": "Santa Barbara",
+      "slug": "santa-barbara"
+    }
+  ]
+}

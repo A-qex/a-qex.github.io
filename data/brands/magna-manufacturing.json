@@ -1,0 +1,13 @@
+{
+  "id": 13749,
+  "name": "MAGNA MANUFACTURING",
+  "slug": "magna-manufacturing",
+  "logo": "logos/magna-manufacturing.svg",
+  "models": [
+    {
+      "id": 36828,
+      "name": "Magna Manufacturing",
+      "slug": "magna-manufacturing"
+    }
+  ]
+}

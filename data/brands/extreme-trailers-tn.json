@@ -1,0 +1,13 @@
+{
+  "id": 890,
+  "name": "EXTREME TRAILERS (TN)",
+  "slug": "extreme-trailers-tn",
+  "logo": "logos/extreme-trailers-tn.svg",
+  "models": [
+    {
+      "id": 6725,
+      "name": "Extreme Trailer (TN)",
+      "slug": "extreme-trailer-tn"
+    }
+  ]
+}

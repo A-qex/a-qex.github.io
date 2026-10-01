@@ -1,0 +1,13 @@
+{
+  "id": 1685,
+  "name": "HTMI",
+  "slug": "htmi",
+  "logo": "logos/htmi.svg",
+  "models": [
+    {
+      "id": 5703,
+      "name": "HTMI",
+      "slug": "htmi"
+    }
+  ]
+}

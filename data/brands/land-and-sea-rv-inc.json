@@ -1,0 +1,13 @@
+{
+  "id": 9068,
+  "name": "LAND AND SEA RV, INC",
+  "slug": "land-and-sea-rv-inc",
+  "logo": "logos/land-and-sea-rv-inc.svg",
+  "models": [
+    {
+      "id": 23297,
+      "name": "Land And Sea RV, Inc",
+      "slug": "land-and-sea-rv-inc"
+    }
+  ]
+}

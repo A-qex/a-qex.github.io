@@ -1,0 +1,28 @@
+{
+  "id": 1893,
+  "name": "LEVCO WORLDWIDE",
+  "slug": "levco-worldwide",
+  "logo": "logos/levco-worldwide.svg",
+  "models": [
+    {
+      "id": 5405,
+      "name": "Stinger XXT",
+      "slug": "stinger-xxt"
+    },
+    {
+      "id": 5406,
+      "name": "Stinger SS1",
+      "slug": "stinger-ss1"
+    },
+    {
+      "id": 5407,
+      "name": "Stinger SX1",
+      "slug": "stinger-sx1"
+    },
+    {
+      "id": 5408,
+      "name": "Stinger KR7",
+      "slug": "stinger-kr7"
+    }
+  ]
+}

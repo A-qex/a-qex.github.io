@@ -1,0 +1,28 @@
+{
+  "id": 5005,
+  "name": "LIFESTYLE",
+  "slug": "lifestyle",
+  "logo": "logos/lifestyle.svg",
+  "models": [
+    {
+      "id": 5492,
+      "name": "Lifestyle",
+      "slug": "lifestyle"
+    },
+    {
+      "id": 5493,
+      "name": "Alfa Gold",
+      "slug": "alfa-gold"
+    },
+    {
+      "id": 6866,
+      "name": "Toyhauler",
+      "slug": "toyhauler"
+    },
+    {
+      "id": 12272,
+      "name": "Lifestyle",
+      "slug": "lifestyle"
+    }
+  ]
+}

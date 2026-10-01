@@ -1,0 +1,13 @@
+{
+  "id": 13859,
+  "name": "JILU",
+  "slug": "jilu",
+  "logo": "logos/jilu.svg",
+  "models": [
+    {
+      "id": 37226,
+      "name": "JiLu",
+      "slug": "jilu"
+    }
+  ]
+}

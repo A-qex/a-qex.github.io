@@ -1,0 +1,13 @@
+{
+  "id": 13515,
+  "name": "HUDSON HAYES FUEL & LUBE",
+  "slug": "hudson-hayes-fuel-lube",
+  "logo": "logos/hudson-hayes-fuel-lube.svg",
+  "models": [
+    {
+      "id": 36023,
+      "name": "Hudson Hayes Fuel & Lube",
+      "slug": "hudson-hayes-fuel-lube"
+    }
+  ]
+}

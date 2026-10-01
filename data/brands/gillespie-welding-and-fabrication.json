@@ -1,0 +1,13 @@
+{
+  "id": 9150,
+  "name": "GILLESPIE WELDING AND FABRICATION",
+  "slug": "gillespie-welding-and-fabrication",
+  "logo": "logos/gillespie-welding-and-fabrication.svg",
+  "models": [
+    {
+      "id": 23384,
+      "name": "Gillespie Welding and Fabrication",
+      "slug": "gillespie-welding-and-fabrication"
+    }
+  ]
+}

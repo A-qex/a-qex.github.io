@@ -1,0 +1,13 @@
+{
+  "id": 12511,
+  "name": "HOMESTEAD STRUCTURES",
+  "slug": "homestead-structures",
+  "logo": "logos/homestead-structures.svg",
+  "models": [
+    {
+      "id": 32621,
+      "name": "Homestead Structures",
+      "slug": "homestead-structures"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "id": 11667,
+  "name": "JAY FEATHER",
+  "slug": "jay-feather",
+  "logo": "logos/jay-feather.svg",
+  "models": [
+    {
+      "id": 30961,
+      "name": "166FBS",
+      "slug": "166fbs"
+    },
+    {
+      "id": 30962,
+      "name": "171BH",
+      "slug": "171bh"
+    },
+    {
+      "id": 30963,
+      "name": "173MRB",
+      "slug": "173mrb"
+    },
+    {
+      "id": 30964,
+      "name": "199MBS",
+      "slug": "199mbs"
+    },
+    {
+      "id": 30965,
+      "name": "12SRK",
+      "slug": "12srk"
+    },
+    {
+      "id": 30966,
+      "name": "27BHB",
+      "slug": "27bhb"
+    },
+    {
+      "id": 30967,
+      "name": "30QB",
+      "slug": "30qb"
+    },
+    {
+      "id": 30968,
+      "name": "24BH",
+      "slug": "24bh"
+    },
+    {
+      "id": 30969,
+      "name": "22BH",
+      "slug": "22bh"
+    },
+    {
+      "id": 30970,
+      "name": "21MML",
+      "slug": "21mml"
+    },
+    {
+      "id": 30971,
+      "name": "22RB",
+      "slug": "22rb"
+    },
+    {
+      "id": 30972,
+      "name": "24RL",
+      "slug": "24rl"
+    },
+    {
+      "id": 30973,
+      "name": "19 MRK",
+      "slug": "19-mrk"
+    },
+    {
+      "id": 30974,
+      "name": "25RB",
+      "slug": "25rb"
+    },
+    {
+      "id": 30975,
+      "name": "26RL",
+      "slug": "26rl"
+    },
+    {
+      "id": 32093,
+      "name": "150SS",
+      "slug": "150ss"
+    },
+    {
+      "id": 32094,
+      "name": "150RQ",
+      "slug": "150rq"
+    },
+    {
+      "id": 32095,
+      "name": "150FK",
+      "slug": "150fk"
+    },
+    {
+      "id": 34134,
+      "name": "18 MBH",
+      "slug": "18-mbh"
+    },
+    {
+      "id": 34135,
+      "name": "16 RB",
+      "slug": "16-rb"
+    },
+    {
+      "id": 34136,
+      "name": "15 MRB",
+      "slug": "15-mrb"
+    },
+    {
+      "id": 34137,
+      "name": "15 BH",
+      "slug": "15-bh"
+    },
+    {
+      "id": 34138,
+      "name": "183 FBS",
+      "slug": "183-fbs"
+    },
+    {
+      "id": 34139,
+      "name": "29 QBH",
+      "slug": "29-qbh"
+    },
+    {
+      "id": 34140,
+      "name": "21 MBH",
+      "slug": "21-mbh"
+    },
+    {
+      "id": 34141,
+      "name": "31 BH",
+      "slug": "31-bh"
+    },
+    {
+      "id": 34142,
+      "name": "28 RB",
+      "slug": "28-rb"
+    },
+    {
+      "id": 34143,
+      "name": "26 FK",
+      "slug": "26-fk"
+    },
+    {
+      "id": 34144,
+      "name": "27 RK",
+      "slug": "27-rk"
+    },
+    {
+      "id": 34145,
+      "name": "27 BH",
+      "slug": "27-bh"
+    },
+    {
+      "id": 34146,
+      "name": "29 RL",
+      "slug": "29-rl"
+    },
+    {
+      "id": 34147,
+      "name": "32 RL",
+      "slug": "32-rl"
+    },
+    {
+      "id": 34148,
+      "name": "32 QBH",
+      "slug": "32-qbh"
+    },
+    {
+      "id": 34149,
+      "name": "27 MK",
+      "slug": "27-mk"
+    },
+    {
+      "id": 34150,
+      "name": "29 BHB",
+      "slug": "29-bhb"
+    },
+    {
+      "id": 36198,
+      "name": "24 FK",
+      "slug": "24-fk"
+    },
+    {
+      "id": 36199,
+      "name": "16 FBS",
+      "slug": "16-fbs"
+    },
+    {
+      "id": 36200,
+      "name": "19 MBS",
+      "slug": "19-mbs"
+    },
+    {
+      "id": 36201,
+      "name": "18 FBS",
+      "slug": "18-fbs"
+    },
+    {
+      "id": 36202,
+      "name": "17 BHSL",
+      "slug": "17-bhsl"
+    },
+    {
+      "id": 36289,
+      "name": "15 TBSL",
+      "slug": "15-tbsl"
+    },
+    {
+      "id": 36617,
+      "name": "23 RK",
+      "slug": "23-rk"
+    },
+    {
+      "id": 36904,
+      "name": "16 DB",
+      "slug": "16-db"
+    },
+    {
+      "id": 36905,
+      "name": "23 MBD",
+      "slug": "23-mbd"
+    },
+    {
+      "id": 36906,
+      "name": "25 BH",
+      "slug": "25-bh"
+    },
+    {
+      "id": 36907,
+      "name": "26 BHSL",
+      "slug": "26-bhsl"
+    },
+    {
+      "id": 37489,
+      "name": "33 BH",
+      "slug": "33-bh"
+    },
+    {
+      "id": 37490,
+      "name": "30 RKB",
+      "slug": "30-rkb"
+    },
+    {
+      "id": 37491,
+      "name": "25 RLSL",
+      "slug": "25-rlsl"
+    },
+    {
+      "id": 37492,
+      "name": "17 FK",
+      "slug": "17-fk"
+    },
+    {
+      "id": 37493,
+      "name": "18 RBF",
+      "slug": "18-rbf"
+    },
+    {
+      "id": 37494,
+      "name": "17 RBSL",
+      "slug": "17-rbsl"
+    }
+  ]
+}

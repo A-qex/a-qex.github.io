@@ -1,0 +1,33 @@
+{
+  "id": 4116,
+  "name": "FREEDOM TRAILERS",
+  "slug": "freedom-trailers",
+  "logo": "logos/freedom-trailers.svg",
+  "models": [
+    {
+      "id": 4540,
+      "name": "Freedom Trailers, Inc.",
+      "slug": "freedom-trailers-inc"
+    },
+    {
+      "id": 4541,
+      "name": "Freedom Trailers, LLC",
+      "slug": "freedom-trailers-llc"
+    },
+    {
+      "id": 4542,
+      "name": "Freedom Trailers LLC",
+      "slug": "freedom-trailers-llc"
+    },
+    {
+      "id": 8849,
+      "name": "Freedom Trailers, LLC",
+      "slug": "freedom-trailers-llc"
+    },
+    {
+      "id": 28406,
+      "name": "Freedom Trailer Inc",
+      "slug": "freedom-trailer-inc"
+    }
+  ]
+}

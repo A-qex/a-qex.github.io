@@ -1,0 +1,13 @@
+{
+  "id": 11473,
+  "name": "KODIAK EV",
+  "slug": "kodiak-ev",
+  "logo": "logos/kodiak-ev.svg",
+  "models": [
+    {
+      "id": 29683,
+      "name": "Kodiak EV",
+      "slug": "kodiak-ev"
+    }
+  ]
+}

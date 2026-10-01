@@ -1,0 +1,13 @@
+{
+  "id": 5807,
+  "name": "FORD MOTOR COMPANY OF NEW ZEALAND",
+  "slug": "ford-motor-company-of-new-zealand",
+  "logo": "logos/ford-motor-company-of-new-zealand.svg",
+  "models": [
+    {
+      "id": 15193,
+      "name": "1500 Foldaway",
+      "slug": "1500-foldaway"
+    }
+  ]
+}

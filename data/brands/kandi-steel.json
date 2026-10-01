@@ -1,0 +1,13 @@
+{
+  "id": 2017,
+  "name": "KANDI STEEL",
+  "slug": "kandi-steel",
+  "logo": "logos/kandi-steel.svg",
+  "models": [
+    {
+      "id": 5761,
+      "name": "Kandi Steel LLC dba Kandi Steel",
+      "slug": "kandi-steel-llc-dba-kandi-steel"
+    }
+  ]
+}

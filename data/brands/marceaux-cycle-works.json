@@ -1,0 +1,13 @@
+{
+  "id": 2136,
+  "name": "MARCEAUX CYCLE WORKS",
+  "slug": "marceaux-cycle-works",
+  "logo": "logos/marceaux-cycle-works.svg",
+  "models": [
+    {
+      "id": 5912,
+      "name": "Marceaux Cycle Works",
+      "slug": "marceaux-cycle-works"
+    }
+  ]
+}

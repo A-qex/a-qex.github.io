@@ -1,0 +1,13 @@
+{
+  "id": 2238,
+  "name": "MCMILLER'S CHOP SHOP",
+  "slug": "mcmiller-s-chop-shop",
+  "logo": "logos/mcmiller-s-chop-shop.svg",
+  "models": [
+    {
+      "id": 6031,
+      "name": "McMiller's Chop Shop",
+      "slug": "mcmiller-s-chop-shop"
+    }
+  ]
+}

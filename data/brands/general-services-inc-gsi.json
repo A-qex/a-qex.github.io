@@ -1,0 +1,13 @@
+{
+  "id": 1949,
+  "name": "GENERAL SERVICES, INC (GSI)",
+  "slug": "general-services-inc-gsi",
+  "logo": "logos/general-services-inc-gsi.svg",
+  "models": [
+    {
+      "id": 5482,
+      "name": "Open Top Transfer Trailer",
+      "slug": "open-top-transfer-trailer"
+    }
+  ]
+}

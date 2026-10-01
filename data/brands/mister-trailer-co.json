@@ -1,0 +1,13 @@
+{
+  "id": 5851,
+  "name": "MISTER TRAILER CO",
+  "slug": "mister-trailer-co",
+  "logo": "logos/mister-trailer-co.svg",
+  "models": [
+    {
+      "id": 15281,
+      "name": "Mister Trailer Co",
+      "slug": "mister-trailer-co"
+    }
+  ]
+}

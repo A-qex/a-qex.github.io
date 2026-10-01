@@ -1,0 +1,13 @@
+{
+  "id": 11012,
+  "name": "FABMETALS",
+  "slug": "fabmetals",
+  "logo": "logos/fabmetals.svg",
+  "models": [
+    {
+      "id": 28784,
+      "name": "FABMETALS",
+      "slug": "fabmetals"
+    }
+  ]
+}

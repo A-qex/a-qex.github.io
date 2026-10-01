@@ -1,0 +1,13 @@
+{
+  "id": 2648,
+  "name": "NATIONWIDE TRAILER AND EQUIPMENT SALES",
+  "slug": "nationwide-trailer-and-equipment-sales",
+  "logo": "logos/nationwide-trailer-and-equipment-sales.svg",
+  "models": [
+    {
+      "id": 6500,
+      "name": "Nationwide Trailer and Equipment Sales",
+      "slug": "nationwide-trailer-and-equipment-sales"
+    }
+  ]
+}

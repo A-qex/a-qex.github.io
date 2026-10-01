@@ -1,0 +1,13 @@
+{
+  "id": 10130,
+  "name": "JIM'S TRAILERS",
+  "slug": "jim-s-trailers",
+  "logo": "logos/jim-s-trailers.svg",
+  "models": [
+    {
+      "id": 26174,
+      "name": "Jim's Trailers",
+      "slug": "jim-s-trailers"
+    }
+  ]
+}

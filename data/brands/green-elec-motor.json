@@ -1,0 +1,28 @@
+{
+  "id": 1448,
+  "name": "GREEN ELEC-MOTOR",
+  "slug": "green-elec-motor",
+  "logo": "logos/green-elec-motor.svg",
+  "models": [
+    {
+      "id": 4797,
+      "name": "GREEN ELEC-MOTOR",
+      "slug": "green-elec-motor"
+    },
+    {
+      "id": 11316,
+      "name": "GEM-C 1400",
+      "slug": "gem-c-1400"
+    },
+    {
+      "id": 11317,
+      "name": "GEM -I 1400",
+      "slug": "gem-i-1400"
+    },
+    {
+      "id": 11318,
+      "name": "GEM-R 1400",
+      "slug": "gem-r-1400"
+    }
+  ]
+}

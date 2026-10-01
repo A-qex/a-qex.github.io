@@ -1,0 +1,13 @@
+{
+  "id": 4555,
+  "name": "MINNESOTA MANUFACTURING",
+  "slug": "minnesota-manufacturing",
+  "logo": "logos/minnesota-manufacturing.svg",
+  "models": [
+    {
+      "id": 9662,
+      "name": "Minnesota Manufacturing LLC",
+      "slug": "minnesota-manufacturing-llc"
+    }
+  ]
+}

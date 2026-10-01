@@ -1,0 +1,13 @@
+{
+  "id": 1347,
+  "name": "GRAND ISLAND",
+  "slug": "grand-island",
+  "logo": "logos/grand-island.svg",
+  "models": [
+    {
+      "id": 4695,
+      "name": "GRAND ISLAND",
+      "slug": "grand-island"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11891,
+  "name": "KFTF",
+  "slug": "kftf",
+  "logo": "logos/kftf.svg",
+  "models": [
+    {
+      "id": 30707,
+      "name": "KFTF",
+      "slug": "kftf"
+    }
+  ]
+}

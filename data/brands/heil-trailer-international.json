@@ -1,0 +1,13 @@
+{
+  "id": 2365,
+  "name": "HEIL TRAILER INTERNATIONAL",
+  "slug": "heil-trailer-international",
+  "logo": "logos/heil-trailer-international.svg",
+  "models": [
+    {
+      "id": 6142,
+      "name": "Heil Trailer International",
+      "slug": "heil-trailer-international"
+    }
+  ]
+}

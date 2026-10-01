@@ -1,0 +1,13 @@
+{
+  "id": 887,
+  "name": "EXPRESS WELDING",
+  "slug": "express-welding",
+  "logo": "logos/express-welding.svg",
+  "models": [
+    {
+      "id": 4062,
+      "name": "Express Welding",
+      "slug": "express-welding"
+    }
+  ]
+}

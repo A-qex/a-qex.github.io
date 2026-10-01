@@ -1,0 +1,13 @@
+{
+  "id": 2391,
+  "name": "LEGENDARY INNOVATIONS",
+  "slug": "legendary-innovations",
+  "logo": "logos/legendary-innovations.svg",
+  "models": [
+    {
+      "id": 6169,
+      "name": "lege",
+      "slug": "lege"
+    }
+  ]
+}

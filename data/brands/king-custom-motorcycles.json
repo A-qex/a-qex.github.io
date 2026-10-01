@@ -1,0 +1,13 @@
+{
+  "id": 7774,
+  "name": "KING CUSTOM MOTORCYCLES",
+  "slug": "king-custom-motorcycles",
+  "logo": "logos/king-custom-motorcycles.svg",
+  "models": [
+    {
+      "id": 20835,
+      "name": "King Custom Motorcycles",
+      "slug": "king-custom-motorcycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13370,
+  "name": "MAMMOTH MFG",
+  "slug": "mammoth-mfg",
+  "logo": "logos/mammoth-mfg.svg",
+  "models": [
+    {
+      "id": 35434,
+      "name": "Mammoth Mfg",
+      "slug": "mammoth-mfg"
+    }
+  ]
+}

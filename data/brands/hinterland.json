@@ -1,0 +1,13 @@
+{
+  "id": 2716,
+  "name": "HINTERLAND",
+  "slug": "hinterland",
+  "logo": "logos/hinterland.svg",
+  "models": [
+    {
+      "id": 6634,
+      "name": "Hinterland",
+      "slug": "hinterland"
+    }
+  ]
+}

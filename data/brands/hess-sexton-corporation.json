@@ -1,0 +1,13 @@
+{
+  "id": 9514,
+  "name": "HESS-SEXTON CORPORATION",
+  "slug": "hess-sexton-corporation",
+  "logo": "logos/hess-sexton-corporation.svg",
+  "models": [
+    {
+      "id": 23781,
+      "name": "Hess-Sexton Corporation",
+      "slug": "hess-sexton-corporation"
+    }
+  ]
+}

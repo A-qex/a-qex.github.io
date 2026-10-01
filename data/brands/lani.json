@@ -1,0 +1,28 @@
+{
+  "id": 14159,
+  "name": "LANI",
+  "slug": "lani",
+  "logo": "logos/lani.svg",
+  "models": [
+    {
+      "id": 5887,
+      "name": "Lanier Marine Trailers",
+      "slug": "lanier-marine-trailers"
+    },
+    {
+      "id": 23640,
+      "name": "Lanier Trailer, Inc.",
+      "slug": "lanier-trailer-inc"
+    },
+    {
+      "id": 38228,
+      "name": "2+2",
+      "slug": "2-2"
+    },
+    {
+      "id": 38229,
+      "name": "ZROX",
+      "slug": "zrox"
+    }
+  ]
+}

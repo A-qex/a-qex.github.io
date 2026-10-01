@@ -1,0 +1,13 @@
+{
+  "id": 5277,
+  "name": "GREENGO BUGGIES",
+  "slug": "greengo-buggies",
+  "logo": "logos/greengo-buggies.svg",
+  "models": [
+    {
+      "id": 13460,
+      "name": "GreenGo Buggies",
+      "slug": "greengo-buggies"
+    }
+  ]
+}

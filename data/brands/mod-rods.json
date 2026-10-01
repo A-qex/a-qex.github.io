@@ -1,0 +1,13 @@
+{
+  "id": 7545,
+  "name": "MOD RODS",
+  "slug": "mod-rods",
+  "logo": "logos/mod-rods.svg",
+  "models": [
+    {
+      "id": 20443,
+      "name": "Mod Rods Motorcycle",
+      "slug": "mod-rods-motorcycle"
+    }
+  ]
+}

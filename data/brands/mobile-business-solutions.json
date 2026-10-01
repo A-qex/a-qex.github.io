@@ -1,0 +1,13 @@
+{
+  "id": 12078,
+  "name": "MOBILE BUSINESS SOLUTIONS",
+  "slug": "mobile-business-solutions",
+  "logo": "logos/mobile-business-solutions.svg",
+  "models": [
+    {
+      "id": 31422,
+      "name": "Mobile Business Solutions",
+      "slug": "mobile-business-solutions"
+    }
+  ]
+}

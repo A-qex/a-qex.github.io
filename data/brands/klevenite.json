@@ -1,0 +1,13 @@
+{
+  "id": 10846,
+  "name": "KLEVENITE",
+  "slug": "klevenite",
+  "logo": "logos/klevenite.svg",
+  "models": [
+    {
+      "id": 28394,
+      "name": "KLEVENITE",
+      "slug": "klevenite"
+    }
+  ]
+}

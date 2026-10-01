@@ -1,0 +1,13 @@
+{
+  "id": 2407,
+  "name": "HENDERSON TRUCK EQUIPMENT",
+  "slug": "henderson-truck-equipment",
+  "logo": "logos/henderson-truck-equipment.svg",
+  "models": [
+    {
+      "id": 6192,
+      "name": "Henderson Truck Equipment",
+      "slug": "henderson-truck-equipment"
+    }
+  ]
+}

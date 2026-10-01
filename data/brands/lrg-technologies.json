@@ -1,0 +1,13 @@
+{
+  "id": 2193,
+  "name": "LRG TECHNOLOGIES",
+  "slug": "lrg-technologies",
+  "logo": "logos/lrg-technologies.svg",
+  "models": [
+    {
+      "id": 5980,
+      "name": "LRG Technologies",
+      "slug": "lrg-technologies"
+    }
+  ]
+}

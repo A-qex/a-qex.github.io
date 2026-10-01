@@ -1,0 +1,13 @@
+{
+  "id": 5647,
+  "name": "FLEETWOOD ENTERPRISES (CARIBOU)",
+  "slug": "fleetwood-enterprises-caribou",
+  "logo": "logos/fleetwood-enterprises-caribou.svg",
+  "models": [
+    {
+      "id": 24478,
+      "name": "Fleetwood Enterprises, Inc. (Caribou)",
+      "slug": "fleetwood-enterprises-inc-caribou"
+    }
+  ]
+}

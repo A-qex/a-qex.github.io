@@ -1,0 +1,13 @@
+{
+  "id": 2721,
+  "name": "HIRONS MEMORIAL WORKS",
+  "slug": "hirons-memorial-works",
+  "logo": "logos/hirons-memorial-works.svg",
+  "models": [
+    {
+      "id": 6638,
+      "name": "Hirons Memorial Works",
+      "slug": "hirons-memorial-works"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6128,
+  "name": "HEARTLAND HOMES",
+  "slug": "heartland-homes",
+  "logo": "logos/heartland-homes.svg",
+  "models": [
+    {
+      "id": 16244,
+      "name": "Heartland Homes",
+      "slug": "heartland-homes"
+    }
+  ]
+}

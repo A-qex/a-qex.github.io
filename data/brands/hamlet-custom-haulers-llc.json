@@ -1,0 +1,13 @@
+{
+  "id": 7552,
+  "name": "HAMLET CUSTOM HAULERS LLC",
+  "slug": "hamlet-custom-haulers-llc",
+  "logo": "logos/hamlet-custom-haulers-llc.svg",
+  "models": [
+    {
+      "id": 20453,
+      "name": "Hamlet Custom Haulers LLC Trailer",
+      "slug": "hamlet-custom-haulers-llc-trailer"
+    }
+  ]
+}

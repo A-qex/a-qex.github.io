@@ -1,0 +1,18 @@
+{
+  "id": 1379,
+  "name": "KINLON",
+  "slug": "kinlon",
+  "logo": "logos/kinlon.svg",
+  "models": [
+    {
+      "id": 4726,
+      "name": "Chongqing Kinlon Motorcycle Manufacture Co.",
+      "slug": "chongqing-kinlon-motorcycle-manufacture-co"
+    },
+    {
+      "id": 22096,
+      "name": "Model 1",
+      "slug": "model-1"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": 2542,
+  "name": "NATIONAL OILWELL VARCO",
+  "slug": "national-oilwell-varco",
+  "logo": "logos/national-oilwell-varco.svg",
+  "models": [
+    {
+      "id": 6374,
+      "name": "National Oilwell Varco",
+      "slug": "national-oilwell-varco"
+    },
+    {
+      "id": 23885,
+      "name": "100",
+      "slug": "100"
+    },
+    {
+      "id": 23886,
+      "name": "200",
+      "slug": "200"
+    },
+    {
+      "id": 23887,
+      "name": "300/3000",
+      "slug": "300-3000"
+    },
+    {
+      "id": 23888,
+      "name": "400/4000",
+      "slug": "400-4000"
+    },
+    {
+      "id": 23889,
+      "name": "500/5000",
+      "slug": "500-5000"
+    },
+    {
+      "id": 23890,
+      "name": "600/6000",
+      "slug": "600-6000"
+    },
+    {
+      "id": 23891,
+      "name": "700/7000",
+      "slug": "700-7000"
+    },
+    {
+      "id": 23892,
+      "name": "8000",
+      "slug": "8000"
+    },
+    {
+      "id": 23893,
+      "name": "900",
+      "slug": "900"
+    },
+    {
+      "id": 23894,
+      "name": "T-4",
+      "slug": "t-4"
+    },
+    {
+      "id": 27169,
+      "name": "3C",
+      "slug": "3c"
+    },
+    {
+      "id": 27170,
+      "name": "4C",
+      "slug": "4c"
+    },
+    {
+      "id": 27171,
+      "name": "5C",
+      "slug": "5c"
+    },
+    {
+      "id": 27172,
+      "name": "6C",
+      "slug": "6c"
+    },
+    {
+      "id": 27173,
+      "name": "7C",
+      "slug": "7c"
+    },
+    {
+      "id": 27174,
+      "name": "345",
+      "slug": "345"
+    },
+    {
+      "id": 27175,
+      "name": "338",
+      "slug": "338"
+    },
+    {
+      "id": 27176,
+      "name": "Drawworks Trailer",
+      "slug": "drawworks-trailer"
+    },
+    {
+      "id": 27177,
+      "name": "Equipment Trailer",
+      "slug": "equipment-trailer"
+    }
+  ]
+}

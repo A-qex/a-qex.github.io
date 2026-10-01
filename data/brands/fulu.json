@@ -1,0 +1,48 @@
+{
+  "id": 818,
+  "name": "FULU",
+  "slug": "fulu",
+  "logo": "logos/fulu.svg",
+  "models": [
+    {
+      "id": 3985,
+      "name": "Fulu",
+      "slug": "fulu"
+    },
+    {
+      "id": 10176,
+      "name": "FL600ZK-A",
+      "slug": "fl600zk-a"
+    },
+    {
+      "id": 10177,
+      "name": "FL600ZH-A",
+      "slug": "fl600zh-a"
+    },
+    {
+      "id": 10178,
+      "name": "FLDPK-01",
+      "slug": "fldpk-01"
+    },
+    {
+      "id": 10179,
+      "name": "FL600ZK-3A",
+      "slug": "fl600zk-3a"
+    },
+    {
+      "id": 10180,
+      "name": "FL125ZK-A",
+      "slug": "fl125zk-a"
+    },
+    {
+      "id": 10181,
+      "name": "Other Models",
+      "slug": "other-models"
+    },
+    {
+      "id": 27138,
+      "name": "EA",
+      "slug": "ea"
+    }
+  ]
+}

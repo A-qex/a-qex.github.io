@@ -1,0 +1,38 @@
+{
+  "id": 13604,
+  "name": "LAWSON CRYOGENIC",
+  "slug": "lawson-cryogenic",
+  "logo": "logos/lawson-cryogenic.svg",
+  "models": [
+    {
+      "id": 36247,
+      "name": "CGA-341",
+      "slug": "cga-341"
+    },
+    {
+      "id": 36248,
+      "name": "MC-338",
+      "slug": "mc-338"
+    },
+    {
+      "id": 36249,
+      "name": "MC-331",
+      "slug": "mc-331"
+    },
+    {
+      "id": 36250,
+      "name": "TC-341",
+      "slug": "tc-341"
+    },
+    {
+      "id": 36251,
+      "name": "TC-338",
+      "slug": "tc-338"
+    },
+    {
+      "id": 36252,
+      "name": "TC-331",
+      "slug": "tc-331"
+    }
+  ]
+}

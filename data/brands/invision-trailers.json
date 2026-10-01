@@ -1,0 +1,13 @@
+{
+  "id": 1832,
+  "name": "INVISION TRAILERS",
+  "slug": "invision-trailers",
+  "logo": "logos/invision-trailers.svg",
+  "models": [
+    {
+      "id": 5316,
+      "name": "Invision Trailers",
+      "slug": "invision-trailers"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": 1989,
+  "name": "KZ-RV",
+  "slug": "kz-rv",
+  "logo": "logos/kz-rv.svg",
+  "models": [
+    {
+      "id": 30063,
+      "name": "SportTrek",
+      "slug": "sporttrek"
+    },
+    {
+      "id": 30064,
+      "name": "Sonic",
+      "slug": "sonic"
+    },
+    {
+      "id": 30065,
+      "name": "Stratus",
+      "slug": "stratus"
+    },
+    {
+      "id": 30066,
+      "name": "Spree",
+      "slug": "spree"
+    },
+    {
+      "id": 30067,
+      "name": "Confluence",
+      "slug": "confluence"
+    },
+    {
+      "id": 30068,
+      "name": "Foreign Export",
+      "slug": "foreign-export"
+    },
+    {
+      "id": 30069,
+      "name": "Durango",
+      "slug": "durango"
+    },
+    {
+      "id": 30070,
+      "name": "Escalade",
+      "slug": "escalade"
+    },
+    {
+      "id": 30071,
+      "name": "Sportsmen",
+      "slug": "sportsmen"
+    },
+    {
+      "id": 30072,
+      "name": "Venom",
+      "slug": "venom"
+    },
+    {
+      "id": 30073,
+      "name": "Sidewinder",
+      "slug": "sidewinder"
+    },
+    {
+      "id": 30074,
+      "name": "Rock Climber",
+      "slug": "rock-climber"
+    },
+    {
+      "id": 30075,
+      "name": "Stoneridge",
+      "slug": "stoneridge"
+    },
+    {
+      "id": 30078,
+      "name": "Connect",
+      "slug": "connect"
+    },
+    {
+      "id": 30079,
+      "name": "Show Stopper",
+      "slug": "show-stopper"
+    },
+    {
+      "id": 30080,
+      "name": "Goldrush",
+      "slug": "goldrush"
+    },
+    {
+      "id": 30081,
+      "name": "Sportsman",
+      "slug": "sportsman"
+    },
+    {
+      "id": 30082,
+      "name": "MXT",
+      "slug": "mxt"
+    },
+    {
+      "id": 30083,
+      "name": "Coyote",
+      "slug": "coyote"
+    },
+    {
+      "id": 30084,
+      "name": "Inferno",
+      "slug": "inferno"
+    },
+    {
+      "id": 31384,
+      "name": "Escape",
+      "slug": "escape"
+    },
+    {
+      "id": 34908,
+      "name": "Sienna",
+      "slug": "sienna"
+    },
+    {
+      "id": 34909,
+      "name": "Ridgeway",
+      "slug": "ridgeway"
+    }
+  ]
+}

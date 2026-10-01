@@ -1,0 +1,13 @@
+{
+  "id": 1995,
+  "name": "L&J SUPPLY",
+  "slug": "l-j-supply",
+  "logo": "logos/l-j-supply.svg",
+  "models": [
+    {
+      "id": 5584,
+      "name": "L&J Supply",
+      "slug": "l-j-supply"
+    }
+  ]
+}

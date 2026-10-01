@@ -1,0 +1,13 @@
+{
+  "id": 8297,
+  "name": "KOESTER'S MACHINE SHOP",
+  "slug": "koester-s-machine-shop",
+  "logo": "logos/koester-s-machine-shop.svg",
+  "models": [
+    {
+      "id": 22084,
+      "name": "Koester's Machine Shop Trailer",
+      "slug": "koester-s-machine-shop-trailer"
+    }
+  ]
+}

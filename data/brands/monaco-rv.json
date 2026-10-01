@@ -1,0 +1,13 @@
+{
+  "id": 2563,
+  "name": "MONACO RV",
+  "slug": "monaco-rv",
+  "logo": "logos/monaco-rv.svg",
+  "models": [
+    {
+      "id": 6392,
+      "name": "Monaco RV",
+      "slug": "monaco-rv"
+    }
+  ]
+}

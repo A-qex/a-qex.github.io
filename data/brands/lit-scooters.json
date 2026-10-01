@@ -1,0 +1,13 @@
+{
+  "id": 2028,
+  "name": "LIT SCOOTERS",
+  "slug": "lit-scooters",
+  "logo": "logos/lit-scooters.svg",
+  "models": [
+    {
+      "id": 5772,
+      "name": "Kubo",
+      "slug": "kubo"
+    }
+  ]
+}

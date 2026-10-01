@@ -1,0 +1,13 @@
+{
+  "id": 2023,
+  "name": "KDZ KUSTOMS",
+  "slug": "kdz-kustoms",
+  "logo": "logos/kdz-kustoms.svg",
+  "models": [
+    {
+      "id": 5768,
+      "name": "KDZ Kustoms, LLC",
+      "slug": "kdz-kustoms-llc"
+    }
+  ]
+}

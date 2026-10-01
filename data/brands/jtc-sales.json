@@ -1,0 +1,13 @@
+{
+  "id": 1968,
+  "name": "JTC SALES",
+  "slug": "jtc-sales",
+  "logo": "logos/jtc-sales.svg",
+  "models": [
+    {
+      "id": 5514,
+      "name": "JTC Sales Inc.",
+      "slug": "jtc-sales-inc"
+    }
+  ]
+}

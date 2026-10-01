@@ -1,0 +1,13 @@
+{
+  "id": 4539,
+  "name": "LA CUSTOM TRIKES",
+  "slug": "la-custom-trikes",
+  "logo": "logos/la-custom-trikes.svg",
+  "models": [
+    {
+      "id": 9631,
+      "name": "LA Custom Trikes",
+      "slug": "la-custom-trikes"
+    }
+  ]
+}

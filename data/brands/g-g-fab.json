@@ -1,0 +1,13 @@
+{
+  "id": 999,
+  "name": "G & G FAB",
+  "slug": "g-g-fab",
+  "logo": "logos/g-g-fab.svg",
+  "models": [
+    {
+      "id": 4228,
+      "name": "G & G Fab",
+      "slug": "g-g-fab"
+    }
+  ]
+}

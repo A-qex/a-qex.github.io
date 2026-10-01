@@ -1,0 +1,13 @@
+{
+  "id": 1977,
+  "name": "LIFETIME PRODUCTS GROUP",
+  "slug": "lifetime-products-group",
+  "logo": "logos/lifetime-products-group.svg",
+  "models": [
+    {
+      "id": 5523,
+      "name": "Lifetime Products Group",
+      "slug": "lifetime-products-group"
+    }
+  ]
+}

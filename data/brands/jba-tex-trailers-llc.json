@@ -1,0 +1,13 @@
+{
+  "id": 10632,
+  "name": "JBA TEX TRAILERS LLC",
+  "slug": "jba-tex-trailers-llc",
+  "logo": "logos/jba-tex-trailers-llc.svg",
+  "models": [
+    {
+      "id": 27974,
+      "name": "JBA Tex Trailers LLC",
+      "slug": "jba-tex-trailers-llc"
+    }
+  ]
+}

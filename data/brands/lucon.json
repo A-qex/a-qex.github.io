@@ -1,0 +1,13 @@
+{
+  "id": 2202,
+  "name": "LUCON",
+  "slug": "lucon",
+  "logo": "logos/lucon.svg",
+  "models": [
+    {
+      "id": 5989,
+      "name": "Lucon",
+      "slug": "lucon"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2959,
+  "name": "MULTITEK",
+  "slug": "multitek",
+  "logo": "logos/multitek.svg",
+  "models": [
+    {
+      "id": 6949,
+      "name": "Multitek",
+      "slug": "multitek"
+    }
+  ]
+}

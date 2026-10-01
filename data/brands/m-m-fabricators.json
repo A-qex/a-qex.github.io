@@ -1,0 +1,13 @@
+{
+  "id": 5828,
+  "name": "M & M FABRICATORS",
+  "slug": "m-m-fabricators",
+  "logo": "logos/m-m-fabricators.svg",
+  "models": [
+    {
+      "id": 15232,
+      "name": "M & M Fabricators",
+      "slug": "m-m-fabricators"
+    }
+  ]
+}

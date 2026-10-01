@@ -1,0 +1,13 @@
+{
+  "id": 13396,
+  "name": "HP TRAILERS",
+  "slug": "hp-trailers",
+  "logo": "logos/hp-trailers.svg",
+  "models": [
+    {
+      "id": 35480,
+      "name": "HP Trailers",
+      "slug": "hp-trailers"
+    }
+  ]
+}

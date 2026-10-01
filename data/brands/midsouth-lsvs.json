@@ -1,0 +1,13 @@
+{
+  "id": 2439,
+  "name": "MIDSOUTH LSVS",
+  "slug": "midsouth-lsvs",
+  "logo": "logos/midsouth-lsvs.svg",
+  "models": [
+    {
+      "id": 26649,
+      "name": "Midsouth LSVs",
+      "slug": "midsouth-lsvs"
+    }
+  ]
+}

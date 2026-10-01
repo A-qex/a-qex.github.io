@@ -1,0 +1,13 @@
+{
+  "id": 6539,
+  "name": "LEGEND ICE HOUSE",
+  "slug": "legend-ice-house",
+  "logo": "logos/legend-ice-house.svg",
+  "models": [
+    {
+      "id": 17865,
+      "name": "Legend Ice House",
+      "slug": "legend-ice-house"
+    }
+  ]
+}

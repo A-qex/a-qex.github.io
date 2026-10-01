@@ -1,0 +1,58 @@
+{
+  "id": 5744,
+  "name": "IVECO",
+  "slug": "iveco",
+  "logo": "logos/iveco.svg",
+  "models": [
+    {
+      "id": 14989,
+      "name": "Z100",
+      "slug": "z100"
+    },
+    {
+      "id": 14990,
+      "name": "Z110",
+      "slug": "z110"
+    },
+    {
+      "id": 14991,
+      "name": "Z220",
+      "slug": "z220"
+    },
+    {
+      "id": 14992,
+      "name": "Z220T",
+      "slug": "z220t"
+    },
+    {
+      "id": 14993,
+      "name": "Z230T",
+      "slug": "z230t"
+    },
+    {
+      "id": 14994,
+      "name": "Z120TA",
+      "slug": "z120ta"
+    },
+    {
+      "id": 24399,
+      "name": "Z340T",
+      "slug": "z340t"
+    },
+    {
+      "id": 24400,
+      "name": "Z335T",
+      "slug": "z335t"
+    },
+    {
+      "id": 24401,
+      "name": "Z435T",
+      "slug": "z435t"
+    },
+    {
+      "id": 24402,
+      "name": "Z450T",
+      "slug": "z450t"
+    }
+  ]
+}

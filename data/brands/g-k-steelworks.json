@@ -1,0 +1,13 @@
+{
+  "id": 1016,
+  "name": "G & K STEELWORKS",
+  "slug": "g-k-steelworks",
+  "logo": "logos/g-k-steelworks.svg",
+  "models": [
+    {
+      "id": 4245,
+      "name": "G & K Steelworks",
+      "slug": "g-k-steelworks"
+    }
+  ]
+}

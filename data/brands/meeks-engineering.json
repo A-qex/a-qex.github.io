@@ -1,0 +1,13 @@
+{
+  "id": 6150,
+  "name": "MEEKS ENGINEERING",
+  "slug": "meeks-engineering",
+  "logo": "logos/meeks-engineering.svg",
+  "models": [
+    {
+      "id": 16283,
+      "name": "Meeks Engineering",
+      "slug": "meeks-engineering"
+    }
+  ]
+}

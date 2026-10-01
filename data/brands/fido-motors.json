@@ -1,0 +1,13 @@
+{
+  "id": 1011,
+  "name": "FIDO MOTORS",
+  "slug": "fido-motors",
+  "logo": "logos/fido-motors.svg",
+  "models": [
+    {
+      "id": 4241,
+      "name": "Fido",
+      "slug": "fido"
+    }
+  ]
+}

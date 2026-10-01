@@ -1,0 +1,13 @@
+{
+  "id": 6126,
+  "name": "GROOMS WELDING & MACHINE INC",
+  "slug": "grooms-welding-machine-inc",
+  "logo": "logos/grooms-welding-machine-inc.svg",
+  "models": [
+    {
+      "id": 16240,
+      "name": "Grooms Welding & Machine Inc",
+      "slug": "grooms-welding-machine-inc"
+    }
+  ]
+}

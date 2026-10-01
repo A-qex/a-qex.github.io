@@ -1,0 +1,13 @@
+{
+  "id": 2036,
+  "name": "LAGOON MANUFACTURING",
+  "slug": "lagoon-manufacturing",
+  "logo": "logos/lagoon-manufacturing.svg",
+  "models": [
+    {
+      "id": 5788,
+      "name": "Lagoon Manufacturing",
+      "slug": "lagoon-manufacturing"
+    }
+  ]
+}

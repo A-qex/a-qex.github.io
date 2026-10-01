@@ -1,0 +1,13 @@
+{
+  "id": 12183,
+  "name": "HANSEN TRAILERS",
+  "slug": "hansen-trailers",
+  "logo": "logos/hansen-trailers.svg",
+  "models": [
+    {
+      "id": 31694,
+      "name": "HANSEN TRAILERS",
+      "slug": "hansen-trailers"
+    }
+  ]
+}

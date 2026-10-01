@@ -1,0 +1,13 @@
+{
+  "id": 12003,
+  "name": "GROUP LOS ANDES",
+  "slug": "group-los-andes",
+  "logo": "logos/group-los-andes.svg",
+  "models": [
+    {
+      "id": 31115,
+      "name": "Group Los Andes",
+      "slug": "group-los-andes"
+    }
+  ]
+}

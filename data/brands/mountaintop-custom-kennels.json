@@ -1,0 +1,13 @@
+{
+  "id": 2904,
+  "name": "MOUNTAINTOP CUSTOM KENNELS",
+  "slug": "mountaintop-custom-kennels",
+  "logo": "logos/mountaintop-custom-kennels.svg",
+  "models": [
+    {
+      "id": 6856,
+      "name": "Mountaintop Custom Kennels",
+      "slug": "mountaintop-custom-kennels"
+    }
+  ]
+}

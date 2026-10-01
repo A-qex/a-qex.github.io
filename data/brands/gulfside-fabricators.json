@@ -1,0 +1,13 @@
+{
+  "id": 12159,
+  "name": "GULFSIDE FABRICATORS",
+  "slug": "gulfside-fabricators",
+  "logo": "logos/gulfside-fabricators.svg",
+  "models": [
+    {
+      "id": 31650,
+      "name": "Gulfside Fabricators",
+      "slug": "gulfside-fabricators"
+    }
+  ]
+}

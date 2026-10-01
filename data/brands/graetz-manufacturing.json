@@ -1,0 +1,13 @@
+{
+  "id": 2856,
+  "name": "GRAETZ MANUFACTURING",
+  "slug": "graetz-manufacturing",
+  "logo": "logos/graetz-manufacturing.svg",
+  "models": [
+    {
+      "id": 6800,
+      "name": "Graetz Manufacturing",
+      "slug": "graetz-manufacturing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13143,
+  "name": "KRAKEN CUSTOM MARINE",
+  "slug": "kraken-custom-marine",
+  "logo": "logos/kraken-custom-marine.svg",
+  "models": [
+    {
+      "id": 34852,
+      "name": "KRAKEN CUSTOM MARINE",
+      "slug": "kraken-custom-marine"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4837,
+  "name": "HARDKORE KARTS",
+  "slug": "hardkore-karts",
+  "logo": "logos/hardkore-karts.svg",
+  "models": [
+    {
+      "id": 10788,
+      "name": "Hardkore Karts",
+      "slug": "hardkore-karts"
+    }
+  ]
+}

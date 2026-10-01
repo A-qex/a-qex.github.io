@@ -1,0 +1,28 @@
+{
+  "id": 10383,
+  "name": "H BULL SMART TRAILERS, LLC",
+  "slug": "h-bull-smart-trailers-llc",
+  "logo": "logos/h-bull-smart-trailers-llc.svg",
+  "models": [
+    {
+      "id": 27412,
+      "name": "Beverage Industry",
+      "slug": "beverage-industry"
+    },
+    {
+      "id": 27413,
+      "name": "Catering / Food Industry",
+      "slug": "catering-food-industry"
+    },
+    {
+      "id": 27414,
+      "name": "Construction Industry",
+      "slug": "construction-industry"
+    },
+    {
+      "id": 27415,
+      "name": "Open Platform",
+      "slug": "open-platform"
+    }
+  ]
+}

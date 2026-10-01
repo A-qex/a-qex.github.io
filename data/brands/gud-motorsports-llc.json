@@ -1,0 +1,23 @@
+{
+  "id": 11914,
+  "name": "GUD MOTORSPORTS LLC",
+  "slug": "gud-motorsports-llc",
+  "logo": "logos/gud-motorsports-llc.svg",
+  "models": [
+    {
+      "id": 30755,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 30770,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 30771,
+      "name": "Road",
+      "slug": "road"
+    }
+  ]
+}

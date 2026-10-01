@@ -1,0 +1,13 @@
+{
+  "id": 10360,
+  "name": "HERITAGE PARK MODELS",
+  "slug": "heritage-park-models",
+  "logo": "logos/heritage-park-models.svg",
+  "models": [
+    {
+      "id": 27362,
+      "name": "Heritage Park Models",
+      "slug": "heritage-park-models"
+    }
+  ]
+}

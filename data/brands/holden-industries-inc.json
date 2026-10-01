@@ -1,0 +1,13 @@
+{
+  "id": 7447,
+  "name": "HOLDEN INDUSTRIES, INC",
+  "slug": "holden-industries-inc",
+  "logo": "logos/holden-industries-inc.svg",
+  "models": [
+    {
+      "id": 19840,
+      "name": "Holden Trailers",
+      "slug": "holden-trailers"
+    }
+  ]
+}

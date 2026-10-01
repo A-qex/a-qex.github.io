@@ -1,0 +1,13 @@
+{
+  "id": 7807,
+  "name": "HOG MOTORCYCLE TRAILERS",
+  "slug": "hog-motorcycle-trailers",
+  "logo": "logos/hog-motorcycle-trailers.svg",
+  "models": [
+    {
+      "id": 20965,
+      "name": "Hog Motorcycle Trailers",
+      "slug": "hog-motorcycle-trailers"
+    }
+  ]
+}

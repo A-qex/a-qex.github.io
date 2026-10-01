@@ -1,0 +1,63 @@
+{
+  "id": 10135,
+  "name": "JEKEEN",
+  "slug": "jekeen",
+  "logo": "logos/jekeen.svg",
+  "models": [
+    {
+      "id": 26219,
+      "name": "Q01, Q02, Q03...Q10",
+      "slug": "q01-q02-q03-q10"
+    },
+    {
+      "id": 35028,
+      "name": "Q01",
+      "slug": "q01"
+    },
+    {
+      "id": 35029,
+      "name": "Q02",
+      "slug": "q02"
+    },
+    {
+      "id": 35030,
+      "name": "Q03",
+      "slug": "q03"
+    },
+    {
+      "id": 35031,
+      "name": "Q04",
+      "slug": "q04"
+    },
+    {
+      "id": 35032,
+      "name": "Q05",
+      "slug": "q05"
+    },
+    {
+      "id": 35033,
+      "name": "Q06",
+      "slug": "q06"
+    },
+    {
+      "id": 35034,
+      "name": "Q07",
+      "slug": "q07"
+    },
+    {
+      "id": 35035,
+      "name": "Q08",
+      "slug": "q08"
+    },
+    {
+      "id": 35036,
+      "name": "Q09",
+      "slug": "q09"
+    },
+    {
+      "id": 35037,
+      "name": "Q10",
+      "slug": "q10"
+    }
+  ]
+}

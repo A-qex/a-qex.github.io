@@ -1,0 +1,2383 @@
+{
+  "id": 526,
+  "name": "INTERNATIONAL",
+  "slug": "international",
+  "logo": "logos/international.svg",
+  "models": [
+    {
+      "id": 2515,
+      "name": "L3337",
+      "slug": "l3337"
+    },
+    {
+      "id": 2543,
+      "name": "L9217",
+      "slug": "l9217"
+    },
+    {
+      "id": 2544,
+      "name": "L9227",
+      "slug": "l9227"
+    },
+    {
+      "id": 2546,
+      "name": "L9327",
+      "slug": "l9327"
+    },
+    {
+      "id": 2547,
+      "name": "L9357",
+      "slug": "l9357"
+    },
+    {
+      "id": 2548,
+      "name": "L9427",
+      "slug": "l9427"
+    },
+    {
+      "id": 2549,
+      "name": "LA617",
+      "slug": "la617"
+    },
+    {
+      "id": 2550,
+      "name": "LA627",
+      "slug": "la627"
+    },
+    {
+      "id": 2551,
+      "name": "LF617",
+      "slug": "lf617"
+    },
+    {
+      "id": 2552,
+      "name": "LF627",
+      "slug": "lf627"
+    },
+    {
+      "id": 2553,
+      "name": "LA637",
+      "slug": "la637"
+    },
+    {
+      "id": 2554,
+      "name": "LF637",
+      "slug": "lf637"
+    },
+    {
+      "id": 2556,
+      "name": "LF517",
+      "slug": "lf517"
+    },
+    {
+      "id": 2557,
+      "name": "LA647",
+      "slug": "la647"
+    },
+    {
+      "id": 2558,
+      "name": "LA657",
+      "slug": "la657"
+    },
+    {
+      "id": 2559,
+      "name": "LA667",
+      "slug": "la667"
+    },
+    {
+      "id": 2560,
+      "name": "LF647",
+      "slug": "lf647"
+    },
+    {
+      "id": 2561,
+      "name": "LF657",
+      "slug": "lf657"
+    },
+    {
+      "id": 2562,
+      "name": "LF667",
+      "slug": "lf667"
+    },
+    {
+      "id": 2563,
+      "name": "LA687",
+      "slug": "la687"
+    },
+    {
+      "id": 2564,
+      "name": "LF687",
+      "slug": "lf687"
+    },
+    {
+      "id": 2565,
+      "name": "LF697",
+      "slug": "lf697"
+    },
+    {
+      "id": 2566,
+      "name": "LA697",
+      "slug": "la697"
+    },
+    {
+      "id": 2567,
+      "name": "L9377",
+      "slug": "l9377"
+    },
+    {
+      "id": 2568,
+      "name": "SA667",
+      "slug": "sa667"
+    },
+    {
+      "id": 2569,
+      "name": "SA567",
+      "slug": "sa567"
+    },
+    {
+      "id": 2570,
+      "name": "SF567",
+      "slug": "sf567"
+    },
+    {
+      "id": 2571,
+      "name": "SF667",
+      "slug": "sf667"
+    },
+    {
+      "id": 2572,
+      "name": "SZ607",
+      "slug": "sz607"
+    },
+    {
+      "id": 2573,
+      "name": "SZ507",
+      "slug": "sz507"
+    },
+    {
+      "id": 2574,
+      "name": "SR667",
+      "slug": "sr667"
+    },
+    {
+      "id": 2575,
+      "name": "SX667",
+      "slug": "sx667"
+    },
+    {
+      "id": 2576,
+      "name": "SA035",
+      "slug": "sa035"
+    },
+    {
+      "id": 2577,
+      "name": "SA025",
+      "slug": "sa025"
+    },
+    {
+      "id": 2578,
+      "name": "SF035",
+      "slug": "sf035"
+    },
+    {
+      "id": 2579,
+      "name": "RA017",
+      "slug": "ra017"
+    },
+    {
+      "id": 2580,
+      "name": "RF017",
+      "slug": "rf017"
+    },
+    {
+      "id": 2581,
+      "name": "RA027",
+      "slug": "ra027"
+    },
+    {
+      "id": 2582,
+      "name": "RF027",
+      "slug": "rf027"
+    },
+    {
+      "id": 2607,
+      "name": "KL045",
+      "slug": "kl045"
+    },
+    {
+      "id": 2610,
+      "name": "KL055",
+      "slug": "kl055"
+    },
+    {
+      "id": 2623,
+      "name": "TA005",
+      "slug": "ta005"
+    },
+    {
+      "id": 2624,
+      "name": "MA065",
+      "slug": "ma065"
+    },
+    {
+      "id": 2636,
+      "name": "GA107",
+      "slug": "ga107"
+    },
+    {
+      "id": 2637,
+      "name": "GF107",
+      "slug": "gf107"
+    },
+    {
+      "id": 2638,
+      "name": "GW107",
+      "slug": "gw107"
+    },
+    {
+      "id": 2639,
+      "name": "GZ107",
+      "slug": "gz107"
+    },
+    {
+      "id": 2640,
+      "name": "TR005",
+      "slug": "tr005"
+    },
+    {
+      "id": 2643,
+      "name": "NF2AA",
+      "slug": "nf2aa"
+    },
+    {
+      "id": 2644,
+      "name": "NW2AA",
+      "slug": "nw2aa"
+    },
+    {
+      "id": 2645,
+      "name": "9M005",
+      "slug": "9m005"
+    },
+    {
+      "id": 2646,
+      "name": "9M006",
+      "slug": "9m006"
+    },
+    {
+      "id": 2647,
+      "name": "9M007",
+      "slug": "9m007"
+    },
+    {
+      "id": 2648,
+      "name": "MA035",
+      "slug": "ma035"
+    },
+    {
+      "id": 2649,
+      "name": "MA025",
+      "slug": "ma025"
+    },
+    {
+      "id": 2650,
+      "name": "MH025",
+      "slug": "mh025"
+    },
+    {
+      "id": 2651,
+      "name": "MA015",
+      "slug": "ma015"
+    },
+    {
+      "id": 2652,
+      "name": "MH035",
+      "slug": "mh035"
+    },
+    {
+      "id": 2654,
+      "name": "MF035",
+      "slug": "mf035"
+    },
+    {
+      "id": 2655,
+      "name": "MA045",
+      "slug": "ma045"
+    },
+    {
+      "id": 2656,
+      "name": "MH045",
+      "slug": "mh045"
+    },
+    {
+      "id": 2657,
+      "name": "MH065",
+      "slug": "mh065"
+    },
+    {
+      "id": 2658,
+      "name": "MR065",
+      "slug": "mr065"
+    },
+    {
+      "id": 2659,
+      "name": "MT035",
+      "slug": "mt035"
+    },
+    {
+      "id": 2660,
+      "name": "L3407",
+      "slug": "l3407"
+    },
+    {
+      "id": 2661,
+      "name": "L3417",
+      "slug": "l3417"
+    },
+    {
+      "id": 2662,
+      "name": "L3427",
+      "slug": "l3427"
+    },
+    {
+      "id": 2663,
+      "name": "DW577",
+      "slug": "dw577"
+    },
+    {
+      "id": 2664,
+      "name": "DW697",
+      "slug": "dw697"
+    },
+    {
+      "id": 2665,
+      "name": "DW597",
+      "slug": "dw597"
+    },
+    {
+      "id": 2666,
+      "name": "DF577",
+      "slug": "df577"
+    },
+    {
+      "id": 2667,
+      "name": "DF677",
+      "slug": "df677"
+    },
+    {
+      "id": 2668,
+      "name": "DZ577",
+      "slug": "dz577"
+    },
+    {
+      "id": 2669,
+      "name": "L3437",
+      "slug": "l3437"
+    },
+    {
+      "id": 2670,
+      "name": "L3447",
+      "slug": "l3447"
+    },
+    {
+      "id": 2671,
+      "name": "L3377",
+      "slug": "l3377"
+    },
+    {
+      "id": 2672,
+      "name": "L3307",
+      "slug": "l3307"
+    },
+    {
+      "id": 2673,
+      "name": "SX567",
+      "slug": "sx567"
+    },
+    {
+      "id": 2674,
+      "name": "GR025",
+      "slug": "gr025"
+    },
+    {
+      "id": 2675,
+      "name": "GR035",
+      "slug": "gr035"
+    },
+    {
+      "id": 2676,
+      "name": "SF557",
+      "slug": "sf557"
+    },
+    {
+      "id": 2677,
+      "name": "SA647",
+      "slug": "sa647"
+    },
+    {
+      "id": 2679,
+      "name": "SF657",
+      "slug": "sf657"
+    },
+    {
+      "id": 2680,
+      "name": "SA557",
+      "slug": "sa557"
+    },
+    {
+      "id": 2681,
+      "name": "SA515",
+      "slug": "sa515"
+    },
+    {
+      "id": 2682,
+      "name": "SR515",
+      "slug": "sr515"
+    },
+    {
+      "id": 2683,
+      "name": "SA625",
+      "slug": "sa625"
+    },
+    {
+      "id": 2684,
+      "name": "SA525",
+      "slug": "sa525"
+    },
+    {
+      "id": 2685,
+      "name": "SR525",
+      "slug": "sr525"
+    },
+    {
+      "id": 2686,
+      "name": "SF625",
+      "slug": "sf625"
+    },
+    {
+      "id": 2687,
+      "name": "SF525",
+      "slug": "sf525"
+    },
+    {
+      "id": 2688,
+      "name": "SX525",
+      "slug": "sx525"
+    },
+    {
+      "id": 2689,
+      "name": "SA637",
+      "slug": "sa637"
+    },
+    {
+      "id": 2690,
+      "name": "SA537",
+      "slug": "sa537"
+    },
+    {
+      "id": 2691,
+      "name": "SR537",
+      "slug": "sr537"
+    },
+    {
+      "id": 2692,
+      "name": "SF637",
+      "slug": "sf637"
+    },
+    {
+      "id": 2693,
+      "name": "SF537",
+      "slug": "sf537"
+    },
+    {
+      "id": 2694,
+      "name": "SX537",
+      "slug": "sx537"
+    },
+    {
+      "id": 2695,
+      "name": "SF547",
+      "slug": "sf547"
+    },
+    {
+      "id": 2696,
+      "name": "SF647",
+      "slug": "sf647"
+    },
+    {
+      "id": 2697,
+      "name": "SA547",
+      "slug": "sa547"
+    },
+    {
+      "id": 2698,
+      "name": "DR567",
+      "slug": "dr567"
+    },
+    {
+      "id": 2699,
+      "name": "DX567",
+      "slug": "dx567"
+    },
+    {
+      "id": 2700,
+      "name": "DF567",
+      "slug": "df567"
+    },
+    {
+      "id": 2701,
+      "name": "DR557",
+      "slug": "dr557"
+    },
+    {
+      "id": 2702,
+      "name": "DX557",
+      "slug": "dx557"
+    },
+    {
+      "id": 2703,
+      "name": "DF557",
+      "slug": "df557"
+    },
+    {
+      "id": 2704,
+      "name": "DF597",
+      "slug": "df597"
+    },
+    {
+      "id": 2705,
+      "name": "DZ567",
+      "slug": "dz567"
+    },
+    {
+      "id": 2706,
+      "name": "DZ597",
+      "slug": "dz597"
+    },
+    {
+      "id": 2707,
+      "name": "DA597",
+      "slug": "da597"
+    },
+    {
+      "id": 2708,
+      "name": "DZ697",
+      "slug": "dz697"
+    },
+    {
+      "id": 2709,
+      "name": "DF697",
+      "slug": "df697"
+    },
+    {
+      "id": 2710,
+      "name": "9M008",
+      "slug": "9m008"
+    },
+    {
+      "id": 2711,
+      "name": "SA615",
+      "slug": "sa615"
+    },
+    {
+      "id": 2712,
+      "name": "LA677",
+      "slug": "la677"
+    },
+    {
+      "id": 2713,
+      "name": "LF677",
+      "slug": "lf677"
+    },
+    {
+      "id": 2714,
+      "name": "MA055",
+      "slug": "ma055"
+    },
+    {
+      "id": 2715,
+      "name": "DZ677",
+      "slug": "dz677"
+    },
+    {
+      "id": 4044,
+      "name": "DYMAC International",
+      "slug": "dymac-international"
+    },
+    {
+      "id": 4145,
+      "name": "DesignLine International Holdings",
+      "slug": "designline-international-holdings"
+    },
+    {
+      "id": 4372,
+      "name": "Bulk Tank International",
+      "slug": "bulk-tank-international"
+    },
+    {
+      "id": 4409,
+      "name": "Campa International",
+      "slug": "campa-international"
+    },
+    {
+      "id": 4809,
+      "name": "GREEN INTERNATIONAL SOLUTIONS",
+      "slug": "green-international-solutions"
+    },
+    {
+      "id": 4817,
+      "name": "XLSV 3000",
+      "slug": "xlsv-3000"
+    },
+    {
+      "id": 4818,
+      "name": "XLSV 3500",
+      "slug": "xlsv-3500"
+    },
+    {
+      "id": 4819,
+      "name": "XLSV 4000",
+      "slug": "xlsv-4000"
+    },
+    {
+      "id": 4820,
+      "name": "XLSV 4100",
+      "slug": "xlsv-4100"
+    },
+    {
+      "id": 4821,
+      "name": "XLSV 4200",
+      "slug": "xlsv-4200"
+    },
+    {
+      "id": 4822,
+      "name": "XLSV 4300",
+      "slug": "xlsv-4300"
+    },
+    {
+      "id": 4823,
+      "name": "XLSV 4400",
+      "slug": "xlsv-4400"
+    },
+    {
+      "id": 4824,
+      "name": "XLSV 4500",
+      "slug": "xlsv-4500"
+    },
+    {
+      "id": 4825,
+      "name": "XLSV 5000",
+      "slug": "xlsv-5000"
+    },
+    {
+      "id": 4826,
+      "name": "XLSV 5500",
+      "slug": "xlsv-5500"
+    },
+    {
+      "id": 4827,
+      "name": "XLSV 6000",
+      "slug": "xlsv-6000"
+    },
+    {
+      "id": 4828,
+      "name": "XLSV 6500",
+      "slug": "xlsv-6500"
+    },
+    {
+      "id": 4829,
+      "name": "XU3000",
+      "slug": "xu3000"
+    },
+    {
+      "id": 4831,
+      "name": "XM2100",
+      "slug": "xm2100"
+    },
+    {
+      "id": 4832,
+      "name": "XM2200",
+      "slug": "xm2200"
+    },
+    {
+      "id": 4833,
+      "name": "XM2300",
+      "slug": "xm2300"
+    },
+    {
+      "id": 4834,
+      "name": "XM2400",
+      "slug": "xm2400"
+    },
+    {
+      "id": 4835,
+      "name": "XM2500",
+      "slug": "xm2500"
+    },
+    {
+      "id": 4836,
+      "name": "XM2600",
+      "slug": "xm2600"
+    },
+    {
+      "id": 4837,
+      "name": "XM3000",
+      "slug": "xm3000"
+    },
+    {
+      "id": 4838,
+      "name": "XM3100",
+      "slug": "xm3100"
+    },
+    {
+      "id": 4839,
+      "name": "XM3200",
+      "slug": "xm3200"
+    },
+    {
+      "id": 4840,
+      "name": "XM3300",
+      "slug": "xm3300"
+    },
+    {
+      "id": 4841,
+      "name": "XM3500",
+      "slug": "xm3500"
+    },
+    {
+      "id": 4842,
+      "name": "XM3600",
+      "slug": "xm3600"
+    },
+    {
+      "id": 4843,
+      "name": "XM4000",
+      "slug": "xm4000"
+    },
+    {
+      "id": 4844,
+      "name": "XM4500",
+      "slug": "xm4500"
+    },
+    {
+      "id": 4845,
+      "name": "XM5000",
+      "slug": "xm5000"
+    },
+    {
+      "id": 4846,
+      "name": "XM3150",
+      "slug": "xm3150"
+    },
+    {
+      "id": 5443,
+      "name": "Johnson Crushers International, Inc.",
+      "slug": "johnson-crushers-international-inc"
+    },
+    {
+      "id": 5469,
+      "name": "PA International",
+      "slug": "pa-international"
+    },
+    {
+      "id": 5770,
+      "name": "Keizer Morris International, Inc. dba K M International",
+      "slug": "keizer-morris-international-inc-dba-k-m-international"
+    },
+    {
+      "id": 5994,
+      "name": "Harvest International",
+      "slug": "harvest-international"
+    },
+    {
+      "id": 6142,
+      "name": "Heil Trailer International",
+      "slug": "heil-trailer-international"
+    },
+    {
+      "id": 6333,
+      "name": "Mobile Medical International Corporation Trailer",
+      "slug": "mobile-medical-international-corporation-trailer"
+    },
+    {
+      "id": 6657,
+      "name": "Moritz International",
+      "slug": "moritz-international"
+    },
+    {
+      "id": 6699,
+      "name": "Pilgrim International",
+      "slug": "pilgrim-international"
+    },
+    {
+      "id": 6872,
+      "name": "Mud Technology International",
+      "slug": "mud-technology-international"
+    },
+    {
+      "id": 7622,
+      "name": "Vantage Vehicle International, Inc.",
+      "slug": "vantage-vehicle-international-inc"
+    },
+    {
+      "id": 8804,
+      "name": "Floe International",
+      "slug": "floe-international"
+    },
+    {
+      "id": 8902,
+      "name": "CONDUX INTERNATIONAL",
+      "slug": "condux-international"
+    },
+    {
+      "id": 8965,
+      "name": "International Structures",
+      "slug": "international-structures"
+    },
+    {
+      "id": 9447,
+      "name": "Xinri E-Veh Hongkong Co., Limited dba Jiangsu Xinn International Trading",
+      "slug": "xinri-e-veh-hongkong-co-limited-dba-jiangsu-xinn-international-trading"
+    },
+    {
+      "id": 9473,
+      "name": "NFIAC",
+      "slug": "nfiac"
+    },
+    {
+      "id": 9474,
+      "name": "9M003",
+      "slug": "9m003"
+    },
+    {
+      "id": 9476,
+      "name": "FF517",
+      "slug": "ff517"
+    },
+    {
+      "id": 9477,
+      "name": "FF527",
+      "slug": "ff527"
+    },
+    {
+      "id": 9478,
+      "name": "FZ527",
+      "slug": "fz527"
+    },
+    {
+      "id": 9479,
+      "name": "FF617",
+      "slug": "ff617"
+    },
+    {
+      "id": 9480,
+      "name": "FF627",
+      "slug": "ff627"
+    },
+    {
+      "id": 9481,
+      "name": "FZ627",
+      "slug": "fz627"
+    },
+    {
+      "id": 9482,
+      "name": "FZ617",
+      "slug": "fz617"
+    },
+    {
+      "id": 9483,
+      "name": "LF707",
+      "slug": "lf707"
+    },
+    {
+      "id": 9484,
+      "name": "LA707",
+      "slug": "la707"
+    },
+    {
+      "id": 9485,
+      "name": "LA717",
+      "slug": "la717"
+    },
+    {
+      "id": 9486,
+      "name": "LF717",
+      "slug": "lf717"
+    },
+    {
+      "id": 9487,
+      "name": "NF2AD",
+      "slug": "nf2ad"
+    },
+    {
+      "id": 9488,
+      "name": "LT707",
+      "slug": "lt707"
+    },
+    {
+      "id": 9489,
+      "name": "LT517",
+      "slug": "lt517"
+    },
+    {
+      "id": 9490,
+      "name": "LT717",
+      "slug": "lt717"
+    },
+    {
+      "id": 9496,
+      "name": "5600i",
+      "slug": "5600i"
+    },
+    {
+      "id": 9497,
+      "name": "9100i",
+      "slug": "9100i"
+    },
+    {
+      "id": 9498,
+      "name": "9200i",
+      "slug": "9200i"
+    },
+    {
+      "id": 9499,
+      "name": "9400i",
+      "slug": "9400i"
+    },
+    {
+      "id": 9500,
+      "name": "9900ix",
+      "slug": "9900ix"
+    },
+    {
+      "id": 9501,
+      "name": "9900i",
+      "slug": "9900i"
+    },
+    {
+      "id": 9502,
+      "name": "F-7100",
+      "slug": "f-7100"
+    },
+    {
+      "id": 9503,
+      "name": "2554",
+      "slug": "2554"
+    },
+    {
+      "id": 9504,
+      "name": "F-2554",
+      "slug": "f-2554"
+    },
+    {
+      "id": 9505,
+      "name": "2574",
+      "slug": "2574"
+    },
+    {
+      "id": 9506,
+      "name": "F-2574",
+      "slug": "f-2574"
+    },
+    {
+      "id": 9507,
+      "name": "F-2654",
+      "slug": "f-2654"
+    },
+    {
+      "id": 9509,
+      "name": "2654",
+      "slug": "2654"
+    },
+    {
+      "id": 9510,
+      "name": "2674",
+      "slug": "2674"
+    },
+    {
+      "id": 9511,
+      "name": "F-2674",
+      "slug": "f-2674"
+    },
+    {
+      "id": 9512,
+      "name": "3800",
+      "slug": "3800"
+    },
+    {
+      "id": 9513,
+      "name": "3400",
+      "slug": "3400"
+    },
+    {
+      "id": 9514,
+      "name": "RE3000",
+      "slug": "re3000"
+    },
+    {
+      "id": 9515,
+      "name": "4500/4700 LPX",
+      "slug": "4500-4700-lpx"
+    },
+    {
+      "id": 9516,
+      "name": "4700 Low Profile",
+      "slug": "4700-low-profile"
+    },
+    {
+      "id": 9517,
+      "name": "4900",
+      "slug": "4900"
+    },
+    {
+      "id": 9518,
+      "name": "F-4900",
+      "slug": "f-4900"
+    },
+    {
+      "id": 9519,
+      "name": "4800",
+      "slug": "4800"
+    },
+    {
+      "id": 9520,
+      "name": "8100",
+      "slug": "8100"
+    },
+    {
+      "id": 9521,
+      "name": "F-8100",
+      "slug": "f-8100"
+    },
+    {
+      "id": 9522,
+      "name": "1652-SC",
+      "slug": "1652-sc"
+    },
+    {
+      "id": 9523,
+      "name": "1652-UPS",
+      "slug": "1652-ups"
+    },
+    {
+      "id": 9524,
+      "name": "1552-SC",
+      "slug": "1552-sc"
+    },
+    {
+      "id": 9526,
+      "name": "4700",
+      "slug": "4700"
+    },
+    {
+      "id": 9527,
+      "name": "9200",
+      "slug": "9200"
+    },
+    {
+      "id": 9528,
+      "name": "9400",
+      "slug": "9400"
+    },
+    {
+      "id": 9529,
+      "name": "4300",
+      "slug": "4300"
+    },
+    {
+      "id": 9530,
+      "name": "9600",
+      "slug": "9600"
+    },
+    {
+      "id": 9531,
+      "name": "CO-9670",
+      "slug": "co-9670"
+    },
+    {
+      "id": 9532,
+      "name": "COF-9670",
+      "slug": "cof-9670"
+    },
+    {
+      "id": 9533,
+      "name": "9700",
+      "slug": "9700"
+    },
+    {
+      "id": 9534,
+      "name": "9800",
+      "slug": "9800"
+    },
+    {
+      "id": 9535,
+      "name": "9300",
+      "slug": "9300"
+    },
+    {
+      "id": 9536,
+      "name": "F-9300",
+      "slug": "f-9300"
+    },
+    {
+      "id": 9537,
+      "name": "9100",
+      "slug": "9100"
+    },
+    {
+      "id": 9538,
+      "name": "9900",
+      "slug": "9900"
+    },
+    {
+      "id": 9539,
+      "name": "CO-5870-OH",
+      "slug": "co-5870-oh"
+    },
+    {
+      "id": 9540,
+      "name": "COF-5870-OH",
+      "slug": "cof-5870-oh"
+    },
+    {
+      "id": 9541,
+      "name": "5070",
+      "slug": "5070"
+    },
+    {
+      "id": 9542,
+      "name": "F-5070",
+      "slug": "f-5070"
+    },
+    {
+      "id": 9544,
+      "name": "F-5050",
+      "slug": "f-5050"
+    },
+    {
+      "id": 9545,
+      "name": "5000",
+      "slug": "5000"
+    },
+    {
+      "id": 9548,
+      "name": "3700",
+      "slug": "3700"
+    },
+    {
+      "id": 9549,
+      "name": "3600 Vista",
+      "slug": "3600-vista"
+    },
+    {
+      "id": 9550,
+      "name": "Genesis",
+      "slug": "genesis"
+    },
+    {
+      "id": 9551,
+      "name": "4600",
+      "slug": "4600"
+    },
+    {
+      "id": 9552,
+      "name": "7100",
+      "slug": "7100"
+    },
+    {
+      "id": 9553,
+      "name": "8200",
+      "slug": "8200"
+    },
+    {
+      "id": 9554,
+      "name": "F-8200",
+      "slug": "f-8200"
+    },
+    {
+      "id": 9555,
+      "name": "G-8200",
+      "slug": "g-8200"
+    },
+    {
+      "id": 9556,
+      "name": "G-8300",
+      "slug": "g-8300"
+    },
+    {
+      "id": 9557,
+      "name": "8300",
+      "slug": "8300"
+    },
+    {
+      "id": 9558,
+      "name": "F-8300",
+      "slug": "f-8300"
+    },
+    {
+      "id": 9559,
+      "name": "M-1400",
+      "slug": "m-1400"
+    },
+    {
+      "id": 9560,
+      "name": "M-1600",
+      "slug": "m-1600"
+    },
+    {
+      "id": 9561,
+      "name": "1452-SC",
+      "slug": "1452-sc"
+    },
+    {
+      "id": 9562,
+      "name": "400",
+      "slug": "400"
+    },
+    {
+      "id": 9563,
+      "name": "500",
+      "slug": "500"
+    },
+    {
+      "id": 9564,
+      "name": "600",
+      "slug": "600"
+    },
+    {
+      "id": 9565,
+      "name": "700",
+      "slug": "700"
+    },
+    {
+      "id": 9566,
+      "name": "900",
+      "slug": "900"
+    },
+    {
+      "id": 9782,
+      "name": "AG Works International",
+      "slug": "ag-works-international"
+    },
+    {
+      "id": 9903,
+      "name": "Royal",
+      "slug": "royal"
+    },
+    {
+      "id": 9904,
+      "name": "Summit Executive",
+      "slug": "summit-executive"
+    },
+    {
+      "id": 9905,
+      "name": "Grand",
+      "slug": "grand"
+    },
+    {
+      "id": 9906,
+      "name": "Prestige",
+      "slug": "prestige"
+    },
+    {
+      "id": 9907,
+      "name": "Summit Supreme",
+      "slug": "summit-supreme"
+    },
+    {
+      "id": 9908,
+      "name": "Tradition",
+      "slug": "tradition"
+    },
+    {
+      "id": 9909,
+      "name": "Experience",
+      "slug": "experience"
+    },
+    {
+      "id": 10718,
+      "name": "T.J. Clark International, LLC",
+      "slug": "t-j-clark-international-llc"
+    },
+    {
+      "id": 11183,
+      "name": "Premium (gasoline)",
+      "slug": "premium-gasoline"
+    },
+    {
+      "id": 11184,
+      "name": "Superior (gasoline)",
+      "slug": "superior-gasoline"
+    },
+    {
+      "id": 11185,
+      "name": "Primo (gasoline)",
+      "slug": "primo-gasoline"
+    },
+    {
+      "id": 11186,
+      "name": "Green (electric)",
+      "slug": "green-electric"
+    },
+    {
+      "id": 11187,
+      "name": "ePrimo 4x4 (lithium electric)",
+      "slug": "eprimo-4x4-lithium-electric"
+    },
+    {
+      "id": 11188,
+      "name": "ePrimo 4x2 (lithium electric)",
+      "slug": "eprimo-4x2-lithium-electric"
+    },
+    {
+      "id": 11189,
+      "name": "Hybrid",
+      "slug": "hybrid"
+    },
+    {
+      "id": 11190,
+      "name": "Green (lithium electric)",
+      "slug": "green-lithium-electric"
+    },
+    {
+      "id": 11457,
+      "name": "HX51F",
+      "slug": "hx51f"
+    },
+    {
+      "id": 11458,
+      "name": "HX52F",
+      "slug": "hx52f"
+    },
+    {
+      "id": 11459,
+      "name": "HX52Z",
+      "slug": "hx52z"
+    },
+    {
+      "id": 11460,
+      "name": "HX61F",
+      "slug": "hx61f"
+    },
+    {
+      "id": 11461,
+      "name": "HX62F",
+      "slug": "hx62f"
+    },
+    {
+      "id": 11462,
+      "name": "HX61Z",
+      "slug": "hx61z"
+    },
+    {
+      "id": 11463,
+      "name": "HX62Z",
+      "slug": "hx62z"
+    },
+    {
+      "id": 11464,
+      "name": "RH61F",
+      "slug": "rh61f"
+    },
+    {
+      "id": 11466,
+      "name": "LT62A",
+      "slug": "lt62a"
+    },
+    {
+      "id": 11467,
+      "name": "LT62F",
+      "slug": "lt62f"
+    },
+    {
+      "id": 11469,
+      "name": "RH61T",
+      "slug": "rh61t"
+    },
+    {
+      "id": 11470,
+      "name": "LT62T",
+      "slug": "lt62t"
+    },
+    {
+      "id": 12282,
+      "name": "Freightliner M2",
+      "slug": "freightliner-m2"
+    },
+    {
+      "id": 12283,
+      "name": "FCCC MT45",
+      "slug": "fccc-mt45"
+    },
+    {
+      "id": 12284,
+      "name": "FCCC MT55",
+      "slug": "fccc-mt55"
+    },
+    {
+      "id": 12285,
+      "name": "Ford F350",
+      "slug": "ford-f350"
+    },
+    {
+      "id": 12286,
+      "name": "Ford F450",
+      "slug": "ford-f450"
+    },
+    {
+      "id": 12287,
+      "name": "LSV",
+      "slug": "lsv"
+    },
+    {
+      "id": 12298,
+      "name": "9920i",
+      "slug": "9920i"
+    },
+    {
+      "id": 12299,
+      "name": "9940i",
+      "slug": "9940i"
+    },
+    {
+      "id": 12322,
+      "name": "CT610",
+      "slug": "ct610"
+    },
+    {
+      "id": 12340,
+      "name": "Prostar",
+      "slug": "prostar"
+    },
+    {
+      "id": 12344,
+      "name": "Lonestar",
+      "slug": "lonestar"
+    },
+    {
+      "id": 12346,
+      "name": "Workstar",
+      "slug": "workstar"
+    },
+    {
+      "id": 12347,
+      "name": "9800i",
+      "slug": "9800i"
+    },
+    {
+      "id": 12377,
+      "name": "Tourstar",
+      "slug": "tourstar"
+    },
+    {
+      "id": 13215,
+      "name": "Shaddo International",
+      "slug": "shaddo-international"
+    },
+    {
+      "id": 13321,
+      "name": "TSE International, Inc.",
+      "slug": "tse-international-inc"
+    },
+    {
+      "id": 13788,
+      "name": "Oxbo International",
+      "slug": "oxbo-international"
+    },
+    {
+      "id": 13954,
+      "name": "Active(Gasoline)",
+      "slug": "active-gasoline"
+    },
+    {
+      "id": 13955,
+      "name": "E-Active (Electric)",
+      "slug": "e-active-electric"
+    },
+    {
+      "id": 13956,
+      "name": "ePrimo 4x2 (electric)",
+      "slug": "eprimo-4x2-electric"
+    },
+    {
+      "id": 13957,
+      "name": "E-Active (Lithium Electric)",
+      "slug": "e-active-lithium-electric"
+    },
+    {
+      "id": 14309,
+      "name": "Rocket International, Inc.",
+      "slug": "rocket-international-inc"
+    },
+    {
+      "id": 14983,
+      "name": "International Tank & Trailer Inc",
+      "slug": "international-tank-trailer-inc"
+    },
+    {
+      "id": 14984,
+      "name": "International Trailer",
+      "slug": "international-trailer"
+    },
+    {
+      "id": 15384,
+      "name": "Skycoach International Inc",
+      "slug": "skycoach-international-inc"
+    },
+    {
+      "id": 16101,
+      "name": "3900FC",
+      "slug": "3900fc"
+    },
+    {
+      "id": 16203,
+      "name": "F-9370",
+      "slug": "f-9370"
+    },
+    {
+      "id": 16204,
+      "name": "COF-5870",
+      "slug": "cof-5870"
+    },
+    {
+      "id": 16213,
+      "name": "9370",
+      "slug": "9370"
+    },
+    {
+      "id": 16214,
+      "name": "5050",
+      "slug": "5050"
+    },
+    {
+      "id": 16248,
+      "name": "FE3000",
+      "slug": "fe3000"
+    },
+    {
+      "id": 16250,
+      "name": "3000IC",
+      "slug": "3000ic"
+    },
+    {
+      "id": 16324,
+      "name": "FH185",
+      "slug": "fh185"
+    },
+    {
+      "id": 16325,
+      "name": "GR015",
+      "slug": "gr015"
+    },
+    {
+      "id": 16398,
+      "name": "CO-1610B",
+      "slug": "co-1610b"
+    },
+    {
+      "id": 16399,
+      "name": "CO-1710B",
+      "slug": "co-1710b"
+    },
+    {
+      "id": 16400,
+      "name": "CO-1750B",
+      "slug": "co-1750b"
+    },
+    {
+      "id": 16401,
+      "name": "CO-1810B",
+      "slug": "co-1810b"
+    },
+    {
+      "id": 16402,
+      "name": "CO-1850B",
+      "slug": "co-1850b"
+    },
+    {
+      "id": 16403,
+      "name": "CO-1950B",
+      "slug": "co-1950b"
+    },
+    {
+      "id": 16404,
+      "name": "COF-1950B",
+      "slug": "cof-1950b"
+    },
+    {
+      "id": 16405,
+      "name": "CO-1650B",
+      "slug": "co-1650b"
+    },
+    {
+      "id": 16413,
+      "name": "1854RHD",
+      "slug": "1854rhd"
+    },
+    {
+      "id": 16417,
+      "name": "1723",
+      "slug": "1723"
+    },
+    {
+      "id": 16453,
+      "name": "4270",
+      "slug": "4270"
+    },
+    {
+      "id": 16454,
+      "name": "4370",
+      "slug": "4370"
+    },
+    {
+      "id": 16455,
+      "name": "F-4270",
+      "slug": "f-4270"
+    },
+    {
+      "id": 16456,
+      "name": "F-4370",
+      "slug": "f-4370"
+    },
+    {
+      "id": 16525,
+      "name": "1654LP",
+      "slug": "1654lp"
+    },
+    {
+      "id": 16809,
+      "name": "COF-9700",
+      "slug": "cof-9700"
+    },
+    {
+      "id": 16904,
+      "name": "COF-9600",
+      "slug": "cof-9600"
+    },
+    {
+      "id": 17206,
+      "name": "Sun International Holdings Inc",
+      "slug": "sun-international-holdings-inc"
+    },
+    {
+      "id": 17209,
+      "name": "MD107",
+      "slug": "md107"
+    },
+    {
+      "id": 17211,
+      "name": "5900i",
+      "slug": "5900i"
+    },
+    {
+      "id": 17422,
+      "name": "International Lift Corp",
+      "slug": "international-lift-corp"
+    },
+    {
+      "id": 17544,
+      "name": "MANUFACTURERS RESOURCES INTERNATIONAL",
+      "slug": "manufacturers-resources-international"
+    },
+    {
+      "id": 17858,
+      "name": "MADAMI INTERNATIONAL, LLC",
+      "slug": "madami-international-llc"
+    },
+    {
+      "id": 18042,
+      "name": "ACE",
+      "slug": "ace"
+    },
+    {
+      "id": 18043,
+      "name": "GIANT",
+      "slug": "giant"
+    },
+    {
+      "id": 18044,
+      "name": "KING",
+      "slug": "king"
+    },
+    {
+      "id": 18045,
+      "name": "STRETCH",
+      "slug": "stretch"
+    },
+    {
+      "id": 18047,
+      "name": "GULLWING 300SL(MERCEDES REPLICA)",
+      "slug": "gullwing-300sl-mercedes-replica"
+    },
+    {
+      "id": 18048,
+      "name": "ROADSTER 300SL(MERCEDES REPLICA)",
+      "slug": "roadster-300sl-mercedes-replica"
+    },
+    {
+      "id": 18510,
+      "name": "INTERNATIONAL SUPPLY CO. INC.",
+      "slug": "international-supply-co-inc"
+    },
+    {
+      "id": 18519,
+      "name": "Four Winds International Corporation",
+      "slug": "four-winds-international-corporation"
+    },
+    {
+      "id": 18520,
+      "name": "International Equipment Mfg Co.",
+      "slug": "international-equipment-mfg-co"
+    },
+    {
+      "id": 19629,
+      "name": "Busby International, Inc.",
+      "slug": "busby-international-inc"
+    },
+    {
+      "id": 19639,
+      "name": "Galvanized International",
+      "slug": "galvanized-international"
+    },
+    {
+      "id": 20313,
+      "name": "Commercial Office Trailer",
+      "slug": "commercial-office-trailer"
+    },
+    {
+      "id": 20541,
+      "name": "Norac Systems International Inc",
+      "slug": "norac-systems-international-inc"
+    },
+    {
+      "id": 20672,
+      "name": "Transcor International Development Corpo",
+      "slug": "transcor-international-development-corpo"
+    },
+    {
+      "id": 20841,
+      "name": "Pilgrim International, Inc.",
+      "slug": "pilgrim-international-inc"
+    },
+    {
+      "id": 20847,
+      "name": "HX515",
+      "slug": "hx515"
+    },
+    {
+      "id": 20848,
+      "name": "RH613",
+      "slug": "rh613"
+    },
+    {
+      "id": 20849,
+      "name": "HX520",
+      "slug": "hx520"
+    },
+    {
+      "id": 20850,
+      "name": "HX615",
+      "slug": "hx615"
+    },
+    {
+      "id": 20851,
+      "name": "HX620",
+      "slug": "hx620"
+    },
+    {
+      "id": 20852,
+      "name": "LT625",
+      "slug": "lt625"
+    },
+    {
+      "id": 20853,
+      "name": "HV507",
+      "slug": "hv507"
+    },
+    {
+      "id": 20854,
+      "name": "HV513",
+      "slug": "hv513"
+    },
+    {
+      "id": 20855,
+      "name": "HV613",
+      "slug": "hv613"
+    },
+    {
+      "id": 20856,
+      "name": "MV607",
+      "slug": "mv607"
+    },
+    {
+      "id": 20857,
+      "name": "PC515",
+      "slug": "pc515"
+    },
+    {
+      "id": 20860,
+      "name": "HV607",
+      "slug": "hv607"
+    },
+    {
+      "id": 20957,
+      "name": "CV515",
+      "slug": "cv515"
+    },
+    {
+      "id": 20958,
+      "name": "SF539",
+      "slug": "sf539"
+    },
+    {
+      "id": 20960,
+      "name": "LS532",
+      "slug": "ls532"
+    },
+    {
+      "id": 21201,
+      "name": "RH107",
+      "slug": "rh107"
+    },
+    {
+      "id": 22090,
+      "name": "Sea-Bow International Inc.",
+      "slug": "sea-bow-international-inc"
+    },
+    {
+      "id": 22420,
+      "name": "Remorques Action Air Trailers International Inc.",
+      "slug": "remorques-action-air-trailers-international-inc"
+    },
+    {
+      "id": 22954,
+      "name": "Streamline International",
+      "slug": "streamline-international"
+    },
+    {
+      "id": 23116,
+      "name": "Mobile International",
+      "slug": "mobile-international"
+    },
+    {
+      "id": 23420,
+      "name": "Polar King International, Inc.",
+      "slug": "polar-king-international-inc"
+    },
+    {
+      "id": 23543,
+      "name": "Mid-States International Motocross Inc.",
+      "slug": "mid-states-international-motocross-inc"
+    },
+    {
+      "id": 24554,
+      "name": "7400",
+      "slug": "7400"
+    },
+    {
+      "id": 24555,
+      "name": "7300",
+      "slug": "7300"
+    },
+    {
+      "id": 24557,
+      "name": "7600",
+      "slug": "7600"
+    },
+    {
+      "id": 24558,
+      "name": "7500",
+      "slug": "7500"
+    },
+    {
+      "id": 24559,
+      "name": "8600",
+      "slug": "8600"
+    },
+    {
+      "id": 25412,
+      "name": "F-2375",
+      "slug": "f-2375"
+    },
+    {
+      "id": 25461,
+      "name": "1624, 1654",
+      "slug": "1624-1654"
+    },
+    {
+      "id": 25462,
+      "name": "1724, 1734, 1754",
+      "slug": "1724-1734-1754"
+    },
+    {
+      "id": 25463,
+      "name": "1824, 1854",
+      "slug": "1824-1854"
+    },
+    {
+      "id": 25464,
+      "name": "1924, 1954",
+      "slug": "1924-1954"
+    },
+    {
+      "id": 25465,
+      "name": "F-1924, F-1954",
+      "slug": "f-1924-f-1954"
+    },
+    {
+      "id": 25466,
+      "name": "G-1904, G-1954",
+      "slug": "g-1904-g-1954"
+    },
+    {
+      "id": 25469,
+      "name": "1823, 1853",
+      "slug": "1823-1853"
+    },
+    {
+      "id": 25470,
+      "name": "2524, 2554",
+      "slug": "2524-2554"
+    },
+    {
+      "id": 25471,
+      "name": "2624, 2654, 2674",
+      "slug": "2624-2654-2674"
+    },
+    {
+      "id": 25472,
+      "name": "F-2524, F-2554, F-2574",
+      "slug": "f-2524-f-2554-f-2574"
+    },
+    {
+      "id": 25473,
+      "name": "F-2624, F-2654, F-2674",
+      "slug": "f-2624-f-2654-f-2674"
+    },
+    {
+      "id": 25474,
+      "name": "G-2504",
+      "slug": "g-2504"
+    },
+    {
+      "id": 25475,
+      "name": "G-2604",
+      "slug": "g-2604"
+    },
+    {
+      "id": 25476,
+      "name": "1855",
+      "slug": "1855"
+    },
+    {
+      "id": 25477,
+      "name": "1925, 1955",
+      "slug": "1925-1955"
+    },
+    {
+      "id": 25478,
+      "name": "2125, 2155",
+      "slug": "2125-2155"
+    },
+    {
+      "id": 25479,
+      "name": "2275",
+      "slug": "2275"
+    },
+    {
+      "id": 25480,
+      "name": "2375",
+      "slug": "2375"
+    },
+    {
+      "id": 25482,
+      "name": "F-2125",
+      "slug": "f-2125"
+    },
+    {
+      "id": 25483,
+      "name": "F-2275",
+      "slug": "f-2275"
+    },
+    {
+      "id": 25485,
+      "name": "F-2575",
+      "slug": "f-2575"
+    },
+    {
+      "id": 25486,
+      "name": "G-2105, G-2155",
+      "slug": "g-2105-g-2155"
+    },
+    {
+      "id": 25487,
+      "name": "G-2275",
+      "slug": "g-2275"
+    },
+    {
+      "id": 25488,
+      "name": "CO-1610B, CO-1630B, CO-1650B",
+      "slug": "co-1610b-co-1630b-co-1650b"
+    },
+    {
+      "id": 25489,
+      "name": "CO-1710B, CO-1750B",
+      "slug": "co-1710b-co-1750b"
+    },
+    {
+      "id": 25490,
+      "name": "CO-1810B, CO-1850B",
+      "slug": "co-1810b-co-1850b"
+    },
+    {
+      "id": 25491,
+      "name": "CO-1910B, CO-1950B",
+      "slug": "co-1910b-co-1950b"
+    },
+    {
+      "id": 25492,
+      "name": "COF-1810B",
+      "slug": "cof-1810b"
+    },
+    {
+      "id": 25493,
+      "name": "COF-1910B, COF-1950B",
+      "slug": "cof-1910b-cof-1950b"
+    },
+    {
+      "id": 25495,
+      "name": "COF-5470-OH",
+      "slug": "cof-5470-oh"
+    },
+    {
+      "id": 25497,
+      "name": "5050, 5070",
+      "slug": "5050-5070"
+    },
+    {
+      "id": 25500,
+      "name": "F-5050, F-5070",
+      "slug": "f-5050-f-5070"
+    },
+    {
+      "id": 25506,
+      "name": "AP 8X6",
+      "slug": "ap-8x6"
+    },
+    {
+      "id": 25508,
+      "name": "CO-5370",
+      "slug": "co-5370"
+    },
+    {
+      "id": 25509,
+      "name": "COF-5370",
+      "slug": "cof-5370"
+    },
+    {
+      "id": 25510,
+      "name": "1753 FC",
+      "slug": "1753-fc"
+    },
+    {
+      "id": 25511,
+      "name": "1823 FC, 1853 FC",
+      "slug": "1823-fc-1853-fc"
+    },
+    {
+      "id": 25512,
+      "name": "CO-4070",
+      "slug": "co-4070"
+    },
+    {
+      "id": 25513,
+      "name": "COF-4070",
+      "slug": "cof-4070"
+    },
+    {
+      "id": 25514,
+      "name": "1752 SC",
+      "slug": "1752-sc"
+    },
+    {
+      "id": 25515,
+      "name": "2276",
+      "slug": "2276"
+    },
+    {
+      "id": 25516,
+      "name": "F-2276",
+      "slug": "f-2276"
+    },
+    {
+      "id": 25522,
+      "name": "1925",
+      "slug": "1925"
+    },
+    {
+      "id": 25523,
+      "name": "6070 FC",
+      "slug": "6070-fc"
+    },
+    {
+      "id": 25524,
+      "name": "2575",
+      "slug": "2575"
+    },
+    {
+      "id": 25525,
+      "name": "G-2575",
+      "slug": "g-2575"
+    },
+    {
+      "id": 25991,
+      "name": "Bleachers International",
+      "slug": "bleachers-international"
+    },
+    {
+      "id": 26555,
+      "name": "XR025",
+      "slug": "xr025"
+    },
+    {
+      "id": 27284,
+      "name": "PC045",
+      "slug": "pc045"
+    },
+    {
+      "id": 27285,
+      "name": "PC055",
+      "slug": "pc055"
+    },
+    {
+      "id": 27286,
+      "name": "PC035",
+      "slug": "pc035"
+    },
+    {
+      "id": 27287,
+      "name": "RE300",
+      "slug": "re300"
+    },
+    {
+      "id": 27288,
+      "name": "PC075",
+      "slug": "pc075"
+    },
+    {
+      "id": 27289,
+      "name": "PC025",
+      "slug": "pc025"
+    },
+    {
+      "id": 27310,
+      "name": "PC015",
+      "slug": "pc015"
+    },
+    {
+      "id": 27311,
+      "name": "PC065",
+      "slug": "pc065"
+    },
+    {
+      "id": 27779,
+      "name": "PC085",
+      "slug": "pc085"
+    },
+    {
+      "id": 28826,
+      "name": "MV60E",
+      "slug": "mv60e"
+    },
+    {
+      "id": 28827,
+      "name": "HV60G",
+      "slug": "hv60g"
+    },
+    {
+      "id": 29081,
+      "name": "5500i",
+      "slug": "5500i"
+    },
+    {
+      "id": 29082,
+      "name": "8500",
+      "slug": "8500"
+    },
+    {
+      "id": 29124,
+      "name": "4400",
+      "slug": "4400"
+    },
+    {
+      "id": 29182,
+      "name": "7700",
+      "slug": "7700"
+    },
+    {
+      "id": 29193,
+      "name": "4200",
+      "slug": "4200"
+    },
+    {
+      "id": 29518,
+      "name": "MV60C",
+      "slug": "mv60c"
+    },
+    {
+      "id": 29519,
+      "name": "LT61E",
+      "slug": "lt61e"
+    },
+    {
+      "id": 29545,
+      "name": "KING HK INTERNATIONAL TRADING LIMITED",
+      "slug": "king-hk-international-trading-limited"
+    },
+    {
+      "id": 30281,
+      "name": "RH61E",
+      "slug": "rh61e"
+    },
+    {
+      "id": 31226,
+      "name": "HV509",
+      "slug": "hv509"
+    },
+    {
+      "id": 31227,
+      "name": "HV609",
+      "slug": "hv609"
+    },
+    {
+      "id": 31228,
+      "name": "HV515",
+      "slug": "hv515"
+    },
+    {
+      "id": 31229,
+      "name": "HV615",
+      "slug": "hv615"
+    },
+    {
+      "id": 31785,
+      "name": "TGOGO",
+      "slug": "tgogo"
+    },
+    {
+      "id": 31786,
+      "name": "TZ6",
+      "slug": "tz6"
+    },
+    {
+      "id": 31787,
+      "name": "TDPX",
+      "slug": "tdpx"
+    },
+    {
+      "id": 31788,
+      "name": "TBWS",
+      "slug": "tbws"
+    },
+    {
+      "id": 31789,
+      "name": "TMS3",
+      "slug": "tms3"
+    },
+    {
+      "id": 31790,
+      "name": "TH01",
+      "slug": "th01"
+    },
+    {
+      "id": 31791,
+      "name": "TH02",
+      "slug": "th02"
+    },
+    {
+      "id": 31792,
+      "name": "TH03",
+      "slug": "th03"
+    },
+    {
+      "id": 31793,
+      "name": "TH04",
+      "slug": "th04"
+    },
+    {
+      "id": 31794,
+      "name": "TH05",
+      "slug": "th05"
+    },
+    {
+      "id": 31795,
+      "name": "TH06",
+      "slug": "th06"
+    },
+    {
+      "id": 31796,
+      "name": "TH07",
+      "slug": "th07"
+    },
+    {
+      "id": 31797,
+      "name": "TH08",
+      "slug": "th08"
+    },
+    {
+      "id": 31798,
+      "name": "TH09",
+      "slug": "th09"
+    },
+    {
+      "id": 32251,
+      "name": "FD INTERNATIONAL, INC.",
+      "slug": "fd-international-inc"
+    },
+    {
+      "id": 32258,
+      "name": "LT616",
+      "slug": "lt616"
+    },
+    {
+      "id": 34288,
+      "name": "HX52X",
+      "slug": "hx52x"
+    },
+    {
+      "id": 34289,
+      "name": "HX62X",
+      "slug": "hx62x"
+    },
+    {
+      "id": 34298,
+      "name": "LiV9DC cargo van",
+      "slug": "liv9dc-cargo-van"
+    },
+    {
+      "id": 34299,
+      "name": "LiV9DX extended cab truck",
+      "slug": "liv9dx-extended-cab-truck"
+    },
+    {
+      "id": 34300,
+      "name": "LiV9DR crew cab truck",
+      "slug": "liv9dr-crew-cab-truck"
+    },
+    {
+      "id": 34301,
+      "name": "LiV9DP passenger van",
+      "slug": "liv9dp-passenger-van"
+    },
+    {
+      "id": 34302,
+      "name": "E-Active Canada (Lithium electric)",
+      "slug": "e-active-canada-lithium-electric"
+    },
+    {
+      "id": 37224,
+      "name": "RH61A",
+      "slug": "rh61a"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1193,
+  "name": "FREE DRIVE EV",
+  "slug": "free-drive-ev",
+  "logo": "logos/free-drive-ev.svg",
+  "models": [
+    {
+      "id": 4502,
+      "name": "Solar Bug",
+      "slug": "solar-bug"
+    }
+  ]
+}

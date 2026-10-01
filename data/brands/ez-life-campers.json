@@ -1,0 +1,13 @@
+{
+  "id": 4681,
+  "name": "EZ LIFE CAMPERS",
+  "slug": "ez-life-campers",
+  "logo": "logos/ez-life-campers.svg",
+  "models": [
+    {
+      "id": 9931,
+      "name": "EZ Life Campers LLC",
+      "slug": "ez-life-campers-llc"
+    }
+  ]
+}

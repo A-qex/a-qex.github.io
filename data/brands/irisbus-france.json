@@ -1,0 +1,23 @@
+{
+  "id": 5193,
+  "name": "IRISBUS FRANCE",
+  "slug": "irisbus-france",
+  "logo": "logos/irisbus-france.svg",
+  "models": [
+    {
+      "id": 13092,
+      "name": "CIVIS",
+      "slug": "civis"
+    },
+    {
+      "id": 13093,
+      "name": "CRISTALIS",
+      "slug": "cristalis"
+    },
+    {
+      "id": 13094,
+      "name": "AGORA",
+      "slug": "agora"
+    }
+  ]
+}

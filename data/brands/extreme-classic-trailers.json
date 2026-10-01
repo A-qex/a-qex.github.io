@@ -1,0 +1,13 @@
+{
+  "id": 5511,
+  "name": "EXTREME CLASSIC TRAILERS",
+  "slug": "extreme-classic-trailers",
+  "logo": "logos/extreme-classic-trailers.svg",
+  "models": [
+    {
+      "id": 14279,
+      "name": "Extreme Classic Trailers",
+      "slug": "extreme-classic-trailers"
+    }
+  ]
+}

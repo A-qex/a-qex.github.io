@@ -1,0 +1,13 @@
+{
+  "id": 2132,
+  "name": "MALACHI MOTORCYCLES",
+  "slug": "malachi-motorcycles",
+  "logo": "logos/malachi-motorcycles.svg",
+  "models": [
+    {
+      "id": 5916,
+      "name": "Malachi Motorcycles",
+      "slug": "malachi-motorcycles"
+    }
+  ]
+}

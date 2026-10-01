@@ -1,0 +1,13 @@
+{
+  "id": 9799,
+  "name": "GOLF CART OUTLET OF MOUNT AIRY",
+  "slug": "golf-cart-outlet-of-mount-airy",
+  "logo": "logos/golf-cart-outlet-of-mount-airy.svg",
+  "models": [
+    {
+      "id": 25173,
+      "name": "Street Buggy",
+      "slug": "street-buggy"
+    }
+  ]
+}

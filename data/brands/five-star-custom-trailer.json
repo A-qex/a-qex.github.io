@@ -1,0 +1,13 @@
+{
+  "id": 4079,
+  "name": "FIVE STAR CUSTOM TRAILER",
+  "slug": "five-star-custom-trailer",
+  "logo": "logos/five-star-custom-trailer.svg",
+  "models": [
+    {
+      "id": 8789,
+      "name": "Five Star Custom Trailer",
+      "slug": "five-star-custom-trailer"
+    }
+  ]
+}

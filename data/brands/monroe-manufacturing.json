@@ -1,0 +1,13 @@
+{
+  "id": 9416,
+  "name": "MONROE MANUFACTURING",
+  "slug": "monroe-manufacturing",
+  "logo": "logos/monroe-manufacturing.svg",
+  "models": [
+    {
+      "id": 23677,
+      "name": "Monroe Manufacturing",
+      "slug": "monroe-manufacturing"
+    }
+  ]
+}

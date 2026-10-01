@@ -1,0 +1,13 @@
+{
+  "id": 2105,
+  "name": "LANCHESTER TRAILER SUPPLY",
+  "slug": "lanchester-trailer-supply",
+  "logo": "logos/lanchester-trailer-supply.svg",
+  "models": [
+    {
+      "id": 5865,
+      "name": "Lanchester Trailer Supply",
+      "slug": "lanchester-trailer-supply"
+    }
+  ]
+}

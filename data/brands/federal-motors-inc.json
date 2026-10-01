@@ -1,0 +1,13 @@
+{
+  "id": 6022,
+  "name": "FEDERAL MOTORS INC",
+  "slug": "federal-motors-inc",
+  "logo": "logos/federal-motors-inc.svg",
+  "models": [
+    {
+      "id": 15791,
+      "name": "Federal Motors Inc",
+      "slug": "federal-motors-inc"
+    }
+  ]
+}

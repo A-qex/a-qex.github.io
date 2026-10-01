@@ -1,0 +1,13 @@
+{
+  "id": 2232,
+  "name": "MB & G OILFIELD FABRICATION",
+  "slug": "mb-g-oilfield-fabrication",
+  "logo": "logos/mb-g-oilfield-fabrication.svg",
+  "models": [
+    {
+      "id": 6025,
+      "name": "MB & G Oilfield Fabrication",
+      "slug": "mb-g-oilfield-fabrication"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 10072,
+  "name": "JACK OF ALL TRADES BY GEORGE LLC",
+  "slug": "jack-of-all-trades-by-george-llc",
+  "logo": "logos/jack-of-all-trades-by-george-llc.svg",
+  "models": [
+    {
+      "id": 26023,
+      "name": "Simmons",
+      "slug": "simmons"
+    },
+    {
+      "id": 26024,
+      "name": "Chateau",
+      "slug": "chateau"
+    },
+    {
+      "id": 27824,
+      "name": "Haley20",
+      "slug": "haley20"
+    },
+    {
+      "id": 29256,
+      "name": "Ellis",
+      "slug": "ellis"
+    }
+  ]
+}

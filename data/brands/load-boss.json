@@ -1,0 +1,13 @@
+{
+  "id": 14243,
+  "name": "LOAD BOSS",
+  "slug": "load-boss",
+  "logo": "logos/load-boss.svg",
+  "models": [
+    {
+      "id": 38609,
+      "name": "Load Boss",
+      "slug": "load-boss"
+    }
+  ]
+}

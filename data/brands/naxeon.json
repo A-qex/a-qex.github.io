@@ -1,0 +1,48 @@
+{
+  "id": 12712,
+  "name": "NAXEON",
+  "slug": "naxeon",
+  "logo": "logos/naxeon.svg",
+  "models": [
+    {
+      "id": 33333,
+      "name": "NXW00",
+      "slug": "nxw00"
+    },
+    {
+      "id": 33334,
+      "name": "NXW10",
+      "slug": "nxw10"
+    },
+    {
+      "id": 33335,
+      "name": "NXW20",
+      "slug": "nxw20"
+    },
+    {
+      "id": 33336,
+      "name": "NXW30",
+      "slug": "nxw30"
+    },
+    {
+      "id": 33337,
+      "name": "NXL00",
+      "slug": "nxl00"
+    },
+    {
+      "id": 33338,
+      "name": "NXD00",
+      "slug": "nxd00"
+    },
+    {
+      "id": 33339,
+      "name": "NXS00",
+      "slug": "nxs00"
+    },
+    {
+      "id": 33340,
+      "name": "NXU00",
+      "slug": "nxu00"
+    }
+  ]
+}

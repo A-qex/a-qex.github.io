@@ -1,0 +1,13 @@
+{
+  "id": 4946,
+  "name": "LEFORT",
+  "slug": "lefort",
+  "logo": "logos/lefort.svg",
+  "models": [
+    {
+      "id": 12078,
+      "name": "Lefort",
+      "slug": "lefort"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14096,
+  "name": "KRAFT TANK",
+  "slug": "kraft-tank",
+  "logo": "logos/kraft-tank.svg",
+  "models": [
+    {
+      "id": 37968,
+      "name": "Kraft Tank",
+      "slug": "kraft-tank"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 6156,
+  "name": "KENDRICK PREFAB WELDING",
+  "slug": "kendrick-prefab-welding",
+  "logo": "logos/kendrick-prefab-welding.svg",
+  "models": [
+    {
+      "id": 16289,
+      "name": "Kendrick Prefab Welding",
+      "slug": "kendrick-prefab-welding"
+    }
+  ]
+}

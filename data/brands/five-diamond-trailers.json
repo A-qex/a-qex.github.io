@@ -1,0 +1,13 @@
+{
+  "id": 1035,
+  "name": "FIVE DIAMOND TRAILERS",
+  "slug": "five-diamond-trailers",
+  "logo": "logos/five-diamond-trailers.svg",
+  "models": [
+    {
+      "id": 4279,
+      "name": "Five Diamond Trailers",
+      "slug": "five-diamond-trailers"
+    }
+  ]
+}

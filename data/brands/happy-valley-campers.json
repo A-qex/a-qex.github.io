@@ -1,0 +1,13 @@
+{
+  "id": 4815,
+  "name": "HAPPY VALLEY CAMPERS",
+  "slug": "happy-valley-campers",
+  "logo": "logos/happy-valley-campers.svg",
+  "models": [
+    {
+      "id": 10612,
+      "name": "Happy Valley Campers",
+      "slug": "happy-valley-campers"
+    }
+  ]
+}

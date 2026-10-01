@@ -1,0 +1,13 @@
+{
+  "id": 1984,
+  "name": "LIGHTNING ROD MOTORCYCLES",
+  "slug": "lightning-rod-motorcycles",
+  "logo": "logos/lightning-rod-motorcycles.svg",
+  "models": [
+    {
+      "id": 5547,
+      "name": "Lightning Rod Motorcycles",
+      "slug": "lightning-rod-motorcycles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2982,
+  "name": "NEVADA DEPARTMENT OF CORRECTIONS",
+  "slug": "nevada-department-of-corrections",
+  "logo": "logos/nevada-department-of-corrections.svg",
+  "models": [
+    {
+      "id": 6988,
+      "name": "Nevada Department of Corrections",
+      "slug": "nevada-department-of-corrections"
+    }
+  ]
+}

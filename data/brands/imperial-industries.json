@@ -1,0 +1,13 @@
+{
+  "id": 1762,
+  "name": "IMPERIAL INDUSTRIES",
+  "slug": "imperial-industries",
+  "logo": "logos/imperial-industries.svg",
+  "models": [
+    {
+      "id": 5722,
+      "name": "Imperial Industries",
+      "slug": "imperial-industries"
+    }
+  ]
+}

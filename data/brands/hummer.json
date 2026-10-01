@@ -1,0 +1,28 @@
+{
+  "id": 951,
+  "name": "HUMMER",
+  "slug": "hummer",
+  "logo": "logos/hummer.svg",
+  "models": [
+    {
+      "id": 4598,
+      "name": "H2",
+      "slug": "h2"
+    },
+    {
+      "id": 4599,
+      "name": "H3",
+      "slug": "h3"
+    },
+    {
+      "id": 14474,
+      "name": "H1",
+      "slug": "h1"
+    },
+    {
+      "id": 25774,
+      "name": "H3T",
+      "slug": "h3t"
+    }
+  ]
+}

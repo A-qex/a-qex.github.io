@@ -1,0 +1,28 @@
+{
+  "id": 6037,
+  "name": "FIRST PRODUCTS INC",
+  "slug": "first-products-inc",
+  "logo": "logos/first-products-inc.svg",
+  "models": [
+    {
+      "id": 15812,
+      "name": "DD",
+      "slug": "dd"
+    },
+    {
+      "id": 15813,
+      "name": "TWT",
+      "slug": "twt"
+    },
+    {
+      "id": 15814,
+      "name": "48T",
+      "slug": "48t"
+    },
+    {
+      "id": 15815,
+      "name": "48U",
+      "slug": "48u"
+    }
+  ]
+}

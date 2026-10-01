@@ -1,0 +1,13 @@
+{
+  "id": 2586,
+  "name": "M&C TRAILER SALES",
+  "slug": "m-c-trailer-sales",
+  "logo": "logos/m-c-trailer-sales.svg",
+  "models": [
+    {
+      "id": 35322,
+      "name": "M&C Trailer Sales",
+      "slug": "m-c-trailer-sales"
+    }
+  ]
+}

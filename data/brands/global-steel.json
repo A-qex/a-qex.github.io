@@ -1,0 +1,13 @@
+{
+  "id": 2986,
+  "name": "GLOBAL STEEL",
+  "slug": "global-steel",
+  "logo": "logos/global-steel.svg",
+  "models": [
+    {
+      "id": 6992,
+      "name": "Global Steel",
+      "slug": "global-steel"
+    }
+  ]
+}

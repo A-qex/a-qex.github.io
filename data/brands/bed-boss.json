@@ -1,0 +1,13 @@
+{
+  "id": 14242,
+  "name": "BED BOSS",
+  "slug": "bed-boss",
+  "logo": "logos/bed-boss.svg",
+  "models": [
+    {
+      "id": 38608,
+      "name": "Bed Boss",
+      "slug": "bed-boss"
+    }
+  ]
+}

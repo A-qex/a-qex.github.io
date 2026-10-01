@@ -1,0 +1,13 @@
+{
+  "id": 14252,
+  "name": "SOLARA EV",
+  "slug": "solara-ev",
+  "logo": "logos/solara-ev.svg",
+  "models": [
+    {
+      "id": 38621,
+      "name": "Solara EV",
+      "slug": "solara-ev"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8096,
+  "name": "HOSKING TRAILERS LTD",
+  "slug": "hosking-trailers-ltd",
+  "logo": "logos/hosking-trailers-ltd.svg",
+  "models": [
+    {
+      "id": 21627,
+      "name": "Hosking Trailers Ltd",
+      "slug": "hosking-trailers-ltd"
+    }
+  ]
+}

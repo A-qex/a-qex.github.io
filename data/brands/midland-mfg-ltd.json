@@ -1,0 +1,23 @@
+{
+  "id": 8260,
+  "name": "MIDLAND MFG LTD",
+  "slug": "midland-mfg-ltd",
+  "logo": "logos/midland-mfg-ltd.svg",
+  "models": [
+    {
+      "id": 22001,
+      "name": "Converter Dolly",
+      "slug": "converter-dolly"
+    },
+    {
+      "id": 22002,
+      "name": "Semi Trailer",
+      "slug": "semi-trailer"
+    },
+    {
+      "id": 22003,
+      "name": "Full Trailer",
+      "slug": "full-trailer"
+    }
+  ]
+}

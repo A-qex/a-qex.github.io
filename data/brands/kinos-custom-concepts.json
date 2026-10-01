@@ -1,0 +1,13 @@
+{
+  "id": 2095,
+  "name": "KINOS CUSTOM CONCEPTS",
+  "slug": "kinos-custom-concepts",
+  "logo": "logos/kinos-custom-concepts.svg",
+  "models": [
+    {
+      "id": 5859,
+      "name": "Kinos Custom Concepts LLC",
+      "slug": "kinos-custom-concepts-llc"
+    }
+  ]
+}

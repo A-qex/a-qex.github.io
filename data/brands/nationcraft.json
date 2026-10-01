@@ -1,0 +1,13 @@
+{
+  "id": 10587,
+  "name": "NATIONCRAFT",
+  "slug": "nationcraft",
+  "logo": "logos/nationcraft.svg",
+  "models": [
+    {
+      "id": 27821,
+      "name": "NATIONCRAFT",
+      "slug": "nationcraft"
+    }
+  ]
+}

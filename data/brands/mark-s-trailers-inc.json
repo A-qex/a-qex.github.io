@@ -1,0 +1,13 @@
+{
+  "id": 5838,
+  "name": "MARK'S TRAILERS INC",
+  "slug": "mark-s-trailers-inc",
+  "logo": "logos/mark-s-trailers-inc.svg",
+  "models": [
+    {
+      "id": 15253,
+      "name": "Mark's Trailers Inc",
+      "slug": "mark-s-trailers-inc"
+    }
+  ]
+}

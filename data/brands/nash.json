@@ -1,0 +1,33 @@
+{
+  "id": 8202,
+  "name": "NASH",
+  "slug": "nash",
+  "logo": "logos/nash.svg",
+  "models": [
+    {
+      "id": 6465,
+      "name": "Nash Car Trailer",
+      "slug": "nash-car-trailer"
+    },
+    {
+      "id": 6466,
+      "name": "Nash Car Trailers",
+      "slug": "nash-car-trailers"
+    },
+    {
+      "id": 6469,
+      "name": "Nash Motocycles",
+      "slug": "nash-motocycles"
+    },
+    {
+      "id": 11873,
+      "name": "Nashua",
+      "slug": "nashua"
+    },
+    {
+      "id": 21872,
+      "name": "Northwood Investments Corporation",
+      "slug": "northwood-investments-corporation"
+    }
+  ]
+}

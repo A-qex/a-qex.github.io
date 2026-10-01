@@ -1,0 +1,13 @@
+{
+  "id": 14212,
+  "name": "LIGHTNING CARGO TRAILERS",
+  "slug": "lightning-cargo-trailers",
+  "logo": "logos/lightning-cargo-trailers.svg",
+  "models": [
+    {
+      "id": 38492,
+      "name": "Lightning Cargo Trailers",
+      "slug": "lightning-cargo-trailers"
+    }
+  ]
+}

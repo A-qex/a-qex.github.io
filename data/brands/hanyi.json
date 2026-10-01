@@ -1,0 +1,13 @@
+{
+  "id": 12546,
+  "name": "HANYI",
+  "slug": "hanyi",
+  "logo": "logos/hanyi.svg",
+  "models": [
+    {
+      "id": 32838,
+      "name": "HY-VL777",
+      "slug": "hy-vl777"
+    }
+  ]
+}

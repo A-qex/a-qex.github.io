@@ -1,0 +1,13 @@
+{
+  "id": 2880,
+  "name": "GIRTZ INDUSTRIES",
+  "slug": "girtz-industries",
+  "logo": "logos/girtz-industries.svg",
+  "models": [
+    {
+      "id": 6831,
+      "name": "Girtz Industries",
+      "slug": "girtz-industries"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8372,
+  "name": "INDEPENDENT CYCLE EAST",
+  "slug": "independent-cycle-east",
+  "logo": "logos/independent-cycle-east.svg",
+  "models": [
+    {
+      "id": 22241,
+      "name": "Independent Cycle East",
+      "slug": "independent-cycle-east"
+    }
+  ]
+}

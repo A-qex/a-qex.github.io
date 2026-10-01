@@ -1,0 +1,13 @@
+{
+  "id": 4803,
+  "name": "INDUSTRIAL MACHINE AND KITTING SVCS",
+  "slug": "industrial-machine-and-kitting-svcs",
+  "logo": "logos/industrial-machine-and-kitting-svcs.svg",
+  "models": [
+    {
+      "id": 10592,
+      "name": "Industrial Machine and Kitting SVCS",
+      "slug": "industrial-machine-and-kitting-svcs"
+    }
+  ]
+}

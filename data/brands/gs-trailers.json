@@ -1,0 +1,18 @@
+{
+  "id": 9737,
+  "name": "GS TRAILERS",
+  "slug": "gs-trailers",
+  "logo": "logos/gs-trailers.svg",
+  "models": [
+    {
+      "id": 24942,
+      "name": "GS Trailers",
+      "slug": "gs-trailers"
+    },
+    {
+      "id": 34759,
+      "name": "KINGS TRAILERS LLC",
+      "slug": "kings-trailers-llc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7977,
+  "name": "MODEC",
+  "slug": "modec",
+  "logo": "logos/modec.svg",
+  "models": [
+    {
+      "id": 21351,
+      "name": "Modec",
+      "slug": "modec"
+    }
+  ]
+}

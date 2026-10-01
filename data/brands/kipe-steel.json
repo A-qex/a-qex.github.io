@@ -1,0 +1,13 @@
+{
+  "id": 8877,
+  "name": "KIPE STEEL",
+  "slug": "kipe-steel",
+  "logo": "logos/kipe-steel.svg",
+  "models": [
+    {
+      "id": 22983,
+      "name": "Kipe Steel",
+      "slug": "kipe-steel"
+    }
+  ]
+}

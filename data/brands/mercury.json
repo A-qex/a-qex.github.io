@@ -1,0 +1,93 @@
+{
+  "id": 465,
+  "name": "MERCURY",
+  "slug": "mercury",
+  "logo": "logos/mercury.svg",
+  "models": [
+    {
+      "id": 1792,
+      "name": "Grand Marquis",
+      "slug": "grand-marquis"
+    },
+    {
+      "id": 1793,
+      "name": "Milan",
+      "slug": "milan"
+    },
+    {
+      "id": 1815,
+      "name": "Mariner",
+      "slug": "mariner"
+    },
+    {
+      "id": 1816,
+      "name": "Mountaineer",
+      "slug": "mountaineer"
+    },
+    {
+      "id": 2365,
+      "name": "Sable",
+      "slug": "sable"
+    },
+    {
+      "id": 2366,
+      "name": "Montego",
+      "slug": "montego"
+    },
+    {
+      "id": 2555,
+      "name": "Monterey",
+      "slug": "monterey"
+    },
+    {
+      "id": 5191,
+      "name": "Cougar",
+      "slug": "cougar"
+    },
+    {
+      "id": 5258,
+      "name": "Villager",
+      "slug": "villager"
+    },
+    {
+      "id": 6732,
+      "name": "Tracer",
+      "slug": "tracer"
+    },
+    {
+      "id": 6733,
+      "name": "Mystique",
+      "slug": "mystique"
+    },
+    {
+      "id": 13962,
+      "name": "Capri",
+      "slug": "capri"
+    },
+    {
+      "id": 13963,
+      "name": "Topaz",
+      "slug": "topaz"
+    },
+    {
+      "id": 14195,
+      "name": "Lynx",
+      "slug": "lynx"
+    },
+    {
+      "id": 14201,
+      "name": "MARQUIS",
+      "slug": "marquis"
+    },
+    {
+      "id": 14620,
+      "name": "Zephyr",
+      "slug": "zephyr"
+    },
+    {
+      "id": 25134,
+      "name": "Marauder",
+      "slug": "marauder"
+    }
+  ]
+}

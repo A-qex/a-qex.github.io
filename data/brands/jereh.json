@@ -1,0 +1,18 @@
+{
+  "id": 10321,
+  "name": "JEREH",
+  "slug": "jereh",
+  "logo": "logos/jereh.svg",
+  "models": [
+    {
+      "id": 9467,
+      "name": "Yantai Jereh Oilfield Service Group Co., LTD",
+      "slug": "yantai-jereh-oilfield-service-group-co-ltd"
+    },
+    {
+      "id": 27323,
+      "name": "Jereh",
+      "slug": "jereh"
+    }
+  ]
+}

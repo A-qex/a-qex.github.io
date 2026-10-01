@@ -1,0 +1,13 @@
+{
+  "id": 13178,
+  "name": "LONE STAR MFG",
+  "slug": "lone-star-mfg",
+  "logo": "logos/lone-star-mfg.svg",
+  "models": [
+    {
+      "id": 34902,
+      "name": "Lone Star",
+      "slug": "lone-star"
+    }
+  ]
+}

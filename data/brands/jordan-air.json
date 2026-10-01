@@ -1,0 +1,13 @@
+{
+  "id": 4814,
+  "name": "JORDAN AIR",
+  "slug": "jordan-air",
+  "logo": "logos/jordan-air.svg",
+  "models": [
+    {
+      "id": 10601,
+      "name": "Jordan Air",
+      "slug": "jordan-air"
+    }
+  ]
+}

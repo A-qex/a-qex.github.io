@@ -1,0 +1,13 @@
+{
+  "id": 1027,
+  "name": "FIREBLAST 451",
+  "slug": "fireblast-451",
+  "logo": "logos/fireblast-451.svg",
+  "models": [
+    {
+      "id": 4270,
+      "name": "Fireblast 451",
+      "slug": "fireblast-451"
+    }
+  ]
+}

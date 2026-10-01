@@ -1,0 +1,13 @@
+{
+  "id": 1002,
+  "name": "FELONY STREET GEAR",
+  "slug": "felony-street-gear",
+  "logo": "logos/felony-street-gear.svg",
+  "models": [
+    {
+      "id": 4231,
+      "name": "Felony Street Gear",
+      "slug": "felony-street-gear"
+    }
+  ]
+}

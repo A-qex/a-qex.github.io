@@ -1,0 +1,13 @@
+{
+  "id": 5112,
+  "name": "JERR-DAN CORPORATION",
+  "slug": "jerr-dan-corporation",
+  "logo": "logos/jerr-dan-corporation.svg",
+  "models": [
+    {
+      "id": 12790,
+      "name": "Jerr-Dan Corporation",
+      "slug": "jerr-dan-corporation"
+    }
+  ]
+}

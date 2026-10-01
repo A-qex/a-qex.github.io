@@ -1,0 +1,13 @@
+{
+  "id": 12735,
+  "name": "LULING",
+  "slug": "luling",
+  "logo": "logos/luling.svg",
+  "models": [
+    {
+      "id": 33540,
+      "name": "Luling",
+      "slug": "luling"
+    }
+  ]
+}

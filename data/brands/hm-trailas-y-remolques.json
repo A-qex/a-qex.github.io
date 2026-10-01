@@ -1,0 +1,13 @@
+{
+  "id": 11599,
+  "name": "HM TRAILAS Y REMOLQUES",
+  "slug": "hm-trailas-y-remolques",
+  "logo": "logos/hm-trailas-y-remolques.svg",
+  "models": [
+    {
+      "id": 30012,
+      "name": "HM Trailas y Remolques",
+      "slug": "hm-trailas-y-remolques"
+    }
+  ]
+}

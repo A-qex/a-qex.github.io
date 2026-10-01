@@ -1,0 +1,13 @@
+{
+  "id": 12685,
+  "name": "FREEDOM SCOOTERS",
+  "slug": "freedom-scooters",
+  "logo": "logos/freedom-scooters.svg",
+  "models": [
+    {
+      "id": 33248,
+      "name": "Freedom Fighter 200",
+      "slug": "freedom-fighter-200"
+    }
+  ]
+}

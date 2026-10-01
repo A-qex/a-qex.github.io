@@ -1,0 +1,13 @@
+{
+  "id": 11995,
+  "name": "JT-KUSTOMS",
+  "slug": "jt-kustoms",
+  "logo": "logos/jt-kustoms.svg",
+  "models": [
+    {
+      "id": 31106,
+      "name": "JT-Kustoms",
+      "slug": "jt-kustoms"
+    }
+  ]
+}

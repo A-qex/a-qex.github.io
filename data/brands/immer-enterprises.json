@@ -1,0 +1,13 @@
+{
+  "id": 4199,
+  "name": "IMMER ENTERPRISES",
+  "slug": "immer-enterprises",
+  "logo": "logos/immer-enterprises.svg",
+  "models": [
+    {
+      "id": 8960,
+      "name": "Immer Enterprises",
+      "slug": "immer-enterprises"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7272,
+  "name": "MATTOX",
+  "slug": "mattox",
+  "logo": "logos/mattox.svg",
+  "models": [
+    {
+      "id": 19595,
+      "name": "MATTOX TRAILERS",
+      "slug": "mattox-trailers"
+    }
+  ]
+}

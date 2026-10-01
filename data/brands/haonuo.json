@@ -1,0 +1,23 @@
+{
+  "id": 5834,
+  "name": "HAONUO",
+  "slug": "haonuo",
+  "logo": "logos/haonuo.svg",
+  "models": [
+    {
+      "id": 15240,
+      "name": "YB",
+      "slug": "yb"
+    },
+    {
+      "id": 15241,
+      "name": "BD",
+      "slug": "bd"
+    },
+    {
+      "id": 15242,
+      "name": "JH",
+      "slug": "jh"
+    }
+  ]
+}

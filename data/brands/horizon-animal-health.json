@@ -1,0 +1,13 @@
+{
+  "id": 8771,
+  "name": "HORIZON ANIMAL HEALTH",
+  "slug": "horizon-animal-health",
+  "logo": "logos/horizon-animal-health.svg",
+  "models": [
+    {
+      "id": 22865,
+      "name": "Horizon Animal Health",
+      "slug": "horizon-animal-health"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 7445,
+  "name": "KING OF THE ROAD",
+  "slug": "king-of-the-road",
+  "logo": "logos/king-of-the-road.svg",
+  "models": [
+    {
+      "id": 19837,
+      "name": "Royalite",
+      "slug": "royalite"
+    },
+    {
+      "id": 19838,
+      "name": "Marquis II",
+      "slug": "marquis-ii"
+    },
+    {
+      "id": 19839,
+      "name": "Crown Marquis",
+      "slug": "crown-marquis"
+    }
+  ]
+}

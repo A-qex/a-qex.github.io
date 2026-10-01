@@ -1,0 +1,13 @@
+{
+  "id": 10985,
+  "name": "LIFETIME STEEL",
+  "slug": "lifetime-steel",
+  "logo": "logos/lifetime-steel.svg",
+  "models": [
+    {
+      "id": 28744,
+      "name": "LIFETIME STEEL",
+      "slug": "lifetime-steel"
+    }
+  ]
+}

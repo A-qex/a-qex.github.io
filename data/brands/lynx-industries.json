@@ -1,0 +1,13 @@
+{
+  "id": 2254,
+  "name": "LYNX INDUSTRIES",
+  "slug": "lynx-industries",
+  "logo": "logos/lynx-industries.svg",
+  "models": [
+    {
+      "id": 6052,
+      "name": "Lynx Industries",
+      "slug": "lynx-industries"
+    }
+  ]
+}

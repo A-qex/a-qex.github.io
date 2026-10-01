@@ -1,0 +1,403 @@
+{
+  "id": 481,
+  "name": "MITSUBISHI",
+  "slug": "mitsubishi",
+  "logo": "logos/mitsubishi.svg",
+  "models": [
+    {
+      "id": 1950,
+      "name": "Raider",
+      "slug": "raider"
+    },
+    {
+      "id": 2163,
+      "name": "Outlander",
+      "slug": "outlander"
+    },
+    {
+      "id": 2164,
+      "name": "Lancer",
+      "slug": "lancer"
+    },
+    {
+      "id": 2165,
+      "name": "Galant",
+      "slug": "galant"
+    },
+    {
+      "id": 2166,
+      "name": "Eclipse",
+      "slug": "eclipse"
+    },
+    {
+      "id": 2167,
+      "name": "Endeavor",
+      "slug": "endeavor"
+    },
+    {
+      "id": 2287,
+      "name": "FE83D",
+      "slug": "fe83d"
+    },
+    {
+      "id": 2288,
+      "name": "FE84D",
+      "slug": "fe84d"
+    },
+    {
+      "id": 2289,
+      "name": "FE85D",
+      "slug": "fe85d"
+    },
+    {
+      "id": 2290,
+      "name": "FE84DW",
+      "slug": "fe84dw"
+    },
+    {
+      "id": 2291,
+      "name": "FG84D",
+      "slug": "fg84d"
+    },
+    {
+      "id": 2292,
+      "name": "FK61F",
+      "slug": "fk61f"
+    },
+    {
+      "id": 2293,
+      "name": "FM61F",
+      "slug": "fm61f"
+    },
+    {
+      "id": 2294,
+      "name": "FM64F",
+      "slug": "fm64f"
+    },
+    {
+      "id": 2295,
+      "name": "FM65F",
+      "slug": "fm65f"
+    },
+    {
+      "id": 2296,
+      "name": "FK62F",
+      "slug": "fk62f"
+    },
+    {
+      "id": 2297,
+      "name": "FK65F",
+      "slug": "fk65f"
+    },
+    {
+      "id": 2308,
+      "name": "FEC52S",
+      "slug": "fec52s"
+    },
+    {
+      "id": 2309,
+      "name": "FEC72S",
+      "slug": "fec72s"
+    },
+    {
+      "id": 2310,
+      "name": "FEC72W",
+      "slug": "fec72w"
+    },
+    {
+      "id": 2311,
+      "name": "FEC92S",
+      "slug": "fec92s"
+    },
+    {
+      "id": 2312,
+      "name": "FGB72S",
+      "slug": "fgb72s"
+    },
+    {
+      "id": 2317,
+      "name": "FECX2S",
+      "slug": "fecx2s"
+    },
+    {
+      "id": 2318,
+      "name": "Montero",
+      "slug": "montero"
+    },
+    {
+      "id": 2336,
+      "name": "RVR",
+      "slug": "rvr"
+    },
+    {
+      "id": 2339,
+      "name": "i-MiEV",
+      "slug": "i-miev"
+    },
+    {
+      "id": 2342,
+      "name": "Mirage",
+      "slug": "mirage"
+    },
+    {
+      "id": 5378,
+      "name": "FH100",
+      "slug": "fh100"
+    },
+    {
+      "id": 5379,
+      "name": "FM557",
+      "slug": "fm557"
+    },
+    {
+      "id": 5380,
+      "name": "FE439",
+      "slug": "fe439"
+    },
+    {
+      "id": 5381,
+      "name": "FE449",
+      "slug": "fe449"
+    },
+    {
+      "id": 5382,
+      "name": "FK417",
+      "slug": "fk417"
+    },
+    {
+      "id": 5383,
+      "name": "FK457",
+      "slug": "fk457"
+    },
+    {
+      "id": 5415,
+      "name": "FE639",
+      "slug": "fe639"
+    },
+    {
+      "id": 5416,
+      "name": "FE649",
+      "slug": "fe649"
+    },
+    {
+      "id": 5417,
+      "name": "FH211",
+      "slug": "fh211"
+    },
+    {
+      "id": 5418,
+      "name": "FK617",
+      "slug": "fk617"
+    },
+    {
+      "id": 5419,
+      "name": "FM617",
+      "slug": "fm617"
+    },
+    {
+      "id": 5420,
+      "name": "FM657",
+      "slug": "fm657"
+    },
+    {
+      "id": 5422,
+      "name": "Expo",
+      "slug": "expo"
+    },
+    {
+      "id": 5423,
+      "name": "3000GT",
+      "slug": "3000gt"
+    },
+    {
+      "id": 5425,
+      "name": "Diamante",
+      "slug": "diamante"
+    },
+    {
+      "id": 5426,
+      "name": "Truck",
+      "slug": "truck"
+    },
+    {
+      "id": 5752,
+      "name": "FG639",
+      "slug": "fg639"
+    },
+    {
+      "id": 5753,
+      "name": "FE640",
+      "slug": "fe640"
+    },
+    {
+      "id": 5755,
+      "name": "Montero Sport",
+      "slug": "montero-sport"
+    },
+    {
+      "id": 5757,
+      "name": "FG649",
+      "slug": "fg649"
+    },
+    {
+      "id": 5758,
+      "name": "FH210",
+      "slug": "fh210"
+    },
+    {
+      "id": 5808,
+      "name": "Lancer SportBack",
+      "slug": "lancer-sportback"
+    },
+    {
+      "id": 5809,
+      "name": "Lancer Evolution",
+      "slug": "lancer-evolution"
+    },
+    {
+      "id": 5842,
+      "name": "Sterling 360",
+      "slug": "sterling-360"
+    },
+    {
+      "id": 5845,
+      "name": "FE640DW",
+      "slug": "fe640dw"
+    },
+    {
+      "id": 13842,
+      "name": "Mirage G4",
+      "slug": "mirage-g4"
+    },
+    {
+      "id": 13867,
+      "name": "Outlander Sport",
+      "slug": "outlander-sport"
+    },
+    {
+      "id": 14420,
+      "name": "FG439",
+      "slug": "fg439"
+    },
+    {
+      "id": 14423,
+      "name": "Precis",
+      "slug": "precis"
+    },
+    {
+      "id": 14431,
+      "name": "FK415",
+      "slug": "fk415"
+    },
+    {
+      "id": 14432,
+      "name": "FK455",
+      "slug": "fk455"
+    },
+    {
+      "id": 14433,
+      "name": "FM555",
+      "slug": "fm555"
+    },
+    {
+      "id": 14434,
+      "name": "FE434",
+      "slug": "fe434"
+    },
+    {
+      "id": 14435,
+      "name": "FE444",
+      "slug": "fe444"
+    },
+    {
+      "id": 14436,
+      "name": "FG434",
+      "slug": "fg434"
+    },
+    {
+      "id": 14442,
+      "name": "Space Wagon",
+      "slug": "space-wagon"
+    },
+    {
+      "id": 14443,
+      "name": "Wagon",
+      "slug": "wagon"
+    },
+    {
+      "id": 14445,
+      "name": "Sigma",
+      "slug": "sigma"
+    },
+    {
+      "id": 14446,
+      "name": "Starion",
+      "slug": "starion"
+    },
+    {
+      "id": 14449,
+      "name": "Van",
+      "slug": "van"
+    },
+    {
+      "id": 14454,
+      "name": "Tredia",
+      "slug": "tredia"
+    },
+    {
+      "id": 14455,
+      "name": "Cordia",
+      "slug": "cordia"
+    },
+    {
+      "id": 14572,
+      "name": "Mighty Max",
+      "slug": "mighty-max"
+    },
+    {
+      "id": 14573,
+      "name": "SPX",
+      "slug": "spx"
+    },
+    {
+      "id": 14577,
+      "name": "SP",
+      "slug": "sp"
+    },
+    {
+      "id": 17617,
+      "name": "Eclipse Cross",
+      "slug": "eclipse-cross"
+    },
+    {
+      "id": 22426,
+      "name": "FEC7US / eCanter",
+      "slug": "fec7us-ecanter"
+    },
+    {
+      "id": 22798,
+      "name": "FE140 (FECZTS)",
+      "slug": "fe140-feczts"
+    },
+    {
+      "id": 22799,
+      "name": "FE160 (FEC7TS)",
+      "slug": "fe160-fec7ts"
+    },
+    {
+      "id": 22800,
+      "name": "FE180 (FEC9TS)",
+      "slug": "fe180-fec9ts"
+    },
+    {
+      "id": 25778,
+      "name": "FE160 (FEC7TW)",
+      "slug": "fe160-fec7tw"
+    },
+    {
+      "id": 27241,
+      "name": "Low Speed Vehicle",
+      "slug": "low-speed-vehicle"
+    }
+  ]
+}

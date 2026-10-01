@@ -1,0 +1,13 @@
+{
+  "id": 2641,
+  "name": "MYROS",
+  "slug": "myros",
+  "logo": "logos/myros.svg",
+  "models": [
+    {
+      "id": 6487,
+      "name": "MYROS",
+      "slug": "myros"
+    }
+  ]
+}

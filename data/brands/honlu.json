@@ -1,0 +1,13 @@
+{
+  "id": 11781,
+  "name": "HONLU",
+  "slug": "honlu",
+  "logo": "logos/honlu.svg",
+  "models": [
+    {
+      "id": 30422,
+      "name": "Honlu",
+      "slug": "honlu"
+    }
+  ]
+}

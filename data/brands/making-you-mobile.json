@@ -1,0 +1,13 @@
+{
+  "id": 2131,
+  "name": "MAKING YOU MOBILE",
+  "slug": "making-you-mobile",
+  "logo": "logos/making-you-mobile.svg",
+  "models": [
+    {
+      "id": 5917,
+      "name": "Mizer G4",
+      "slug": "mizer-g4"
+    }
+  ]
+}

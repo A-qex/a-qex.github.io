@@ -1,0 +1,13 @@
+{
+  "id": 6483,
+  "name": "NATION TANK & TRAILER",
+  "slug": "nation-tank-trailer",
+  "logo": "logos/nation-tank-trailer.svg",
+  "models": [
+    {
+      "id": 17796,
+      "name": "NATION TANK & TRAILER",
+      "slug": "nation-tank-trailer"
+    }
+  ]
+}

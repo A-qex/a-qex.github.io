@@ -1,0 +1,13 @@
+{
+  "id": 4515,
+  "name": "MGS INCORPARATED",
+  "slug": "mgs-incorparated",
+  "logo": "logos/mgs-incorparated.svg",
+  "models": [
+    {
+      "id": 9580,
+      "name": "MGS Incorparated",
+      "slug": "mgs-incorparated"
+    }
+  ]
+}

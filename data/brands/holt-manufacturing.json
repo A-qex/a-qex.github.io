@@ -1,0 +1,13 @@
+{
+  "id": 11632,
+  "name": "HOLT MANUFACTURING",
+  "slug": "holt-manufacturing",
+  "logo": "logos/holt-manufacturing.svg",
+  "models": [
+    {
+      "id": 30126,
+      "name": "Holt Manufacturing",
+      "slug": "holt-manufacturing"
+    }
+  ]
+}

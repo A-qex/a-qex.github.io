@@ -1,0 +1,13 @@
+{
+  "id": 7108,
+  "name": "IAP",
+  "slug": "iap",
+  "logo": "logos/iap.svg",
+  "models": [
+    {
+      "id": 18939,
+      "name": "INDUSTRIAL AIR PRODUCTS (IAP) INC TRAILER",
+      "slug": "industrial-air-products-iap-inc-trailer"
+    }
+  ]
+}

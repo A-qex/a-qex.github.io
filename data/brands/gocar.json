@@ -1,0 +1,28 @@
+{
+  "id": 10355,
+  "name": "GOCAR",
+  "slug": "gocar",
+  "logo": "logos/gocar.svg",
+  "models": [
+    {
+      "id": 27350,
+      "name": "2P",
+      "slug": "2p"
+    },
+    {
+      "id": 27351,
+      "name": "4P",
+      "slug": "4p"
+    },
+    {
+      "id": 27352,
+      "name": "6P",
+      "slug": "6p"
+    },
+    {
+      "id": 27353,
+      "name": "8P",
+      "slug": "8p"
+    }
+  ]
+}

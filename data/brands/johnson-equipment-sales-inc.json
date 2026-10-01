@@ -1,0 +1,28 @@
+{
+  "id": 7975,
+  "name": "JOHNSON EQUIPMENT SALES, INC",
+  "slug": "johnson-equipment-sales-inc",
+  "logo": "logos/johnson-equipment-sales-inc.svg",
+  "models": [
+    {
+      "id": 21346,
+      "name": "Wood",
+      "slug": "wood"
+    },
+    {
+      "id": 21347,
+      "name": "Pocket Insert",
+      "slug": "pocket-insert"
+    },
+    {
+      "id": 21348,
+      "name": "Side Rails",
+      "slug": "side-rails"
+    },
+    {
+      "id": 21349,
+      "name": "Expanded Metal",
+      "slug": "expanded-metal"
+    }
+  ]
+}

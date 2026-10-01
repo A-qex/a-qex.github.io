@@ -1,0 +1,13 @@
+{
+  "id": 4147,
+  "name": "HAWES MANUFACTURING",
+  "slug": "hawes-manufacturing",
+  "logo": "logos/hawes-manufacturing.svg",
+  "models": [
+    {
+      "id": 8895,
+      "name": "Hawes Manufacturing",
+      "slug": "hawes-manufacturing"
+    }
+  ]
+}

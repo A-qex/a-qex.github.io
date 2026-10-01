@@ -1,0 +1,13 @@
+{
+  "id": 9533,
+  "name": "LA EXOTICS",
+  "slug": "la-exotics",
+  "logo": "logos/la-exotics.svg",
+  "models": [
+    {
+      "id": 23830,
+      "name": "LA Exotics",
+      "slug": "la-exotics"
+    }
+  ]
+}

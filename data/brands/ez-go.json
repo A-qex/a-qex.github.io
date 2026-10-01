@@ -1,0 +1,38 @@
+{
+  "id": 4841,
+  "name": "EZ GO",
+  "slug": "ez-go",
+  "logo": "logos/ez-go.svg",
+  "models": [
+    {
+      "id": 10794,
+      "name": "EZ Go",
+      "slug": "ez-go"
+    },
+    {
+      "id": 14010,
+      "name": "EZGO Utility Vehicle",
+      "slug": "ezgo-utility-vehicle"
+    },
+    {
+      "id": 20595,
+      "name": "Two Passenger",
+      "slug": "two-passenger"
+    },
+    {
+      "id": 20598,
+      "name": "Four Passenger",
+      "slug": "four-passenger"
+    },
+    {
+      "id": 20600,
+      "name": "Six Passenger",
+      "slug": "six-passenger"
+    },
+    {
+      "id": 20604,
+      "name": "Eight Passenger",
+      "slug": "eight-passenger"
+    }
+  ]
+}

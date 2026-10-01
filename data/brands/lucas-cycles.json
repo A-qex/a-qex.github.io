@@ -1,0 +1,13 @@
+{
+  "id": 2195,
+  "name": "LUCAS CYCLES",
+  "slug": "lucas-cycles",
+  "logo": "logos/lucas-cycles.svg",
+  "models": [
+    {
+      "id": 5982,
+      "name": "Lucas Cycles",
+      "slug": "lucas-cycles"
+    }
+  ]
+}

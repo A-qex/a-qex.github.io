@@ -1,0 +1,13 @@
+{
+  "id": 10595,
+  "name": "NEW BRAUNFELS TRAILER COMPANY",
+  "slug": "new-braunfels-trailer-company",
+  "logo": "logos/new-braunfels-trailer-company.svg",
+  "models": [
+    {
+      "id": 27847,
+      "name": "New Braunfels Trailer Company",
+      "slug": "new-braunfels-trailer-company"
+    }
+  ]
+}

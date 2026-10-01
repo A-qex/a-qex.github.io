@@ -1,0 +1,13 @@
+{
+  "id": 10554,
+  "name": "INDESTRUCTIBLE",
+  "slug": "indestructible",
+  "logo": "logos/indestructible.svg",
+  "models": [
+    {
+      "id": 27741,
+      "name": "Indestructible",
+      "slug": "indestructible"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4227,
+  "name": "HARVEST SERVICES",
+  "slug": "harvest-services",
+  "logo": "logos/harvest-services.svg",
+  "models": [
+    {
+      "id": 9004,
+      "name": "Harvest Services",
+      "slug": "harvest-services"
+    }
+  ]
+}

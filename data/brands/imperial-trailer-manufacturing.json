@@ -1,0 +1,13 @@
+{
+  "id": 5276,
+  "name": "IMPERIAL TRAILER MANUFACTURING",
+  "slug": "imperial-trailer-manufacturing",
+  "logo": "logos/imperial-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 13364,
+      "name": "Imperial Trailer Manufacturing",
+      "slug": "imperial-trailer-manufacturing"
+    }
+  ]
+}

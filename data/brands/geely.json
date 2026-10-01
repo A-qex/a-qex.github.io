@@ -1,0 +1,303 @@
+{
+  "id": 527,
+  "name": "GEELY",
+  "slug": "geely",
+  "logo": "logos/geely.svg",
+  "models": [
+    {
+      "id": 2271,
+      "name": "1 series",
+      "slug": "1-series"
+    },
+    {
+      "id": 2272,
+      "name": "2 series",
+      "slug": "2-series"
+    },
+    {
+      "id": 2273,
+      "name": "3 series",
+      "slug": "3-series"
+    },
+    {
+      "id": 2274,
+      "name": "4 series",
+      "slug": "4-series"
+    },
+    {
+      "id": 2275,
+      "name": "5 series",
+      "slug": "5-series"
+    },
+    {
+      "id": 2276,
+      "name": "6 series",
+      "slug": "6-series"
+    },
+    {
+      "id": 2277,
+      "name": "7 series",
+      "slug": "7-series"
+    },
+    {
+      "id": 2278,
+      "name": "8 series",
+      "slug": "8-series"
+    },
+    {
+      "id": 2279,
+      "name": "9 series",
+      "slug": "9-series"
+    },
+    {
+      "id": 2280,
+      "name": "10 series",
+      "slug": "10-series"
+    },
+    {
+      "id": 2281,
+      "name": "11 series",
+      "slug": "11-series"
+    },
+    {
+      "id": 2282,
+      "name": "12 series",
+      "slug": "12-series"
+    },
+    {
+      "id": 2283,
+      "name": "13 series",
+      "slug": "13-series"
+    },
+    {
+      "id": 2284,
+      "name": "14 series",
+      "slug": "14-series"
+    },
+    {
+      "id": 10401,
+      "name": "15 Series",
+      "slug": "15-series"
+    },
+    {
+      "id": 10402,
+      "name": "16 Series",
+      "slug": "16-series"
+    },
+    {
+      "id": 10403,
+      "name": "17 Series",
+      "slug": "17-series"
+    },
+    {
+      "id": 10404,
+      "name": "18 Series",
+      "slug": "18-series"
+    },
+    {
+      "id": 10405,
+      "name": "19 Series",
+      "slug": "19-series"
+    },
+    {
+      "id": 10406,
+      "name": "20 Series",
+      "slug": "20-series"
+    },
+    {
+      "id": 10407,
+      "name": "21 Series",
+      "slug": "21-series"
+    },
+    {
+      "id": 10408,
+      "name": "22 Series",
+      "slug": "22-series"
+    },
+    {
+      "id": 10409,
+      "name": "23 Series",
+      "slug": "23-series"
+    },
+    {
+      "id": 10410,
+      "name": "24 Series",
+      "slug": "24-series"
+    },
+    {
+      "id": 10411,
+      "name": "25 Series",
+      "slug": "25-series"
+    },
+    {
+      "id": 10412,
+      "name": "26 Series",
+      "slug": "26-series"
+    },
+    {
+      "id": 10413,
+      "name": "27 Series",
+      "slug": "27-series"
+    },
+    {
+      "id": 10414,
+      "name": "28 Series",
+      "slug": "28-series"
+    },
+    {
+      "id": 10415,
+      "name": "29 Series",
+      "slug": "29-series"
+    },
+    {
+      "id": 10416,
+      "name": "30 Series",
+      "slug": "30-series"
+    },
+    {
+      "id": 10417,
+      "name": "31 Series",
+      "slug": "31-series"
+    },
+    {
+      "id": 21414,
+      "name": "Common Motorcycle",
+      "slug": "common-motorcycle"
+    },
+    {
+      "id": 21415,
+      "name": "Seat Motorcycle",
+      "slug": "seat-motorcycle"
+    },
+    {
+      "id": 21416,
+      "name": "Special Motorcycle",
+      "slug": "special-motorcycle"
+    },
+    {
+      "id": 29554,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31618,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31750,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31751,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31752,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31754,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31755,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31756,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31757,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31759,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31760,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31761,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31762,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    },
+    {
+      "id": 31764,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    },
+    {
+      "id": 31765,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    },
+    {
+      "id": 31766,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    },
+    {
+      "id": 31767,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    },
+    {
+      "id": 31769,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    },
+    {
+      "id": 31770,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    },
+    {
+      "id": 31771,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    },
+    {
+      "id": 31779,
+      "name": "MetaCycle",
+      "slug": "metacycle"
+    },
+    {
+      "id": 31780,
+      "name": "JL50QT",
+      "slug": "jl50qt"
+    },
+    {
+      "id": 31781,
+      "name": "JL150T",
+      "slug": "jl150t"
+    },
+    {
+      "id": 31782,
+      "name": "JM300ZD",
+      "slug": "jm300zd"
+    },
+    {
+      "id": 31783,
+      "name": "JL175ZK",
+      "slug": "jl175zk"
+    }
+  ]
+}

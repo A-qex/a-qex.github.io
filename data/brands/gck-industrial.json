@@ -1,0 +1,28 @@
+{
+  "id": 1164,
+  "name": "GCK INDUSTRIAL",
+  "slug": "gck-industrial",
+  "logo": "logos/gck-industrial.svg",
+  "models": [
+    {
+      "id": 4473,
+      "name": "ATV",
+      "slug": "atv"
+    },
+    {
+      "id": 4474,
+      "name": "Dirt Bike",
+      "slug": "dirt-bike"
+    },
+    {
+      "id": 4475,
+      "name": "Snowmobile",
+      "slug": "snowmobile"
+    },
+    {
+      "id": 4476,
+      "name": "Motorcycle",
+      "slug": "motorcycle"
+    }
+  ]
+}

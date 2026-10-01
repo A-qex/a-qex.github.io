@@ -1,0 +1,13 @@
+{
+  "id": 2180,
+  "name": "HANK WILLIAMS TRAILER MANUFACTURING",
+  "slug": "hank-williams-trailer-manufacturing",
+  "logo": "logos/hank-williams-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 5964,
+      "name": "Hank Williams Trailer Manufacturing",
+      "slug": "hank-williams-trailer-manufacturing"
+    }
+  ]
+}

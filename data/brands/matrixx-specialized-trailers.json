@@ -1,0 +1,13 @@
+{
+  "id": 612,
+  "name": "MATRIXX SPECIALIZED TRAILERS",
+  "slug": "matrixx-specialized-trailers",
+  "logo": "logos/matrixx-specialized-trailers.svg",
+  "models": [
+    {
+      "id": 3691,
+      "name": "Matrixx Specialized Trailers",
+      "slug": "matrixx-specialized-trailers"
+    }
+  ]
+}

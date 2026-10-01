@@ -1,0 +1,13 @@
+{
+  "id": 2274,
+  "name": "LB TELESYSTEMS",
+  "slug": "lb-telesystems",
+  "logo": "logos/lb-telesystems.svg",
+  "models": [
+    {
+      "id": 6086,
+      "name": "LB Telesystems",
+      "slug": "lb-telesystems"
+    }
+  ]
+}

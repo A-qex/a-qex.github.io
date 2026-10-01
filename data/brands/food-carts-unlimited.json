@@ -1,0 +1,13 @@
+{
+  "id": 12355,
+  "name": "FOOD CARTS UNLIMITED",
+  "slug": "food-carts-unlimited",
+  "logo": "logos/food-carts-unlimited.svg",
+  "models": [
+    {
+      "id": 32248,
+      "name": "Food Carts Unlimited",
+      "slug": "food-carts-unlimited"
+    }
+  ]
+}

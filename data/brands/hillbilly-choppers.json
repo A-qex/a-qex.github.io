@@ -1,0 +1,13 @@
+{
+  "id": 2686,
+  "name": "HILLBILLY CHOPPERS",
+  "slug": "hillbilly-choppers",
+  "logo": "logos/hillbilly-choppers.svg",
+  "models": [
+    {
+      "id": 6592,
+      "name": "Hillbilly Choppers",
+      "slug": "hillbilly-choppers"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 12233,
+  "name": "KERS WEE",
+  "slug": "kers-wee",
+  "logo": "logos/kers-wee.svg",
+  "models": [
+    {
+      "id": 31876,
+      "name": "Kers Wee",
+      "slug": "kers-wee"
+    },
+    {
+      "id": 31879,
+      "name": "RT",
+      "slug": "rt"
+    },
+    {
+      "id": 31882,
+      "name": "LT",
+      "slug": "lt"
+    }
+  ]
+}

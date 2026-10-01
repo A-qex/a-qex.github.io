@@ -1,0 +1,13 @@
+{
+  "id": 2224,
+  "name": "MATTMAN GLOBAL SPECIALTY VEHICLES",
+  "slug": "mattman-global-specialty-vehicles",
+  "logo": "logos/mattman-global-specialty-vehicles.svg",
+  "models": [
+    {
+      "id": 6017,
+      "name": "Mattman Global Specialty Vehicles",
+      "slug": "mattman-global-specialty-vehicles"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2108,
+  "name": "LOAD TECHNOLOGY",
+  "slug": "load-technology",
+  "logo": "logos/load-technology.svg",
+  "models": [
+    {
+      "id": 5869,
+      "name": "Load Technology",
+      "slug": "load-technology"
+    }
+  ]
+}

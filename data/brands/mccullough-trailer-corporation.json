@@ -1,0 +1,13 @@
+{
+  "id": 9019,
+  "name": "MCCULLOUGH TRAILER CORPORATION",
+  "slug": "mccullough-trailer-corporation",
+  "logo": "logos/mccullough-trailer-corporation.svg",
+  "models": [
+    {
+      "id": 23146,
+      "name": "McCullough Trailer Corporation",
+      "slug": "mccullough-trailer-corporation"
+    }
+  ]
+}

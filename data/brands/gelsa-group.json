@@ -1,0 +1,13 @@
+{
+  "id": 13359,
+  "name": "GELSA GROUP",
+  "slug": "gelsa-group",
+  "logo": "logos/gelsa-group.svg",
+  "models": [
+    {
+      "id": 35408,
+      "name": "Gelsa Group",
+      "slug": "gelsa-group"
+    }
+  ]
+}

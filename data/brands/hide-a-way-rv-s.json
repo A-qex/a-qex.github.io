@@ -1,0 +1,13 @@
+{
+  "id": 8439,
+  "name": "HIDE-A-WAY RV'S",
+  "slug": "hide-a-way-rv-s",
+  "logo": "logos/hide-a-way-rv-s.svg",
+  "models": [
+    {
+      "id": 22369,
+      "name": "Hide-A-Way RV's",
+      "slug": "hide-a-way-rv-s"
+    }
+  ]
+}

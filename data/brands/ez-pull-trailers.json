@@ -1,0 +1,13 @@
+{
+  "id": 901,
+  "name": "EZ PULL TRAILERS",
+  "slug": "ez-pull-trailers",
+  "logo": "logos/ez-pull-trailers.svg",
+  "models": [
+    {
+      "id": 4075,
+      "name": "EZ Pull Trailers",
+      "slug": "ez-pull-trailers"
+    }
+  ]
+}

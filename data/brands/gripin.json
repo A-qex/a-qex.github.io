@@ -1,0 +1,13 @@
+{
+  "id": 12626,
+  "name": "GRIPIN",
+  "slug": "gripin",
+  "logo": "logos/gripin.svg",
+  "models": [
+    {
+      "id": 33134,
+      "name": "Gripin",
+      "slug": "gripin"
+    }
+  ]
+}

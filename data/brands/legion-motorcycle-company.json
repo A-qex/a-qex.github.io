@@ -1,0 +1,13 @@
+{
+  "id": 2396,
+  "name": "LEGION MOTORCYCLE COMPANY",
+  "slug": "legion-motorcycle-company",
+  "logo": "logos/legion-motorcycle-company.svg",
+  "models": [
+    {
+      "id": 6177,
+      "name": "Legion Motorcycle Company",
+      "slug": "legion-motorcycle-company"
+    }
+  ]
+}

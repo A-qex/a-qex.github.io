@@ -1,0 +1,18 @@
+{
+  "id": 6428,
+  "name": "LAFAYETTE COUNTY CAR COMPANY, LLC",
+  "slug": "lafayette-county-car-company-llc",
+  "logo": "logos/lafayette-county-car-company-llc.svg",
+  "models": [
+    {
+      "id": 17683,
+      "name": "Platform 1",
+      "slug": "platform-1"
+    },
+    {
+      "id": 17684,
+      "name": "Platform 2",
+      "slug": "platform-2"
+    }
+  ]
+}

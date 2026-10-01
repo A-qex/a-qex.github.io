@@ -1,0 +1,13 @@
+{
+  "id": 13055,
+  "name": "LANGENDORF",
+  "slug": "langendorf",
+  "logo": "logos/langendorf.svg",
+  "models": [
+    {
+      "id": 34587,
+      "name": "LANGENDORF",
+      "slug": "langendorf"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14081,
+  "name": "FOODLINE",
+  "slug": "foodline",
+  "logo": "logos/foodline.svg",
+  "models": [
+    {
+      "id": 37941,
+      "name": "YJ-Series",
+      "slug": "yj-series"
+    }
+  ]
+}

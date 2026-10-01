@@ -1,0 +1,13 @@
+{
+  "id": 4287,
+  "name": "MTS MANUFACTURING",
+  "slug": "mts-manufacturing",
+  "logo": "logos/mts-manufacturing.svg",
+  "models": [
+    {
+      "id": 9077,
+      "name": "MTS Manufacturing",
+      "slug": "mts-manufacturing"
+    }
+  ]
+}

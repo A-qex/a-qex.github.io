@@ -1,0 +1,13 @@
+{
+  "id": 6344,
+  "name": "JOHNSON POWERLIFTS",
+  "slug": "johnson-powerlifts",
+  "logo": "logos/johnson-powerlifts.svg",
+  "models": [
+    {
+      "id": 17573,
+      "name": "Johnson Powerlifts",
+      "slug": "johnson-powerlifts"
+    }
+  ]
+}

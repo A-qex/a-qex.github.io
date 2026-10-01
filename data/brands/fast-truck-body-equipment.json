@@ -1,0 +1,13 @@
+{
+  "id": 980,
+  "name": "FAST TRUCK BODY & EQUIPMENT",
+  "slug": "fast-truck-body-equipment",
+  "logo": "logos/fast-truck-body-equipment.svg",
+  "models": [
+    {
+      "id": 4190,
+      "name": "Fast Truck Body & Equipment",
+      "slug": "fast-truck-body-equipment"
+    }
+  ]
+}

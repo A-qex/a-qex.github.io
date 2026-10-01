@@ -1,0 +1,13 @@
+{
+  "id": 9512,
+  "name": "MOLT-N-METAL",
+  "slug": "molt-n-metal",
+  "logo": "logos/molt-n-metal.svg",
+  "models": [
+    {
+      "id": 23779,
+      "name": "Molt-N-Metal",
+      "slug": "molt-n-metal"
+    }
+  ]
+}

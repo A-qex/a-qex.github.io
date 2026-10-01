@@ -1,0 +1,13 @@
+{
+  "id": 9422,
+  "name": "KELLYS WELDING & MANUFACTURING",
+  "slug": "kellys-welding-manufacturing",
+  "logo": "logos/kellys-welding-manufacturing.svg",
+  "models": [
+    {
+      "id": 23683,
+      "name": "Kellys Welding & Manufacturing",
+      "slug": "kellys-welding-manufacturing"
+    }
+  ]
+}

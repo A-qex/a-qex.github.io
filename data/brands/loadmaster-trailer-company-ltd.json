@@ -1,0 +1,13 @@
+{
+  "id": 8278,
+  "name": "LOADMASTER TRAILER COMPANY LTD",
+  "slug": "loadmaster-trailer-company-ltd",
+  "logo": "logos/loadmaster-trailer-company-ltd.svg",
+  "models": [
+    {
+      "id": 18379,
+      "name": "Loadmaster Trailer Company Ltd",
+      "slug": "loadmaster-trailer-company-ltd"
+    }
+  ]
+}

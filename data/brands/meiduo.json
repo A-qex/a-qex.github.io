@@ -1,0 +1,328 @@
+{
+  "id": 3864,
+  "name": "MEIDUO",
+  "slug": "meiduo",
+  "logo": "logos/meiduo.svg",
+  "models": [
+    {
+      "id": 8450,
+      "name": "MEIDUO",
+      "slug": "meiduo"
+    },
+    {
+      "id": 11002,
+      "name": "MD50QT",
+      "slug": "md50qt"
+    },
+    {
+      "id": 11003,
+      "name": "MD50QT-2",
+      "slug": "md50qt-2"
+    },
+    {
+      "id": 11004,
+      "name": "MD50QT-3",
+      "slug": "md50qt-3"
+    },
+    {
+      "id": 11005,
+      "name": "MD50QT-4",
+      "slug": "md50qt-4"
+    },
+    {
+      "id": 11006,
+      "name": "MD50QT-5",
+      "slug": "md50qt-5"
+    },
+    {
+      "id": 11007,
+      "name": "MD50QT-6",
+      "slug": "md50qt-6"
+    },
+    {
+      "id": 11008,
+      "name": "MD50QT-7",
+      "slug": "md50qt-7"
+    },
+    {
+      "id": 11009,
+      "name": "MD50QT-8",
+      "slug": "md50qt-8"
+    },
+    {
+      "id": 11010,
+      "name": "MD50QT-9",
+      "slug": "md50qt-9"
+    },
+    {
+      "id": 11011,
+      "name": "MD50QT-10",
+      "slug": "md50qt-10"
+    },
+    {
+      "id": 11012,
+      "name": "MD50QT-11",
+      "slug": "md50qt-11"
+    },
+    {
+      "id": 11013,
+      "name": "MD50QT-12",
+      "slug": "md50qt-12"
+    },
+    {
+      "id": 11014,
+      "name": "MD50QT-13",
+      "slug": "md50qt-13"
+    },
+    {
+      "id": 11015,
+      "name": "MD50QT-14",
+      "slug": "md50qt-14"
+    },
+    {
+      "id": 11016,
+      "name": "MD50QT-15",
+      "slug": "md50qt-15"
+    },
+    {
+      "id": 11017,
+      "name": "MD50QT-16",
+      "slug": "md50qt-16"
+    },
+    {
+      "id": 11018,
+      "name": "MD50QT-17",
+      "slug": "md50qt-17"
+    },
+    {
+      "id": 11019,
+      "name": "MD50QT-18",
+      "slug": "md50qt-18"
+    },
+    {
+      "id": 11020,
+      "name": "MD50QT-19",
+      "slug": "md50qt-19"
+    },
+    {
+      "id": 11021,
+      "name": "MD50QT-20",
+      "slug": "md50qt-20"
+    },
+    {
+      "id": 11022,
+      "name": "MD150T",
+      "slug": "md150t"
+    },
+    {
+      "id": 11023,
+      "name": "MD150T-2",
+      "slug": "md150t-2"
+    },
+    {
+      "id": 11024,
+      "name": "MD150T-3",
+      "slug": "md150t-3"
+    },
+    {
+      "id": 11025,
+      "name": "MD150T-4",
+      "slug": "md150t-4"
+    },
+    {
+      "id": 11026,
+      "name": "MD150T-5",
+      "slug": "md150t-5"
+    },
+    {
+      "id": 11027,
+      "name": "MD150T-6",
+      "slug": "md150t-6"
+    },
+    {
+      "id": 11028,
+      "name": "MD150T-7",
+      "slug": "md150t-7"
+    },
+    {
+      "id": 11029,
+      "name": "MD150T-8",
+      "slug": "md150t-8"
+    },
+    {
+      "id": 11030,
+      "name": "MD150T-9",
+      "slug": "md150t-9"
+    },
+    {
+      "id": 11031,
+      "name": "MD150T-10",
+      "slug": "md150t-10"
+    },
+    {
+      "id": 11032,
+      "name": "MD150T-11",
+      "slug": "md150t-11"
+    },
+    {
+      "id": 11033,
+      "name": "MD150T-12",
+      "slug": "md150t-12"
+    },
+    {
+      "id": 11034,
+      "name": "MD150T-13",
+      "slug": "md150t-13"
+    },
+    {
+      "id": 11035,
+      "name": "MD150T-14",
+      "slug": "md150t-14"
+    },
+    {
+      "id": 11036,
+      "name": "MD150T-15",
+      "slug": "md150t-15"
+    },
+    {
+      "id": 11037,
+      "name": "MD150T-16",
+      "slug": "md150t-16"
+    },
+    {
+      "id": 11038,
+      "name": "MD150T-17",
+      "slug": "md150t-17"
+    },
+    {
+      "id": 11039,
+      "name": "MD150T-18",
+      "slug": "md150t-18"
+    },
+    {
+      "id": 11040,
+      "name": "MD150T-19",
+      "slug": "md150t-19"
+    },
+    {
+      "id": 11041,
+      "name": "MD150T-20",
+      "slug": "md150t-20"
+    },
+    {
+      "id": 14833,
+      "name": "1 series",
+      "slug": "1-series"
+    },
+    {
+      "id": 14834,
+      "name": "2 series",
+      "slug": "2-series"
+    },
+    {
+      "id": 14835,
+      "name": "3 series",
+      "slug": "3-series"
+    },
+    {
+      "id": 14836,
+      "name": "4 series",
+      "slug": "4-series"
+    },
+    {
+      "id": 14837,
+      "name": "5 series",
+      "slug": "5-series"
+    },
+    {
+      "id": 14838,
+      "name": "6 series",
+      "slug": "6-series"
+    },
+    {
+      "id": 14839,
+      "name": "7 series",
+      "slug": "7-series"
+    },
+    {
+      "id": 14840,
+      "name": "8 series",
+      "slug": "8-series"
+    },
+    {
+      "id": 14841,
+      "name": "9 series",
+      "slug": "9-series"
+    },
+    {
+      "id": 14842,
+      "name": "10 series",
+      "slug": "10-series"
+    },
+    {
+      "id": 14843,
+      "name": "11 series",
+      "slug": "11-series"
+    },
+    {
+      "id": 14844,
+      "name": "12 series",
+      "slug": "12-series"
+    },
+    {
+      "id": 14845,
+      "name": "13 series",
+      "slug": "13-series"
+    },
+    {
+      "id": 14846,
+      "name": "14 series",
+      "slug": "14-series"
+    },
+    {
+      "id": 17199,
+      "name": "MD250T",
+      "slug": "md250t"
+    },
+    {
+      "id": 17200,
+      "name": "MD250T-2",
+      "slug": "md250t-2"
+    },
+    {
+      "id": 17203,
+      "name": "MD150T-3/MD250T-3",
+      "slug": "md150t-3-md250t-3"
+    },
+    {
+      "id": 17204,
+      "name": "MD150T-4/MD250T-4",
+      "slug": "md150t-4-md250t-4"
+    },
+    {
+      "id": 27797,
+      "name": "Straddle two-wheeled motorcycle",
+      "slug": "straddle-two-wheeled-motorcycle"
+    },
+    {
+      "id": 27799,
+      "name": "Pedal two-wheeled motorcycle",
+      "slug": "pedal-two-wheeled-motorcycle"
+    },
+    {
+      "id": 27801,
+      "name": "Two-Wheel Motor driven cycle",
+      "slug": "two-wheel-motor-driven-cycle"
+    },
+    {
+      "id": 27803,
+      "name": "Electric Motorcycle",
+      "slug": "electric-motorcycle"
+    },
+    {
+      "id": 33776,
+      "name": "YB50QT, YB150T, YB200T",
+      "slug": "yb50qt-yb150t-yb200t"
+    }
+  ]
+}

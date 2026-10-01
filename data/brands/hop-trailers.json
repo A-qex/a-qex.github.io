@@ -1,0 +1,13 @@
+{
+  "id": 7327,
+  "name": "HOP TRAILERS",
+  "slug": "hop-trailers",
+  "logo": "logos/hop-trailers.svg",
+  "models": [
+    {
+      "id": 19663,
+      "name": "Hop Trailers",
+      "slug": "hop-trailers"
+    }
+  ]
+}

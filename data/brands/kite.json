@@ -1,0 +1,18 @@
+{
+  "id": 12649,
+  "name": "KITE",
+  "slug": "kite",
+  "logo": "logos/kite.svg",
+  "models": [
+    {
+      "id": 33185,
+      "name": "Amore",
+      "slug": "amore"
+    },
+    {
+      "id": 33186,
+      "name": "Shuttle",
+      "slug": "shuttle"
+    }
+  ]
+}

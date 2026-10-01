@@ -1,0 +1,28 @@
+{
+  "id": 7134,
+  "name": "MYERS",
+  "slug": "myers",
+  "logo": "logos/myers.svg",
+  "models": [
+    {
+      "id": 7287,
+      "name": "Roger King dba Myers Welding",
+      "slug": "roger-king-dba-myers-welding"
+    },
+    {
+      "id": 18987,
+      "name": "MYERS",
+      "slug": "myers"
+    },
+    {
+      "id": 35176,
+      "name": "Hitch and Trailers of Fort Myers",
+      "slug": "hitch-and-trailers-of-fort-myers"
+    },
+    {
+      "id": 35401,
+      "name": "Myersmade",
+      "slug": "myersmade"
+    }
+  ]
+}

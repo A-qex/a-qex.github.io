@@ -1,0 +1,13 @@
+{
+  "id": 1008,
+  "name": "FIBERTECH SERVICES",
+  "slug": "fibertech-services",
+  "logo": "logos/fibertech-services.svg",
+  "models": [
+    {
+      "id": 4238,
+      "name": "Fibertech Services",
+      "slug": "fibertech-services"
+    }
+  ]
+}

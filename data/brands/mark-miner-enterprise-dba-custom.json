@@ -1,0 +1,13 @@
+{
+  "id": 2138,
+  "name": "MARK MINER ENTERPRISE DBA CUSTOM",
+  "slug": "mark-miner-enterprise-dba-custom",
+  "logo": "logos/mark-miner-enterprise-dba-custom.svg",
+  "models": [
+    {
+      "id": 5910,
+      "name": "Mark Miner Enterprises, Inc. dba Custom",
+      "slug": "mark-miner-enterprises-inc-dba-custom"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 11370,
+  "name": "HOME GROWN CHOPPERS DBA FRAMED UP, LLC",
+  "slug": "home-grown-choppers-dba-framed-up-llc",
+  "logo": "logos/home-grown-choppers-dba-framed-up-llc.svg",
+  "models": [
+    {
+      "id": 29469,
+      "name": "P47 Thunderbird",
+      "slug": "p47-thunderbird"
+    },
+    {
+      "id": 29470,
+      "name": "P63 King Cobra",
+      "slug": "p63-king-cobra"
+    },
+    {
+      "id": 29471,
+      "name": "P51 Mustang",
+      "slug": "p51-mustang"
+    },
+    {
+      "id": 29472,
+      "name": "B17 Bomber",
+      "slug": "b17-bomber"
+    },
+    {
+      "id": 29473,
+      "name": "B29 Super Fortress",
+      "slug": "b29-super-fortress"
+    },
+    {
+      "id": 29474,
+      "name": "P38 Lightning",
+      "slug": "p38-lightning"
+    },
+    {
+      "id": 29475,
+      "name": "P40 Warhawk",
+      "slug": "p40-warhawk"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 4084,
+  "name": "FEATHERLITE VOGUE",
+  "slug": "featherlite-vogue",
+  "logo": "logos/featherlite-vogue.svg",
+  "models": [
+    {
+      "id": 21613,
+      "name": "Featherlite Vogue 5000",
+      "slug": "featherlite-vogue-5000"
+    },
+    {
+      "id": 21614,
+      "name": "Featherlite Vogue 5000S",
+      "slug": "featherlite-vogue-5000s"
+    },
+    {
+      "id": 21615,
+      "name": "Featherlite Vogue 6000",
+      "slug": "featherlite-vogue-6000"
+    },
+    {
+      "id": 21616,
+      "name": "Featherlite Vogue 6000S",
+      "slug": "featherlite-vogue-6000s"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 8705,
+  "name": "HEAVY HAULER TRUCKS & EQUIPMENT",
+  "slug": "heavy-hauler-trucks-equipment",
+  "logo": "logos/heavy-hauler-trucks-equipment.svg",
+  "models": [
+    {
+      "id": 22768,
+      "name": "Heavy Hauler Trucks & Equipment",
+      "slug": "heavy-hauler-trucks-equipment"
+    }
+  ]
+}

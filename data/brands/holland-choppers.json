@@ -1,0 +1,13 @@
+{
+  "id": 6555,
+  "name": "HOLLAND CHOPPERS",
+  "slug": "holland-choppers",
+  "logo": "logos/holland-choppers.svg",
+  "models": [
+    {
+      "id": 17881,
+      "name": "Holland Choppers",
+      "slug": "holland-choppers"
+    }
+  ]
+}

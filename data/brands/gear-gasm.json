@@ -1,0 +1,13 @@
+{
+  "id": 1392,
+  "name": "GEAR GASM",
+  "slug": "gear-gasm",
+  "logo": "logos/gear-gasm.svg",
+  "models": [
+    {
+      "id": 4740,
+      "name": "Gear Gasm",
+      "slug": "gear-gasm"
+    }
+  ]
+}

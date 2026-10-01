@@ -1,0 +1,58 @@
+{
+  "id": 12019,
+  "name": "MADEFOR",
+  "slug": "madefor",
+  "logo": "logos/madefor.svg",
+  "models": [
+    {
+      "id": 31136,
+      "name": "XSJ800DQT",
+      "slug": "xsj800dqt"
+    },
+    {
+      "id": 31138,
+      "name": "XSJ",
+      "slug": "xsj"
+    },
+    {
+      "id": 31140,
+      "name": "XSJ2000",
+      "slug": "xsj2000"
+    },
+    {
+      "id": 31142,
+      "name": "XSJ3000",
+      "slug": "xsj3000"
+    },
+    {
+      "id": 31144,
+      "name": "XSJ5000",
+      "slug": "xsj5000"
+    },
+    {
+      "id": 31146,
+      "name": "XSJ8000",
+      "slug": "xsj8000"
+    },
+    {
+      "id": 31148,
+      "name": "XSJT",
+      "slug": "xsjt"
+    },
+    {
+      "id": 31150,
+      "name": "XSJ50",
+      "slug": "xsj50"
+    },
+    {
+      "id": 31152,
+      "name": "XSJ125",
+      "slug": "xsj125"
+    },
+    {
+      "id": 31154,
+      "name": "XSJ150",
+      "slug": "xsj150"
+    }
+  ]
+}

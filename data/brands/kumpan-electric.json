@@ -1,0 +1,13 @@
+{
+  "id": 10480,
+  "name": "KUMPAN ELECTRIC",
+  "slug": "kumpan-electric",
+  "logo": "logos/kumpan-electric.svg",
+  "models": [
+    {
+      "id": 27598,
+      "name": "Kumpan Electric",
+      "slug": "kumpan-electric"
+    }
+  ]
+}

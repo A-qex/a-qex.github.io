@@ -1,0 +1,13 @@
+{
+  "id": 4745,
+  "name": "FIRE PLUS",
+  "slug": "fire-plus",
+  "logo": "logos/fire-plus.svg",
+  "models": [
+    {
+      "id": 10034,
+      "name": "Fire Plus, LLC.",
+      "slug": "fire-plus-llc"
+    }
+  ]
+}

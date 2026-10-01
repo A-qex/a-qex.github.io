@@ -1,0 +1,658 @@
+{
+  "id": 9762,
+  "name": "FF",
+  "slug": "ff",
+  "logo": "logos/ff.svg",
+  "models": [
+    {
+      "id": 4563,
+      "name": "Affordable Aluminum",
+      "slug": "affordable-aluminum"
+    },
+    {
+      "id": 4694,
+      "name": "Efficient Hauling Systems",
+      "slug": "efficient-hauling-systems"
+    },
+    {
+      "id": 4924,
+      "name": "GRIFFITH CHOPPERS",
+      "slug": "griffith-choppers"
+    },
+    {
+      "id": 4934,
+      "name": "Griffin Trailer (Chubbs)",
+      "slug": "griffin-trailer-chubbs"
+    },
+    {
+      "id": 5220,
+      "name": "COFFEY MFG",
+      "slug": "coffey-mfg"
+    },
+    {
+      "id": 5310,
+      "name": "Intuitive Control Systems, LLC dba All Traffic Solutions",
+      "slug": "intuitive-control-systems-llc-dba-all-traffic-solutions"
+    },
+    {
+      "id": 5651,
+      "name": "Duffer's Manufacturing",
+      "slug": "duffer-s-manufacturing"
+    },
+    {
+      "id": 5740,
+      "name": "Limo Bus",
+      "slug": "limo-bus"
+    },
+    {
+      "id": 5741,
+      "name": "Shuttle Bus",
+      "slug": "shuttle-bus"
+    },
+    {
+      "id": 5923,
+      "name": "China Off-Road Products, Inc.",
+      "slug": "china-off-road-products-inc"
+    },
+    {
+      "id": 6434,
+      "name": "Paul Yaffe Original",
+      "slug": "paul-yaffe-original"
+    },
+    {
+      "id": 6693,
+      "name": "Jefferson State Trailer Works",
+      "slug": "jefferson-state-trailer-works"
+    },
+    {
+      "id": 6912,
+      "name": "Risk Investments dba Vanderhoff Speed and Chrome",
+      "slug": "risk-investments-dba-vanderhoff-speed-and-chrome"
+    },
+    {
+      "id": 6913,
+      "name": "Ripple Effects, Inc",
+      "slug": "ripple-effects-inc"
+    },
+    {
+      "id": 7225,
+      "name": "Ruff & Tuff Electric Vehicles",
+      "slug": "ruff-tuff-electric-vehicles"
+    },
+    {
+      "id": 7236,
+      "name": "Ruffneck Custom Trailers",
+      "slug": "ruffneck-custom-trailers"
+    },
+    {
+      "id": 7295,
+      "name": "Rolloff Systems",
+      "slug": "rolloff-systems"
+    },
+    {
+      "id": 7733,
+      "name": "Vogel Traffic Services, Inc. dba EZ-Liner Industries",
+      "slug": "vogel-traffic-services-inc-dba-ez-liner-industries"
+    },
+    {
+      "id": 7763,
+      "name": "Tuff Trailer",
+      "slug": "tuff-trailer"
+    },
+    {
+      "id": 7765,
+      "name": "Tuff-Built Trailers",
+      "slug": "tuff-built-trailers"
+    },
+    {
+      "id": 7766,
+      "name": "Tuff-Go",
+      "slug": "tuff-go"
+    },
+    {
+      "id": 7774,
+      "name": "Allegro Bay",
+      "slug": "allegro-bay"
+    },
+    {
+      "id": 7775,
+      "name": "Phaeton",
+      "slug": "phaeton"
+    },
+    {
+      "id": 7776,
+      "name": "Allegro Bus",
+      "slug": "allegro-bus"
+    },
+    {
+      "id": 7777,
+      "name": "Zephyr",
+      "slug": "zephyr"
+    },
+    {
+      "id": 7783,
+      "name": "Breeze",
+      "slug": "breeze"
+    },
+    {
+      "id": 7784,
+      "name": "Allegro Red",
+      "slug": "allegro-red"
+    },
+    {
+      "id": 7913,
+      "name": "Showoff Trailers",
+      "slug": "showoff-trailers"
+    },
+    {
+      "id": 8368,
+      "name": "Explorer",
+      "slug": "explorer"
+    },
+    {
+      "id": 8369,
+      "name": "OX",
+      "slug": "ox"
+    },
+    {
+      "id": 8370,
+      "name": "Alpine",
+      "slug": "alpine"
+    },
+    {
+      "id": 8371,
+      "name": "Compass",
+      "slug": "compass"
+    },
+    {
+      "id": 8372,
+      "name": "Utility",
+      "slug": "utility"
+    },
+    {
+      "id": 8374,
+      "name": "Flatbed",
+      "slug": "flatbed"
+    },
+    {
+      "id": 8533,
+      "name": "Mastiff Trailers",
+      "slug": "mastiff-trailers"
+    },
+    {
+      "id": 8738,
+      "name": "Evergreen Off Road Campers, LLC",
+      "slug": "evergreen-off-road-campers-llc"
+    },
+    {
+      "id": 8792,
+      "name": "Buffalo Choppers",
+      "slug": "buffalo-choppers"
+    },
+    {
+      "id": 9236,
+      "name": "Tuff Built Trailers of Oklahoma",
+      "slug": "tuff-built-trailers-of-oklahoma"
+    },
+    {
+      "id": 9670,
+      "name": "Cliff's Welding Service, Inc.",
+      "slug": "cliff-s-welding-service-inc"
+    },
+    {
+      "id": 9730,
+      "name": "Off The Hook Trailers Corp.",
+      "slug": "off-the-hook-trailers-corp"
+    },
+    {
+      "id": 9958,
+      "name": "Black Scorpion Off Road",
+      "slug": "black-scorpion-off-road"
+    },
+    {
+      "id": 9965,
+      "name": "AA Muffler and Welding LLC",
+      "slug": "aa-muffler-and-welding-llc"
+    },
+    {
+      "id": 9970,
+      "name": "Buffalo Trailer Manufacturing Inc.",
+      "slug": "buffalo-trailer-manufacturing-inc"
+    },
+    {
+      "id": 10566,
+      "name": "Alumituff Manufacturing",
+      "slug": "alumituff-manufacturing"
+    },
+    {
+      "id": 10593,
+      "name": "Tuff Built Products Inc.",
+      "slug": "tuff-built-products-inc"
+    },
+    {
+      "id": 10712,
+      "name": "Tuff Manufacturing LLC",
+      "slug": "tuff-manufacturing-llc"
+    },
+    {
+      "id": 11511,
+      "name": "1/OFF KUSTOMS, LLC",
+      "slug": "1-off-kustoms-llc"
+    },
+    {
+      "id": 13638,
+      "name": "Drifta Offroad Tourer",
+      "slug": "drifta-offroad-tourer"
+    },
+    {
+      "id": 14386,
+      "name": "TraffiCalm Systems",
+      "slug": "trafficalm-systems"
+    },
+    {
+      "id": 14931,
+      "name": "GRIFFIN TRAILER",
+      "slug": "griffin-trailer"
+    },
+    {
+      "id": 15081,
+      "name": "Kodiak Trailer",
+      "slug": "kodiak-trailer"
+    },
+    {
+      "id": 15082,
+      "name": "Stauffer Mfg. Trailer",
+      "slug": "stauffer-mfg-trailer"
+    },
+    {
+      "id": 17296,
+      "name": "Tuff Boy Sales",
+      "slug": "tuff-boy-sales"
+    },
+    {
+      "id": 17634,
+      "name": "RUFFNECK TRAILER COMPANY, INC.",
+      "slug": "ruffneck-trailer-company-inc"
+    },
+    {
+      "id": 17989,
+      "name": "CLIFF'S WELDING SERVICE, LLC",
+      "slug": "cliff-s-welding-service-llc"
+    },
+    {
+      "id": 18173,
+      "name": "M8 A1 MULE OFF ROAD TRAILERS",
+      "slug": "m8-a1-mule-off-road-trailers"
+    },
+    {
+      "id": 18376,
+      "name": "JEFF'S CUSTOM WELDING",
+      "slug": "jeff-s-custom-welding"
+    },
+    {
+      "id": 19282,
+      "name": "SHUFFETT MACHINE & WELDING, INC",
+      "slug": "shuffett-machine-welding-inc"
+    },
+    {
+      "id": 19573,
+      "name": "Puffy Boy",
+      "slug": "puffy-boy"
+    },
+    {
+      "id": 19735,
+      "name": "Jeffery Brothers",
+      "slug": "jeffery-brothers"
+    },
+    {
+      "id": 20998,
+      "name": "Tuff-E-Nuff Mfg Trailer",
+      "slug": "tuff-e-nuff-mfg-trailer"
+    },
+    {
+      "id": 21543,
+      "name": "Buffalo Truck Equipers, Inc",
+      "slug": "buffalo-truck-equipers-inc"
+    },
+    {
+      "id": 21681,
+      "name": "Richcreek Muffler, Inc",
+      "slug": "richcreek-muffler-inc"
+    },
+    {
+      "id": 21797,
+      "name": "Tuff Mfg.",
+      "slug": "tuff-mfg"
+    },
+    {
+      "id": 21822,
+      "name": "Steel Construction",
+      "slug": "steel-construction"
+    },
+    {
+      "id": 21886,
+      "name": "Model 120",
+      "slug": "model-120"
+    },
+    {
+      "id": 21923,
+      "name": "Standard A Frame Trailer",
+      "slug": "standard-a-frame-trailer"
+    },
+    {
+      "id": 21924,
+      "name": "Special Design",
+      "slug": "special-design"
+    },
+    {
+      "id": 21925,
+      "name": "Camper Frame",
+      "slug": "camper-frame"
+    },
+    {
+      "id": 22964,
+      "name": "Moffett Utility Trailers",
+      "slug": "moffett-utility-trailers"
+    },
+    {
+      "id": 23044,
+      "name": "National Office World Inc.",
+      "slug": "national-office-world-inc"
+    },
+    {
+      "id": 23075,
+      "name": "Stafford's Trailers",
+      "slug": "stafford-s-trailers"
+    },
+    {
+      "id": 23180,
+      "name": "Koffler Mfg. Inc.",
+      "slug": "koffler-mfg-inc"
+    },
+    {
+      "id": 23441,
+      "name": "Shaffer's Muffler Shops Inc.",
+      "slug": "shaffer-s-muffler-shops-inc"
+    },
+    {
+      "id": 23475,
+      "name": "Coffeeville Trailer Manufacturing, Inc.",
+      "slug": "coffeeville-trailer-manufacturing-inc"
+    },
+    {
+      "id": 23488,
+      "name": "Loeffler Filtration Group",
+      "slug": "loeffler-filtration-group"
+    },
+    {
+      "id": 23740,
+      "name": "Back Off Lowboys",
+      "slug": "back-off-lowboys"
+    },
+    {
+      "id": 24779,
+      "name": "PD6000 EV Medium-Duty",
+      "slug": "pd6000-ev-medium-duty"
+    },
+    {
+      "id": 24780,
+      "name": "PD6000 PHEV Medium-Duty",
+      "slug": "pd6000-phev-medium-duty"
+    },
+    {
+      "id": 24781,
+      "name": "PD6000 EV Heavy-Duty",
+      "slug": "pd6000-ev-heavy-duty"
+    },
+    {
+      "id": 24782,
+      "name": "PD6000 PHEV Heavy-Duty",
+      "slug": "pd6000-phev-heavy-duty"
+    },
+    {
+      "id": 24963,
+      "name": "Duffield Marine Inc.",
+      "slug": "duffield-marine-inc"
+    },
+    {
+      "id": 24981,
+      "name": "91",
+      "slug": "91"
+    },
+    {
+      "id": 25422,
+      "name": "Rosenbauer Arff",
+      "slug": "rosenbauer-arff"
+    },
+    {
+      "id": 25562,
+      "name": "Tuff Stuff",
+      "slug": "tuff-stuff"
+    },
+    {
+      "id": 25857,
+      "name": "Tuffr Trailer Co.",
+      "slug": "tuffr-trailer-co"
+    },
+    {
+      "id": 26008,
+      "name": "Safari Explorer",
+      "slug": "safari-explorer"
+    },
+    {
+      "id": 26009,
+      "name": "Safari Extenda",
+      "slug": "safari-extenda"
+    },
+    {
+      "id": 26877,
+      "name": "Tuffy Tilt Tables",
+      "slug": "tuffy-tilt-tables"
+    },
+    {
+      "id": 26910,
+      "name": "Affordable Trailers",
+      "slug": "affordable-trailers"
+    },
+    {
+      "id": 27678,
+      "name": "Tuff Dawg",
+      "slug": "tuff-dawg"
+    },
+    {
+      "id": 27738,
+      "name": "TuffDump",
+      "slug": "tuffdump"
+    },
+    {
+      "id": 27849,
+      "name": "Nomad Off Road",
+      "slug": "nomad-off-road"
+    },
+    {
+      "id": 27851,
+      "name": "Sunnyside OffRoad",
+      "slug": "sunnyside-offroad"
+    },
+    {
+      "id": 28114,
+      "name": "TEXAS PUSH OFF",
+      "slug": "texas-push-off"
+    },
+    {
+      "id": 28187,
+      "name": "Breakpoint Offroad",
+      "slug": "breakpoint-offroad"
+    },
+    {
+      "id": 28325,
+      "name": "COFFEE CREEK MFG LLC",
+      "slug": "coffee-creek-mfg-llc"
+    },
+    {
+      "id": 28345,
+      "name": "TTS Offroad",
+      "slug": "tts-offroad"
+    },
+    {
+      "id": 28374,
+      "name": "RIDE ON RIDE OFF",
+      "slug": "ride-on-ride-off"
+    },
+    {
+      "id": 28587,
+      "name": "OFF GRID",
+      "slug": "off-grid"
+    },
+    {
+      "id": 28666,
+      "name": "7X Offroad",
+      "slug": "7x-offroad"
+    },
+    {
+      "id": 28813,
+      "name": "VOLKOFF AG LLC",
+      "slug": "volkoff-ag-llc"
+    },
+    {
+      "id": 28910,
+      "name": "Revel Off Grid",
+      "slug": "revel-off-grid"
+    },
+    {
+      "id": 29195,
+      "name": "AUSTRALIAN OFF ROAD",
+      "slug": "australian-off-road"
+    },
+    {
+      "id": 29285,
+      "name": "OFFTRAX CAMPERS",
+      "slug": "offtrax-campers"
+    },
+    {
+      "id": 29298,
+      "name": "KANOFF EQUIPMENT SERVICES",
+      "slug": "kanoff-equipment-services"
+    },
+    {
+      "id": 29548,
+      "name": "BRS Offroad",
+      "slug": "brs-offroad"
+    },
+    {
+      "id": 29594,
+      "name": "SHONUFF TRAILERS",
+      "slug": "shonuff-trailers"
+    },
+    {
+      "id": 29731,
+      "name": "Bluff City",
+      "slug": "bluff-city"
+    },
+    {
+      "id": 29739,
+      "name": "ZION OFF-ROAD",
+      "slug": "zion-off-road"
+    },
+    {
+      "id": 31118,
+      "name": "Shaffer Trailers",
+      "slug": "shaffer-trailers"
+    },
+    {
+      "id": 32048,
+      "name": "OFFROAD CAMPERS LLC",
+      "slug": "offroad-campers-llc"
+    },
+    {
+      "id": 32657,
+      "name": "FALCON",
+      "slug": "falcon"
+    },
+    {
+      "id": 33113,
+      "name": "OPTRAFFIC",
+      "slug": "optraffic"
+    },
+    {
+      "id": 33173,
+      "name": "Tuffy",
+      "slug": "tuffy"
+    },
+    {
+      "id": 34338,
+      "name": "Murcator",
+      "slug": "murcator"
+    },
+    {
+      "id": 34875,
+      "name": "Tuffshitrailers, LLC",
+      "slug": "tuffshitrailers-llc"
+    },
+    {
+      "id": 35109,
+      "name": "The Off-Road Trailers",
+      "slug": "the-off-road-trailers"
+    },
+    {
+      "id": 35166,
+      "name": "J-D's Motorcycle Stuff",
+      "slug": "j-d-s-motorcycle-stuff"
+    },
+    {
+      "id": 35220,
+      "name": "Svifflug",
+      "slug": "svifflug"
+    },
+    {
+      "id": 37248,
+      "name": "Buffalo Aluminum Designs",
+      "slug": "buffalo-aluminum-designs"
+    },
+    {
+      "id": 37309,
+      "name": "WCI Off-Road",
+      "slug": "wci-off-road"
+    },
+    {
+      "id": 37346,
+      "name": "Eagle Mobile Offices",
+      "slug": "eagle-mobile-offices"
+    },
+    {
+      "id": 37949,
+      "name": "Q1",
+      "slug": "q1"
+    },
+    {
+      "id": 37952,
+      "name": "Q2",
+      "slug": "q2"
+    },
+    {
+      "id": 37955,
+      "name": "SS-6",
+      "slug": "ss-6"
+    },
+    {
+      "id": 37958,
+      "name": "SS-8",
+      "slug": "ss-8"
+    },
+    {
+      "id": 37961,
+      "name": "SS-9",
+      "slug": "ss-9"
+    },
+    {
+      "id": 37964,
+      "name": "HM1",
+      "slug": "hm1"
+    },
+    {
+      "id": 38626,
+      "name": "Tuffneck Trailer",
+      "slug": "tuffneck-trailer"
+    }
+  ]
+}

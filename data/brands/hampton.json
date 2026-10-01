@@ -1,0 +1,18 @@
+{
+  "id": 11096,
+  "name": "HAMPTON",
+  "slug": "hampton",
+  "logo": "logos/hampton.svg",
+  "models": [
+    {
+      "id": 20774,
+      "name": "Hampton Amusement Rides LLC",
+      "slug": "hampton-amusement-rides-llc"
+    },
+    {
+      "id": 28930,
+      "name": "Hampton",
+      "slug": "hampton"
+    }
+  ]
+}

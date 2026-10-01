@@ -1,0 +1,33 @@
+{
+  "id": 13855,
+  "name": "FAST DMS",
+  "slug": "fast-dms",
+  "logo": "logos/fast-dms.svg",
+  "models": [
+    {
+      "id": 37199,
+      "name": "Fast DMS",
+      "slug": "fast-dms"
+    },
+    {
+      "id": 37201,
+      "name": "STANDARD",
+      "slug": "standard"
+    },
+    {
+      "id": 37202,
+      "name": "INDUSTRIAL",
+      "slug": "industrial"
+    },
+    {
+      "id": 37203,
+      "name": "HEAVY",
+      "slug": "heavy"
+    },
+    {
+      "id": 37204,
+      "name": "EXTREME",
+      "slug": "extreme"
+    }
+  ]
+}

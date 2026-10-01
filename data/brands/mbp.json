@@ -1,0 +1,108 @@
+{
+  "id": 12338,
+  "name": "MBP",
+  "slug": "mbp",
+  "logo": "logos/mbp.svg",
+  "models": [
+    {
+      "id": 32193,
+      "name": "Cappucino",
+      "slug": "cappucino"
+    },
+    {
+      "id": 32194,
+      "name": "MOJITO",
+      "slug": "mojito"
+    },
+    {
+      "id": 32195,
+      "name": "BRAVO",
+      "slug": "bravo"
+    },
+    {
+      "id": 32196,
+      "name": "Shiny",
+      "slug": "shiny"
+    },
+    {
+      "id": 32197,
+      "name": "Versilia",
+      "slug": "versilia"
+    },
+    {
+      "id": 32198,
+      "name": "Arron",
+      "slug": "arron"
+    },
+    {
+      "id": 32199,
+      "name": "SC",
+      "slug": "sc"
+    },
+    {
+      "id": 32200,
+      "name": "Flamenco",
+      "slug": "flamenco"
+    },
+    {
+      "id": 32201,
+      "name": "Beso",
+      "slug": "beso"
+    },
+    {
+      "id": 32202,
+      "name": "Martrix",
+      "slug": "martrix"
+    },
+    {
+      "id": 32203,
+      "name": "Retrostar",
+      "slug": "retrostar"
+    },
+    {
+      "id": 32204,
+      "name": "Racestar",
+      "slug": "racestar"
+    },
+    {
+      "id": 32205,
+      "name": "Shadowstar",
+      "slug": "shadowstar"
+    },
+    {
+      "id": 32206,
+      "name": "Titan",
+      "slug": "titan"
+    },
+    {
+      "id": 33012,
+      "name": "Formula",
+      "slug": "formula"
+    },
+    {
+      "id": 33019,
+      "name": "Buccaneer",
+      "slug": "buccaneer"
+    },
+    {
+      "id": 33026,
+      "name": "V-Bob",
+      "slug": "v-bob"
+    },
+    {
+      "id": 33032,
+      "name": "Sixties",
+      "slug": "sixties"
+    },
+    {
+      "id": 33038,
+      "name": "Vieste (VMaxie)",
+      "slug": "vieste-vmaxie"
+    },
+    {
+      "id": 33044,
+      "name": "Vieste XDV",
+      "slug": "vieste-xdv"
+    }
+  ]
+}

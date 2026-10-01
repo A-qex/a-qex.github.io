@@ -1,0 +1,13 @@
+{
+  "id": 8169,
+  "name": "HOME MANUFACTURING",
+  "slug": "home-manufacturing",
+  "logo": "logos/home-manufacturing.svg",
+  "models": [
+    {
+      "id": 21812,
+      "name": "Home Manufacturing Trailer",
+      "slug": "home-manufacturing-trailer"
+    }
+  ]
+}

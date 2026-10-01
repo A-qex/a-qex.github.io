@@ -1,0 +1,13 @@
+{
+  "id": 2139,
+  "name": "MARTEX GLOBAL ENTERPRISE",
+  "slug": "martex-global-enterprise",
+  "logo": "logos/martex-global-enterprise.svg",
+  "models": [
+    {
+      "id": 5909,
+      "name": "Martex Global Enterprises LLC",
+      "slug": "martex-global-enterprises-llc"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 4789,
+  "name": "GREEN HOP'R",
+  "slug": "green-hop-r",
+  "logo": "logos/green-hop-r.svg",
+  "models": [
+    {
+      "id": 10563,
+      "name": "1800 Classic",
+      "slug": "1800-classic"
+    },
+    {
+      "id": 10564,
+      "name": "1800 Enclosed",
+      "slug": "1800-enclosed"
+    },
+    {
+      "id": 10565,
+      "name": "Junior",
+      "slug": "junior"
+    }
+  ]
+}

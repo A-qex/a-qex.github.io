@@ -1,0 +1,13 @@
+{
+  "id": 7990,
+  "name": "LBT INC",
+  "slug": "lbt-inc",
+  "logo": "logos/lbt-inc.svg",
+  "models": [
+    {
+      "id": 21385,
+      "name": "LBT INC TRAILER",
+      "slug": "lbt-inc-trailer"
+    }
+  ]
+}

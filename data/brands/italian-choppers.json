@@ -1,0 +1,13 @@
+{
+  "id": 2684,
+  "name": "ITALIAN CHOPPERS",
+  "slug": "italian-choppers",
+  "logo": "logos/italian-choppers.svg",
+  "models": [
+    {
+      "id": 6590,
+      "name": "Italian Choppers",
+      "slug": "italian-choppers"
+    }
+  ]
+}

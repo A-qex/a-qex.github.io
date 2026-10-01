@@ -1,0 +1,13 @@
+{
+  "id": 2112,
+  "name": "LOCATION WATER SYSTEMS",
+  "slug": "location-water-systems",
+  "logo": "logos/location-water-systems.svg",
+  "models": [
+    {
+      "id": 5877,
+      "name": "Location Water Systems",
+      "slug": "location-water-systems"
+    }
+  ]
+}

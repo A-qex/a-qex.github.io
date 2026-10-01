@@ -1,0 +1,13 @@
+{
+  "id": 2860,
+  "name": "GRABILL RV MANUFACTURING",
+  "slug": "grabill-rv-manufacturing",
+  "logo": "logos/grabill-rv-manufacturing.svg",
+  "models": [
+    {
+      "id": 6804,
+      "name": "Grabill RV Manufacturing",
+      "slug": "grabill-rv-manufacturing"
+    }
+  ]
+}

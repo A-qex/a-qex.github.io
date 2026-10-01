@@ -1,0 +1,13 @@
+{
+  "id": 1816,
+  "name": "GEMCO PARK HOMES",
+  "slug": "gemco-park-homes",
+  "logo": "logos/gemco-park-homes.svg",
+  "models": [
+    {
+      "id": 5300,
+      "name": "Enclosed Trailer",
+      "slug": "enclosed-trailer"
+    }
+  ]
+}

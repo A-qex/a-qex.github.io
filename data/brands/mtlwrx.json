@@ -1,0 +1,13 @@
+{
+  "id": 2918,
+  "name": "MTLWRX",
+  "slug": "mtlwrx",
+  "logo": "logos/mtlwrx.svg",
+  "models": [
+    {
+      "id": 6871,
+      "name": "MtlWrx",
+      "slug": "mtlwrx"
+    }
+  ]
+}

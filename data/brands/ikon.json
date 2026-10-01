@@ -1,0 +1,23 @@
+{
+  "id": 13381,
+  "name": "IKON",
+  "slug": "ikon",
+  "logo": "logos/ikon.svg",
+  "models": [
+    {
+      "id": 29575,
+      "name": "IKONIQ",
+      "slug": "ikoniq"
+    },
+    {
+      "id": 30578,
+      "name": "Alummikon Trailers",
+      "slug": "alummikon-trailers"
+    },
+    {
+      "id": 35445,
+      "name": "Ikon",
+      "slug": "ikon"
+    }
+  ]
+}

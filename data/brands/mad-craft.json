@@ -1,0 +1,13 @@
+{
+  "id": 12865,
+  "name": "MAD CRAFT",
+  "slug": "mad-craft",
+  "logo": "logos/mad-craft.svg",
+  "models": [
+    {
+      "id": 33823,
+      "name": "MAD Craft",
+      "slug": "mad-craft"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": 3859,
+  "name": "MOTOR COACH INDUSTRIES",
+  "slug": "motor-coach-industries",
+  "logo": "logos/motor-coach-industries.svg",
+  "models": [
+    {
+      "id": 8404,
+      "name": "MC-9 Intercity",
+      "slug": "mc-9-intercity"
+    },
+    {
+      "id": 8406,
+      "name": "Transit",
+      "slug": "transit"
+    },
+    {
+      "id": 8407,
+      "name": "96A3 Intercity",
+      "slug": "96a3-intercity"
+    },
+    {
+      "id": 8408,
+      "name": "102AW3",
+      "slug": "102aw3"
+    },
+    {
+      "id": 8409,
+      "name": "102A3 Intercity",
+      "slug": "102a3-intercity"
+    },
+    {
+      "id": 8412,
+      "name": "102C3 Intercity",
+      "slug": "102c3-intercity"
+    },
+    {
+      "id": 8413,
+      "name": "96B3 Intercity",
+      "slug": "96b3-intercity"
+    },
+    {
+      "id": 8416,
+      "name": "102B3 Intercity",
+      "slug": "102b3-intercity"
+    },
+    {
+      "id": 8417,
+      "name": "102BP3 Intercity",
+      "slug": "102bp3-intercity"
+    },
+    {
+      "id": 8418,
+      "name": "102DL3 Intercity/D4500",
+      "slug": "102dl3-intercity-d4500"
+    },
+    {
+      "id": 8419,
+      "name": "MC-12 Intercity",
+      "slug": "mc-12-intercity"
+    },
+    {
+      "id": 8420,
+      "name": "102D3 Intercity/D4000",
+      "slug": "102d3-intercity-d4000"
+    },
+    {
+      "id": 8421,
+      "name": "102EL3 Intercity/E4500",
+      "slug": "102el3-intercity-e4500"
+    },
+    {
+      "id": 8422,
+      "name": "102E3 Intercity/E4000",
+      "slug": "102e3-intercity-e4000"
+    },
+    {
+      "id": 8423,
+      "name": "102GL3 Intercity/G4500",
+      "slug": "102gl3-intercity-g4500"
+    },
+    {
+      "id": 8424,
+      "name": "F Shell 35/F3500",
+      "slug": "f-shell-35-f3500"
+    },
+    {
+      "id": 8425,
+      "name": "F Shell 41/F4100",
+      "slug": "f-shell-41-f4100"
+    },
+    {
+      "id": 8426,
+      "name": "102D3 ISTV/D4000 ISTV",
+      "slug": "102d3-istv-d4000-istv"
+    },
+    {
+      "id": 8427,
+      "name": "J4500",
+      "slug": "j4500"
+    },
+    {
+      "id": 8428,
+      "name": "D4000 96\"",
+      "slug": "d4000-96"
+    },
+    {
+      "id": 8430,
+      "name": "102G3 Intercity/G4100",
+      "slug": "102g3-intercity-g4100"
+    },
+    {
+      "id": 13035,
+      "name": "102d3 ISTV",
+      "slug": "102d3-istv"
+    },
+    {
+      "id": 13036,
+      "name": "102A2",
+      "slug": "102a2"
+    },
+    {
+      "id": 13037,
+      "name": "96A2",
+      "slug": "96a2"
+    },
+    {
+      "id": 13583,
+      "name": "D4505",
+      "slug": "d4505"
+    },
+    {
+      "id": 13584,
+      "name": "D4005",
+      "slug": "d4005"
+    },
+    {
+      "id": 13585,
+      "name": "CRT 4000",
+      "slug": "crt-4000"
+    },
+    {
+      "id": 13586,
+      "name": "CRT 4500",
+      "slug": "crt-4500"
+    },
+    {
+      "id": 14012,
+      "name": "102A3",
+      "slug": "102a3"
+    },
+    {
+      "id": 23872,
+      "name": "40' 102\" Transit",
+      "slug": "40-102-transit"
+    },
+    {
+      "id": 23873,
+      "name": "96AP3 Intercity",
+      "slug": "96ap3-intercity"
+    },
+    {
+      "id": 25321,
+      "name": "D45 CRT LE",
+      "slug": "d45-crt-le"
+    },
+    {
+      "id": 25322,
+      "name": "D45 CRT",
+      "slug": "d45-crt"
+    },
+    {
+      "id": 25323,
+      "name": "D45 CRTe LE",
+      "slug": "d45-crte-le"
+    },
+    {
+      "id": 25324,
+      "name": "D45 CRT LR",
+      "slug": "d45-crt-lr"
+    },
+    {
+      "id": 25325,
+      "name": "D4020 ISTV",
+      "slug": "d4020-istv"
+    },
+    {
+      "id": 25326,
+      "name": "J4500e",
+      "slug": "j4500e"
+    },
+    {
+      "id": 25327,
+      "name": "J3500",
+      "slug": "j3500"
+    },
+    {
+      "id": 25328,
+      "name": "D4520",
+      "slug": "d4520"
+    },
+    {
+      "id": 25329,
+      "name": "D4020",
+      "slug": "d4020"
+    },
+    {
+      "id": 28311,
+      "name": "Battery Electric",
+      "slug": "battery-electric"
+    },
+    {
+      "id": 28312,
+      "name": "Compressed Natural Gas",
+      "slug": "compressed-natural-gas"
+    },
+    {
+      "id": 28313,
+      "name": "Diesel",
+      "slug": "diesel"
+    },
+    {
+      "id": 28314,
+      "name": "Diesel / Electric Hybrid",
+      "slug": "diesel-electric-hybrid"
+    },
+    {
+      "id": 34036,
+      "name": "D40 CRT",
+      "slug": "d40-crt"
+    },
+    {
+      "id": 34037,
+      "name": "D40 CRT LE",
+      "slug": "d40-crt-le"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9942,
+  "name": "HAY TOTER",
+  "slug": "hay-toter",
+  "logo": "logos/hay-toter.svg",
+  "models": [
+    {
+      "id": 25661,
+      "name": "Hay Toter",
+      "slug": "hay-toter"
+    }
+  ]
+}

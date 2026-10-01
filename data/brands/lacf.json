@@ -1,0 +1,13 @@
+{
+  "id": 6436,
+  "name": "LACF",
+  "slug": "lacf",
+  "logo": "logos/lacf.svg",
+  "models": [
+    {
+      "id": 17695,
+      "name": "MH Motorcycle",
+      "slug": "mh-motorcycle"
+    }
+  ]
+}

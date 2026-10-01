@@ -1,0 +1,23 @@
+{
+  "id": 14128,
+  "name": "MYTIKAS",
+  "slug": "mytikas",
+  "logo": "logos/mytikas.svg",
+  "models": [
+    {
+      "id": 38061,
+      "name": "Model B",
+      "slug": "model-b"
+    },
+    {
+      "id": 38062,
+      "name": "Model C",
+      "slug": "model-c"
+    },
+    {
+      "id": 38063,
+      "name": "Model D",
+      "slug": "model-d"
+    }
+  ]
+}

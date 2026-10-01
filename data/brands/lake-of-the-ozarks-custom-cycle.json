@@ -1,0 +1,13 @@
+{
+  "id": 8455,
+  "name": "LAKE OF THE OZARKS CUSTOM CYCLE",
+  "slug": "lake-of-the-ozarks-custom-cycle",
+  "logo": "logos/lake-of-the-ozarks-custom-cycle.svg",
+  "models": [
+    {
+      "id": 22388,
+      "name": "Lake of the Ozarks Custom Cycle",
+      "slug": "lake-of-the-ozarks-custom-cycle"
+    }
+  ]
+}

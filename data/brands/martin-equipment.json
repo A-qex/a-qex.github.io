@@ -1,0 +1,13 @@
+{
+  "id": 8475,
+  "name": "MARTIN EQUIPMENT",
+  "slug": "martin-equipment",
+  "logo": "logos/martin-equipment.svg",
+  "models": [
+    {
+      "id": 22408,
+      "name": "Martin Equipment",
+      "slug": "martin-equipment"
+    }
+  ]
+}

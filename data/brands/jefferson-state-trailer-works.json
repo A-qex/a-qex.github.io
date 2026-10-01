@@ -1,0 +1,13 @@
+{
+  "id": 2766,
+  "name": "JEFFERSON STATE TRAILER WORKS",
+  "slug": "jefferson-state-trailer-works",
+  "logo": "logos/jefferson-state-trailer-works.svg",
+  "models": [
+    {
+      "id": 6693,
+      "name": "Jefferson State Trailer Works",
+      "slug": "jefferson-state-trailer-works"
+    }
+  ]
+}

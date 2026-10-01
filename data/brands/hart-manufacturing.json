@@ -1,0 +1,13 @@
+{
+  "id": 5330,
+  "name": "HART MANUFACTURING",
+  "slug": "hart-manufacturing",
+  "logo": "logos/hart-manufacturing.svg",
+  "models": [
+    {
+      "id": 13635,
+      "name": "Hart Manufacturing",
+      "slug": "hart-manufacturing"
+    }
+  ]
+}

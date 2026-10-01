@@ -1,0 +1,13 @@
+{
+  "id": 10704,
+  "name": "KEMCO",
+  "slug": "kemco",
+  "logo": "logos/kemco.svg",
+  "models": [
+    {
+      "id": 28140,
+      "name": "Kemco",
+      "slug": "kemco"
+    }
+  ]
+}

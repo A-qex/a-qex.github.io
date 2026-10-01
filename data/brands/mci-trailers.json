@@ -1,0 +1,13 @@
+{
+  "id": 11524,
+  "name": "MCI TRAILERS",
+  "slug": "mci-trailers",
+  "logo": "logos/mci-trailers.svg",
+  "models": [
+    {
+      "id": 29781,
+      "name": "MCI Trailers",
+      "slug": "mci-trailers"
+    }
+  ]
+}

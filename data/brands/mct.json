@@ -1,0 +1,18 @@
+{
+  "id": 4956,
+  "name": "MCT",
+  "slug": "mct",
+  "logo": "logos/mct.svg",
+  "models": [
+    {
+      "id": 12091,
+      "name": "MCT",
+      "slug": "mct"
+    },
+    {
+      "id": 18065,
+      "name": "MCT INDUSTRIES, INC.",
+      "slug": "mct-industries-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2643,
+  "name": "MYCO TRAILERS",
+  "slug": "myco-trailers",
+  "logo": "logos/myco-trailers.svg",
+  "models": [
+    {
+      "id": 6489,
+      "name": "MYCO Trailers",
+      "slug": "myco-trailers"
+    }
+  ]
+}

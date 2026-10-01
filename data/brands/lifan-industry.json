@@ -1,0 +1,33 @@
+{
+  "id": 1950,
+  "name": "LIFAN INDUSTRY",
+  "slug": "lifan-industry",
+  "logo": "logos/lifan-industry.svg",
+  "models": [
+    {
+      "id": 5483,
+      "name": "LIFAN INDUSTRY",
+      "slug": "lifan-industry"
+    },
+    {
+      "id": 17248,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 17249,
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "id": 17250,
+      "name": "Enduro",
+      "slug": "enduro"
+    },
+    {
+      "id": 21541,
+      "name": "ATV",
+      "slug": "atv"
+    }
+  ]
+}

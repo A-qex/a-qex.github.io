@@ -1,0 +1,13 @@
+{
+  "id": 928,
+  "name": "FABRICACION Y COMERCIALIZACION PENA",
+  "slug": "fabricacion-y-comercializacion-pena",
+  "logo": "logos/fabricacion-y-comercializacion-pena.svg",
+  "models": [
+    {
+      "id": 4092,
+      "name": "Fabricacion y Comercializacion Pena",
+      "slug": "fabricacion-y-comercializacion-pena"
+    }
+  ]
+}

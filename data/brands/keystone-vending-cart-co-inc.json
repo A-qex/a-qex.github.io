@@ -1,0 +1,13 @@
+{
+  "id": 8598,
+  "name": "KEYSTONE VENDING CART CO, INC",
+  "slug": "keystone-vending-cart-co-inc",
+  "logo": "logos/keystone-vending-cart-co-inc.svg",
+  "models": [
+    {
+      "id": 22601,
+      "name": "Keystone Vending Cart Co, Inc",
+      "slug": "keystone-vending-cart-co-inc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13421,
+  "name": "JK TRAILER PLUS",
+  "slug": "jk-trailer-plus",
+  "logo": "logos/jk-trailer-plus.svg",
+  "models": [
+    {
+      "id": 35560,
+      "name": "JK Trailer Plus",
+      "slug": "jk-trailer-plus"
+    }
+  ]
+}

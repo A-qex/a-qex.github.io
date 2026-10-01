@@ -1,0 +1,13 @@
+{
+  "id": 2616,
+  "name": "M&R SPECIALITY TRAILERS AND TRUCKS",
+  "slug": "m-r-speciality-trailers-and-trucks",
+  "logo": "logos/m-r-speciality-trailers-and-trucks.svg",
+  "models": [
+    {
+      "id": 6452,
+      "name": "M&R Speciality Trailers and Trucks",
+      "slug": "m-r-speciality-trailers-and-trucks"
+    }
+  ]
+}

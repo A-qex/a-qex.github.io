@@ -1,0 +1,13 @@
+{
+  "id": 2488,
+  "name": "HIGHLAND RIDGE",
+  "slug": "highland-ridge",
+  "logo": "logos/highland-ridge.svg",
+  "models": [
+    {
+      "id": 29042,
+      "name": "Highland Ridge",
+      "slug": "highland-ridge"
+    }
+  ]
+}

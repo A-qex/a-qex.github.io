@@ -1,0 +1,13 @@
+{
+  "id": 12703,
+  "name": "MDSC SYSTEMS",
+  "slug": "mdsc-systems",
+  "logo": "logos/mdsc-systems.svg",
+  "models": [
+    {
+      "id": 33275,
+      "name": "MDSC Systems",
+      "slug": "mdsc-systems"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 10070,
+  "name": "HTC",
+  "slug": "htc",
+  "logo": "logos/htc.svg",
+  "models": [
+    {
+      "id": 26021,
+      "name": "HTC",
+      "slug": "htc"
+    },
+    {
+      "id": 32411,
+      "name": "HTC GROUP LIMITED",
+      "slug": "htc-group-limited"
+    },
+    {
+      "id": 36900,
+      "name": "HTC Trailers",
+      "slug": "htc-trailers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12151,
+  "name": "LEGION ELECTRIC VEHICLES",
+  "slug": "legion-electric-vehicles",
+  "logo": "logos/legion-electric-vehicles.svg",
+  "models": [
+    {
+      "id": 31566,
+      "name": "M1",
+      "slug": "m1"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 5712,
+  "name": "GRIGSBY",
+  "slug": "grigsby",
+  "logo": "logos/grigsby.svg",
+  "models": [
+    {
+      "id": 14932,
+      "name": "Grigsby Trailer",
+      "slug": "grigsby-trailer"
+    }
+  ]
+}

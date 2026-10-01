@@ -1,0 +1,88 @@
+{
+  "id": 1998,
+  "name": "JZ RIDERS",
+  "slug": "jz-riders",
+  "logo": "logos/jz-riders.svg",
+  "models": [
+    {
+      "id": 11256,
+      "name": "RC Components",
+      "slug": "rc-components"
+    },
+    {
+      "id": 11257,
+      "name": "War Eagle",
+      "slug": "war-eagle"
+    },
+    {
+      "id": 11258,
+      "name": "Santee",
+      "slug": "santee"
+    },
+    {
+      "id": 11259,
+      "name": "National",
+      "slug": "national"
+    },
+    {
+      "id": 11260,
+      "name": "Rolling Thunder",
+      "slug": "rolling-thunder"
+    },
+    {
+      "id": 11261,
+      "name": "Paughco",
+      "slug": "paughco"
+    },
+    {
+      "id": 11262,
+      "name": "Pro One",
+      "slug": "pro-one"
+    },
+    {
+      "id": 11263,
+      "name": "Wildcat Engineering",
+      "slug": "wildcat-engineering"
+    },
+    {
+      "id": 11264,
+      "name": "Craft Tech",
+      "slug": "craft-tech"
+    },
+    {
+      "id": 11265,
+      "name": "Frame Works",
+      "slug": "frame-works"
+    },
+    {
+      "id": 11266,
+      "name": "Ultima",
+      "slug": "ultima"
+    },
+    {
+      "id": 11267,
+      "name": "Deviant Design",
+      "slug": "deviant-design"
+    },
+    {
+      "id": 11268,
+      "name": "Ultra Custom Coach",
+      "slug": "ultra-custom-coach"
+    },
+    {
+      "id": 11269,
+      "name": "Pro Street",
+      "slug": "pro-street"
+    },
+    {
+      "id": 11270,
+      "name": "Brighton",
+      "slug": "brighton"
+    },
+    {
+      "id": 11271,
+      "name": "Convington Cycle City",
+      "slug": "convington-cycle-city"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9872,
+  "name": "HEAVY EQUIPMENT & ATTACHMENT",
+  "slug": "heavy-equipment-attachment",
+  "logo": "logos/heavy-equipment-attachment.svg",
+  "models": [
+    {
+      "id": 25398,
+      "name": "Heavy Equipment & Attachment",
+      "slug": "heavy-equipment-attachment"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7969,
+  "name": "MARK WILLIAMS WELDING",
+  "slug": "mark-williams-welding",
+  "logo": "logos/mark-williams-welding.svg",
+  "models": [
+    {
+      "id": 21308,
+      "name": "Log Trailer",
+      "slug": "log-trailer"
+    }
+  ]
+}

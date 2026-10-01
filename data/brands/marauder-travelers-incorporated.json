@@ -1,0 +1,13 @@
+{
+  "id": 5538,
+  "name": "MARAUDER TRAVELERS INCORPORATED",
+  "slug": "marauder-travelers-incorporated",
+  "logo": "logos/marauder-travelers-incorporated.svg",
+  "models": [
+    {
+      "id": 14308,
+      "name": "Marauder Travelers Incorporated",
+      "slug": "marauder-travelers-incorporated"
+    }
+  ]
+}

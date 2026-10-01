@@ -1,0 +1,13 @@
+{
+  "id": 9062,
+  "name": "MOZAIC",
+  "slug": "mozaic",
+  "logo": "logos/mozaic.svg",
+  "models": [
+    {
+      "id": 23291,
+      "name": "Mozaic",
+      "slug": "mozaic"
+    }
+  ]
+}

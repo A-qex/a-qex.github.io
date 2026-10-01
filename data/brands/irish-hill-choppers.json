@@ -1,0 +1,13 @@
+{
+  "id": 4043,
+  "name": "IRISH HILL CHOPPERS",
+  "slug": "irish-hill-choppers",
+  "logo": "logos/irish-hill-choppers.svg",
+  "models": [
+    {
+      "id": 8707,
+      "name": "Irish Hill Choppers",
+      "slug": "irish-hill-choppers"
+    }
+  ]
+}

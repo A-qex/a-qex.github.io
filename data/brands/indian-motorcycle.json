@@ -1,0 +1,393 @@
+{
+  "id": 1768,
+  "name": "INDIAN MOTORCYCLE",
+  "slug": "indian-motorcycle",
+  "logo": "logos/indian-motorcycle.svg",
+  "models": [
+    {
+      "id": 6049,
+      "name": "Chief",
+      "slug": "chief"
+    },
+    {
+      "id": 11912,
+      "name": "Chief Classic",
+      "slug": "chief-classic"
+    },
+    {
+      "id": 11914,
+      "name": "Chief Dark Horse",
+      "slug": "chief-dark-horse"
+    },
+    {
+      "id": 11915,
+      "name": "Chief Vintage",
+      "slug": "chief-vintage"
+    },
+    {
+      "id": 11916,
+      "name": "Springfield",
+      "slug": "springfield"
+    },
+    {
+      "id": 11917,
+      "name": "Chieftain Dark Horse",
+      "slug": "chieftain-dark-horse"
+    },
+    {
+      "id": 11918,
+      "name": "Chieftan",
+      "slug": "chieftan"
+    },
+    {
+      "id": 11919,
+      "name": "Chief Roadmaster",
+      "slug": "chief-roadmaster"
+    },
+    {
+      "id": 11920,
+      "name": "Scout ABS",
+      "slug": "scout-abs"
+    },
+    {
+      "id": 11922,
+      "name": "Scout",
+      "slug": "scout"
+    },
+    {
+      "id": 11923,
+      "name": "Scout Sixty ABS",
+      "slug": "scout-sixty-abs"
+    },
+    {
+      "id": 11924,
+      "name": "Scout Sixty",
+      "slug": "scout-sixty"
+    },
+    {
+      "id": 13730,
+      "name": "Chief Deluxe",
+      "slug": "chief-deluxe"
+    },
+    {
+      "id": 14785,
+      "name": "Roadmaster",
+      "slug": "roadmaster"
+    },
+    {
+      "id": 14786,
+      "name": "Chieftain Limited",
+      "slug": "chieftain-limited"
+    },
+    {
+      "id": 14787,
+      "name": "Chieftain Elite/Jack Daniel's Limited Edition Indian Chieftain",
+      "slug": "chieftain-elite-jack-daniel-s-limited-edition-indian-chieftain"
+    },
+    {
+      "id": 18948,
+      "name": "Springfield Dark Horse",
+      "slug": "springfield-dark-horse"
+    },
+    {
+      "id": 18952,
+      "name": "Chieftain Classic",
+      "slug": "chieftain-classic"
+    },
+    {
+      "id": 18954,
+      "name": "Roadmaster Elite",
+      "slug": "roadmaster-elite"
+    },
+    {
+      "id": 18955,
+      "name": "Scout Bobber ABS",
+      "slug": "scout-bobber-abs"
+    },
+    {
+      "id": 18956,
+      "name": "Scout Bobber",
+      "slug": "scout-bobber"
+    },
+    {
+      "id": 20967,
+      "name": "Chief Special Edition",
+      "slug": "chief-special-edition"
+    },
+    {
+      "id": 20968,
+      "name": "Chief T3 Special Edition",
+      "slug": "chief-t3-special-edition"
+    },
+    {
+      "id": 20969,
+      "name": "Scout Special Edition",
+      "slug": "scout-special-edition"
+    },
+    {
+      "id": 20970,
+      "name": "Scout Standard/Deluxe/Springfield",
+      "slug": "scout-standard-deluxe-springfield"
+    },
+    {
+      "id": 20971,
+      "name": "Scout Centennial",
+      "slug": "scout-centennial"
+    },
+    {
+      "id": 20972,
+      "name": "Spirit Standard/Deluxe/Raodmaster/Springfield",
+      "slug": "spirit-standard-deluxe-raodmaster-springfield"
+    },
+    {
+      "id": 20973,
+      "name": "Spirit Special Edition",
+      "slug": "spirit-special-edition"
+    },
+    {
+      "id": 20974,
+      "name": "Chief Standard/Springfield",
+      "slug": "chief-standard-springfield"
+    },
+    {
+      "id": 20975,
+      "name": "Chief Centennial",
+      "slug": "chief-centennial"
+    },
+    {
+      "id": 21621,
+      "name": "Centennial Chief",
+      "slug": "centennial-chief"
+    },
+    {
+      "id": 21622,
+      "name": "Centennial Scout",
+      "slug": "centennial-scout"
+    },
+    {
+      "id": 21623,
+      "name": "Scout Rigid",
+      "slug": "scout-rigid"
+    },
+    {
+      "id": 21625,
+      "name": "Sport Chief",
+      "slug": "sport-chief"
+    },
+    {
+      "id": 22796,
+      "name": "Chieftain Elite",
+      "slug": "chieftain-elite"
+    },
+    {
+      "id": 24325,
+      "name": "Jack Daniel's Limited Edition Scout Bobber",
+      "slug": "jack-daniel-s-limited-edition-scout-bobber"
+    },
+    {
+      "id": 25925,
+      "name": "FTR 1200",
+      "slug": "ftr-1200"
+    },
+    {
+      "id": 25926,
+      "name": "FTR 1200 S",
+      "slug": "ftr-1200-s"
+    },
+    {
+      "id": 25927,
+      "name": "FTR 1200 S Race Replica",
+      "slug": "ftr-1200-s-race-replica"
+    },
+    {
+      "id": 26252,
+      "name": "Roadmaster Dark Horse",
+      "slug": "roadmaster-dark-horse"
+    },
+    {
+      "id": 27369,
+      "name": "Scout Bobber Sixty ABS",
+      "slug": "scout-bobber-sixty-abs"
+    },
+    {
+      "id": 27370,
+      "name": "Scout Bobber Sixty",
+      "slug": "scout-bobber-sixty"
+    },
+    {
+      "id": 27371,
+      "name": "FTR 1200 Rally",
+      "slug": "ftr-1200-rally"
+    },
+    {
+      "id": 27654,
+      "name": "Challenger",
+      "slug": "challenger"
+    },
+    {
+      "id": 28454,
+      "name": "Super Chief",
+      "slug": "super-chief"
+    },
+    {
+      "id": 28455,
+      "name": "Chief Bobber",
+      "slug": "chief-bobber"
+    },
+    {
+      "id": 28456,
+      "name": "FTR",
+      "slug": "ftr"
+    },
+    {
+      "id": 29297,
+      "name": "Vintage",
+      "slug": "vintage"
+    },
+    {
+      "id": 29557,
+      "name": "Scout Rogue",
+      "slug": "scout-rogue"
+    },
+    {
+      "id": 29558,
+      "name": "Scout Rogue Sixty",
+      "slug": "scout-rogue-sixty"
+    },
+    {
+      "id": 29559,
+      "name": "Scout Bobber Twenty",
+      "slug": "scout-bobber-twenty"
+    },
+    {
+      "id": 29586,
+      "name": "Pursuit",
+      "slug": "pursuit"
+    },
+    {
+      "id": 29625,
+      "name": "Vintage Dark Horse",
+      "slug": "vintage-dark-horse"
+    },
+    {
+      "id": 29626,
+      "name": "Roadmaster Limited",
+      "slug": "roadmaster-limited"
+    },
+    {
+      "id": 29627,
+      "name": "Jack Daniel's Limited Edition Roadmaster",
+      "slug": "jack-daniel-s-limited-edition-roadmaster"
+    },
+    {
+      "id": 29628,
+      "name": "Indian Challenger Dark Horse",
+      "slug": "indian-challenger-dark-horse"
+    },
+    {
+      "id": 29629,
+      "name": "Indian Challenger Limited",
+      "slug": "indian-challenger-limited"
+    },
+    {
+      "id": 29631,
+      "name": "Scout Bobber Twenty ABS",
+      "slug": "scout-bobber-twenty-abs"
+    },
+    {
+      "id": 30790,
+      "name": "Indian Challenger Elite",
+      "slug": "indian-challenger-elite"
+    },
+    {
+      "id": 30791,
+      "name": "Indian Pursuit Dark Horse",
+      "slug": "indian-pursuit-dark-horse"
+    },
+    {
+      "id": 30793,
+      "name": "Indian Pursuit Limited",
+      "slug": "indian-pursuit-limited"
+    },
+    {
+      "id": 30795,
+      "name": "Scout Rogue Sixty ABS",
+      "slug": "scout-rogue-sixty-abs"
+    },
+    {
+      "id": 31085,
+      "name": "Chief Bobber Dark Horse",
+      "slug": "chief-bobber-dark-horse"
+    },
+    {
+      "id": 31544,
+      "name": "FTR Z",
+      "slug": "ftr-z"
+    },
+    {
+      "id": 31652,
+      "name": "Jack Daniel's Limited Edition Chief Bobber Dark Horse",
+      "slug": "jack-daniel-s-limited-edition-chief-bobber-dark-horse"
+    },
+    {
+      "id": 32653,
+      "name": "Chieftain",
+      "slug": "chieftain"
+    },
+    {
+      "id": 32654,
+      "name": "Super Chief Limited",
+      "slug": "super-chief-limited"
+    },
+    {
+      "id": 33741,
+      "name": "FTR x RSD Super Hooligan",
+      "slug": "ftr-x-rsd-super-hooligan"
+    },
+    {
+      "id": 33942,
+      "name": "Scout Classic",
+      "slug": "scout-classic"
+    },
+    {
+      "id": 33943,
+      "name": "Sport Scout",
+      "slug": "sport-scout"
+    },
+    {
+      "id": 33944,
+      "name": "101 Scout",
+      "slug": "101-scout"
+    },
+    {
+      "id": 33945,
+      "name": "Super Scout",
+      "slug": "super-scout"
+    },
+    {
+      "id": 35241,
+      "name": "Scout Sixty Bobber",
+      "slug": "scout-sixty-bobber"
+    },
+    {
+      "id": 35242,
+      "name": "Sport Scout Sixty",
+      "slug": "sport-scout-sixty"
+    },
+    {
+      "id": 35243,
+      "name": "Scout Sixty Classic",
+      "slug": "scout-sixty-classic"
+    },
+    {
+      "id": 36470,
+      "name": "Chieftain PowerPlus",
+      "slug": "chieftain-powerplus"
+    },
+    {
+      "id": 36471,
+      "name": "Roadmaster PowerPlus",
+      "slug": "roadmaster-powerplus"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 11643,
+  "name": "KINGDOM",
+  "slug": "kingdom",
+  "logo": "logos/kingdom.svg",
+  "models": [
+    {
+      "id": 5861,
+      "name": "Kingdom Customs Motorcycle Company LLC",
+      "slug": "kingdom-customs-motorcycle-company-llc"
+    },
+    {
+      "id": 30158,
+      "name": "Kingdom",
+      "slug": "kingdom"
+    }
+  ]
+}

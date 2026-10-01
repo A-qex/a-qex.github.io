@@ -1,0 +1,13 @@
+{
+  "id": 6764,
+  "name": "IDEAL CUSTOMS",
+  "slug": "ideal-customs",
+  "logo": "logos/ideal-customs.svg",
+  "models": [
+    {
+      "id": 18185,
+      "name": "Ideal Customs",
+      "slug": "ideal-customs"
+    }
+  ]
+}

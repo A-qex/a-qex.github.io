@@ -1,0 +1,13 @@
+{
+  "id": 13460,
+  "name": "MPG",
+  "slug": "mpg",
+  "logo": "logos/mpg.svg",
+  "models": [
+    {
+      "id": 35740,
+      "name": "MPG",
+      "slug": "mpg"
+    }
+  ]
+}

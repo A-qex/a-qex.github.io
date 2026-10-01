@@ -1,0 +1,13 @@
+{
+  "id": 5395,
+  "name": "FABCO",
+  "slug": "fabco",
+  "logo": "logos/fabco.svg",
+  "models": [
+    {
+      "id": 13930,
+      "name": "Fabco Trailer",
+      "slug": "fabco-trailer"
+    }
+  ]
+}

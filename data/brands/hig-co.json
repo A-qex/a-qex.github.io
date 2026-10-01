@@ -1,0 +1,13 @@
+{
+  "id": 11123,
+  "name": "HIG - CO",
+  "slug": "hig-co",
+  "logo": "logos/hig-co.svg",
+  "models": [
+    {
+      "id": 28996,
+      "name": "HIG - CO",
+      "slug": "hig-co"
+    }
+  ]
+}

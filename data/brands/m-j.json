@@ -1,0 +1,18 @@
+{
+  "id": 12142,
+  "name": "M & J",
+  "slug": "m-j",
+  "logo": "logos/m-j.svg",
+  "models": [
+    {
+      "id": 14522,
+      "name": "M & J Trailers Unlimited Inc",
+      "slug": "m-j-trailers-unlimited-inc"
+    },
+    {
+      "id": 31555,
+      "name": "M & J",
+      "slug": "m-j"
+    }
+  ]
+}

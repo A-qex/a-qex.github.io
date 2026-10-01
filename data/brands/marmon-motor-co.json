@@ -1,0 +1,13 @@
+{
+  "id": 5056,
+  "name": "MARMON MOTOR CO",
+  "slug": "marmon-motor-co",
+  "logo": "logos/marmon-motor-co.svg",
+  "models": [
+    {
+      "id": 12443,
+      "name": "Marmon Motor Co",
+      "slug": "marmon-motor-co"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7655,
+  "name": "MAGNOLIA CARGO,INC",
+  "slug": "magnolia-cargo-inc",
+  "logo": "logos/magnolia-cargo-inc.svg",
+  "models": [
+    {
+      "id": 20620,
+      "name": "Magnolia Cargo,Inc Trailer",
+      "slug": "magnolia-cargo-inc-trailer"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 12764,
+  "name": "INFINITY",
+  "slug": "infinity",
+  "logo": "logos/infinity.svg",
+  "models": [
+    {
+      "id": 18006,
+      "name": "INFINITY TRAILER SALES",
+      "slug": "infinity-trailer-sales"
+    },
+    {
+      "id": 24964,
+      "name": "Infinity Trailers of Florida",
+      "slug": "infinity-trailers-of-florida"
+    },
+    {
+      "id": 29308,
+      "name": "INFINITY TRAILERS LLC",
+      "slug": "infinity-trailers-llc"
+    },
+    {
+      "id": 33605,
+      "name": "Infinity",
+      "slug": "infinity"
+    },
+    {
+      "id": 36576,
+      "name": "Infinity Trailers",
+      "slug": "infinity-trailers"
+    }
+  ]
+}

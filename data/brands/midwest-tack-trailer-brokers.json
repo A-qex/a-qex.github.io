@@ -1,0 +1,13 @@
+{
+  "id": 6320,
+  "name": "MIDWEST TACK & TRAILER BROKERS",
+  "slug": "midwest-tack-trailer-brokers",
+  "logo": "logos/midwest-tack-trailer-brokers.svg",
+  "models": [
+    {
+      "id": 17538,
+      "name": "Midwest Tack & Trailer Brokers",
+      "slug": "midwest-tack-trailer-brokers"
+    }
+  ]
+}

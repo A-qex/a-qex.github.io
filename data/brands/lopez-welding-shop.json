@@ -1,0 +1,13 @@
+{
+  "id": 7507,
+  "name": "LOPEZ WELDING SHOP",
+  "slug": "lopez-welding-shop",
+  "logo": "logos/lopez-welding-shop.svg",
+  "models": [
+    {
+      "id": 20372,
+      "name": "Lopez Welding Shop",
+      "slug": "lopez-welding-shop"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 4167,
+  "name": "HOWE BROTHERS",
+  "slug": "howe-brothers",
+  "logo": "logos/howe-brothers.svg",
+  "models": [
+    {
+      "id": 8926,
+      "name": "Howe Brothers",
+      "slug": "howe-brothers"
+    }
+  ]
+}

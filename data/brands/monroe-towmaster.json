@@ -1,0 +1,13 @@
+{
+  "id": 6972,
+  "name": "MONROE TOWMASTER",
+  "slug": "monroe-towmaster",
+  "logo": "logos/monroe-towmaster.svg",
+  "models": [
+    {
+      "id": 18543,
+      "name": "Monroe Towmaster",
+      "slug": "monroe-towmaster"
+    }
+  ]
+}

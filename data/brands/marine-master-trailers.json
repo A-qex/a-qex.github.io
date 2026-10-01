@@ -1,0 +1,13 @@
+{
+  "id": 8421,
+  "name": "MARINE MASTER TRAILERS",
+  "slug": "marine-master-trailers",
+  "logo": "logos/marine-master-trailers.svg",
+  "models": [
+    {
+      "id": 22342,
+      "name": "Marine Master Trailers",
+      "slug": "marine-master-trailers"
+    }
+  ]
+}

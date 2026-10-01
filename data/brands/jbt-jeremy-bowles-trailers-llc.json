@@ -1,0 +1,13 @@
+{
+  "id": 12440,
+  "name": "JBT (JEREMY BOWLES TRAILERS LLC)",
+  "slug": "jbt-jeremy-bowles-trailers-llc",
+  "logo": "logos/jbt-jeremy-bowles-trailers-llc.svg",
+  "models": [
+    {
+      "id": 32399,
+      "name": "JBT",
+      "slug": "jbt"
+    }
+  ]
+}

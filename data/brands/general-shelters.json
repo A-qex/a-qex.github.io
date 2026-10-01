@@ -1,0 +1,18 @@
+{
+  "id": 6120,
+  "name": "GENERAL SHELTERS",
+  "slug": "general-shelters",
+  "logo": "logos/general-shelters.svg",
+  "models": [
+    {
+      "id": 16235,
+      "name": "General Shelters",
+      "slug": "general-shelters"
+    },
+    {
+      "id": 21835,
+      "name": "General Shelters of Kenedy, TX Ltd",
+      "slug": "general-shelters-of-kenedy-tx-ltd"
+    }
+  ]
+}

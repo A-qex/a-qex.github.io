@@ -1,0 +1,13 @@
+{
+  "id": 13969,
+  "name": "GILROY FOOD TRUCKS",
+  "slug": "gilroy-food-trucks",
+  "logo": "logos/gilroy-food-trucks.svg",
+  "models": [
+    {
+      "id": 37410,
+      "name": "Gilroy Food Trucks",
+      "slug": "gilroy-food-trucks"
+    }
+  ]
+}

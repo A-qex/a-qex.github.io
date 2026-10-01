@@ -1,0 +1,13 @@
+{
+  "id": 14035,
+  "name": "JTLIVING",
+  "slug": "jtliving",
+  "logo": "logos/jtliving.svg",
+  "models": [
+    {
+      "id": 37651,
+      "name": "JTLiving",
+      "slug": "jtliving"
+    }
+  ]
+}

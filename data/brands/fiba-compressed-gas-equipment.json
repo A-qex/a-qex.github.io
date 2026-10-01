@@ -1,0 +1,13 @@
+{
+  "id": 5059,
+  "name": "FIBA COMPRESSED GAS EQUIPMENT",
+  "slug": "fiba-compressed-gas-equipment",
+  "logo": "logos/fiba-compressed-gas-equipment.svg",
+  "models": [
+    {
+      "id": 12445,
+      "name": "Fiba Compressed Gas Equipment",
+      "slug": "fiba-compressed-gas-equipment"
+    }
+  ]
+}

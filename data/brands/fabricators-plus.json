@@ -1,0 +1,13 @@
+{
+  "id": 952,
+  "name": "FABRICATORS PLUS",
+  "slug": "fabricators-plus",
+  "logo": "logos/fabricators-plus.svg",
+  "models": [
+    {
+      "id": 4168,
+      "name": "Fabricators Plus",
+      "slug": "fabricators-plus"
+    }
+  ]
+}

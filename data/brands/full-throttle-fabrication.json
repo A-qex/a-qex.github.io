@@ -1,0 +1,13 @@
+{
+  "id": 4833,
+  "name": "FULL THROTTLE FABRICATION",
+  "slug": "full-throttle-fabrication",
+  "logo": "logos/full-throttle-fabrication.svg",
+  "models": [
+    {
+      "id": 10719,
+      "name": "Full Throttle Fabrication",
+      "slug": "full-throttle-fabrication"
+    }
+  ]
+}

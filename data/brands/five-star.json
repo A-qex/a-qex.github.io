@@ -1,0 +1,38 @@
+{
+  "id": 12344,
+  "name": "FIVE STAR",
+  "slug": "five-star",
+  "logo": "logos/five-star.svg",
+  "models": [
+    {
+      "id": 4280,
+      "name": "Five Star Trailers",
+      "slug": "five-star-trailers"
+    },
+    {
+      "id": 8789,
+      "name": "Five Star Custom Trailer",
+      "slug": "five-star-custom-trailer"
+    },
+    {
+      "id": 19147,
+      "name": "FIVE STAR TRAILER AND EQUIPMENT",
+      "slug": "five-star-trailer-and-equipment"
+    },
+    {
+      "id": 20525,
+      "name": "DMC Five Star Trailers",
+      "slug": "dmc-five-star-trailers"
+    },
+    {
+      "id": 32228,
+      "name": "FIVE STAR",
+      "slug": "five-star"
+    },
+    {
+      "id": 33962,
+      "name": "FIVE STAR FABRICATIONS, INC",
+      "slug": "five-star-fabrications-inc"
+    }
+  ]
+}

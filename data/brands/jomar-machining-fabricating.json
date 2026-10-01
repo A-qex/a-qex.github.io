@@ -1,0 +1,13 @@
+{
+  "id": 1955,
+  "name": "JOMAR MACHINING & FABRICATING",
+  "slug": "jomar-machining-fabricating",
+  "logo": "logos/jomar-machining-fabricating.svg",
+  "models": [
+    {
+      "id": 5501,
+      "name": "Jomar Machining & Fabricating, Inc.",
+      "slug": "jomar-machining-fabricating-inc"
+    }
+  ]
+}

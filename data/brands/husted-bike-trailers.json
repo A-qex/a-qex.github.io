@@ -1,0 +1,13 @@
+{
+  "id": 9396,
+  "name": "HUSTED BIKE TRAILERS",
+  "slug": "husted-bike-trailers",
+  "logo": "logos/husted-bike-trailers.svg",
+  "models": [
+    {
+      "id": 23658,
+      "name": "Husted Bike Trailers",
+      "slug": "husted-bike-trailers"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2165,
+  "name": "LONESOME ROAD CHOPPERS",
+  "slug": "lonesome-road-choppers",
+  "logo": "logos/lonesome-road-choppers.svg",
+  "models": [
+    {
+      "id": 5942,
+      "name": "Simplicity",
+      "slug": "simplicity"
+    },
+    {
+      "id": 21174,
+      "name": "Twisted",
+      "slug": "twisted"
+    },
+    {
+      "id": 21175,
+      "name": "Eight Ball",
+      "slug": "eight-ball"
+    },
+    {
+      "id": 21176,
+      "name": "Moonsaw",
+      "slug": "moonsaw"
+    },
+    {
+      "id": 21177,
+      "name": "Spear",
+      "slug": "spear"
+    },
+    {
+      "id": 21178,
+      "name": "Generic",
+      "slug": "generic"
+    }
+  ]
+}

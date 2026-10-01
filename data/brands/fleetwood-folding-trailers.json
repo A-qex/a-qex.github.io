@@ -1,0 +1,123 @@
+{
+  "id": 1055,
+  "name": "FLEETWOOD FOLDING TRAILERS",
+  "slug": "fleetwood-folding-trailers",
+  "logo": "logos/fleetwood-folding-trailers.svg",
+  "models": [
+    {
+      "id": 4313,
+      "name": "Williamsburg",
+      "slug": "williamsburg"
+    },
+    {
+      "id": 4317,
+      "name": "Bayside",
+      "slug": "bayside"
+    },
+    {
+      "id": 4318,
+      "name": "Utah",
+      "slug": "utah"
+    },
+    {
+      "id": 4319,
+      "name": "Santa Fe",
+      "slug": "santa-fe"
+    },
+    {
+      "id": 4320,
+      "name": "Sun Valley",
+      "slug": "sun-valley"
+    },
+    {
+      "id": 4321,
+      "name": "Cheyenne",
+      "slug": "cheyenne"
+    },
+    {
+      "id": 4322,
+      "name": "Arcadia",
+      "slug": "arcadia"
+    },
+    {
+      "id": 4324,
+      "name": "Niagara",
+      "slug": "niagara"
+    },
+    {
+      "id": 4325,
+      "name": "Saratoga",
+      "slug": "saratoga"
+    },
+    {
+      "id": 4326,
+      "name": "Avalon",
+      "slug": "avalon"
+    },
+    {
+      "id": 4327,
+      "name": "Westlake",
+      "slug": "westlake"
+    },
+    {
+      "id": 4328,
+      "name": "Yuma",
+      "slug": "yuma"
+    },
+    {
+      "id": 4329,
+      "name": "Taos",
+      "slug": "taos"
+    },
+    {
+      "id": 4330,
+      "name": "Sedona",
+      "slug": "sedona"
+    },
+    {
+      "id": 4331,
+      "name": "Sea Pine",
+      "slug": "sea-pine"
+    },
+    {
+      "id": 4332,
+      "name": "E1",
+      "slug": "e1"
+    },
+    {
+      "id": 4333,
+      "name": "E2",
+      "slug": "e2"
+    },
+    {
+      "id": 4334,
+      "name": "E3",
+      "slug": "e3"
+    },
+    {
+      "id": 18637,
+      "name": "Shenandoah",
+      "slug": "shenandoah"
+    },
+    {
+      "id": 18638,
+      "name": "Newport",
+      "slug": "newport"
+    },
+    {
+      "id": 18639,
+      "name": "Sequoia",
+      "slug": "sequoia"
+    },
+    {
+      "id": 18640,
+      "name": "Cape Cod",
+      "slug": "cape-cod"
+    },
+    {
+      "id": 31347,
+      "name": "Caravan",
+      "slug": "caravan"
+    }
+  ]
+}

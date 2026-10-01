@@ -1,0 +1,13 @@
+{
+  "id": 2040,
+  "name": "LIVECCHI CYCLE",
+  "slug": "livecchi-cycle",
+  "logo": "logos/livecchi-cycle.svg",
+  "models": [
+    {
+      "id": 5791,
+      "name": "LiVecchi Cycle",
+      "slug": "livecchi-cycle"
+    }
+  ]
+}

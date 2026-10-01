@@ -1,0 +1,13 @@
+{
+  "id": 4856,
+  "name": "MIDWEST TRAILER MANUFACTURING",
+  "slug": "midwest-trailer-manufacturing",
+  "logo": "logos/midwest-trailer-manufacturing.svg",
+  "models": [
+    {
+      "id": 10976,
+      "name": "Midwest Trailer Manufacturing",
+      "slug": "midwest-trailer-manufacturing"
+    }
+  ]
+}

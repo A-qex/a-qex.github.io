@@ -1,0 +1,243 @@
+{
+  "id": 2536,
+  "name": "MV AGUSTA MOTOR",
+  "slug": "mv-agusta-motor",
+  "logo": "logos/mv-agusta-motor.svg",
+  "models": [
+    {
+      "id": 10432,
+      "name": "F5",
+      "slug": "f5"
+    },
+    {
+      "id": 10433,
+      "name": "F4",
+      "slug": "f4"
+    },
+    {
+      "id": 10434,
+      "name": "F6",
+      "slug": "f6"
+    },
+    {
+      "id": 10435,
+      "name": "B5",
+      "slug": "b5"
+    },
+    {
+      "id": 10436,
+      "name": "F3",
+      "slug": "f3"
+    },
+    {
+      "id": 10437,
+      "name": "B3",
+      "slug": "b3"
+    },
+    {
+      "id": 10438,
+      "name": "S3",
+      "slug": "s3"
+    },
+    {
+      "id": 10439,
+      "name": "T3",
+      "slug": "t3"
+    },
+    {
+      "id": 10440,
+      "name": "B1",
+      "slug": "b1"
+    },
+    {
+      "id": 10441,
+      "name": "F1",
+      "slug": "f1"
+    },
+    {
+      "id": 10442,
+      "name": "B7",
+      "slug": "b7"
+    },
+    {
+      "id": 10443,
+      "name": "F7",
+      "slug": "f7"
+    },
+    {
+      "id": 14872,
+      "name": "SST",
+      "slug": "sst"
+    },
+    {
+      "id": 14873,
+      "name": "WSST",
+      "slug": "wsst"
+    },
+    {
+      "id": 14874,
+      "name": "T",
+      "slug": "t"
+    },
+    {
+      "id": 14875,
+      "name": "CANYON",
+      "slug": "canyon"
+    },
+    {
+      "id": 14876,
+      "name": "GRAN CANYON",
+      "slug": "gran-canyon"
+    },
+    {
+      "id": 14877,
+      "name": "SM",
+      "slug": "sm"
+    },
+    {
+      "id": 14878,
+      "name": "MITO",
+      "slug": "mito"
+    },
+    {
+      "id": 14879,
+      "name": "Brutale",
+      "slug": "brutale"
+    },
+    {
+      "id": 14880,
+      "name": "WSXT",
+      "slug": "wsxt"
+    },
+    {
+      "id": 14881,
+      "name": "SXT",
+      "slug": "sxt"
+    },
+    {
+      "id": 21542,
+      "name": "TL",
+      "slug": "tl"
+    },
+    {
+      "id": 21600,
+      "name": "Husqvarna Husky Boy M",
+      "slug": "husqvarna-husky-boy-m"
+    },
+    {
+      "id": 21601,
+      "name": "Husqvarna Husky Boy J",
+      "slug": "husqvarna-husky-boy-j"
+    },
+    {
+      "id": 21602,
+      "name": "Husqvarna Husky Boy S",
+      "slug": "husqvarna-husky-boy-s"
+    },
+    {
+      "id": 21603,
+      "name": "Husqvarna Husky Boy R",
+      "slug": "husqvarna-husky-boy-r"
+    },
+    {
+      "id": 21604,
+      "name": "Husqvarna CR125",
+      "slug": "husqvarna-cr125"
+    },
+    {
+      "id": 21605,
+      "name": "Husqvarna CR250",
+      "slug": "husqvarna-cr250"
+    },
+    {
+      "id": 21606,
+      "name": "Husqvarna WR125",
+      "slug": "husqvarna-wr125"
+    },
+    {
+      "id": 21607,
+      "name": "Husqvarna WR250",
+      "slug": "husqvarna-wr250"
+    },
+    {
+      "id": 21608,
+      "name": "Husqvarna WR360",
+      "slug": "husqvarna-wr360"
+    },
+    {
+      "id": 21609,
+      "name": "Husqvarna TE410",
+      "slug": "husqvarna-te410"
+    },
+    {
+      "id": 21610,
+      "name": "Husqvarna TE610",
+      "slug": "husqvarna-te610"
+    },
+    {
+      "id": 28692,
+      "name": "1B",
+      "slug": "1b"
+    },
+    {
+      "id": 28693,
+      "name": "2B",
+      "slug": "2b"
+    },
+    {
+      "id": 32020,
+      "name": "F3, Superveloce",
+      "slug": "f3-superveloce"
+    },
+    {
+      "id": 32021,
+      "name": "Turismo Veloce",
+      "slug": "turismo-veloce"
+    },
+    {
+      "id": 32022,
+      "name": "Brutale, Rush, Superveloce",
+      "slug": "brutale-rush-superveloce"
+    },
+    {
+      "id": 32023,
+      "name": "921",
+      "slug": "921"
+    },
+    {
+      "id": 32024,
+      "name": "E2",
+      "slug": "e2"
+    },
+    {
+      "id": 33225,
+      "name": "Brutale, Dragster",
+      "slug": "brutale-dragster"
+    },
+    {
+      "id": 33226,
+      "name": "LXP",
+      "slug": "lxp"
+    },
+    {
+      "id": 35797,
+      "name": "LXP, Enduro Veloce",
+      "slug": "lxp-enduro-veloce"
+    },
+    {
+      "id": 38550,
+      "name": "921, Emmevi",
+      "slug": "921-emmevi"
+    },
+    {
+      "id": 38551,
+      "name": "B4",
+      "slug": "b4"
+    },
+    {
+      "id": 38552,
+      "name": "Brutale 950",
+      "slug": "brutale-950"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 13316,
+  "name": "MOABG",
+  "slug": "moabg",
+  "logo": "logos/moabg.svg",
+  "models": [
+    {
+      "id": 35295,
+      "name": "MOABG",
+      "slug": "moabg"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2098,
+  "name": "KIWI'S WELDING & REPAIR",
+  "slug": "kiwi-s-welding-repair",
+  "logo": "logos/kiwi-s-welding-repair.svg",
+  "models": [
+    {
+      "id": 5856,
+      "name": "Kiwi's Welding & Repair",
+      "slug": "kiwi-s-welding-repair"
+    }
+  ]
+}

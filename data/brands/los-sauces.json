@@ -1,0 +1,13 @@
+{
+  "id": 11590,
+  "name": "LOS SAUCES",
+  "slug": "los-sauces",
+  "logo": "logos/los-sauces.svg",
+  "models": [
+    {
+      "id": 29997,
+      "name": "Los Sauces",
+      "slug": "los-sauces"
+    }
+  ]
+}

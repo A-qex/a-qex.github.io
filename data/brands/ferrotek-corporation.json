@@ -1,0 +1,13 @@
+{
+  "id": 9152,
+  "name": "FERROTEK CORPORATION",
+  "slug": "ferrotek-corporation",
+  "logo": "logos/ferrotek-corporation.svg",
+  "models": [
+    {
+      "id": 23386,
+      "name": "Ferrotek Corporation",
+      "slug": "ferrotek-corporation"
+    }
+  ]
+}

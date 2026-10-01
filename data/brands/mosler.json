@@ -1,0 +1,18 @@
+{
+  "id": 4764,
+  "name": "MOSLER",
+  "slug": "mosler",
+  "logo": "logos/mosler.svg",
+  "models": [
+    {
+      "id": 10265,
+      "name": "MT900s",
+      "slug": "mt900s"
+    },
+    {
+      "id": 10266,
+      "name": "Raptor",
+      "slug": "raptor"
+    }
+  ]
+}

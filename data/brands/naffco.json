@@ -1,0 +1,13 @@
+{
+  "id": 12530,
+  "name": "NAFFCO",
+  "slug": "naffco",
+  "logo": "logos/naffco.svg",
+  "models": [
+    {
+      "id": 32657,
+      "name": "FALCON",
+      "slug": "falcon"
+    }
+  ]
+}

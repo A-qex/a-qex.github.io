@@ -1,0 +1,13 @@
+{
+  "id": 4187,
+  "name": "IVERSON MANUFACTURING",
+  "slug": "iverson-manufacturing",
+  "logo": "logos/iverson-manufacturing.svg",
+  "models": [
+    {
+      "id": 8945,
+      "name": "Iverson Manufacturing",
+      "slug": "iverson-manufacturing"
+    }
+  ]
+}

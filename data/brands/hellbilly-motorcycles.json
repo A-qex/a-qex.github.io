@@ -1,0 +1,13 @@
+{
+  "id": 2386,
+  "name": "HELLBILLY MOTORCYCLES",
+  "slug": "hellbilly-motorcycles",
+  "logo": "logos/hellbilly-motorcycles.svg",
+  "models": [
+    {
+      "id": 6165,
+      "name": "HellBilly Motorcycles",
+      "slug": "hellbilly-motorcycles"
+    }
+  ]
+}

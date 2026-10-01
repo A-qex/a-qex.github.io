@@ -1,0 +1,13 @@
+{
+  "id": 7127,
+  "name": "GOLF CAR CENTER",
+  "slug": "golf-car-center",
+  "logo": "logos/golf-car-center.svg",
+  "models": [
+    {
+      "id": 18980,
+      "name": "Golf Car Center",
+      "slug": "golf-car-center"
+    }
+  ]
+}

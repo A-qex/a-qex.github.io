@@ -1,0 +1,13 @@
+{
+  "id": 5741,
+  "name": "KAST-RITE",
+  "slug": "kast-rite",
+  "logo": "logos/kast-rite.svg",
+  "models": [
+    {
+      "id": 14986,
+      "name": "KAST-RITE TRAILERS",
+      "slug": "kast-rite-trailers"
+    }
+  ]
+}

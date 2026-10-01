@@ -1,0 +1,13 @@
+{
+  "id": 10484,
+  "name": "KRONINGS",
+  "slug": "kronings",
+  "logo": "logos/kronings.svg",
+  "models": [
+    {
+      "id": 27601,
+      "name": "KRONINGS",
+      "slug": "kronings"
+    }
+  ]
+}

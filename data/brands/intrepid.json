@@ -1,0 +1,23 @@
+{
+  "id": 11748,
+  "name": "INTREPID",
+  "slug": "intrepid",
+  "logo": "logos/intrepid.svg",
+  "models": [
+    {
+      "id": 5302,
+      "name": "Intrepid Cycles",
+      "slug": "intrepid-cycles"
+    },
+    {
+      "id": 5308,
+      "name": "Intrepid Engineering Group (IEG)",
+      "slug": "intrepid-engineering-group-ieg"
+    },
+    {
+      "id": 30385,
+      "name": "Intrepid",
+      "slug": "intrepid"
+    }
+  ]
+}

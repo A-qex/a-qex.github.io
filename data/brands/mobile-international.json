@@ -1,0 +1,13 @@
+{
+  "id": 8989,
+  "name": "MOBILE INTERNATIONAL",
+  "slug": "mobile-international",
+  "logo": "logos/mobile-international.svg",
+  "models": [
+    {
+      "id": 23116,
+      "name": "Mobile International",
+      "slug": "mobile-international"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 11820,
+  "name": "GAEA",
+  "slug": "gaea",
+  "logo": "logos/gaea.svg",
+  "models": [
+    {
+      "id": 30549,
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "id": 30550,
+      "name": "SMD",
+      "slug": "smd"
+    },
+    {
+      "id": 30560,
+      "name": "H1",
+      "slug": "h1"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7401,
+  "name": "MSR TECHNOLOGIES",
+  "slug": "msr-technologies",
+  "logo": "logos/msr-technologies.svg",
+  "models": [
+    {
+      "id": 19775,
+      "name": "Medical Lab",
+      "slug": "medical-lab"
+    }
+  ]
+}

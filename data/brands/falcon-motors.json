@@ -1,0 +1,28 @@
+{
+  "id": 13391,
+  "name": "FALCON MOTORS",
+  "slug": "falcon-motors",
+  "logo": "logos/falcon-motors.svg",
+  "models": [
+    {
+      "id": 35460,
+      "name": "Model 1",
+      "slug": "model-1"
+    },
+    {
+      "id": 35461,
+      "name": "Model 3",
+      "slug": "model-3"
+    },
+    {
+      "id": 35462,
+      "name": "Model 6",
+      "slug": "model-6"
+    },
+    {
+      "id": 35463,
+      "name": "Model 9",
+      "slug": "model-9"
+    }
+  ]
+}

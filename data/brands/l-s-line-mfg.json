@@ -1,0 +1,13 @@
+{
+  "id": 7691,
+  "name": "L & S LINE MFG",
+  "slug": "l-s-line-mfg",
+  "logo": "logos/l-s-line-mfg.svg",
+  "models": [
+    {
+      "id": 20688,
+      "name": "L & S Line Mfg Trailer",
+      "slug": "l-s-line-mfg-trailer"
+    }
+  ]
+}

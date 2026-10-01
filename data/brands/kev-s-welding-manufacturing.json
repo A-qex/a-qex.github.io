@@ -1,0 +1,13 @@
+{
+  "id": 2050,
+  "name": "KEV'S WELDING & MANUFACTURING",
+  "slug": "kev-s-welding-manufacturing",
+  "logo": "logos/kev-s-welding-manufacturing.svg",
+  "models": [
+    {
+      "id": 5801,
+      "name": "Kev's Welding & Manufacturing",
+      "slug": "kev-s-welding-manufacturing"
+    }
+  ]
+}

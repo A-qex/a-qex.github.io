@@ -1,0 +1,13 @@
+{
+  "id": 4968,
+  "name": "MAUPIN WELDING",
+  "slug": "maupin-welding",
+  "logo": "logos/maupin-welding.svg",
+  "models": [
+    {
+      "id": 12135,
+      "name": "Maupin Welding",
+      "slug": "maupin-welding"
+    }
+  ]
+}

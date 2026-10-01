@@ -1,0 +1,13 @@
+{
+  "id": 2546,
+  "name": "NATIONAL PUMP & COMPRESSOR",
+  "slug": "national-pump-compressor",
+  "logo": "logos/national-pump-compressor.svg",
+  "models": [
+    {
+      "id": 6378,
+      "name": "National Pump & Compressor",
+      "slug": "national-pump-compressor"
+    }
+  ]
+}

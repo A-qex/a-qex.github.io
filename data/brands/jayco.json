@@ -1,0 +1,33 @@
+{
+  "id": 4516,
+  "name": "JAYCO",
+  "slug": "jayco",
+  "logo": "logos/jayco.svg",
+  "models": [
+    {
+      "id": 27585,
+      "name": "RV Trailer",
+      "slug": "rv-trailer"
+    },
+    {
+      "id": 27586,
+      "name": "Hybrid Trailer",
+      "slug": "hybrid-trailer"
+    },
+    {
+      "id": 27587,
+      "name": "Sport Utility Trailer",
+      "slug": "sport-utility-trailer"
+    },
+    {
+      "id": 29071,
+      "name": "Jayco",
+      "slug": "jayco"
+    },
+    {
+      "id": 34230,
+      "name": "JAYCO TRAILER COMPANY",
+      "slug": "jayco-trailer-company"
+    }
+  ]
+}

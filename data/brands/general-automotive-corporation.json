@@ -1,0 +1,18 @@
+{
+  "id": 5183,
+  "name": "GENERAL AUTOMOTIVE CORPORATION",
+  "slug": "general-automotive-corporation",
+  "logo": "logos/general-automotive-corporation.svg",
+  "models": [
+    {
+      "id": 13056,
+      "name": "Motorhome Chassis",
+      "slug": "motorhome-chassis"
+    },
+    {
+      "id": 27118,
+      "name": "Van Chassis",
+      "slug": "van-chassis"
+    }
+  ]
+}

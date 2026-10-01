@@ -1,0 +1,13 @@
+{
+  "id": 12317,
+  "name": "LEAF ENERGY",
+  "slug": "leaf-energy",
+  "logo": "logos/leaf-energy.svg",
+  "models": [
+    {
+      "id": 32077,
+      "name": "ECM",
+      "slug": "ecm"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": 12553,
+  "name": "FUTURA TRAILERS",
+  "slug": "futura-trailers",
+  "logo": "logos/futura-trailers.svg",
+  "models": [
+    {
+      "id": 14784,
+      "name": "Futura Trailers  Limited",
+      "slug": "futura-trailers-limited"
+    },
+    {
+      "id": 32860,
+      "name": "Futura Trailers",
+      "slug": "futura-trailers"
+    }
+  ]
+}

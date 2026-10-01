@@ -1,0 +1,13 @@
+{
+  "id": 4263,
+  "name": "MICHAEL SELTZER WELDING",
+  "slug": "michael-seltzer-welding",
+  "logo": "logos/michael-seltzer-welding.svg",
+  "models": [
+    {
+      "id": 9045,
+      "name": "Michael Seltzer Welding",
+      "slug": "michael-seltzer-welding"
+    }
+  ]
+}

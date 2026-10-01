@@ -1,0 +1,28 @@
+{
+  "id": 905,
+  "name": "EXTREME TRAILERS",
+  "slug": "extreme-trailers",
+  "logo": "logos/extreme-trailers.svg",
+  "models": [
+    {
+      "id": 4065,
+      "name": "Extreme Trailers LLC",
+      "slug": "extreme-trailers-llc"
+    },
+    {
+      "id": 6725,
+      "name": "Extreme Trailer (TN)",
+      "slug": "extreme-trailer-tn"
+    },
+    {
+      "id": 12731,
+      "name": "EXTREME TRAILERS LLC",
+      "slug": "extreme-trailers-llc"
+    },
+    {
+      "id": 29406,
+      "name": "EXTREME TRAILERS",
+      "slug": "extreme-trailers"
+    }
+  ]
+}

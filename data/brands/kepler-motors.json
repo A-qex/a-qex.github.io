@@ -1,0 +1,13 @@
+{
+  "id": 2049,
+  "name": "KEPLER MOTORS",
+  "slug": "kepler-motors",
+  "logo": "logos/kepler-motors.svg",
+  "models": [
+    {
+      "id": 5802,
+      "name": "Motion",
+      "slug": "motion"
+    }
+  ]
+}

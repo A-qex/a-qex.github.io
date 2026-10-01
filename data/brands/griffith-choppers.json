@@ -1,0 +1,13 @@
+{
+  "id": 1534,
+  "name": "GRIFFITH CHOPPERS",
+  "slug": "griffith-choppers",
+  "logo": "logos/griffith-choppers.svg",
+  "models": [
+    {
+      "id": 4924,
+      "name": "GRIFFITH CHOPPERS",
+      "slug": "griffith-choppers"
+    }
+  ]
+}

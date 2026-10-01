@@ -1,0 +1,18 @@
+{
+  "id": 5921,
+  "name": "LCT",
+  "slug": "lct",
+  "logo": "logos/lct.svg",
+  "models": [
+    {
+      "id": 15396,
+      "name": "LCT",
+      "slug": "lct"
+    },
+    {
+      "id": 32391,
+      "name": "ALCT",
+      "slug": "alct"
+    }
+  ]
+}

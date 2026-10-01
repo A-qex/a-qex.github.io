@@ -1,0 +1,13 @@
+{
+  "id": 11574,
+  "name": "KPE IMPLEMENTOS",
+  "slug": "kpe-implementos",
+  "logo": "logos/kpe-implementos.svg",
+  "models": [
+    {
+      "id": 29874,
+      "name": "KPE IMPLEMENTOS",
+      "slug": "kpe-implementos"
+    }
+  ]
+}

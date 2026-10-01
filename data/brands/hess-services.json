@@ -1,0 +1,13 @@
+{
+  "id": 2625,
+  "name": "HESS SERVICES",
+  "slug": "hess-services",
+  "logo": "logos/hess-services.svg",
+  "models": [
+    {
+      "id": 6468,
+      "name": "Hess Services",
+      "slug": "hess-services"
+    }
+  ]
+}

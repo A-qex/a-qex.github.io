@@ -1,0 +1,48 @@
+{
+  "id": 10036,
+  "name": "LEGACY",
+  "slug": "legacy",
+  "logo": "logos/legacy.svg",
+  "models": [
+    {
+      "id": 6044,
+      "name": "Indian Larry Legacy",
+      "slug": "indian-larry-legacy"
+    },
+    {
+      "id": 6158,
+      "name": "Legacy Housing",
+      "slug": "legacy-housing"
+    },
+    {
+      "id": 6163,
+      "name": "Legacy RV",
+      "slug": "legacy-rv"
+    },
+    {
+      "id": 6166,
+      "name": "Legacy Trailers",
+      "slug": "legacy-trailers"
+    },
+    {
+      "id": 15596,
+      "name": "Southern Legacy",
+      "slug": "southern-legacy"
+    },
+    {
+      "id": 22759,
+      "name": "Legacy Trailers LLC",
+      "slug": "legacy-trailers-llc"
+    },
+    {
+      "id": 25921,
+      "name": "Legacy",
+      "slug": "legacy"
+    },
+    {
+      "id": 37595,
+      "name": "Legacy",
+      "slug": "legacy"
+    }
+  ]
+}

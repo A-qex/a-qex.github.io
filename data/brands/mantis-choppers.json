@@ -1,0 +1,13 @@
+{
+  "id": 2133,
+  "name": "MANTIS CHOPPERS",
+  "slug": "mantis-choppers",
+  "logo": "logos/mantis-choppers.svg",
+  "models": [
+    {
+      "id": 5915,
+      "name": "Mantis Choppers, Inc.",
+      "slug": "mantis-choppers-inc"
+    }
+  ]
+}

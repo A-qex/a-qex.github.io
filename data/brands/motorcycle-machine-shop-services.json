@@ -1,0 +1,13 @@
+{
+  "id": 453,
+  "name": "MOTORCYCLE MACHINE SHOP SERVICES",
+  "slug": "motorcycle-machine-shop-services",
+  "logo": "logos/motorcycle-machine-shop-services.svg",
+  "models": [
+    {
+      "id": 1726,
+      "name": "Brighton Comet",
+      "slug": "brighton-comet"
+    }
+  ]
+}
