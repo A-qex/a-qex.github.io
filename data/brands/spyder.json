@@ -36,8 +36,8 @@
     },
     {
       "id": 21638,
-      "name": "F3, F3 S",
-      "slug": "f3-f3-s"
+      "name": "F3",
+      "slug": "f3"
     },
     {
       "id": 21639,
@@ -48,6 +48,11 @@
       "id": 25668,
       "name": "Spyder Extras",
       "slug": "spyder-extras"
+    },
+    {
+      "id": 39037,
+      "name": "GS",
+      "slug": "gs"
     }
   ]
 }

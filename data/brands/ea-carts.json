@@ -1,0 +1,28 @@
+{
+  "id": 14293,
+  "name": "EA CARTS",
+  "slug": "ea-carts",
+  "logo": "logos/ea-carts.svg",
+  "models": [
+    {
+      "id": 38963,
+      "name": "EA2Golf",
+      "slug": "ea2golf"
+    },
+    {
+      "id": 38964,
+      "name": "EA4R+/EA4F+",
+      "slug": "ea4r-ea4f"
+    },
+    {
+      "id": 38965,
+      "name": "EA6R+/EA6F+",
+      "slug": "ea6r-ea6f"
+    },
+    {
+      "id": 38966,
+      "name": "EA4x4",
+      "slug": "ea4x4"
+    }
+  ]
+}

@@ -21,8 +21,8 @@
     },
     {
       "id": 25214,
-      "name": "Ryker Rally Edition",
-      "slug": "ryker-rally-edition"
+      "name": "Ryker Rally",
+      "slug": "ryker-rally"
     },
     {
       "id": 26469,
@@ -98,6 +98,16 @@
       "id": 35313,
       "name": "Pulse",
       "slug": "pulse"
+    },
+    {
+      "id": 39035,
+      "name": "Ryker Sport",
+      "slug": "ryker-sport"
+    },
+    {
+      "id": 39036,
+      "name": "Ryker SS",
+      "slug": "ryker-ss"
     }
   ]
 }

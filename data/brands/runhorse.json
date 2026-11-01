@@ -43,6 +43,21 @@
       "id": 31721,
       "name": "TEV",
       "slug": "tev"
+    },
+    {
+      "id": 38643,
+      "name": "XC",
+      "slug": "xc"
+    },
+    {
+      "id": 38644,
+      "name": "XU",
+      "slug": "xu"
+    },
+    {
+      "id": 38645,
+      "name": "XA",
+      "slug": "xa"
     }
   ]
 }

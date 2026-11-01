@@ -1,0 +1,13 @@
+{
+  "id": 14278,
+  "name": "PROGENY",
+  "slug": "progeny",
+  "logo": "logos/progeny.svg",
+  "models": [
+    {
+      "id": 38861,
+      "name": "Progeny",
+      "slug": "progeny"
+    }
+  ]
+}

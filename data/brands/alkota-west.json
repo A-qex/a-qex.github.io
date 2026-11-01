@@ -1,0 +1,13 @@
+{
+  "id": 14258,
+  "name": "ALKOTA WEST",
+  "slug": "alkota-west",
+  "logo": "logos/alkota-west.svg",
+  "models": [
+    {
+      "id": 38640,
+      "name": "Alkota West",
+      "slug": "alkota-west"
+    }
+  ]
+}

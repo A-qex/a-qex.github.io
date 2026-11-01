@@ -1,0 +1,13 @@
+{
+  "id": 14271,
+  "name": "NORTH PRO",
+  "slug": "north-pro",
+  "logo": "logos/north-pro.svg",
+  "models": [
+    {
+      "id": 38855,
+      "name": "North Pro",
+      "slug": "north-pro"
+    }
+  ]
+}

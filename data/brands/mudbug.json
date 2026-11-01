@@ -1,0 +1,13 @@
+{
+  "id": 14260,
+  "name": "MUDBUG",
+  "slug": "mudbug",
+  "logo": "logos/mudbug.svg",
+  "models": [
+    {
+      "id": 38646,
+      "name": "MudBug",
+      "slug": "mudbug"
+    }
+  ]
+}

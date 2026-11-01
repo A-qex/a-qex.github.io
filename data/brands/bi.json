@@ -1256,8 +1256,8 @@
     },
     {
       "id": 12257,
-      "name": "Big John Manufacturing",
-      "slug": "big-john-manufacturing"
+      "name": "Big John Mfg.",
+      "slug": "big-john-mfg"
     },
     {
       "id": 12351,
@@ -2631,8 +2631,8 @@
     },
     {
       "id": 24392,
-      "name": "Big John Manufacturing Co. Inc",
-      "slug": "big-john-manufacturing-co-inc"
+      "name": "Big John Manufacturing",
+      "slug": "big-john-manufacturing"
     },
     {
       "id": 24482,
@@ -3788,6 +3788,276 @@
       "id": 38501,
       "name": "P1",
       "slug": "p1"
+    },
+    {
+      "id": 38973,
+      "name": "The Billy Goat",
+      "slug": "the-billy-goat"
+    },
+    {
+      "id": 38974,
+      "name": "The Billy Goat",
+      "slug": "the-billy-goat"
+    },
+    {
+      "id": 38975,
+      "name": "The Billy Goat",
+      "slug": "the-billy-goat"
+    },
+    {
+      "id": 38976,
+      "name": "The Motor Goat",
+      "slug": "the-motor-goat"
+    },
+    {
+      "id": 38977,
+      "name": "The Motor Goat",
+      "slug": "the-motor-goat"
+    },
+    {
+      "id": 38978,
+      "name": "The Motor Goat",
+      "slug": "the-motor-goat"
+    },
+    {
+      "id": 38979,
+      "name": "The Power Goat",
+      "slug": "the-power-goat"
+    },
+    {
+      "id": 38980,
+      "name": "The Power Goat",
+      "slug": "the-power-goat"
+    },
+    {
+      "id": 38981,
+      "name": "The Power Goat",
+      "slug": "the-power-goat"
+    },
+    {
+      "id": 38982,
+      "name": "The Mini Goat",
+      "slug": "the-mini-goat"
+    },
+    {
+      "id": 38983,
+      "name": "The Mini Goat",
+      "slug": "the-mini-goat"
+    },
+    {
+      "id": 38984,
+      "name": "The Mini Goat",
+      "slug": "the-mini-goat"
+    },
+    {
+      "id": 38985,
+      "name": "The Chopper Goat",
+      "slug": "the-chopper-goat"
+    },
+    {
+      "id": 38986,
+      "name": "The Chopper Goat",
+      "slug": "the-chopper-goat"
+    },
+    {
+      "id": 38987,
+      "name": "The Chopper Goat",
+      "slug": "the-chopper-goat"
+    },
+    {
+      "id": 38988,
+      "name": "The King Goat",
+      "slug": "the-king-goat"
+    },
+    {
+      "id": 38989,
+      "name": "The King Goat",
+      "slug": "the-king-goat"
+    },
+    {
+      "id": 38990,
+      "name": "The King Goat",
+      "slug": "the-king-goat"
+    },
+    {
+      "id": 38991,
+      "name": "The Hulk Goat",
+      "slug": "the-hulk-goat"
+    },
+    {
+      "id": 38992,
+      "name": "The Hulk Goat",
+      "slug": "the-hulk-goat"
+    },
+    {
+      "id": 38993,
+      "name": "The Hulk Goat",
+      "slug": "the-hulk-goat"
+    },
+    {
+      "id": 38994,
+      "name": "The Dirt Goat",
+      "slug": "the-dirt-goat"
+    },
+    {
+      "id": 38995,
+      "name": "The Dirt Goat",
+      "slug": "the-dirt-goat"
+    },
+    {
+      "id": 38996,
+      "name": "The Dirt Goat",
+      "slug": "the-dirt-goat"
+    },
+    {
+      "id": 38997,
+      "name": "The Goat E-Scooter",
+      "slug": "the-goat-e-scooter"
+    },
+    {
+      "id": 38998,
+      "name": "The Goat E-Scooter",
+      "slug": "the-goat-e-scooter"
+    },
+    {
+      "id": 38999,
+      "name": "The Goat E-Scooter",
+      "slug": "the-goat-e-scooter"
+    },
+    {
+      "id": 39000,
+      "name": "The Rambler Goat",
+      "slug": "the-rambler-goat"
+    },
+    {
+      "id": 39001,
+      "name": "The Rambler Goat",
+      "slug": "the-rambler-goat"
+    },
+    {
+      "id": 39002,
+      "name": "The Rambler Goat",
+      "slug": "the-rambler-goat"
+    },
+    {
+      "id": 39003,
+      "name": "The Super Goat",
+      "slug": "the-super-goat"
+    },
+    {
+      "id": 39004,
+      "name": "The Super Goat",
+      "slug": "the-super-goat"
+    },
+    {
+      "id": 39005,
+      "name": "The Super Goat",
+      "slug": "the-super-goat"
+    },
+    {
+      "id": 39006,
+      "name": "Raider",
+      "slug": "raider"
+    },
+    {
+      "id": 39007,
+      "name": "Raider",
+      "slug": "raider"
+    },
+    {
+      "id": 39008,
+      "name": "Raider",
+      "slug": "raider"
+    },
+    {
+      "id": 39009,
+      "name": "Ziggy",
+      "slug": "ziggy"
+    },
+    {
+      "id": 39010,
+      "name": "Ziggy",
+      "slug": "ziggy"
+    },
+    {
+      "id": 39011,
+      "name": "Ziggy",
+      "slug": "ziggy"
+    },
+    {
+      "id": 39012,
+      "name": "Monkey",
+      "slug": "monkey"
+    },
+    {
+      "id": 39013,
+      "name": "Monkey",
+      "slug": "monkey"
+    },
+    {
+      "id": 39014,
+      "name": "Monkey",
+      "slug": "monkey"
+    },
+    {
+      "id": 39015,
+      "name": "Goat E-Scooter",
+      "slug": "goat-e-scooter"
+    },
+    {
+      "id": 39016,
+      "name": "Goat E-Scooter",
+      "slug": "goat-e-scooter"
+    },
+    {
+      "id": 39017,
+      "name": "Goat E-Scooter",
+      "slug": "goat-e-scooter"
+    },
+    {
+      "id": 39018,
+      "name": "Maxstard",
+      "slug": "maxstard"
+    },
+    {
+      "id": 39019,
+      "name": "Maxstard",
+      "slug": "maxstard"
+    },
+    {
+      "id": 39020,
+      "name": "Maxstard",
+      "slug": "maxstard"
+    },
+    {
+      "id": 39021,
+      "name": "Holyso",
+      "slug": "holyso"
+    },
+    {
+      "id": 39022,
+      "name": "Holyso",
+      "slug": "holyso"
+    },
+    {
+      "id": 39023,
+      "name": "Holyso",
+      "slug": "holyso"
+    },
+    {
+      "id": 39024,
+      "name": "Frank",
+      "slug": "frank"
+    },
+    {
+      "id": 39025,
+      "name": "Frank",
+      "slug": "frank"
+    },
+    {
+      "id": 39026,
+      "name": "Frank",
+      "slug": "frank"
     }
   ]
 }

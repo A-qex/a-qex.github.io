@@ -1,0 +1,98 @@
+{
+  "id": 14297,
+  "name": "RAIDEREBIKES",
+  "slug": "raiderebikes",
+  "logo": "logos/raiderebikes.svg",
+  "models": [
+    {
+      "id": 38975,
+      "name": "The Billy Goat",
+      "slug": "the-billy-goat"
+    },
+    {
+      "id": 38978,
+      "name": "The Motor Goat",
+      "slug": "the-motor-goat"
+    },
+    {
+      "id": 38981,
+      "name": "The Power Goat",
+      "slug": "the-power-goat"
+    },
+    {
+      "id": 38984,
+      "name": "The Mini Goat",
+      "slug": "the-mini-goat"
+    },
+    {
+      "id": 38987,
+      "name": "The Chopper Goat",
+      "slug": "the-chopper-goat"
+    },
+    {
+      "id": 38990,
+      "name": "The King Goat",
+      "slug": "the-king-goat"
+    },
+    {
+      "id": 38993,
+      "name": "The Hulk Goat",
+      "slug": "the-hulk-goat"
+    },
+    {
+      "id": 38996,
+      "name": "The Dirt Goat",
+      "slug": "the-dirt-goat"
+    },
+    {
+      "id": 38999,
+      "name": "The Goat E-Scooter",
+      "slug": "the-goat-e-scooter"
+    },
+    {
+      "id": 39002,
+      "name": "The Rambler Goat",
+      "slug": "the-rambler-goat"
+    },
+    {
+      "id": 39005,
+      "name": "The Super Goat",
+      "slug": "the-super-goat"
+    },
+    {
+      "id": 39008,
+      "name": "Raider",
+      "slug": "raider"
+    },
+    {
+      "id": 39011,
+      "name": "Ziggy",
+      "slug": "ziggy"
+    },
+    {
+      "id": 39014,
+      "name": "Monkey",
+      "slug": "monkey"
+    },
+    {
+      "id": 39017,
+      "name": "Goat E-Scooter",
+      "slug": "goat-e-scooter"
+    },
+    {
+      "id": 39020,
+      "name": "Maxstard",
+      "slug": "maxstard"
+    },
+    {
+      "id": 39023,
+      "name": "Holyso",
+      "slug": "holyso"
+    },
+    {
+      "id": 39026,
+      "name": "Frank",
+      "slug": "frank"
+    }
+  ]
+}

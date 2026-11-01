@@ -18806,7 +18806,7 @@
     },
     {
       "id": 37259,
-      "name": "SOPILOTES TRAILERS",
+      "name": "Sopilotes Trailers",
       "slug": "sopilotes-trailers"
     },
     {
@@ -19198,6 +19198,46 @@
       "id": 38542,
       "name": "BCT Trailers",
       "slug": "bct-trailers"
+    },
+    {
+      "id": 38641,
+      "name": "Fang Trailers",
+      "slug": "fang-trailers"
+    },
+    {
+      "id": 38643,
+      "name": "XC",
+      "slug": "xc"
+    },
+    {
+      "id": 38644,
+      "name": "XU",
+      "slug": "xu"
+    },
+    {
+      "id": 38645,
+      "name": "XA",
+      "slug": "xa"
+    },
+    {
+      "id": 38653,
+      "name": "Kearney Trailers",
+      "slug": "kearney-trailers"
+    },
+    {
+      "id": 38654,
+      "name": "Legacy Forged Trailers LLC",
+      "slug": "legacy-forged-trailers-llc"
+    },
+    {
+      "id": 38865,
+      "name": "T.M Cargo Trailers, LLC",
+      "slug": "t-m-cargo-trailers-llc"
+    },
+    {
+      "id": 38899,
+      "name": "T-County Trailers",
+      "slug": "t-county-trailers"
     }
   ]
 }

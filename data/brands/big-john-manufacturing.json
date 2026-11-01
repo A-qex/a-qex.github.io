@@ -1,18 +1,13 @@
 {
-  "id": 4998,
+  "id": 9651,
   "name": "BIG JOHN MANUFACTURING",
   "slug": "big-john-manufacturing",
   "logo": "logos/big-john-manufacturing.svg",
   "models": [
     {
-      "id": 12257,
+      "id": 24392,
       "name": "Big John Manufacturing",
       "slug": "big-john-manufacturing"
-    },
-    {
-      "id": 24392,
-      "name": "Big John Manufacturing Co. Inc",
-      "slug": "big-john-manufacturing-co-inc"
     }
   ]
 }

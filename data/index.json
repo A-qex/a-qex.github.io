@@ -572,7 +572,7 @@
   {
     "name": "ACE",
     "slug": "ace",
-    "modelCount": 76
+    "modelCount": 78
   },
   {
     "name": "ACE CUSTOM TRAILERS",
@@ -1397,7 +1397,12 @@
   {
     "name": "ALKO",
     "slug": "alko",
-    "modelCount": 109
+    "modelCount": 110
+  },
+  {
+    "name": "ALKOTA WEST",
+    "slug": "alkota-west",
+    "modelCount": 1
   },
   {
     "name": "ALL ABOUT TRAILERS",
@@ -2562,7 +2567,7 @@
   {
     "name": "APA",
     "slug": "apa",
-    "modelCount": 39
+    "modelCount": 40
   },
   {
     "name": "APACHE",
@@ -2837,7 +2842,7 @@
   {
     "name": "ARGO TRAILERS",
     "slug": "argo-trailers",
-    "modelCount": 18
+    "modelCount": 19
   },
   {
     "name": "ARGO TRAILERS GA",
@@ -2890,6 +2895,11 @@
     "modelCount": 1
   },
   {
+    "name": "ARKA",
+    "slug": "arka",
+    "modelCount": 21
+  },
+  {
     "name": "ARKANSAS BOATS LLC",
     "slug": "arkansas-boats-llc",
     "modelCount": 12
@@ -2902,6 +2912,11 @@
   {
     "name": "ARMADILLO CAMPER KITS",
     "slug": "armadillo-camper-kits",
+    "modelCount": 1
+  },
+  {
+    "name": "ARMANDO REMOLQUES Y TANQUES",
+    "slug": "armando-remolques-y-tanques",
     "modelCount": 1
   },
   {
@@ -2987,7 +3002,7 @@
   {
     "name": "ART",
     "slug": "art",
-    "modelCount": 443
+    "modelCount": 447
   },
   {
     "name": "ART IN MOTION",
@@ -3022,7 +3037,7 @@
   {
     "name": "ASA",
     "slug": "asa",
-    "modelCount": 269
+    "modelCount": 278
   },
   {
     "name": "ASE",
@@ -3527,7 +3542,7 @@
   {
     "name": "AXIOS",
     "slug": "axios",
-    "modelCount": 2
+    "modelCount": 3
   },
   {
     "name": "AXIS",
@@ -5002,7 +5017,7 @@
   {
     "name": "BI",
     "slug": "bi",
-    "modelCount": 757
+    "modelCount": 811
   },
   {
     "name": "BI TRAILERS",
@@ -5147,7 +5162,7 @@
   {
     "name": "BIG JOHN MANUFACTURING",
     "slug": "big-john-manufacturing",
-    "modelCount": 2
+    "modelCount": 1
   },
   {
     "name": "BIG LOW BOY",
@@ -5877,7 +5892,7 @@
   {
     "name": "BMW",
     "slug": "bmw",
-    "modelCount": 260
+    "modelCount": 265
   },
   {
     "name": "BND TRAILERS LLC",
@@ -6137,7 +6152,7 @@
   {
     "name": "BOSS",
     "slug": "boss",
-    "modelCount": 26
+    "modelCount": 35
   },
   {
     "name": "BOSS EQUIPMENT TRAILER",
@@ -7812,7 +7827,7 @@
   {
     "name": "CAN-AM",
     "slug": "can-am",
-    "modelCount": 19
+    "modelCount": 21
   },
   {
     "name": "CANADA TRAILERS MANUFACTURING",
@@ -8858,6 +8873,11 @@
     "name": "CHAOS METAL WORXS",
     "slug": "chaos-metal-worxs",
     "modelCount": 1
+  },
+  {
+    "name": "CHAPARRAL",
+    "slug": "chaparral",
+    "modelCount": 2
   },
   {
     "name": "CHAPARRAL TRAILERS OF IOWA",
@@ -11352,7 +11372,7 @@
   {
     "name": "CUSTOM",
     "slug": "custom",
-    "modelCount": 611
+    "modelCount": 612
   },
   {
     "name": "CUSTOM AIRBOAT TRAILERS",
@@ -13385,6 +13405,11 @@
     "modelCount": 1
   },
   {
+    "name": "DOUBLE M MANUFACTURING",
+    "slug": "double-m-manufacturing",
+    "modelCount": 1
+  },
+  {
     "name": "DOUBLE R TRAILER MFG",
     "slug": "double-r-trailer-mfg",
     "modelCount": 1
@@ -14207,7 +14232,12 @@
   {
     "name": "EA",
     "slug": "ea",
-    "modelCount": 996
+    "modelCount": 1001
+  },
+  {
+    "name": "EA CARTS",
+    "slug": "ea-carts",
+    "modelCount": 4
   },
   {
     "name": "EAGER BEAVER",
@@ -14727,7 +14757,7 @@
   {
     "name": "ED TRAILERS",
     "slug": "ed-trailers",
-    "modelCount": 14
+    "modelCount": 15
   },
   {
     "name": "ED'S MACHINE & REPAIR",
@@ -14992,7 +15022,12 @@
   {
     "name": "ELI",
     "slug": "eli",
-    "modelCount": 104
+    "modelCount": 116
+  },
+  {
+    "name": "ELIHA",
+    "slug": "eliha",
+    "modelCount": 12
   },
   {
     "name": "ELIMINATOR TRAILERS",
@@ -15722,7 +15757,7 @@
   {
     "name": "EV",
     "slug": "ev",
-    "modelCount": 521
+    "modelCount": 527
   },
   {
     "name": "EV AMERICA",
@@ -15857,12 +15892,17 @@
   {
     "name": "EVOLUTION",
     "slug": "evolution",
-    "modelCount": 8
+    "modelCount": 9
   },
   {
     "name": "EVOLUTION (EVOLUTION WELDING & FABRICATION LLC)",
     "slug": "evolution-evolution-welding-fabrication-llc",
     "modelCount": 1
+  },
+  {
+    "name": "EVOLUTION BUILT",
+    "slug": "evolution-built",
+    "modelCount": 2
   },
   {
     "name": "EVOLVE MOTORCYCLES",
@@ -16367,7 +16407,12 @@
   {
     "name": "FAN",
     "slug": "fan",
-    "modelCount": 180
+    "modelCount": 181
+  },
+  {
+    "name": "FANG TRAILERS",
+    "slug": "fang-trailers",
+    "modelCount": 1
   },
   {
     "name": "FANNTANA TRAILERS",
@@ -17387,7 +17432,7 @@
   {
     "name": "FOREST RIVER",
     "slug": "forest-river",
-    "modelCount": 379
+    "modelCount": 380
   },
   {
     "name": "FOREST TRAILERS",
@@ -17815,6 +17860,11 @@
     "modelCount": 1
   },
   {
+    "name": "FUEGO",
+    "slug": "fuego",
+    "modelCount": 8
+  },
+  {
     "name": "FUEL HOG TRAILERS LLC",
     "slug": "fuel-hog-trailers-llc",
     "modelCount": 1
@@ -17897,7 +17947,7 @@
   {
     "name": "FUSION",
     "slug": "fusion",
-    "modelCount": 2
+    "modelCount": 8
   },
   {
     "name": "FUTURA TRAILERS",
@@ -18367,12 +18417,12 @@
   {
     "name": "GEM",
     "slug": "gem",
-    "modelCount": 13
+    "modelCount": 18
   },
   {
     "name": "GEM WAEV",
     "slug": "gem-waev",
-    "modelCount": 2
+    "modelCount": 7
   },
   {
     "name": "GEM-L INC",
@@ -18870,6 +18920,16 @@
     "modelCount": 1
   },
   {
+    "name": "GOAT BIKES",
+    "slug": "goat-bikes",
+    "modelCount": 18
+  },
+  {
+    "name": "GOAT POWER BIKES",
+    "slug": "goat-power-bikes",
+    "modelCount": 18
+  },
+  {
     "name": "GOAT TRAILERS",
     "slug": "goat-trailers",
     "modelCount": 2
@@ -19112,7 +19172,7 @@
   {
     "name": "GR",
     "slug": "gr",
-    "modelCount": 414
+    "modelCount": 432
   },
   {
     "name": "GR TRAILERS",
@@ -19723,6 +19783,11 @@
     "name": "GUN FIGHTER CUSTOMS",
     "slug": "gun-fighter-customs",
     "modelCount": 1
+  },
+  {
+    "name": "GUOMEI",
+    "slug": "guomei",
+    "modelCount": 29
   },
   {
     "name": "GURP",
@@ -21482,7 +21547,7 @@
   {
     "name": "HORIZON",
     "slug": "horizon",
-    "modelCount": 7
+    "modelCount": 40
   },
   {
     "name": "HORIZON ANIMAL HEALTH",
@@ -21493,6 +21558,11 @@
     "name": "HORIZON MANUFACTURING",
     "slug": "horizon-manufacturing",
     "modelCount": 1
+  },
+  {
+    "name": "HORIZON MOTOR",
+    "slug": "horizon-motor",
+    "modelCount": 32
   },
   {
     "name": "HORIZON PRODUCTS",
@@ -23392,7 +23462,7 @@
   {
     "name": "JAGUAR",
     "slug": "jaguar",
-    "modelCount": 18
+    "modelCount": 19
   },
   {
     "name": "JAIL BREAK CHOPPERS",
@@ -24555,6 +24625,11 @@
     "modelCount": 1
   },
   {
+    "name": "KAIDO CARGO",
+    "slug": "kaido-cargo",
+    "modelCount": 1
+  },
+  {
     "name": "KAINUO",
     "slug": "kainuo",
     "modelCount": 3
@@ -24817,6 +24892,11 @@
   {
     "name": "KDZ KUSTOMS",
     "slug": "kdz-kustoms",
+    "modelCount": 1
+  },
+  {
+    "name": "KEARNEY TRAILERS",
+    "slug": "kearney-trailers",
     "modelCount": 1
   },
   {
@@ -26522,7 +26602,12 @@
   {
     "name": "LEGACY",
     "slug": "legacy",
-    "modelCount": 8
+    "modelCount": 9
+  },
+  {
+    "name": "LEGACY FORGED TRAILERS LLC",
+    "slug": "legacy-forged-trailers-llc",
+    "modelCount": 1
   },
   {
     "name": "LEGACY HOUSING",
@@ -26608,6 +26693,11 @@
     "name": "LEIDIAN",
     "slug": "leidian",
     "modelCount": 2
+  },
+  {
+    "name": "LEIMAO",
+    "slug": "leimao",
+    "modelCount": 29
   },
   {
     "name": "LEKTRON",
@@ -26727,7 +26817,7 @@
   {
     "name": "LEXUS",
     "slug": "lexus",
-    "modelCount": 17
+    "modelCount": 18
   },
   {
     "name": "LGS INDUSTRIES",
@@ -27767,7 +27857,7 @@
   {
     "name": "LU",
     "slug": "lu",
-    "modelCount": 489
+    "modelCount": 490
   },
   {
     "name": "LUCAS",
@@ -28032,7 +28122,7 @@
   {
     "name": "M MANUFACTURING",
     "slug": "m-manufacturing",
-    "modelCount": 19
+    "modelCount": 20
   },
   {
     "name": "M P D TRAILER MANUFACTURING",
@@ -28107,7 +28197,7 @@
   {
     "name": "MAC",
     "slug": "mac",
-    "modelCount": 336
+    "modelCount": 354
   },
   {
     "name": "MAC TRAILER MANUFACTURING",
@@ -28865,13 +28955,13 @@
     "modelCount": 1
   },
   {
-    "name": "MATERIAL TRANSFER",
-    "slug": "material-transfer",
+    "name": "MATERIAL PROCESSING SYSTEM",
+    "slug": "material-processing-system",
     "modelCount": 1
   },
   {
-    "name": "MATERIALS PROCESSING SYSTEMS",
-    "slug": "materials-processing-systems",
+    "name": "MATERIAL TRANSFER",
+    "slug": "material-transfer",
     "modelCount": 1
   },
   {
@@ -28958,11 +29048,6 @@
     "name": "MAX BUILT",
     "slug": "max-built",
     "modelCount": 1
-  },
-  {
-    "name": "MAX TRAILER",
-    "slug": "max-trailer",
-    "modelCount": 7
   },
   {
     "name": "MAX-ATLAS",
@@ -30892,7 +30977,7 @@
   {
     "name": "MOTO",
     "slug": "moto",
-    "modelCount": 1849
+    "modelCount": 1883
   },
   {
     "name": "MOTO BURLY",
@@ -31092,7 +31177,7 @@
   {
     "name": "MP",
     "slug": "mp",
-    "modelCount": 1211
+    "modelCount": 1210
   },
   {
     "name": "MP TRAILER & TRUCK BODIES INC",
@@ -31217,6 +31302,11 @@
   {
     "name": "MUD TECHNOLOGY INTERNATIONAL",
     "slug": "mud-technology-international",
+    "modelCount": 1
+  },
+  {
+    "name": "MUDBUG",
+    "slug": "mudbug",
     "modelCount": 1
   },
   {
@@ -31545,6 +31635,11 @@
     "modelCount": 1
   },
   {
+    "name": "NASS",
+    "slug": "nass",
+    "modelCount": 1
+  },
+  {
     "name": "NATION TANK & TRAILER",
     "slug": "nation-tank-trailer",
     "modelCount": 1
@@ -31667,12 +31762,12 @@
   {
     "name": "NC",
     "slug": "nc",
-    "modelCount": 2941
+    "modelCount": 2958
   },
   {
     "name": "ND",
     "slug": "nd",
-    "modelCount": 2262
+    "modelCount": 2263
   },
   {
     "name": "NEA",
@@ -32132,7 +32227,7 @@
   {
     "name": "NO",
     "slug": "no",
-    "modelCount": 672
+    "modelCount": 673
   },
   {
     "name": "NO SWEAT",
@@ -32348,6 +32443,11 @@
     "name": "NORTH POINT",
     "slug": "north-point",
     "modelCount": 16
+  },
+  {
+    "name": "NORTH PRO",
+    "slug": "north-pro",
+    "modelCount": 1
   },
   {
     "name": "NORTH RIVER JET BOATS",
@@ -32587,6 +32687,11 @@
   {
     "name": "NTC",
     "slug": "ntc",
+    "modelCount": 2
+  },
+  {
+    "name": "NTC RV",
+    "slug": "ntc-rv",
     "modelCount": 1
   },
   {
@@ -32917,6 +33022,11 @@
   {
     "name": "OLD SCHOOL TRAILERS LLC",
     "slug": "old-school-trailers-llc",
+    "modelCount": 1
+  },
+  {
+    "name": "OLD SOREN",
+    "slug": "old-soren",
     "modelCount": 1
   },
   {
@@ -35097,7 +35207,7 @@
   {
     "name": "POWER",
     "slug": "power",
-    "modelCount": 143
+    "modelCount": 161
   },
   {
     "name": "POWER & CHROME",
@@ -35698,6 +35808,11 @@
     "name": "PROFORM TRAILERS",
     "slug": "proform-trailers",
     "modelCount": 2
+  },
+  {
+    "name": "PROGENY",
+    "slug": "progeny",
+    "modelCount": 1
   },
   {
     "name": "PROGRESS",
@@ -36535,6 +36650,11 @@
     "modelCount": 1
   },
   {
+    "name": "RAIDEREBIKES",
+    "slug": "raiderebikes",
+    "modelCount": 18
+  },
+  {
     "name": "RAIN",
     "slug": "rain",
     "modelCount": 42
@@ -36892,7 +37012,7 @@
   {
     "name": "RC",
     "slug": "rc",
-    "modelCount": 1193
+    "modelCount": 1195
   },
   {
     "name": "RC MOTORSPORTS",
@@ -37337,6 +37457,11 @@
   {
     "name": "REMOLQUES DI-KAR",
     "slug": "remolques-di-kar",
+    "modelCount": 1
+  },
+  {
+    "name": "REMOLQUES DLS",
+    "slug": "remolques-dls",
     "modelCount": 1
   },
   {
@@ -37985,9 +38110,14 @@
     "modelCount": 5
   },
   {
+    "name": "RIYA",
+    "slug": "riya",
+    "modelCount": 30
+  },
+  {
     "name": "RIZON",
     "slug": "rizon",
-    "modelCount": 19
+    "modelCount": 52
   },
   {
     "name": "RJ TRAILERS",
@@ -38442,7 +38572,7 @@
   {
     "name": "ROG",
     "slug": "rog",
-    "modelCount": 21
+    "modelCount": 22
   },
   {
     "name": "ROGER KING DBA MYERS WELDING",
@@ -38887,7 +39017,7 @@
   {
     "name": "RS",
     "slug": "rs",
-    "modelCount": 3839
+    "modelCount": 3847
   },
   {
     "name": "RS MANUFACTURING",
@@ -39012,7 +39142,7 @@
   {
     "name": "RUNHORSE",
     "slug": "runhorse",
-    "modelCount": 8
+    "modelCount": 11
   },
   {
     "name": "RUPP OVERLAND CAMPERS, LLC",
@@ -39952,6 +40082,11 @@
   {
     "name": "SECOND WIND TRAILERS LLC",
     "slug": "second-wind-trailers-llc",
+    "modelCount": 1
+  },
+  {
+    "name": "SECURITY TRAILER",
+    "slug": "security-trailer",
     "modelCount": 1
   },
   {
@@ -41657,7 +41792,7 @@
   {
     "name": "SPACE",
     "slug": "space",
-    "modelCount": 4
+    "modelCount": 6
   },
   {
     "name": "SPACE TRAILERS",
@@ -42127,7 +42262,7 @@
   {
     "name": "SPYDER",
     "slug": "spyder",
-    "modelCount": 9
+    "modelCount": 10
   },
   {
     "name": "SPYDER EXTRAS",
@@ -42202,7 +42337,7 @@
   {
     "name": "ST",
     "slug": "st",
-    "modelCount": 3749
+    "modelCount": 3752
   },
   {
     "name": "ST CROIX TRAILERS",
@@ -43482,7 +43617,12 @@
   {
     "name": "SUPERMACH",
     "slug": "supermach",
-    "modelCount": 3
+    "modelCount": 21
+  },
+  {
+    "name": "SUPERMACH (LAWRENCE GROUP)",
+    "slug": "supermach-lawrence-group",
+    "modelCount": 18
   },
   {
     "name": "SUPERSTAR",
@@ -43825,6 +43965,11 @@
     "modelCount": 1
   },
   {
+    "name": "T-COUNTY TRAILERS",
+    "slug": "t-county-trailers",
+    "modelCount": 1
+  },
+  {
     "name": "T-N-A CUSTOM MOTORCYCLES",
     "slug": "t-n-a-custom-motorcycles",
     "modelCount": 1
@@ -44082,7 +44227,7 @@
   {
     "name": "TANQ",
     "slug": "tanq",
-    "modelCount": 7
+    "modelCount": 8
   },
   {
     "name": "TANQUES Y EQUIPOS INDUSTRIALES",
@@ -44168,6 +44313,11 @@
     "name": "TARTER INDUSTRIES (TARTER WEST)",
     "slug": "tarter-industries-tarter-west",
     "modelCount": 1
+  },
+  {
+    "name": "TASACA",
+    "slug": "tasaca",
+    "modelCount": 9
   },
   {
     "name": "TASK",
@@ -44493,6 +44643,11 @@
     "name": "TENNESSEE TRAILERS",
     "slug": "tennessee-trailers",
     "modelCount": 185
+  },
+  {
+    "name": "TENNESSEE VALLEY CUSTOM",
+    "slug": "tennessee-valley-custom",
+    "modelCount": 1
   },
   {
     "name": "TENNFAB",
@@ -44837,7 +44992,7 @@
   {
     "name": "TEYIN",
     "slug": "teyin",
-    "modelCount": 43
+    "modelCount": 45
   },
   {
     "name": "TFK CUSTOM TRAILER",
@@ -47600,6 +47755,11 @@
     "modelCount": 1
   },
   {
+    "name": "TRYBOSS",
+    "slug": "tryboss",
+    "modelCount": 9
+  },
+  {
     "name": "TRYSTAR LLC",
     "slug": "trystar-llc",
     "modelCount": 1
@@ -48047,7 +48207,7 @@
   {
     "name": "UD",
     "slug": "ud",
-    "modelCount": 221
+    "modelCount": 222
   },
   {
     "name": "UEC EQUIPMENT COMPANY",
@@ -48732,7 +48892,7 @@
   {
     "name": "VALLEY",
     "slug": "valley",
-    "modelCount": 48
+    "modelCount": 49
   },
   {
     "name": "VALLEY FARM INDUSTRIES",
@@ -51685,6 +51845,11 @@
     "modelCount": 1
   },
   {
+    "name": "XUANYAO",
+    "slug": "xuanyao",
+    "modelCount": 29
+  },
+  {
     "name": "XXISS",
     "slug": "xxiss",
     "modelCount": 3
@@ -51810,6 +51975,11 @@
     "modelCount": 14
   },
   {
+    "name": "YINJUE",
+    "slug": "yinjue",
+    "modelCount": 29
+  },
+  {
     "name": "YINXIANG",
     "slug": "yinxiang",
     "modelCount": 5
@@ -51927,7 +52097,7 @@
   {
     "name": "Z",
     "slug": "z",
-    "modelCount": 1884
+    "modelCount": 1948
   },
   {
     "name": "Z ELECTRIC VEHICLE CORPORATION",
@@ -52077,7 +52247,7 @@
   {
     "name": "ZERO MOTORCYCLES",
     "slug": "zero-motorcycles",
-    "modelCount": 33
+    "modelCount": 35
   },
   {
     "name": "ZERO4OUTDOORS",
@@ -52103,6 +52273,11 @@
     "name": "ZG TRAILERS",
     "slug": "zg-trailers",
     "modelCount": 1
+  },
+  {
+    "name": "ZHANYA",
+    "slug": "zhanya",
+    "modelCount": 29
   },
   {
     "name": "ZHEJIANG JMSTAR SHENKE MOTORCYCLE CO",

@@ -1,0 +1,13 @@
+{
+  "id": 14272,
+  "name": "NTC RV",
+  "slug": "ntc-rv",
+  "logo": "logos/ntc-rv.svg",
+  "models": [
+    {
+      "id": 38856,
+      "name": "Atlantis",
+      "slug": "atlantis"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 14298,
+  "name": "FUEGO",
+  "slug": "fuego",
+  "logo": "logos/fuego.svg",
+  "models": [
+    {
+      "id": 39027,
+      "name": "ZY200AU",
+      "slug": "zy200au"
+    },
+    {
+      "id": 39028,
+      "name": "ZY300AU",
+      "slug": "zy300au"
+    },
+    {
+      "id": 39029,
+      "name": "ZY400AU",
+      "slug": "zy400au"
+    },
+    {
+      "id": 39030,
+      "name": "ZY500AU",
+      "slug": "zy500au"
+    },
+    {
+      "id": 39031,
+      "name": "ZY250GY",
+      "slug": "zy250gy"
+    },
+    {
+      "id": 39032,
+      "name": "ZY150AU",
+      "slug": "zy150au"
+    },
+    {
+      "id": 39033,
+      "name": "MH450",
+      "slug": "mh450"
+    },
+    {
+      "id": 39034,
+      "name": "ZY300GY",
+      "slug": "zy300gy"
+    }
+  ]
+}

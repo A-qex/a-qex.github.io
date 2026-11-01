@@ -2073,6 +2073,96 @@
       "id": 38524,
       "name": "Growing Clean",
       "slug": "growing-clean"
+    },
+    {
+      "id": 38881,
+      "name": "SM2",
+      "slug": "sm2"
+    },
+    {
+      "id": 38882,
+      "name": "E2",
+      "slug": "e2"
+    },
+    {
+      "id": 38883,
+      "name": "X2",
+      "slug": "x2"
+    },
+    {
+      "id": 38884,
+      "name": "Volt",
+      "slug": "volt"
+    },
+    {
+      "id": 38885,
+      "name": "Fairway",
+      "slug": "fairway"
+    },
+    {
+      "id": 38886,
+      "name": "Omni",
+      "slug": "omni"
+    },
+    {
+      "id": 38887,
+      "name": "SM4",
+      "slug": "sm4"
+    },
+    {
+      "id": 38888,
+      "name": "E4",
+      "slug": "e4"
+    },
+    {
+      "id": 38889,
+      "name": "X4",
+      "slug": "x4"
+    },
+    {
+      "id": 38890,
+      "name": "AMP",
+      "slug": "amp"
+    },
+    {
+      "id": 38891,
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "id": 38892,
+      "name": "SM6",
+      "slug": "sm6"
+    },
+    {
+      "id": 38893,
+      "name": "E6",
+      "slug": "e6"
+    },
+    {
+      "id": 38894,
+      "name": "X6",
+      "slug": "x6"
+    },
+    {
+      "id": 38895,
+      "name": "Watt",
+      "slug": "watt"
+    },
+    {
+      "id": 38896,
+      "name": "Summit",
+      "slug": "summit"
+    },
+    {
+      "id": 38897,
+      "name": "Mach",
+      "slug": "mach"
+    },
+    {
+      "id": 38898,
+      "name": "Nexa",
+      "slug": "nexa"
     }
   ]
 }

@@ -218,6 +218,16 @@
       "id": 36675,
       "name": "TY250T",
       "slug": "ty250t"
+    },
+    {
+      "id": 38867,
+      "name": "TY50QT",
+      "slug": "ty50qt"
+    },
+    {
+      "id": 38868,
+      "name": "TY50Q",
+      "slug": "ty50q"
     }
   ]
 }

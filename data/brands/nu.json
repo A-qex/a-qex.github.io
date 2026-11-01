@@ -2335,11 +2335,6 @@
       "slug": "diamond-k-manufacturing"
     },
     {
-      "id": 12257,
-      "name": "Big John Manufacturing",
-      "slug": "big-john-manufacturing"
-    },
-    {
       "id": 12426,
       "name": "Zimmerman Manufacturing Corp.",
       "slug": "zimmerman-manufacturing-corp"
@@ -4781,8 +4776,8 @@
     },
     {
       "id": 24392,
-      "name": "Big John Manufacturing Co. Inc",
-      "slug": "big-john-manufacturing-co-inc"
+      "name": "Big John Manufacturing",
+      "slug": "big-john-manufacturing"
     },
     {
       "id": 24397,
@@ -6158,6 +6153,11 @@
       "id": 38558,
       "name": "Noble Trailer Manufacturing LLC",
       "slug": "noble-trailer-manufacturing-llc"
+    },
+    {
+      "id": 38854,
+      "name": "Double M Manufacturing",
+      "slug": "double-m-manufacturing"
     }
   ]
 }

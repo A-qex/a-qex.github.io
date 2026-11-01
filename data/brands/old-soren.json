@@ -1,0 +1,13 @@
+{
+  "id": 14257,
+  "name": "OLD SOREN",
+  "slug": "old-soren",
+  "logo": "logos/old-soren.svg",
+  "models": [
+    {
+      "id": 38639,
+      "name": "Flagship",
+      "slug": "flagship"
+    }
+  ]
+}

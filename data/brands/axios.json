@@ -13,6 +13,11 @@
       "id": 36837,
       "name": "Eclipse",
       "slug": "eclipse"
+    },
+    {
+      "id": 38652,
+      "name": "Rogue",
+      "slug": "rogue"
     }
   ]
 }

@@ -1206,8 +1206,8 @@
     },
     {
       "id": 24759,
-      "name": "FTR / 6500XD",
-      "slug": "ftr-6500xd"
+      "name": "FTR",
+      "slug": "ftr"
     },
     {
       "id": 24868,
@@ -2608,6 +2608,36 @@
       "id": 38621,
       "name": "Solara EV",
       "slug": "solara-ev"
+    },
+    {
+      "id": 38627,
+      "name": "e2",
+      "slug": "e2"
+    },
+    {
+      "id": 38628,
+      "name": "e4",
+      "slug": "e4"
+    },
+    {
+      "id": 38629,
+      "name": "e6",
+      "slug": "e6"
+    },
+    {
+      "id": 38630,
+      "name": "eLXD",
+      "slug": "elxd"
+    },
+    {
+      "id": 38631,
+      "name": "eX",
+      "slug": "ex"
+    },
+    {
+      "id": 38935,
+      "name": "Evolution Built",
+      "slug": "evolution-built"
     }
   ]
 }

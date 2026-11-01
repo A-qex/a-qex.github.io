@@ -523,6 +523,66 @@
       "id": 38352,
       "name": "SL225",
       "slug": "sl225"
+    },
+    {
+      "id": 38869,
+      "name": "NT2",
+      "slug": "nt2"
+    },
+    {
+      "id": 38870,
+      "name": "EX2",
+      "slug": "ex2"
+    },
+    {
+      "id": 38871,
+      "name": "Aura",
+      "slug": "aura"
+    },
+    {
+      "id": 38872,
+      "name": "Metro",
+      "slug": "metro"
+    },
+    {
+      "id": 38873,
+      "name": "NT4",
+      "slug": "nt4"
+    },
+    {
+      "id": 38874,
+      "name": "EX4",
+      "slug": "ex4"
+    },
+    {
+      "id": 38875,
+      "name": "Axia",
+      "slug": "axia"
+    },
+    {
+      "id": 38876,
+      "name": "NT6",
+      "slug": "nt6"
+    },
+    {
+      "id": 38877,
+      "name": "EX6",
+      "slug": "ex6"
+    },
+    {
+      "id": 38878,
+      "name": "Prestige 6",
+      "slug": "prestige-6"
+    },
+    {
+      "id": 38879,
+      "name": "Grand Horizon",
+      "slug": "grand-horizon"
+    },
+    {
+      "id": 38880,
+      "name": "Vertex",
+      "slug": "vertex"
     }
   ]
 }

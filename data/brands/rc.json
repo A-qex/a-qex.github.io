@@ -5968,6 +5968,16 @@
       "id": 38441,
       "name": "Tourrider Premium",
       "slug": "tourrider-premium"
+    },
+    {
+      "id": 38859,
+      "name": "LS1",
+      "slug": "ls1"
+    },
+    {
+      "id": 38860,
+      "name": "LS3",
+      "slug": "ls3"
     }
   ]
 }

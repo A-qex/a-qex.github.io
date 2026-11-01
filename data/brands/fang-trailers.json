@@ -1,0 +1,13 @@
+{
+  "id": 14259,
+  "name": "FANG TRAILERS",
+  "slug": "fang-trailers",
+  "logo": "logos/fang-trailers.svg",
+  "models": [
+    {
+      "id": 38641,
+      "name": "Fang Trailers",
+      "slug": "fang-trailers"
+    }
+  ]
+}

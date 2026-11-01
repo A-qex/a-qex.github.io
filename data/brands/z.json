@@ -8431,7 +8431,7 @@
     },
     {
       "id": 33987,
-      "name": "TRUCK",
+      "name": "Truck",
       "slug": "truck"
     },
     {
@@ -8441,7 +8441,7 @@
     },
     {
       "id": 33989,
-      "name": "TOUR",
+      "name": "Tour",
       "slug": "tour"
     },
     {
@@ -9423,6 +9423,326 @@
       "id": 38561,
       "name": "JY200T",
       "slug": "jy200t"
+    },
+    {
+      "id": 38657,
+      "name": "Tiger",
+      "slug": "tiger"
+    },
+    {
+      "id": 38663,
+      "name": "Falcon, XDV, SMax",
+      "slug": "falcon-xdv-smax"
+    },
+    {
+      "id": 38669,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 38676,
+      "name": "Matrix, Adonis",
+      "slug": "matrix-adonis"
+    },
+    {
+      "id": 38688,
+      "name": "Hawk",
+      "slug": "hawk"
+    },
+    {
+      "id": 38693,
+      "name": "Q-Max",
+      "slug": "q-max"
+    },
+    {
+      "id": 38699,
+      "name": "Jet",
+      "slug": "jet"
+    },
+    {
+      "id": 38706,
+      "name": "Force",
+      "slug": "force"
+    },
+    {
+      "id": 38712,
+      "name": "AGV",
+      "slug": "agv"
+    },
+    {
+      "id": 38718,
+      "name": "Nova",
+      "slug": "nova"
+    },
+    {
+      "id": 38724,
+      "name": "ZRV",
+      "slug": "zrv"
+    },
+    {
+      "id": 38730,
+      "name": "Cappuccino",
+      "slug": "cappuccino"
+    },
+    {
+      "id": 38736,
+      "name": "Blazer",
+      "slug": "blazer"
+    },
+    {
+      "id": 38742,
+      "name": "TVX",
+      "slug": "tvx"
+    },
+    {
+      "id": 38748,
+      "name": "Ares",
+      "slug": "ares"
+    },
+    {
+      "id": 38754,
+      "name": "CPX",
+      "slug": "cpx"
+    },
+    {
+      "id": 38760,
+      "name": "Warrior",
+      "slug": "warrior"
+    },
+    {
+      "id": 38766,
+      "name": "Brave",
+      "slug": "brave"
+    },
+    {
+      "id": 38771,
+      "name": "ADV",
+      "slug": "adv"
+    },
+    {
+      "id": 38778,
+      "name": "Z-Max",
+      "slug": "z-max"
+    },
+    {
+      "id": 38784,
+      "name": "New Click",
+      "slug": "new-click"
+    },
+    {
+      "id": 38790,
+      "name": "CPX II",
+      "slug": "cpx-ii"
+    },
+    {
+      "id": 38796,
+      "name": "Tank I",
+      "slug": "tank-i"
+    },
+    {
+      "id": 38802,
+      "name": "Tank II",
+      "slug": "tank-ii"
+    },
+    {
+      "id": 38808,
+      "name": "R200",
+      "slug": "r200"
+    },
+    {
+      "id": 38814,
+      "name": "Z-Max II",
+      "slug": "z-max-ii"
+    },
+    {
+      "id": 38826,
+      "name": "FS, NVX",
+      "slug": "fs-nvx"
+    },
+    {
+      "id": 38838,
+      "name": "Tiger, New Click II, V300I",
+      "slug": "tiger-new-click-ii-v300i"
+    },
+    {
+      "id": 38859,
+      "name": "LS1",
+      "slug": "ls1"
+    },
+    {
+      "id": 38860,
+      "name": "LS3",
+      "slug": "ls3"
+    },
+    {
+      "id": 38902,
+      "name": "HM3 BEVBX",
+      "slug": "hm3-bevbx"
+    },
+    {
+      "id": 38903,
+      "name": "HM3 BEVDD",
+      "slug": "hm3-bevdd"
+    },
+    {
+      "id": 38904,
+      "name": "HM3 BEVRD",
+      "slug": "hm3-bevrd"
+    },
+    {
+      "id": 38905,
+      "name": "HM3 BEVRF",
+      "slug": "hm3-bevrf"
+    },
+    {
+      "id": 38906,
+      "name": "HM4 BEVBX",
+      "slug": "hm4-bevbx"
+    },
+    {
+      "id": 38907,
+      "name": "HM4 BEVRF",
+      "slug": "hm4-bevrf"
+    },
+    {
+      "id": 38908,
+      "name": "HM5 BEVBX",
+      "slug": "hm5-bevbx"
+    },
+    {
+      "id": 38909,
+      "name": "HM5 BEVRF",
+      "slug": "hm5-bevrf"
+    },
+    {
+      "id": 38910,
+      "name": "HM5 BEVSW",
+      "slug": "hm5-bevsw"
+    },
+    {
+      "id": 38911,
+      "name": "HM5 BEVTR",
+      "slug": "hm5-bevtr"
+    },
+    {
+      "id": 38912,
+      "name": "HM5 BEVWT",
+      "slug": "hm5-bevwt"
+    },
+    {
+      "id": 38913,
+      "name": "HM6 BEVBX",
+      "slug": "hm6-bevbx"
+    },
+    {
+      "id": 38914,
+      "name": "HM6 BEVGT",
+      "slug": "hm6-bevgt"
+    },
+    {
+      "id": 38915,
+      "name": "HM6 BEVOB",
+      "slug": "hm6-bevob"
+    },
+    {
+      "id": 38916,
+      "name": "HM6 BEVOT",
+      "slug": "hm6-bevot"
+    },
+    {
+      "id": 38917,
+      "name": "HM6 BEVRF",
+      "slug": "hm6-bevrf"
+    },
+    {
+      "id": 38918,
+      "name": "HM6 BEVTR",
+      "slug": "hm6-bevtr"
+    },
+    {
+      "id": 38919,
+      "name": "HM6 BEVWT",
+      "slug": "hm6-bevwt"
+    },
+    {
+      "id": 38920,
+      "name": "HM7 BEVBX",
+      "slug": "hm7-bevbx"
+    },
+    {
+      "id": 38921,
+      "name": "HM7 BEVGT",
+      "slug": "hm7-bevgt"
+    },
+    {
+      "id": 38922,
+      "name": "HM7 BEVOG",
+      "slug": "hm7-bevog"
+    },
+    {
+      "id": 38923,
+      "name": "HM7 BEVRF",
+      "slug": "hm7-bevrf"
+    },
+    {
+      "id": 38924,
+      "name": "HM7 BEVTR",
+      "slug": "hm7-bevtr"
+    },
+    {
+      "id": 38925,
+      "name": "HM8 BEVCM",
+      "slug": "hm8-bevcm"
+    },
+    {
+      "id": 38926,
+      "name": "HM8 BEVDT",
+      "slug": "hm8-bevdt"
+    },
+    {
+      "id": 38927,
+      "name": "HM8 BEVG3",
+      "slug": "hm8-bevg3"
+    },
+    {
+      "id": 38928,
+      "name": "HM8 BEVG4",
+      "slug": "hm8-bevg4"
+    },
+    {
+      "id": 38929,
+      "name": "HM8 BEVGT",
+      "slug": "hm8-bevgt"
+    },
+    {
+      "id": 38930,
+      "name": "HM8 BEVTR",
+      "slug": "hm8-bevtr"
+    },
+    {
+      "id": 38931,
+      "name": "HM8 BEVS3",
+      "slug": "hm8-bevs3"
+    },
+    {
+      "id": 38932,
+      "name": "HM8 BEVS4",
+      "slug": "hm8-bevs4"
+    },
+    {
+      "id": 38933,
+      "name": "HM8 BEVSM",
+      "slug": "hm8-bevsm"
+    },
+    {
+      "id": 38934,
+      "name": "HM8 BEVSM",
+      "slug": "hm8-bevsm"
+    },
+    {
+      "id": 38969,
+      "name": "Tank",
+      "slug": "tank"
     }
   ]
 }

@@ -13,6 +13,36 @@
       "id": 36089,
       "name": "Fusion",
       "slug": "fusion"
+    },
+    {
+      "id": 38632,
+      "name": "2+2",
+      "slug": "2-2"
+    },
+    {
+      "id": 38633,
+      "name": "4+2",
+      "slug": "4-2"
+    },
+    {
+      "id": 38634,
+      "name": "6+2",
+      "slug": "6-2"
+    },
+    {
+      "id": 38635,
+      "name": "Utility Short Bed",
+      "slug": "utility-short-bed"
+    },
+    {
+      "id": 38636,
+      "name": "Utility Long Bed",
+      "slug": "utility-long-bed"
+    },
+    {
+      "id": 38637,
+      "name": "Utility 4",
+      "slug": "utility-4"
     }
   ]
 }

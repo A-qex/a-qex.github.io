@@ -1108,6 +1108,11 @@
       "id": 38607,
       "name": "Silver Cloud",
       "slug": "silver-cloud"
+    },
+    {
+      "id": 38646,
+      "name": "MudBug",
+      "slug": "mudbug"
     }
   ]
 }

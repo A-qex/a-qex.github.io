@@ -13,6 +13,31 @@
       "id": 29553,
       "name": "Asphalt",
       "slug": "asphalt"
+    },
+    {
+      "id": 38627,
+      "name": "e2",
+      "slug": "e2"
+    },
+    {
+      "id": 38628,
+      "name": "e4",
+      "slug": "e4"
+    },
+    {
+      "id": 38629,
+      "name": "e6",
+      "slug": "e6"
+    },
+    {
+      "id": 38630,
+      "name": "eLXD",
+      "slug": "elxd"
+    },
+    {
+      "id": 38631,
+      "name": "eX",
+      "slug": "ex"
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "id": 14294,
+  "name": "ARMANDO REMOLQUES Y TANQUES",
+  "slug": "armando-remolques-y-tanques",
+  "logo": "logos/armando-remolques-y-tanques.svg",
+  "models": [
+    {
+      "id": 38967,
+      "name": "Armando Remolques Y Tanques",
+      "slug": "armando-remolques-y-tanques"
+    }
+  ]
+}

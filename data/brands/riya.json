@@ -1,0 +1,158 @@
+{
+  "id": 14263,
+  "name": "RIYA",
+  "slug": "riya",
+  "logo": "logos/riya.svg",
+  "models": [
+    {
+      "id": 8628,
+      "name": "ZHEJIANG RIYA MOTORCYCLE CO",
+      "slug": "zhejiang-riya-motorcycle-co"
+    },
+    {
+      "id": 38655,
+      "name": "Tiger",
+      "slug": "tiger"
+    },
+    {
+      "id": 38661,
+      "name": "Falcon, XDV, SMax",
+      "slug": "falcon-xdv-smax"
+    },
+    {
+      "id": 38667,
+      "name": "BWS",
+      "slug": "bws"
+    },
+    {
+      "id": 38673,
+      "name": "Matrix, Adonis",
+      "slug": "matrix-adonis"
+    },
+    {
+      "id": 38685,
+      "name": "Hawk",
+      "slug": "hawk"
+    },
+    {
+      "id": 38691,
+      "name": "Q-Max",
+      "slug": "q-max"
+    },
+    {
+      "id": 38697,
+      "name": "Jet",
+      "slug": "jet"
+    },
+    {
+      "id": 38703,
+      "name": "Tank",
+      "slug": "tank"
+    },
+    {
+      "id": 38704,
+      "name": "Force",
+      "slug": "force"
+    },
+    {
+      "id": 38710,
+      "name": "AGV",
+      "slug": "agv"
+    },
+    {
+      "id": 38716,
+      "name": "Nova",
+      "slug": "nova"
+    },
+    {
+      "id": 38722,
+      "name": "ZRV",
+      "slug": "zrv"
+    },
+    {
+      "id": 38728,
+      "name": "Cappuccino",
+      "slug": "cappuccino"
+    },
+    {
+      "id": 38734,
+      "name": "Blazer",
+      "slug": "blazer"
+    },
+    {
+      "id": 38740,
+      "name": "TVX",
+      "slug": "tvx"
+    },
+    {
+      "id": 38746,
+      "name": "Ares",
+      "slug": "ares"
+    },
+    {
+      "id": 38752,
+      "name": "CPX",
+      "slug": "cpx"
+    },
+    {
+      "id": 38758,
+      "name": "Warrior",
+      "slug": "warrior"
+    },
+    {
+      "id": 38764,
+      "name": "Brave",
+      "slug": "brave"
+    },
+    {
+      "id": 38770,
+      "name": "ADV",
+      "slug": "adv"
+    },
+    {
+      "id": 38776,
+      "name": "Z-Max",
+      "slug": "z-max"
+    },
+    {
+      "id": 38782,
+      "name": "New Click",
+      "slug": "new-click"
+    },
+    {
+      "id": 38788,
+      "name": "CPX II",
+      "slug": "cpx-ii"
+    },
+    {
+      "id": 38794,
+      "name": "Tank I",
+      "slug": "tank-i"
+    },
+    {
+      "id": 38800,
+      "name": "Tank II",
+      "slug": "tank-ii"
+    },
+    {
+      "id": 38806,
+      "name": "R200",
+      "slug": "r200"
+    },
+    {
+      "id": 38812,
+      "name": "Z-Max II",
+      "slug": "z-max-ii"
+    },
+    {
+      "id": 38824,
+      "name": "FS, NVX",
+      "slug": "fs-nvx"
+    },
+    {
+      "id": 38836,
+      "name": "Tiger, New Click II, V300I",
+      "slug": "tiger-new-click-ii-v300i"
+    }
+  ]
+}

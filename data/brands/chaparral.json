@@ -1,0 +1,18 @@
+{
+  "id": 14282,
+  "name": "CHAPARRAL",
+  "slug": "chaparral",
+  "logo": "logos/chaparral.svg",
+  "models": [
+    {
+      "id": 18967,
+      "name": "CHAPARRAL TRAILERS OF IOWA",
+      "slug": "chaparral-trailers-of-iowa"
+    },
+    {
+      "id": 38866,
+      "name": "Chaparral",
+      "slug": "chaparral"
+    }
+  ]
+}

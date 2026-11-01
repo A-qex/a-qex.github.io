@@ -1,0 +1,13 @@
+{
+  "id": 14261,
+  "name": "KEARNEY TRAILERS",
+  "slug": "kearney-trailers",
+  "logo": "logos/kearney-trailers.svg",
+  "models": [
+    {
+      "id": 38653,
+      "name": "Kearney Trailers",
+      "slug": "kearney-trailers"
+    }
+  ]
+}

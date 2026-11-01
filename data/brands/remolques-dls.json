@@ -1,0 +1,13 @@
+{
+  "id": 14279,
+  "name": "REMOLQUES DLS",
+  "slug": "remolques-dls",
+  "logo": "logos/remolques-dls.svg",
+  "models": [
+    {
+      "id": 38863,
+      "name": "Remolques DLS",
+      "slug": "remolques-dls"
+    }
+  ]
+}

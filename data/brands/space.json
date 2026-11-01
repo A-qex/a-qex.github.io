@@ -23,6 +23,16 @@
       "id": 28421,
       "name": "SPACE Trailer",
       "slug": "space-trailer"
+    },
+    {
+      "id": 38857,
+      "name": "Standard",
+      "slug": "standard"
+    },
+    {
+      "id": 38858,
+      "name": "XL",
+      "slug": "xl"
     }
   ]
 }

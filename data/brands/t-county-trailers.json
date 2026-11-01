@@ -1,0 +1,13 @@
+{
+  "id": 14283,
+  "name": "T-COUNTY TRAILERS",
+  "slug": "t-county-trailers",
+  "logo": "logos/t-county-trailers.svg",
+  "models": [
+    {
+      "id": 38899,
+      "name": "T-County Trailers",
+      "slug": "t-county-trailers"
+    }
+  ]
+}

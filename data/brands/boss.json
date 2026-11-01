@@ -133,6 +133,51 @@
       "id": 38610,
       "name": "Ranch Boss",
       "slug": "ranch-boss"
+    },
+    {
+      "id": 38938,
+      "name": "M Series",
+      "slug": "m-series"
+    },
+    {
+      "id": 38941,
+      "name": "M Max Series",
+      "slug": "m-max-series"
+    },
+    {
+      "id": 38944,
+      "name": "W Series",
+      "slug": "w-series"
+    },
+    {
+      "id": 38947,
+      "name": "S Series",
+      "slug": "s-series"
+    },
+    {
+      "id": 38950,
+      "name": "X Series",
+      "slug": "x-series"
+    },
+    {
+      "id": 38953,
+      "name": "T Series",
+      "slug": "t-series"
+    },
+    {
+      "id": 38956,
+      "name": "Z Series",
+      "slug": "z-series"
+    },
+    {
+      "id": 38959,
+      "name": "H Series",
+      "slug": "h-series"
+    },
+    {
+      "id": 38962,
+      "name": "C Series",
+      "slug": "c-series"
     }
   ]
 }

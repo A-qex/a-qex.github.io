@@ -1,0 +1,13 @@
+{
+  "id": 14285,
+  "name": "TENNESSEE VALLEY CUSTOM",
+  "slug": "tennessee-valley-custom",
+  "logo": "logos/tennessee-valley-custom.svg",
+  "models": [
+    {
+      "id": 38901,
+      "name": "Tennessee Valley Custom",
+      "slug": "tennessee-valley-custom"
+    }
+  ]
+}
