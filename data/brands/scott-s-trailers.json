@@ -1,0 +1,13 @@
+{
+  "id": 14308,
+  "name": "SCOTT'S TRAILERS",
+  "slug": "scott-s-trailers",
+  "logo": "logos/scott-s-trailers.svg",
+  "models": [
+    {
+      "id": 39056,
+      "name": "Scott's Trailers",
+      "slug": "scott-s-trailers"
+    }
+  ]
+}

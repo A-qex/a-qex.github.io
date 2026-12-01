@@ -808,6 +808,11 @@
       "id": 39025,
       "name": "Frank",
       "slug": "frank"
+    },
+    {
+      "id": 39094,
+      "name": "Power Tower",
+      "slug": "power-tower"
     }
   ]
 }

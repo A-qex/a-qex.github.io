@@ -23,6 +23,11 @@
       "id": 33096,
       "name": "MCD",
       "slug": "mcd"
+    },
+    {
+      "id": 39067,
+      "name": "MCD Trailers USA",
+      "slug": "mcd-trailers-usa"
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "id": 14314,
+  "name": "FCI",
+  "slug": "fci",
+  "logo": "logos/fci.svg",
+  "models": [
+    {
+      "id": 39069,
+      "name": "FCI",
+      "slug": "fci"
+    }
+  ]
+}

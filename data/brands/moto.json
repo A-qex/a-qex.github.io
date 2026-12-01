@@ -7766,7 +7766,7 @@
     },
     {
       "id": 33472,
-      "name": "LAZER 6",
+      "name": "Lazer 6",
       "slug": "lazer-6"
     },
     {
@@ -9418,6 +9418,11 @@
       "id": 38934,
       "name": "HM8 BEVSM",
       "slug": "hm8-bevsm"
+    },
+    {
+      "id": 39064,
+      "name": "SFU",
+      "slug": "sfu"
     }
   ]
 }

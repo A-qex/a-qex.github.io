@@ -1,0 +1,13 @@
+{
+  "id": 14305,
+  "name": "WEST MAUI TRAILERS",
+  "slug": "west-maui-trailers",
+  "logo": "logos/west-maui-trailers.svg",
+  "models": [
+    {
+      "id": 39053,
+      "name": "West Maui Trailers",
+      "slug": "west-maui-trailers"
+    }
+  ]
+}

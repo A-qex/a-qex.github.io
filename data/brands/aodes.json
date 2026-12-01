@@ -68,6 +68,96 @@
       "id": 37327,
       "name": "E-ShuttleCross",
       "slug": "e-shuttlecross"
+    },
+    {
+      "id": 39118,
+      "name": "ATV300",
+      "slug": "atv300"
+    },
+    {
+      "id": 39119,
+      "name": "ATV525",
+      "slug": "atv525"
+    },
+    {
+      "id": 39121,
+      "name": "ATV625",
+      "slug": "atv625"
+    },
+    {
+      "id": 39122,
+      "name": "ATV650",
+      "slug": "atv650"
+    },
+    {
+      "id": 39124,
+      "name": "ATV650-Mud",
+      "slug": "atv650-mud"
+    },
+    {
+      "id": 39125,
+      "name": "ATV800",
+      "slug": "atv800"
+    },
+    {
+      "id": 39127,
+      "name": "ATV800-Mud",
+      "slug": "atv800-mud"
+    },
+    {
+      "id": 39128,
+      "name": "ATV1000",
+      "slug": "atv1000"
+    },
+    {
+      "id": 39130,
+      "name": "ATV1000-Mud",
+      "slug": "atv1000-mud"
+    },
+    {
+      "id": 39131,
+      "name": "ATV580",
+      "slug": "atv580"
+    },
+    {
+      "id": 39132,
+      "name": "ATV580-Mud",
+      "slug": "atv580-mud"
+    },
+    {
+      "id": 39133,
+      "name": "ATV700",
+      "slug": "atv700"
+    },
+    {
+      "id": 39134,
+      "name": "ATV700-Mud",
+      "slug": "atv700-mud"
+    },
+    {
+      "id": 39135,
+      "name": "UTV550",
+      "slug": "utv550"
+    },
+    {
+      "id": 39136,
+      "name": "UTV650",
+      "slug": "utv650"
+    },
+    {
+      "id": 39137,
+      "name": "UTV800",
+      "slug": "utv800"
+    },
+    {
+      "id": 39138,
+      "name": "UTV1000",
+      "slug": "utv1000"
+    },
+    {
+      "id": 39139,
+      "name": "UTVE15",
+      "slug": "utve15"
     }
   ]
 }

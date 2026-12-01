@@ -1,0 +1,13 @@
+{
+  "id": 14302,
+  "name": "BULL FORCE",
+  "slug": "bull-force",
+  "logo": "logos/bull-force.svg",
+  "models": [
+    {
+      "id": 39047,
+      "name": "Bull Force",
+      "slug": "bull-force"
+    }
+  ]
+}

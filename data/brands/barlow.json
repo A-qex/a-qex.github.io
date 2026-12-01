@@ -1,0 +1,18 @@
+{
+  "id": 14315,
+  "name": "BARLOW",
+  "slug": "barlow",
+  "logo": "logos/barlow.svg",
+  "models": [
+    {
+      "id": 16234,
+      "name": "Barlow's Welding",
+      "slug": "barlow-s-welding"
+    },
+    {
+      "id": 39071,
+      "name": "Barlow",
+      "slug": "barlow"
+    }
+  ]
+}

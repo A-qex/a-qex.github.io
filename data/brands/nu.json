@@ -6158,6 +6158,16 @@
       "id": 38854,
       "name": "Double M Manufacturing",
       "slug": "double-m-manufacturing"
+    },
+    {
+      "id": 39040,
+      "name": "Buddy Kick 125i",
+      "slug": "buddy-kick-125i"
+    },
+    {
+      "id": 39041,
+      "name": "Rumbler 50",
+      "slug": "rumbler-50"
     }
   ]
 }

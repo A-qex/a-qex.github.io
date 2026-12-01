@@ -1,0 +1,18 @@
+{
+  "id": 14309,
+  "name": "JUNJIN",
+  "slug": "junjin",
+  "logo": "logos/junjin.svg",
+  "models": [
+    {
+      "id": 39057,
+      "name": "JLP Series",
+      "slug": "jlp-series"
+    },
+    {
+      "id": 39058,
+      "name": "JSP Series",
+      "slug": "jsp-series"
+    }
+  ]
+}

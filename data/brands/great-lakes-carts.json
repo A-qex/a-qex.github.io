@@ -1,0 +1,13 @@
+{
+  "id": 14328,
+  "name": "GREAT LAKES CARTS",
+  "slug": "great-lakes-carts",
+  "logo": "logos/great-lakes-carts.svg",
+  "models": [
+    {
+      "id": 39159,
+      "name": "Great Lakes Carts",
+      "slug": "great-lakes-carts"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 14301,
+  "name": "BHX",
+  "slug": "bhx",
+  "logo": "logos/bhx.svg",
+  "models": [
+    {
+      "id": 39046,
+      "name": "BHX",
+      "slug": "bhx"
+    }
+  ]
+}

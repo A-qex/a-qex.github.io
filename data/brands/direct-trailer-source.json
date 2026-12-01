@@ -1,0 +1,13 @@
+{
+  "id": 14324,
+  "name": "DIRECT TRAILER SOURCE",
+  "slug": "direct-trailer-source",
+  "logo": "logos/direct-trailer-source.svg",
+  "models": [
+    {
+      "id": 39109,
+      "name": "Direct Trailer Source",
+      "slug": "direct-trailer-source"
+    }
+  ]
+}

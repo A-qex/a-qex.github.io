@@ -346,8 +346,8 @@
     },
     {
       "id": 3654,
-      "name": "VFR750F",
-      "slug": "vfr750f"
+      "name": "VFR750F (Interceptor)",
+      "slug": "vfr750f-interceptor"
     },
     {
       "id": 3666,
@@ -6488,6 +6488,36 @@
       "id": 38527,
       "name": "Dark Flag",
       "slug": "dark-flag"
+    },
+    {
+      "id": 39114,
+      "name": "Police Pan America",
+      "slug": "police-pan-america"
+    },
+    {
+      "id": 39115,
+      "name": "Street Glide 3",
+      "slug": "street-glide-3"
+    },
+    {
+      "id": 39116,
+      "name": "CVO Street Glide 3",
+      "slug": "cvo-street-glide-3"
+    },
+    {
+      "id": 39140,
+      "name": "Thirty-Six Springer",
+      "slug": "thirty-six-springer"
+    },
+    {
+      "id": 39141,
+      "name": "Harley-Davidson Sprint 440",
+      "slug": "harley-davidson-sprint-440"
+    },
+    {
+      "id": 39142,
+      "name": "Road King ST",
+      "slug": "road-king-st"
     }
   ]
 }

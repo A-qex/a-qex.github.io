@@ -1,0 +1,13 @@
+{
+  "id": 14320,
+  "name": "GALACTICA INVESTMENT",
+  "slug": "galactica-investment",
+  "logo": "logos/galactica-investment.svg",
+  "models": [
+    {
+      "id": 39095,
+      "name": "Galactica Investment",
+      "slug": "galactica-investment"
+    }
+  ]
+}

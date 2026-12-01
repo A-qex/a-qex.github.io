@@ -583,6 +583,11 @@
       "id": 37620,
       "name": "Worldwide Trailers USA",
       "slug": "worldwide-trailers-usa"
+    },
+    {
+      "id": 39067,
+      "name": "MCD Trailers USA",
+      "slug": "mcd-trailers-usa"
     }
   ]
 }

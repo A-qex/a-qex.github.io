@@ -7516,22 +7516,22 @@
     },
     {
       "id": 30432,
-      "name": "EAGLE",
+      "name": "Eagle",
       "slug": "eagle"
     },
     {
       "id": 30433,
-      "name": "TRENDY",
+      "name": "Trendy",
       "slug": "trendy"
     },
     {
       "id": 30434,
-      "name": "ANGEL",
+      "name": "Angel",
       "slug": "angel"
     },
     {
       "id": 30435,
-      "name": "RETRO",
+      "name": "Retro",
       "slug": "retro"
     },
     {
@@ -7556,7 +7556,7 @@
     },
     {
       "id": 30440,
-      "name": "MIRAGE",
+      "name": "Mirage",
       "slug": "mirage"
     },
     {
@@ -7581,17 +7581,17 @@
     },
     {
       "id": 30445,
-      "name": "CLICK",
+      "name": "Click",
       "slug": "click"
     },
     {
       "id": 30446,
-      "name": "BIG BOY",
+      "name": "Big Boy",
       "slug": "big-boy"
     },
     {
       "id": 30447,
-      "name": "RAVIDA",
+      "name": "Ravida",
       "slug": "ravida"
     },
     {
@@ -8361,8 +8361,8 @@
     },
     {
       "id": 33926,
-      "name": "Coral",
-      "slug": "coral"
+      "name": "Coral, Tidal",
+      "slug": "coral-tidal"
     },
     {
       "id": 33927,
@@ -8711,8 +8711,8 @@
     },
     {
       "id": 35183,
-      "name": "Montage",
-      "slug": "montage"
+      "name": "Montage, Florence",
+      "slug": "montage-florence"
     },
     {
       "id": 35184,
@@ -9351,8 +9351,8 @@
     },
     {
       "id": 37987,
-      "name": "ADV",
-      "slug": "adv"
+      "name": "ADV, Fennec",
+      "slug": "adv-fennec"
     },
     {
       "id": 38005,
@@ -9743,6 +9743,41 @@
       "id": 38969,
       "name": "Tank",
       "slug": "tank"
+    },
+    {
+      "id": 39042,
+      "name": "GSX-S1000GT+",
+      "slug": "gsx-s1000gt"
+    },
+    {
+      "id": 39043,
+      "name": "DR-Z4SM",
+      "slug": "dr-z4sm"
+    },
+    {
+      "id": 39044,
+      "name": "GSX-S1000GX",
+      "slug": "gsx-s1000gx"
+    },
+    {
+      "id": 39073,
+      "name": "GU250",
+      "slug": "gu250"
+    },
+    {
+      "id": 39110,
+      "name": "ZN150T, Falcon",
+      "slug": "zn150t-falcon"
+    },
+    {
+      "id": 39111,
+      "name": "Vittoria",
+      "slug": "vittoria"
+    },
+    {
+      "id": 39112,
+      "name": "Papio",
+      "slug": "papio"
     }
   ]
 }

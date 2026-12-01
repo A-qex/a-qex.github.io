@@ -1,0 +1,58 @@
+{
+  "id": 14318,
+  "name": "JIEDI",
+  "slug": "jiedi",
+  "logo": "logos/jiedi.svg",
+  "models": [
+    {
+      "id": 39075,
+      "name": "KPR350",
+      "slug": "kpr350"
+    },
+    {
+      "id": 39077,
+      "name": "KP350",
+      "slug": "kp350"
+    },
+    {
+      "id": 39079,
+      "name": "K333",
+      "slug": "k333"
+    },
+    {
+      "id": 39081,
+      "name": "NK333",
+      "slug": "nk333"
+    },
+    {
+      "id": 39083,
+      "name": "FR750",
+      "slug": "fr750"
+    },
+    {
+      "id": 39085,
+      "name": "Kylin750",
+      "slug": "kylin750"
+    },
+    {
+      "id": 39087,
+      "name": "K750",
+      "slug": "k750"
+    },
+    {
+      "id": 39089,
+      "name": "NK250",
+      "slug": "nk250"
+    },
+    {
+      "id": 39091,
+      "name": "K250",
+      "slug": "k250"
+    },
+    {
+      "id": 39093,
+      "name": "FR750B",
+      "slug": "fr750b"
+    }
+  ]
+}

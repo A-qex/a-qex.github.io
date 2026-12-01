@@ -96,13 +96,23 @@
     },
     {
       "id": 36704,
-      "name": "RAIDER",
+      "name": "Raider",
       "slug": "raider"
     },
     {
       "id": 36705,
       "name": "STRIKER",
       "slug": "striker"
+    },
+    {
+      "id": 39048,
+      "name": "RaiderXC",
+      "slug": "raiderxc"
+    },
+    {
+      "id": 39049,
+      "name": "RaiderN",
+      "slug": "raidern"
     }
   ]
 }

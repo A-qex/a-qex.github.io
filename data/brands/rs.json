@@ -17046,7 +17046,7 @@
     },
     {
       "id": 33472,
-      "name": "LAZER 6",
+      "name": "Lazer 6",
       "slug": "lazer-6"
     },
     {
@@ -19238,6 +19238,41 @@
       "id": 38899,
       "name": "T-County Trailers",
       "slug": "t-county-trailers"
+    },
+    {
+      "id": 39040,
+      "name": "Buddy Kick 125i",
+      "slug": "buddy-kick-125i"
+    },
+    {
+      "id": 39041,
+      "name": "Rumbler 50",
+      "slug": "rumbler-50"
+    },
+    {
+      "id": 39050,
+      "name": "Firehole Trailers",
+      "slug": "firehole-trailers"
+    },
+    {
+      "id": 39053,
+      "name": "West Maui Trailers",
+      "slug": "west-maui-trailers"
+    },
+    {
+      "id": 39055,
+      "name": "Patriot Trailers",
+      "slug": "patriot-trailers"
+    },
+    {
+      "id": 39056,
+      "name": "Scott's Trailers",
+      "slug": "scott-s-trailers"
+    },
+    {
+      "id": 39067,
+      "name": "MCD Trailers USA",
+      "slug": "mcd-trailers-usa"
     }
   ]
 }

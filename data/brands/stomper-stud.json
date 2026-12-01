@@ -1,0 +1,23 @@
+{
+  "id": 14323,
+  "name": "STOMPER STUD",
+  "slug": "stomper-stud",
+  "logo": "logos/stomper-stud.svg",
+  "models": [
+    {
+      "id": 39100,
+      "name": "A36",
+      "slug": "a36"
+    },
+    {
+      "id": 39102,
+      "name": "A41",
+      "slug": "a41"
+    },
+    {
+      "id": 39104,
+      "name": "A47",
+      "slug": "a47"
+    }
+  ]
+}

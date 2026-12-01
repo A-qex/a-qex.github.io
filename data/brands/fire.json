@@ -278,6 +278,11 @@
       "id": 36951,
       "name": "Firebolt Equipment",
       "slug": "firebolt-equipment"
+    },
+    {
+      "id": 39050,
+      "name": "Firehole Trailers",
+      "slug": "firehole-trailers"
     }
   ]
 }

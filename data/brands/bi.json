@@ -3755,6 +3755,11 @@
       "slug": "venture"
     },
     {
+      "id": 38079,
+      "name": "XY6000DGY",
+      "slug": "xy6000dgy"
+    },
+    {
       "id": 38253,
       "name": "Juniper",
       "slug": "juniper"
@@ -4058,6 +4063,11 @@
       "id": 39026,
       "name": "Frank",
       "slug": "frank"
+    },
+    {
+      "id": 39113,
+      "name": "XY4000DGY",
+      "slug": "xy4000dgy"
     }
   ]
 }

@@ -301,8 +301,8 @@
     },
     {
       "id": 33926,
-      "name": "Coral",
-      "slug": "coral"
+      "name": "Coral, Tidal",
+      "slug": "coral-tidal"
     },
     {
       "id": 33927,
@@ -401,8 +401,8 @@
     },
     {
       "id": 35183,
-      "name": "Montage",
-      "slug": "montage"
+      "name": "Montage, Florence",
+      "slug": "montage-florence"
     },
     {
       "id": 35184,
@@ -466,8 +466,23 @@
     },
     {
       "id": 37987,
-      "name": "ADV",
-      "slug": "adv"
+      "name": "ADV, Fennec",
+      "slug": "adv-fennec"
+    },
+    {
+      "id": 39110,
+      "name": "ZN150T, Falcon",
+      "slug": "zn150t-falcon"
+    },
+    {
+      "id": 39111,
+      "name": "Vittoria",
+      "slug": "vittoria"
+    },
+    {
+      "id": 39112,
+      "name": "Papio",
+      "slug": "papio"
     }
   ]
 }

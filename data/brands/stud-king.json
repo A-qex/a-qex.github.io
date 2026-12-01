@@ -1,0 +1,48 @@
+{
+  "id": 14322,
+  "name": "STUD KING",
+  "slug": "stud-king",
+  "logo": "logos/stud-king.svg",
+  "models": [
+    {
+      "id": 39098,
+      "name": "B25",
+      "slug": "b25"
+    },
+    {
+      "id": 39099,
+      "name": "B32",
+      "slug": "b32"
+    },
+    {
+      "id": 39101,
+      "name": "B38",
+      "slug": "b38"
+    },
+    {
+      "id": 39103,
+      "name": "B42",
+      "slug": "b42"
+    },
+    {
+      "id": 39105,
+      "name": "B48",
+      "slug": "b48"
+    },
+    {
+      "id": 39106,
+      "name": "B48MS",
+      "slug": "b48ms"
+    },
+    {
+      "id": 39107,
+      "name": "B53",
+      "slug": "b53"
+    },
+    {
+      "id": 39108,
+      "name": "B53MS",
+      "slug": "b53ms"
+    }
+  ]
+}

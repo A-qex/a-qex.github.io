@@ -1,0 +1,13 @@
+{
+  "id": 14312,
+  "name": "MCD TRAILERS USA",
+  "slug": "mcd-trailers-usa",
+  "logo": "logos/mcd-trailers-usa.svg",
+  "models": [
+    {
+      "id": 39067,
+      "name": "MCD Trailers USA",
+      "slug": "mcd-trailers-usa"
+    }
+  ]
+}

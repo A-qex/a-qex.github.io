@@ -1,0 +1,18 @@
+{
+  "id": 14300,
+  "name": "HOEFER",
+  "slug": "hoefer",
+  "logo": "logos/hoefer.svg",
+  "models": [
+    {
+      "id": 39038,
+      "name": "Jasper",
+      "slug": "jasper"
+    },
+    {
+      "id": 39039,
+      "name": "Sapphire",
+      "slug": "sapphire"
+    }
+  ]
+}

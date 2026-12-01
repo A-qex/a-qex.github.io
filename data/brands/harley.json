@@ -1903,6 +1903,36 @@
       "id": 38170,
       "name": "Electra Glide Ultra Classic 103 Shrine",
       "slug": "electra-glide-ultra-classic-103-shrine"
+    },
+    {
+      "id": 39114,
+      "name": "Police Pan America",
+      "slug": "police-pan-america"
+    },
+    {
+      "id": 39115,
+      "name": "Street Glide 3",
+      "slug": "street-glide-3"
+    },
+    {
+      "id": 39116,
+      "name": "CVO Street Glide 3",
+      "slug": "cvo-street-glide-3"
+    },
+    {
+      "id": 39140,
+      "name": "Thirty-Six Springer",
+      "slug": "thirty-six-springer"
+    },
+    {
+      "id": 39141,
+      "name": "Harley-Davidson Sprint 440",
+      "slug": "harley-davidson-sprint-440"
+    },
+    {
+      "id": 39142,
+      "name": "Road King ST",
+      "slug": "road-king-st"
     }
   ]
 }

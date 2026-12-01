@@ -1,0 +1,18 @@
+{
+  "id": 14325,
+  "name": "BINSEN",
+  "slug": "binsen",
+  "logo": "logos/binsen.svg",
+  "models": [
+    {
+      "id": 38079,
+      "name": "XY6000DGY",
+      "slug": "xy6000dgy"
+    },
+    {
+      "id": 39113,
+      "name": "XY4000DGY",
+      "slug": "xy4000dgy"
+    }
+  ]
+}

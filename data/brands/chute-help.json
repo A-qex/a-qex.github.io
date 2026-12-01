@@ -1,0 +1,13 @@
+{
+  "id": 14321,
+  "name": "CHUTE HELP",
+  "slug": "chute-help",
+  "logo": "logos/chute-help.svg",
+  "models": [
+    {
+      "id": 39097,
+      "name": "Chute Help",
+      "slug": "chute-help"
+    }
+  ]
+}

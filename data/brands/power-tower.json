@@ -1,0 +1,13 @@
+{
+  "id": 14319,
+  "name": "POWER TOWER",
+  "slug": "power-tower",
+  "logo": "logos/power-tower.svg",
+  "models": [
+    {
+      "id": 39094,
+      "name": "Power Tower",
+      "slug": "power-tower"
+    }
+  ]
+}

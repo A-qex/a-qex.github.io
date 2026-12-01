@@ -1,0 +1,18 @@
+{
+  "id": 14327,
+  "name": "SOLARIS",
+  "slug": "solaris",
+  "logo": "logos/solaris.svg",
+  "models": [
+    {
+      "id": 39153,
+      "name": "Urbino 40",
+      "slug": "urbino-40"
+    },
+    {
+      "id": 39154,
+      "name": "Urbino 60",
+      "slug": "urbino-60"
+    }
+  ]
+}

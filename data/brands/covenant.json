@@ -1,0 +1,18 @@
+{
+  "id": 14306,
+  "name": "COVENANT",
+  "slug": "covenant",
+  "logo": "logos/covenant.svg",
+  "models": [
+    {
+      "id": 22786,
+      "name": "New Covenant Mfg.",
+      "slug": "new-covenant-mfg"
+    },
+    {
+      "id": 39054,
+      "name": "Covenant",
+      "slug": "covenant"
+    }
+  ]
+}

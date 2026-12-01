@@ -140,11 +140,6 @@
       "slug": "vmax-1700"
     },
     {
-      "id": 11616,
-      "name": "XV250 V Star 250",
-      "slug": "xv250-v-star-250"
-    },
-    {
       "id": 11619,
       "name": "V Star 1100",
       "slug": "v-star-1100"
@@ -916,7 +911,7 @@
     },
     {
       "id": 29665,
-      "name": "GQX125 / Zuma 125",
+      "name": "GQX125/Zuma 125",
       "slug": "gqx125-zuma-125"
     },
     {
@@ -1061,8 +1056,8 @@
     },
     {
       "id": 31089,
-      "name": "Virago 250 (V-Star)",
-      "slug": "virago-250-v-star"
+      "name": "XV250 (Virago 250/V-Star 250)",
+      "slug": "xv250-virago-250-v-star-250"
     },
     {
       "id": 31090,
@@ -1358,6 +1353,11 @@
       "id": 38406,
       "name": "XSR155",
       "slug": "xsr155"
+    },
+    {
+      "id": 39045,
+      "name": "Route 66",
+      "slug": "route-66"
     }
   ]
 }

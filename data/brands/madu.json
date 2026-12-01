@@ -1,0 +1,13 @@
+{
+  "id": 14329,
+  "name": "MADU",
+  "slug": "madu",
+  "logo": "logos/madu.svg",
+  "models": [
+    {
+      "id": 39160,
+      "name": "Madu",
+      "slug": "madu"
+    }
+  ]
+}

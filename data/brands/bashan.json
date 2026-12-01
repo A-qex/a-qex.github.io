@@ -126,7 +126,7 @@
     },
     {
       "id": 33473,
-      "name": "SHARK 250",
+      "name": "Shark 250",
       "slug": "shark-250"
     },
     {
@@ -136,22 +136,17 @@
     },
     {
       "id": 33475,
-      "name": "TRAX250",
-      "slug": "trax250"
+      "name": "Trax 250",
+      "slug": "trax-250"
     },
     {
       "id": 33476,
-      "name": "STORM 250",
+      "name": "Storm 250",
       "slug": "storm-250"
     },
     {
-      "id": 33477,
-      "name": "CR250",
-      "slug": "cr250"
-    },
-    {
       "id": 33478,
-      "name": "MOTOMAX 250",
+      "name": "Motomax 250",
       "slug": "motomax-250"
     },
     {
@@ -161,7 +156,7 @@
     },
     {
       "id": 33480,
-      "name": "BROZZ 250",
+      "name": "Brozz 250",
       "slug": "brozz-250"
     },
     {
@@ -176,7 +171,7 @@
     },
     {
       "id": 33483,
-      "name": "PANTHER 250",
+      "name": "Panther 250",
       "slug": "panther-250"
     },
     {
@@ -191,23 +186,23 @@
     },
     {
       "id": 33486,
-      "name": "CLASSIC 250",
+      "name": "Classic 250",
       "slug": "classic-250"
     },
     {
       "id": 33487,
-      "name": "HYPER 250",
+      "name": "Hyper 250",
       "slug": "hyper-250"
     },
     {
       "id": 33488,
-      "name": "GSR300",
-      "slug": "gsr300"
+      "name": "GSR 300",
+      "slug": "gsr-300"
     },
     {
       "id": 33489,
-      "name": "RXE300",
-      "slug": "rxe300"
+      "name": "RXE 300",
+      "slug": "rxe-300"
     },
     {
       "id": 33490,
@@ -218,6 +213,51 @@
       "id": 33491,
       "name": "AK7000D",
       "slug": "ak7000d"
+    },
+    {
+      "id": 39143,
+      "name": "AK 550",
+      "slug": "ak-550"
+    },
+    {
+      "id": 39144,
+      "name": "CR 250",
+      "slug": "cr-250"
+    },
+    {
+      "id": 39146,
+      "name": "AWAK 300",
+      "slug": "awak-300"
+    },
+    {
+      "id": 39147,
+      "name": "AK4000D",
+      "slug": "ak4000d"
+    },
+    {
+      "id": 39148,
+      "name": "BS1600D",
+      "slug": "bs1600d"
+    },
+    {
+      "id": 39149,
+      "name": "VGO 125",
+      "slug": "vgo-125"
+    },
+    {
+      "id": 39150,
+      "name": "D-Max 125",
+      "slug": "d-max-125"
+    },
+    {
+      "id": 39151,
+      "name": "Bliz 125",
+      "slug": "bliz-125"
+    },
+    {
+      "id": 39152,
+      "name": "VEX 125",
+      "slug": "vex-125"
     }
   ]
 }

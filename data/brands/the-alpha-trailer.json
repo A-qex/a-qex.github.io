@@ -1,0 +1,13 @@
+{
+  "id": 14316,
+  "name": "THE ALPHA TRAILER",
+  "slug": "the-alpha-trailer",
+  "logo": "logos/the-alpha-trailer.svg",
+  "models": [
+    {
+      "id": 39072,
+      "name": "The Alpha Trailer",
+      "slug": "the-alpha-trailer"
+    }
+  ]
+}

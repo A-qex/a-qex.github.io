@@ -68,6 +68,11 @@
       "id": 36152,
       "name": "SVT",
       "slug": "svt"
+    },
+    {
+      "id": 39064,
+      "name": "SFU",
+      "slug": "sfu"
     }
   ]
 }

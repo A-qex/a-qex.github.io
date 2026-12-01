@@ -1,0 +1,13 @@
+{
+  "id": 14311,
+  "name": "QUADRA PUMPS",
+  "slug": "quadra-pumps",
+  "logo": "logos/quadra-pumps.svg",
+  "models": [
+    {
+      "id": 39066,
+      "name": "Quadra Pumps",
+      "slug": "quadra-pumps"
+    }
+  ]
+}

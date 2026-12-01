@@ -6,22 +6,22 @@
   "models": [
     {
       "id": 30432,
-      "name": "EAGLE",
+      "name": "Eagle",
       "slug": "eagle"
     },
     {
       "id": 30433,
-      "name": "TRENDY",
+      "name": "Trendy",
       "slug": "trendy"
     },
     {
       "id": 30434,
-      "name": "ANGEL",
+      "name": "Angel",
       "slug": "angel"
     },
     {
       "id": 30435,
-      "name": "RETRO",
+      "name": "Retro",
       "slug": "retro"
     },
     {
@@ -46,7 +46,7 @@
     },
     {
       "id": 30440,
-      "name": "MIRAGE",
+      "name": "Mirage",
       "slug": "mirage"
     },
     {
@@ -71,17 +71,17 @@
     },
     {
       "id": 30445,
-      "name": "CLICK",
+      "name": "Click",
       "slug": "click"
     },
     {
       "id": 30446,
-      "name": "BIG BOY",
+      "name": "Big Boy",
       "slug": "big-boy"
     },
     {
       "id": 30447,
-      "name": "RAVIDA",
+      "name": "Ravida",
       "slug": "ravida"
     },
     {
@@ -123,6 +123,11 @@
       "id": 33237,
       "name": "NMAX",
       "slug": "nmax"
+    },
+    {
+      "id": 39073,
+      "name": "GU250",
+      "slug": "gu250"
     }
   ]
 }

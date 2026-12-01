@@ -898,6 +898,21 @@
       "id": 38106,
       "name": "Boulevard S50",
       "slug": "boulevard-s50"
+    },
+    {
+      "id": 39042,
+      "name": "GSX-S1000GT+",
+      "slug": "gsx-s1000gt"
+    },
+    {
+      "id": 39043,
+      "name": "DR-Z4SM",
+      "slug": "dr-z4sm"
+    },
+    {
+      "id": 39044,
+      "name": "GSX-S1000GX",
+      "slug": "gsx-s1000gx"
     }
   ]
 }

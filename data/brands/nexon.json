@@ -1,0 +1,23 @@
+{
+  "id": 14310,
+  "name": "NEXON",
+  "slug": "nexon",
+  "logo": "logos/nexon.svg",
+  "models": [
+    {
+      "id": 39060,
+      "name": "GE Series",
+      "slug": "ge-series"
+    },
+    {
+      "id": 39061,
+      "name": "GH Series",
+      "slug": "gh-series"
+    },
+    {
+      "id": 39062,
+      "name": "GI Series",
+      "slug": "gi-series"
+    }
+  ]
+}

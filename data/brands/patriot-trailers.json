@@ -1,0 +1,13 @@
+{
+  "id": 14307,
+  "name": "PATRIOT TRAILERS",
+  "slug": "patriot-trailers",
+  "logo": "logos/patriot-trailers.svg",
+  "models": [
+    {
+      "id": 39055,
+      "name": "Patriot Trailers",
+      "slug": "patriot-trailers"
+    }
+  ]
+}

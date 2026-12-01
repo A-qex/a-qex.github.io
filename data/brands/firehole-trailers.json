@@ -1,0 +1,13 @@
+{
+  "id": 14303,
+  "name": "FIREHOLE TRAILERS",
+  "slug": "firehole-trailers",
+  "logo": "logos/firehole-trailers.svg",
+  "models": [
+    {
+      "id": 39050,
+      "name": "Firehole Trailers",
+      "slug": "firehole-trailers"
+    }
+  ]
+}

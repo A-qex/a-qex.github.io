@@ -23,6 +23,11 @@
       "id": 38449,
       "name": "Hauler XL",
       "slug": "hauler-xl"
+    },
+    {
+      "id": 39065,
+      "name": "Tour",
+      "slug": "tour"
     }
   ]
 }

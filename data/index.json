@@ -632,7 +632,7 @@
   {
     "name": "ACI",
     "slug": "aci",
-    "modelCount": 85
+    "modelCount": 86
   },
   {
     "name": "ACKER-BUILT",
@@ -2557,7 +2557,7 @@
   {
     "name": "AODES",
     "slug": "aodes",
-    "modelCount": 13
+    "modelCount": 31
   },
   {
     "name": "AP TRAILERS LLC",
@@ -3002,7 +3002,7 @@
   {
     "name": "ART",
     "slug": "art",
-    "modelCount": 447
+    "modelCount": 448
   },
   {
     "name": "ART IN MOTION",
@@ -3282,7 +3282,7 @@
   {
     "name": "ATR",
     "slug": "atr",
-    "modelCount": 50
+    "modelCount": 51
   },
   {
     "name": "ATRO",
@@ -3492,7 +3492,7 @@
   {
     "name": "AVI",
     "slug": "avi",
-    "modelCount": 449
+    "modelCount": 455
   },
   {
     "name": "AVILA MANUFACTURING",
@@ -4180,6 +4180,11 @@
     "modelCount": 1
   },
   {
+    "name": "BARLOW",
+    "slug": "barlow",
+    "modelCount": 2
+  },
+  {
     "name": "BARLOW'S WELDING",
     "slug": "barlow-s-welding",
     "modelCount": 1
@@ -4277,7 +4282,7 @@
   {
     "name": "BASHAN",
     "slug": "bashan",
-    "modelCount": 43
+    "modelCount": 51
   },
   {
     "name": "BASHI",
@@ -4732,7 +4737,7 @@
   {
     "name": "BENELLI",
     "slug": "benelli",
-    "modelCount": 16
+    "modelCount": 17
   },
   {
     "name": "BENNETT",
@@ -5015,9 +5020,14 @@
     "modelCount": 1
   },
   {
+    "name": "BHX",
+    "slug": "bhx",
+    "modelCount": 1
+  },
+  {
     "name": "BI",
     "slug": "bi",
-    "modelCount": 811
+    "modelCount": 813
   },
   {
     "name": "BI TRAILERS",
@@ -5338,6 +5348,11 @@
     "name": "BIMOTA",
     "slug": "bimota",
     "modelCount": 6
+  },
+  {
+    "name": "BINSEN",
+    "slug": "binsen",
+    "modelCount": 2
   },
   {
     "name": "BINTELLI",
@@ -5697,7 +5712,7 @@
   {
     "name": "BLP",
     "slug": "blp",
-    "modelCount": 3
+    "modelCount": 4
   },
   {
     "name": "BLUE ARC",
@@ -5887,7 +5902,7 @@
   {
     "name": "BMS",
     "slug": "bms",
-    "modelCount": 4
+    "modelCount": 3
   },
   {
     "name": "BMW",
@@ -6797,7 +6812,7 @@
   {
     "name": "BT",
     "slug": "bt",
-    "modelCount": 40
+    "modelCount": 42
   },
   {
     "name": "BT TRAILERS LLC",
@@ -6812,7 +6827,7 @@
   {
     "name": "BTL",
     "slug": "btl",
-    "modelCount": 20
+    "modelCount": 22
   },
   {
     "name": "BTM",
@@ -7042,6 +7057,11 @@
   {
     "name": "BULL DAWG TRAILER",
     "slug": "bull-dawg-trailer",
+    "modelCount": 1
+  },
+  {
+    "name": "BULL FORCE",
+    "slug": "bull-force",
     "modelCount": 1
   },
   {
@@ -9255,6 +9275,11 @@
     "modelCount": 1
   },
   {
+    "name": "CHUTE HELP",
+    "slug": "chute-help",
+    "modelCount": 1
+  },
+  {
     "name": "CHUY'S C&5 TRAILERS",
     "slug": "chuy-s-c-5-trailers",
     "modelCount": 1
@@ -10675,6 +10700,11 @@
     "modelCount": 1
   },
   {
+    "name": "COVENANT",
+    "slug": "covenant",
+    "modelCount": 2
+  },
+  {
     "name": "COVERED BODY",
     "slug": "covered-body",
     "modelCount": 1
@@ -11362,7 +11392,7 @@
   {
     "name": "CUSHMAN",
     "slug": "cushman",
-    "modelCount": 4
+    "modelCount": 5
   },
   {
     "name": "CUSITEC",
@@ -11877,7 +11907,7 @@
   {
     "name": "DA",
     "slug": "da",
-    "modelCount": 1297
+    "modelCount": 1303
   },
   {
     "name": "DA CAR",
@@ -13002,7 +13032,12 @@
   {
     "name": "DIRECT TRAILER",
     "slug": "direct-trailer",
-    "modelCount": 2
+    "modelCount": 3
+  },
+  {
+    "name": "DIRECT TRAILER SOURCE",
+    "slug": "direct-trailer-source",
+    "modelCount": 1
   },
   {
     "name": "DIRT-A-HOLIC",
@@ -13302,7 +13337,7 @@
   {
     "name": "DOOHAN",
     "slug": "doohan",
-    "modelCount": 63
+    "modelCount": 67
   },
   {
     "name": "DOOLITTLE, FOXTRAIL",
@@ -14232,7 +14267,7 @@
   {
     "name": "EA",
     "slug": "ea",
-    "modelCount": 1001
+    "modelCount": 1002
   },
   {
     "name": "EA CARTS",
@@ -16615,6 +16650,11 @@
     "modelCount": 1
   },
   {
+    "name": "FCI",
+    "slug": "fci",
+    "modelCount": 1
+  },
+  {
     "name": "FCM-GROUP",
     "slug": "fcm-group",
     "modelCount": 1
@@ -16747,7 +16787,7 @@
   {
     "name": "FIAT",
     "slug": "fiat",
-    "modelCount": 11
+    "modelCount": 12
   },
   {
     "name": "FIBA COMPRESSED GAS EQUIPMENT",
@@ -16837,7 +16877,7 @@
   {
     "name": "FIRE",
     "slug": "fire",
-    "modelCount": 55
+    "modelCount": 56
   },
   {
     "name": "FIRE PLUS",
@@ -16872,6 +16912,11 @@
   {
     "name": "FIREFLY, LLC",
     "slug": "firefly-llc",
+    "modelCount": 1
+  },
+  {
+    "name": "FIREHOLE TRAILERS",
+    "slug": "firehole-trailers",
     "modelCount": 1
   },
   {
@@ -17432,7 +17477,7 @@
   {
     "name": "FOREST RIVER",
     "slug": "forest-river",
-    "modelCount": 380
+    "modelCount": 382
   },
   {
     "name": "FOREST TRAILERS",
@@ -17865,6 +17910,11 @@
     "modelCount": 8
   },
   {
+    "name": "FUEL CART",
+    "slug": "fuel-cart",
+    "modelCount": 2
+  },
+  {
     "name": "FUEL HOG TRAILERS LLC",
     "slug": "fuel-hog-trailers-llc",
     "modelCount": 1
@@ -17873,11 +17923,6 @@
     "name": "FUEL HORSE",
     "slug": "fuel-horse",
     "modelCount": 1
-  },
-  {
-    "name": "FUELCART",
-    "slug": "fuelcart",
-    "modelCount": 2
   },
   {
     "name": "FUELTEC",
@@ -18117,6 +18162,11 @@
   {
     "name": "GAITWAY TRAILER CO",
     "slug": "gaitway-trailer-co",
+    "modelCount": 1
+  },
+  {
+    "name": "GALACTICA INVESTMENT",
+    "slug": "galactica-investment",
     "modelCount": 1
   },
   {
@@ -18557,7 +18607,12 @@
   {
     "name": "GENESIS",
     "slug": "genesis",
-    "modelCount": 15
+    "modelCount": 16
+  },
+  {
+    "name": "GENESIS LOWERING TECHNOLOGY",
+    "slug": "genesis-lowering-technology",
+    "modelCount": 1
   },
   {
     "name": "GENESIS SUPREME RV, INC",
@@ -18572,7 +18627,7 @@
   {
     "name": "GENUINE",
     "slug": "genuine",
-    "modelCount": 38
+    "modelCount": 40
   },
   {
     "name": "GENUINE JACKS",
@@ -18582,7 +18637,7 @@
   {
     "name": "GENUINE SCOOTERS",
     "slug": "genuine-scooters",
-    "modelCount": 22
+    "modelCount": 24
   },
   {
     "name": "GENZE",
@@ -19172,7 +19227,7 @@
   {
     "name": "GR",
     "slug": "gr",
-    "modelCount": 432
+    "modelCount": 433
   },
   {
     "name": "GR TRAILERS",
@@ -19327,6 +19382,11 @@
   {
     "name": "GREAT LAKES CARGO",
     "slug": "great-lakes-cargo",
+    "modelCount": 1
+  },
+  {
+    "name": "GREAT LAKES CARTS",
+    "slug": "great-lakes-carts",
     "modelCount": 1
   },
   {
@@ -20192,12 +20252,12 @@
   {
     "name": "HARLEY",
     "slug": "harley",
-    "modelCount": 380
+    "modelCount": 386
   },
   {
     "name": "HARLEY-DAVIDSON",
     "slug": "harley-davidson",
-    "modelCount": 369
+    "modelCount": 375
   },
   {
     "name": "HARMON",
@@ -21248,6 +21308,11 @@
     "name": "HOEDEBECK",
     "slug": "hoedebeck",
     "modelCount": 1
+  },
+  {
+    "name": "HOEFER",
+    "slug": "hoefer",
+    "modelCount": 2
   },
   {
     "name": "HOG BELT BIKES INC",
@@ -23685,6 +23750,11 @@
     "modelCount": 1
   },
   {
+    "name": "JEDI",
+    "slug": "jedi",
+    "modelCount": 10
+  },
+  {
     "name": "JEEP",
     "slug": "jeep",
     "modelCount": 24
@@ -23858,6 +23928,11 @@
     "name": "JIANSHE",
     "slug": "jianshe",
     "modelCount": 53
+  },
+  {
+    "name": "JIEDI",
+    "slug": "jiedi",
+    "modelCount": 10
   },
   {
     "name": "JILU",
@@ -24458,6 +24533,11 @@
     "name": "JUNIOR'S GOLF CARTS",
     "slug": "junior-s-golf-carts",
     "modelCount": 3
+  },
+  {
+    "name": "JUNJIN",
+    "slug": "junjin",
+    "modelCount": 2
   },
   {
     "name": "JUST CHILLING TRAILERS",
@@ -26497,7 +26577,7 @@
   {
     "name": "LCA",
     "slug": "lca",
-    "modelCount": 12
+    "modelCount": 10
   },
   {
     "name": "LCH HOLDING CORPORATION",
@@ -27292,7 +27372,7 @@
   {
     "name": "LIV",
     "slug": "liv",
-    "modelCount": 50
+    "modelCount": 51
   },
   {
     "name": "LIV GOLF CARS",
@@ -28325,6 +28405,11 @@
     "modelCount": 1
   },
   {
+    "name": "MADU",
+    "slug": "madu",
+    "modelCount": 1
+  },
+  {
     "name": "MADVENTURE CAMPING",
     "slug": "madventure-camping",
     "modelCount": 1
@@ -29302,11 +29387,16 @@
   {
     "name": "MCD",
     "slug": "mcd",
-    "modelCount": 4
+    "modelCount": 5
   },
   {
     "name": "MCD MANUFACTURING & REPAIR",
     "slug": "mcd-manufacturing-repair",
+    "modelCount": 1
+  },
+  {
+    "name": "MCD TRAILERS USA",
+    "slug": "mcd-trailers-usa",
     "modelCount": 1
   },
   {
@@ -30977,7 +31067,7 @@
   {
     "name": "MOTO",
     "slug": "moto",
-    "modelCount": 1883
+    "modelCount": 1884
   },
   {
     "name": "MOTO BURLY",
@@ -31177,7 +31267,7 @@
   {
     "name": "MP",
     "slug": "mp",
-    "modelCount": 1210
+    "modelCount": 1214
   },
   {
     "name": "MP TRAILER & TRUCK BODIES INC",
@@ -32100,6 +32190,11 @@
     "modelCount": 1
   },
   {
+    "name": "NEXON",
+    "slug": "nexon",
+    "modelCount": 3
+  },
+  {
     "name": "NEXT DOOR INC",
     "slug": "next-door-inc",
     "modelCount": 1
@@ -32227,7 +32322,7 @@
   {
     "name": "NO",
     "slug": "no",
-    "modelCount": 673
+    "modelCount": 674
   },
   {
     "name": "NO SWEAT",
@@ -32697,7 +32792,7 @@
   {
     "name": "NU",
     "slug": "nu",
-    "modelCount": 1231
+    "modelCount": 1233
   },
   {
     "name": "NU-GEN PRODUCTS",
@@ -32757,7 +32852,7 @@
   {
     "name": "NV",
     "slug": "nv",
-    "modelCount": 71
+    "modelCount": 72
   },
   {
     "name": "NWEI TINY HOMES",
@@ -33042,7 +33137,7 @@
   {
     "name": "OLIVER",
     "slug": "oliver",
-    "modelCount": 2
+    "modelCount": 3
   },
   {
     "name": "OLMAX FABRICATION",
@@ -34067,7 +34162,7 @@
   {
     "name": "PATRIOT",
     "slug": "patriot",
-    "modelCount": 25
+    "modelCount": 26
   },
   {
     "name": "PATRIOT BOAT TRAILERS",
@@ -34112,7 +34207,7 @@
   {
     "name": "PATRIOT TRAILER",
     "slug": "patriot-trailer",
-    "modelCount": 3
+    "modelCount": 4
   },
   {
     "name": "PATRIOT TRAILER MANUFACTURING",
@@ -34122,6 +34217,11 @@
   {
     "name": "PATRIOT TRAILER SALES",
     "slug": "patriot-trailer-sales",
+    "modelCount": 1
+  },
+  {
+    "name": "PATRIOT TRAILERS",
+    "slug": "patriot-trailers",
     "modelCount": 1
   },
   {
@@ -35207,7 +35307,7 @@
   {
     "name": "POWER",
     "slug": "power",
-    "modelCount": 161
+    "modelCount": 162
   },
   {
     "name": "POWER & CHROME",
@@ -35252,6 +35352,11 @@
   {
     "name": "POWER SPORTS FACTORY DBA YAMATI MOTORCYCLES",
     "slug": "power-sports-factory-dba-yamati-motorcycles",
+    "modelCount": 1
+  },
+  {
+    "name": "POWER TOWER",
+    "slug": "power-tower",
     "modelCount": 1
   },
   {
@@ -36142,7 +36247,7 @@
   {
     "name": "QJMOTOR",
     "slug": "qjmotor",
-    "modelCount": 13
+    "modelCount": 14
   },
   {
     "name": "QJTEC",
@@ -36182,6 +36287,11 @@
   {
     "name": "QUADRA MANUFACTURING",
     "slug": "quadra-manufacturing",
+    "modelCount": 1
+  },
+  {
+    "name": "QUADRA PUMPS",
+    "slug": "quadra-pumps",
     "modelCount": 1
   },
   {
@@ -37012,7 +37122,7 @@
   {
     "name": "RC",
     "slug": "rc",
-    "modelCount": 1195
+    "modelCount": 1197
   },
   {
     "name": "RC MOTORSPORTS",
@@ -37552,6 +37662,11 @@
   {
     "name": "RENEGADE TRAILERS LLC",
     "slug": "renegade-trailers-llc",
+    "modelCount": 1
+  },
+  {
+    "name": "RENMARK PACIFIC CORP",
+    "slug": "renmark-pacific-corp",
     "modelCount": 1
   },
   {
@@ -39017,7 +39132,7 @@
   {
     "name": "RS",
     "slug": "rs",
-    "modelCount": 3847
+    "modelCount": 3854
   },
   {
     "name": "RS MANUFACTURING",
@@ -39980,6 +40095,11 @@
     "modelCount": 2
   },
   {
+    "name": "SCOTT'S TRAILERS",
+    "slug": "scott-s-trailers",
+    "modelCount": 1
+  },
+  {
     "name": "SCOTT'S WELDING & FABRICATION",
     "slug": "scott-s-welding-fabrication",
     "modelCount": 1
@@ -40100,8 +40220,8 @@
     "modelCount": 1
   },
   {
-    "name": "SEEDCART",
-    "slug": "seedcart",
+    "name": "SEED CART",
+    "slug": "seed-cart",
     "modelCount": 9
   },
   {
@@ -40492,7 +40612,7 @@
   {
     "name": "SHINERAY",
     "slug": "shineray",
-    "modelCount": 31
+    "modelCount": 30
   },
   {
     "name": "SHINN FU",
@@ -41422,7 +41542,7 @@
   {
     "name": "SOLA",
     "slug": "sola",
-    "modelCount": 34
+    "modelCount": 36
   },
   {
     "name": "SOLALSA",
@@ -41437,7 +41557,7 @@
   {
     "name": "SOLAR",
     "slug": "solar",
-    "modelCount": 30
+    "modelCount": 32
   },
   {
     "name": "SOLAR GUIDE",
@@ -41458,6 +41578,11 @@
     "name": "SOLARES TRAILERS",
     "slug": "solares-trailers",
     "modelCount": 1
+  },
+  {
+    "name": "SOLARIS",
+    "slug": "solaris",
+    "modelCount": 2
   },
   {
     "name": "SOLECTRIA",
@@ -42337,7 +42462,7 @@
   {
     "name": "ST",
     "slug": "st",
-    "modelCount": 3752
+    "modelCount": 3767
   },
   {
     "name": "ST CROIX TRAILERS",
@@ -42787,7 +42912,7 @@
   {
     "name": "STM",
     "slug": "stm",
-    "modelCount": 10
+    "modelCount": 11
   },
   {
     "name": "STOCK CAR FABRICATIONS",
@@ -42808,6 +42933,11 @@
     "name": "STOHL TRAILERS",
     "slug": "stohl-trailers",
     "modelCount": 1
+  },
+  {
+    "name": "STOMPER STUD",
+    "slug": "stomper-stud",
+    "modelCount": 3
   },
   {
     "name": "STONE CANYON HOMES",
@@ -43113,6 +43243,11 @@
     "name": "STUART SCOTSMAN",
     "slug": "stuart-scotsman",
     "modelCount": 1
+  },
+  {
+    "name": "STUD KING",
+    "slug": "stud-king",
+    "modelCount": 8
   },
   {
     "name": "STUDEBAKER MOTOR COMPANY",
@@ -43702,7 +43837,7 @@
   {
     "name": "SUZUKI",
     "slug": "suzuki",
-    "modelCount": 179
+    "modelCount": 182
   },
   {
     "name": "SV TRAILER",
@@ -45062,6 +45197,11 @@
   {
     "name": "THE ALLIED GROUP",
     "slug": "the-allied-group",
+    "modelCount": 1
+  },
+  {
+    "name": "THE ALPHA TRAILER",
+    "slug": "the-alpha-trailer",
     "modelCount": 1
   },
   {
@@ -48207,7 +48347,7 @@
   {
     "name": "UD",
     "slug": "ud",
-    "modelCount": 222
+    "modelCount": 233
   },
   {
     "name": "UEC EQUIPMENT COMPANY",
@@ -48652,7 +48792,7 @@
   {
     "name": "USA",
     "slug": "usa",
-    "modelCount": 116
+    "modelCount": 117
   },
   {
     "name": "USA CHASSIS",
@@ -50535,6 +50675,11 @@
     "modelCount": 1
   },
   {
+    "name": "WEST MAUI TRAILERS",
+    "slug": "west-maui-trailers",
+    "modelCount": 1
+  },
+  {
     "name": "WEST POINT",
     "slug": "west-point",
     "modelCount": 1
@@ -52097,7 +52242,7 @@
   {
     "name": "Z",
     "slug": "z",
-    "modelCount": 1948
+    "modelCount": 1955
   },
   {
     "name": "Z ELECTRIC VEHICLE CORPORATION",
@@ -52332,7 +52477,7 @@
   {
     "name": "ZHILONG",
     "slug": "zhilong",
-    "modelCount": 24
+    "modelCount": 25
   },
   {
     "name": "ZHONGMAO",
@@ -52427,7 +52572,7 @@
   {
     "name": "ZNEN",
     "slug": "znen",
-    "modelCount": 93
+    "modelCount": 96
   },
   {
     "name": "ZOE MOTORS",
